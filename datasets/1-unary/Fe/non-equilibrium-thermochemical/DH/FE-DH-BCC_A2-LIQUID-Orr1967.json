@@ -3,7 +3,7 @@
   "phases": ["BCC_A2", "LIQUID"],
   "solver": {
 	  "mode": "manual",
-	  "sublattice_site_ratios": [1, 1],
+	  "sublattice_site_ratios": [1, 3],
 	  "sublattice_configurations": [["FE", "VA"]]
   },
   "conditions": {
