@@ -8,7 +8,7 @@
   },
   "conditions": {
 	  "P": 101325,
-    "T": [0, 160, 200, 250, 300, 350, 400, 450, 500, 550, 600, 650, 700, 750, 800, 850, 900, 950, 975, 1000, 1025, 1041, 1075, 1100, 1125, 1150, 1700, 1750, 1807]
+    "T": [0, 160, 200, 250, 300, 350, 400, 450, 500, 550, 600, 650, 700, 750, 800, 850, 900, 950, 975, 1000, 1025, 1041, 1075, 1100, 1125, 1150]
   },
   "output": "CPM",
   "values":   [
@@ -37,11 +37,8 @@
  [32.08],
  [32.09],
  [32.09],
- [32.11],
- [33.19],
- [33.33],
- [33.5]]
+  [32.11]]
 		],
   "reference": "Bendick1982",
-  "comments": "Eleven FCC Cp points were excluded from the active fit in the 1184–1665 K FCC stability interval (both endpoints included). The exclusion improves agreement with the retained Cp data and the BCC–FCC thermochemical comparisons when both transition temperatures are held fixed. This is an assessment choice, not a correction to the published values; only Cp rows were removed, not the Gibbs transition constraints. Original excluded pairs (T in K, Cp in J/(mol Fe K)): (1184, 32.14); (1200, 32.15); (1250, 32.20); (1300, 32.27); (1350, 32.35); (1400, 32.45); (1450, 32.54); (1500, 32.66); (1550, 32.78); (1600, 32.90); (1665, 33.08)."
+  "comments": "Fourteen FCC Cp points were excluded from the active fit: eleven in the 1184–1665 K FCC stability interval (both endpoints included) and three above the upper transition. The initial eleven-point exclusion improved agreement with retained Cp data and BCC–FCC thermochemical comparisons with both transition temperatures held fixed. Excluding the three higher-temperature points as well improves Cp agreement in the FCC stability interval but worsens the non-anchor BCC–FCC Gibbs comparisons relative to the eleven-point exclusion. These exclusions are assessment choices, not corrections to the published values; only Cp rows were removed, not the Gibbs transition constraints. Original excluded pairs (T in K, Cp in J/(mol Fe K)): (1184, 32.14); (1200, 32.15); (1250, 32.20); (1300, 32.27); (1350, 32.35); (1400, 32.45); (1450, 32.54); (1500, 32.66); (1550, 32.78); (1600, 32.90); (1665, 33.08); (1700, 33.19); (1750, 33.33); (1807, 33.5)."
 }
