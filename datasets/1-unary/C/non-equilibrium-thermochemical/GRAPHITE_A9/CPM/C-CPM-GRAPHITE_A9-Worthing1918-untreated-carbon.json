@@ -1,0 +1,53 @@
+{
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1205, 1330, 1435, 1515, 1585, 1710, 1805, 1890,
+      1205, 1335, 1440, 1515, 1585, 1710, 1805, 1890, 1965, 2085,
+      1205, 1330, 1435, 1515, 1585, 1710, 1805, 1890, 1965, 2030, 2085
+    ]
+  },
+  "output": "CPM",
+  "values": [[
+    [27.27968],
+    [24.85296],
+    [23.97432],
+    [24.058],
+    [23.80696],
+    [24.14168],
+    [25.27136],
+    [26.27552],
+    [25.35504],
+    [22.8028],
+    [22.04968],
+    [22.71912],
+    [23.30488],
+    [24.85296],
+    [25.77344],
+    [25.60608],
+    [26.52656],
+    [24.43456],
+    [22.04968],
+    [24.058],
+    [24.39272],
+    [24.43456],
+    [24.22536],
+    [23.55592],
+    [23.2212],
+    [23.38856],
+    [24.43456],
+    [24.85296],
+    [24.22536]
+  ]],
+  "reference": "Worthing (1918), Fig. 9, untreated carbon filament",
+  "bibtex": "Worthing1918",
+  "author": "Matt Frichtl (figure digitization and phase assignment)",
+  "comments": "The contributor assigns Worthing's untreated carbon filament in Fig. 9, p. 224, to GRAPHITE_A9. These 29 digitized points are separate from the Weber graphite series. Original CSV order is retained: 8 plus, 10 x, then 11 circle/dot markers. Repeated temperatures are not averaged. Source: worthing1918_fig9_carbon.csv (SHA-256 60563420fe0d277ba8dfa34fb7c8c9eee77fa01e0a8a611279b5771218c27dea); original marker labels and units are retained in source-data/Worthing1918-fig9-untreated-carbon.json. Multiplied cal/(gram-atom K) by 4.184 J/cal (thermochemical calorie) to give J/(mol C K). P = 101325 Pa is nominal, not a reported experimental pressure."
+}

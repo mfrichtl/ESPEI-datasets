@@ -5,10 +5,10 @@
   "source_file": "worthing1918_fig9_carbon.csv",
   "source_sha256": "60563420fe0d277ba8dfa34fb7c8c9eee77fa01e0a8a611279b5771218c27dea",
   "material": "Untreated carbon filament",
-  "phase": null,
+  "phase": "GRAPHITE_A9",
   "quantity": "Cp",
   "record_type": "digitized plot markers",
-  "comments": "The figure distinguishes these points from both Weber phase series and the continuous curves. Worthing does not assign the filament to diamond or graphite and describes the carbon results as less accurate than the tungsten results. This source-only record is outside datasets/ because there is no verified phase assignment for ESPEI fitting.",
+  "comments": "The figure distinguishes these points from both Weber phase series and the continuous curves. Worthing calls the sample untreated carbon and describes the carbon results as less accurate than the tungsten results. The contributor assigns the filament to GRAPHITE_A9. This source record preserves the original units and marker labels for C-CPM-GRAPHITE_A9-Worthing1918-untreated-carbon.json.",
   "conversion": "Multiply cal/(gram-atom K) by 4.184 J/cal (thermochemical calorie); one gram-atom is one mole of C atoms.",
   "columns": ["temperature_K", "cp_cal_per_gram_atom_K", "cp_J_per_mol_C_K"],
   "series": [
