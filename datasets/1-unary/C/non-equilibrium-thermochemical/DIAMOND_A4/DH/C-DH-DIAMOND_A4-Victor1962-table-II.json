@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [298.15, 300, 320, 340, 360, 380, 400, 420, 440, 460, 480, 500, 550, 600, 650, 700, 750, 800, 850, 900, 950, 1000, 1050, 1100]
+  },
+  "output": "DH",
+  "values": [[
+    [522.1632],
+    [533.46],
+    [665.6744],
+    [814.6248],
+    [979.8928],
+    [1161.4784],
+    [1358.5448],
+    [1570.2552],
+    [1796.6096],
+    [2036.7712],
+    [2289.9032],
+    [2555.1688],
+    [3268.1224],
+    [4045.0912],
+    [4878.544],
+    [5757.184],
+    [6677.664],
+    [7635.8],
+    [8627.408],
+    [9644.12],
+    [10690.12],
+    [11757.04],
+    [12849.064],
+    [13962.008]
+  ]],
+  "reference": "Victor (1962), Table II",
+  "bibtex": "Victor1962",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table II, p. 1905 (PDF p. 4), all 24 smoothed H_diamond(T)-H_diamond(0 K) values at 1 atm (101325 Pa), not independent observations. Victor's integration constant at 300 K uses DeSorbo's diamond values as modified by Desnoyers and Morrison. Comparison only: use with a 0 K diamond enthalpy reference, not the 273.15 K reference of Table I or a graphite-referenced enthalpy. Multiplied the direct enthalpy column in cal/gram-atom by 4.1840 J/cal to give J/mol C, with no mass conversion. Original values and the corresponding Gibbs and divided-by-T columns are in source-data/Victor1962-diamond-table-II.csv."
+}

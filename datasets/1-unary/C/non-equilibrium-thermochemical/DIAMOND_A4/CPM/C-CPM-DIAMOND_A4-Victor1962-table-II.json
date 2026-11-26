@@ -1,0 +1,44 @@
+{
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [298.15, 300, 320, 340, 360, 380, 400, 420, 440, 460, 480, 500, 550, 600, 650, 700, 750, 800, 850, 900, 950, 1000, 1050, 1100]
+  },
+  "output": "CPM",
+  "values": [[
+    [6.117008],
+    [6.19232],
+    [7.024936],
+    [7.857552],
+    [8.673432],
+    [9.468392],
+    [10.234064],
+    [10.966264],
+    [11.664992],
+    [12.330248],
+    [12.962032],
+    [13.564528],
+    [14.928512],
+    [16.116768],
+    [17.146032],
+    [18.041408],
+    [18.815448],
+    [19.49744],
+    [20.095752],
+    [20.635488],
+    [21.1292],
+    [21.597808],
+    [22.04968],
+    [22.50992]
+  ]],
+  "reference": "Victor (1962), Table II",
+  "bibtex": "Victor1962",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table II, p. 1905 (PDF p. 4), all 24 published Cp values at 1 atm (101325 Pa), obtained by differentiating the author's fit to the Table I enthalpies. These are smoothed, not direct Cp measurements or independent of Table I. The 298.15, 300, 320 and 1100 K rows lie outside the range of the Table I mean observations. The author's accuracy estimate is about 0.5% over most of the range, closer to 1% near 300 K; no row weights are inferred. Multiplied cal/(gram-atom K) by 4.1840 J/cal to give J/(mol C K), with no mass conversion. Original values are in source-data/Victor1962-diamond-table-II.csv. Constant-volume and harmonic heat capacities from Table III are not Cp and were not used."
+}

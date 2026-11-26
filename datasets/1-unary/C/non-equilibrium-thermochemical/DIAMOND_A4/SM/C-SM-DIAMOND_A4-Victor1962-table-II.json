@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [298.15, 300, 320, 340, 360, 380, 400, 420, 440, 460, 480, 500, 550, 600, 650, 700, 750, 800, 850, 900, 950, 1000, 1050, 1100]
+  },
+  "output": "SM",
+  "values": [[
+    [2.3698176],
+    [2.407892],
+    [2.8342416],
+    [3.2848584],
+    [3.757232],
+    [4.2475968],
+    [4.753024],
+    [5.2701664],
+    [5.7965136],
+    [6.3299736],
+    [6.868036],
+    [7.4094456],
+    [8.767572],
+    [10.1185856],
+    [11.4503528],
+    [12.752832],
+    [14.024768],
+    [15.263232],
+    [16.46404],
+    [17.627192],
+    [18.756872],
+    [19.85308],
+    [20.915816],
+    [21.953448]
+  ]],
+  "reference": "Victor (1962), Table II",
+  "bibtex": "Victor1962",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table II, p. 1905 (PDF p. 4), all 24 smoothed entropies at 1 atm (101325 Pa), expressed as SM under the third-law convention S_diamond(0 K)=0. The 300 K integration constant uses DeSorbo's diamond values as modified by Desnoyers and Morrison. Comparison only: the values were obtained by integrating the smoothed Cp and are not independent measurements. Multiplied cal/(gram-atom K) by 4.1840 J/cal to give J/(mol C K), with no mass conversion. Original values are in source-data/Victor1962-diamond-table-II.csv."
+}

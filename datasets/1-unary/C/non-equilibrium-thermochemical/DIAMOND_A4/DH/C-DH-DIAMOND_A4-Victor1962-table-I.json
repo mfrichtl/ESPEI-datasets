@@ -1,0 +1,32 @@
+{
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [323.15, 373.15, 423.15, 473.15, 523.15, 573.15, 623.15, 673.15, 773.15, 873.15, 973.15, 1073.15]
+  },
+  "output": "DH",
+  "values": [[
+    [306.35248],
+    [715.84056],
+    [1223.31792],
+    [1820.33288],
+    [2494.54264],
+    [3238.8344],
+    [4042.66448],
+    [4898.2088],
+    [6734.7756],
+    [8712.46872],
+    [10800.28472],
+    [12980.31608]
+  ]],
+  "reference": "Victor (1962), Table I",
+  "bibtex": "Victor1962",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table I, p. 1904 (PDF p. 3), all 12 published mean observed drop-calorimetry enthalpies of gem diamond after blank correction. Use increment_reference_temperature=273.15 K in libreCalphad: DH is H_diamond(T)-H_diamond(273.15 K), not a 0 K or 298.15 K increment or a graphite-referenced enthalpy. Do not combine with 0 K DH datasets under one reference temperature. The author's 373.15 K rejected drop is not in the published mean; the paper notes a container leak at 973.15 K and one final drop at 1073.15 K. No raw diamond-plus-container heats or synthetic anchor row were used. Multiplied cal/gram-atom by the paper's 4.1840 J/cal to give J/mol C, with no mass conversion. Original means and related columns are in source-data/Victor1962-diamond-table-I-means.csv. P = 101325 Pa is nominal, not the experimental capsule fill pressure."
+}
