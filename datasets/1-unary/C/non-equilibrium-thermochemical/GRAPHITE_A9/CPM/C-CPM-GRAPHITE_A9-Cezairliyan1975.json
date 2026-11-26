@@ -1,0 +1,36 @@
+{
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [1500, 1600, 1700, 1800, 1900, 2000, 2100, 2200, 2300, 2400, 2500, 2600, 2700, 2800, 2900, 3000]
+  },
+  "output": "CPM",
+  "values": [[
+    [24.15],
+    [24.37],
+    [24.58],
+    [24.79],
+    [24.98],
+    [25.17],
+    [25.35],
+    [25.52],
+    [25.69],
+    [25.84],
+    [25.99],
+    [26.13],
+    [26.26],
+    [26.38],
+    [26.50],
+    [26.60]
+  ]],
+  "reference": "Cezairliyan and Righini (1975), as plotted in Bigdeli et al. (2018), Fig. 1(a)",
+  "bibtex": "Cezairliyan1975",
+  "author": "Matt Frichtl (supplied digitization)",
+  "comments": "All 16 supplied points from the square-marker series labeled Cezairliyan, 1975 in Bigdeli et al. (2018), Fig. 1(a), DOI 10.1007/s11669-018-0679-3. The digitized series is not a direct transcription of the 1975 paper, and the figure does not identify a graphite grade for these points. Source rows are preserved in source-data/Cezairliyan_1975_graphite_Cp_Bigdeli2018_Fig1a.csv. Values are already in J/(mol C K); no unit conversion was applied. P = 101325 Pa is nominal, not a reported experimental pressure."
+}
