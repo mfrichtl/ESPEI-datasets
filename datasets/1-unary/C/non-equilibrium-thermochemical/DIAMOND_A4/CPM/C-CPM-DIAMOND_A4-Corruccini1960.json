@@ -1,0 +1,45 @@
+{
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160,
+      180, 200, 220, 240, 260, 280, 300
+    ]
+  },
+  "output": "CPM",
+  "values": [[
+    [0.000216198],
+    [0.000636583],
+    [0.001465342],
+    [0.002822585],
+    [0.004852444],
+    [0.011758769],
+    [0.02342145],
+    [0.04095751],
+    [0.07110512],
+    [0.11218274],
+    [0.168154],
+    [0.2450244],
+    [0.468429],
+    [0.7903238],
+    [1.225122],
+    [1.741595],
+    [2.342145],
+    [3.026772],
+    [3.771454],
+    [4.56418],
+    [5.368917],
+    [6.221698]
+  ]],
+  "reference": "Corruccini and Gniewek (1960)",
+  "bibtex": "Corruccini1960",
+  "author": "OpenAI assistant (data transcription)",
+  "comments": "NBS Monograph 21, Table 4, printed p. 16 (PDF p. 20), diamond Cp column. All 22 tabulated entries are included. These are compiled values, not raw measurements; the table cites Burk and Friedberg (1958), Desnoyers and Morrison (1958), and De Sorbo (1953). Multiplied the tabulated J/(g K) values by 12.011 g/mol C to give J/(mol C K). Extra digits reflect the conversion, not measurement precision. P = 101325 Pa is a nominal dataset condition, not a reported experimental pressure."
+}
