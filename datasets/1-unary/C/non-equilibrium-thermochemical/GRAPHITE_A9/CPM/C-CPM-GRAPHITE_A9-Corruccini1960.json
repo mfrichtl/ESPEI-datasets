@@ -1,0 +1,51 @@
+{
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1, 2, 3, 4, 6, 8, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90,
+      100, 120, 140, 160, 180, 200, 220, 240, 260, 280, 300
+    ]
+  },
+  "output": "CPM",
+  "values": [[
+    [0.000060055],
+    [0.000324297],
+    [0.00084077],
+    [0.001729584],
+    [0.00396363],
+    [0.00768704],
+    [0.01369254],
+    [0.0396363],
+    [0.0756693],
+    [0.1237133],
+    [0.1861705],
+    [0.324297],
+    [0.504462],
+    [0.696638],
+    [0.924847],
+    [1.165067],
+    [1.417298],
+    [1.68154],
+    [2.258068],
+    [2.88264],
+    [3.555256],
+    [4.263905],
+    [4.972554],
+    [5.693214],
+    [6.425885],
+    [7.146545],
+    [7.879216],
+    [8.599876]
+  ]],
+  "reference": "Corruccini and Gniewek (1960)",
+  "bibtex": "Corruccini1960",
+  "author": "OpenAI assistant (data transcription)",
+  "comments": "NBS Monograph 21, Table 4, printed p. 16, graphite Cp column. All 28 available Cp entries are included. These are compiled values, not raw measurements; the table cites Keesom and Pearlman (1955) and De Sorbo and Tyler (1953) as sources. Multiplied the tabulated J/(g K) values by 12.011 g/mol C to give J/(mol C K). Extra digits reflect the conversion, not measurement precision. P = 101325 Pa is a nominal dataset condition, not a reported experimental pressure."
+}
