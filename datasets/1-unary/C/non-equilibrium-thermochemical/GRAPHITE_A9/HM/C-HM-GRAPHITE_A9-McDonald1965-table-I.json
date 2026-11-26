@@ -1,0 +1,49 @@
+{
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      341.0, 414.4, 546.4, 685.9, 754.9, 822.2, 882.7, 963.1, 992.1,
+      1036.7, 1101.0, 1142.2, 1204.2, 1231.9, 1289.1, 1309.7, 1315.1,
+      1370.1, 1394.1, 1429.8, 1482.8, 1541.4, 1620.0, 1676.4, 1723.3
+    ]
+  },
+  "output": "HM",
+  "values": [[
+    [388.77728],
+    [1211.56088],
+    [3070.38656],
+    [5452.1704],
+    [6787.2848],
+    [8081.396],
+    [9335.7592],
+    [10987.184],
+    [11620.6416],
+    [12454.0944],
+    [13965.7736],
+    [14929.3488],
+    [16342.2856],
+    [16950.2208],
+    [18266.9256],
+    [18720.8896],
+    [19012.096],
+    [20165.2064],
+    [20749.7112],
+    [21666.0072],
+    [22818.6992],
+    [24261.7608],
+    [26192.6768],
+    [27509.8],
+    [28796.38]
+  ]],
+  "reference": "McDonald (1965), Table I",
+  "bibtex": "McDonald1965",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table I, p. 243, all 25 observed drop-calorimetry enthalpies of extruded grade SPK graphite. The paper reports H(T)-H(298.15 K), already on the LC-steels graphite enthalpy reference; no additional offset or reference row was added. Multiplied cal/gram-atom by 4.184 J/cal to give J/mol C; no atomic-mass conversion. Extra digits reflect the conversion, not measurement precision. Original values are preserved in source-data/McDonald1965-graphite-table-I.csv. P = 101325 Pa is nominal, not a reported experimental pressure."
+}

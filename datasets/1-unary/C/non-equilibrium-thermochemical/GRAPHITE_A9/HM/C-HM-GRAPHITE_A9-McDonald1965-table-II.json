@@ -1,0 +1,37 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800]
+  },
+  "output": "HM",
+  "values": [[
+    [15.81552],
+    [1038.0504],
+    [2362.11904],
+    [3941.16064],
+    [5714.0888],
+    [7637.4736],
+    [9668.3872],
+    [11788.42],
+    [13973.7232],
+    [16217.184],
+    [18515.0368],
+    [20871.884],
+    [23265.9688],
+    [25703.9856],
+    [28161.2488],
+    [30658.26]
+  ]],
+  "reference": "McDonald (1965), Table II",
+  "bibtex": "McDonald1965",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table II, p. 243, all 16 smoothed H(T)-H(298.15 K) values for extruded grade SPK graphite. Comparison only: derived from smoothing the Table I observations with the aid of the stated Cp at 298.15 K and low-temperature JANAF (March 1961) heat capacities, not independent measurements. Multiplied cal/gram-atom by 4.184 J/cal to give J/mol C; no additional enthalpy offset or atomic-mass conversion. Extra digits reflect the conversion, not measurement precision. Original values are preserved in source-data/McDonald1965-graphite-table-II.csv. P = 101325 Pa is nominal, not a reported experimental pressure."
+}
