@@ -1,0 +1,36 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [13, 15, 25, 50, 75, 100, 125, 150, 175, 200, 225, 250, 275, 298.16, 300]
+  },
+  "output": "CPM",
+  "values": [[
+    [0.033472],
+    [0.0426768],
+    [0.12552],
+    [0.506264],
+    [1.0464184],
+    [1.6581192],
+    [2.3945032],
+    [3.2292112],
+    [4.1019936],
+    [4.93712],
+    [6.112824],
+    [6.815736],
+    [7.711112],
+    [8.526992],
+    [8.589752]
+  ]],
+  "reference": "DeSorbo and Tyler (1953), Table II",
+  "bibtex": "DeSorbo1953",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table II, p. 1662 (PDF p. 4), all 15 smoothed Cp values. Comparison only: these are not independent measurements and are disabled to avoid counting the Table I measurements twice. The original columns are in source-data/DeSorbo1953-graphite-table-II.csv. Multiplied cal/(gram-atom K) by 4.184 J/cal to give J/(mol C K); extra digits reflect conversion, not measurement precision. P = 101325 Pa is nominal, not a reported experimental pressure."
+}
