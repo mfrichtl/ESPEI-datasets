@@ -1,0 +1,27 @@
+{
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [225, 265, 285, 335, 410, 475, 520]
+  },
+  "output": "CPM",
+  "values": [[
+    [5.73208],
+    [7.19648],
+    [7.9496],
+    [9.87424],
+    [12.67752],
+    [14.8532],
+    [16.23392]
+  ]],
+  "reference": "Weber (1875), as plotted in Worthing (1918), Fig. 9",
+  "bibtex": "Worthing1918",
+  "author": "Matt Frichtl (figure digitization)",
+  "comments": "Seven triangle markers from the Weber graphite series in Fig. 9, p. 224, not Worthing's untreated carbon filament or the higher-temperature curve attributed to Magnus. Source: worthing1918_fig9_carbon.csv (SHA-256 60563420fe0d277ba8dfa34fb7c8c9eee77fa01e0a8a611279b5771218c27dea). Multiplied cal/(gram-atom K) by 4.184 J/cal (thermochemical calorie) to give J/(mol C K); one gram-atom is one mole of C atoms. Extra digits reflect conversion, not measurement precision. P = 101325 Pa is nominal, not a reported experimental pressure."
+}

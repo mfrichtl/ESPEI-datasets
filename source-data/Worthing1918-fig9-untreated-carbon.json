@@ -1,0 +1,60 @@
+{
+  "reference": "Worthing (1918), Fig. 9, p. 224",
+  "bibtex": "Worthing1918",
+  "author": "Matt Frichtl (figure digitization)",
+  "source_file": "worthing1918_fig9_carbon.csv",
+  "source_sha256": "60563420fe0d277ba8dfa34fb7c8c9eee77fa01e0a8a611279b5771218c27dea",
+  "material": "Untreated carbon filament",
+  "phase": null,
+  "quantity": "Cp",
+  "record_type": "digitized plot markers",
+  "comments": "The figure distinguishes these points from both Weber phase series and the continuous curves. Worthing does not assign the filament to diamond or graphite and describes the carbon results as less accurate than the tungsten results. This source-only record is outside datasets/ because there is no verified phase assignment for ESPEI fitting.",
+  "conversion": "Multiply cal/(gram-atom K) by 4.184 J/cal (thermochemical calorie); one gram-atom is one mole of C atoms.",
+  "columns": ["temperature_K", "cp_cal_per_gram_atom_K", "cp_J_per_mol_C_K"],
+  "series": [
+    {
+      "plot_symbol": "plus",
+      "rows": [
+        [1205, 6.52, 27.27968],
+        [1330, 5.94, 24.85296],
+        [1435, 5.73, 23.97432],
+        [1515, 5.75, 24.058],
+        [1585, 5.69, 23.80696],
+        [1710, 5.77, 24.14168],
+        [1805, 6.04, 25.27136],
+        [1890, 6.28, 26.27552]
+      ]
+    },
+    {
+      "plot_symbol": "x",
+      "rows": [
+        [1205, 6.06, 25.35504],
+        [1335, 5.45, 22.8028],
+        [1440, 5.27, 22.04968],
+        [1515, 5.43, 22.71912],
+        [1585, 5.57, 23.30488],
+        [1710, 5.94, 24.85296],
+        [1805, 6.16, 25.77344],
+        [1890, 6.12, 25.60608],
+        [1965, 6.34, 26.52656],
+        [2085, 5.84, 24.43456]
+      ]
+    },
+    {
+      "plot_symbol": "circle/dot",
+      "rows": [
+        [1205, 5.27, 22.04968],
+        [1330, 5.75, 24.058],
+        [1435, 5.83, 24.39272],
+        [1515, 5.84, 24.43456],
+        [1585, 5.79, 24.22536],
+        [1710, 5.63, 23.55592],
+        [1805, 5.55, 23.2212],
+        [1890, 5.59, 23.38856],
+        [1965, 5.84, 24.43456],
+        [2030, 5.94, 24.85296],
+        [2085, 5.79, 24.22536]
+      ]
+    }
+  ]
+}
