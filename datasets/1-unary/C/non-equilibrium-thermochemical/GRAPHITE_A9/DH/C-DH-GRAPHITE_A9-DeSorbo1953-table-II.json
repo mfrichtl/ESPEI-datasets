@@ -1,4 +1,5 @@
 {
+  "disabled": true,
   "components": ["C"],
   "phases": ["GRAPHITE_A9"],
   "solver": {
@@ -31,5 +32,5 @@
   "reference": "DeSorbo and Tyler (1953), Table II",
   "bibtex": "DeSorbo1953",
   "author": "OpenAI assistant (table transcription)",
-  "comments": "Table II, p. 1662 (PDF p. 4), all 15 enthalpy increments derived by the authors from smoothed Cp, not independent calorimetric measurements. DH is H(T) minus the enthalpy of graphite at 0 K, not a 298.15 K increment or an enthalpy of formation. Used the tabulated H-H0 column directly; the redundant (H-H0)/T column is preserved only in source-data/DeSorbo1953-graphite-table-II.csv. Multiplied cal/gram-atom by 4.184 J/cal to give J/mol C; extra digits reflect conversion, not measurement precision. P = 101325 Pa is nominal, not a reported experimental pressure."
+  "comments": "Table II, p. 1662 (PDF p. 4), all 15 enthalpy increments derived by the authors from smoothed Cp, not independent calorimetric measurements. DH is H(T) minus the enthalpy of graphite at 0 K, not a 298.15 K increment or an enthalpy of formation. Disabled by default to avoid counting the same values as the rebased HM dataset. Used the tabulated H-H0 column directly; the redundant (H-H0)/T column is preserved only in source-data/DeSorbo1953-graphite-table-II.csv. Multiplied cal/gram-atom by 4.184 J/cal to give J/mol C; extra digits reflect conversion, not measurement precision. P = 101325 Pa is nominal, not a reported experimental pressure."
 }
