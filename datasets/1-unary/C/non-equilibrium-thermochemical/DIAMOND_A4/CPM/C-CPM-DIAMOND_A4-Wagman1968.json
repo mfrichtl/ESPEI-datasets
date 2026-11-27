@@ -1,5 +1,4 @@
 {
-  "disabled": true,
   "components": ["C"],
   "phases": ["DIAMOND_A4"],
   "solver": {
