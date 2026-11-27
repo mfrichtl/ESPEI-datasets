@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["O3"],
+  "phases": ["WAGMAN_GAS_P011R14"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["O3"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "GM_FORM",
+  "values": [[[163176.0]]],
+  "reference": "Wagman et al. (1968), Table 1(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "wagman1968": {
+    "table": "1(1)",
+    "printed_page": 11,
+    "pdf_page": 17,
+    "row": 14,
+    "formula": "O3",
+    "state": "g",
+    "description": "",
+    "basis": "J/mol formula",
+    "source_csv": "source-data/Wagman1968-tables-reviewed.csv"
+  },
+  "comments": "Comparison only. Source-specific single-sublattice placeholder, not an existing CALPHAD phase. P is nominal; source state, solvent or concentration are not modeled. Uses Wagman's formation convention at the tabulated temperature. Converted thermochemical calories to SI (J/mol formula) without formula-unit, atomic-mass, or site-ratio normalization."
+}

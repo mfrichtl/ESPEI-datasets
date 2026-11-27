@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["CD"],
+  "phases": ["WAGMAN_CRYSTAL_P248R01"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["CD"]]
+  },
+  "conditions": {"P": 101325, "T": [0, 298.15]},
+  "output": "HM_FORM",
+  "values": [[[0.0], [0.0]]],
+  "reference": "Wagman et al. (1968), Table 34(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "wagman1968": {
+    "table": "34(1)",
+    "printed_page": 248,
+    "pdf_page": 254,
+    "row": 1,
+    "formula": "Cd",
+    "state": "c",
+    "description": "γ",
+    "basis": "J/mol formula",
+    "source_csv": "source-data/Wagman1968-tables-reviewed.csv"
+  },
+  "comments": "Comparison only. Source-specific single-sublattice placeholder, not an existing CALPHAD phase. P is nominal; source state, solvent or concentration are not modeled. Uses Wagman's formation convention at the tabulated temperature. Converted thermochemical calories to SI (J/mol formula) without formula-unit, atomic-mass, or site-ratio normalization."
+}

@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["ALO2^-"],
+  "phases": ["WAGMAN_AQUEOUS_P207R17"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["ALO2^-"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "HM_FORM",
+  "values": [[[-918806.4]]],
+  "reference": "Wagman et al. (1968), Table 29(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "wagman1968": {
+    "table": "29(1)",
+    "printed_page": 207,
+    "pdf_page": 213,
+    "row": 17,
+    "formula": "AlO2^-",
+    "state": "aq",
+    "description": "std. state, m = 1",
+    "basis": "J/mol formula",
+    "source_csv": "source-data/Wagman1968-tables-reviewed.csv"
+  },
+  "comments": "Comparison only. Source-specific single-sublattice placeholder, not an existing CALPHAD phase. P is nominal; source state, solvent or concentration are not modeled. Uses Wagman's formation convention at the tabulated temperature. Converted thermochemical calories to SI (J/mol formula) without formula-unit, atomic-mass, or site-ratio normalization."
+}

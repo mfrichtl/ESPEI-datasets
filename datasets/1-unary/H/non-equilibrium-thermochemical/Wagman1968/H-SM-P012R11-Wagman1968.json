@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["H2"],
+  "phases": ["WAGMAN_AQUEOUS_P012R11"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["H2"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "SM",
+  "values": [[[57.7392]]],
+  "reference": "Wagman et al. (1968), Table 2(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "wagman1968": {
+    "table": "2(1)",
+    "printed_page": 12,
+    "pdf_page": 18,
+    "row": 11,
+    "formula": "H2",
+    "state": "aq",
+    "description": "std. state, m = 1",
+    "basis": "J/(mol formula K)",
+    "source_csv": "source-data/Wagman1968-tables-reviewed.csv"
+  },
+  "comments": "Comparison only. Source-specific single-sublattice placeholder, not an existing CALPHAD phase. P is nominal; source state, solvent or concentration are not modeled. Uses Wagman's tabulated standard-state convention. Converted thermochemical calories to SI (J/(mol formula K)) without formula-unit, atomic-mass, or site-ratio normalization."
+}

@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["SE2O5"],
+  "phases": ["WAGMAN_CRYSTAL_P056R14"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["SE2O5"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "HM_FORM",
+  "values": [[[-408358.4]]],
+  "reference": "Wagman et al. (1968), Table 15(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "wagman1968": {
+    "table": "15(1)",
+    "printed_page": 56,
+    "pdf_page": 62,
+    "row": 14,
+    "formula": "Se2O5",
+    "state": "c",
+    "description": "",
+    "basis": "J/mol formula",
+    "source_csv": "source-data/Wagman1968-tables-reviewed.csv"
+  },
+  "comments": "Comparison only. Source-specific single-sublattice placeholder, not an existing CALPHAD phase. P is nominal; source state, solvent or concentration are not modeled. Uses Wagman's formation convention at the tabulated temperature. Converted thermochemical calories to SI (J/mol formula) without formula-unit, atomic-mass, or site-ratio normalization."
+}

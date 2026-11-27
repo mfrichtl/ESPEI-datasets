@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["ZN"],
+  "phases": ["WAGMAN_CRYSTAL_P233R01"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["ZN"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "SM",
+  "values": [[[41.6308]]],
+  "reference": "Wagman et al. (1968), Table 33(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "wagman1968": {
+    "table": "33(1)",
+    "printed_page": 233,
+    "pdf_page": 239,
+    "row": 1,
+    "formula": "Zn",
+    "state": "c",
+    "description": "",
+    "basis": "J/(mol formula K)",
+    "source_csv": "source-data/Wagman1968-tables-reviewed.csv"
+  },
+  "comments": "Comparison only. Source-specific single-sublattice placeholder, not an existing CALPHAD phase. P is nominal; source state, solvent or concentration are not modeled. Uses Wagman's tabulated standard-state convention. Converted thermochemical calories to SI (J/(mol formula K)) without formula-unit, atomic-mass, or site-ratio normalization."
+}

@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["[2H]2"],
+  "phases": ["WAGMAN_GAS_P012R09"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["[2H]2"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "DH",
+  "values": [[[8569.2504]]],
+  "reference": "Wagman et al. (1968), Table 2(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "wagman1968": {
+    "table": "2(1)",
+    "printed_page": 12,
+    "pdf_page": 18,
+    "row": 9,
+    "formula": "[2H]2",
+    "state": "g",
+    "description": "",
+    "basis": "J/mol formula",
+    "source_csv": "source-data/Wagman1968-tables-reviewed.csv"
+  },
+  "comments": "Comparison only. Source-specific single-sublattice placeholder, not an existing CALPHAD phase. P is nominal; source state, solvent or concentration are not modeled. Uses Wagman's tabulated 0 K enthalpy reference, not a formation value. Converted thermochemical calories to SI (J/mol formula) without formula-unit, atomic-mass, or site-ratio normalization."
+}
