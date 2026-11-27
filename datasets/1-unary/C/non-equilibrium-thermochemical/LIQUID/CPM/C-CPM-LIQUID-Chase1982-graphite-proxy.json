@@ -1,0 +1,25 @@
+{
+  "components": ["C"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [4200, 4300, 4400, 4500, 4600, 4700, 4800, 4900, 5000, 5100, 5200, 5300, 5400, 5500, 5600, 5700, 5800, 5900, 6000]
+  },
+  "output": "CPM",
+  "values": [[
+    [28.024432], [28.133216], [28.246184], [28.354968], [28.463752],
+    [28.568352], [28.677136], [28.785920], [28.890520], [28.999304],
+    [29.103904], [29.212688], [29.317288], [29.421888], [29.526488],
+    [29.631088], [29.735688], [29.840288], [29.944888]
+  ]],
+  "reference": "Chase et al. (1982), p. 729, graphite Cp as a liquid proxy in Bigdeli et al. (2018), Fig. 3",
+  "bibtex": "Chase1982",
+  "author": "OpenAI assistant (table transcription)",
+  "disabled": true,
+  "comments": "Comparison only: JANAF tabulates graphite, not liquid carbon. This is the 4200–6000 K subset plotted as a liquid proxy by Bigdeli et al. (2018), not independent liquid measurements or a stable liquid at 1 atm. Values are in J/(mol C K), converted from the original table using 4.184 J/cal, with no pressure or site-ratio correction. See source-data/Chase1982-carbon-liquid-proxy.md."
+}
