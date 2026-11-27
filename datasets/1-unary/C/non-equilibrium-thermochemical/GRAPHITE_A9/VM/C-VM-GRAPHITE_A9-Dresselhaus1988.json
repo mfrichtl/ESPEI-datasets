@@ -1,0 +1,17 @@
+{
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [4450]},
+  "output": "VM",
+  "values": [[[6.097e-6]]],
+  "reference": "Dresselhaus and Steinbeck (1988), p. 53, citing Steinbeck (1987)",
+  "bibtex": "Dresselhaus1988",
+  "author": "OpenAI assistant (source transcription and unit conversion)",
+  "disabled": true,
+  "comments": "Model comparison only. Graphite molar volume in m^3/mol C from the reported density of 1.97 g/cm^3 at the model's melting temperature (4450 K), using 12.011 g/mol C. No point pressure is given; 101325 Pa is a nominal storage condition only. See source-data/Dresselhaus1988-carbon.md."
+}

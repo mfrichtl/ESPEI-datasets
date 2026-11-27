@@ -1,0 +1,17 @@
+{
+  "components": ["C"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [4450]},
+  "output": "CPM",
+  "values": [[[26]]],
+  "reference": "Dresselhaus and Steinbeck (1988), Table 1 (p. 50) and Eq. (2) (p. 53)",
+  "bibtex": "Dresselhaus1988",
+  "author": "OpenAI assistant (source transcription)",
+  "disabled": true,
+  "comments": "Model comparison only. Reported molar Cp in J/(mol C K) from the free-electron model for metallic liquid carbon at the model's melting temperature (4450 K). Not a calorimetric observation. No point pressure is given; 101325 Pa is a nominal storage condition only. See source-data/Dresselhaus1988-carbon.md."
+}
