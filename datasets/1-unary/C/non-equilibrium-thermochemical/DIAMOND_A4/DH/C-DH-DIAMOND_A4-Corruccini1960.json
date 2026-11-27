@@ -1,4 +1,5 @@
 {
+  "disabled": true,
   "components": ["C"],
   "phases": ["DIAMOND_A4"],
   "solver": {
@@ -41,5 +42,5 @@
   "reference": "Corruccini and Gniewek (1960)",
   "bibtex": "Corruccini1960",
   "author": "OpenAI assistant (data transcription)",
-  "comments": "NBS Monograph 21, Table 4, printed p. 16 (PDF p. 20), diamond H-H0 column. DH is H(T) minus the enthalpy of diamond at 0 K, not a 298.15 K increment or an enthalpy of formation. All 22 tabulated entries are included. These are compiled values, not raw measurements; the table cites Burk and Friedberg (1958), Desnoyers and Morrison (1958), and De Sorbo (1953). Multiplied the tabulated J/g values by 12.011 g/mol C to give J/mol C. Extra digits reflect the conversion, not measurement precision. P = 101325 Pa is a nominal dataset condition, not a reported experimental pressure."
+  "comments": "NBS Monograph 21, Table 4, printed p. 16 (PDF p. 20), diamond H-H0 column. Disabled: between 280 and 300 K the printed H-H0 rises from 100 to 128 J/g, whereas integrating the table's diamond Cp over that interval gives about 9.64 J/g. The cause is unverified; all 22 printed values are retained as comparison evidence without rescaling or relabeling. DH is H(T) minus the enthalpy of diamond at 0 K, not a 298.15 K increment or an enthalpy of formation. These are compiled values, not raw measurements; the table cites Burk and Friedberg (1958), Desnoyers and Morrison (1958), and De Sorbo (1953). Multiplied the tabulated J/g values by 12.011 g/mol C to give J/mol C. Extra digits reflect the conversion, not measurement precision. P = 101325 Pa is a nominal dataset condition, not a reported experimental pressure."
 }
