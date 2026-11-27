@@ -1,0 +1,113 @@
+{
+  "components": [
+    "C"
+  ],
+  "reference": "Ivanov2026",
+  "bibtex": "Ivanov2026",
+  "phases": [
+    "GRAPHITE_A9"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "C"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "conditions": {
+    "P": [
+      230000000,
+      280000000,
+      330000000,
+      440000000,
+      710000000,
+      800000000,
+      810000000,
+      890000000,
+      950000000,
+      1030000000,
+      1050000000,
+      1150000000,
+      1360000000
+    ],
+    "T": 6100
+  },
+  "output": "VM",
+  "values": [
+    [
+      [
+        6.4309897e-06
+      ]
+    ],
+    [
+      [
+        6.2715436e-06
+      ]
+    ],
+    [
+      [
+        6.377841e-06
+      ]
+    ],
+    [
+      [
+        6.3246923e-06
+      ]
+    ],
+    [
+      [
+        6.1652463e-06
+      ]
+    ],
+    [
+      [
+        6.0058003e-06
+      ]
+    ],
+    [
+      [
+        6.1652463e-06
+      ]
+    ],
+    [
+      [
+        6.0589489e-06
+      ]
+    ],
+    [
+      [
+        5.9526516e-06
+      ]
+    ],
+    [
+      [
+        6.0058003e-06
+      ]
+    ],
+    [
+      [
+        6.1652463e-06
+      ]
+    ],
+    [
+      [
+        5.7932056e-06
+      ]
+    ],
+    [
+      [
+        6.0058003e-06
+      ]
+    ]
+  ],
+  "disabled": true,
+  "melting_temperature_range_K": [
+    6000,
+    6200
+  ],
+  "comments": "Fig. 6, digitized experimental markers along the melting curve. P is digitized; T is representative, not measured per row. Molar volume, m3/mol C. See source-data/Ivanov2026-carbon.md."
+}

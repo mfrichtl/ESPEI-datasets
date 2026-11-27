@@ -1,0 +1,41 @@
+{
+  "components": [
+    "C"
+  ],
+  "reference": "Ivanov2026",
+  "bibtex": "Ivanov2026",
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "C"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "conditions": {
+    "P": 1350000000,
+    "T": 6100
+  },
+  "output": "CVM",
+  "values": [
+    [
+      [
+        34.8319
+      ]
+    ]
+  ],
+  "disabled": true,
+  "original_J_per_g_K": 2.9,
+  "reported_plus_minus_J_per_mol_K": 3.6033,
+  "study_melting_pressure_range_Pa": [
+    200000000,
+    2500000000
+  ],
+  "comments": "Sec. VI: isochoric heat capacity near melting; temperature is representative. P and T are indexing conditions, not measured point conditions. See source-data/Ivanov2026-carbon.md."
+}

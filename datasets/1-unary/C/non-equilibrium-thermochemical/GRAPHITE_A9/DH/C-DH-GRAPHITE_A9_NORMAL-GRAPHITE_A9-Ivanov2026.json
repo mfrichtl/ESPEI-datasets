@@ -1,0 +1,125 @@
+{
+  "components": [
+    "C"
+  ],
+  "reference": "Ivanov2026",
+  "bibtex": "Ivanov2026",
+  "phases": [
+    "GRAPHITE_A9"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "C"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "conditions": {
+    "P": [
+      230000000,
+      280000000,
+      330000000,
+      440000000,
+      710000000,
+      720000000,
+      800000000,
+      810000000,
+      870000000,
+      890000000,
+      950000000,
+      1030000000,
+      1050000000,
+      1150000000,
+      1360000000
+    ],
+    "T": 6100
+  },
+  "output": "DH-GRAPHITE_A9_NORMAL-GRAPHITE_A9",
+  "values": [
+    [
+      [
+        133322.1
+      ]
+    ],
+    [
+      [
+        139327.6
+      ]
+    ],
+    [
+      [
+        138126.5
+      ]
+    ],
+    [
+      [
+        133322.1
+      ]
+    ],
+    [
+      [
+        145333.1
+      ]
+    ],
+    [
+      [
+        142930.9
+      ]
+    ],
+    [
+      [
+        142930.9
+      ]
+    ],
+    [
+      [
+        136925.4
+      ]
+    ],
+    [
+      [
+        146534.2
+      ]
+    ],
+    [
+      [
+        142930.9
+      ]
+    ],
+    [
+      [
+        140528.7
+      ]
+    ],
+    [
+      [
+        138126.5
+      ]
+    ],
+    [
+      [
+        144132.0
+      ]
+    ],
+    [
+      [
+        146534.2
+      ]
+    ],
+    [
+      [
+        150137.5
+      ]
+    ]
+  ],
+  "disabled": true,
+  "melting_temperature_range_K": [
+    6000,
+    6200
+  ],
+  "comments": "Fig. 7, digitized experimental markers along the melting curve. P is digitized; T is representative, not measured per row. Heat content relative to graphite at normal conditions, J/mol C. See source-data/Ivanov2026-carbon.md."
+}

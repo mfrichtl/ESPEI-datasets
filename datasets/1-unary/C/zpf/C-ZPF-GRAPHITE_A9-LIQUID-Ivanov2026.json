@@ -1,0 +1,34 @@
+{
+  "components": [
+    "C"
+  ],
+  "reference": "Ivanov2026",
+  "bibtex": "Ivanov2026",
+  "phases": [
+    "GRAPHITE_A9",
+    "LIQUID"
+  ],
+  "output": "ZPF",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      6000
+    ]
+  },
+  "values": [
+    [
+      [
+        "GRAPHITE_A9",
+        [],
+        []
+      ],
+      [
+        "LIQUID",
+        [],
+        []
+      ]
+    ]
+  ],
+  "reported_plus_minus_K": 300,
+  "comments": "Sec. IV, p. 7: approximate measured low-pressure anchor for Eq. (6). See source-data/Ivanov2026-carbon.md."
+}

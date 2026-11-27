@@ -1,0 +1,47 @@
+{
+  "components": [
+    "C"
+  ],
+  "reference": "Ivanov2026",
+  "bibtex": "Ivanov2026",
+  "phases": [
+    "GRAPHITE_A9"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "C"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "conditions": {
+    "P": 1350000000,
+    "T": 5000
+  },
+  "output": "CM",
+  "values": [
+    [
+      [
+        27.6253
+      ]
+    ]
+  ],
+  "disabled": true,
+  "original_J_per_g_K": 2.3,
+  "reported_plus_minus_J_per_mol_K": 2.4022,
+  "study_melting_pressure_range_Pa": [
+    200000000,
+    2500000000
+  ],
+  "temperature_intervals_K": [
+    [
+      4000,
+      6000
+    ]
+  ],
+  "comments": "Sec. VI: heat capacity, 4000\u20136000 K; derivative not specified. P and T are indexing conditions, not measured point conditions. See source-data/Ivanov2026-carbon.md."
+}
