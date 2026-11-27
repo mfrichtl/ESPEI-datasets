@@ -1,0 +1,15 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "HM_FORM",
+  "values": [[[1895]]],
+  "reference": "Pankratz1982",
+  "comments": "Comparison only. Pankratz (1982), p. 87, reports 0.453 kcal/mol at 298.15 K and cites Wagman (1968), reference 236. The active dataset uses Wagman's original tabulation of 0.4533 kcal/mol instead."
+}

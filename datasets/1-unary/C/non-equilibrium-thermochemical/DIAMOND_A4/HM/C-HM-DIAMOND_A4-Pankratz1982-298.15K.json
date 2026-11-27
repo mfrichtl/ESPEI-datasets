@@ -1,0 +1,15 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "HM",
+  "values": [[[1895]]],
+  "reference": "Pankratz1982",
+  "comments": "Comparison only. At 298.15 K the diamond thermal increment relative to 298.15 K is zero, so this existing HM row repeats Pankratz's rounded 298.15 K graphite-to-diamond formation enthalpy. Use the original Wagman (1968) HM_FORM row instead."
+}

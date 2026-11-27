@@ -9,7 +9,6 @@
   "conditions": {
 	  "P": 101325,
 	  "T":  [
-			298.15,
 			300,
 			400,
 			500,
@@ -24,8 +23,7 @@
 	},
   "output": "HM_FORM",
   "values":   [
-		[[1895],
- [1891],
+  [[1891],
  [1671],
  [1539],
  [1452],
@@ -36,5 +34,6 @@
  [1328],
  [1367]]
 ],
-  "reference": "Pankratz1982"
+  "reference": "Pankratz1982",
+  "comments": "The 298.15 K row is preserved separately as disabled. Pankratz cites Wagman (1968) for that row; use the original Wagman formation enthalpy at 298.15 K."
 }
