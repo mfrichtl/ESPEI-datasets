@@ -1,0 +1,18 @@
+{
+  "components": ["C"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [7750, 9750]},
+  "output": "CPM",
+  "values": [[[48.044], [44.4407]]],
+  "temperature_intervals_K": [[7000, 8500], [8500, 11000]],
+  "reference": "Korobenko et al. (1999), pp. 1249, 1252–1253, 1255, Figs. 1 and 4",
+  "bibtex": "Korobenko1999",
+  "author": "OpenAI assistant (source transcription)",
+  "disabled": true,
+  "comments": "Preliminary strip-experiment interval Cp estimates, 4 and 3.7 J/(g K). The second value uses the unit given in the conclusion, not the apparent kJ misprint on p. 1252. T values are interval midpoints for comparison, not measured points. Converted with 12.011 g/mol C. P = 101325 Pa is nominal for storage, not measured sample pressure. Compare to interval-averaged model Cp. See source-data/Korobenko1999-carbon.md."
+}

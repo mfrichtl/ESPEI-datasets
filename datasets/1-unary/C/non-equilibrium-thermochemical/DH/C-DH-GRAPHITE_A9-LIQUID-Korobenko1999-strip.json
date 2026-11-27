@@ -1,0 +1,18 @@
+{
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9", "LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [5500]},
+  "output": "DH-GRAPHITE_A9-LIQUID",
+  "values": [[[132121]]],
+  "reported_plus_minus_J_per_mol_C": 12011,
+  "reference": "Korobenko et al. (1999), p. 1249, six strip experiments",
+  "bibtex": "Korobenko1999",
+  "author": "OpenAI assistant (source transcription)",
+  "disabled": true,
+  "comments": "Reported graphite-to-liquid heat of melting (positive), 11 ± 1 kJ/g from six strips; not independent of the reported solid and liquid heat contents. 5500 K is the representative Fig. 1 melting temperature. P = 101325 Pa is nominal for storage, not measured sample pressure. This is not an ambient-pressure coexistence constraint. See source-data/Korobenko1999-carbon.md."
+}

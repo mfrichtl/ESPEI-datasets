@@ -1,0 +1,18 @@
+{
+  "components": ["C"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [5500]},
+  "output": "DH-GRAPHITE_A9_ROOM-LIQUID",
+  "values": [[[276253]]],
+  "reported_plus_minus_J_per_mol_C": 12011,
+  "reference": "Korobenko et al. (1999), p. 1249, six strip experiments",
+  "bibtex": "Korobenko1999",
+  "author": "OpenAI assistant (source transcription)",
+  "disabled": true,
+  "comments": "Liquid heat content relative to starting graphite at room temperature (exact reference T not stated), 23 ± 1 kJ/g from six strips. This custom output is not a same-phase DH or an absolute HM. The stored 5500 K is the representative Fig. 1 melting temperature, not a six-strip mean temperature or an exact liquid endpoint. P = 101325 Pa is nominal for storage, not measured sample pressure. See source-data/Korobenko1999-carbon.md."
+}
