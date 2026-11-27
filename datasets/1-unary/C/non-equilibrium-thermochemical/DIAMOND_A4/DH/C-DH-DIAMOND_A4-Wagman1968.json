@@ -1,0 +1,17 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "DH",
+  "values": [[[523.0]]],
+  "reference": "Wagman et al. (1968), Table 23(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table 23(1), p. 106 (PDF p. 112), diamond standard state at 1 atm. Footnote a specifies diamond at 0 K as the reference for this thermal increment, H_diamond(298.15 K) - H_diamond(0 K), not graphite. Compiled comparison only. Converted kcal/mol to J/mol C using 4184 J/kcal; no mass or site-ratio conversion. Original values: source-data/Wagman1968-carbon-table-23-1.csv."
+}

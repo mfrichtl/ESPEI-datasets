@@ -1,0 +1,17 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["DIAMOND_A4"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "GM_FORM",
+  "values": [[[2899.512]]],
+  "reference": "Wagman et al. (1968), Table 23(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table 23(1), p. 106 (PDF p. 112), standard Gibbs energy of formation of diamond from graphite at the same temperature and 1 atm. Preserves the tabulated value, not a recalculation from the rounded enthalpy and entropy. Compiled comparison only, not independent of the formation enthalpy and entropies. Converted kcal/mol to J/mol C using 4184 J/kcal; no mass or site-ratio conversion. Original values: source-data/Wagman1968-carbon-table-23-1.csv."
+}

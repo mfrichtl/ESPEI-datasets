@@ -1,0 +1,17 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "CPM",
+  "values": [[[20.838412]]],
+  "reference": "Wagman et al. (1968), Table 23(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table 23(1), p. 106 (PDF p. 112), neutral monatomic C(g), not carbon ions or a gas mixture. Compiled ideal-gas standard-state value at unit fugacity; P is nominal. Comparison only. Converted cal/(mol K) to J/(mol C K) using 4.184 J/cal; no mass or site-ratio conversion. Original values: source-data/Wagman1968-carbon-table-23-1.csv."
+}

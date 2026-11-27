@@ -1,0 +1,17 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "DH",
+  "values": [[[6535.408]]],
+  "reference": "Wagman et al. (1968), Table 23(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table 23(1), p. 106 (PDF p. 112), neutral monatomic C(g). This is H_C(g)(298.15 K) - H_C(g)(0 K) for the hypothetical ideal gas, not a formation enthalpy from graphite. Compiled comparison only; P is nominal. Converted kcal/mol to J/mol C using 4184 J/kcal; no mass or site-ratio conversion. Original values: source-data/Wagman1968-carbon-table-23-1.csv."
+}

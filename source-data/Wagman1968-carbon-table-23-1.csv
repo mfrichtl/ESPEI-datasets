@@ -1,0 +1,4 @@
+substance,state,formula_weight_as_printed,delta_hf_0_K_kcal_per_mol,delta_hf_298.15_K_kcal_per_mol,delta_gf_298.15_K_kcal_per_mol,h_298.15_minus_h_0_kcal_per_mol,s_298.15_K_cal_per_mol_K,cp_298.15_K_cal_per_mol_K,notes
+"C, graphite, Acheson spectroscopic",c,12.0112,0,0,0,0.251,1.372,2.038,"Graphite is the elemental formation reference at both temperatures; zeros are by definition."
+"C, diamond",c,,0.5797,0.4533,0.6930,0.125,0.568,1.4615,"Footnote a on the thermal enthalpy increment: Relative to C, diamond."
+C,g,,169.98,171.291,160.442,1.562,37.7597,4.9805,"Neutral monatomic carbon in the hypothetical ideal-gas standard state at unit fugacity."

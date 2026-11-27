@@ -1,0 +1,17 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "GM_FORM",
+  "values": [[[671289.328]]],
+  "reference": "Wagman et al. (1968), Table 23(1)",
+  "bibtex": "Wagman1968",
+  "author": "OpenAI assistant (table transcription)",
+  "comments": "Table 23(1), p. 106 (PDF p. 112), standard Gibbs energy of formation of neutral monatomic C(g) from graphite at the same temperature. The gas reference is the hypothetical ideal-gas standard state at unit fugacity; P is nominal. Compiled comparison only; preserves the tabulated Gibbs energy, not a recalculated value. Converted kcal/mol to J/mol C using 4184 J/kcal; no mass or site-ratio conversion. Original values: source-data/Wagman1968-carbon-table-23-1.csv."
+}
