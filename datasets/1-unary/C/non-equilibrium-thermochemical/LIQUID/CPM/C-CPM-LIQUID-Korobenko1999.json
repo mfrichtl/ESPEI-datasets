@@ -13,6 +13,5 @@
   "reference": "Korobenko et al. (1999), pp. 1249, 1252–1253, 1255, Figs. 1 and 4",
   "bibtex": "Korobenko1999",
   "author": "OpenAI assistant (source transcription)",
-  "disabled": true,
-  "comments": "Preliminary strip-experiment interval Cp estimates, 4 and 3.7 J/(g K). The second value uses the unit given in the conclusion, not the apparent kJ misprint on p. 1252. T values are interval midpoints for comparison, not measured points. Converted with 12.011 g/mol C. P = 101325 Pa is nominal for storage, not measured sample pressure. Compare to interval-averaged model Cp. See source-data/Korobenko1999-carbon.md."
+  "comments": "Preliminary strip-experiment interval Cp estimates, 4 and 3.7 J/(g K). The second value uses the unit given in the conclusion, not the apparent kJ misprint on p. 1252. T values are interval midpoints for comparison, not measured points. Converted with 12.011 g/mol C. P = 101325 Pa is assumed, not measured. Compare to interval-averaged model Cp. See source-data/Korobenko1999-carbon.md."
 }

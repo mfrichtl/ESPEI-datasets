@@ -39,20 +39,24 @@ independent measurement.
 
 The heat contents are interpreted as energy imparted from the starting
 graphite at room temperature, following the experimental discussion on
-p. 1249. The exact starting temperature is not stated. The liquid heat
-content uses the local comparison label `DH-GRAPHITE_A9_ROOM-LIQUID`,
-not same-phase `DH` or absolute `HM`. The 5500 K value is the representative
+p. 1249. The exact starting temperature is not stated. The graphite and
+liquid heat contents use `DH-GRAPHITE_A9_ROOM-GRAPHITE_A9` and
+`DH-GRAPHITE_A9_ROOM-LIQUID`, respectively, so they are not interpreted as
+generic `DH` with an assigned reference temperature or as absolute `HM`.
+The 5500 K value is the representative
 melting temperature from Fig. 1; the authors do not give a six-strip mean
 temperature or separate solid/liquid endpoint temperatures. The strip heat
 of melting is not independent of the two heat contents. The capillary
 result is kept separately and its 5000 K denotes onset, not an isothermal
 melting plateau. Neither temperature constrains ambient-pressure coexistence.
 
-All six files are **disabled**. The authors do not specify a numerical
-sample pressure for these imported results. `P = 101325` Pa is the nominal
-storage condition, not a measured pressure or a pressure correction. The
-cross-phase `DH-*` outputs are comparison labels, not automatic ESPEI fit
-targets. The earlier JANAF graphite proxy is unchanged.
+All six files are **enabled** at an assumed `P = 101325` Pa. The authors
+do not specify a sample pressure for these imported results, and the
+confinement means ambient pressure cannot be established. The “several
+kilobars” statement applies to the separate liquid \(C_v\) estimate after
+melting, not to the reported capillary melting onset. No pressure correction
+was applied. The `DH-*` outputs are comparison labels, not automatic ESPEI
+fit targets. The earlier JANAF graphite proxy is unchanged.
 
 ## Related evidence retained here only
 

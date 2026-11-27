@@ -1,0 +1,17 @@
+{
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [5500]},
+  "output": "DH-GRAPHITE_A9_ROOM-GRAPHITE_A9",
+  "values": [[[144132]]],
+  "reported_plus_minus_J_per_mol_C": 12011,
+  "reference": "Korobenko et al. (1999), p. 1249, six strip experiments",
+  "bibtex": "Korobenko1999",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Solid heat content relative to starting graphite at room temperature (exact reference T not stated), 12 ± 1 kJ/g from six strips. The stored 5500 K is the representative Fig. 1 melting temperature, not a six-strip mean temperature or an exact endpoint. P = 101325 Pa is assumed, not measured. This custom output is not an absolute HM or a DH with an assigned 0 K or 298.15 K reference. See source-data/Korobenko1999-carbon.md."
+}

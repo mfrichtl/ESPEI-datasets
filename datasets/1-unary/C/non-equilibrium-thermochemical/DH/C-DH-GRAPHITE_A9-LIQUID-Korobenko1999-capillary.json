@@ -12,6 +12,5 @@
   "reference": "Korobenko et al. (1999), pp. 1253–1254, Fig. 5",
   "bibtex": "Korobenko1999",
   "author": "OpenAI assistant (source transcription)",
-  "disabled": true,
-  "comments": "Reported graphite-to-liquid heat of melting (positive), 11 kJ/g, from a cylindrical specimen confined in a thick-walled sapphire tube. T is the reported onset, not an isothermal plateau temperature; no uncertainty is stated for this heat of melting. P = 101325 Pa is nominal for storage, not measured sample pressure. Several kilobars refers to the separate liquid Cv estimate, not a specified pressure at melting onset. See source-data/Korobenko1999-carbon.md."
+  "comments": "Reported graphite-to-liquid heat of melting (positive), 11 kJ/g, from a cylindrical specimen confined in a thick-walled sapphire tube. T is the reported onset, not an isothermal plateau temperature; no uncertainty is stated for this heat of melting. P = 101325 Pa is assumed, not measured. Several kilobars refers to the separate liquid Cv estimate, not a specified pressure at melting onset. This is not an ambient-pressure coexistence constraint. See source-data/Korobenko1999-carbon.md."
 }

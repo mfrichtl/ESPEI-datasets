@@ -13,6 +13,5 @@
   "reference": "Korobenko et al. (1999), p. 1249, Fig. 1",
   "bibtex": "Korobenko1999",
   "author": "OpenAI assistant (source transcription)",
-  "disabled": true,
-  "comments": "Pulse-heated confined strip of highly oriented pyrolytic graphite. Reported Cp is 3.2 J/(g K) over 4200–5200 K; 4700 K is an interval midpoint for comparison, not a measurement temperature. Converted with 12.011 g/mol C. P = 101325 Pa is nominal for storage, not measured sample pressure. Compare to an interval-averaged model Cp. See source-data/Korobenko1999-carbon.md."
+  "comments": "Pulse-heated confined strip of highly oriented pyrolytic graphite. Reported Cp is 3.2 J/(g K) over 4200–5200 K; 4700 K is an interval midpoint for comparison, not a measurement temperature. Converted with 12.011 g/mol C. P = 101325 Pa is assumed, not measured. Compare to an interval-averaged model Cp. See source-data/Korobenko1999-carbon.md."
 }
