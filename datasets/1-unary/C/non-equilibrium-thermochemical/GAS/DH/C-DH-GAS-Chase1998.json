@@ -1,0 +1,33 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["C"]]},
+  "conditions": {"P": 101325, "T": [
+    100, 200, 250, 298.15, 300, 350, 400, 450, 500, 600, 700, 800, 900, 1000, 1100, 1200,
+    1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2100, 2200, 2300, 2400, 2500, 2600,
+    2700, 2800, 2900, 3000, 3100, 3200, 3300, 3400, 3500, 3600, 3700, 3800, 3900, 4000,
+    4100, 4200, 4300, 4400, 4500, 4600, 4700, 4800, 4900, 5000, 5100, 5200, 5300, 5400,
+    5500, 5600, 5700, 5800, 5900, 6000
+  ]},
+  "output": "DH",
+  "values": [[
+    [-4150], [-2048], [-1004], [0], [39], [1080], [2121], [3162], [4202], [6282], [8362],
+    [10441], [12520], [14600], [16679], [18758], [20837], [22917], [24998], [27080],
+    [29164], [31250], [33340], [35433], [37530], [39633], [41741], [43855], [45976],
+    [48103], [50238], [52381], [54531], [56689], [58856], [61030], [63212], [65401],
+    [67599], [69804], [72016], [74235], [76462], [78695], [80934], [83180], [85432],
+    [87689], [89951], [92219], [94492], [96769], [99051], [101337], [103626], [105920],
+    [108217], [110517], [112821], [115127], [117437], [119749], [122063], [124380]
+  ]],
+  "reference_temperature": 298.15,
+  "units": "J/mol C",
+  "original_units": "kJ/mol C",
+  "source_standard_pressure_Pa": 100000,
+  "reference": "Chase (1998), JANAF C-003, H-H(Tr)",
+  "bibtex": "Chase_1998_NISTJAN-Thermoc-Tables",
+  "author": "OpenAI assistant (source transcription)",
+  "source_url": "https://janaf.nist.gov/tables/C-003.txt",
+  "source_snapshot_sha256": "df9d51b1fd89984f5c7bce53fb445d34aa688209d15a228c396ed52b793d27d4",
+  "comments": "Comparison-only compiled H(T)-H(298.15 K) of neutral monatomic C(g), not formation enthalpy or a phase transition. Positive-temperature rows used in review. P is nominal; no pressure correction."
+}

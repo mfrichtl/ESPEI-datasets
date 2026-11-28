@@ -1,0 +1,17 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["C"]]},
+  "conditions": {"P": 101325, "T": [0]},
+  "output": "HM_FORM",
+  "values": [[[711370]]],
+  "original_kJ_per_mol_C": 711.370,
+  "units": "J/mol C",
+  "reference": "Ruscic and Bross (2026), Active Thermochemical Tables v1.228, neutral C(g), 0 K",
+  "bibtex": "ATcT_v1_228",
+  "author": "OpenAI assistant (source transcription)",
+  "source_url": "https://atct.anl.gov/Thermochemical%20Data/version%201.228/species?species_number=21",
+  "source_snapshot_sha256": "2df8582096d1a4e89f8ab8e44cadf2e754ba0aa5c54777bd9015c016224e4712",
+  "comments": "Evaluated standard formation enthalpy from graphite. Retained for the C GAS anchor inventory; not a fit target and not used as a second anchor. Nominal pressure, no pressure or site-ratio correction."
+}

@@ -1,0 +1,33 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["C"]]},
+  "conditions": {"P": 101325, "T": [
+    100, 200, 250, 298.15, 300, 350, 400, 450, 500, 600, 700, 800, 900, 1000, 1100, 1200,
+    1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2100, 2200, 2300, 2400, 2500, 2600,
+    2700, 2800, 2900, 3000, 3100, 3200, 3300, 3400, 3500, 3600, 3700, 3800, 3900, 4000,
+    4100, 4200, 4300, 4400, 4500, 4600, 4700, 4800, 4900, 5000, 5100, 5200, 5300, 5400,
+    5500, 5600, 5700, 5800, 5900, 6000
+  ]},
+  "output": "NEG_GM_MINUS_H298_OVER_T",
+  "values": [[
+    [176.684], [160.007], [158.443], [158.100], [158.100], [158.354], [158.917], [159.645],
+    [160.459], [162.185], [163.916], [165.587], [167.175], [168.678], [170.097], [171.437],
+    [172.704], [173.905], [175.044], [176.128], [177.162], [178.148], [179.092], [179.996],
+    [180.864], [181.699], [182.503], [183.278], [184.026], [184.750], [185.450], [186.129],
+    [186.787], [187.426], [188.047], [188.651], [189.239], [189.812], [190.371], [190.916],
+    [191.448], [191.968], [192.477], [192.974], [193.461], [193.937], [194.404], [194.861],
+    [195.310], [195.750], [196.182], [196.605], [197.022], [197.431], [197.832], [198.227],
+    [198.616], [198.998], [199.374], [199.744], [200.108], [200.467], [200.820], [201.168]
+  ]],
+  "reference_temperature": 298.15,
+  "units": "J/(mol C K)",
+  "source_standard_pressure_Pa": 100000,
+  "reference": "Chase (1998), JANAF C-003, -[G-H(Tr)]/T",
+  "bibtex": "Chase_1998_NISTJAN-Thermoc-Tables",
+  "author": "OpenAI assistant (source transcription)",
+  "source_url": "https://janaf.nist.gov/tables/C-003.txt",
+  "source_snapshot_sha256": "df9d51b1fd89984f5c7bce53fb445d34aa688209d15a228c396ed52b793d27d4",
+  "comments": "Comparison-only compiled free-energy function of neutral monatomic C(g) on a same-phase H(298.15 K) reference. Multiply by -T to obtain G(T)-H(298.15 K); not absolute or formation G. The infinite 0 K entry is not used or encoded as a number. P is nominal; no pressure correction."
+}

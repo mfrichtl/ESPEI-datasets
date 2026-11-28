@@ -1,0 +1,27 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["C"]]},
+  "conditions": {"P": 101325, "T": [
+    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  ]},
+  "output": "LEVEL_WAVENUMBER",
+  "values": [[
+    [60333.43], [60352.64], [60393.15], [61981.82], [64086.95], [64089.86], [64090.97],
+    [68856.34], [69689.47], [69710.67], [69744.03], [70743.95], [71352.52], [71364.92],
+    [71385.39], [72610.73], [73975.91], [75253.98], [75255.28], [75256.15], [77679.83],
+    [78104.97], [78116.75], [78148.09], [78199.06], [78215.50], [78249.93], [78293.50],
+    [78307.62], [78318.23], [78731.28]
+  ]],
+  "J": [0, 1, 2, 1, 3, 1, 2, 1, 1, 2, 3, 1, 0, 1, 2, 2, 0, 1, 2, 0, 2, 0, 1, 2, 2, 3, 4, 1, 2, 3, 1],
+  "units": "cm^-1",
+  "basis": "per neutral carbon atom, measured from the ground level",
+  "reference": "NIST Handbook of Basic Atomic Spectroscopic Data, Energy Levels of Neutral Carbon (C I)",
+  "bibtex": "NISTHandbook_CI",
+  "author": "OpenAI assistant (source transcription)",
+  "source_url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/carbontable5_a.htm",
+  "source_snapshot_sha256": "a8380377c5bff0246ce34d8c654e0058129ea4af2e27ae54ef94aca08713b814",
+  "comments": "The 31 higher listed neutral levels used only for a Cp truncation sensitivity check, not added to the selected model. Omit the rounded duplicate low levels and the C II ionization limit. Repeated T=0 and nominal P are indexing placeholders only, not measurement conditions."
+}

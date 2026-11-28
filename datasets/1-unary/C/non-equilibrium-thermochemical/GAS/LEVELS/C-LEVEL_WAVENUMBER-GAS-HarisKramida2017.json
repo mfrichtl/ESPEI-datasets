@@ -1,0 +1,19 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["C"]]},
+  "conditions": {"P": 101325, "T": [0, 0, 0, 0, 0, 0]},
+  "output": "LEVEL_WAVENUMBER",
+  "values": [[[0.0000000], [16.4167130], [43.4134567], [10192.657], [21648.030], [33735.121]]],
+  "term": ["3P_0", "3P_1", "3P_2", "1D_2", "1S_0", "5S°_2"],
+  "J": [0, 1, 2, 2, 0, 2],
+  "units": "cm^-1",
+  "basis": "per neutral carbon atom, measured from the ground level",
+  "reference": "Haris and Kramida (2017), Table 2, six lowest observed C I levels (Eobs)",
+  "bibtex": "HarisKramida2017",
+  "author": "OpenAI assistant (source transcription)",
+  "source_url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=933633",
+  "source_snapshot_sha256": "84632690c415b64f4f2d31f7cbff131eecb9feb6a3576058c63ab0fa10bdbabf",
+  "comments": "Fixed spectroscopic inputs, not thermal observations or ESPEI fitting targets. Convert wavenumbers to theta = hc times wavenumber / k_B using consistent length units; degeneracies are 2J+1. Repeated T=0 and nominal P are indexing placeholders only, not measurement conditions."
+}
