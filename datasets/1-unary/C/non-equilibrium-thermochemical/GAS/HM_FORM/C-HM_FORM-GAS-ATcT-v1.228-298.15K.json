@@ -1,0 +1,21 @@
+{
+  "components": ["C"],
+  "phases": ["GAS"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["C"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "HM_FORM",
+  "values": [[[716855]]],
+  "reported_plus_minus_J_per_mol_C": 38,
+  "original_kJ_per_mol_C": 716.855,
+  "original_plus_minus_kJ_per_mol_C": 0.038,
+  "reference": "Ruscic and Bross (2026), Active Thermochemical Tables v1.228, neutral C(g)",
+  "bibtex": "ATcT_v1_228",
+  "author": "OpenAI assistant (source transcription)",
+  "source_url": "https://atct.anl.gov/Thermochemical%20Data/version%201.228/species?species_number=21",
+  "source_snapshot_sha256": "2df8582096d1a4e89f8ab8e44cadf2e754ba0aa5c54777bd9015c016224e4712",
+  "comments": "Evaluated standard formation enthalpy for C(graphite) → neutral monatomic C(g), ATcT ID 7440-44-0*0, at 298.15 K. The reported uncertainty is an estimated 95% confidence limit, not a standard deviation or fit weight. Converted from kJ/mol to J/mol C only. P = 101325 Pa is nominal; no pressure or site-ratio correction was applied. Only the 298.15 K anchor used in the LC-steels C GAS Gibbs review is included; its 0 K counterpart was not fitted. Do not pool overlapping compilations as independent formation anchors."
+}
