@@ -4,7 +4,11 @@ import argparse
 import csv
 from decimal import Decimal
 import json
+import math
 from pathlib import Path
+from statistics import mean
+
+from pycalphad import variables as v
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -14,6 +18,12 @@ CALIBRATION = {
     "x_px": [84.5, 728.0], "inverse_T_times_1e4": [3.6, 5.6],
     "y_px": [45.5, 957.8], "log10_ordinate": [-5, -12],
 }
+RESPONSE_FACTORS = {"C2": 2.30, "C3": 3.66, "C4": 4.96, "C5": 6.30}
+# Printed C(g) reference line, not experimental points. Same raster as the markers.
+ATOMIC_LINE_PIXELS = (
+    (100, 104), (150, 180.5), (250, 332), (375, 522),
+    (525, 749), (650, 938.5), (700, 1012.5),
+)
 
 
 def read_rows(name):
@@ -98,6 +108,50 @@ def marker_data(species, rows):
     )
 
 
+def reaction_data(species, markers):
+    """Convert relative neutral partial pressures to reaction Gibbs energies."""
+    xs, ys = zip(*ATOMIC_LINE_PIXELS)
+    x_bar, y_bar = mean(xs), mean(ys)
+    slope = sum((x - x_bar) * (y - y_bar) for x, y in ATOMIC_LINE_PIXELS) / sum(
+        (x - x_bar) ** 2 for x in xs
+    )
+    y_per_decade = (
+        (CALIBRATION["y_px"][1] - CALIBRATION["y_px"][0])
+        / (CALIBRATION["log10_ordinate"][0] - CALIBRATION["log10_ordinate"][1])
+    )
+    temperatures = markers["conditions"]["T"]
+    response = RESPONSE_FACTORS[species]
+    r = float(v.R)
+    energies, ion_ratios, pressure_ratios = [], [], []
+    for temperature, (x, y) in zip(temperatures, markers["original_pixel_centers"]):
+        if not xs[0] <= x <= xs[-1]:
+            raise ValueError(f"{species}: marker lies outside the sampled atomic reference line")
+        y_atomic = y_bar + slope * (x - x_bar)
+        log_ion_ratio = (y_atomic - y) / y_per_decade
+        log_pressure_ratio = log_ion_ratio - math.log10(response)
+        ion_ratios.append(round(log_ion_ratio, 4))
+        pressure_ratios.append(round(log_pressure_ratio, 4))
+        energies.append(round(-r * temperature * math.log(10) * log_pressure_ratio, -2))
+    return dataset(
+        species, "DG_REACTION", temperatures, energies,
+        "Derived standard reaction Gibbs energy, not an absolute formation Gibbs energy "
+        "or an atomic-carbon fit target. Assumes that the log ordinate offset from the "
+        "printed C(g) line is the log ion intensity ratio. Divides by the paper's response "
+        "factor and uses ideal neutral vapor in equilibrium with pure graphite. "
+        "Correlated with both the Fig. 1 markers and Table I enthalpies.",
+        basis="J per mole of reaction as written",
+        reaction_stoichiometry={
+            "C(g)": -1, "C(graphite)": 1 - int(species[1:]), f"{species}(g)": 1,
+        },
+        source_marker_dataset=f"C-FIG1_LOG10_ORDINATE-{species}-Drowart1959.json",
+        atomic_reference_line_pixel_centers=ATOMIC_LINE_PIXELS,
+        ion_to_partial_pressure_ratio_divisor=response,
+        log10_ion_intensity_ratio=ion_ratios,
+        log10_neutral_partial_pressure_ratio=pressure_ratios,
+        gas_constant_J_per_mol_K=r,
+    )
+
+
 def records():
     yield DESTINATION / "GAS/HM_FORM/C-HM_FORM-GAS-Drowart1959-adopted-0K.json", dataset(
         "C", "HM_FORM", 0, [joules("169.58")],
@@ -110,7 +164,8 @@ def records():
     table = read_rows("Drowart1959-table-I.csv")
     markers = read_rows("Drowart1959-fig1-markers.csv")
     for species in CLUSTERS:
-        for record in (formation_data(species, table), marker_data(species, markers)):
+        marker = marker_data(species, markers)
+        for record in (formation_data(species, table), marker, reaction_data(species, marker)):
             yield DESTINATION / f"Drowart1959/C-{record['output']}-{species}-Drowart1959.json", record
 
 

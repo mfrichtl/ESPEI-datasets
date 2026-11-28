@@ -58,6 +58,52 @@ ratios of 1:2.8:4.5:0.35:0.5 there. These are extrapolations for a mixed
 vapor. The 3800 K carbon-arc result cited for comparison is a brightness
 temperature, not the equilibrium temperature. None is a ZPF anchor.
 
+### Derived reaction Gibbs energies
+
+The four `DG_REACTION` files are derived from the same 50 markers. Based on
+the Fig. 1 caption and the relative-intensity analysis on p. 1132, interpret the
+cluster marker's vertical offset from the atomic line at the same \(1/T\)
+as \(\log_{10}[I(\mathrm{C}_n^+)/I(\mathrm{C}^+)]\). No absolute pressure
+unit is needed: the common pressure scale cancels. The atomic line is
+digitized at seven positions and fitted as a straight line in pixel coordinates;
+its samples are calibration points, not observations. All converted markers
+are within the sampled line. From top-origin pixel coordinates \(y\), and
+with \(d_n\) the paper's divisor for the cluster,
+
+\[
+\log_{10}\frac{p_{\mathrm{C}_n}}{p_{\mathrm C}}
+  = \frac{y_{\mathrm C}-y_{\mathrm{C}_n}}{(957.8-45.5)/7}
+    -\log_{10}d_n.
+\]
+
+For ideal neutral vapor in equilibrium with pure graphite, the ratio is
+the equilibrium constant for
+\(\mathrm{C(g)}+(n-1)\mathrm{C(graphite)}\rightleftharpoons
+\mathrm{C}_n\mathrm{(g)}\). The two gas standard-pressure factors cancel
+and graphite has unit activity. Store
+\(\Delta_rG^\circ=-RT\ln(p_{\mathrm{C}_n}/p_{\mathrm C})\) in J per mole
+of reaction as written, **not** \(\Delta_fG^\circ\) of the cluster or a
+per-mole-C value. The JSON gives the reaction stoichiometry, both log ratios,
+the line coordinates, the factor, and the value of `pycalphad.variables.R`.
+Temperatures are carried over from the marker records, and Gibbs energies
+are rounded to 100 J/mol of reaction. Rounding does not establish precision.
+
+As a consistency check on the plot interpretation, reading the printed
+straight cluster lines at 2500 K (x = 213.2; y ≈ 311, 169, 541, 500 for C2–C5)
+and applying the divisors gives approximately \(+30,-13,+130,+120\) kJ/mol of
+reaction. Reconstructing from
+Table I's third-law enthalpies and free-energy functions, the adopted atomic
+enthalpy, and the 0 K-referenced thermal functions from [JANAF C-003] and
+[C-002] gives approximately \(+30,-11,+127,+119\) to \(+120\) kJ/mol.
+The agreement at 2500 K supports the normalization, but is not independent
+validation: Table I used the same signals. The 4100 K
+mixed-vapor extrapolation is outside the figure and was not used to calibrate
+or derive dataset values. Do not count these records as new observations
+alongside the marker data or Table I.
+
+[JANAF C-003]: https://janaf.nist.gov/tables/C-003.html
+[C-002]: https://janaf.nist.gov/tables/C-002.html
+
 ## Table I (p. 1132)
 
 The [transcription](Drowart1959-table-I.csv) preserves original units, reported
@@ -76,11 +122,13 @@ functions cited from Pitzer and Clementi, bond energies, and inequalities
 remain CSV-only. In particular, the C6 and C7 third-law limits are not
 point-valued formation enthalpies.
 
-All nine JSON files are **disabled**. `GAS_Cn_DROWART1959` and its single,
+All thirteen JSON files are **disabled**. `DG_REACTION` is a local comparison
+label, not a stock ESPEI fitting output. `GAS_Cn_DROWART1959` and its single,
 unit-site whole-formula constituent are comparison placeholders; none is an
 existing LC-steels configuration. All JSON `P=101325` entries are indexing
 conditions, not reported pressure points, an inferred standard-state
 conversion, or a pressure dependence.
 
-To reproduce the records from the repository root, run
+To reproduce the records from the repository root in an environment with
+pycalphad installed, run
 `python source-data/generate_drowart1959.py`. Add `--check` to verify without writing.

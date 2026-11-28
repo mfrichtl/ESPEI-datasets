@@ -1,0 +1,155 @@
+{
+  "disabled": true,
+  "components": [
+    "C4"
+  ],
+  "phases": [
+    "GAS_C4_DROWART1959"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "C4"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      2649,
+      2649,
+      2500,
+      2488,
+      2480,
+      2368,
+      2351,
+      2325,
+      2315,
+      2263,
+      2284,
+      2244,
+      2182
+    ]
+  },
+  "output": "DG_REACTION",
+  "values": [
+    [
+      [
+        128700.0
+      ],
+      [
+        132000.0
+      ],
+      [
+        120100.0
+      ],
+      [
+        124700.0
+      ],
+      [
+        136100.0
+      ],
+      [
+        131000.0
+      ],
+      [
+        128800.0
+      ],
+      [
+        131600.0
+      ],
+      [
+        130000.0
+      ],
+      [
+        131700.0
+      ],
+      [
+        151900.0
+      ],
+      [
+        146800.0
+      ],
+      [
+        124700.0
+      ]
+    ]
+  ],
+  "reference": "Drowart et al. (1959)",
+  "bibtex": "Drowart1959",
+  "author": "OpenAI assistant (transcription and digitization)",
+  "basis": "J per mole of reaction as written",
+  "reaction_stoichiometry": {
+    "C(g)": -1,
+    "C(graphite)": -3,
+    "C4(g)": 1
+  },
+  "source_marker_dataset": "C-FIG1_LOG10_ORDINATE-C4-Drowart1959.json",
+  "atomic_reference_line_pixel_centers": [
+    [
+      100,
+      104
+    ],
+    [
+      150,
+      180.5
+    ],
+    [
+      250,
+      332
+    ],
+    [
+      375,
+      522
+    ],
+    [
+      525,
+      749
+    ],
+    [
+      650,
+      938.5
+    ],
+    [
+      700,
+      1012.5
+    ]
+  ],
+  "ion_to_partial_pressure_ratio_divisor": 4.96,
+  "log10_ion_intensity_ratio": [
+    -1.8431,
+    -1.9068,
+    -1.8145,
+    -1.9231,
+    -2.1716,
+    -2.1948,
+    -2.1653,
+    -2.2606,
+    -2.2381,
+    -2.3453,
+    -2.7776,
+    -2.7217,
+    -2.2904
+  ],
+  "log10_neutral_partial_pressure_ratio": [
+    -2.5386,
+    -2.6023,
+    -2.5099,
+    -2.6185,
+    -2.867,
+    -2.8903,
+    -2.8608,
+    -2.9561,
+    -2.9335,
+    -3.0408,
+    -3.4731,
+    -3.4172,
+    -2.9859
+  ],
+  "gas_constant_J_per_mol_K": 8.3145,
+  "comments": "Derived standard reaction Gibbs energy, not an absolute formation Gibbs energy or an atomic-carbon fit target. Assumes that the log ordinate offset from the printed C(g) line is the log ion intensity ratio. Divides by the paper's response factor and uses ideal neutral vapor in equilibrium with pure graphite. Correlated with both the Fig. 1 markers and Table I enthalpies. P is nominal only. See source-data/Drowart1959-carbon-vapor.md."
+}

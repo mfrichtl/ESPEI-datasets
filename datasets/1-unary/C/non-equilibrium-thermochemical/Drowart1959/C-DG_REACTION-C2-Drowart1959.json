@@ -1,0 +1,119 @@
+{
+  "disabled": true,
+  "components": [
+    "C2"
+  ],
+  "phases": [
+    "GAS_C2_DROWART1959"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "C2"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      2692,
+      2647,
+      2470,
+      2356,
+      2292,
+      2187,
+      2183
+    ]
+  },
+  "output": "DG_REACTION",
+  "values": [
+    [
+      [
+        31700.0
+      ],
+      [
+        29600.0
+      ],
+      [
+        35400.0
+      ],
+      [
+        28500.0
+      ],
+      [
+        28000.0
+      ],
+      [
+        31600.0
+      ],
+      [
+        35900.0
+      ]
+    ]
+  ],
+  "reference": "Drowart et al. (1959)",
+  "bibtex": "Drowart1959",
+  "author": "OpenAI assistant (transcription and digitization)",
+  "basis": "J per mole of reaction as written",
+  "reaction_stoichiometry": {
+    "C(g)": -1,
+    "C(graphite)": -1,
+    "C2(g)": 1
+  },
+  "source_marker_dataset": "C-FIG1_LOG10_ORDINATE-C2-Drowart1959.json",
+  "atomic_reference_line_pixel_centers": [
+    [
+      100,
+      104
+    ],
+    [
+      150,
+      180.5
+    ],
+    [
+      250,
+      332
+    ],
+    [
+      375,
+      522
+    ],
+    [
+      525,
+      749
+    ],
+    [
+      650,
+      938.5
+    ],
+    [
+      700,
+      1012.5
+    ]
+  ],
+  "ion_to_partial_pressure_ratio_divisor": 2.3,
+  "log10_ion_intensity_ratio": [
+    -0.254,
+    -0.2225,
+    -0.3866,
+    -0.2708,
+    -0.2771,
+    -0.3933,
+    -0.4973
+  ],
+  "log10_neutral_partial_pressure_ratio": [
+    -0.6157,
+    -0.5842,
+    -0.7483,
+    -0.6325,
+    -0.6389,
+    -0.7551,
+    -0.8591
+  ],
+  "gas_constant_J_per_mol_K": 8.3145,
+  "comments": "Derived standard reaction Gibbs energy, not an absolute formation Gibbs energy or an atomic-carbon fit target. Assumes that the log ordinate offset from the printed C(g) line is the log ion intensity ratio. Divides by the paper's response factor and uses ideal neutral vapor in equilibrium with pure graphite. Correlated with both the Fig. 1 markers and Table I enthalpies. P is nominal only. See source-data/Drowart1959-carbon-vapor.md."
+}
