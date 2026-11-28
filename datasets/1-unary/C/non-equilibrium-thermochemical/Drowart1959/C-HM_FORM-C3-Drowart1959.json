@@ -1,0 +1,63 @@
+{
+  "disabled": true,
+  "components": [
+    "C3"
+  ],
+  "phases": [
+    "GAS_C3_DROWART1959"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "C3"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ]
+  },
+  "output": "HM_FORM",
+  "values": [
+    [
+      [
+        781152.8
+      ],
+      [
+        787010.4
+      ]
+    ]
+  ],
+  "reference": "Drowart et al. (1959)",
+  "bibtex": "Drowart1959",
+  "author": "OpenAI assistant (transcription and digitization)",
+  "basis": "J per mole of C3 molecules",
+  "source_rows": [
+    {
+      "method": "second_law",
+      "printed_rows": [
+        2
+      ],
+      "original_kcal_per_mol_formula": "186.7",
+      "original_plus_minus_kcal_per_mol_formula": "1.5",
+      "reported_plus_minus_J_per_mol_formula": 6276.0
+    },
+    {
+      "method": "third_law",
+      "printed_rows": [
+        2
+      ],
+      "original_kcal_per_mol_formula": "188.1",
+      "original_plus_minus_kcal_per_mol_formula": "2.3",
+      "reported_plus_minus_J_per_mol_formula": 9623.2
+    }
+  ],
+  "comments": "Table I: derived 0 K sublimation enthalpies from graphite to neutral clusters. Methods and alternative third-law values are correlated, not replicate measurements. Converted with 4184 J/kcal without division by the number of C atoms. The phase and whole-formula constituent are placeholders, not LC-steels GAS models. P is nominal only. See source-data/Drowart1959-carbon-vapor.md."
+}

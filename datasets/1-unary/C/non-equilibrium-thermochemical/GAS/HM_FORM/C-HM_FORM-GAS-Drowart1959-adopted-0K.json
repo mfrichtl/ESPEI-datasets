@@ -1,0 +1,38 @@
+{
+  "disabled": true,
+  "components": [
+    "C"
+  ],
+  "phases": [
+    "GAS"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "C"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 0
+  },
+  "output": "HM_FORM",
+  "values": [
+    [
+      [
+        709522.72
+      ]
+    ]
+  ],
+  "reference": "Drowart et al. (1959)",
+  "bibtex": "Drowart1959",
+  "author": "OpenAI assistant (transcription and digitization)",
+  "basis": "J per mole of C atoms",
+  "original_kcal_per_gram_atom": 169.58,
+  "comments": "Pages 1131–1132: adopted graphite-to-C(g) 0 K atomization standard from earlier work. This value was held fixed to analyze the relative cluster signals; it is not a new Drowart measurement or an independent Gibbs-reference target. P is nominal only. See source-data/Drowart1959-carbon-vapor.md."
+}

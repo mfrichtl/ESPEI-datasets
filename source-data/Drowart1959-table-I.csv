@@ -1,0 +1,9 @@
+species,printed_row,free_energy_function_2000K_cal_per_mol_K,free_energy_function_2500K_cal_per_mol_K,free_energy_function_3000K_cal_per_mol_K,second_law_kcal_per_mol,second_law_plus_minus_kcal_per_mol,third_law_relation,third_law_kcal_per_mol,third_law_plus_minus_kcal_per_mol,average_C_C_bond_relation,average_C_C_bond_kcal_per_mol
+C2,1,56.39,58.27,59.82,195.8,1.7,=,198.0,1.7,=,141.2
+C3,2,61.82,64.59,66.93,186.7,1.5,=,188.1,2.3,=,160.4
+C4,3,74.95,78.75,81.98,229.5,7.1,=,240.5,5.8,=,146.0
+C4,4,73.70,77.50,80.73,229.5,7.1,=,237.5,5.8,=,147.0
+C5,5,80.96,85.79,89.91,232.5,5.3,=,240.3,5.8,=,151.9
+C5,6,78.46,83.29,87.41,232.5,5.3,=,234.3,5.8,=,153.4
+C6,7,90.34,96.20,101.21,,,>=,280,,<=,148
+C7,8,95.10,101.99,107.89,,,>=,270,,<=,152
