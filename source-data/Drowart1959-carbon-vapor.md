@@ -38,16 +38,14 @@ pdftoppm -f 2 -l 2 -singlefile -scale-to 2450 -x 920 -y 1090 -W 760 -H 1155 \
 
 The horizontal scale is \(10^4/T\) (x = 84.5 and 728.0 at 3.6 and 5.6).
 The printed logarithmic ordinate is calibrated at y = 45.5 and 957.8 for
-\(10^{-5}\) and \(10^{-12}\), using the left axis. JSON values are the
-base-10 log coordinates on this scale, rounded to 0.01, with reciprocal
-temperatures converted to K and rounded to 1 K. These are digitization steps,
-not experimental uncertainties.
+\(10^{-5}\) and \(10^{-12}\), using the left axis. The as-plotted positions
+at 17 eV remain in the source CSV for reproducibility, not as ESPEI datasets:
+they are neither absolute cluster pressures nor raw
+\(I(\mathrm{C}_n^+)/I(\mathrm{C}^+)\) ratios.
 
-The four `FIG1_LOG10_ORDINATE` files retain these **as-plotted positions** at
-17 eV. They do not treat the cluster markers as absolute partial pressures
-or as raw \(I(\mathrm{C}_n^+)/I(\mathrm{C}^+)\) ratios. The paper gives
-divisors of 2.30, 3.66, 4.96, and 6.30 (C2–C5) for converting intensity ratios
-to **relative** neutral partial pressures. The \(I(\mathrm{C}_6^+)/I(\mathrm{C}^+)\)
+The paper gives divisors of 2.30, 3.66, 4.96, and 6.30 (C2–C5) for converting
+intensity ratios to **relative** neutral partial pressures.
+The \(I(\mathrm{C}_6^+)/I(\mathrm{C}^+)\)
 and \(I(\mathrm{C}_7^+)/I(\mathrm{C}^+)\) limits are each **less than**
 \(5\times10^{-4}\) at 2500 K, not detections. Reported appearance potentials
 for C through C5 are 11.3 ± 0.2, 12.0 ± 0.6, 12.6 ± 0.6, 12.6, and 12.5 ± 1 eV;
@@ -60,8 +58,8 @@ temperature, not the equilibrium temperature. None is a ZPF anchor.
 
 ### Derived reaction Gibbs energies
 
-The four `DG_REACTION` files are derived from the same 50 markers. Based on
-the Fig. 1 caption and the relative-intensity analysis on p. 1132, interpret the
+The four `DG_REACTION` files are derived directly from the 50 CSV markers.
+Based on the Fig. 1 caption and the relative-intensity analysis on p. 1132, interpret the
 cluster marker's vertical offset from the atomic line at the same \(1/T\)
 as \(\log_{10}[I(\mathrm{C}_n^+)/I(\mathrm{C}^+)]\). No absolute pressure
 unit is needed: the common pressure scale cancels. The atomic line is
@@ -83,10 +81,11 @@ the equilibrium constant for
 and graphite has unit activity. Store
 \(\Delta_rG^\circ=-RT\ln(p_{\mathrm{C}_n}/p_{\mathrm C})\) in J per mole
 of reaction as written, **not** \(\Delta_fG^\circ\) of the cluster or a
-per-mole-C value. The JSON gives the reaction stoichiometry, both log ratios,
-the line coordinates, the factor, and the value of `pycalphad.variables.R`.
-Temperatures are carried over from the marker records, and Gibbs energies
-are rounded to 100 J/mol of reaction. Rounding does not establish precision.
+per-mole-C value. The JSON gives the source CSV, axis calibration, reaction
+stoichiometry, both log ratios, the line coordinates, the factor, and the
+value of `pycalphad.variables.R`. Temperatures are converted from \(10^4/T\)
+and rounded to 1 K; Gibbs energies are rounded to 100 J/mol of reaction.
+Rounding does not establish precision.
 
 As a consistency check on the plot interpretation, reading the printed
 straight cluster lines at 2500 K (x = 213.2; y ≈ 311, 169, 541, 500 for C2–C5)
@@ -122,7 +121,7 @@ functions cited from Pitzer and Clementi, bond energies, and inequalities
 remain CSV-only. In particular, the C6 and C7 third-law limits are not
 point-valued formation enthalpies.
 
-All thirteen JSON files are **disabled**. `DG_REACTION` is a local comparison
+All nine JSON files are **disabled**. `DG_REACTION` is a local comparison
 label, not a stock ESPEI fitting output. `GAS_Cn_DROWART1959` and its single,
 unit-site whole-formula constituent are comparison placeholders; none is an
 existing LC-steels configuration. All JSON `P=101325` entries are indexing

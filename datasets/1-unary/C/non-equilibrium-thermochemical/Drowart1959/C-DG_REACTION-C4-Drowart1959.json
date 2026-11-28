@@ -88,7 +88,26 @@
     "C(graphite)": -3,
     "C4(g)": 1
   },
-  "source_marker_dataset": "C-FIG1_LOG10_ORDINATE-C4-Drowart1959.json",
+  "source_marker_csv": "source-data/Drowart1959-fig1-markers.csv",
+  "electron_energy_eV": 17,
+  "axis_calibration": {
+    "x_px": [
+      84.5,
+      728.0
+    ],
+    "inverse_T_times_1e4": [
+      3.6,
+      5.6
+    ],
+    "y_px": [
+      45.5,
+      957.8
+    ],
+    "log10_ordinate": [
+      -5,
+      -12
+    ]
+  },
   "atomic_reference_line_pixel_centers": [
     [
       100,

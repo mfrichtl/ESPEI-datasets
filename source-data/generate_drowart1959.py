@@ -14,6 +14,7 @@ from pycalphad import variables as v
 ROOT = Path(__file__).resolve().parent.parent
 DESTINATION = ROOT / "datasets/1-unary/C/non-equilibrium-thermochemical"
 CLUSTERS = ("C2", "C3", "C4", "C5")
+MARKER_SOURCE = "Drowart1959-fig1-markers.csv"
 CALIBRATION = {
     "x_px": [84.5, 728.0], "inverse_T_times_1e4": [3.6, 5.6],
     "y_px": [45.5, 957.8], "log10_ordinate": [-5, -12],
@@ -91,23 +92,6 @@ def linear(value, domain, target):
     return target[0] + (value - domain[0]) * (target[1] - target[0]) / (domain[1] - domain[0])
 
 
-def marker_data(species, rows):
-    points = [(float(row["x_px"]), float(row["y_px"])) for row in rows if row["species"] == species]
-    x = [linear(px, CALIBRATION["x_px"], CALIBRATION["inverse_T_times_1e4"]) for px, _ in points]
-    y = [linear(py, CALIBRATION["y_px"], CALIBRATION["log10_ordinate"]) for _, py in points]
-    return dataset(
-        species, "FIG1_LOG10_ORDINATE", [round(10000 / value) for value in x],
-        [round(value, 2) for value in y],
-        "Selected identifiable 17 eV Fig. 1 marker centers. The output is a local comparison "
-        "label for positions on the printed log scale, not an absolute partial pressure, "
-        "a pressure ratio, or a direct intensity ratio. No fitted-line points were digitized.",
-        plotted_quantity="base-10 logarithmic ordinate of Figure 1",
-        electron_energy_eV=17,
-        original_pixel_centers=points,
-        axis_calibration=CALIBRATION,
-    )
-
-
 def reaction_data(species, markers):
     """Convert relative neutral partial pressures to reaction Gibbs energies."""
     xs, ys = zip(*ATOMIC_LINE_PIXELS)
@@ -119,16 +103,21 @@ def reaction_data(species, markers):
         (CALIBRATION["y_px"][1] - CALIBRATION["y_px"][0])
         / (CALIBRATION["log10_ordinate"][0] - CALIBRATION["log10_ordinate"][1])
     )
-    temperatures = markers["conditions"]["T"]
     response = RESPONSE_FACTORS[species]
     r = float(v.R)
-    energies, ion_ratios, pressure_ratios = [], [], []
-    for temperature, (x, y) in zip(temperatures, markers["original_pixel_centers"]):
+    temperatures, energies, ion_ratios, pressure_ratios = [], [], [], []
+    for row in markers:
+        if row["species"] != species:
+            continue
+        x, y = float(row["x_px"]), float(row["y_px"])
         if not xs[0] <= x <= xs[-1]:
             raise ValueError(f"{species}: marker lies outside the sampled atomic reference line")
+        inverse_t = linear(x, CALIBRATION["x_px"], CALIBRATION["inverse_T_times_1e4"])
+        temperature = round(10000 / inverse_t)
         y_atomic = y_bar + slope * (x - x_bar)
         log_ion_ratio = (y_atomic - y) / y_per_decade
         log_pressure_ratio = log_ion_ratio - math.log10(response)
+        temperatures.append(temperature)
         ion_ratios.append(round(log_ion_ratio, 4))
         pressure_ratios.append(round(log_pressure_ratio, 4))
         energies.append(round(-r * temperature * math.log(10) * log_pressure_ratio, -2))
@@ -143,7 +132,9 @@ def reaction_data(species, markers):
         reaction_stoichiometry={
             "C(g)": -1, "C(graphite)": 1 - int(species[1:]), f"{species}(g)": 1,
         },
-        source_marker_dataset=f"C-FIG1_LOG10_ORDINATE-{species}-Drowart1959.json",
+        source_marker_csv=f"source-data/{MARKER_SOURCE}",
+        electron_energy_eV=17,
+        axis_calibration=CALIBRATION,
         atomic_reference_line_pixel_centers=ATOMIC_LINE_PIXELS,
         ion_to_partial_pressure_ratio_divisor=response,
         log10_ion_intensity_ratio=ion_ratios,
@@ -162,10 +153,9 @@ def records():
         original_kcal_per_gram_atom=169.58,
     )
     table = read_rows("Drowart1959-table-I.csv")
-    markers = read_rows("Drowart1959-fig1-markers.csv")
+    markers = read_rows(MARKER_SOURCE)
     for species in CLUSTERS:
-        marker = marker_data(species, markers)
-        for record in (formation_data(species, table), marker, reaction_data(species, marker)):
+        for record in (formation_data(species, table), reaction_data(species, markers)):
             yield DESTINATION / f"Drowart1959/C-{record['output']}-{species}-Drowart1959.json", record
 
 
