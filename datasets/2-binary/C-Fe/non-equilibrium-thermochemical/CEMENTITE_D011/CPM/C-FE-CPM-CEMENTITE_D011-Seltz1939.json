@@ -24,7 +24,20 @@
     "reference": "Seltz (1939)",
     "bibtex": "Seltz1939",
     "weight": 1,
-    "comments": "Values from Table 2, converted from cal/mol/K to J/mol/K.",
+    "comments": "Table 2, printed p. 267 of the 1940 Transactions reprint. The authors reduced smoothed calorimetry of a steel specimen by subtracting the calorimeter and iron heat capacities; the cementite values are not direct measurements on isolated Fe3C or independent raw runs. The authors estimate overall accuracy no better than +/-2%.",
+    "source": {
+        "url": "https://archive.org/download/transactionsofth007487mbp/transactionsofth007487mbp.pdf#page=273",
+        "snapshot_sha256": "aee7e518f9c85b51157d0506b968e54e13753f606b6946bb27ec4346660def57",
+        "locator": "Table 2, printed p. 267 (PDF page 273)",
+        "evidence_type": "experiment-derived, smoothed calorimetry",
+        "units": "cal/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Retain existing thermochemical-calorie conversion: multiply by 4.184 J/cal and divide by four atoms per Fe3C. The paper reports 4.1833 international J/cal for its electrical reduction.",
+        "pressure": "Source pressure not specified for the table; 101325 Pa is nominal, with no pressure correction.",
+        "reference_convention": "Absolute isobaric heat capacity of the stoichiometric carbide, not formation heat capacity.",
+        "temperature_K": [68, 75, 80, 85, 90, 95, 100, 105, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200, 210, 220, 230, 240, 250, 260, 270, 280, 290, 298.1],
+        "heat_capacity_cal_per_mol_Fe3C_K": [6.41, 7.29, 7.99, 8.53, 9.22, 9.86, 10.50, 10.95, 11.58, 12.58, 13.45, 14.63, 15.92, 17.25, 18.48, 19.51, 20.35, 21.04, 21.68, 22.47, 23.01, 23.65, 24.15, 24.64, 24.88, 25.13, 25.23, 25.33]
+    },
     "output": "CPM",
     "values": [
         [
@@ -107,7 +120,7 @@
                 26.28598
             ],
             [
-                26.40104
+                26.39058
             ],
             [
                 26.495179999999998

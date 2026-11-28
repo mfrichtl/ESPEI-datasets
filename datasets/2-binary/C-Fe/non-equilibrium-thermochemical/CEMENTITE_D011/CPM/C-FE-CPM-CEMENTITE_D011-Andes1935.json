@@ -1,0 +1,37 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [3, 1],
+        "sublattice_configurations": [["FE", "C"]],
+        "comment": "Stoichiometric endpoint extrapolated by the author from steels of several carbon contents."
+    },
+    "atoms": 4,
+    "reference": "Andes (1935)",
+    "bibtex": "Andes1935",
+    "author": "OpenAI assistant (source transcription)",
+    "weight": 1,
+    "output": "CPM",
+    "comments": "Comparison only. Use Table 10 column 3, not specific heat per gram or Cp/T. The author extrapolated heat capacities of steel specimens versus carbon content to Fe3C at each temperature. These eight entries are not direct isolated-phase measurements. No extrapolated sub-100 K points from the entropy calculation are included.",
+    "source": {
+        "url": "https://dr.lib.iastate.edu/handle/20.500.12876/66777",
+        "scan_url": "https://dr.lib.iastate.edu/server/api/core/bitstreams/61f91442-62a9-47e0-a75d-74cf953e5dc2/content",
+        "snapshot_sha256": "8f8ff36ecaa3f0c4a7fb6fb3512e05043fc2c7ad69952f21fcdfd112642fe78c",
+        "locator": "Table 10, printed p. 34 (PDF page 37), third column",
+        "evidence_type": "experiment-derived, composition extrapolation",
+        "units": "cal/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C.",
+        "pressure": "Source pressure not specified for the table; 101325 Pa is nominal, with no pressure correction.",
+        "reference_convention": "Absolute isobaric heat capacity of the stoichiometric carbide, not formation heat capacity.",
+        "temperature_K": [323.2, 303.2, 280.7, 225.8, 201.3, 161.2, 120.5, 102.4],
+        "heat_capacity_cal_per_mol_Fe3C_K": [24.38, 24.06, 23.34, 20.83, 19.51, 15.87, 12.46, 10.16]
+    },
+    "conditions": {
+        "P": 101325,
+        "T": [102.4, 120.5, 161.2, 201.3, 225.8, 280.7, 303.2, 323.2]
+    },
+    "values": [[[10.62736], [13.03316], [16.60002], [20.40746], [21.78818], [24.41364], [25.16676], [25.50148]]]
+}
