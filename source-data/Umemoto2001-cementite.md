@@ -31,7 +31,7 @@ not measured partitioning, site preference, or new phase definitions.
 | Nominal (Fe₀.₈Cr₀.₂)₃C | 150–300 and 335–975 | 34 | Preserve the gap between trace segments |
 | Nominal (Fe₀.₈Mn₀.₂)₃C | 325–960 | 27 | Lower-temperature trace not assigned |
 
-All three `CPM` records are **disabled for default fitting**. The
+All three full-trace `CPM` records are **disabled for default fitting**. The
 undoped and Mn-bearing traces cannot be assigned confidently on both sides
 of their low-temperature overlap/break, so their low-temperature portions
 were left out rather than assigned by vertical order. No lines were
@@ -50,14 +50,16 @@ replots these traces and attributes the rise in undoped Cp above
 not intrinsic cementite Cp. This flag is not a measured onset or a
 correction. Do not import the review's replot as another dataset.
 
-### Selection for the next Fe₃C Cp trial
+### Default binary Cp selection
 
-After source collection, retain Seltz (28 rows) and Näser (19 rows) and
-explicitly select the 20 undoped samples at **335–650 K inclusive** from
-[`C-FE-CPM-CEMENTITE_D011-Umemoto2001.json`](../datasets/2-binary/C-Fe/non-equilibrium-thermochemical/CEMENTITE_D011/CPM/C-FE-CPM-CEMENTITE_D011-Umemoto2001.json).
-The JSON remains disabled for automatic loading because it also contains
-nine decomposition-flagged rows. Do not enable the whole file. These
-three sources contribute 67 rows; the current default is unchanged.
+The [enabled subset](../datasets/2-binary/C-Fe/non-equilibrium-thermochemical/CEMENTITE_D011/CPM/C-FE-CPM-CEMENTITE_D011-Umemoto2001-335-650K.json)
+copies the 20 undoped samples at **335–650 K inclusive** without changing
+their temperatures, values, or order. The [full 29-row archive](../datasets/2-binary/C-Fe/non-equilibrium-thermochemical/CEMENTITE_D011/CPM/C-FE-CPM-CEMENTITE_D011-Umemoto2001.json)
+is unchanged and stays disabled because it also contains nine
+decomposition-flagged rows. If loading disabled data, do not use the
+two records together as fitting evidence. The default binary Cp
+selection also includes Seltz (28 rows), Näser (19), and Andes (8),
+for **75 rows** total. Completed fits retain their own selections.
 
 Compare residuals by source and check sensitivity to the dense sampling
 around 483 K. The two series have similar sampled peak heights but

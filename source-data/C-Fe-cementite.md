@@ -6,34 +6,35 @@ nominal, it does not imply a pressure correction.
 
 ## Default eligibility audit
 
-This audit applies the [enable-by-default ingestion rule](../AGENTS.md#decide-eligibility-and-validate)
-to the current repository, not to previous fits. Scope: the 48 binary
-JSON records that name `CEMENTITE_D011` as a phase, the companion Smith
-(1959) ferrite–austenite record, and the three Cr- and Mn-bearing
-Umemoto records. Eight are currently enabled and 44 disabled. The
-audit changes no dataset flags, historical selections, or fitted models.
+The [enable-by-default ingestion rule](../AGENTS.md#decide-eligibility-and-validate)
+was applied to 52 records: the 48 binary JSON records that named
+`CEMENTITE_D011` as a phase, the companion Smith (1959) ferrite–austenite
+record, and three Cr- and Mn-bearing Umemoto records. The audit found
+8 enabled and 44 disabled records. The Cp selection changes below
+increased that to 10 enabled and 43 disabled records in this scope,
+including the new Umemoto subset. No historical selection or fitted
+model changed.
 
-### Recommended changes for a future default selection
+### Default selection and workflow-specific recommendations
 
-| Evidence | Recommendation | Reason |
+| Evidence | Status or recommendation | Reason |
 |---|---|---|
-| Andes Table 10 `CPM`, 8 rows at 102.4–323.2 K | **Enable the existing record** for cementite Cp workflows. | Separate steel calorimetry with a documented composition extrapolation, not a replot of Seltz or direct pure-phase calorimetry. Holding it out in `cp-004` is a run decision, not a general exclusion. Keep the extrapolation caveat. |
-| Undoped Umemoto Fig. 3(d) `CPM`, 20 rows at 335–650 K | **Enable a curated subset, not the existing whole file.** | This is a measured DSC trace. Keep the nine 675–865 K rows held because of possible decomposition. Link the subset to the full archive; treat the retained samples as one trace, not 20 independent replicate experiments. No alloyed trace or separate Curie estimate belongs in this binary Cp selection. |
+| Andes Table 10 `CPM`, 8 rows at 102.4–323.2 K | **Enabled** for cementite Cp workflows. | Separate steel calorimetry with a documented composition extrapolation, not a replot of Seltz or direct pure-phase calorimetry. Holding it out in `cp-004` was a run decision, not a general exclusion. |
+| Undoped Umemoto Fig. 3(d) `CPM`, 20 rows at 335–650 K | **Enabled as a curated subset**; the full record stays disabled. | This is a measured DSC trace. The nine 675–865 K rows are held because of possible decomposition. Treat the retained samples as one trace, not 20 independent replicate experiments. No alloyed trace or separate Curie estimate belongs in this binary Cp selection. |
 | Meschel–Kleppa Table 2 `HM_FORM`, one row at 298 K | **Use in the next detached energy assessment; enable for default use once the supported 298 K workflow and bias treatment are explicit.** | Independent direct synthesis calorimetry. The approximately 5% free carbon and authors' likely-low caveat warrant sensitivity or a stated bias model, not exclusion for disagreeing with DFT. The reported SD is not a bound on that bias. Keep this 298 K observation and Hallstedt's static 0 K anchor separate; do not assume equal weights or treat the calorimetry as an entropy target. ESPEI's built-in non-equilibrium fitter drops the exact 298 K row. |
 | Mazur–Zacharko Table V `CPM`, 19 rows at 2–20 K | **Select for a dedicated low-temperature Cp workflow, not the present general default.** | Useful, distinct steel-subtraction evidence where there are no other archived Cp data. The 19 totals are one author-derived grid, not independent observations. The built-in fitter drops the entire range; a low-T model and source-level weighting or a sensitivity are needed. The integrated `DH`, `GM`, and `SM` are not extra constraints. |
 | Browning Table II `KP_FE3C_CH4_H2`, 15 runs | **Prioritize explicit use after gas-reference validation; keep the raw custom output disabled.** | Primary Gibbs-sensitive evidence. A matched methane/graphite/H₂ reference is required, and the raw quotient is not an ESPEI formation-Gibbs target. Preserve both 610.35 K runs and test run 73 separately. Do not enable Table III instead or pool it with the reduced runs. |
 
-For a Cp workflow that reads absolute `CPM` at the supplied temperatures,
-the first two recommendations would make **75 rows**: 28 Seltz, 19 Näser,
-8 Andes, and 20 Umemoto, without adding Mazur by default. This is a
-proposed input set, not a fit or a guarantee about what stock ESPEI
-consumes. For example, ESPEI 0.9.1's non-equilibrium filter leaves only
+The default load now provides **75 binary cementite `CPM` rows**: 28
+Seltz, 19 Näser, 8 Andes, and 20 Umemoto, without adding Mazur by default.
+This is a dataset selection, not a fit or a guarantee about what stock
+ESPEI consumes. For example, ESPEI 0.9.1's non-equilibrium filter leaves only
 two Andes temperatures above its 298.15 K threshold, and the standard
 non-equilibrium likelihood does not select absolute `CPM` by itself.
 Keep exact source temperatures. Replays of `cp-004` and `gibbs-001`
 check input flags as well as values; use the bundles' frozen `sources/`
 trees (or the recorded dataset revision) rather than the live dataset
-tree after a future default change. Do not rewrite those bundles.
+tree. Do not rewrite those bundles.
 
 ### Holds that still have a concrete reason
 
@@ -57,25 +58,23 @@ separate BCC/FCC source audit; they do not directly observe cementite.
 
 ## Heat capacity and entropy
 
-- **Seltz and Näser:** The default cementite `CPM` selection contains only
-  these 47 rows. Seltz is derived from steel calorimetry; Näser is a set of
-  secondary point estimates digitized from the diamonds in
+- **Seltz and Näser:** These 47 rows remain enabled. Seltz is derived from
+  steel calorimetry; Näser is a set of secondary point estimates
+  digitized from the diamonds in
   [Hallstedt et al., Fig. 1](https://ars.els-cdn.com/content/image/1-s2.0-S0364591610000052-gr1.jpg).
   The Näser record cites the figure's paper; the original 1934 citation
-  remains in its source metadata. The disabled Andes values can be selected
-  explicitly for a sensitivity comparison.
+  remains in its source metadata.
+- **Andes:** All eight Table 10 `CPM` rows are enabled. The author
+  extrapolated from steels to stoichiometric cementite; these are not
+  direct single-phase measurements.
 - **Mazur and Zacharko:** [Tables I–VI](Mazur1969-cementite.md) add derived
   2–20 K cementite heat capacities and the authors' integrated functions.
   Select the heat capacities explicitly for low-temperature review; do
   not treat all four properties as independent data.
-- **Umemoto et al.:** [Fig. 3(d) and Curie-temperature text](Umemoto2001-cementite.md)
-  add DSC traces for undoped, Cr-bearing, and Mn-bearing cementite. For
-  the next Fe₃C Cp trial after source collection, explicitly add the
-  **20 undoped samples at 335–650 K** to the 47 Seltz and Näser rows
-  (67 rows from these three sources). Keep the nine 675–865 K samples
-  out of the fit because of possible decomposition. Do not add the
-  alloyed traces or the separate Curie estimates to this binary Cp trial.
-  The current 47-row default and completed fits are unchanged.
+- **Umemoto et al.:** The [enabled DSC subset](Umemoto2001-cementite.md#default-binary-cp-selection)
+  contains the **20 undoped samples at 335–650 K**. The nine 675–865 K
+  values remain in the disabled full trace, not in the default fit
+  inputs. The alloyed traces and the separate Curie estimates stay held.
 - **Barin:** The `CPM` and `SM` `Barin1989` files transcribe the solid portion
   of the [1989 Fe₃C table, printed p. 544](https://archive.org/download/thermochemicalda0000bari/page/n647/mode/1up).
   Raw values are preserved in their source metadata; the stored quantities

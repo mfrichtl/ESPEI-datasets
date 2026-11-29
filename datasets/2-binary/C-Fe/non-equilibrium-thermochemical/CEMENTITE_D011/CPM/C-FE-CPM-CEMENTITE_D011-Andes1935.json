@@ -1,5 +1,4 @@
 {
-    "disabled": true,
     "components": ["C", "FE"],
     "phases": ["CEMENTITE_D011"],
     "solver": {
@@ -14,7 +13,7 @@
     "author": "OpenAI assistant (source transcription)",
     "weight": 1,
     "output": "CPM",
-    "comments": "Comparison only. Use Table 10 column 3, not specific heat per gram or Cp/T. The author extrapolated heat capacities of steel specimens versus carbon content to Fe3C at each temperature. These eight entries are not direct isolated-phase measurements. No extrapolated sub-100 K points from the entropy calculation are included.",
+    "comments": "Enabled for cementite Cp assessment. Use Table 10 column 3, not specific heat per gram or Cp/T. The author extrapolated heat capacities of steel specimens versus carbon content to Fe3C at each temperature. These eight entries are not direct isolated-phase measurements. No extrapolated sub-100 K points from the entropy calculation are included.",
     "source": {
         "url": "https://dr.lib.iastate.edu/handle/20.500.12876/66777",
         "scan_url": "https://dr.lib.iastate.edu/server/api/core/bitstreams/61f91442-62a9-47e0-a75d-74cf953e5dc2/content",

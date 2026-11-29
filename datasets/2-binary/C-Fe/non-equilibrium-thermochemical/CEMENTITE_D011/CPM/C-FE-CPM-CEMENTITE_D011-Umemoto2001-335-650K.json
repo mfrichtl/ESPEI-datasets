@@ -1,0 +1,34 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [335, 350, 375, 400, 425, 450, 465, 475, 480, 483, 490, 495, 500, 510, 525, 550, 575, 600, 625, 650]},
+    "output": "CPM",
+    "values": [[
+        [25.6270], [26.0454], [27.1960], [28.3466], [29.8110], [31.2754], [32.3214], [33.1582],
+        [33.6812], [33.8904], [32.9490], [32.0076], [31.4846], [31.0662], [30.8570], [30.7524],
+        [30.9616], [31.2754], [31.4846], [31.5892]
+    ]],
+    "reference": "Umemoto et al. (2001), Fig. 3(d), Fe3C DSC trace",
+    "bibtex": "Umemoto2001",
+    "author": "OpenAI assistant (source digitization)",
+    "comments": "Enabled subset of one digitized DSC trace, not independent measurements. Retains the undoped 335–650 K samples without redigitization. The nine 675–865 K samples stay in the disabled full trace because of possible decomposition. Do not combine the two records or add a separate Curie estimate from the same paper as an independent constraint.",
+    "source": {
+        "url": "https://doi.org/10.1016/S1359-6462(01)01016-8",
+        "snapshot_sha256": "1103c7ec7b5154197bcafebd5c9e03224832927f4d83701e8854c2595ef4f54e",
+        "locator": "Fig. 3(d), p. 395 (PDF p. 5); DSC method on p. 392; Cp discussion on p. 396.",
+        "table": "source-data/Umemoto2001-fig3d.csv",
+        "series": "Fe3C",
+        "evidence_type": "digitized DSC curve of a nominal Fe3C compact, with Cu as reference",
+        "units": "cal/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per formula unit.",
+        "pressure": "DSC pressure unreported. 101325 Pa is nominal; no pressure correction. The 50 MPa load was for sintering.",
+        "archive_dataset": "datasets/2-binary/C-Fe/non-equilibrium-thermochemical/CEMENTITE_D011/CPM/C-FE-CPM-CEMENTITE_D011-Umemoto2001.json",
+        "archive_sha256": "56c908da3b7b5245da4007f4978544e28f66ba4ee48ebd1b5fccd6e7501177fe",
+        "selection": "Use the undoped archive rows with 335 <= T <= 650 K in archived order; no values were changed.",
+        "possible_decomposition_from_sampled_T_K": 675,
+        "related_evidence": "UmemotoTsuchiya2002 Fig. 7 replots this trace and attributes the increase above 400 degrees C to partial decomposition. The peak and the 483 K statement in Umemoto2001 are not independent constraints."
+    }
+}
