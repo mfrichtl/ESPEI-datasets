@@ -183,6 +183,22 @@ the cementite solvus and associated activities are calculated from that
 curve, Smith's activity model, and the assessed cementite energetics.
 Keep pure γ-Fe and graphite-saturated austenite references distinct.
 
+## Browning, DeWitt and Emmett (1950), Tables II–III
+
+[The primary-source audit](Browning1950-cementite.md) retains all 15
+reported cementite/α-Fe/CH₄/H₂ equilibrium quotients, 593.65–741.15 K,
+including opposite approaches at 610.35 K. The custom record is
+disabled for default fitting; it requires a methane formation-Gibbs
+reference on a consistent gas standard state. The printed experimental
+pressures and suspected column errors are preserved separately from
+the 1-atm standard. These are not BCC/FCC solution or binary gas-phase
+measurements. The authors' Table III values from α-Fe and graphite
+(at 298.16 K, **+4.645 kJ/mol atoms** for \(\Delta_\mathrm f G\)
+and **+5.704 kJ/mol atoms** for \(\Delta_\mathrm f H\)) are derived
+comparisons from the same experiments, not extra anchors. Do not
+count them again through Darken–Gurry. The separate Fe₂C tables are
+raw source evidence only, not cementite data.
+
 ## Smith (1959), Table I and appendix
 
 [Source audit and table transcription](Smith1959-cementite-solubility.md):

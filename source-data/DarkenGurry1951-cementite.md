@@ -80,8 +80,8 @@ is that assessment's correction, not an independent measurement,
 an absolute entropy offset for our model, or a zero-temperature
 residual entropy.
 
-The strongest weights were on the Browning–DeWitt–Emmett cementite/α-Fe
-methane–hydrogen equilibrium and the graphite/cementite eutectic
+The strongest weights were on the [Browning–DeWitt–Emmett cementite/α-Fe
+methane–hydrogen equilibrium](Browning1950-cementite.md) and the graphite/cementite eutectic
 temperature difference. The Watasé comparison is the **1933 gas
 equilibrium**, not the 1928/1930 combustion work. The authors also used
 the Mehl–Wells cementite solvus, the compiled graphite solvus, Smith's
@@ -201,7 +201,7 @@ underlying result can be verified:
 | 6 | Kelley, U.S. Bureau of Mines Bull. 476 (1949); cited evaluation, not independent of the heat contents. |
 | 7 | `Naeser1934`, vol. 16, p. 207, the heat-content work also cited by Hallstedt. |
 | 8–9 | Umino, *Science Reports of the Tohoku Imperial University*, series 1, **15** (1926), p. 331 and **23** (1935), p. 665. Check each original for overlap and thermochemical conditions. |
-| 10 | `Browning1950`, [DOI](https://doi.org/10.1021/ja01165a108). Verify Fe₃C rather than Fe₂C, gas-pressure/activity conventions, and the primary Fe₃C equilibrium table. |
+| 10 | `Browning1950`, [primary audit](Browning1950-cementite.md): Table II, not the Fe₂C table. Keep the equilibrium quotients separate from the Table III reduction. |
 | 11 | Watasé (1933), *J. Chem. Soc. Japan* **54**, p. 110; distinct from `Watase1928` and `Watase1930`. |
 | 12 | `DarkenSmith1951`, [DOI](https://doi.org/10.1021/ie50500a037), unary iron thermal functions, not the carbon activity source. |
 | 13 | Rossini et al., NBS Circular 461 (1947), cited graphite function. Check edition and graphite reference before reuse. |

@@ -47,10 +47,17 @@ papers and check for shared evidence before adding data.
   (Ref. 5) for exact Cp conditions, sample characterization, and overlap
   with Fig. 3(d). Dick's calculated Cp can guide a sensitivity in the
   20–68 K and high-temperature gaps, but is not new calorimetry.
-- **Formation Gibbs energy and entropy:** Prioritize
-  [Browning–DeWitt–Emmett (1950)](https://doi.org/10.1021/ja01165a108)
-  (Chipman Ref. 50; Meschel–Kleppa Ref. 32), Watasé (1933), *J. Chem.
+- **Formation Gibbs energy and entropy:** The
+  [Browning–DeWitt–Emmett (1950) audit](source-data/Browning1950-cementite.md)
+  (Chipman Ref. 50; Meschel–Kleppa Ref. 32) separates the primary
+  Fe₃C equilibrium constants from their evaluated formation functions.
+  Verify the methane formation-Gibbs functions and standard pressure
+  in [Rossini et al., NBS Circular 461 (1947)](https://doi.org/10.6028/NBS.CIRC.461)
+  and a modern reference before reducing the individual gas runs.
+  Other primary gas-equilibrium leads are Watasé (1933), *J. Chem.
   Soc. Japan* **54**, 110–132 (Chipman Ref. 49),
+  [Schenck (1927)](https://doi.org/10.1002/zaac.19271640111)
+  (reported disagreement; verify reaction/phase interpretation),
   [Maxwell–Hayes (1926)](https://doi.org/10.1021/ja01414a005) (Watasé
   Table 1), and the related [Yap–Liu (1932)](https://doi.org/10.1039/tf9322800788).
   Verify gas references and carbide identity, and separate primary
@@ -60,6 +67,11 @@ papers and check for shared evidence before adding data.
   p. 207 calorimetry); [Schwarz–Ulich (1936)](https://doi.org/10.1002/srin.193600794)
   (check overlap with Näser); and [Lee–Simkovich (1988)](https://doi.org/10.1007/BF02645214)
   (check method, reference states, and use of Browning et al.).
+  Kelley's Bulletin 407 (1937) is a shared thermal input, not a new
+  independent constraint. Before using the archived **Fe₂C** table,
+  check historical carbide identity against Hägg and Hofer et al.
+  (Browning refs. 2b and 18), and check overlap with the earlier
+  Kummer–Browning–Emmett reduction (ref. 15).
 - **Historical formation-energy checks:** [Roth's longer 1929 paper](https://doi.org/10.1002/srin.192901296)
   may resolve the Roth–Doepke reference temperature and product
   corrections; check overlap with the short paper. Other leads from

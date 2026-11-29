@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [298.16, 400, 500, 600, 700, 800]},
+    "output": "GM_FORM",
+    "values": [[[4645.286], [4184.000], [3605.562], [2981.100], [2353.500], [1757.280]]],
+    "reference": "Browning, DeWitt and Emmett (1950), Table III, present-data formation free energy",
+    "bibtex": "Browning1950",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Calculated with the Table II fit, Kelley's reaction heat-capacity function and Rossini's methane formation function, not six independent measurements. 298.16, 400, 500 and 800 K lie outside the authors' Table II measurement interval. Do not fit jointly with Table II or count the Darken–Gurry evaluation as independent.",
+    "source": {
+        "doi": "10.1021/ja01165a108",
+        "snapshot_sha256": "5915710e8f24a70a512b24f66502529c38f39681e9fc7eb0ac60b7863a375d92",
+        "locator": "Table III, printed p. 4215 (PDF page 5), ΔF°f Present data; reactions (2), (6), (7), Eqs. (3)–(5); footnotes 13a and 14.",
+        "evidence_type": "authors' evaluated standard Gibbs energy of formation from gas equilibria",
+        "units": "kcal/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply by 4184 J/kcal and divide by four atoms per Fe3C; F denotes isobaric Gibbs energy.",
+        "pressure": "Standard-state tabulation; 101325 Pa records the 1-atm reaction convention inherited from Table II, not an experimental total pressure for these calculated temperatures.",
+        "reference_convention": "3 Fe(pure alpha, BCC_A2) + C(graphite) → Fe3C(beta, CEMENTITE_D011), evaluated as the sum of reactions (2) and (7).",
+        "raw_values": [4.441, 4.000, 3.447, 2.85, 2.25, 1.68]
+    }
+}

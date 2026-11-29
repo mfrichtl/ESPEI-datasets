@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {
+        "P": 101325,
+        "T": [621.45, 622.15, 610.35, 610.35, 602.45, 593.65, 645.25, 659.45, 664.95, 628.25, 670.25, 689.05, 632.05, 725.75, 741.15]
+    },
+    "output": "KP_FE3C_CH4_H2",
+    "values": [[
+        [0.00198], [0.00196], [0.00141], [0.00142], [0.00108], [0.00065], [0.00402], [0.00639],
+        [0.00728], [0.00230], [0.00897], [0.01750], [0.00277], [0.0425], [0.0710]
+    ]],
+    "reference": "Browning, DeWitt and Emmett (1950), Table II, final Fe3C equilibrium runs",
+    "bibtex": "Browning1950",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary gas-equilibrium data; disabled because the custom observable requires an explicit CH4/H2 reference reduction, not because it is an evaluated curve. The binary phase/configuration labels identify the solid of interest, not a gas phase model. The Table III formation values are derived from the same series. Treat flagged raw pressure columns separately from the reported Kp.",
+    "source": {
+        "doi": "10.1021/ja01165a108",
+        "snapshot_sha256": "5915710e8f24a70a512b24f66502529c38f39681e9fc7eb0ac60b7863a375d92",
+        "locator": "Table II and footnote, printed p. 4214 (PDF page 4); reaction (2), pp. 4211–4212; experimental and sample discussion pp. 4214–4215.",
+        "raw_table": "source-data/Browning1950-table-II-Fe3C.csv",
+        "evidence_type": "published equilibrium constants derived from experimentally determined gas compositions and pressures",
+        "reaction_stoichiometry": {"CH4(g)": -1, "Fe(alpha, BCC_A2)": -3, "Fe3C(beta, CEMENTITE_D011)": 1, "H2(g)": 2},
+        "units": "numeric Kp/atm, where Kp = p_H2^2/p_CH4 has units of pressure",
+        "stored_units": "dimensionless K at p° = 1 atm",
+        "conversion": "T = T_C + 273.15. With the authors' ideal-gas pressure quotient and unit solid activities, K° = Kp/p°. The printed numeric Kp/atm is unchanged for p° = 1 atm; do not divide K by four. Convert measured total pressures from atm to Pa by multiplying by 101325.",
+        "pressure": "conditions.P is the gas standard pressure p°, not the experimental total pressure. The row-aligned measured totals are preserved as printed in the CSV and converted below, without reconstructing disputed fields.",
+        "run": [68, 69, 70, 71, 72, 73, 77, 78, 80, 85, 86, 87, 88, 89, 90],
+        "sample": ["G", "G", "G", "G", "G", "G", "I", "I", "J", "E", "E", "E", "E", "L", "L"],
+        "approach_from_excess": ["H2", "CH4", "H2", "CH4", "H2", "CH4", "H2", "CH4", "H2", "H2", "H2", "CH4", "CH4", "H2", "H2"],
+        "reported_total_pressure_Pa": [33052.215, 51797.340, 45707.7075, 47683.545, 46812.150, 45140.2875, 37399.0575, 47987.520, 37409.190, 33639.900, 45302.4075, 63946.2075, 63206.535, 49446.600, 52982.8425],
+        "estimated_temperature_uncertainty_K": 1,
+        "manometer_reading_increment_mmHg": 0.1,
+        "row_notes": {
+            "69": "Printed K agrees with equilibrium percentages and total pressure; printed p_H2 does not. Do not use that partial pressure unreconciled.",
+            "71": "Partial pressures sum to 0.4710 atm, versus 0.4706 atm printed. Both routes agree with printed K to rounding.",
+            "73": "Printed equilibrium percentages sum to 101 and pressures do not close. Likely p_CH4 and total P transposition plus a CH4 percentage typo. Keep printed K in the archive; flag this row for a sensitivity or hold pending source verification.",
+            "78": "Initial percentages sum to 100.59 as printed. Equilibrium partials agree with the printed K; do not use initial percentages quantitatively.",
+            "89": "Printed total 0.4880 atm conflicts with the partial pressure sum 0.4680 atm. The two partial pressures reproduce the printed K; do not use the printed total unreconciled."
+        }
+    }
+}
