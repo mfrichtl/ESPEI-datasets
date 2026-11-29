@@ -50,6 +50,21 @@ replots these traces and attributes the rise in undoped Cp above
 not intrinsic cementite Cp. This flag is not a measured onset or a
 correction. Do not import the review's replot as another dataset.
 
+### Selection for the next Fe₃C Cp trial
+
+After source collection, retain Seltz (28 rows) and Näser (19 rows) and
+explicitly select the 20 undoped samples at **335–650 K inclusive** from
+[`C-FE-CPM-CEMENTITE_D011-Umemoto2001.json`](../datasets/2-binary/C-Fe/non-equilibrium-thermochemical/CEMENTITE_D011/CPM/C-FE-CPM-CEMENTITE_D011-Umemoto2001.json).
+The JSON remains disabled for automatic loading because it also contains
+nine decomposition-flagged rows. Do not enable the whole file. These
+three sources contribute 67 rows; the current default is unchanged.
+
+Compare residuals by source and check sensitivity to the dense sampling
+around 483 K. The two series have similar sampled peak heights but
+different peak temperatures (Umemoto: 483 K; Näser: about 460 K), so
+agreement with one source alone does not establish the peak location.
+Do not add the reported Curie temperatures as separate fit targets.
+
 ### Digitization
 
 [Fig. 3(d) transcription](Umemoto2001-fig3d.csv) records the selected

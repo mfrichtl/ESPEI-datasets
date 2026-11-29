@@ -18,12 +18,13 @@ nominal, it does not imply a pressure correction.
   Select the heat capacities explicitly for low-temperature review; do
   not treat all four properties as independent data.
 - **Umemoto et al.:** [Fig. 3(d) and Curie-temperature text](Umemoto2001-cementite.md)
-  add comparison-only DSC traces for undoped, Cr-bearing, and Mn-bearing
-  cementite. For undoped cementite, the digitization resolves the peak near
-  483 K; the 675–865 K rows may include partial decomposition. The
-  reported 481 and 483 K values are retained separately, not averaged or
-  fitted as independent constraints. This source does not change the
-  47-row default Cp selection.
+  add DSC traces for undoped, Cr-bearing, and Mn-bearing cementite. For
+  the next Fe₃C Cp trial after source collection, explicitly add the
+  **20 undoped samples at 335–650 K** to the 47 Seltz and Näser rows
+  (67 rows from these three sources). Keep the nine 675–865 K samples
+  out of the fit because of possible decomposition. Do not add the
+  alloyed traces or the separate Curie estimates to this binary Cp trial.
+  The current 47-row default and completed fits are unchanged.
 - **Barin:** The `CPM` and `SM` `Barin1989` files transcribe the solid portion
   of the [1989 Fe₃C table, printed p. 544](https://archive.org/download/thermochemicalda0000bari/page/n647/mode/1up).
   Raw values are preserved in their source metadata; the stored quantities
