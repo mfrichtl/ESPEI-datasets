@@ -10,7 +10,7 @@
     "reference": "Roth (1929), §III(d), Roth group bomb result for Mn3C",
     "bibtex": "Roth1929",
     "author": "OpenAI assistant (source transcription)",
-    "comments": "Extracted prior to phase implementation. Comparison only. Custom UM_FORM archives Roth's experiment-derived energy on the inferred constant-volume basis, not a separately reported pressure-corrected enthalpy. The +17 kcal/mol evolved contributes to his +23 kcal/mol recommendation; the two are not independent. T=0 is an index only.",
+    "comments": "Extracted prior to phase implementation. Historical comparison only: neither the reference temperature nor the manganese allotrope is reported. Custom UM_FORM archives Roth's experiment-derived energy on the inferred constant-volume basis, not a separately reported pressure-corrected enthalpy. The +17 kcal/mol evolved contributes to his +23 kcal/mol recommendation; the two are not independent. T=0 is an index only.",
     "source": {
         "doi": "10.1002/ange.19290424102",
         "snapshot_sha256": "700ab8a95de593d51ef46e691248007a52ca2c6a0341674141135cf5fab07a6a",

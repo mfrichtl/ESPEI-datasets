@@ -10,7 +10,7 @@
     "reference": "Roth (1929), §I(d), Roth–Doepke degassed Fe3C",
     "bibtex": "Roth1929",
     "author": "OpenAI assistant (source transcription)",
-    "comments": "Comparison only. Custom UM_FORM archives the formation energy inferred from Roth and Doepke's own bomb work, treated as constant-volume evidence; the paper does not give a separate constant-pressure result for their experiment alone. It contributes to Roth's later -5.4 kcal/mol recommendation within this paper. Neither row sets a 0 K or 298.15 K anchor.",
+    "comments": "Historical comparison only; no numerical model state or residual can be assigned without a reference temperature. Custom UM_FORM archives the formation energy inferred from Roth and Doepke's own bomb work, treated as constant-volume evidence; the paper does not give a separate constant-pressure result for their experiment alone. It contributes to Roth's later -5.4 kcal/mol recommendation. Neither row sets a 0 K or 298.15 K anchor.",
     "source": {
         "doi": "10.1002/ange.19290424102",
         "snapshot_sha256": "700ab8a95de593d51ef46e691248007a52ca2c6a0341674141135cf5fab07a6a",

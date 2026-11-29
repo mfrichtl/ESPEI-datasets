@@ -23,6 +23,10 @@ install, or change an approved/default data selection.
   notes when helpful. Identify unresolved, malformed, and likely duplicate
   citations without inventing metadata or treating citation lookup as data
   verification. Every explicit JSON `bibtex` key must resolve uniquely.
+- Add relevant unprocessed references to the README's future-source list
+  with their provenance, the property or range they might constrain, and
+  possible overlap with existing data. Do not promise that a lead contains
+  usable data or encode a secondary summary as a new primary observation.
 
 ## Preserve what was observed
 
@@ -50,6 +54,15 @@ install, or change an approved/default data selection.
   satisfy a fitter. When the source has no single temperature, keep that
   fact explicit; any numeric indexing placeholder belongs only in a
   disabled record and is never an evaluation condition.
+- For reaction properties, record the balanced reaction and all reference
+  phases at the reported \(T,P\). Distinguish the measured heat or equilibrium
+  from a derived formation property, and distinguish \(U\), \(H\), \(G\),
+  and \(F\). For a bomb-derived \(\Delta_\mathrm f U\), document each reference
+  leg, product and sample corrections, and any unresolved reduction to
+  common reference states. The \(H=U+PV\) correction applies to like states;
+  do not apply a combustion gas correction to the final all-solid formation
+  reaction. Never substitute formation energy or enthalpy for formation
+  Gibbs energy or use an enthalpy point to set an entropy offset.
 - For `ZPF`, use only the reported phase compositions and leave unknown
   endpoints `null`. Distinguish bulk from local phase composition and
   separate interfaces from actual multiphase equilibria. Do not encode
@@ -66,6 +79,13 @@ install, or change an approved/default data selection.
   corrections, and references recorded. Do not double-count replots,
   common calibrations, integrated functions from the same Cp, literature
   evaluations, or values derived from already-selected equilibria.
+- For theoretical curves or tabulated formation calculations, record the
+  method, inputs taken from experiments, reference phases, temperature and
+  pressure, zero-point and other corrections, and any curve alignment.
+  Record calculated alternatives as related, not independent. Do not treat
+  an aligned curve as an absolute anchor or a sampled Cp curve as measurements
+  filling a data gap. Archive conflicting as-printed values and exclude
+  them from quantitative use until reconciled.
 - Before fitting, calibrating, or checking an assessment, require validated
   JSON even for evaluation-only comparisons and fixed spectroscopic inputs.
   Use `disabled: true` for held, comparison-only, or unsupported properties
@@ -82,6 +102,12 @@ install, or change an approved/default data selection.
   Passing validation does not establish scientific eligibility or that a
   fitter uses a row (for example, the installed ESPEI thermochemical fitter
   filters below 298.15 K).
+- Preserve the existing `disabled` flags and approved selections unless
+  a selection change is explicitly requested. Keep transcriptions,
+  source-derived JSON, and standalone source audits separate from
+  generated fits, reports, and database exports. Review and stage only
+  the source changes; do not commit generated run results or push
+  without a request.
 - In a later assessment, cite the exact input JSON files and selections in
   run provenance. Keep generated predictions and grids out of source
   datasets. Model comparisons use lines for predictions, broken at known
@@ -90,4 +116,5 @@ install, or change an approved/default data selection.
 
 See [the C–Fe cementite source audit](source-data/C-Fe-cementite.md)
 for examples covering a shared derived-solvus calibration, low-temperature
-Cp and integrated functions, 0 K corrected DFT, and digitized DSC traces.
+Cp and integrated functions, 0 K corrected DFT, digitized theoretical and
+experimental Cp, and bomb-derived formation energy.

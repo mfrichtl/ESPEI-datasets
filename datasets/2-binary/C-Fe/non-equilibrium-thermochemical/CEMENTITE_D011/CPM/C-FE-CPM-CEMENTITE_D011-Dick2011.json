@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {
+        "P": 0,
+        "T": [30, 40, 50, 60, 68, 80, 100, 125, 150, 175, 200, 250, 300, 350, 400, 425, 450, 460, 470, 475, 480, 483, 485, 490, 500, 525, 550, 600, 650, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1490]
+    },
+    "output": "CPM",
+    "values": [[
+        [0.984], [1.617], [3.089], [4.573], [5.661], [7.543], [10.382], [13.351],
+        [15.880], [18.084], [19.976], [23.050], [25.768], [28.190], [30.701],
+        [32.067], [33.618], [34.306], [35.110], [35.431], [35.727], [35.880], [35.892], [35.767],
+        [34.500], [30.906], [29.654], [28.851], [28.616], [28.602], [28.845],
+        [29.264], [29.773], [30.336], [30.937], [31.577], [32.218], [32.821]
+    ]],
+    "reference": "Dick et al. (2011), Fig. 3, solid red total calculated Cp at zero pressure",
+    "bibtex": "Dick2011",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. This is one sampled model curve, not 38 independent measurements. Its magnetic exchange parameter uses the experimental Curie temperature from Umemoto2001. No experimental markers or assessed curves from this figure are included.",
+    "source": {
+        "doi": "10.1103/PhysRevB.84.125101",
+        "snapshot_sha256": "02353cda13bfea13d2f63bf2db668b707a15d5a31643bea886e02db6c4fafa47",
+        "locator": "Fig. 3, p. 125101-5 (PDF p. 5); §§II and III.D.",
+        "table": "source-data/Dick2011-fig3-cp.csv",
+        "evidence_type": "vector-digitized theoretical total isobaric heat-capacity curve (quasiharmonic phonons and finite-temperature PAW/PBE DFT plus effective Heisenberg spin QMC)",
+        "pressure": "Zero pressure as stated in the figure caption; no pressure correction.",
+        "reference_convention": "Absolute single-phase Cp of stoichiometric Fe3C; not a formation property.",
+        "units": "kB/atom",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply the plotted value in kB/atom by 8.3145 J/(mol K) (pycalphad R); no division by four. Vector extraction and axis calibration are documented in source-data/Dick2011-cementite.md."
+    }
+}

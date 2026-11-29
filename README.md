@@ -30,3 +30,68 @@ When ESPEI loads datasets from a directory, all of the datasets are flattened an
 - `datasets/1-unary/Al/non-equilibrium-thermochemical/HM/<JSON files>`
 - `datasets/2-binary/Al-Ni/zpf/<JSON files>`
 - `datasets/2-binary/Al-Ni/equilibrium-thermochemical/SM/<JSON files>`
+
+## Potential future sources for Fe-C
+
+These are leads from the [cementite source audits](source-data/C-Fe-cementite.md)
+and related bibliography searches, not approved targets. Inspect the primary
+papers and check for shared evidence before adding data.
+
+- **Cp intervals and extra calorimetry:** Näser (1934), *Mitt.
+  Kaiser-Wilhelm-Inst. Eisenforschg.* **16**, 207–210 (Hallstedt Ref. 12;
+  Dick Ref. 49), is the priority for recovering the actual temperature
+  intervals and sample corrections. Check Seltz–McDonald–Wells (1940),
+  *Trans. AIME* **140**, 263–278, and Andes (1936), *Iowa State Coll.
+  J. Sci.* **11**, 26–28, against the existing records before adding
+  anything. Check the [Umemoto et al. companion paper](https://doi.org/10.1007/s11661-001-0024-y)
+  (Ref. 5) for exact Cp conditions, sample characterization, and overlap
+  with Fig. 3(d). Dick's calculated Cp can guide a sensitivity in the
+  20–68 K and high-temperature gaps, but is not new calorimetry.
+- **Formation Gibbs energy and entropy:** Prioritize
+  [Browning–DeWitt–Emmett (1950)](https://doi.org/10.1021/ja01165a108)
+  (Chipman Ref. 50; Meschel–Kleppa Ref. 32), Watasé (1933), *J. Chem.
+  Soc. Japan* **54**, 110–132 (Chipman Ref. 49),
+  [Maxwell–Hayes (1926)](https://doi.org/10.1021/ja01414a005) (Watasé
+  Table 1), and the related [Yap–Liu (1932)](https://doi.org/10.1039/tf9322800788).
+  Verify gas references and carbide identity, and separate primary
+  equilibria from Chipman's and Meschel–Kleppa's secondary summaries.
+- **Historical formation-energy checks:** [Roth's longer 1929 paper](https://doi.org/10.1002/srin.192901296)
+  may resolve the Roth–Doepke reference temperature and product
+  corrections; check overlap with the short paper. Other leads from
+  [Watasé's Table 1](source-data/Watase1930-cementite.md#citation-audit)
+  are Campbell (1901), *J. Iron Steel Inst.* **59**, 211–228;
+  [Schenck–Semiller–Falcke (1907)](https://doi.org/10.1002/cber.19070400268);
+  [Baykoff (1911)](https://doi.org/10.1051/metal/191108040315);
+  Ruff–Gersten ([1912](https://doi.org/10.1002/cber.19120450112),
+  [1913](https://doi.org/10.1002/cber.19130460158)); Brodie–Jennings–Hayes
+  (1926), *Trans. Am. Soc. Steel Treat.* **10**, starting p. 615; and
+  Yermilov (1911) and Schenck (1926) as cited by Watasé. A secondary
+  quote or “no measurable heat” is not a point target.
+- **Solid-phase solubilities and carbon activities:** Check
+  Darken–Gurry (1951), Smith (1946, 1948, 1953, 1962),
+  Heumann–Große-Wördemann (1959), and Smith–Darken (1959) in the
+  [Smith citation audit](source-data/Smith1959-cementite-solubility.md)
+  and Chipman and Swartz references. Other leads are
+  Gurry–Christakos–Stricker and Dijkstra (Swartz citations), and
+  Schenck–Kaiser (1960), *Arch. Eisenhüttenw.* **31**, 227–235.
+  Verify activity conventions, precipitate stress, graphite versus
+  cementite equilibrium, and use of the Smith eutectoid calibration.
+  Audit existing activity records before adding rows.
+- **High-temperature equilibria:** Benz–Elliott Table IV (austenite
+  solidus); Gurry (1942); Adcock (1937), *J. Iron Steel Inst.* **135**,
+  281; von Neumann–Schenck (1959), *Arch. Eisenhüttenw.* **30**, 477;
+  and Richardson–Dennis (1953), *Trans. Faraday Soc.* **49**, 171–180.
+  Verify the actual phases and distinguish measured solidus or
+  liquid/graphite evidence from evaluated extrapolations. Do not
+  treat Benz–Elliott's sketched liquid–cementite branch as observations.
+- **Theoretical and magnetic checks:** Dick Table I Refs. 8, 12, and 33
+  ([Jang et al.](https://doi.org/10.1016/j.commatsci.2008.08.022),
+  [Henriksson et al.](https://doi.org/10.1063/1.3026175),
+  [Fang et al.](https://doi.org/10.1103/PhysRevB.80.224108)) can be checked
+  on matching carbon-reference and zero-point conventions. Dick
+  Figs. 1–2 cite [Wood et al.](https://doi.org/10.1107/S0021889803024695),
+  [Vočadlo et al.](https://doi.org/10.1016/S0012-821X(02)00839-7),
+  [Reed–Root](https://doi.org/10.1016/S1359-6462(97)00438-7), and
+  [Duman et al.](https://doi.org/10.1063/1.1803634) for structural
+  or magnetic checks, not Cp targets. Verify sample composition and
+  applied field for magnetic measurements.

@@ -96,6 +96,11 @@ The two binder series differ appreciably, and the quoted combustion
 precision is not a formation uncertainty. The formation and combustion
 records are disabled comparisons, not Cp or standard-enthalpy targets.
 
+See the [bomb-derived formation-energy review](carbide-formation-energy-review.md)
+for a like-for-like \(\Delta_\mathrm f U\) comparison. Watasé can be
+used as a labeled historical sensitivity at 293.15 K; the Roth
+values with unknown temperatures cannot be used as model state points.
+
 ## Meschel and Kleppa (1997), Table 2
 
 Direct synthesis calorimetry gives \(\Delta_\mathrm f H^\circ =
@@ -150,6 +155,19 @@ these values; 101325 Pa is nominal, with no pressure correction.
 
 No record was created from the aggregate range Hallstedt quotes for the
 older combustion calorimetry.
+
+## Dick et al. (2011), Fig. 3 and Table I
+
+[Source audit](Dick2011-cementite.md): 38 samples of the calculated
+zero-pressure total \(C_p\) curve and six variants of the theoretical
+0 K formation Helmholtz energy are disabled. The Cp curve uses
+Umemoto's Curie temperature and is not an independent experimental
+series. The 0 K values must be distinguished by carbon reference
+and zero-point treatment; the shifted static value is not an
+independent constraint alongside Hallstedt's corrected static result.
+The 200 K-aligned free-energy curves do not supply an absolute anchor.
+See the [README source leads](../README.md#potential-future-sources-for-fe-c)
+for unprocessed references.
 
 ## Smith (1959), Table I and appendix
 

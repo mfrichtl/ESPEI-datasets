@@ -10,7 +10,7 @@
     "reference": "Watasé (1930), §4 and summary, revised formation energy",
     "bibtex": "Watase1930",
     "author": "OpenAI assistant (source transcription)",
-    "comments": "Comparison only. Custom UM_FORM is the formation energy inferred from a constant-volume bomb-calorimetry cycle at 20 degrees C, not a separately measured standard formation enthalpy. Uses the same trials as Watase1928 and Roth1929 oxide inputs; not independent of the associated combustion record or Roth's recommendation. No complete formation uncertainty is given.",
+    "comments": "Historical sensitivity only, comparable as an estimated formation internal energy at 293.15 K, not as an independently measured standard enthalpy or Gibbs energy. Uses the same trials as Watase1928 and Roth1929 oxide inputs; not independent of the associated combustion record or Roth's recommendation. The binder difference and incompletely documented reference-state reduction preclude using the quoted combustion precision as a formation uncertainty.",
     "source": {
         "doi": "10.1515/zpch-1930-14733",
         "snapshot_sha256": "24430346061712245bd8f6ac9f1f4962bc1e2626d515f6111663e81f522dcc5d",

@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 0, "T": [0]},
+    "output": "FM_FORM",
+    "values": [[[1399.037]]],
+    "reference": "Dick et al. (2011), Table I, present results, footnote c, without zero-point vibrations",
+    "bibtex": "Dick2011",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Custom FM_FORM is theoretical formation Helmholtz energy. Diamond is a benchmark reference, not the graphite formation convention.",
+    "source": {
+        "doi": "10.1103/PhysRevB.84.125101",
+        "snapshot_sha256": "02353cda13bfea13d2f63bf2db668b707a15d5a31643bea886e02db6c4fafa47",
+        "locator": "Table I, p. 125101-4 (PDF p. 4), present results, footnote c; Eq. 2 and §IV.",
+        "evidence_type": "static PAW/PBE DFT, without zero-point vibrations",
+        "reference_convention": "Ferromagnetic bcc alpha-Fe and diamond (not graphite); zero pressure.",
+        "reported_meV_per_atom": 14.5,
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply meV/atom by 96.48533212331002 J/mol atoms per meV/atom."
+    }
+}
