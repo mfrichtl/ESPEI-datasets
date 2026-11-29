@@ -130,13 +130,43 @@ Do not count them as independent evidence of the eutectoid composition
 or add the Smith anchor or Fig. 9 line B as extra Swartz observations.
 The legacy 15-row record remains available in git history (`d9f034c`).
 
-## Checks needed before using held phase-boundary records
+## Benz and Elliott (1961), Table V
 
-- **[Benz and Elliott (1961)](https://www.ceesvandevelde.eu/ironcarbondiagrams/BenzElliott1961a.htm):**
-  The reproduced revised diagram identifies the 727 °C metastable
-  eutectoid. One three-phase `ZPF` record now replaces its three pairwise
-  encodings, with the original compositions and unknown cementite endpoint
-  preserved. It is diagram-derived, not a diffusion-couple observation.
-  Verify the source series and coordinates of the six held
-  austenite–cementite rows before including them in a fit; they are not
-  the authors' austenite solidus measurements.
+The original Table V (printed p. 327, PDF page 5) verifies the
+[revised diagram](https://www.ceesvandevelde.eu/ironcarbondiagrams/BenzElliott1961a.htm).
+All six held `FCC_A1–CEMENTITE_D011` rows match the **Metastable
+γ–Cementite** column:
+
+| Temperature (°C) | Austenite carbon (wt%) |
+| ---: | ---: |
+| 1100 | 1.93 |
+| 1000 | 1.55 |
+| 911 | 1.26 |
+| 900 | 1.22 |
+| 800 | 0.94 |
+| 738 | 0.79 |
+
+These values come from the evaluated solvus in Fig. 8, based on
+R. P. Smith (1959), reference 30, and extrapolated by Benz and Elliott
+to meet their austenite solidus at the cementite eutectic. The six rows
+remain disabled for fitting: they are comparison values from the same
+evaluated curve, not independent measurements. In particular, the
+738 °C row is a point on the metastable solvus at the **stable
+graphite** eutectoid temperature, not a second cementite eutectoid.
+
+Table V also confirms the **727 °C metastable eutectoid**: 0.02 wt% C
+in ferrite and 0.765 wt% C in austenite. Keep one enabled three-phase
+`ZPF`, not the former three pairwise encodings. Neither record has a
+reported cementite composition; that endpoint remains `null`. The
+stored mole fractions in both files reproduce the printed compositions
+with the legacy masses of 12.011 g/mol C and 55.847 g/mol Fe and are
+unchanged. The stored pressure of 101325 Pa is nominal.
+
+The authors' independent austenite solidus measurements are in Table IV
+(19 accepted diffusion couples out of 21). They measured the austenite
+side only; segregation on cooling prevented a reliable liquidus
+measurement. Those data are distinct from these cementite records.
+Table V lists an evaluated metastable eutectic at 1147 °C (2.14 wt% C
+in austenite and 4.30 wt% C in liquid), but the authors state that the
+liquid–cementite solubility curve away from the eutectic is unknown
+and only sketched in Figs. 5 and 7. No liquid–cementite record was added.

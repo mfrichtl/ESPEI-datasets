@@ -8,7 +8,20 @@
     "reference": "Benz and Elliott (1961)",
     "bibtex": "Benz1961",
     "weight": 1,
-    "comments": "Non-eutectoid rows attributed to the revised diagram, not independent solidus diffusion-couple data. Held pending coordinate and source-series verification. The 1000.15 K row was transferred to the separate three-phase Benz-Elliott eutectoid record.",
+    "comments": "Comparison only: six non-eutectoid austenite-cementite solvus coordinates verified against the revised diagram in Table V. These are evaluated curve values, not independent measurements. The 727 degC eutectoid is represented separately as one three-phase record.",
+    "source": {
+        "url": "https://www.ceesvandevelde.eu/ironcarbondiagrams/BenzElliott1961a.htm",
+        "primary_pdf_sha256": "375634e431b6904886d8978a0ccef3caa1ce4324019eecb952a9f21d21af70c4",
+        "locator": "Table V, printed p. 327 (PDF page 5), Metastable gamma-Cementite column; Fig. 8 and discussion on pp. 328-329.",
+        "evidence_type": "evaluated phase-diagram solvus, not the authors' Table IV diffusion-couple solidus measurements",
+        "underlying_source": "R. P. Smith, Trans. Metall. Soc. AIME 215 (1959), p. 954 (Benz and Elliott reference 30). Benz and Elliott extrapolated the curve to the intersection of their austenite solidus and the cementite eutectic horizontal.",
+        "units": "degrees C and wt% C in austenite",
+        "stored_units": "K and carbon mole fraction in austenite",
+        "conversion": "T = degrees C + 273.15. The unchanged legacy mole fractions reproduce the printed wt% C using 12.011 g/mol C and 55.847 g/mol Fe. Cementite composition is not reported.",
+        "pressure": "101325 Pa nominal; no pressure correction.",
+        "T_degC": [1100, 1000, 911, 900, 800, 738],
+        "austenite_carbon_wt_percent": [1.93, 1.55, 1.26, 1.22, 0.94, 0.79]
+    },
     "broadcast_conditions": false,
     "output": "ZPF",
     "values": [
