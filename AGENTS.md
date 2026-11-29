@@ -1,8 +1,9 @@
 # Paper-to-dataset workflow
 
 Use this checklist when reviewing a supplied paper or verifying an existing
-record. Source ingestion is not authorization to fit, recalibrate, export,
-install, or change an approved/default data selection.
+record. New, eligible records are enabled by default. Source ingestion is
+not authorization to fit, recalibrate, export, install, change the flags of
+existing records, or revise an approved assessment's input selection.
 
 ## Verify the source
 
@@ -74,6 +75,20 @@ install, or change an approved/default data selection.
 
 ## Decide eligibility and validate
 
+- Enable new, source-verified data by default when the observation has a
+  defensible reference, state and phase assignment, and a supported
+  fitting workflow can use it. Disagreement with a model or with other
+  evidence, imperfect but interpretable measurements, and use as a
+  holdout in one study are not by themselves reasons to disable data.
+  Record caveats and shared provenance; choose fit weights and validation
+  holdouts in the assessment, not by silently filtering disagreements at
+  ingestion.
+- Use `disabled: true` only for a documented reason, such as unresolved
+  source or specimen problems, incompatible or unsupported observables,
+  or comparison records that would double-count other evidence. When
+  eligibility differs by row and loading is file-wide, preserve all raw
+  rows but separate eligible and held subsets without overlapping enabled
+  records.
 - Distinguish measurements, derived estimates, evaluated values, computed
   predictions, and DFT. DFT can be a fitting target with its actual method,
   corrections, and references recorded. Do not double-count replots,

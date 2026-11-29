@@ -4,6 +4,57 @@ The stoichiometric endmember is `FE:C` with site ratios 3:1. The
 thermochemical records store values per mole of atoms. Where 101325 Pa is
 nominal, it does not imply a pressure correction.
 
+## Default eligibility audit
+
+This audit applies the [enable-by-default ingestion rule](../AGENTS.md#decide-eligibility-and-validate)
+to the current repository, not to previous fits. Scope: the 48 binary
+JSON records that name `CEMENTITE_D011` as a phase, the companion Smith
+(1959) ferrite–austenite record, and the three Cr- and Mn-bearing
+Umemoto records. Eight are currently enabled and 44 disabled. The
+audit changes no dataset flags, historical selections, or fitted models.
+
+### Recommended changes for a future default selection
+
+| Evidence | Recommendation | Reason |
+|---|---|---|
+| Andes Table 10 `CPM`, 8 rows at 102.4–323.2 K | **Enable the existing record** for cementite Cp workflows. | Separate steel calorimetry with a documented composition extrapolation, not a replot of Seltz or direct pure-phase calorimetry. Holding it out in `cp-004` is a run decision, not a general exclusion. Keep the extrapolation caveat. |
+| Undoped Umemoto Fig. 3(d) `CPM`, 20 rows at 335–650 K | **Enable a curated subset, not the existing whole file.** | This is a measured DSC trace. Keep the nine 675–865 K rows held because of possible decomposition. Link the subset to the full archive; treat the retained samples as one trace, not 20 independent replicate experiments. No alloyed trace or separate Curie estimate belongs in this binary Cp selection. |
+| Meschel–Kleppa Table 2 `HM_FORM`, one row at 298 K | **Use in the next detached energy assessment; enable for default use once the supported 298 K workflow and bias treatment are explicit.** | Independent direct synthesis calorimetry. The approximately 5% free carbon and authors' likely-low caveat warrant sensitivity or a stated bias model, not exclusion for disagreeing with DFT. The reported SD is not a bound on that bias. Keep this 298 K observation and Hallstedt's static 0 K anchor separate; do not assume equal weights or treat the calorimetry as an entropy target. ESPEI's built-in non-equilibrium fitter drops the exact 298 K row. |
+| Mazur–Zacharko Table V `CPM`, 19 rows at 2–20 K | **Select for a dedicated low-temperature Cp workflow, not the present general default.** | Useful, distinct steel-subtraction evidence where there are no other archived Cp data. The 19 totals are one author-derived grid, not independent observations. The built-in fitter drops the entire range; a low-T model and source-level weighting or a sensitivity are needed. The integrated `DH`, `GM`, and `SM` are not extra constraints. |
+| Browning Table II `KP_FE3C_CH4_H2`, 15 runs | **Prioritize explicit use after gas-reference validation; keep the raw custom output disabled.** | Primary Gibbs-sensitive evidence. A matched methane/graphite/H₂ reference is required, and the raw quotient is not an ESPEI formation-Gibbs target. Preserve both 610.35 K runs and test run 73 separately. Do not enable Table III instead or pool it with the reduced runs. |
+
+For a Cp workflow that reads absolute `CPM` at the supplied temperatures,
+the first two recommendations would make **75 rows**: 28 Seltz, 19 Näser,
+8 Andes, and 20 Umemoto, without adding Mazur by default. This is a
+proposed input set, not a fit or a guarantee about what stock ESPEI
+consumes. For example, ESPEI 0.9.1's non-equilibrium filter leaves only
+two Andes temperatures above its 298.15 K threshold, and the standard
+non-equilibrium likelihood does not select absolute `CPM` by itself.
+Keep exact source temperatures. Replays of `cp-004` and `gibbs-001`
+check input flags as well as values; use the bundles' frozen `sources/`
+trees (or the recorded dataset revision) rather than the live dataset
+tree after a future default change. Do not rewrite those bundles.
+
+### Holds that still have a concrete reason
+
+| Records | Continue to hold because |
+|---|---|
+| Barin `CPM` and `SM`; Chipman `CPM`, `HM_FORM`, and `SM_FORM`; Hallstedt evaluated `HM_FORM` and `SM` | Handbook or assessment outputs, not independent of the calorimetry or equilibria informing them. Hallstedt's **separate static DFT** record remains enabled for workflows that support 0 K. |
+| Dick calculated `CPM` and six `FM_FORM` variants | One computed Cp curve with a shared Umemoto magnetic input; Helmholtz variants share calculations and differ in reference or zero-point convention. The printed shifted-diamond ZPE value is unresolved. Use matching variants for theory sensitivity, not as six extra anchors. |
+| Mazur `DH`, `GM`, and `SM`; Darken–Gurry's nine cementite records; Browning Table III `GM_FORM` and `HM_FORM` | Integrated or evaluated functions with reused evidence. Darken–Gurry's calculated cementite solvus uses its assessed G and Smith's activity relation; its graphite-saturated FCC reference is not elemental formation. Browning's Table III is not direct calorimetry or a new set of Gibbs observations. |
+| Smith (1959) appendix `ZPF` and `DH_SOLUTION`; Benz–Elliott six-row `ZPF` solvus | Zero-boron extrapolation with a flagged high point, derived dissolution slope with no single physical T, or an evaluated solvus relying on Smith. The one enabled Benz–Elliott eutectoid is a diagram benchmark, not independent calorimetry or a second set of solvus observations. |
+| Roth `HM_FORM` and `UM_FORM`; Watasé `UM_COMB` and `UM_FORM` | Roth has no verified reference temperature and his recommendation reuses Watasé. Watasé's 293.15 K value is formation **internal energy** with shared Hess-cycle inputs, not a standard enthalpy anchor. |
+| Undoped and Cr-bearing Umemoto `TC`; Cr- and Mn-bearing Umemoto `CPM` | `TC` is a custom observable with no independent transition determination to add to the DSC trace; alloyed Cp needs a supported mixed-metal cementite model, not a binary substitution. |
+
+Keep the existing Seltz and secondary Näser `CPM` records eligible with
+their provenance caveats. Keep the four enabled cementite `ZPF` records
+and the companion Smith ferrite–austenite `ZPF`. In particular, Swartz
+constrains solvus shape with a shared eutectoid calibration; it does not
+independently establish the eutectoid composition. The retired duplicate
+handbook records and the synthetic Frichtl `.bak` trial are not
+candidates for enabling. Smith (1946) gas/solution records are a
+separate BCC/FCC source audit; they do not directly observe cementite.
+
 ## Heat capacity and entropy
 
 - **Seltz and Näser:** The default cementite `CPM` selection contains only
