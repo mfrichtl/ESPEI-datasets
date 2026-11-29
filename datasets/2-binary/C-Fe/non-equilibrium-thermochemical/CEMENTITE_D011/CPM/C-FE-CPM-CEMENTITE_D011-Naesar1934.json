@@ -24,7 +24,20 @@
     "reference": "Naeser (1934)",
     "bibtex": "Naesar1934",
     "weight": 1,
-    "comments": "Values from Figure 1 of Hallstedt2010. I could not find the original reference.",
+    "comments": "Existing digitization checked against the Naeser 1934 diamond markers in Hallstedt et al. (2010), Fig. 1. The plotted values can be used as secondary point Cp estimates, not as raw interval-average measurements. The primary report and original calorimetric intervals were not verified. The stored digits retain the digitization; they do not indicate measurement precision.",
+    "source": {
+        "doi": "10.1016/j.calphad.2010.01.004",
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0364591610000052-gr1.jpg",
+        "locator": "Hallstedt et al. (2010), Fig. 1, Naeser 1934 diamond markers only",
+        "snapshot_sha256": "7f61775bbe21a42eb29d67cc44a339f13ebd32b417a79578a102d6162bc190fc",
+        "original_citation": "G. Naeser, Mitt. Kaiser-Wilhelm-Inst. Eisenforschg. 16 (1934), pp. 207–210",
+        "evidence_type": "experiment-derived, secondary graphical estimates of point Cp",
+        "units": "J/(mol Fe3C K) in figure",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Figure ordinates divided by four atoms per Fe3C.",
+        "pressure": "101325 Pa is nominal; source pressure is not specified in the figure.",
+        "reference_convention": "Absolute heat capacity, not formation heat capacity or enthalpy increment."
+    },
     "output": "CPM",
     "values": [
         [
