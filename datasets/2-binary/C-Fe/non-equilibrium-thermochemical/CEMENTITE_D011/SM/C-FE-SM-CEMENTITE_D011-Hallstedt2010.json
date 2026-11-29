@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [298.15]},
+    "output": "SM",
+    "values": [[[26.20]]],
+    "reference": "Hallstedt et al. (2010), Section 4",
+    "bibtex": "Hallstedt2010",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. The reported standard entropy is from Hallstedt's thermodynamic evaluation, which uses Seltz, Naeser and Mazur-Zacharko heat capacities and is constrained to preserve Gustafson's high-temperature metastable equilibria. It is not independent of the cementite heat-capacity evidence and is not a default entropy anchor.",
+    "source": {
+        "doi": "10.1016/j.calphad.2010.01.004",
+        "snapshot_sha256": "99405627ceabd64305faee044187e184644cc7cfc8b04b2f204dcd0bb997544f",
+        "locator": "Section 4, printed p. 131 (PDF page 3), standard entropy at 298.15 K.",
+        "evidence_type": "thermodynamic evaluation",
+        "units": "J/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Divide by four atoms per Fe3C.",
+        "raw_values": [104.8],
+        "pressure": "The reported value does not specify pressure. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "Absolute standard molar entropy of stoichiometric Fe3C, not formation entropy or an entropy increment. Preserve the published value without adjusting for the evaluation's small residual entropy at 0 K."
+    }
+}

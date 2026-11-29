@@ -76,6 +76,49 @@ disabled by default for explicit calibration review. It supplies one
 enthalpy anchor, not an entropy anchor. See the
 [full carbide-source notes](Meschel1997-carbides.md).
 
+## Hallstedt et al. (2010), Sections 3–5
+
+[Hallstedt et al.](https://doi.org/10.1016/j.calphad.2010.01.004) report the
+following cementite quantities. All three records are disabled by default.
+
+| Evidence | Temperature (K) | Reported per mol Fe₃C | Stored per mol atoms |
+| --- | ---: | ---: | ---: |
+| Evaluated absolute \(S^\circ\) | 298.15 | 104.8 J/K | 26.20 J/K |
+| Evaluated \(\Delta_\mathrm f H^\circ\) | 0, 298.15 | +23.5, +27.0 kJ | +5875, +6750 J |
+| Reference-corrected static DFT formation energy | 0 | ≈+8 kJ | ≈+2000 J |
+
+The values are transcribed from the text, not calculated from Table 1 or
+digitized from either figure. Both formation records use α-Fe and graphite
+at the listed temperature. The source does not specify a pressure for
+these values; 101325 Pa is nominal, with no pressure correction.
+
+- The assessed entropy and enthalpies come from one evaluation. It uses
+  Seltz, Näser, and Mazur–Zacharko heat capacities and preserves
+  Gustafson's high-temperature metastable equilibria. The published
+  entropy is not adjusted for the evaluation's small residual entropy
+  at 0 K. Setting the entropy offset with this value would be an
+  evaluation-informed sensitivity, not an independent calibration.
+- The DFT result uses the calculated diamond energy and a calorimetric
+  diamond-minus-graphite correction (2.4 kJ/mol C, after Berman and
+  Simon), neglecting zero-point vibrations. The raw graphite- and
+  diamond-referenced DFT results are method metadata only. Use the
+  reported rounded corrected value, not a recomputation from rounded
+  inputs.
+- Fig. 1 supplies the existing secondary Näser record; the Seltz and
+  Andes series already have separate source records. Fig. 2 repeats
+  the Meschel–Kleppa result; retain the primary paper's 298 K and
+  direct-synthesis provenance. The paper's eutectoid and eutectic
+  numbers are calculated predictions, not new `ZPF` observations.
+
+Primary-source priorities are Mazur and Zacharko (1969), *Acta Phys.
+Polon.* **35**, 91–99 (2–20 K heat capacity; cited through Hultgren);
+R. P. Smith (1959), *Trans. Metall. Soc. AIME* **215**, 954–957
+(austenite–cementite solubility underlying Benz–Elliott's evaluated
+boundary); and [Umemoto et al. (2001)](https://doi.org/10.1016/S1359-6462(01)01016-8)
+(Curie temperature and another heat-capacity series). No records were
+created from those secondary citations or from the aggregate range
+Hallstedt quotes for the older combustion calorimetry.
+
 ## Mehl and Wells (1937), Tables 4 and 5
 
 [The original paper](https://www.onemine.org/documents/papers-constitution-of-high-purity-iron-carbon-alloys-with-discussion-)

@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0, 298.15]},
+    "output": "HM_FORM",
+    "values": [[[5875], [6750]]],
+    "reference": "Hallstedt et al. (2010), Section 4",
+    "bibtex": "Hallstedt2010",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Both values come from the same thermodynamic evaluation as the Hallstedt2010 SM record, not independent measurements. The evaluation preserves Gustafson's high-temperature metastable equilibria. These are the authors' rounded reported values, not a new calculation from Table 1.",
+    "source": {
+        "doi": "10.1016/j.calphad.2010.01.004",
+        "snapshot_sha256": "99405627ceabd64305faee044187e184644cc7cfc8b04b2f204dcd0bb997544f",
+        "locator": "Section 4, printed p. 131 (PDF page 3), and Section 5 and Fig. 2, p. 132 (PDF page 4).",
+        "evidence_type": "thermodynamic evaluation",
+        "units": "kJ/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply by 1000 J/kJ and divide by four atoms per Fe3C.",
+        "raw_values": [23.5, 27.0],
+        "pressure": "The reported values do not specify pressure. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "3 Fe(BCC_A2) + C(graphite) -> Fe3C(s), all at the listed temperature. Fig. 2 solid curve: Hallstedt's evaluated descriptions of cementite, alpha-Fe and graphite, including the low-temperature extensions of the elemental descriptions. Not H(Fe3C) minus the elemental enthalpies at 298.15 K for the 0 K row."
+    }
+}

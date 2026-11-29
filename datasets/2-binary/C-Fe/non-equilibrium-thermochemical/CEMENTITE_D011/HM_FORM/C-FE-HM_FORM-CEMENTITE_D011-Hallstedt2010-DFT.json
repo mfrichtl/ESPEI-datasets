@@ -1,0 +1,30 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0]},
+    "output": "HM_FORM",
+    "values": [[[2000]]],
+    "reference": "Hallstedt et al. (2010), Section 3 and Fig. 2",
+    "bibtex": "Hallstedt2010",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Theoretical comparison only. HM_FORM stores the authors' rounded, graphite-corrected static formation energy as their 0 K formation-enthalpy estimate. This is not calorimetry and neglects zero-point vibrational contributions. The uncorrected results are method context, not additional observations.",
+    "source": {
+        "doi": "10.1016/j.calphad.2010.01.004",
+        "snapshot_sha256": "99405627ceabd64305faee044187e184644cc7cfc8b04b2f204dcd0bb997544f",
+        "locator": "Section 3, printed p. 130 (PDF page 2), Eqs. 7 and 8 and the following reference correction; Fig. 2 open circle, p. 132 (PDF page 4).",
+        "evidence_type": "static DFT (PAW/PBE) with a calorimetric carbon reference correction",
+        "units": "kJ/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply the authors' reported corrected value by 1000 J/kJ and divide by four atoms per Fe3C. Do not recompute it from the rounded method values.",
+        "raw_values": [8],
+        "pressure": "No experimental pressure. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "3 ferromagnetic bcc Fe + C(graphite) -> ferromagnetic Fe3C at 0 K. The graphite reference is derived from the DFT diamond energy using the authors' calorimetric correction.",
+        "uncorrected_graphite_kJ_per_mol_Fe3C": 18,
+        "uncorrected_diamond_kJ_per_mol_Fe3C": 6,
+        "diamond_minus_graphite_kJ_per_mol_C": 2.4,
+        "correction_source": "Berman and Simon (1955), Hallstedt et al. reference 29, DOI 10.1002/bbpc.19550590503."
+    }
+}
