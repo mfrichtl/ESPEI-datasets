@@ -1,0 +1,31 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]},
+    "output": "DH",
+    "values": [[[0.003125], [0.0073], [0.01375], [0.02425], [0.037175], [0.055], [0.078], [0.10855], [0.147], [0.195425], [0.25525], [0.329], [0.41825], [0.52625], [0.654], [0.80625], [0.99075], [1.216], [1.494]]],
+    "reference": "Mazur and Zacharko (1969), Table VI",
+    "bibtex": "Mazur1969",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Enthalpy increments derived from the same heat capacity as the Mazur1969 CPM record. The apparent missing leading digit in the 12 K entry is reconstructed from the thermodynamic identity using the adjacent columns at 12 K; the printed text is preserved separately. Other enthalpy entries are unchanged.",
+    "source": {
+        "snapshot_sha256": "c9a1eca43fb80162745fb8414f7c46aa0dd8d42c4d02ce9dfc767f6222320960",
+        "locator": "Table VI, printed p. 98 (PDF page 8), H-H0 column; integration convention on p. 99.",
+        "evidence_type": "enthalpy increments derived by graphical integration of heat capacity",
+        "table": "source-data/Mazur1969-cementite-tables-V-VI.csv",
+        "units": "mJ/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Divide by 1000 mJ/J and four atoms per Fe3C.",
+        "pressure": "Pressure not specified for this estimate. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "H_Fe3C(T) - H_Fe3C(0 K). Not relative to the elemental reference phases or to 298.15 K.",
+        "reconstructed_row": {
+            "T_K": 12,
+            "printed_value": "021",
+            "reconstructed_mJ_per_mol_Fe3C": 1021,
+            "reason": "T*(S-u) = 12*(139.32-54.24) = 1020.96 mJ/mol Fe3C, where u is the positive tabulated free-energy function. Rounded to the table's integer precision at this temperature."
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]},
+    "output": "CPM",
+    "values": [[[0.0033475], [0.005435], [0.0080225], [0.01128], [0.0153675], [0.0204525], [0.0267], [0.0343], [0.043375], [0.054125], [0.0667], [0.081275], [0.098025], [0.1171], [0.13865], [0.166575], [0.203075], [0.24745], [0.30925]]],
+    "reference": "Mazur and Zacharko (1969), Table V",
+    "bibtex": "Mazur1969",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Low-temperature Cp estimates for explicit selection. The 19 rows are an author-calculated grid from steel calorimetry and an Armco iron subtraction, not 19 independent measurements on isolated cementite. Use the total column as printed, not a sum of rounded electronic and lattice columns. Kept out of the default reviewed Cp selection pending a dedicated low-temperature review. The Table VI records derive from this same heat-capacity description.",
+    "source": {
+        "snapshot_sha256": "c9a1eca43fb80162745fb8414f7c46aa0dd8d42c4d02ce9dfc767f6222320960",
+        "locator": "Table V, printed p. 96 (PDF page 6), total C column; derivation on pp. 93-96.",
+        "evidence_type": "author-derived heat capacity from bulk steel calorimetry",
+        "tables": [
+            "source-data/Mazur1969-steel-specimens-tables-I-III.csv",
+            "source-data/Mazur1969-cementite-table-IV.csv",
+            "source-data/Mazur1969-cementite-tables-V-VI.csv"
+        ],
+        "units": "mJ/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Divide by 1000 mJ/J and four atoms per Fe3C.",
+        "pressure": "Pressure not specified for this estimate. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "Total heat capacity of stoichiometric cementite, not a formation heat capacity or a separate lattice or electronic contribution.",
+        "low_temperature_formula": "For 2-15 K the authors give C = 6.25*T + 0.111*T^3 in mJ/(mol Fe3C K). The lattice coefficient varies above about 15 K; no extrapolation beyond the tabulated range is included.",
+        "table_note": "At 18 K the printed components (112.5 and 669.8) sum to 782.3, not the printed total of 812.3 mJ/(mol Fe3C K). The total minus the electronic contribution is 699.8, consistent with the range of lattice coefficients from Table IV at 18 K. The source CSV preserves both the printed total and the printed components."
+    }
+}

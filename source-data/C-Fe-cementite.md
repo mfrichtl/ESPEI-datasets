@@ -13,6 +13,10 @@ nominal, it does not imply a pressure correction.
   The Näser record cites the figure's paper; the original 1934 citation
   remains in its source metadata. The disabled Andes values can be selected
   explicitly for a sensitivity comparison.
+- **Mazur and Zacharko:** [Tables I–VI](Mazur1969-cementite.md) add derived
+  2–20 K cementite heat capacities and the authors' integrated functions.
+  Select the heat capacities explicitly for low-temperature review; do
+  not treat all four properties as independent data.
 - **Barin:** The `CPM` and `SM` `Barin1989` files transcribe the solid portion
   of the [1989 Fe₃C table, printed p. 544](https://archive.org/download/thermochemicalda0000bari/page/n647/mode/1up).
   Raw values are preserved in their source metadata; the stored quantities
@@ -114,11 +118,12 @@ these values; 101325 Pa is nominal, with no pressure correction.
   direct-synthesis provenance. The paper's eutectoid and eutectic
   numbers are calculated predictions, not new `ZPF` observations.
 
-Primary-source priorities are Mazur and Zacharko (1969), *Acta Phys.
-Polon.* **35**, 91–99 (2–20 K heat capacity; cited through Hultgren);
-R. P. Smith (1959), *Trans. Metall. Soc. AIME* **215**, 954–957
-(austenite–cementite solubility underlying Benz–Elliott's evaluated
-boundary); and [Umemoto et al. (2001)](https://doi.org/10.1016/S1359-6462(01)01016-8)
+The original [Mazur–Zacharko paper](Mazur1969-cementite.md) is now
+transcribed. Other primary-source leads are
+[R. P. Smith (1959)](https://archive.org/details/transactions-metallurgical-society-of-aime_1959-12_215_6),
+pp. 954–957 (austenite–cementite solubility underlying Benz–Elliott's
+evaluated boundary), and
+[Umemoto et al. (2001)](https://doi.org/10.1016/S1359-6462(01)01016-8)
 (Curie temperature and another heat-capacity series). No records were
 created from those secondary citations or from the aggregate range
 Hallstedt quotes for the older combustion calorimetry.

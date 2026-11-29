@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]},
+    "output": "SM",
+    "values": [[[0.0031525], [0.0049125], [0.00682], [0.0090575], [0.0114425], [0.01417], [0.017305], [0.0208775], [0.0249425], [0.02958], [0.03483], [0.040735], [0.04734], [0.0547125], [0.0629175], [0.071605], [0.0820775], [0.094205], [0.10842]]],
+    "reference": "Mazur and Zacharko (1969), Table VI",
+    "bibtex": "Mazur1969",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Integrated from the same heat capacity as the Mazur1969 CPM record, including the authors' 0-2 K extrapolation. Not independent entropy measurements or a 298.15 K entropy anchor.",
+    "source": {
+        "snapshot_sha256": "c9a1eca43fb80162745fb8414f7c46aa0dd8d42c4d02ce9dfc767f6222320960",
+        "locator": "Table VI, printed p. 98 (PDF page 8), S column; integration convention on p. 99.",
+        "evidence_type": "entropy derived by graphical integration of C/T",
+        "table": "source-data/Mazur1969-cementite-tables-V-VI.csv",
+        "units": "mJ/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Divide by 1000 mJ/J and four atoms per Fe3C.",
+        "pressure": "Pressure not specified for this estimate. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "Absolute entropy of cementite, with S(0 K) = 0 implied by integration from 0 K. Not an entropy of formation."
+    }
+}

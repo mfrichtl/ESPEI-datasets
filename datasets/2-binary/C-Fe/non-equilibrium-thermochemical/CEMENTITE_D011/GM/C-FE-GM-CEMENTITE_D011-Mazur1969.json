@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]},
+    "output": "GM",
+    "values": [[[-0.00318], [-0.00744], [-0.01353], [-0.0210375], [-0.031605], [-0.04424], [-0.06044], [-0.0793575], [-0.102425], [-0.129965], [-0.16272], [-0.2005575], [-0.24451], [-0.29445], [-0.35268], [-0.41106], [-0.486675], [-0.573895], [-0.6744]]],
+    "reference": "Mazur and Zacharko (1969), Table VI",
+    "bibtex": "Mazur1969",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only with a cementite 0 K enthalpy reference; not a Gibbs energy of formation or a standard element reference target. The positive printed free-energy column is the negative of (G-H0)/T despite its heading. Use the printed magnitudes, not a fresh subtraction of the rounded enthalpy and entropy columns.",
+    "source": {
+        "snapshot_sha256": "c9a1eca43fb80162745fb8414f7c46aa0dd8d42c4d02ce9dfc767f6222320960",
+        "locator": "Table VI, printed p. 98 (PDF page 8), positive column headed (F-H0)/T; discussion on p. 99.",
+        "evidence_type": "free-energy function derived from integrated heat capacity",
+        "table": "source-data/Mazur1969-cementite-tables-V-VI.csv",
+        "units": "mJ/(mol Fe3C K)",
+        "stored_units": "J/mol atoms",
+        "conversion": "The printed positive values agree with S-(H-H0)/T, not the sign in the heading. Multiply the printed column by -T, then divide by 1000 mJ/J and four atoms per Fe3C.",
+        "pressure": "Pressure not specified for this estimate. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "G_Fe3C(T) - H_Fe3C(0 K), with G=H-TS for the authors' tabulated thermodynamic functions. Compare after explicitly subtracting the phase's own 0 K enthalpy."
+    }
+}
