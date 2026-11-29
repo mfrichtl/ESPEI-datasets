@@ -54,7 +54,12 @@ papers and check for shared evidence before adding data.
   [Maxwell–Hayes (1926)](https://doi.org/10.1021/ja01414a005) (Watasé
   Table 1), and the related [Yap–Liu (1932)](https://doi.org/10.1039/tf9322800788).
   Verify gas references and carbide identity, and separate primary
-  equilibria from Chipman's and Meschel–Kleppa's secondary summaries.
+  equilibria from Chipman's and Meschel–Kleppa's secondary summaries and
+  the [Darken–Gurry (1951) evaluation](source-data/DarkenGurry1951-cementite.md).
+  Other leads are Näser (1934), vol. 16, p. 1 (formation enthalpy, not his
+  p. 207 calorimetry); [Schwarz–Ulich (1936)](https://doi.org/10.1002/srin.193600794)
+  (check overlap with Näser); and [Lee–Simkovich (1988)](https://doi.org/10.1007/BF02645214)
+  (check method, reference states, and use of Browning et al.).
 - **Historical formation-energy checks:** [Roth's longer 1929 paper](https://doi.org/10.1002/srin.192901296)
   may resolve the Roth–Doepke reference temperature and product
   corrections; check overlap with the short paper. Other leads from
@@ -68,7 +73,7 @@ papers and check for shared evidence before adding data.
   Yermilov (1911) and Schenck (1926) as cited by Watasé. A secondary
   quote or “no measurable heat” is not a point target.
 - **Solid-phase solubilities and carbon activities:** Check
-  Darken–Gurry (1951), Smith (1946, 1948, 1953, 1962),
+  Wells (1938), Gurry (1942) and Smith (1946, 1948, 1953, 1962),
   Heumann–Große-Wördemann (1959), and Smith–Darken (1959) in the
   [Smith citation audit](source-data/Smith1959-cementite-solubility.md)
   and Chipman and Swartz references. Other leads are
@@ -76,7 +81,19 @@ papers and check for shared evidence before adding data.
   Schenck–Kaiser (1960), *Arch. Eisenhüttenw.* **31**, 227–235.
   Verify activity conventions, precipitate stress, graphite versus
   cementite equilibrium, and use of the Smith eutectoid calibration.
-  Audit existing activity records before adding rows.
+  Audit existing activity and graphite-solvus records before adding rows.
+  The Darken–Gurry Table IV graphite column samples a curve based on Wells,
+  Gurry and Smith; the paired cementite solvus and activities are calculated
+  and should not be counted as independent measurements.
+- **Cementite heat content:** Check Umino (1926), series 1, **15**, p. 331,
+  and Umino (1935), series 1, **23**, p. 665, *Sci. Repts. Tohoku Imp.
+  Univ.*, for high-temperature quench enthalpies and their alloy corrections.
+  Kelley, U.S. Bureau of Mines Bull. 476 (1949), and Darken–Gurry reuse
+  Umino and Näser; check their source overlap rather than counting another
+  Cp series. Check Andes (1936), Iowa State College **11**, p. 26 as cited,
+  against the existing thesis evidence. Darken–Smith (1951) and Rossini
+  et al., NBS Circular 461 (1947), are leads for the unary energy references
+  used in this evaluation, not new cementite data.
 - **High-temperature equilibria:** Benz–Elliott Table IV (austenite
   solidus); Gurry (1942); Adcock (1937), *J. Iron Steel Inst.* **135**,
   281; von Neumann–Schenck (1959), *Arch. Eisenhüttenw.* **30**, 477;
@@ -84,6 +101,11 @@ papers and check for shared evidence before adding data.
   Verify the actual phases and distinguish measured solidus or
   liquid/graphite evidence from evaluated extrapolations. Do not
   treat Benz–Elliott's sketched liquid–cementite branch as observations.
+  Check Ruer–Goerens (1917), *Ferrum* **14**, p. 161, and Kasé (1930),
+  *Sci. Repts. Tohoku Imp. Univ.* series 1, **19**, p. 17 (Darken–Gurry
+  Table II; also discussed by Epstein, 1936), for paired eutectic
+  temperatures, compositions, and heating versus cooling. The preliminary
+  Darken–Filer result has no resolved primary citation.
 - **Theoretical and magnetic checks:** Dick Table I Refs. 8, 12, and 33
   ([Jang et al.](https://doi.org/10.1016/j.commatsci.2008.08.022),
   [Henriksson et al.](https://doi.org/10.1063/1.3026175),

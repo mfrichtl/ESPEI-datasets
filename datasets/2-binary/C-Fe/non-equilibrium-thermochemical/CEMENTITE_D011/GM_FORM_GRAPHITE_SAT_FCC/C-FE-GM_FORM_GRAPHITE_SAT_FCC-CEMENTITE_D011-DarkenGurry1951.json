@@ -1,0 +1,29 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [1000, 1100, 1200, 1300, 1400]},
+    "output": "GM_FORM_GRAPHITE_SAT_FCC",
+    "values": [[[255.224], [161.084], [92.048], [56.484], [69.036]]],
+    "reference": "Darken and Gurry (1951), Table IV, graphite-saturated gamma reference",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Custom chemical-potential reference; not standard formation from pure elements and not independent of the Table IV graphite solvus, Smith activity relation, or calculated cementite solvus.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table IV, printed p. 1018 (PDF page 4), From γ Fe Sat'd with Graphite column and † footnote; gamma portion of Fig. 6. Use printed K.",
+        "evidence_type": "evaluated metastability relative to graphite and graphite-saturated austenite",
+        "units": "cal/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C.",
+        "pressure": "Not given for the assessment; 101325 Pa is nominal.",
+        "reference_convention": "G_Fe3C per mol atoms minus 0.75 μ_Fe in FCC_A1 evaluated at the listed graphite-saturation compositions, minus 0.25 G_C in graphite, all at the same T. The reference uses the Fe partial molar Gibbs energy, not the average Gibbs energy of the FCC solution.",
+        "reference_austenite_carbon_wt_percent": [0.64, 0.95, 1.27, 1.59, 1.92],
+        "reference_austenite_X_C": [0.029077566341, 0.042690065350, 0.056432916345, 0.069872383772, 0.083424593636],
+        "reference_composition_conversion": "w = wt% C / 100; X_C = (w/12.011)/[(w/12.011)+((1-w)/55.845)] using g/mol.",
+        "raw_values": [244, 154, 88, 54, 66]
+    }
+}

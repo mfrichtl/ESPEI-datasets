@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [298]},
+    "output": "SM",
+    "values": [[[26.06632]]],
+    "reference": "Darken and Gurry (1951), Table III, This computation",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Absolute cementite entropy from the equilibrium-informed integrated function, not an independently measured absolute entropy and not the formation entropy.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table III, printed p. 1017 (PDF page 3), S298(cementite) column.",
+        "evidence_type": "evaluated absolute entropy",
+        "units": "cal/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C.",
+        "pressure": "Not given for the assessment; 101325 Pa is nominal.",
+        "reference_convention": "Absolute entropy S_Fe3C(298 K) from the corrected phase free-energy function.",
+        "raw_values": [24.92]
+    }
+}

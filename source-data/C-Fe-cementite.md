@@ -169,6 +169,20 @@ The 200 K-aligned free-energy curves do not supply an absolute anchor.
 See the [README source leads](../README.md#potential-future-sources-for-fe-c)
 for unprocessed references.
 
+## Darken and Gurry (1951), Tables I–IV and Fig. 5
+
+The [source audit and raw tables](DarkenGurry1951-cementite.md) distinguish
+the authors' evaluation from its underlying gas equilibria, calorimetry,
+activities, and phase boundaries. The assessed formation enthalpy is
+**+5.349 kJ/mol atoms at 0 K** and **+6.256 kJ/mol atoms at 298 K**;
+the assessed formation Gibbs energies from α-Fe and graphite at
+298, 600 and 800 K are **+4.979, +3.050 and +1.545 kJ/mol atoms**.
+All are disabled comparisons, not independent formation anchors.
+The separate graphite-solubility column samples a literature curve;
+the cementite solvus and associated activities are calculated from that
+curve, Smith's activity model, and the assessed cementite energetics.
+Keep pure γ-Fe and graphite-saturated austenite references distinct.
+
 ## Smith (1959), Table I and appendix
 
 [Source audit and table transcription](Smith1959-cementite-solubility.md):

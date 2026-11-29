@@ -1,0 +1,33 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "CEMENTITE_D011"],
+    "conditions": {"P": 101325, "T": [1000, 1100, 1200, 1300, 1400]},
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "values": [
+        [["FCC_A1", ["C"], [0.032619201031]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.045290430973]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.057705597129]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.070702506370]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.085046585018]], ["CEMENTITE_D011", ["C"], [null]]]
+    ],
+    "reference": "Darken and Gurry (1951), Table IV, calculated cementite solvus",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Calculated solvus from the authors' Gibbs function, the graphite solvus, and Smith's activity relation. Neither these compositions nor the paired calculated activities are new measurements. The 1000 K entry is not a three-phase eutectoid measurement.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table IV, printed p. 1018 (PDF page 4), Calculated Solubility of Cementite in Austenite and paired a_C column; Fig. 1 calculated curve. Use printed K.",
+        "evidence_type": "calculated metastable solvus, not the Mehl–Wells observations plotted in Fig. 1",
+        "units": "K and wt% C in austenite",
+        "stored_units": "K and carbon mole fraction in austenite",
+        "conversion": "w = wt% C / 100; X_C = (w/12.011)/[(w/12.011)+((1-w)/55.845)] using g/mol. No separate cementite composition is tabulated.",
+        "pressure": "Not given for the table; 101325 Pa is nominal.",
+        "T_degC_as_printed": [727, 827, 927, 1027, 1127],
+        "austenite_carbon_wt_percent": [0.72, 1.01, 1.30, 1.61, 1.96],
+        "austenite_carbon_activity_relative_to_graphite": [1.146, 1.085, 1.046, 1.027, 1.032],
+        "activity_note": "Dimensionless calculated a_C with graphite standard state; printed terminal digits are subscripted. Kept paired with the calculated solvus, not loaded as independent activity observations."
+    }
+}

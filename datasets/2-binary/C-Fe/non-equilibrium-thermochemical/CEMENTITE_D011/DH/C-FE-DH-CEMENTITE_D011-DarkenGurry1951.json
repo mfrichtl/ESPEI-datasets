@@ -1,0 +1,30 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0, 273.16, 298.16, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000]},
+    "output": "DH",
+    "values": [[
+        [0], [3869.154], [4528.134], [4577.296], [7346.058], [10409.792], [13332.316],
+        [16162.792], [19087.408], [22042.358], [25052.746], [28178.194], [31423.932],
+        [34690.590], [37985.490], [41325.368], [44710.224], [48084.620], [51474.706], [54913.954], [58364.708]
+    ]],
+    "reference": "Darken and Gurry (1951), Table I, enthalpy increment",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only; evaluated from Seltz–McDonald–Wells, Näser, and Umino (including Darken–Gurry's recalculation). Includes low-temperature and high-temperature extrapolation, not new heat capacity or formation data.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table I, printed p. 1015 (PDF page 1), H°−H°(0) column; enthalpy discussion on pp. 1015–1016.",
+        "evidence_type": "evaluated cementite heat content",
+        "units": "cal/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C.",
+        "pressure": "Not given for the table; 101325 Pa is nominal.",
+        "reference_convention": "H_Fe3C(T)−H_Fe3C(0), not formation enthalpy. Zero is the reference by definition.",
+        "raw_values": [0, 3699, 4329, 4376, 7023, 9952, 12746, 15452, 18248, 21073, 23951, 26939, 30042, 33165, 36315, 39508, 42744, 45970, 49211, 52499, 55798]
+    }
+}

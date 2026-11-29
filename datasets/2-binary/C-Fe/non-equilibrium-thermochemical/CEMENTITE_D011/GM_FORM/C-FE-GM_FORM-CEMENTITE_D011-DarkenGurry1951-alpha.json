@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [298, 600, 800]},
+    "output": "GM_FORM",
+    "values": [[[4978.960], [3050.136], [1544.942]]],
+    "reference": "Darken and Gurry (1951), Table III, This computation",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Numerically useful formation Gibbs values from one evaluation, not three independent gas-equilibrium observations or independent of the H and S in Table III. Other rows are secondary comparisons, not imported as primary records.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table III, printed p. 1017 (PDF page 3), ΔF298, ΔF600 and ΔF800 columns.",
+        "evidence_type": "evaluated formation Gibbs energy, informed mainly by Browning–DeWitt–Emmett and the eutectic separation",
+        "units": "cal/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C. F denotes free energy at constant pressure.",
+        "pressure": "Not given for the assessment; 101325 Pa is nominal.",
+        "reference_convention": "3 Fe(pure alpha, BCC_A2) + C(graphite) → Fe3C, at each listed temperature. Not the gamma references in Table IV.",
+        "raw_values": [4760, 2916, 1477]
+    }
+}

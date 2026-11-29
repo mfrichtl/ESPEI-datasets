@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0, 298]},
+    "output": "HM_FORM",
+    "values": [[[5349.244], [6256.126]]],
+    "reference": "Darken and Gurry (1951), Fig. 5 intercept and Table III, This computation",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. The zero-temperature intercept and the 298 K value belong to one assessment. Neither is direct calorimetry or an independent constraint alongside the authors' other evaluated records.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Fig. 5 and accompanying text and Table III, printed p. 1017 (PDF page 3); summary p. 1018. Keep the Table III subscript 298 as written.",
+        "evidence_type": "evaluated formation enthalpy using heat contents, gas equilibria and Fe–C phase boundaries; most weight on Browning–DeWitt–Emmett and the eutectic separation",
+        "units": "cal/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C.",
+        "pressure": "Not given for the assessment; 101325 Pa is nominal.",
+        "reference_convention": "3 Fe(pure alpha, BCC_A2) + C(graphite) → Fe3C, at each listed temperature.",
+        "raw_values": [5114, 5981]
+    }
+}

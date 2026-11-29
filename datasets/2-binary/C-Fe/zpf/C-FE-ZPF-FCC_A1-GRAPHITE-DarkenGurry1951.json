@@ -1,0 +1,32 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "conditions": {"P": 101325, "T": [1000, 1100, 1200, 1300, 1400]},
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "values": [
+        [["FCC_A1", ["C"], [0.029077566341]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.042690065350]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.056432916345]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.069872383772]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.083424593636]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Darken and Gurry (1951), Table IV, graphite solvus",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. The column labeled observed is read from a graphite solubility curve based on Wells, Gurry, and Smith (Fig. 1); not five new experiments. Keep GRAPHITE as the existing ESPEI dataset phase label. Map explicitly to GRAPHITE_A9 when comparing with LC-steels.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table IV, printed p. 1018 (PDF page 4), Observed Solubility of Graphite in Austenite; Fig. 1, p. 1015 (PDF page 1). Use printed K.",
+        "evidence_type": "tabulated compilation curve on a graphite-saturated austenite boundary",
+        "units": "K and wt% C in austenite",
+        "stored_units": "K and carbon mole fraction in austenite",
+        "conversion": "w = wt% C / 100; X_C = (w/12.011)/[(w/12.011)+((1-w)/55.845)] using g/mol. No separate graphite composition is tabulated.",
+        "pressure": "Not given for the table; 101325 Pa is nominal.",
+        "underlying_sources": ["Wells1938", "Gurry1942", "Smith1946"],
+        "T_degC_as_printed": [727, 827, 927, 1027, 1127],
+        "austenite_carbon_wt_percent": [0.64, 0.95, 1.27, 1.59, 1.92]
+    }
+}

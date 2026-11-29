@@ -1,0 +1,31 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0, 298.16, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000]},
+    "output": "GM_H0_T",
+    "values": [[
+        [0], [-10.883630], [-10.975678], [-15.823888], [-20.191984], [-24.130174],
+        [-27.624860], [-30.760768], [-33.609026], [-36.219842], [-38.632964],
+        [-40.887094], [-43.004198], [-44.998920], [-46.885904], [-48.676656],
+        [-50.380590], [-52.005028], [-53.559384], [-55.047842]
+    ]],
+    "reference": "Darken and Gurry (1951), Table I, reduced free-energy function",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only; custom output (G_Fe3C(T)−H_Fe3C(0))/T, not GM, entropy or formation Gibbs energy. T=0 preserves the printed limit, not a point to evaluate by dividing by zero. The 273.16 K cell is blank and omitted.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table I, printed p. 1015 (PDF page 1), −(F°−H°(0))/T; Eqs. (1)–(4), Fig. 5 and discussion, pp. 1016–1018.",
+        "evidence_type": "evaluated isobaric free-energy function from the same heat contents as the DH record, with a fitted entropy correction of 0.952 cal/(mol Fe3C K) to the integral above room temperature",
+        "units": "cal/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Reverse the explicitly printed minus sign, multiply by 4.184 J/cal, and divide by four atoms per Fe3C.",
+        "pressure": "Not given for the table; 101325 Pa is nominal.",
+        "reference_convention": "Phase Gibbs function relative to cementite's own 0 K enthalpy, divided by T. F denotes free energy at constant pressure.",
+        "raw_values": [0, 10.405, 10.493, 15.128, 19.304, 23.069, 26.410, 29.408, 32.131, 34.627, 36.934, 39.089, 41.113, 43.020, 44.824, 46.536, 48.165, 49.718, 51.204, 52.627]
+    }
+}

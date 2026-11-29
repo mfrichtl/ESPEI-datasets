@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [298]},
+    "output": "SM_FORM",
+    "values": [[[4.28860]]],
+    "reference": "Darken and Gurry (1951), Table III, This computation",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Formation entropy, not the separate absolute cementite entropy or an independent anchor. Shares the same fitted free-energy function and equilibria as the HM_FORM and GM_FORM records.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table III, printed p. 1017 (PDF page 3), ΔS298 column.",
+        "evidence_type": "evaluated formation entropy",
+        "units": "cal/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C.",
+        "pressure": "Not given for the assessment; 101325 Pa is nominal.",
+        "reference_convention": "3 Fe(pure alpha, BCC_A2) + C(graphite) → Fe3C, at 298 K.",
+        "raw_values": [4.10]
+    }
+}

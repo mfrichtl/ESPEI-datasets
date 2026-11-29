@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [1000, 1100, 1200, 1300, 1400]},
+    "output": "GM_FORM",
+    "values": [[[47.070], [-191.418], [-442.458], [-702.912], [-968.596]]],
+    "reference": "Darken and Gurry (1951), Table IV, pure gamma iron reference",
+    "bibtex": "DarkenGurry1951",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only; evaluated with pure gamma Fe, not alpha Fe or graphite-saturated austenite. A negative value here is not a stability result relative to graphite-saturated austenite.",
+    "source": {
+        "doi": "10.1007/BF03397413",
+        "snapshot_sha256": "4e915f36277595a67e54953314f39a78e61b06aceb8654f3a343795930fa3bab",
+        "locator": "Table IV, printed p. 1018 (PDF page 4), From Pure γ Fe column and * footnote. Use printed K; the °C column is rounded.",
+        "evidence_type": "evaluated formation Gibbs energy using the same assessment and Darken–Smith's gamma-Fe function",
+        "units": "cal/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C. F denotes free energy at constant pressure.",
+        "pressure": "Not given for the assessment; 101325 Pa is nominal.",
+        "reference_convention": "3 Fe(pure gamma, FCC_A1) + C(graphite) → Fe3C. Compare the pure-FCC reference even where metastable.",
+        "raw_values": [45, -183, -423, -672, -926]
+    }
+}
