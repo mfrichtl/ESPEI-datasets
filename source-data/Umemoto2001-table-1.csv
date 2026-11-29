@@ -1,0 +1,11 @@
+property,value_as_printed,unit,condition_as_printed
+lattice constant,0.45219,nm,
+lattice constant,0.50875,nm,
+lattice constant,0.67484,nm,
+hardness (HV),~10,GPa,
+compression stress,2.8,GPa,
+thermal expansion (alpha),6.8e-6,K^-1,<481 K
+thermal expansion (alpha),16.2e-6,K^-1,<481 K
+electrical conductivity,13,ohm^-1 cm^-1,373 K
+Seebeck coefficient,-3.2,microV/K,673 K
+specific heat,125.4,J/(mol K),

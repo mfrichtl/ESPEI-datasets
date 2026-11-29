@@ -1,0 +1,93 @@
+# Paper-to-dataset workflow
+
+Use this checklist when reviewing a supplied paper or verifying an existing
+record. Source ingestion is not authorization to fit, recalibrate, export,
+install, or change an approved/default data selection.
+
+## Verify the source
+
+- Confirm the edition and citation against the paper and publisher metadata.
+  Inspect the rendered pages, captions, axes, legends, table headings, and
+  footnotes; OCR is a locator, not evidence. Prefer primary tables to plots
+  of the same data. If the source is inaccessible or ambiguous, leave the
+  assignment unresolved and request the relevant pages if needed.
+- Search existing JSON and `references.bib` before adding records. Reuse exact
+  matches; check duplicates, inconsistent labels, wrong columns, and prior
+  unit conversions against the primary source before changing legacy values.
+- Record DOI or stable URL, printed and PDF page numbers, table/figure/row
+  locator, and SHA-256 of the inspected snapshot where available. Put raw
+  transcriptions and source notes in `source-data/`, not the data loader
+  folder. Do not commit supplied PDFs, private paths, or temporary renders.
+- Audit the cited bibliography when processing a paper. Reuse existing keys,
+  add verified missing entries, and map reference numbers to keys in the
+  notes when helpful. Identify unresolved, malformed, and likely duplicate
+  citations without inventing metadata or treating citation lookup as data
+  verification. Every explicit JSON `bibtex` key must resolve uniquely.
+
+## Preserve what was observed
+
+- Keep printed order, repeated temperatures, specimen IDs, flags, exclusions,
+  uncertainties, and distinct branches. Do not silently average, smooth,
+  fill gaps, or correct apparent typos; explain any independently verified
+  reconstruction. Preserve raw values and units beside the conversion.
+- When digitizing, identify each curve or symbol and record the figure,
+  axis scale/units, calibration points, sampling method, and enough raw
+  coordinates to reproduce the extraction. Skip obscured, intersecting,
+  or unassignable regions rather than guessing. Respect breaks and endpoints.
+  Distinguish sampled curves from individual observations; sample density
+  and digitizer precision do not imply measurement precision or fit weight.
+- Record the actual state, method, and basis: nominal vs measured
+  composition, temperature, pressure, reaction, phases, and enthalpy,
+  entropy, or activity reference conventions. Distinguish preparation,
+  operating, and measurement conditions. Preserve the source pressure (e.g.
+  1 bar); if an assessment encodes unreported pressure as nominal 101325 Pa,
+  label it and do not infer pressure dependence or apply a correction.
+- State and check conversions explicitly, especially mass fraction vs mole
+  fraction vs sublattice occupancy, cal vs J, and moles of formula units vs
+  moles of atoms. For Fe₃C use `FE:C` (3:1) and one division by four for
+  formula-unit thermochemistry; unary values in these assessments are per
+  mole of element. Preserve actual \(T=0\) targets; do not shift them to
+  satisfy a fitter. When the source has no single temperature, keep that
+  fact explicit; any numeric indexing placeholder belongs only in a
+  disabled record and is never an evaluation condition.
+- For `ZPF`, use only the reported phase compositions and leave unknown
+  endpoints `null`. Distinguish bulk from local phase composition and
+  separate interfaces from actual multiphase equilibria. Do not encode
+  kinetic arrests, phase identification after processing, or extrapolated
+  curves as independent equilibrium measurements. For interval-average Cp
+  keep both endpoints and compare with
+  \([H(T_\mathrm{hi})-H(T_\mathrm{lo})]/(T_\mathrm{hi}-T_\mathrm{lo})\),
+  not the point Cp at an assumed midpoint.
+
+## Decide eligibility and validate
+
+- Distinguish measurements, derived estimates, evaluated values, computed
+  predictions, and DFT. DFT can be a fitting target with its actual method,
+  corrections, and references recorded. Do not double-count replots,
+  common calibrations, integrated functions from the same Cp, literature
+  evaluations, or values derived from already-selected equilibria.
+- Before fitting, calibrating, or checking an assessment, require validated
+  JSON even for evaluation-only comparisons and fixed spectroscopic inputs.
+  Use `disabled: true` for held, comparison-only, or unsupported properties
+  and configurations. Give custom outputs clear semantics; never disguise
+  them as supported outputs or mark an unimplemented configuration as a native
+  endmember. For Meschel–Kleppa carbides without existing phase datasets,
+  the archival convention is a single sublattice and the note
+  “Extracted prior to phase implementation.” Do not fabricate comparison
+  state points from incomplete source summaries; keep those in source notes.
+- Record why each series is enabled, held, or excluded. Check row counts,
+  order, shapes, units, conversions, flags, exact configurations and
+  bibliographic links independently. Load the new records both with and
+  without disabled datasets, then run `espei --check-datasets datasets`.
+  Passing validation does not establish scientific eligibility or that a
+  fitter uses a row (for example, the installed ESPEI thermochemical fitter
+  filters below 298.15 K).
+- In a later assessment, cite the exact input JSON files and selections in
+  run provenance. Keep generated predictions and grids out of source
+  datasets. Model comparisons use lines for predictions, broken at known
+  gaps and discontinuities, and unconnected points for observations; fitting
+  and model-review reports document equations, ranges, and weights.
+
+See [the C–Fe cementite source audit](source-data/C-Fe-cementite.md)
+for examples covering a shared derived-solvus calibration, low-temperature
+Cp and integrated functions, 0 K corrected DFT, and digitized DSC traces.

@@ -13,10 +13,10 @@ Anyone is invited to use and contribute to this repository. Unsolicited contribu
 By contributing your data to this repository, you agree to license that data as [Creative Commons Attribution 4.0 (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 1. Clone this repository and start working in a new branch
-#. Organize each dataset in to a folder for that system (see the Organization structure section below)
-#. For each dataset, ensure that there is a BibTeX citation key in the `"bibtex"` key and your name in the `"author"` key.
-#. Add the BibTeX entries corresponding to the added datasets to the `references.bib` file, making sure there are no conflicts in the chosen key name.
-#. Commit your work, push to your fork and open a Pull Request.
+2. Follow the [paper-to-dataset workflow](AGENTS.md) for source verification, provenance, and validation.
+3. Organize each dataset in a folder for that system (see the Organization structure section below).
+4. For each dataset, put a BibTeX citation key in `"bibtex"` and your name in `"author"`. Reuse or add the corresponding entry in `references.bib` without duplicating keys.
+5. Commit your work, push to your fork and open a Pull Request.
 
 ## Organization structure
 

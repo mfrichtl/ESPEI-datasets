@@ -1,0 +1,37 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MN"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [3, 1],
+        "sublattice_configurations": [[["FE", "MN"], "C"]],
+        "sublattice_occupancies": [[[0.8, 0.2], 1]]
+    },
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [325, 350, 375, 400, 425, 450, 475, 500, 525, 550, 575, 600, 625, 650, 675, 700, 725, 750, 775, 800, 825, 850, 875, 900, 925, 950, 960]},
+    "output": "CPM",
+    "values": [[
+        [23.4304], [23.4304], [23.8488], [24.2672], [24.5810], [24.6856], [25.1040], [25.4178],
+        [25.6270], [25.6270], [25.6270], [25.8362], [26.0454], [26.1500], [26.4638], [26.7776],
+        [26.5684], [26.6730], [26.3592], [26.1500], [26.1500], [26.8822], [26.9868], [27.5098],
+        [27.7190], [29.0788], [29.1834]
+    ]],
+    "reference": "Umemoto et al. (2001), Fig. 3(d), 0.2 Mn DSC trace",
+    "bibtex": "Umemoto2001",
+    "author": "OpenAI assistant (source digitization)",
+    "comments": "Comparison only. Samples of one DSC trace, not independent observations. The nominal mixed cementite configuration is not an implemented endmember or a binary Fe3C target. Ambiguous low-temperature trace omitted.",
+    "source": {
+        "url": "https://doi.org/10.1016/S1359-6462(01)01016-8",
+        "snapshot_sha256": "1103c7ec7b5154197bcafebd5c9e03224832927f4d83701e8854c2595ef4f54e",
+        "locator": "Fig. 3(d), p. 395 (PDF p. 5); DSC method on p. 392; Cp discussion on p. 396.",
+        "table": "source-data/Umemoto2001-fig3d.csv",
+        "series": "Mn",
+        "evidence_type": "digitized DSC curve of a nominal alloyed cementite compact, with Cu as reference",
+        "composition": "Nominal (Fe0.8Mn0.2)3C: 20% Mn on the metal sublattice, 15 at.% Mn overall. Not a measured partition or site preference.",
+        "units": "cal/(mol cementite formula units K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per formula unit.",
+        "pressure": "DSC pressure unreported. 101325 Pa is nominal; no pressure correction. The 50 MPa load was for sintering."
+    }
+}

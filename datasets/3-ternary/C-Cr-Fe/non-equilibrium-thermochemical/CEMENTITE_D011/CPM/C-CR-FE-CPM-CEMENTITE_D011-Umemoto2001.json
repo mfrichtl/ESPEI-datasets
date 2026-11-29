@@ -1,0 +1,39 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [3, 1],
+        "sublattice_configurations": [[["CR", "FE"], "C"]],
+        "sublattice_occupancies": [[[0.2, 0.8], 1]]
+    },
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [150, 175, 200, 225, 250, 275, 300, 335, 350, 375, 400, 425, 450, 475, 500, 525, 550, 575, 600, 625, 650, 675, 700, 725, 750, 775, 800, 825, 850, 875, 900, 925, 950, 975]},
+    "output": "CPM",
+    "values": [[
+        [12.5520], [14.5394], [15.8992], [17.1544], [17.9912], [18.7234], [19.7694], [20.3970],
+        [21.0246], [21.3384], [21.7568], [21.9660], [22.2798], [22.4890], [22.5936], [22.9074],
+        [22.9074], [23.0120], [23.3258], [23.5350], [23.5350], [23.8488], [24.1626], [24.2672],
+        [24.3718], [24.2672], [24.4764], [24.4764], [24.5810], [24.4764], [24.4764], [24.6856],
+        [24.8948], [24.9994]
+    ]],
+    "reference": "Umemoto et al. (2001), Fig. 3(d), 0.2 Cr DSC trace",
+    "bibtex": "Umemoto2001",
+    "author": "OpenAI assistant (source digitization)",
+    "comments": "Comparison only. Samples of one DSC trace, not independent observations. The nominal mixed cementite configuration is not an implemented endmember or a binary Fe3C target. The break between the low- and high-temperature segments was not filled.",
+    "source": {
+        "url": "https://doi.org/10.1016/S1359-6462(01)01016-8",
+        "snapshot_sha256": "1103c7ec7b5154197bcafebd5c9e03224832927f4d83701e8854c2595ef4f54e",
+        "locator": "Fig. 3(d), p. 395 (PDF p. 5); DSC method on p. 392; Cp discussion on p. 396.",
+        "table": "source-data/Umemoto2001-fig3d.csv",
+        "series": "Cr",
+        "evidence_type": "digitized DSC curve of a nominal alloyed cementite compact, with Cu as reference",
+        "composition": "Nominal (Fe0.8Cr0.2)3C: 20% Cr on the metal sublattice, 15 at.% Cr overall. Not a measured partition or site preference.",
+        "units": "cal/(mol cementite formula units K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per formula unit.",
+        "pressure": "DSC pressure unreported. 101325 Pa is nominal; no pressure correction. The 50 MPa load was for sintering.",
+        "trace_segments_K": [[150, 300], [335, 975]]
+    }
+}

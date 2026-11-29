@@ -17,6 +17,13 @@ nominal, it does not imply a pressure correction.
   2–20 K cementite heat capacities and the authors' integrated functions.
   Select the heat capacities explicitly for low-temperature review; do
   not treat all four properties as independent data.
+- **Umemoto et al.:** [Fig. 3(d) and Curie-temperature text](Umemoto2001-cementite.md)
+  add comparison-only DSC traces for undoped, Cr-bearing, and Mn-bearing
+  cementite. For undoped cementite, the digitization resolves the peak near
+  483 K; the 675–865 K rows may include partial decomposition. The
+  reported 481 and 483 K values are retained separately, not averaged or
+  fitted as independent constraints. This source does not change the
+  47-row default Cp selection.
 - **Barin:** The `CPM` and `SM` `Barin1989` files transcribe the solid portion
   of the [1989 Fe₃C table, printed p. 544](https://archive.org/download/thermochemicalda0000bari/page/n647/mode/1up).
   Raw values are preserved in their source metadata; the stored quantities
@@ -118,13 +125,8 @@ these values; 101325 Pa is nominal, with no pressure correction.
   direct-synthesis provenance. The paper's eutectoid and eutectic
   numbers are calculated predictions, not new `ZPF` observations.
 
-The primary [Mazur–Zacharko heat capacities](Mazur1969-cementite.md) and
-[Smith austenite boundaries](Smith1959-cementite-solubility.md) are now
-transcribed. A further primary-source lead is
-[Umemoto et al. (2001)](https://doi.org/10.1016/S1359-6462(01)01016-8)
-(Curie temperature and another heat-capacity series). No record was
-created from that secondary citation or the aggregate range Hallstedt
-quotes for the older combustion calorimetry.
+No record was created from the aggregate range Hallstedt quotes for the
+older combustion calorimetry.
 
 ## Smith (1959), Table I and appendix
 

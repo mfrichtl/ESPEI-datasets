@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0, 0]},
+    "output": "TC",
+    "values": [[[481], [483]]],
+    "reference": "Umemoto et al. (2001), undoped bulk cementite Curie temperatures in text",
+    "bibtex": "Umemoto2001",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Custom Curie-temperature output, not an ESPEI thermochemical target. The two values appear in different discussions of the nominally undoped compact; independence is not established. Do not average them or add the Fig. 3(d) peak as an independent constraint. T=0 indexes the rows only; the actual transition temperatures are the output values.",
+    "source": {
+        "url": "https://doi.org/10.1016/S1359-6462(01)01016-8",
+        "snapshot_sha256": "1103c7ec7b5154197bcafebd5c9e03224832927f4d83701e8854c2595ef4f54e",
+        "locator": "P. 395 (PDF p. 5), thermal-expansion discussion: 481 K. P. 396 (PDF p. 6), Cp discussion: 483 K.",
+        "evidence_type": "reported Curie temperatures, with no separate uncertainty or determination criterion given",
+        "units": "K",
+        "pressure": "Transition measurement pressure unreported. 101325 Pa is nominal; no pressure correction."
+    }
+}

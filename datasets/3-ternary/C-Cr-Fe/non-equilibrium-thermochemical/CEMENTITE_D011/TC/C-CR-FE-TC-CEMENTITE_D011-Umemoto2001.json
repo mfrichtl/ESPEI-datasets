@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [3, 1],
+        "sublattice_configurations": [[["CR", "FE"], "C"], [["CR", "FE"], "C"]],
+        "sublattice_occupancies": [[[0.1, 0.9], 1], [[0.2, 0.8], 1]]
+    },
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0]},
+    "output": "TC",
+    "values": [[[320, 150]]],
+    "reference": "Umemoto et al. (2001), Cr-bearing cementite Curie temperatures in text",
+    "bibtex": "Umemoto2001",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Custom Curie-temperature output, not an ESPEI thermochemical target. The 320 and 150 K values are for nominal 0.1 and 0.2 Cr on the metal sublattice. The text gives no numeric Mn Curie temperature. T=0 is an index only.",
+    "source": {
+        "url": "https://doi.org/10.1016/S1359-6462(01)01016-8",
+        "snapshot_sha256": "1103c7ec7b5154197bcafebd5c9e03224832927f4d83701e8854c2595ef4f54e",
+        "locator": "P. 396 (PDF p. 6), Cp discussion; these two temperatures are not resolved peaks digitized from Fig. 3(d).",
+        "evidence_type": "reported Curie temperatures, determination method and uncertainty not specified for these compositions",
+        "units": "K",
+        "pressure": "Transition measurement pressure unreported. 101325 Pa is nominal; no pressure correction."
+    }
+}
