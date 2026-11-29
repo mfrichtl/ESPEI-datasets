@@ -1,0 +1,28 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0]},
+    "output": "DH_SOLUTION",
+    "values": [[[7907.76]]],
+    "reference": "Smith (1959), Heat of Solution of Cementite in Austenite, Fig. 6",
+    "bibtex": "Smith1959",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Custom output for the mean heat of dissolution into austenite, derived from the slope of activities calculated from solubilities. Not independent of the Smith1959 phase boundaries, not measured calorimetrically, and not HM_FORM, HM_MIX, or a same-phase enthalpy increment. The required numeric T=0 is an indexing placeholder, not a physical condition. The manual solver identifies the stoichiometric reactant only.",
+    "source": {
+        "url": "https://www.onemine.org/documents/institute-of-metals-division-the-solubility-of-cementite-in-austenite",
+        "snapshot_sha256": "befe1fca2b81e8635f49ea3a73ddb0ffd4267347e2479df4e685dd4229daabf7",
+        "locator": "Heat of Solution of Cementite in Austenite, printed pp. 956-957 (PDF pages 3-4), and Fig. 6.",
+        "evidence_type": "mean van 't Hoff slope from inferred activity products, including comparison data by Darken and Gurry",
+        "raw_value": 7560,
+        "temperature_K": null,
+        "temperature_convention": "No single temperature is assigned to the mean slope. T=0 in conditions is a placeholder required by the numeric ESPEI loader; never evaluate the datum at 0 K.",
+        "units": "cal per mole of Fe3C dissolved, inferred from the 3:1 reaction stoichiometry in the activity product",
+        "stored_units": "J/mol atoms",
+        "conversion": "7560 cal times 4.184 J/cal divided by four atoms per Fe3C.",
+        "pressure": "No separate calorimetry pressure or single state. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "Fe3C(s) -> 3 Fe(in FCC_A1) + C(in FCC_A1), with the austenite activities used in the paper's slope. Not relative to alpha-Fe plus graphite."
+    }
+}

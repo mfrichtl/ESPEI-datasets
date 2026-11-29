@@ -1,0 +1,15 @@
+table_row,sample_iron,sample_method,T_degC,equilibration_days,austenite_C_wt_pct_with_cementite,austenite_C_nonuniform,austenite_C_wt_pct_with_ferrite
+1,H,b,733.7,42,0.770,true,0.725
+2,I,b,738.3,35,0.790,true,0.690
+3,I,a,739.4,42,0.790,false,
+4,H,a,741.5,35,0.792,true,
+5,I,a,800.5,24,0.940,false,
+6,I,a,803.5,10,0.930,true,
+7,I,a,800.3,28,0.930,false,
+8,I,b,843.8,7,1.065,false,
+9,H,a,849.0,18,1.083,true,
+10,I,b,889.3,5,1.198,false,
+11,I,a,896.0,5,1.218,false,
+12,H,a,946.0,5,1.375,false,
+13,I,a,949.2,5,1.380,false,
+14,I,a,1012.0,4,1.59,true,

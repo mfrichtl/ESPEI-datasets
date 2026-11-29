@@ -118,15 +118,23 @@ these values; 101325 Pa is nominal, with no pressure correction.
   direct-synthesis provenance. The paper's eutectoid and eutectic
   numbers are calculated predictions, not new `ZPF` observations.
 
-The original [Mazur–Zacharko paper](Mazur1969-cementite.md) is now
-transcribed. Other primary-source leads are
-[R. P. Smith (1959)](https://archive.org/details/transactions-metallurgical-society-of-aime_1959-12_215_6),
-pp. 954–957 (austenite–cementite solubility underlying Benz–Elliott's
-evaluated boundary), and
+The primary [Mazur–Zacharko heat capacities](Mazur1969-cementite.md) and
+[Smith austenite boundaries](Smith1959-cementite-solubility.md) are now
+transcribed. A further primary-source lead is
 [Umemoto et al. (2001)](https://doi.org/10.1016/S1359-6462(01)01016-8)
-(Curie temperature and another heat-capacity series). No records were
-created from those secondary citations or from the aggregate range
-Hallstedt quotes for the older combustion calorimetry.
+(Curie temperature and another heat-capacity series). No record was
+created from that secondary citation or the aggregate range Hallstedt
+quotes for the older combustion calorimetry.
+
+## Smith (1959), Table I and appendix
+
+[Source audit and table transcription](Smith1959-cementite-solubility.md):
+14 austenite–cementite and two austenite–ferrite boundary estimates from
+Table I are enabled. Both series specify carbon in austenite only. The
+two appendix zero-boron extrapolations and the derived mean dissolution
+enthalpy are disabled comparisons. Do not count Smith's reported
+eutectoid intersection or the Benz–Elliott evaluated solvus as
+independent evidence alongside the Table I points.
 
 ## Mehl and Wells (1937), Tables 4 and 5
 
@@ -213,7 +221,8 @@ All six held `FCC_A1–CEMENTITE_D011` rows match the **Metastable
 | 738 | 0.79 |
 
 These values come from the evaluated solvus in Fig. 8, based on
-R. P. Smith (1959), reference 30, and extrapolated by Benz and Elliott
+[R. P. Smith (1959)](Smith1959-cementite-solubility.md), reference 30,
+and extrapolated by Benz and Elliott
 to meet their austenite solidus at the cementite eutectic. The six rows
 remain disabled for fitting: they are comparison values from the same
 evaluated curve, not independent measurements. In particular, the

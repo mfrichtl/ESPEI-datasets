@@ -1,0 +1,29 @@
+{
+    "components": ["C", "FE"],
+    "reference": "Smith (1959), Table I, austenite in equilibrium with ferrite",
+    "bibtex": "Smith1959",
+    "author": "OpenAI assistant (source transcription)",
+    "weight": 1,
+    "comments": "Two austenite-side BCC_A2-FCC_A1 boundary estimates from the same rods as the first two austenite-cementite entries, but from a different interface and at different local carbon contents. They are not ferrite compositions or three-phase eutectoid observations.",
+    "source": {
+        "url": "https://www.onemine.org/documents/institute-of-metals-division-the-solubility-of-cementite-in-austenite",
+        "snapshot_sha256": "befe1fca2b81e8635f49ea3a73ddb0ffd4267347e2479df4e685dd4229daabf7",
+        "locator": "Table I, printed p. 956 (PDF page 3), Equilibrium with Ferrite column; description of the second break on p. 955.",
+        "evidence_type": "austenite boundary compositions estimated from carbon profiles at the ferrite-austenite interface",
+        "table": "source-data/Smith1959-table-I.csv",
+        "table_rows": [1, 2],
+        "units": "degrees C and wt% C in austenite",
+        "stored_units": "K and binary carbon mole fraction in austenite",
+        "conversion": "T = temperature in degrees C + 273.15. Convert binary wt% C to x(C) using 12.011 g/mol C and 55.845 g/mol Fe; no impurity correction.",
+        "pressure": "Equilibrated in helium at unspecified pressure. Stored 101325 Pa is nominal for assessment; no pressure correction.",
+        "endpoint_convention": "Only the austenite composition is reported. The ferrite endpoint is null."
+    },
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "phases": ["BCC_A2", "FCC_A1"],
+    "conditions": {"P": 101325, "T": [1006.85, 1011.45]},
+    "values": [
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.032839884250]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.031293451961]]]
+    ]
+}

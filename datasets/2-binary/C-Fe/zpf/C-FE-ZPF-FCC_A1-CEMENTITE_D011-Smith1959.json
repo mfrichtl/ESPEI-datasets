@@ -1,0 +1,45 @@
+{
+    "components": ["C", "FE"],
+    "reference": "Smith (1959), Table I, austenite in equilibrium with Fe3C",
+    "bibtex": "Smith1959",
+    "author": "OpenAI assistant (source transcription)",
+    "weight": 1,
+    "comments": "Metastable austenite-cementite boundary. All 14 tabulated austenite compositions are retained in printed order, including six flagged as nonuniform. These are the author's boundary estimates from measured carbon profiles, not digitized coordinates, appendix extrapolations or the reviewed Benz-Elliott solvus.",
+    "source": {
+        "url": "https://www.onemine.org/documents/institute-of-metals-division-the-solubility-of-cementite-in-austenite",
+        "snapshot_sha256": "befe1fca2b81e8635f49ea3a73ddb0ffd4267347e2479df4e685dd4229daabf7",
+        "locator": "Table I, printed p. 956 (PDF page 3), Equilibrium with Fe3C column; pp. 954-955 for methods.",
+        "evidence_type": "austenite boundary compositions estimated from combustion analyses of equilibrated iron rods corroborated by metallography",
+        "table": "source-data/Smith1959-table-I.csv",
+        "nonuniform_austenite_table_rows": [1, 2, 4, 6, 9, 14],
+        "quality_note": "Smith states the local boundary composition can be determined within 0.01 wt% C even for a nonuniform austenite region. This is not a statistical weight or an error assigned to every row. Preserve Table I's 24-day hold at 800.5 C; Fig. 2 gives 10 days for its example at that temperature.",
+        "units": "degrees C and wt% C in austenite",
+        "stored_units": "K and binary carbon mole fraction in austenite",
+        "conversion": "T = temperature in degrees C + 273.15. Convert binary wt% C to x(C) using 12.011 g/mol C and 55.845 g/mol Fe; no impurity correction.",
+        "pressure": "Equilibrated in helium at unspecified pressure. Stored 101325 Pa is nominal for assessment; no pressure correction.",
+        "endpoint_convention": "Only the austenite composition is reported. The cementite endpoint is null, not an inferred or measured composition."
+    },
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "phases": ["FCC_A1", "CEMENTITE_D011"],
+    "conditions": {
+        "P": 101325,
+        "T": [1006.85, 1011.45, 1012.55, 1014.65, 1073.65, 1076.65, 1073.45, 1116.95, 1122.15, 1162.45, 1169.15, 1219.15, 1222.35, 1285.15]
+    },
+    "values": [
+        [["FCC_A1", ["C"], [0.034822508067]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.035701642511]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.035701642511]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.035789487353]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.042255600634]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.041820829213]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.041820829213]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.047664469696]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.048439436610]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.053367588686]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.054220615703]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.060875689502]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.061086441554]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.069872383772]], ["CEMENTITE_D011", ["C"], [null]]]
+    ]
+}

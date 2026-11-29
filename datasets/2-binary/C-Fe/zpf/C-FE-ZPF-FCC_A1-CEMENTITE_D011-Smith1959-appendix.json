@@ -1,0 +1,30 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "reference": "Darken and Sommer, appendix to Smith (1959)",
+    "bibtex": "Smith1959",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. The two binary austenite compositions are the authors' extrapolations to zero boron in boro-cementite, not direct measurements of the binary boundary. The appendix flags the 1011 C value as probably too high. No ternary composition can be recovered from the reported extrapolated values.",
+    "source": {
+        "url": "https://www.onemine.org/documents/institute-of-metals-division-the-solubility-of-cementite-in-austenite",
+        "snapshot_sha256": "befe1fca2b81e8635f49ea3a73ddb0ffd4267347e2479df4e685dd4229daabf7",
+        "locator": "Appendix by L. S. Darken and A. W. Sommer, printed p. 957 (PDF page 4).",
+        "evidence_type": "extrapolation of austenite carbon compositions measured in equilibrium with boro-cementites to zero boron in cementite",
+        "T_degC": [927, 1011],
+        "austenite_carbon_wt_percent": [1.32, 1.69],
+        "reported_experimental_precision_wt_percent_C": 0.05,
+        "units": "degrees C and wt% C in austenite",
+        "stored_units": "K and binary carbon mole fraction in austenite",
+        "conversion": "T = temperature in degrees C + 273.15. Convert the extrapolated wt% C to binary x(C) using 12.011 g/mol C and 55.845 g/mol Fe.",
+        "pressure": "Capsules sealed under vacuum before heating; hot internal pressure not reported. Stored 101325 Pa is nominal; no pressure correction.",
+        "endpoint_convention": "Zero boron in cementite is the extrapolation limit, not a measured binary cementite composition. Cementite endpoint is null."
+    },
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "phases": ["FCC_A1", "CEMENTITE_D011"],
+    "conditions": {"P": 101325, "T": [1200.15, 1284.15]},
+    "values": [
+        [["FCC_A1", ["C"], [0.058552573929]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.074011582652]], ["CEMENTITE_D011", ["C"], [null]]]
+    ]
+}
