@@ -25,7 +25,19 @@
     "reference": "Chipman (1972)",
     "bibtex": "Chipman1972",
     "weight": 1,
-    "comments": "Evaluated comparison only, not independent calorimetry. Legacy transcription attributed to Table 5, reportedly converted from cal to J. The source column, molar basis and full transcription have not been verified; values and conditions are retained as stored.",
+    "comments": "Comparison only. Table V evaluates earlier calorimetry, including Seltz and Naeser, and adjusts the thermodynamic data for agreement with formation free-energy evidence. The 480 K row is marked as the Curie temperature of this evaluation, not a separate observation.",
+    "source": {
+        "doi": "10.1007/BF02680585",
+        "locator": "Table V, printed p. 61 (PDF page 7), Cp column; see also pp. 61-62 for the evaluation and molar heat capacity discussion.",
+        "snapshot_sha256": "32887cbcd52347e9cf9767a950b67875620337ed8689368f32c45a57ba83592e",
+        "evidence_type": "evaluated heat capacity, not independent calorimetry",
+        "units": "cal/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C. The legacy Cp values already used this conversion.",
+        "pressure": "Atmospheric-pressure evaluation; 101325 Pa is nominal, with no pressure correction.",
+        "reference_convention": "Absolute isobaric heat capacity of stoichiometric Fe3C, not formation heat capacity.",
+        "cp_cal_per_mol_Fe3C_K": [25.40, 27.93, 29.98, 30.71, 26.50, 27.20, 27.90, 28.60, 28.95, 29.30, 29.65, 30.00]
+    },
     "output": "CPM",
     "values": [
         [

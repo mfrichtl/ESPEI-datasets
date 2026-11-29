@@ -25,42 +25,54 @@
     "reference": "Chipman (1972)",
     "bibtex": "Chipman1972",
     "weight": 1,
-    "comments": "Held pending verification of Table 5, its units, formation reference phases and transcription. Legacy values are retained as reported in J/(mol atoms K). Evaluated together with the Chipman HM_FORM series; not absolute entropy.",
+    "comments": "Comparison only. Linked to the Chipman HM_FORM series as one evaluation, not independent formation measurements. Table V does not give a formation value at the 480 K Curie row. The legacy values divided by four twice.",
+    "source": {
+        "doi": "10.1007/BF02680585",
+        "locator": "Table V, printed p. 61 (PDF page 7), standard formation entropy column, and Section VII, pp. 60-62.",
+        "snapshot_sha256": "32887cbcd52347e9cf9767a950b67875620337ed8689368f32c45a57ba83592e",
+        "evidence_type": "evaluated formation entropy",
+        "units": "cal/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C, once.",
+        "pressure": "Atmospheric-pressure evaluation; 101325 Pa is nominal, with no pressure correction.",
+        "reference_convention": "3 Fe(alpha, BCC_A2) + C(graphite, GRAPHITE_A9) -> Fe3C. Subtract the pure reference phases at the same T; not absolute entropy or an entropy increment. No switch to gamma-Fe within this table.",
+        "formation_entropy_cal_per_mol_Fe3C_K": [4.07, 5.65, 6.34, 6.93, 7.10, 7.01, 6.71, 6.47, 6.14, 5.72, 5.15]
+    },
     "output": "SM_FORM",
     "values": [
         [
             [
-                1.06431
+                4.25722
             ],
             [
-                1.47748
+                5.9099
             ],
             [
-                1.65791
+                6.63164
             ],
             [
-                1.81212
+                7.24878
             ],
             [
-                1.85665
+                7.4266
             ],
             [
-                1.83312
+                7.33246
             ],
             [
-                1.75467
+                7.01866
             ],
             [
-                1.69191
+                6.76762
             ],
             [
-                1.60561
+                6.42244
             ],
             [
-                1.49578
+                5.98312
             ],
             [
-                1.34673
+                5.3869
             ]
         ]
     ],

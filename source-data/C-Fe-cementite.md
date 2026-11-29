@@ -31,14 +31,39 @@ nominal, it does not imply a pressure correction.
   but that edition was not verified. The new comparison-only datasets cite
   the edition actually checked, at a source standard pressure of 1 bar.
 
-## Checks needed before using held records
+## Chipman (1972), Table V
 
-- **[Chipman (1972)](https://doi.org/10.1007/BF02680585):** Check Table 5 and
-  the adjoining text for the exact columns and values, the calorie and molar
-  basis, and the Fe and C formation reference phases over the tabulated
-  range. All three legacy series are disabled; the H and S values describe
-  one evaluation, not independent anchors. The separate Frichtl `.bak`
-  remains an excluded synthetic trial.
+[Table V](https://doi.org/10.1007/BF02680585), printed p. 61 (PDF page 7),
+gives evaluated \(C_p\), \(\Delta_\mathrm{f}H^\circ\), and
+\(\Delta_\mathrm{f}S^\circ\) on a mole-of-Fe₃C basis. Multiply the printed
+values by \(4.184\ \mathrm{J/cal}\) and divide by four atoms per formula
+unit. The legacy Cp record already used this factor; the legacy H and S
+records divided by four twice. At 298.15 K the printed 5985 cal/mol Fe₃C
+and 4.07 cal/(mol Fe₃C·K) become 6260.31 J/mol atoms and
+4.25722 J/(mol atoms·K), respectively. The source gives Cp, but no
+formation values, at 480 K (marked as the Curie temperature).
+
+The formation reference throughout Table V is \(3\,\alpha\text{-Fe}
++\mathrm{C(graphite)}\rightarrow\mathrm{Fe_3C}\), with all phases taken at
+the tabulated temperature. The table does not switch to γ-Fe; the
+γ-Fe expression in Eqs. 14 and 27 is separate and was not imported.
+For all 11 formation rows the printed \(\Delta_\mathrm{f}G^\circ\) agrees
+with \(\Delta_\mathrm{f}H^\circ-T\Delta_\mathrm{f}S^\circ\) to within
+0.5 cal/mol Fe₃C. The table's absolute entropy column is distinct from
+formation entropy and was not imported. At 950 K that column prints
+57.24 cal/(mol Fe₃C·K), whereas the printed entropy increment (32.34)
+plus the adopted 298.15 K entropy (25.00) gives 57.34; no correction to
+that unused column is assumed.
+
+The source uses earlier calorimetry and equilibrium data, chiefly
+equilibria at 500–700 °C and solubility in α-Fe at 1000 K for the selected
+thermodynamics. The three records remain disabled for default fitting:
+they are comparison data from a single evaluation, not independent
+calorimetry or independent formation anchors. The Frichtl `.bak` remains
+an excluded synthetic trial.
+
+## Checks needed before using held phase-boundary records
+
 - **[Mehl and Wells (1937)](https://www.onemine.org/documents/papers-constitution-of-high-purity-iron-carbon-alloys-with-discussion-):**
   Locate the figure or table for the eight carbon-rich points (786–964 °C,
   about 0.96–1.38 wt% C). Confirm the \(A_\mathrm{cm}\) assignment and the

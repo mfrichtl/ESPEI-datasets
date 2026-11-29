@@ -25,42 +25,54 @@
     "reference": "Chipman (1972)",
     "bibtex": "Chipman1972",
     "weight": 1,
-    "comments": "Held pending verification of Table 5, its units, formation reference phases and transcription. Legacy values are retained as reported in J/mol atoms. Evaluated together with the Chipman SM_FORM series, not independent calorimetry.",
+    "comments": "Comparison only. Linked to the Chipman SM_FORM series as one evaluation, not independent formation measurements. Table V does not give a formation value at the 480 K Curie row. The legacy values divided by four twice.",
+    "source": {
+        "doi": "10.1007/BF02680585",
+        "locator": "Table V, printed p. 61 (PDF page 7), standard formation enthalpy column, and Section VII, pp. 60-62.",
+        "snapshot_sha256": "32887cbcd52347e9cf9767a950b67875620337ed8689368f32c45a57ba83592e",
+        "evidence_type": "evaluated formation enthalpy",
+        "units": "cal/mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply by 4.184 J/cal and divide by four atoms per Fe3C, once.",
+        "pressure": "Atmospheric-pressure evaluation; 101325 Pa is nominal, with no pressure correction.",
+        "reference_convention": "3 Fe(alpha, BCC_A2) + C(graphite, GRAPHITE_A9) -> Fe3C. Subtract the pure reference phases at the same T; not an enthalpy increment from 298.15 K. No switch to gamma-Fe within this table.",
+        "formation_enthalpy_cal_per_mol_Fe3C": [5985, 6534, 6802, 7083, 7176, 7121, 6892, 6692, 6411, 6019, 5450]
+    },
     "output": "HM_FORM",
     "values": [
         [
             [
-	    	1565.08
+                6260.31
             ],
             [
-                1708.64
+                6834.564
             ],
             [
-                1778.72
+                7114.892
             ],
             [
-                1852.2
+                7408.818
             ],
             [
-                1876.52
+                7506.096
             ],
             [
-                1862.14
+                7448.566
             ],
             [
-                1802.26
+                7209.032
             ],
             [
-                1749.96
+                6999.832
             ],
             [
-                1676.48
+                6705.906
             ],
             [
-                1573.97
+                6295.874
             ],
             [
-                1425.18
+                5700.7
             ]
         ]
     ],
