@@ -62,15 +62,42 @@ they are comparison data from a single evaluation, not independent
 calorimetry or independent formation anchors. The Frichtl `.bak` remains
 an excluded synthetic trial.
 
+## Mehl and Wells (1937), Tables 4 and 5
+
+[The original paper](https://www.onemine.org/documents/papers-constitution-of-high-purity-iron-carbon-alloys-with-discussion-)
+distinguishes the ferrite–austenite and austenite–cementite branches
+(Fig. 43, printed p. 464). The legacy coordinates, available in git
+history (`253a3b2`), have been replaced with two enabled table-based records:
+
+- **\(A_3\), ferrite–austenite (`BCC_A2–FCC_A1`):** The 12 estimates in
+  Table 4 (p. 457) are in the zero-rate column, not the individual
+  heating or cooling columns. The authors extrapolated the dilatometric
+  heating and cooling trends to their intersection on a log(rate) versus
+  temperature plot (Fig. 32 and pp. 459–460). The 0.663 and 0.665 wt% C
+  specimens are distinct and retained in printed order. For F39 use
+  0.544 wt% C as printed in Table 4, not 0.543 in Table 2.
+- **\(A_\mathrm{cm}\), austenite–cementite (`FCC_A1–CEMENTITE_D011`):**
+  The eight estimates in Table 5 (p. 458) come from isothermal
+  annealing, quenching, and microscopic checks for undissolved carbide
+  (pp. 441–442). These are the authors' estimates within the reported
+  temperature brackets, not finite-rate arrests or recomputed midpoints.
+  The record preserves the brackets and holding times (10–100 h). The
+  table gives probable accuracy of ±4 °C, assuming correct composition.
+  It includes 0.84 wt% C at 739 °C, absent from the legacy set. The
+  separate dilatometric estimate at 0.972 wt% C (Table 4, 796 °C) is not
+  part of Table 5 and is not combined with it.
+
+Both records assign the reported alloy composition to austenite at the
+boundary, where the other phase first appears or disappears. No ferrite
+or cementite composition is inferred; those endpoints stay `null`.
+Temperatures are converted by adding 273.15, and the carbon mass fraction
+\(w_C\) is converted to \(x_C=(w_C/M_C)/(w_C/M_C+(1-w_C)/M_\mathrm{Fe})\)
+using \(M_C=12.011\) and \(M_\mathrm{Fe}=55.845\) g/mol. The experiments
+used vacuum. The stored pressure of 101325 Pa remains nominal, not a
+measurement pressure or a pressure correction.
+
 ## Checks needed before using held phase-boundary records
 
-- **[Mehl and Wells (1937)](https://www.onemine.org/documents/papers-constitution-of-high-purity-iron-carbon-alloys-with-discussion-):**
-  Locate the figure or table for the eight carbon-rich points (786–964 °C,
-  about 0.96–1.38 wt% C). Confirm the \(A_\mathrm{cm}\) assignment and the
-  heating, cooling or extrapolation convention before changing the stored
-  labels. The 12 ferrite–austenite rows were split out without changing
-  their selection or values; check their source and thermal convention,
-  too, before interpreting them as equilibrium measurements.
 - **[Swartz (1967)](https://onemine.org/documents/part-i-papers-the-solubility-of-cementite-precipitates-in-alpha-iron):**
   Check the original figure/table and legend to map the 15 rows to specimen
   and stress state. The 9- and 6-row blocks have not been identified as

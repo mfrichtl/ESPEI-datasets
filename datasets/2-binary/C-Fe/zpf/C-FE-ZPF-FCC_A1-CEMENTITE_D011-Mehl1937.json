@@ -1,0 +1,42 @@
+{
+    "components": ["C", "FE"],
+    "reference": "Mehl and Wells (1937)",
+    "bibtex": "Mehl1937",
+    "weight": 1,
+    "comments": "Metastable austenite-cementite boundary. Use the eight tabulated Acm estimates, not separate heating, cooling or zero-rate dilatometric values. The alloy composition is assigned to austenite at incipient carbide saturation; the cementite composition is not reported.",
+    "source": {
+        "url": "https://www.onemine.org/documents/papers-constitution-of-high-purity-iron-carbon-alloys-with-discussion-",
+        "snapshot_sha256": "172ab8f7a6d9146875f5b0e871c00e3c6ad0e3043ec449a8ea61db790907a3c5",
+        "locator": "Table 5, printed p. 458 (PDF page 30); microscopic method on pp. 441-442 and phase diagram, Fig. 43 on p. 464.",
+        "evidence_type": "equilibrium estimates from anneal/quench metallography",
+        "method": "Isothermal anneals followed by quenching and microscopic identification of undissolved Fe3C. Use the authors' reported Acm within the carbide-present and carbide-absent temperature bracket, not a recalculated midpoint.",
+        "reported_probable_accuracy_degC": 4,
+        "units": "degrees C and wt% C",
+        "stored_units": "K and carbon mole fraction",
+        "conversion": "T = temperature in degrees C + 273.15. Convert binary wt% C to x(C) using masses 12.011 g/mol C and 55.845 g/mol Fe.",
+        "pressure": "Annealing in high vacuum (about 1 micron, p. 442). Stored 101325 Pa is nominal for assessment, not the measurement pressure; no pressure correction.",
+        "alloy_id": ["F56", "F57", "F8", "F54", "F58", "F38", "F36", "F32"],
+        "carbon_wt_percent": [0.84, 0.95, 0.96, 1.00, 1.01, 1.17, 1.25, 1.37],
+        "treatment_h": [100, 20, 12, 10, 10, 10, 10, 10],
+        "carbide_present_degC": [736, 787, 784, 807, 810, 875, 910, 963],
+        "carbide_absent_degC": [742, 790, 802, 810, 813, 880, 915, 968],
+        "Acm_degC": [739, 788, 793, 808, 812, 878, 913, 965]
+    },
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "phases": ["FCC_A1", "CEMENTITE_D011"],
+    "conditions": {
+        "P": 101325,
+        "T": [1012.15, 1061.15, 1066.15, 1081.15, 1085.15, 1151.15, 1186.15, 1238.15]
+    },
+    "values": [
+        [["FCC_A1", ["C"], [0.037894030938]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.042690065350]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.043124223685]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.044857799691]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.045290430973]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.052171344520]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.055582981824]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.060664864199]], ["CEMENTITE_D011", ["C"], [null]]]
+    ]
+}

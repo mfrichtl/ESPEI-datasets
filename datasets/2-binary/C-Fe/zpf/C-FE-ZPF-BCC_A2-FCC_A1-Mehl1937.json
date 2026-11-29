@@ -3,26 +3,42 @@
     "reference": "Mehl and Wells (1937)",
     "bibtex": "Mehl1937",
     "weight": 1,
-    "comments": "Legacy rows 1-12 retained as encoded, with carbon mole fractions on the FCC_A1 side. The original figure or table and thermal protocol have not been rechecked.",
+    "comments": "A3 equilibrium estimates from the zero-rate column of Table 4, not finite-rate Ac3 or Ar3 arrests. The reported alloy composition is assigned to austenite at the boundary; the ferrite composition is not reported.",
+    "source": {
+        "url": "https://www.onemine.org/documents/papers-constitution-of-high-purity-iron-carbon-alloys-with-discussion-",
+        "snapshot_sha256": "172ab8f7a6d9146875f5b0e871c00e3c6ad0e3043ec449a8ea61db790907a3c5",
+        "locator": "Table 4, printed p. 457 (PDF page 29), A3 column at zero rate; Fig. 32 and discussion on pp. 456 and 459-460.",
+        "evidence_type": "equilibrium estimates extrapolated from differential dilatometry",
+        "method": "Linear extrapolation of the heating and cooling trends on a log(rate) versus temperature plot to their intersection; the authors use the intersection as a zero-rate estimate, not as a physical finite rate.",
+        "heating_and_cooling_rates_degC_per_min": [2, 0.5, 0.125],
+        "reported_A3_curve_accuracy_degC": 2,
+        "units": "degrees C and wt% C",
+        "stored_units": "K and carbon mole fraction",
+        "conversion": "T = temperature in degrees C + 273.15. Convert binary wt% C to x(C) using masses 12.011 g/mol C and 55.845 g/mol Fe.",
+        "pressure": "Dilatometry in vacuum (about 1 micron, p. 437). Stored 101325 Pa is nominal for assessment, not the measurement pressure; no pressure correction.",
+        "alloy_id": ["F3", "F41", "F20", "F4", "F19", "F12", "F40", "F44", "F39", "F29", "F30", "F31"],
+        "carbon_wt_percent": [0.135, 0.160, 0.280, 0.302, 0.310, 0.341, 0.458, 0.487, 0.544, 0.579, 0.663, 0.665],
+        "A3_degC": [849, 842, 809, 802, 801, 795, 770, 765, 755, 752, 741, 742]
+    },
     "broadcast_conditions": false,
     "output": "ZPF",
     "phases": ["BCC_A2", "FCC_A1"],
     "conditions": {
         "P": 101325,
-        "T": [1122.171371949827, 1115.71405694378, 1082.2465789011799, 1075.374952454685, 1074.163755082119, 1068.099112687807, 1059.5976496625549, 1041.844000514523, 1038.191654745275, 1028.074781027075, 1024.399353840531, 1013.858070561816]
+        "T": [1122.15, 1115.15, 1082.15, 1075.15, 1074.15, 1068.15, 1043.15, 1038.15, 1028.15, 1025.15, 1014.15, 1015.15]
     },
     "values": [
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.006787602321773448]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.007939073662103734]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.012931072872126678]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.014482885098835567]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.014710617802465223]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.016121823041543398]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.018437731941636185]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.021417071268461815]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.022679685087256433]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.025285107204075348]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.027257395645880846]]],
-        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.030557173761340053]]]
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.006246035735]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.007395994204]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.012886880867]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.013888383492]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.014252172001]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.015659870737]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.020944573580]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.022247599679]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.024800838192]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.026363461292]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.030097854385]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.030186496056]]]
     ]
 }
