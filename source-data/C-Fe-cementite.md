@@ -96,12 +96,42 @@ using \(M_C=12.011\) and \(M_\mathrm{Fe}=55.845\) g/mol. The experiments
 used vacuum. The stored pressure of 101325 Pa remains nominal, not a
 measurement pressure or a pressure correction.
 
+## Swartz (1967), Table IV
+
+[Table IV and Fig. 8](https://onemine.org/documents/part-i-papers-the-solubility-of-cementite-precipitates-in-alpha-iron)
+(printed p. 72, PDF page 5) identify the legacy nine-row block as specimen
+B1 (triangles) and the six-row block as B2 (circles). Both specimens were
+prepared to grow stress-free cementite. Neither block is from the
+self-stressed A specimens in Table III or line A of Fig. 9.
+
+The enabled `BCC_A2–CEMENTITE_D011` record retains eight B1 and six B2
+carbon Snoek peak measurements as the basis for ferrite solubility
+estimates. Swartz excluded the final B1 treatment at 439.5 °C: the peak
+was above the stress-free trend, likely due to new stressed carbides.
+The JSON preserves that row as excluded source metadata along with the
+two spheroidizing pretreatments, for which no peaks were reported.
+Cementite composition was not measured and remains `null`.
+
+Eq. 5 converts the measured dimensionless peak height \(Q_p^{-1}\) to
+carbon wt% as \(c=k_B Q_p^{-1}\), with the published
+\(k_B=1.20\ \mathrm{wt}\%\). Divide the Table IV peak column by \(10^4\)
+before applying this equation, then convert wt% to mole fraction with
+the Fe and C masses above. This replaces the legacy derived coordinates
+with a consistent conversion from the printed peaks. The record
+preserves the reported peak-height confidence limits and treatment times;
+the limits do not include uncertainty in the shared calibration, and no
+fit weights are derived from them here. The specimens equilibrated in
+argon at an unreported pressure; 101325 Pa is nominal.
+
+Swartz chose \(k_B\) so the extrapolated stress-free solubility agreed
+with Smith's 0.0218 wt% C in ferrite at the 727 °C eutectoid. The 14
+estimates therefore constrain the solvus relative to that calibration.
+Do not count them as independent evidence of the eutectoid composition
+or add the Smith anchor or Fig. 9 line B as extra Swartz observations.
+The legacy 15-row record remains available in git history (`d9f034c`).
+
 ## Checks needed before using held phase-boundary records
 
-- **[Swartz (1967)](https://onemine.org/documents/part-i-papers-the-solubility-of-cementite-precipitates-in-alpha-iron):**
-  Check the original figure/table and legend to map the 15 rows to specimen
-  and stress state. The 9- and 6-row blocks have not been identified as
-  stress-free spheroidized or self-stressed quench-aged results.
 - **[Benz and Elliott (1961)](https://www.ceesvandevelde.eu/ironcarbondiagrams/BenzElliott1961a.htm):**
   The reproduced revised diagram identifies the 727 °C metastable
   eutectoid. One three-phase `ZPF` record now replaces its three pairwise
