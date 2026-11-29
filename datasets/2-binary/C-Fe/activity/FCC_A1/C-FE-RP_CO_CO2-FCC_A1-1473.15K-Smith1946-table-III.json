@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1473.15, "X_C": [
+        0.000687752748, 0.000655240631, 0.001008140504, 0.001170594407, 0.001268046848, 0.002088839149, 0.005047861786, 0.009918574043,
+        0.019052615620, 0.018917257125, 0.033413293586, 0.042342518103
+    ]},
+    "output": "RP_CO_CO2",
+    "values": [[[3.75, 3.80, 5.83, 7.14, 7.23, 12.46, 30.3, 61.4, 122.5, 123.1, 243.6, 352.2]]],
+    "reference": "Smith (1946), Table III, austenite at 1200 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary tabulated gas/solid rows. Disabled for the custom observable; Table IV has no K4 at this temperature. Do not conflate with the unpublished 1200 °C CH4–H2 trials discontinued for silicon pickup.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table III, p. 1167 (PDF 5), 1200 °C column.",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_units": "wt% C; r2 = p_CO^2/p_CO2 in atm",
+        "stored_units": "Binary atomic mole fraction of total carbon; numeric r2 is the dimensionless ideal-gas quotient on the 1-atm convention.",
+        "pressure": "Atmospheric outlet, stored nominally as 101325 Pa; no run-resolved absolute pressures."
+    }
+}

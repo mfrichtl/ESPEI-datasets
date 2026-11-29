@@ -1,0 +1,29 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2", "FCC_A1"],
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1023.15, 1073.15, 1073.15]},
+    "output": "ZPF",
+    "values": [
+        [["BCC_A2", ["C"], [0.000929219359]], ["FCC_A1", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.000594856582]], ["FCC_A1", ["C"], [0.014479433174]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.014842880549]]]
+    ],
+    "reference": "Smith (1946), ferrite–austenite limits from gas-ratio transitions",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Boundary estimates from the gas-ratio brackets and Smith's graphical reductions. Disabled to preserve the current selection. These estimates share evidence with Tables I–III; 0.319 ± 0.004 wt% C at 800 °C is the reported summary of these two FCC estimates, not a third determination. Unknown endpoints are null.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "pp. 1166 (PDF 4) and 1168 (PDF 6); summary p. 1175 (PDF 13).",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "gas_mixture": ["CH4–H2", "CH4–H2", "CO–CO2"],
+        "transition_quotient_bracket": [[0.053, 0.055], [0.0138, 0.0141], [2.18, 2.25]],
+        "BCC_C_wt_percent": [0.020, 0.0128, null],
+        "FCC_C_wt_percent": [null, 0.315, 0.323],
+        "conversion": "T = T_C + 273.15. X_C uses 12.011 g/mol C and 55.845 g/mol Fe on a binary atomic basis.",
+        "pressure": "Atmospheric outlet; 101325 Pa is nominal."
+    }
+}

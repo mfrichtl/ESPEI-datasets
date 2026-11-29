@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [0.000464779176]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1073.15, "X_C": 1.0}},
+    "output": "ACR_C",
+    "values": [[[0.242]]],
+    "reference": "Smith (1946), p. 1171, evaluated ferrite carbon activity at 800 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only: derived from Table I and K3, not an independent activity point. The leading activity in the legacy 1073.15 K record is 0.454, which belongs to 738 °C in the narrative.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "p. 1171 (PDF 9), Heat of Solution of Carbon in Ferrite.",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "C_wt_percent": 0.01,
+        "units": "Dimensionless a_C relative to pure graphite at the listed T and nominal atmospheric P."
+    }
+}

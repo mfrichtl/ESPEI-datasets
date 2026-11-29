@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1273.15, "X_C": [
+        0.004632581419, 0.009231594751, 0.013797403533, 0.018330366076, 0.022830835548,
+        0.027299160078, 0.031735682837, 0.036140742126, 0.040514671469, 0.044857799691,
+        0.049170451000, 0.053452945073, 0.057705597129, 0.061928718012, 0.066122614262
+    ]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1273.15, "X_C": 1.0}},
+    "output": "ACR_C",
+    "values": [[[0.041, 0.081, 0.127, 0.173, 0.225, 0.282, 0.341, 0.406, 0.447, 0.547, 0.626, 0.709, 0.800, 0.896, 1.000]]],
+    "reference": "Smith (1946), Table V, CO–CO2 at 1000 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Smith used the Table III trend and Table IV column 2 K4 = 137.2. The last row is fixed by graphite normalization. At 0.9 wt% C, 0.447 is printed but 65.0/137.2 is about 0.474; hold that comparison point, without repairing the archive.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table V, p. 1170 (PDF 8), r2/K4 at 1000 °C; method, p. 1169.",
+        "raw_table": "source-data/Smith1946-table-V.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "units": "Dimensionless a_C relative to pure graphite at the listed T and nominal atmospheric P; source C wt% converted to binary atomic mole fraction.",
+        "held_rows_one_based": [9]
+    }
+}

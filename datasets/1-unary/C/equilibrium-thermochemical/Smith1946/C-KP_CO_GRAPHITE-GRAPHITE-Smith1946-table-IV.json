@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C"],
+    "phases": ["GRAPHITE"],
+    "conditions": {"P": 101325, "T": [1073.15, 1273.15], "X_C": [1.0]},
+    "output": "KP_CO_GRAPHITE",
+    "values": [[[7.33], [138.6]]],
+    "reference": "Smith (1946), Table IV, direct graphite–CO–CO2 equilibrium",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Custom reaction observable. The direct graphite calibrations supplement Smith's austenite measurements but share their gas composition calibration. No experimental K4 at 1200 °C is reported here.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table IV, column 1, p. 1168 (PDF 6); Fig. 6 and discussion, p. 1169 (PDF 7).",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "reaction_stoichiometry": {"C(graphite)": -1, "CO2(g)": -1, "CO(g)": 2},
+        "raw_units": "K4 = p_CO^2/p_CO2 in atm",
+        "stored_units": "Dimensionless ideal-gas K4 on p° = 1 atm; numeric column unchanged.",
+        "pressure": "P indexes the 1-atm gas standard state; the flow apparatus had an atmospheric outlet.",
+        "method": "Zero weight-change intercept of an iron-catalyzed Acheson graphite block; the other Table IV columns and derived heat are transcribed in the audit."
+    }
+}

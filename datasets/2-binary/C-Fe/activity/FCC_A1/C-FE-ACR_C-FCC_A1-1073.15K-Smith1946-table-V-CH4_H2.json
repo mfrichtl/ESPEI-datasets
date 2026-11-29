@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [0.013797403533, 0.018330366076, 0.022830835548, 0.027299160078, 0.031735682837, 0.036140742126, 0.039642360146]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1073.15, "X_C": 1.0}},
+    "output": "ACR_C",
+    "values": [[[0.290, 0.397, 0.509, 0.630, 0.753, 0.888, 1.000]]],
+    "reference": "Smith (1946), Table V, CH4–H2 at 800 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Smith interpolated r1 from Table II and used the Table IV column 2 K3 = 0.0456 derived at adopted graphite saturation. The first row is below Smith's single-phase FCC boundary and the last row is fixed by normalization. Not independent of Table II or Wells/Gurry.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table V, p. 1170 (PDF 8), r1/K3 at 800 °C; method, p. 1169.",
+        "raw_table": "source-data/Smith1946-table-V.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "units": "Dimensionless a_C relative to pure graphite at the listed T and nominal atmospheric P; source C wt% converted to binary atomic mole fraction."
+    }
+}

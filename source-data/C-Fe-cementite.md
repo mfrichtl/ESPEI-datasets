@@ -199,6 +199,17 @@ comparisons from the same experiments, not extra anchors. Do not
 count them again through Darken–Gurry. The separate Fe₂C tables are
 raw source evidence only, not cementite data.
 
+## Smith (1946), ferrite and austenite activities
+
+The [Smith (1946) audit](Smith1946-carbon-activities.md) archives
+the original BCC/FCC gas-equilibrium quotients, graphite
+calibrations, and associated BCC–FCC limits. Use these to
+constrain dissolved carbon separately from cementite. The
+authors' reduced activities and the later Darken–Gurry use
+of those relations are not independent of the gas experiments.
+The audit also flags legacy activity records that do not
+reproduce the source; ingestion did not change their default status.
+
 ## Smith (1959), Table I and appendix
 
 [Source audit and table transcription](Smith1959-cementite-solubility.md):

@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [
+        0.016339886471, 0.020764632919, 0.022112929559, 0.023547918638, 0.025828145388, 0.029698810467, 0.033192814245,
+        0.033325111253, 0.035701642511, 0.036272411293, 0.038419049501, 0.039293090062, 0.039511407023
+    ]},
+    "output": "RP_CH4_H2",
+    "values": [[[0.0159, 0.0209, 0.0228, 0.0241, 0.0267, 0.0316, 0.0361, 0.0367, 0.0396, 0.0410, 0.0438, 0.0444, 0.0449]]],
+    "reference": "Smith (1946), Table II, austenite at 800 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary tabulated gas/solid rows. Disabled because the pressure quotient requires a chosen graphite calibration. Figure 3 replots these rows; Table V is a derived interpolation, not independent evidence.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table II, p. 1166 (PDF 4), 800 °C column and footnotes; Fig. 3, p. 1167 (PDF 5).",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_units": "wt% C; r1 = p_CH4/p_H2^2 in atm^-1",
+        "stored_units": "Binary atomic mole fraction of total carbon; numeric r1 is the dimensionless ideal-gas quotient on the 1-atm convention.",
+        "pressure": "Atmospheric outlet, stored nominally as 101325 Pa; no run-resolved absolute pressures."
+    }
+}

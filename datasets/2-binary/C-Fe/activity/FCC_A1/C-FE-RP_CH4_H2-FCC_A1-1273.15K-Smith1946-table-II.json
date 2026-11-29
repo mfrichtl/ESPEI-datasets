@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1273.15, "X_C": [
+        0.014979119244, 0.015206118233, 0.015523779337, 0.024353655251, 0.028677867438, 0.033016374340, 0.039642360146,
+        0.043731531251, 0.045506632427, 0.051743546039, 0.055923097984, 0.056602760977, 0.063609766445, 0.065118728204
+    ]},
+    "output": "RP_CH4_H2",
+    "values": [[[0.00154, 0.00151, 0.00157, 0.00254, 0.00304, 0.00355, 0.00462, 0.00512, 0.00540, 0.00647, 0.00722, 0.00746, 0.00910, 0.00926]]],
+    "reference": "Smith (1946), Table II, austenite at 1000 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary tabulated gas/solid rows, in printed order. Disabled because the pressure quotient requires a chosen graphite calibration. The reported silicon pickup is not corrected; Table V is not independent evidence.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table II, p. 1166 (PDF 4), 1000 °C column; silicon discussion on pp. 1166–1167.",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_units": "wt% C; r1 = p_CH4/p_H2^2 in atm^-1",
+        "stored_units": "Binary atomic mole fraction of total carbon; numeric r1 is the dimensionless ideal-gas quotient on the 1-atm convention.",
+        "pressure": "Atmospheric outlet, stored nominally as 101325 Pa; no run-resolved absolute pressures."
+    }
+}

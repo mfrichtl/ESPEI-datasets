@@ -84,16 +84,31 @@ papers and check for shared evidence before adding data.
   (1926), *Trans. Am. Soc. Steel Treat.* **10**, starting p. 615; and
   Yermilov (1911) and Schenck (1926) as cited by Watasé. A secondary
   quote or “no measurable heat” is not a point target.
-- **Solid-phase solubilities and carbon activities:** Check
-  Wells (1938), Gurry (1942) and Smith (1946, 1948, 1953, 1962),
-  Heumann–Große-Wördemann (1959), and Smith–Darken (1959) in the
+- **Solid-phase solubilities and carbon activities:** The
+  [Smith (1946) audit](source-data/Smith1946-carbon-activities.md)
+  separates primary BCC/FCC gas quotients, direct graphite
+  calibrations, and derived quantities; it documents problems
+  with the legacy default activity files. Next check primary
+  Wells (1938) and Gurry (1942) graphite solubilities, and the
+  Smith (1948, 1953, 1962), Heumann–Große-Wördemann (1959), and
+  Smith–Darken (1959) sources cited in the
   [Smith citation audit](source-data/Smith1959-cementite-solubility.md)
   and Chipman and Swartz references. Other leads are
   Gurry–Christakos–Stricker and Dijkstra (Swartz citations), and
   Schenck–Kaiser (1960), *Arch. Eisenhüttenw.* **31**, 227–235.
   Verify activity conventions, precipitate stress, graphite versus
   cementite equilibrium, and use of the Smith eutectoid calibration.
-  Audit existing activity and graphite-solvus records before adding rows.
+  For independent gas/solid activity evidence check
+  [Dünwald–Wagner (1931)](https://doi.org/10.1002/zaac.19311990132),
+  [Bramley–Lord (1932)](https://doi.org/10.1039/JR9320001641),
+  Johansson–von Seth, Becker, Takahashi and
+  [Schenck–Kurzen–Wesselkock](https://doi.org/10.1002/zaac.19312030118)
+  (Smith refs. 9, 12, 14–17). Audit the original quotients, pressures,
+  and phase assignments rather than reusing Smith's replots; check
+  the methane study for overlap with earlier Schenck work. Audit
+  [Wagman et al. (1945)](https://doi.org/10.6028/jres.034.004)
+  for the methane and CO/CO₂ calibration over Smith's full set
+  of temperatures, and check overlap with Rossini's later tabulation.
   The Darken–Gurry Table IV graphite column samples a curve based on Wells,
   Gurry and Smith; the paired cementite solvus and activities are calculated
   and should not be counted as independent measurements.

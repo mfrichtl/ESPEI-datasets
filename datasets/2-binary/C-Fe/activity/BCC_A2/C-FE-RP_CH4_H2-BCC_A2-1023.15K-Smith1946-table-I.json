@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 101325, "T": 1023.15, "X_C": [0.000185952374, 0.000418316520, 0.000566985089, 0.000678463741, 0.000780635360, 0.000845645127, 0.000910648256, 0.001133465742]},
+    "output": "RP_CH4_H2",
+    "values": [[[0.00, 0.0144, 0.0226, 0.0295, 0.0363, 0.0387, 0.0436, 0.0529]]],
+    "reference": "Smith (1946), Table I, electrolytic ferrite at 750 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary gas/solid data, not activities. Disabled for custom pressure quotient and unresolved choice of graphite calibration and residual-carbon treatment. The zero-gas-quotient row is a hydrogen blank, not an activity target. The phase-transition bound is archived separately from the point array.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table I, p. 1165 (PDF 3), left column; p. 1166, residual-carbon discussion.",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_units": "wt% C; r1 = p_CH4/p_H2^2 in atm^-1",
+        "stored_units": "X_C is binary atomic mole fraction of measured total carbon, without blank or impurity correction; values are the numeric r1, equal to the dimensionless ideal-gas quotient on the 1-atm convention.",
+        "pressure": "Atmospheric outlet, stored nominally as 101325 Pa; no run-resolved absolute pressures.",
+        "zero_quotient_row": 1,
+        "censored_row": {"row_in_column": 9, "r1": 0.0540, "C_wt_percent": ">0.04"}
+    }
+}

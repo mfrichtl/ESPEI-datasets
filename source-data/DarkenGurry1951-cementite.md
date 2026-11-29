@@ -161,7 +161,9 @@ basis and the calculated \(a_\mathrm C>1\) support metastability and
 a higher calculated carbon solubility for cementite than graphite.
 These are linked outputs, not three independent tests.
 
-The footnote on p. 1017 gives the activity relations from Smith (1946):
+The footnote on p. 1017 gives the activity relations from
+[Smith (1946)](Smith1946-carbon-activities.md); these are not
+independent of Smith's gas equilibria:
 \(\ln a_\mathrm C=\ln r+6.6r\) and \(\ln a_\mathrm{Fe}=-r-3.3r^2\),
 where \(r=N_\mathrm C/N_\mathrm{Fe}\). For the graphite standard state
 in Table IV, the carbon expression is normalized to unity at the

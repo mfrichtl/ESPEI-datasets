@@ -1,0 +1,32 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [
+        0.000185952374, 0.000209192604, 0.000213840548, 0.000237079760, 0.000297497744, 0.000343969217, 0.000409023581, 0.000464779176,
+        0.000483363290, 0.000604146809, 0.000580920988, 0.000678463741, 0.000706330354, 0.000748127987, 0.000794566584,
+        0.000037194818, 0.000125523807, 0.000241727501, 0.000292850411, 0.000483363290, 0.000478717312, 0.000562339722
+    ]},
+    "output": "RP_CH4_H2",
+    "values": [[[
+        0.00, 0.00045, 0.00092, 0.0014, 0.0025, 0.0033, 0.0050, 0.0065, 0.0066, 0.0090, 0.0091, 0.0108, 0.0128, 0.0129, 0.0138,
+        0.00, 0.0025, 0.0051, 0.0065, 0.0114, 0.0111, 0.0127
+    ]]],
+    "reference": "Smith (1946), Table I, electrolytic and carbonyl ferrite at 800 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary gas/solid data, not activities. Disabled for custom pressure quotient and unresolved choice of graphite calibration and residual-carbon treatment. Keep the two iron grades separate. The zero-quotient rows are hydrogen blanks, not activity targets. The phase-transition bound is archived separately from the point array.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table I, p. 1165 (PDF 3), middle then right columns; p. 1166 and Fig. 2, residual-carbon discussion.",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_units": "wt% C; r1 = p_CH4/p_H2^2 in atm^-1",
+        "stored_units": "X_C is binary atomic mole fraction of measured total carbon, without blank or impurity correction; values are the numeric r1, equal to the dimensionless ideal-gas quotient on the 1-atm convention.",
+        "pressure": "Atmospheric outlet, stored nominally as 101325 Pa; no run-resolved absolute pressures.",
+        "column_order": ["electrolytic, rows 1–15", "carbonyl, rows 1–7"],
+        "zero_quotient_rows_in_point_array_one_based": [1, 16],
+        "censored_row": {"iron": "electrolytic", "row_in_column": 16, "r1": 0.0141, "C_wt_percent": ">0.03"}
+    }
+}

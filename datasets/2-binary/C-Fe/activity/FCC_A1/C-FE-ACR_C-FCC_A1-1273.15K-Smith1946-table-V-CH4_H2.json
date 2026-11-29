@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1273.15, "X_C": [
+        0.004632581419, 0.009231594751, 0.013797403533, 0.018330366076, 0.022830835548,
+        0.027299160078, 0.031735682837, 0.036140742126, 0.040514671469, 0.044857799691,
+        0.049170451000, 0.053452945073, 0.057705597129, 0.061928718012, 0.066122614262
+    ]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1273.15, "X_C": 1.0}},
+    "output": "ACR_C",
+    "values": [[[0.050, 0.097, 0.144, 0.195, 0.247, 0.301, 0.362, 0.424, 0.491, 0.563, 0.639, 0.720, 0.806, 0.899, 1.000]]],
+    "reference": "Smith (1946), Table V, CH4–H2 at 1000 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Smith used the Table II trend and Table IV column 2 K3 = 0.00950. The first three compositions are below the lowest tabulated Table II composition and the last row is fixed by graphite normalization. Not independent observations.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table V, p. 1170 (PDF 8), r1/K3 at 1000 °C; method, p. 1169.",
+        "raw_table": "source-data/Smith1946-table-V.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "units": "Dimensionless a_C relative to pure graphite at the listed T and nominal atmospheric P; source C wt% converted to binary atomic mole fraction."
+    }
+}

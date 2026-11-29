@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [0.013797403533, 0.018330366076, 0.022830835548, 0.027299160078, 0.031735682837, 0.036140742126, 0.039642360146]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1073.15, "X_C": 1.0}},
+    "output": "ACR_C",
+    "values": [[[0.280, 0.385, 0.496, 0.614, 0.742, 0.882, 1.000]]],
+    "reference": "Smith (1946), Table V, CO–CO2 at 800 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Smith interpolated r2 from Table III and used the Table IV column 2 K4 = 7.28 derived at adopted graphite saturation. The first row is below Smith's single-phase FCC boundary and the last row is fixed by normalization. Do not pool with Table III or Wells/Gurry as independent evidence.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table V, p. 1170 (PDF 8), r2/K4 at 800 °C; method, p. 1169.",
+        "raw_table": "source-data/Smith1946-table-V.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "units": "Dimensionless a_C relative to pure graphite at the listed T and nominal atmospheric P; source C wt% converted to binary atomic mole fraction."
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [
+        0.015750581986, 0.016339886471, 0.017290674693, 0.018556158346, 0.020269529524, 0.020719639678, 0.023816612931, 0.025872772591,
+        0.027655247692, 0.029388265926, 0.030009200079, 0.032884011479, 0.032884011479, 0.034602529378, 0.036798807973, 0.037499974122,
+        0.037806484464, 0.037718925587, 0.039424089504, 0.039555061151, 0.040427495821, 0.040993917377, 0.041777335190, 0.041211633341
+    ]},
+    "output": "RP_CO_CO2",
+    "values": [[[
+        2.25, 2.46, 2.65, 2.85, 3.11, 3.12, 3.63, 4.21, 4.50, 4.87, 5.11, 5.54, 5.64, 6.07, 6.55, 6.75, 6.81, 6.89, 7.24, 7.31, 7.32, 7.52, 7.75, 7.77
+    ]]],
+    "reference": "Smith (1946), Table III, austenite at 800 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary tabulated gas/solid rows, including both 0.726 wt% rows. Disabled for the custom observable. The last four compositions exceed Smith's adopted graphite saturation; retain them as potentially metastable FCC, not graphite tie-lines.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table III, p. 1167 (PDF 5), 800 °C column; pp. 1168–1169, graphite saturation and metastable FCC.",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_units": "wt% C; r2 = p_CO^2/p_CO2 in atm",
+        "stored_units": "Binary atomic mole fraction of total carbon; numeric r2 is the dimensionless ideal-gas quotient on the 1-atm convention.",
+        "pressure": "Atmospheric outlet, stored nominally as 101325 Pa; no run-resolved absolute pressures.",
+        "carbonyl_iron_row": 17,
+        "above_adopted_graphite_saturation_rows": [21, 22, 23, 24],
+        "explicitly_discussed_metastable_rows": [23, 24]
+    }
+}

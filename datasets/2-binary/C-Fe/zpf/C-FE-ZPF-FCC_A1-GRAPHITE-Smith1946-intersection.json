@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": 1273.15},
+    "output": "ZPF",
+    "values": [
+        [["FCC_A1", ["C"], [0.065997219694]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Smith (1946), p. 1169, graphite-packing/CO–CO2 trend intersection",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Indirect comparison only. The graphite-packed specimens did not hold a constant saturation composition as gas ratio changed; Smith estimated the boundary at the intersection with the unpacked austenite trend. This is not the adopted 1.50 wt% value interpolated from Wells/Gurry and is not independent of the FCC CO–CO2 series.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "p. 1169 (PDF 7), Equilibrium with Graphite, continuation.",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "FCC_C_wt_percent": 1.497,
+        "conversion": "T = 1000 °C + 273.15. X_C uses 12.011 g/mol C and 55.845 g/mol Fe on a binary atomic basis; graphite composition not separately measured.",
+        "pressure": "Atmospheric outlet; 101325 Pa is nominal."
+    }
+}

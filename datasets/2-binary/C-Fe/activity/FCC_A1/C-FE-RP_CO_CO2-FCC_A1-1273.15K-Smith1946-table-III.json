@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1273.15, "X_C": [
+        0.001671619469, 0.002260283438, 0.002612294346, 0.003431354309, 0.006153948845, 0.011153257978, 0.020809622929, 0.029743161323,
+        0.036579530446, 0.043254411490, 0.048353377546, 0.053708942623, 0.058594891806, 0.064532357026, 0.064699949685, 0.064909375206
+    ]},
+    "output": "RP_CO_CO2",
+    "values": [[[1.98, 2.49, 3.12, 4.21, 7.29, 13.8, 27.4, 43.4, 56.2, 70.8, 84.1, 99.4, 113.3, 130.2, 131.7, 132.4]]],
+    "reference": "Smith (1946), Table III, austenite at 1000 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary tabulated gas/solid rows. Disabled for the custom observable. Figure 4 replots these observations and other sources; Table V is derived and is not independent.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table III and footnote b, p. 1167 (PDF 5), 1000 °C column.",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_units": "wt% C; r2 = p_CO^2/p_CO2 in atm",
+        "stored_units": "Binary atomic mole fraction of total carbon; numeric r2 is the dimensionless ideal-gas quotient on the 1-atm convention.",
+        "pressure": "Atmospheric outlet, stored nominally as 101325 Pa; no run-resolved absolute pressures.",
+        "thick_specimen_row": 16
+    }
+}
