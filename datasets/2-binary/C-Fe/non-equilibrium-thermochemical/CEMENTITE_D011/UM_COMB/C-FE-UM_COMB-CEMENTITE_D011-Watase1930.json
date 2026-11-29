@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [293.15]},
+    "output": "UM_COMB",
+    "values": [[[-379175]]],
+    "reference": "Watasé (1930), pp. 393–394, revised weighted combustion energy",
+    "bibtex": "Watase1930",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Custom UM_COMB is the author's constant-volume combustion-reaction energy per mole of atoms of the reacting Fe3C, not a formation or same-phase property. The manual solver identifies only the reactant. The binder results, weighted mean, and derived formation energy are not independent targets.",
+    "source": {
+        "doi": "10.1515/zpch-1930-14733",
+        "snapshot_sha256": "24430346061712245bd8f6ac9f1f4962bc1e2626d515f6111663e81f522dcc5d",
+        "locator": "Tables 2 and 3 on p. 393 (PDF p. 4); weighted value and assigned temperature on p. 394 (PDF p. 5).",
+        "table": "source-data/Watase1930-tables-2-3.csv",
+        "evidence_type": "author's weighted summary of bomb calorimetry, recalculated using revised oxide heats",
+        "reference_convention": "Fe3C(s) + 3 O2(g) -> Fe3O4(s) + CO2(g). The mixed oxide product was corrected to magnetite; no inferred constant-pressure or standard-state correction was applied.",
+        "pressure": "The 1928 original reports an oxygen charging pressure of 30 kg/cm2. This is not the reference pressure of the derived result. Stored 101325 Pa is nominal.",
+        "temperature_degC": 20,
+        "combustion_experiment_temperature_range_degC": [19, 21],
+        "reported_heat_evolved_kcal_per_mol_formula": 362.5,
+        "reported_combustion_plus_minus_kcal_per_mol_formula": 0.1,
+        "earlier_reduction": {"mean": 366.3, "reported_plus_minus": 1.7},
+        "binder_groups": [
+            {"table": 2, "binder": "benzoic acid", "count": 5, "mean": 366.8, "reported_plus_minus": 0.3, "earlier_mean": 368.1, "earlier_reported_plus_minus": 0.2},
+            {"table": 3, "binder": "sucrose", "count": 3, "mean": 362.3, "reported_plus_minus": 0.1, "earlier_mean": 365.1, "earlier_reported_plus_minus": 0.1}
+        ],
+        "units": "kcal evolved per mole of Fe3C burned (also for binder-group summary fields)",
+        "stored_units": "J/mol atoms of Fe3C",
+        "conversion": "Negate the heat-evolved sign, multiply by 4184 J/kcal, and divide by four atoms of Fe3C per reaction event."
+    }
+}

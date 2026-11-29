@@ -1,0 +1,9 @@
+table_row,author_as_printed,year_as_printed,heat_evolved_kcal_as_printed,temperature_degC_as_printed,qualifier_as_printed
+1,Campbell,1901,+8.494,,
+2,"Schenck, Semiller und Falcke",1904,+8.940,,
+3,Yermilov,1911,+2.270,,
+4,Baykoff,1911,,,Keine messbare Wärme entwickelt
+5,Ruff und Gersten,1912,-15.300,,
+6,Maxwell und Hayes,1926,-19.161,700,
+7,"Brodie, Jennigs und Hayes",1926,-15.380,30,
+8,Schenck,1926,-15.400,,

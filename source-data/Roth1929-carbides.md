@@ -113,13 +113,14 @@ encoded as carbide inputs or assigned to phases in this review.
 | Method reference on p. 981 | `Roth1928Uebungen`, 4th edition, corroborated by the [1928 book review](https://doi.org/10.1002/ange.19280414814). |
 | Footnote 1 | `RothChall1928` (publisher metadata spells Roth “Rot”; the supplied paper cites Roth) and `RothBertram1929` (verified article starts on p. 296 and contains the cited p. 297). |
 | Footnote 2 | Acknowledgment of A. Lindner's XRD work, not a separate publication. |
-| Footnote 3 | `Watase1928`, *Science Reports of the Tohoku Imperial University* **17**, 1091, as cited by Roth. The full text and exact title were not verified. `Watase1930` is a separate publication, not a substitute for checking the 1928 evidence. |
+| Footnote 3 | `Watase1928`, *The Heat of Formation of Cementite*, **17**, 1091–1109. The [Watasé audit](Watase1930-cementite.md) verifies the original citation and distinguishes the original reduction, Roth's inference, and Watasé's later recalculation using Roth's oxide inputs. |
 | Footnote 4 | `Roth1928Carbon`, vol. 2, no. 4, October 1928. |
 | Footnote 5 | `Mittasch1928`, the article covering the cited p. 828. |
 | Footnote 6 | `RuffGersten1913MnNi`, p. 400; their preceding cementite article is `RuffGersten1913Fe3C`. Related experimental data have not been independently extracted. |
 
 `Roth1929Beitrage` is a separately published related paper, not the
-supplied PDF. Check it and the original Watasé source before resolving
-reference temperatures or importing either as independent evidence.
+supplied PDF. Watasé reports 20 °C for his own experiments, not for
+Roth–Doepke. Check the related Roth paper for Roth's reference
+temperature and check for duplicate data before importing it.
 Named literature values without full citations in the text remain
 attributed only as reported by Roth.

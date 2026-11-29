@@ -1,0 +1,38 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [293.15]},
+    "output": "UM_FORM",
+    "values": [[[2615]]],
+    "reference": "Watasé (1930), §4 and summary, revised formation energy",
+    "bibtex": "Watase1930",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Custom UM_FORM is the formation energy inferred from a constant-volume bomb-calorimetry cycle at 20 degrees C, not a separately measured standard formation enthalpy. Uses the same trials as Watase1928 and Roth1929 oxide inputs; not independent of the associated combustion record or Roth's recommendation. No complete formation uncertainty is given.",
+    "source": {
+        "doi": "10.1515/zpch-1930-14733",
+        "snapshot_sha256": "24430346061712245bd8f6ac9f1f4962bc1e2626d515f6111663e81f522dcc5d",
+        "locator": "§4 on p. 394 and summary on p. 395 (PDF pp. 5–6); oxidation correction on pp. 392–394.",
+        "formula": "Fe3C",
+        "elemental_stoichiometry": {"FE": 3, "C": 1},
+        "evidence_type": "Hess-cycle recalculation from the author's earlier combustion measurements and adopted oxide and CO2 heats",
+        "reference_convention": "3 alpha-Fe(s) + ordinary beta-graphite -> Fe3C(s). The author assigns the combustion result to 20 degrees C (experiments at 19–21 degrees C); his formation result is derived from that result. The 1928 summary explicitly places the earlier reduction at the same temperature.",
+        "temperature_degC": 20,
+        "combustion_experiment_temperature_range_degC": [19, 21],
+        "pressure": "No numerical reference pressure or standard-state correction stated. Stored 101325 Pa is nominal. The 1928 original reports the oxygen charging pressure as 30 kg/cm2 in the bomb, not a formation reference pressure.",
+        "reported_heat_evolved_kcal_per_mol_formula": -2.5,
+        "earlier_reduction_heat_evolved_kcal_per_mol_formula": -4.8,
+        "reported_cycle_heat_evolved_kcal_per_mol_reaction": {
+            "Fe3C_to_Fe3O4_and_CO2": 362.5,
+            "Fe3O4_from_elements": 265.7,
+            "Fe2O3_from_elements_for_product_correction": 197.6,
+            "CO2_from_elements": 94.27
+        },
+        "sample_notes": "Electrolytically isolated from carbon steel; analyzed 93.30% Fe and 6.65% C. No free graphite detected by Debye–Scherrer XRD. The author judged residual occluded gas negligible after vacuum drying, but gives no quantitative bound. The two binders yield substantially different means.",
+        "units": "kcal evolved per mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Use the printed rounded -2.5, not a recomputation from the rounded cycle terms: negate the heat-evolved sign, multiply by 4184 J/kcal, and divide by four atoms per formula unit."
+    }
+}

@@ -85,6 +85,17 @@ reference. They are not independent; the reference temperature is
 unreported, so neither is a 0 K or room-temperature anchor. Roth
 reports no Cp series for cementite. The next Cp trial is unchanged.
 
+## Watasé (1930), recalculation of the 1928 combustion trials
+
+[Source audit and Tables 1–3](Watase1930-cementite.md): the revised
+formation energy from α-Fe and ordinary graphite is **+2.615 kJ/mol
+atoms at 293.15 K**, on a bomb-calorimetry basis. It uses Roth's oxide
+heats and the same eight trials as Watasé (1928); do not count either the
+earlier reduction or Roth's combined recommendation as independent.
+The two binder series differ appreciably, and the quoted combustion
+precision is not a formation uncertainty. The formation and combustion
+records are disabled comparisons, not Cp or standard-enthalpy targets.
+
 ## Meschel and Kleppa (1997), Table 2
 
 Direct synthesis calorimetry gives \(\Delta_\mathrm f H^\circ =
