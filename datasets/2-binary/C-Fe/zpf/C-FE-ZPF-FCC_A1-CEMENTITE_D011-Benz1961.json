@@ -1,13 +1,14 @@
 {
+    "disabled": true,
     "components": [
         "C",
         "FE",
         "VA"
     ],
-    "reference": "Benz and Elliot (1961)",
+    "reference": "Benz and Elliott (1961)",
     "bibtex": "Benz1961",
     "weight": 1,
-    "comments": "",
+    "comments": "Non-eutectoid rows attributed to the revised diagram, not independent solidus diffusion-couple data. Held pending coordinate and source-series verification. The 1000.15 K row was transferred to the separate three-phase Benz-Elliott eutectoid record.",
     "broadcast_conditions": false,
     "output": "ZPF",
     "values": [
@@ -130,26 +131,6 @@
                     null
                 ]
             ]
-        ],
-        [
-            [
-                "FCC_A1",
-                [
-                    "C"
-                ],
-                [
-                    0.03460372573085474
-                ]
-            ],
-            [
-                "CEMENTITE_D011",
-                [
-                    "C"
-                ],
-                [
-                    null
-                ]
-            ]
         ]
     ],
     "phases": [
@@ -164,8 +145,7 @@
             1184.15,
             1173.15,
             1073.15,
-            1011.15,
-            1000.15
+            1011.15
         ]
     }
 }

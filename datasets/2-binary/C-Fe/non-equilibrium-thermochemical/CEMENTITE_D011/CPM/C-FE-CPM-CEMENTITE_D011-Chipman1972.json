@@ -1,4 +1,5 @@
 {
+    "disabled": true,
     "components": [
         "C",
         "FE"
@@ -24,7 +25,7 @@
     "reference": "Chipman (1972)",
     "bibtex": "Chipman1972",
     "weight": 1,
-    "comments": "Values from Table 5, converted from cal/mol/K to J/mol/K.",
+    "comments": "Evaluated comparison only, not independent calorimetry. Legacy transcription attributed to Table 5, reportedly converted from cal to J. The source column, molar basis and full transcription have not been verified; values and conditions are retained as stored.",
     "output": "CPM",
     "values": [
         [

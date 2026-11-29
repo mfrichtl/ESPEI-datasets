@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [3, 1],
+        "sublattice_configurations": [["FE", "C"]]
+    },
+    "atoms": 4,
+    "reference": "Barin (1989), p. 544",
+    "bibtex": "Barin1989",
+    "author": "OpenAI assistant (source transcription)",
+    "weight": 1,
+    "output": "SM",
+    "comments": "Comparison only. SOL-A and SOL-B are branches of the handbook evaluation, not independent specimens. The two 485 K points are on opposite sides of the tabulated transition; do not average them or connect the branches. The liquid branch is excluded.",
+    "source": {
+        "url": "https://archive.org/download/thermochemicalda0000bari/page/n647/mode/1up",
+        "snapshot_sha256": "523d958f15e0cf6d5850f678d9432ee1bed176ae388bbec5f994ded1774a491f",
+        "locator": "Printed p. 544, Fe3C (TRIIRON CARBIDE), SOL-A and SOL-B, S column",
+        "evidence_type": "handbook evaluation, not independent calorimetry",
+        "units": "J/(mol Fe3C K)",
+        "stored_units": "J/(mol atoms K)",
+        "conversion": "Divide by four atoms per Fe3C.",
+        "pressure": "Source standard state is 100000 Pa. Stored 101325 Pa is nominal; no pressure correction.",
+        "reference_convention": "Absolute molar entropy of stoichiometric Fe3C. Not formation entropy, an entropy increment, or the -(G-H298)/T column.",
+        "branches": [
+            {
+                "label": "SOL-A",
+                "temperature_K": [298.15, 300, 400, 485],
+                "entropy_J_per_mol_Fe3C_K": [104.600, 105.255, 136.902, 159.607]
+            },
+            {
+                "label": "SOL-B",
+                "temperature_K": [485, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500],
+                "entropy_J_per_mol_Fe3C_K": [174.099, 177.553, 198.352, 216.131, 231.700, 245.581, 258.130, 269.602, 280.184, 290.020, 299.219, 307.870]
+            }
+        ]
+    },
+    "conditions": {
+        "P": 101325,
+        "T": [298.15, 300, 400, 485, 485, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500]
+    },
+    "values": [[[26.15], [26.31375], [34.2255], [39.90175], [43.52475], [44.38825], [49.588], [54.03275], [57.925], [61.39525], [64.5325], [67.4005], [70.046], [72.505], [74.80475], [76.9675]]]
+}

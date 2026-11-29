@@ -4,10 +4,10 @@
         "FE",
         "VA"
     ],
-    "reference": "Benz and Elliot (1961)",
+    "reference": "Benz and Elliott (1961)",
     "bibtex": "Benz1961",
     "weight": 1,
-    "comments": "",
+    "comments": "The 1000.15 K row was transferred to the separate three-phase Benz-Elliott eutectoid record. Other legacy rows are retained as stored.",
     "broadcast_conditions": false,
     "output": "ZPF",
     "values": [
@@ -70,26 +70,6 @@
                     0.03129453761378882
                 ]
             ]
-        ],
-        [
-            [
-                "BCC_A2",
-                [
-                    "C"
-                ],
-                [
-                    0.0009292526064897498
-                ]
-            ],
-            [
-                "FCC_A1",
-                [
-                    "C"
-                ],
-                [
-                    0.03460372573085474
-                ]
-            ]
         ]
     ],
     "phases": [
@@ -101,8 +81,7 @@
         "T": [
             1173.15,
             1073.15,
-            1011.15,
-            1000.15
+            1011.15
         ]
     }
 }

@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "reference": "Mehl and Wells (1937)",
+    "bibtex": "Mehl1937",
+    "weight": 1,
+    "comments": "Legacy rows 13-20, with original T, carbon mole fractions and as-stored phase labels retained for source review only. The composition and temperature range suggests the Acm branch (FCC_A1 + CEMENTITE_D011), not the BCC_A2 solvus. Do not relabel or enable until the original figure or table and thermal protocol are confirmed.",
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "phases": ["BCC_A2", "CEMENTITE_D011"],
+    "conditions": {
+        "P": 101325,
+        "T": [1059.6039970523111, 1065.608050726223, 1067.598822967934, 1081.205029945735, 1084.799672171745, 1151.19654271625, 1185.996684089931, 1237.600674289946]
+    },
+    "values": [
+        [["BCC_A2", ["C"], [0.043036052505052554]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.043520813785389814]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.04400227572490105]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.04518877723884806]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.045713598716145734]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.05246678795484363]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.05592371115692107]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.060902446360852715]], ["CEMENTITE_D011", ["C"], [null]]]
+    ]
+}

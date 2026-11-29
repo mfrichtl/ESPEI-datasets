@@ -22,7 +22,7 @@
     },
     "atoms": 4,
     "reference": "Naeser (1934)",
-    "bibtex": "Naesar1934",
+    "bibtex": "Hallstedt2010",
     "weight": 1,
     "comments": "Existing digitization checked against the Naeser 1934 diamond markers in Hallstedt et al. (2010), Fig. 1. The plotted values can be used as secondary point Cp estimates, not as raw interval-average measurements. The primary report and original calorimetric intervals were not verified. The stored digits retain the digitization; they do not indicate measurement precision.",
     "source": {

@@ -1,0 +1,60 @@
+# Cementite (Fe₃C) source records
+
+The stoichiometric endmember is `FE:C` with site ratios 3:1. The
+thermochemical records store values per mole of atoms. Where 101325 Pa is
+nominal, it does not imply a pressure correction.
+
+## Heat capacity and entropy
+
+- **Seltz and Näser:** The default cementite `CPM` selection contains only
+  these 47 rows. Seltz is derived from steel calorimetry; Näser is a set of
+  secondary point estimates digitized from the diamonds in
+  [Hallstedt et al., Fig. 1](https://ars.els-cdn.com/content/image/1-s2.0-S0364591610000052-gr1.jpg).
+  The Näser record cites the figure's paper; the original 1934 citation
+  remains in its source metadata. The disabled Andes values can be selected
+  explicitly for a sensitivity comparison.
+- **Barin:** The `CPM` and `SM` `Barin1989` files transcribe the solid portion
+  of the [1989 Fe₃C table, printed p. 544](https://archive.org/download/thermochemicalda0000bari/page/n647/mode/1up).
+  Raw values are preserved in their source metadata; the stored quantities
+  are the tabulated \(C_p\) and absolute \(S\), each divided by four.
+  At 300 K the printed \(S\) is 105.255 J/(mol Fe₃C·K), not the neighboring
+  \(-(G-H_{298})/T\) value of 104.602. At 400 K the printed \(S\) is 136.902
+  J/(mol Fe₃C·K). Retain both sides of 485 K (`SOL-A`, then `SOL-B`)
+  without averaging or drawing a continuous curve between them. They mark
+  a transition in the evaluation, not a measurement of latent heat. The
+  `LIQ` branch is not cementite data.
+- **Retired records:** The old `CPM` files `Kubaschewski1979` and `Reed2020_2`
+  contain the same table and a duplicate subset, respectively. The old `SM`
+  files `Peczeli1978` and `Reed2020` were tagged `CPM`; the latter mixed
+  columns. The four files are available in git history (`bd86097`), not in
+  the dataset loader. Their comments attribute the numbers to Barin (1995),
+  but that edition was not verified. The new comparison-only datasets cite
+  the edition actually checked, at a source standard pressure of 1 bar.
+
+## Checks needed before using held records
+
+- **[Chipman (1972)](https://doi.org/10.1007/BF02680585):** Check Table 5 and
+  the adjoining text for the exact columns and values, the calorie and molar
+  basis, and the Fe and C formation reference phases over the tabulated
+  range. All three legacy series are disabled; the H and S values describe
+  one evaluation, not independent anchors. The separate Frichtl `.bak`
+  remains an excluded synthetic trial.
+- **[Mehl and Wells (1937)](https://www.onemine.org/documents/papers-constitution-of-high-purity-iron-carbon-alloys-with-discussion-):**
+  Locate the figure or table for the eight carbon-rich points (786–964 °C,
+  about 0.96–1.38 wt% C). Confirm the \(A_\mathrm{cm}\) assignment and the
+  heating, cooling or extrapolation convention before changing the stored
+  labels. The 12 ferrite–austenite rows were split out without changing
+  their selection or values; check their source and thermal convention,
+  too, before interpreting them as equilibrium measurements.
+- **[Swartz (1967)](https://onemine.org/documents/part-i-papers-the-solubility-of-cementite-precipitates-in-alpha-iron):**
+  Check the original figure/table and legend to map the 15 rows to specimen
+  and stress state. The 9- and 6-row blocks have not been identified as
+  stress-free spheroidized or self-stressed quench-aged results.
+- **[Benz and Elliott (1961)](https://www.ceesvandevelde.eu/ironcarbondiagrams/BenzElliott1961a.htm):**
+  The reproduced revised diagram identifies the 727 °C metastable
+  eutectoid. One three-phase `ZPF` record now replaces its three pairwise
+  encodings, with the original compositions and unknown cementite endpoint
+  preserved. It is diagram-derived, not a diffusion-couple observation.
+  Verify the source series and coordinates of the six held
+  austenite–cementite rows before including them in a fit; they are not
+  the authors' austenite solidus measurements.

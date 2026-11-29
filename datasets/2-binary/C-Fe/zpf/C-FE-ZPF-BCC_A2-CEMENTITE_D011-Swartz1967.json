@@ -1,4 +1,5 @@
 {
+    "disabled": true,
     "components": [
         "C",
         "FE"
@@ -6,6 +7,7 @@
     "reference": "Swartz (1967)",
     "bibtex": "Swartz1967",
     "weight": 1,
+    "comments": "Held pending identification of the specimens and stress state in the source. Swartz distinguishes stress-free spheroidized from self-stressed quench-aged precipitates. No stress-state assignment is made for either block of legacy rows.",
     "broadcast_conditions": false,
     "output": "ZPF",
     "values": [

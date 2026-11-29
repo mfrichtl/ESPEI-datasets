@@ -1,4 +1,5 @@
 {
+    "disabled": true,
     "components": [
         "C",
         "FE"
@@ -24,7 +25,7 @@
     "reference": "Chipman (1972)",
     "bibtex": "Chipman1972",
     "weight": 1,
-    "comments": "Values from table 5. Converted to J/K-mol-atom.",
+    "comments": "Held pending verification of Table 5, its units, formation reference phases and transcription. Legacy values are retained as reported in J/(mol atoms K). Evaluated together with the Chipman HM_FORM series; not absolute entropy.",
     "output": "SM_FORM",
     "values": [
         [
