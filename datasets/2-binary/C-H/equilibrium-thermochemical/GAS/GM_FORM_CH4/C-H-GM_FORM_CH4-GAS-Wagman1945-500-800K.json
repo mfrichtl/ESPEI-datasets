@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "H"],
+    "phases": ["GAS"],
+    "conditions": {"P": 101325, "T": [500, 600, 700, 800], "X_C": [0.2]},
+    "output": "GM_FORM_CH4",
+    "values": [[[-32802.56], [-22970.16], [-12761.2], [-2301.2]]],
+    "reference": "Wagman et al. (1945), Table 8, methane formation Gibbs row (500–800 K subset)",
+    "bibtex": "Wagman1945",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison of overlapping historical evaluations only; not independent of the Rossini compilation and not a CALPHAD phase fit. X_C = 0.2 identifies the methane stoichiometry, not equilibrium in a multicomponent gas.",
+    "source": {
+        "doi": "10.6028/jres.034.004",
+        "url": "https://nvlpubs.nist.gov/nistpubs/jres/34/jresv34n2p143_A1b.pdf",
+        "snapshot_sha256": "40b6d52c243989728d35fe15c1418d853ddba45dee1a3f0d1611f521445b1d07",
+        "locator": "Table 8, facing printed p. 156 (PDF p. 15); standard atmosphere and calorie on printed p. 144 (PDF p. 2).",
+        "raw_table": "source-data/methane-formation-gibbs-500-800K.csv",
+        "audit": "source-data/methane-formation-gibbs.md",
+        "reaction": "C(s, graphite) + 2 H2(g) -> CH4(g)",
+        "standard_state": "Solid graphite and gaseous standard states at 1 atm.",
+        "stored_units": "J/mol CH4, converted from kcal/mol CH4 using 4184 J/kcal; no atom-count normalization."
+    }
+}

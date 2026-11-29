@@ -214,8 +214,9 @@ not Fe–C targets, and were not transcribed.
 - Ref. 14 is `Rossini1947`, *Selected Values of Properties of
   Hydrocarbons*, NBS Circular 461
   ([DOI](https://doi.org/10.6028/NBS.CIRC.461)). The paper cites methane
-  formation functions, not a binary gas model. The reference's
-  methane tables and standard states still need independent review.
+  formation functions, not a binary gas model. The
+  [methane reference audit](methane-formation-gibbs.md) verifies the
+  relevant Table 1x rows and compares the 1-atm and 1-bar conventions.
 - Ref. 15 is Kummer–Browning–Emmett, *J. Chem. Phys.* **16**, 739
   (1948), a prior Fe₂C reduction overlapping the present series;
   do not count it as an independent run set. Refs. 16–17 (Schuman;

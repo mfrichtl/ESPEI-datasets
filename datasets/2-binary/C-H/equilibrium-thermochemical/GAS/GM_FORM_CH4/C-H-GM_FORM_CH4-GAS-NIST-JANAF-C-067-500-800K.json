@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "H"],
+    "phases": ["GAS"],
+    "conditions": {"P": 100000, "T": [500, 600, 700, 800], "X_C": [0.2]},
+    "output": "GM_FORM_CH4",
+    "values": [[[-32741], [-22887], [-12643], [-2115]]],
+    "reference": "NIST-JANAF SRD 13, C-067 Methane, 1 bar, formation Gibbs (500–800 K subset)",
+    "bibtex": "Chase_1998_NISTJAN-Thermoc-Tables",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "External gas-reference sensitivity, not a CALPHAD phase fit. X_C = 0.2 identifies pure molecular methane. Entries retain the source 1 bar standard; transform both gas reaction legs consistently in any 1 atm reduction.",
+    "source": {
+        "doi": "10.18434/T42S31",
+        "url": "https://janaf.nist.gov/tables/C-067.html",
+        "raw_url": "https://janaf.nist.gov/tables/C-067.txt",
+        "snapshot_sha256": "e8a42df0abf0ce2b706feba0ecf13d8da31f5b5dd1713657838e20384b81fa1f",
+        "locator": "C-067, C1H4(g), delta-f G column; source labels evaluation March 1961 (1 bar), not a new 1998 measurement.",
+        "raw_table": "source-data/methane-formation-gibbs-500-800K.csv",
+        "audit": "source-data/methane-formation-gibbs.md",
+        "reaction": "C(s, graphite) + 2 H2(g) -> CH4(g)",
+        "standard_state": "JANAF elemental reference states: C crystalline graphite and H2 gas; gas pressure standard 0.1 MPa as in the table header.",
+        "stored_units": "J/mol CH4, converted from kJ/mol CH4 using 1000; no atom-count normalization."
+    }
+}

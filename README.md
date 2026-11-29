@@ -51,9 +51,9 @@ papers and check for shared evidence before adding data.
   [Browning–DeWitt–Emmett (1950) audit](source-data/Browning1950-cementite.md)
   (Chipman Ref. 50; Meschel–Kleppa Ref. 32) separates the primary
   Fe₃C equilibrium constants from their evaluated formation functions.
-  Verify the methane formation-Gibbs functions and standard pressure
-  in [Rossini et al., NBS Circular 461 (1947)](https://doi.org/10.6028/NBS.CIRC.461)
-  and a modern reference before reducing the individual gas runs.
+  The [methane reference audit](source-data/methane-formation-gibbs.md)
+  archives tabulated formation-Gibbs values bracketing the runs and
+  documents the historical 1-atm and NIST-JANAF 1-bar conventions.
   Other primary gas-equilibrium leads are Watasé (1933), *J. Chem.
   Soc. Japan* **54**, 110–132 (Chipman Ref. 49),
   [Schenck (1927)](https://doi.org/10.1002/zaac.19271640111)

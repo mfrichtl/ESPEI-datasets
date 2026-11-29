@@ -1,0 +1,13 @@
+source,T_K,standard_P_Pa,delta_f_G,unit
+Rossini1947,500,101325,-7.841,kcal/mol CH4
+Rossini1947,600,101325,-5.49,kcal/mol CH4
+Rossini1947,700,101325,-3.05,kcal/mol CH4
+Rossini1947,800,101325,-0.55,kcal/mol CH4
+Wagman1945,500,101325,-7.840,kcal/mol CH4
+Wagman1945,600,101325,-5.49,kcal/mol CH4
+Wagman1945,700,101325,-3.05,kcal/mol CH4
+Wagman1945,800,101325,-0.55,kcal/mol CH4
+NIST-JANAF,500,100000,-32.741,kJ/mol CH4
+NIST-JANAF,600,100000,-22.887,kJ/mol CH4
+NIST-JANAF,700,100000,-12.643,kJ/mol CH4
+NIST-JANAF,800,100000,-2.115,kJ/mol CH4

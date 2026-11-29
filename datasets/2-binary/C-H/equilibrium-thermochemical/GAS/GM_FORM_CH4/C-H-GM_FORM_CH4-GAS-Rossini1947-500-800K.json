@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "H"],
+    "phases": ["GAS"],
+    "conditions": {"P": 101325, "T": [500, 600, 700, 800], "X_C": [0.2]},
+    "output": "GM_FORM_CH4",
+    "values": [[[-32806.744], [-22970.16], [-12761.2], [-2301.2]]],
+    "reference": "Rossini et al. (1947), Circular 461, Table 1x, methane row (500–800 K subset)",
+    "bibtex": "Rossini1947",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "External gas-reference function, not a CALPHAD phase fit. Use only in an explicit reaction reduction. X_C = 0.2 denotes pure molecular methane stoichiometry, not equilibrium in a multicomponent gas.",
+    "source": {
+        "doi": "10.6028/NBS.CIRC.461",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular461.pdf",
+        "snapshot_sha256": "720ea51fea0d1aa26fb887090221eec030185b88308ac1d3633d08c9e6d75cf1",
+        "locator": "Table 1x (dated August 31, 1944), printed p. 352, PDF p. 370; formation states in footnote b, gas standard on printed p. 18 (PDF p. 36), thermochemical calorie on printed p. 8 (PDF p. 26).",
+        "raw_table": "source-data/methane-formation-gibbs-500-800K.csv",
+        "audit": "source-data/methane-formation-gibbs.md",
+        "reaction": "C(s, crystalline graphite) + 2 H2(g) -> CH4(g)",
+        "standard_state": "Pure solid graphite and gaseous thermodynamic standards (unit fugacity, 1 atm).",
+        "stored_units": "J/mol CH4, converted from kcal/mol CH4 using 4184 J/kcal; no atom-count normalization.",
+        "uncertainty": "Table warns significant digits exceed absolute accuracy; no pointwise uncertainties supplied for this subset."
+    }
+}
