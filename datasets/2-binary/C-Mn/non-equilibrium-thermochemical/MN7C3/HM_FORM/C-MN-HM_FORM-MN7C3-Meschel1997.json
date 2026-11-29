@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["MN7C3"],
+    "phases": ["MESCHEL1997_MN7C3"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["MN7C3"]]},
+    "atoms": 10,
+    "conditions": {"P": 101325, "T": [298]},
+    "output": "HM_FORM",
+    "values": [[[-9100]]],
+    "reference": "Meschel and Kleppa (1997), Table 2",
+    "bibtex": "Meschel1997",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Extracted prior to phase implementation. Single-sublattice placeholder with one Mn7C3 formula species, not an implemented CALPHAD phase. Its reported Cr7C3 structure type is not the Cr7C3 composition.",
+    "source": {
+        "doi": "10.1016/S0925-8388(97)00023-6",
+        "snapshot_sha256": "b3eccef460cd951ba8077977b4d58735ccf0bda9e4873fa00a47990bf9305fe2",
+        "locator": "Table 2, printed p. 230 (PDF page 4); Sections 2 and 3.1.",
+        "formula": "Mn7C3",
+        "elemental_stoichiometry": {"MN": 7, "C": 3},
+        "evidence_type": "direct synthesis calorimetry",
+        "reference_convention": "7 Mn(s) + 3 C(graphite) -> Mn7C3(s), all at 298 K. Formation enthalpy is Eq. 1 minus Eq. 2; 1473 K is the calorimeter temperature.",
+        "pressure": "Protective argon; pressure not specified. Stored 101325 Pa is nominal.",
+        "calorimeter_temperature_K": 1473,
+        "calorimeter_temperature_uncertainty_K": 2,
+        "units": "kJ/mol atoms",
+        "stored_units": "J/mol atoms",
+        "formation_enthalpy": -9.1,
+        "formation_standard_deviation": 1.3,
+        "heat_effects": [
+            {"equation": 1, "mean": 30.4, "standard_deviation": 0.8, "count": 11},
+            {"equation": 2, "mean": 39.5, "standard_deviation": 1.0, "count": 6}
+        ],
+        "sample_notes": "XRD matched the reference pattern. SEM and microprobe indicated nearly single-phase Mn7C3 with less than about 1% Hf."
+    }
+}

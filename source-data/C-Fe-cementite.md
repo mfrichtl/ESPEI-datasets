@@ -62,6 +62,20 @@ they are comparison data from a single evaluation, not independent
 calorimetry or independent formation anchors. The Frichtl `.bak` remains
 an excluded synthetic trial.
 
+## Meschel and Kleppa (1997), Table 2
+
+Direct synthesis calorimetry gives \(\Delta_\mathrm f H^\circ =
++4.7\pm1.1\ \mathrm{kJ/mol\ atoms}\) at 298 K relative to
+α-Fe and crystalline graphite. The calorimeter was at 1473 ± 2 K;
+the formation reaction is the difference of the two heat effects, not
+an enthalpy measured at 1473 K. XRD showed about 5% free carbon and a
+pattern close to the high-temperature disordered Fe₃C reference. The
+authors warn the value is probably somewhat low. The nominal `FE:C`
+record preserves the published result without correction and is
+disabled by default for explicit calibration review. It supplies one
+enthalpy anchor, not an entropy anchor. See the
+[full carbide-source notes](Meschel1997-carbides.md).
+
 ## Mehl and Wells (1937), Tables 4 and 5
 
 [The original paper](https://www.onemine.org/documents/papers-constitution-of-high-purity-iron-carbon-alloys-with-discussion-)

@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["V4C3"],
+    "phases": ["MESCHEL1997_V4C3"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["V4C3"]]},
+    "atoms": 7,
+    "conditions": {"P": 101325, "T": [298]},
+    "output": "HM_FORM",
+    "values": [[[-40300]]],
+    "reference": "Meschel and Kleppa (1997), Table 2",
+    "bibtex": "Meschel1997",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Extracted prior to phase implementation. Single-sublattice placeholder with one V4C3 formula species, not VC, V2C, or an implemented CALPHAD phase.",
+    "source": {
+        "doi": "10.1016/S0925-8388(97)00023-6",
+        "snapshot_sha256": "b3eccef460cd951ba8077977b4d58735ccf0bda9e4873fa00a47990bf9305fe2",
+        "locator": "Table 2, printed p. 230 (PDF page 4); Sections 2 and 3.1.",
+        "formula": "V4C3",
+        "elemental_stoichiometry": {"V": 4, "C": 3},
+        "evidence_type": "direct synthesis calorimetry",
+        "reference_convention": "4 V(s) + 3 C(graphite) -> V4C3(s), all at 298 K. Formation enthalpy is Eq. 1 minus Eq. 2; 1473 K is the calorimeter temperature.",
+        "pressure": "Protective argon; pressure not specified. Stored 101325 Pa is nominal.",
+        "calorimeter_temperature_K": 1473,
+        "calorimeter_temperature_uncertainty_K": 2,
+        "units": "kJ/mol atoms",
+        "stored_units": "J/mol atoms",
+        "formation_enthalpy": -40.3,
+        "formation_standard_deviation": 1.2,
+        "heat_effects": [
+            {"equation": 1, "mean": -9.7, "standard_deviation": 1.1, "count": 6},
+            {"equation": 2, "mean": 30.6, "standard_deviation": 0.4, "count": 5}
+        ],
+        "sample_notes": "The authors identified single-phase V4C3 by XRD, SEM and microprobe. They used 5-10 mol% Ag binder with crumbly pellets; the Table 2 heat effects already include the Ag heat-content correction."
+    }
+}

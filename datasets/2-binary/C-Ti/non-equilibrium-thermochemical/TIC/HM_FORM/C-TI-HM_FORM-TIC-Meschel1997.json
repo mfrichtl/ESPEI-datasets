@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["TIC"],
+    "phases": ["MESCHEL1997_TIC"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["TIC"]]},
+    "atoms": 2,
+    "conditions": {"P": 101325, "T": [298]},
+    "output": "HM_FORM",
+    "values": [[[-92900]]],
+    "reference": "Meschel and Kleppa (1997), Table 2",
+    "bibtex": "Meschel1997",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Extracted prior to phase implementation. Single-sublattice placeholder with one TiC formula species, not a CALPHAD phase model. Disabled until mapped to an implemented phase on the declared molar basis.",
+    "source": {
+        "doi": "10.1016/S0925-8388(97)00023-6",
+        "snapshot_sha256": "b3eccef460cd951ba8077977b4d58735ccf0bda9e4873fa00a47990bf9305fe2",
+        "locator": "Table 2, printed p. 230 (PDF page 4); Section 3.2, Eqs. 4-7.",
+        "formula": "TiC",
+        "elemental_stoichiometry": {"TI": 1, "C": 1},
+        "evidence_type": "solute-solvent drop calorimetry in a Mn-Ni alloy",
+        "reference_convention": "Ti(s) + C(graphite) -> TiC(s), all at 298 K. Ti, C and TiC are brought to the same dissolved final state at 1473 K; the solvent cancels.",
+        "pressure": "Protective argon; pressure not specified. Stored 101325 Pa is nominal.",
+        "calorimeter_temperature_K": 1473,
+        "calorimeter_temperature_uncertainty_K": 2,
+        "units": "kJ/mol atoms",
+        "stored_units": "J/mol atoms",
+        "conversion": "Multiply Table 2 by 1000; its footnote and the abstract already specify a mole-of-atoms basis for TiC.",
+        "formation_enthalpy": -92.9,
+        "formation_standard_deviation": 8.9,
+        "heat_effects": [
+            {"equation": 5, "mean": 349.3, "standard_deviation": 6.3, "count": 4},
+            {"equation": 4, "mean": 442.2, "standard_deviation": 6.3, "count": 3}
+        ]
+    }
+}

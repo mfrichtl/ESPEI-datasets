@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["CR7C3"],
+    "phases": ["MESCHEL1997_CR7C3"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["CR7C3"]]},
+    "atoms": 10,
+    "conditions": {"P": 101325, "T": [298]},
+    "output": "HM_FORM",
+    "values": [[[-14100]]],
+    "reference": "Meschel and Kleppa (1997), Table 2",
+    "bibtex": "Meschel1997",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Extracted prior to phase implementation. Single-sublattice placeholder with one Cr7C3 formula species, not an implemented CALPHAD phase.",
+    "source": {
+        "doi": "10.1016/S0925-8388(97)00023-6",
+        "snapshot_sha256": "b3eccef460cd951ba8077977b4d58735ccf0bda9e4873fa00a47990bf9305fe2",
+        "locator": "Table 2, printed p. 230 (PDF page 4); Sections 2 and 3.1.",
+        "formula": "Cr7C3",
+        "elemental_stoichiometry": {"CR": 7, "C": 3},
+        "evidence_type": "direct synthesis calorimetry",
+        "reference_convention": "7 Cr(s) + 3 C(graphite) -> Cr7C3(s), all at 298 K. Formation enthalpy is Eq. 1 minus Eq. 2; 1473 K is the calorimeter temperature.",
+        "pressure": "Protective argon; pressure not specified. Stored 101325 Pa is nominal.",
+        "calorimeter_temperature_K": 1473,
+        "calorimeter_temperature_uncertainty_K": 2,
+        "units": "kJ/mol atoms",
+        "stored_units": "J/mol atoms",
+        "formation_enthalpy": -14.1,
+        "formation_standard_deviation": 0.8,
+        "heat_effects": [
+            {"equation": 1, "mean": 18.7, "standard_deviation": 0.6, "count": 10},
+            {"equation": 2, "mean": 32.8, "standard_deviation": 0.6, "count": 6}
+        ],
+        "sample_notes": "XRD matched ASTM 36-1482; SEM and microprobe indicated single-phase Cr7C3. The authors used 5-10 mol% Ag binder with crumbly pellets; the Table 2 heat effects already include the Ag heat-content correction."
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [298]},
+    "output": "HM_FORM",
+    "values": [[[4700]]],
+    "reference": "Meschel and Kleppa (1997), Table 2",
+    "bibtex": "Meschel1997",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Candidate formation enthalpy anchor; select explicitly for calibration review rather than default fitting. The authors warn that their Fe3C value is probably low because the material contained about 5% free carbon. The existing stoichiometric CEMENTITE_D011 mapping encodes their nominal formula, not a correction for the sample.",
+    "source": {
+        "doi": "10.1016/S0925-8388(97)00023-6",
+        "snapshot_sha256": "b3eccef460cd951ba8077977b4d58735ccf0bda9e4873fa00a47990bf9305fe2",
+        "locator": "Table 2, printed p. 230 (PDF page 4); Sections 2 and 3.1 and the sample discussion on pp. 229-230.",
+        "formula": "Fe3C",
+        "elemental_stoichiometry": {"FE": 3, "C": 1},
+        "evidence_type": "direct synthesis calorimetry",
+        "reference_convention": "3 Fe(s) + C(graphite) -> Fe3C(s), all at 298 K. Fe(s) at 298 K is alpha-Fe (BCC_A2); 1473 K is the calorimeter temperature, not the reference temperature. Formation enthalpy is Eq. 1 minus Eq. 2.",
+        "pressure": "Protective argon; pressure not specified. Stored 101325 Pa is nominal.",
+        "calorimeter_temperature_K": 1473,
+        "calorimeter_temperature_uncertainty_K": 2,
+        "units": "kJ/mol atoms",
+        "stored_units": "J/mol atoms",
+        "formation_enthalpy": 4.7,
+        "formation_standard_deviation": 1.1,
+        "heat_effects": [
+            {"equation": 1, "mean": 54.9, "standard_deviation": 0.3, "count": 6},
+            {"equation": 2, "mean": 50.2, "standard_deviation": 1.1, "count": 6}
+        ],
+        "sample_notes": "XRD detected no unreacted Fe but showed approximately 5% free carbon and a pattern close to the high-temperature disordered Fe3C reference pattern. The authors consider the result probably somewhat low. No correction for the sample or extra uncertainty has been inferred."
+    }
+}
