@@ -1,0 +1,30 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "conditions": {"P": 101325, "T": [1368.15, 1379.15, 1385.15]},
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "values": [
+        [["FCC_A1", ["C"], [0.078941212640]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.080983291815]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.080983291815]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Gurry (1942), author's reply, sealed graphite exposures",
+    "bibtex": "Gurry1942",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Graphite saturation of austenite (a_C = 1 relative to pure graphite). Three separate specimen halves were removed after successive stages of one shared exposure sequence. They are not three independently prepared experiments. The prior 1023 °C toluene result and the nine Table I toluene specimens do not belong to this ZPF series.",
+    "source": {
+        "url": "https://www.onemine.org/documents/the-solubility-of-carbon-as-graphite-in-gamma-iron",
+        "snapshot_sha256": "f5bbee57dca50a06afad00a45875b5cab91d8896e73a441ed47d9ee6e2fdf63a",
+        "locator": "Author's reply, printed pp. 155–156 (PDF pp. 9–10); the three values are on p. 156.",
+        "raw_table": "source-data/Gurry1942-carbon-solubility.csv",
+        "audit": "source-data/Gurry1942-graphite-solubility.md",
+        "evidence_type": "measured austenite carbon contents after equilibration with Acheson graphite No. 38 in sealed silica tubes; trace iron oxide provided an oxygen carrier",
+        "T_degC_as_printed": [1095, 1106, 1112],
+        "austenite_carbon_wt_percent": [1.81, 1.86, 1.86],
+        "additional_hold_hours": [331, 172, 192],
+        "conversion": "T_K = T_degC + 273.15; w = wt% C / 100; X_C = (w/12.011)/[(w/12.011)+((1-w)/55.845)] using g/mol. Only the austenite endpoint was measured.",
+        "pressure": "Tube initially evacuated; operating pressure unreported. 101325 Pa labels the nominal condensed-phase comparison state only; no pressure correction.",
+        "uncertainty": "No numerical per-specimen uncertainty reported. Retain the printed carbon precision and common exposure history."
+    }
+}

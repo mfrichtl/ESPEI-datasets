@@ -185,7 +185,9 @@ Smith (1959), and never uses site occupancy as mole fraction. The
 1000 K row is a two-phase solvus evaluation, not a three-phase
 eutectoid. Fig. 1's graphite and cementite eutectoid lines have
 different origins; the plotted Gurry turbostratic-carbon markers
-are not silently treated as equilibrium graphite. Fig. 6 is a
+are not silently treated as equilibrium graphite. The
+[Gurry primary audit](Gurry1942-graphite-solubility.md) separates the
+sealed-tube graphite endpoints from the toluene observations. Fig. 6 is a
 calculated formation curve against the Fe–C phase in equilibrium
 with graphite (α, γ or liquid), not an absolute pure-Fe reaction over
 the whole range. Neither figure was digitized.

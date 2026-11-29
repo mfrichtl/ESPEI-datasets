@@ -1,0 +1,14 @@
+source,printed_page,pdf_page,sample,T_degC,hold_h,hold_min_h,hold_max_h,C_wt_percent,carbon_analysis,n_specimens,quench
+Table I,148,2,1,957,140,,,1.38,Weight loss on decarburization,1,
+Table I,148,2,3,957,140,,,1.39,Combustion,1,
+Table I,148,2,6,956,240,,,1.39,Combustion,1,Brine
+Table I,148,2,2,1104,44,,,1.86,Weight loss on decarburization,1,
+Table I,148,2,4,1110,50,,,1.91,Combustion,1,
+Table I,148,2,5,1115,69,,,1.91,Combustion,1,
+Table I,148,2,9,1105,120,,,1.87,Combustion,1,
+Table I,148,2,7,1106,120,,,1.865,Combustion,1,Brine
+Table I,148,2,8,1106,240,,,1.88,Combustion,1,
+Reply - toluene pretreatment,155,9,,1023,,216,420,1.57,,3,
+Reply - sealed graphite stage 1,156,10,,1095,331,,,1.81,,1,
+Reply - sealed graphite stage 2,156,10,,1106,172,,,1.86,,1,Iced brine
+Reply - sealed graphite stage 3,156,10,,1112,192,,,1.86,,1,Iced brine

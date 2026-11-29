@@ -1,0 +1,31 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": [1230.15, 1230.15, 1229.15, 1377.15, 1383.15, 1388.15, 1378.15, 1379.15, 1379.15, 1296.15], "X_FE": [1.0]},
+    "output": "X_C_CARBURIZED",
+    "values": [[
+        [0.061086441554], [0.061507726057], [0.061507726057], [0.080983291815],
+        [0.083018404077], [0.083018404077], [0.081390870478], [0.081187115963],
+        [0.081798170751], [0.069041115035]
+    ]],
+    "reference": "Gurry (1942), Table I and author's reply, hydrogen–toluene exposures",
+    "bibtex": "Gurry1942",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Archive only. X_C_CARBURIZED is the measured carbon mole fraction of austenite after exposure, not a graphite tie line or an activity. Graphite saturation was not established for the toluene exposures; Smith (1946) and Darken–Gurry (1951) distinguish this carbon source from graphite. The 1023 °C result is one reported value shared by three specimens. Do not pool with the legacy gurry142 digitization.",
+    "source": {
+        "url": "https://www.onemine.org/documents/the-solubility-of-carbon-as-graphite-in-gamma-iron",
+        "snapshot_sha256": "f5bbee57dca50a06afad00a45875b5cab91d8896e73a441ed47d9ee6e2fdf63a",
+        "locator": "Table I, printed p. 148 (PDF p. 2), and the 1023 °C pretreatment in the author's reply, p. 155 (PDF p. 9).",
+        "raw_table": "source-data/Gurry1942-carbon-solubility.csv",
+        "audit": "source-data/Gurry1942-graphite-solubility.md",
+        "evidence_type": "measured carburization of carbonyl iron in flowing hydrogen–toluene; the graphite reference is unverified",
+        "sample_numbers_as_printed": [1, 3, 6, 2, 4, 5, 9, 7, 8, null],
+        "T_degC_as_printed": [957, 957, 956, 1104, 1110, 1115, 1105, 1106, 1106, 1023],
+        "austenite_carbon_wt_percent": [1.38, 1.39, 1.39, 1.86, 1.91, 1.91, 1.87, 1.865, 1.88, 1.57],
+        "conversion": "T_K = T_degC + 273.15; w = wt% C / 100; X_C = (w/12.011)/[(w/12.011)+((1-w)/55.845)] using g/mol.",
+        "composition_condition": "X_FE = 1.0 labels the nominal carbonyl-iron feed to supply a composition axis for ESPEI's archival array shape. It is not a reported purity, an imposed final composition, or an austenite evaluation condition.",
+        "pressure": "Operating pressure unreported. 101325 Pa is nominal; no pressure correction.",
+        "uncertainty": "No numerical per-specimen uncertainty reported; furnace characteristics are described in the audit."
+    }
+}

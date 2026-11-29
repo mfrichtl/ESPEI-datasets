@@ -88,8 +88,16 @@ papers and check for shared evidence before adding data.
   [Smith (1946) audit](source-data/Smith1946-carbon-activities.md)
   separates primary BCC/FCC gas quotients, direct graphite
   calibrations, and derived quantities; it documents problems
-  with the legacy default activity files. Next check primary
-  Wells (1938) and Gurry (1942) graphite solubilities, and the
+  with the legacy default activity files. The
+  [Gurry (1942) audit](source-data/Gurry1942-graphite-solubility.md)
+  separates three sealed-tube graphite-saturation measurements from
+  the toluene experiments. Explicitly exclude the legacy `gurry142`
+  file from a new audited graphite fit. Next check Wells (1938) for the
+  738 °C graphite eutectoid and 840 °C solvus point rather than
+  using Gurry's replot. Check [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154)
+  for the graphite series in Gurry's Fig. 3; verify the phase
+  assignments and overlap with the differently cited legacy
+  `piwowarsky1929` series before using it. Other leads include the
   Smith (1948, 1953, 1962), Heumann–Große-Wördemann (1959), and
   Smith–Darken (1959) sources cited in the
   [Smith citation audit](source-data/Smith1959-cementite-solubility.md)
@@ -122,12 +130,13 @@ papers and check for shared evidence before adding data.
   et al., NBS Circular 461 (1947), are leads for the unary energy references
   used in this evaluation, not new cementite data.
 - **High-temperature equilibria:** Benz–Elliott Table IV (austenite
-  solidus); Gurry (1942); Adcock (1937), *J. Iron Steel Inst.* **135**,
+  solidus); Adcock (1937), *J. Iron Steel Inst.* **135**,
   281; von Neumann–Schenck (1959), *Arch. Eisenhüttenw.* **30**, 477;
   and Richardson–Dennis (1953), *Trans. Faraday Soc.* **49**, 171–180.
   Verify the actual phases and distinguish measured solidus or
   liquid/graphite evidence from evaluated extrapolations. Do not
-  treat Benz–Elliott's sketched liquid–cementite branch as observations.
+  treat Benz–Elliott's sketched liquid–cementite branch or Gurry's
+  1135 °C eutectic extrapolation as observations.
   Check Ruer–Goerens (1917), *Ferrum* **14**, p. 161, and Kasé (1930),
   *Sci. Repts. Tohoku Imp. Univ.* series 1, **19**, p. 17 (Darken–Gurry
   Table II; also discussed by Epstein, 1936), for paired eutectic
