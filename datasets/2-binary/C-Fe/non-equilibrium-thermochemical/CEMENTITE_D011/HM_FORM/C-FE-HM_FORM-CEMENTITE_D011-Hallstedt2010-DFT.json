@@ -1,5 +1,4 @@
 {
-    "disabled": true,
     "components": ["C", "FE"],
     "phases": ["CEMENTITE_D011"],
     "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
@@ -7,10 +6,11 @@
     "conditions": {"P": 101325, "T": [0]},
     "output": "HM_FORM",
     "values": [[[2000]]],
+    "weight": 1,
     "reference": "Hallstedt et al. (2010), Section 3 and Fig. 2",
     "bibtex": "Hallstedt2010",
     "author": "OpenAI assistant (source transcription)",
-    "comments": "Theoretical comparison only. HM_FORM stores the authors' rounded, graphite-corrected static formation energy as their 0 K formation-enthalpy estimate. This is not calorimetry and neglects zero-point vibrational contributions. The uncorrected results are method context, not additional observations.",
+    "comments": "Enabled as a unit-weight formation-enthalpy target for fitting workflows that support 0 K. HM_FORM stores the authors' rounded, graphite-corrected static DFT result, not calorimetry; it neglects zero-point vibrational contributions. The uncorrected results are method context, not additional observations.",
     "source": {
         "doi": "10.1016/j.calphad.2010.01.004",
         "snapshot_sha256": "99405627ceabd64305faee044187e184644cc7cfc8b04b2f204dcd0bb997544f",

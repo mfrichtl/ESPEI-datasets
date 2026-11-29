@@ -79,7 +79,8 @@ enthalpy anchor, not an entropy anchor. See the
 ## Hallstedt et al. (2010), Sections 3–5
 
 [Hallstedt et al.](https://doi.org/10.1016/j.calphad.2010.01.004) report the
-following cementite quantities. All three records are disabled by default.
+following cementite quantities. The two evaluated records remain disabled
+by default. The DFT record is enabled as a unit-weight fitting target.
 
 | Evidence | Temperature (K) | Reported per mol Fe₃C | Stored per mol atoms |
 | --- | ---: | ---: | ---: |
@@ -103,7 +104,10 @@ these values; 101325 Pa is nominal, with no pressure correction.
   Simon), neglecting zero-point vibrations. The raw graphite- and
   diamond-referenced DFT results are method metadata only. Use the
   reported rounded corrected value, not a recomputation from rounded
-  inputs.
+  inputs. ESPEI's built-in thermochemical fitting filters out temperatures
+  below 298.15 K even when a record is enabled. To fit this point, use a
+  workflow that evaluates the formation enthalpy in the 0 K limit for
+  cementite, α-Fe, and graphite. Do not shift the target temperature.
 - Fig. 1 supplies the existing secondary Näser record; the Seltz and
   Andes series already have separate source records. Fig. 2 repeats
   the Meschel–Kleppa result; retain the primary paper's 298 K and
