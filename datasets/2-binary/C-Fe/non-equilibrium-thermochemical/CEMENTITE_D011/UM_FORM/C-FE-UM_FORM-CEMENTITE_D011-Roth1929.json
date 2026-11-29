@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0]},
+    "output": "UM_FORM",
+    "values": [[[4079.4]]],
+    "reference": "Roth (1929), §I(d), Roth–Doepke degassed Fe3C",
+    "bibtex": "Roth1929",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Custom UM_FORM archives the formation energy inferred from Roth and Doepke's own bomb work, treated as constant-volume evidence; the paper does not give a separate constant-pressure result for their experiment alone. It contributes to Roth's later -5.4 kcal/mol recommendation within this paper. Neither row sets a 0 K or 298.15 K anchor.",
+    "source": {
+        "doi": "10.1002/ange.19290424102",
+        "snapshot_sha256": "700ab8a95de593d51ef46e691248007a52ca2c6a0341674141135cf5fab07a6a",
+        "locator": "§I(d), p. 982 (PDF p. 2), before combining with Watasé.",
+        "formula": "Fe3C",
+        "elemental_stoichiometry": {"FE": 3, "C": 1},
+        "evidence_type": "formation energy derived from combustion bomb calorimetry of degassed carbide",
+        "reference_convention": "Solid iron and ordinary beta-graphite on the convention of §I(d); the iron section uses alpha-Fe. Inferred from combustion to Fe3O4 and CO2, not from direct synthesis.",
+        "temperature_K": null,
+        "pressure": "No numerical bomb or reference pressure stated. Stored 101325 Pa is nominal; T=0 is an indexing placeholder.",
+        "reported_heat_evolved_kcal_per_mol_formula": -3.9,
+        "units": "kcal evolved per mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Negate Roth's heat-evolved sign, multiply by 4184 J/kcal, and divide by four atoms per formula unit.",
+        "sample_notes": "6.63% C versus 6.68% nominal. The authors degassed at 400 degrees C in high vacuum to remove occluded H2 and CH4; graphite was not detected by Debye–Scherrer XRD afterward. 400 degrees C is a preparation temperature. The undegassed formation figure is a rejected artifact.",
+        "combustion_heat_cal_per_g": {
+            "degassed": {"value": 2027, "reported_plus_minus": 7},
+            "undegassed_rejected": {"value": 2150, "reported_plus_minus": 4}
+        },
+        "undegassed_rejected_formation_heat_evolved_kcal_per_mol_formula": -26
+    }
+}

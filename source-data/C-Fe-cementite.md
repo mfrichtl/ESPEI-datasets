@@ -74,6 +74,17 @@ they are comparison data from a single evaluation, not independent
 calorimetry or independent formation anchors. The Frichtl `.bak` remains
 an excluded synthetic trial.
 
+## Roth (1929), §I(d) and summary table
+
+[Roth's carbides source audit](Roth1929-carbides.md) distinguishes
+the Roth–Doepke degassed-specimen result (**+4.0794 kJ/mol atoms**,
+bomb-derived) from Roth's adopted constant-pressure value
+(**+5.6484 kJ/mol atoms**, incorporating Watasé). Both use the sign
+of the modern formation reaction and ordinary graphite as carbon
+reference. They are not independent; the reference temperature is
+unreported, so neither is a 0 K or room-temperature anchor. Roth
+reports no Cp series for cementite. The next Cp trial is unchanged.
+
 ## Meschel and Kleppa (1997), Table 2
 
 Direct synthesis calorimetry gives \(\Delta_\mathrm f H^\circ =

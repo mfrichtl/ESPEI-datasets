@@ -1,0 +1,31 @@
+{
+    "disabled": true,
+    "components": ["MN3C"],
+    "phases": ["ROTH1929_MN3C"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["MN3C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0]},
+    "output": "HM_FORM",
+    "values": [[[-24058]]],
+    "reference": "Roth (1929), p. 984, constant-pressure column, Mn3C",
+    "bibtex": "Roth1929",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Extracted prior to phase implementation. The single formula species is an archival placeholder, not a native phase. Comparison only. Roth's recommendation combines his group's result from an impure specimen with older work; not an independent measurement. T=0 indexes the result, not a physical condition.",
+    "source": {
+        "doi": "10.1002/ange.19290424102",
+        "snapshot_sha256": "700ab8a95de593d51ef46e691248007a52ca2c6a0341674141135cf5fab07a6a",
+        "locator": "Summary table, p. 984 (PDF p. 4), Bei konstantem Druck; §III(d) continuation on the same page.",
+        "formula": "Mn3C",
+        "elemental_stoichiometry": {"MN": 3, "C": 1},
+        "evidence_type": "author recommendation combining bomb-calorimetry-derived results",
+        "reference_convention": "3 Mn(s) + ordinary beta-graphite -> Mn3C(s); the manganese allotrope is not specified.",
+        "temperature_K": null,
+        "pressure": "Constant-pressure result as tabulated; numerical reference pressure not stated. Stored 101325 Pa is nominal; no additional pressure correction.",
+        "reported_heat_evolved_kcal_per_mol_formula": 23,
+        "reported_probable_error_percent": 10,
+        "reported_inputs_kcal_per_mol_formula": {"Roth_group": 17, "Ruff_and_Gersten_as_inferred_by_Roth": 27},
+        "units": "kcal evolved per mol Mn3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Use the printed recommendation without recomputing it from rounded inputs: negate Roth's heat-evolved sign, multiply by 4184 J/kcal, and divide by four atoms per formula unit."
+    }
+}

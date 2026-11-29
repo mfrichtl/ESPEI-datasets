@@ -1,0 +1,33 @@
+{
+    "disabled": true,
+    "components": ["MN3C"],
+    "phases": ["ROTH1929_MN3C"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["MN3C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0]},
+    "output": "UM_FORM",
+    "values": [[[-17782]]],
+    "reference": "Roth (1929), §III(d), Roth group bomb result for Mn3C",
+    "bibtex": "Roth1929",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Extracted prior to phase implementation. Comparison only. Custom UM_FORM archives Roth's experiment-derived energy on the inferred constant-volume basis, not a separately reported pressure-corrected enthalpy. The +17 kcal/mol evolved contributes to his +23 kcal/mol recommendation; the two are not independent. T=0 is an index only.",
+    "source": {
+        "doi": "10.1002/ange.19290424102",
+        "snapshot_sha256": "700ab8a95de593d51ef46e691248007a52ca2c6a0341674141135cf5fab07a6a",
+        "locator": "§III(d), pp. 983–984 (PDF pp. 3–4), before combining with earlier work.",
+        "formula": "Mn3C",
+        "elemental_stoichiometry": {"MN": 3, "C": 1},
+        "evidence_type": "formation energy derived from combustion bomb calorimetry and uncertain product and impurity corrections",
+        "reference_convention": "3 Mn(s) + ordinary beta-graphite -> Mn3C(s); the manganese allotrope is not specified.",
+        "temperature_K": null,
+        "pressure": "No numerical bomb or reference pressure stated. Stored 101325 Pa is nominal.",
+        "reported_heat_evolved_kcal_per_mol_formula": 17,
+        "units": "kcal evolved per mol Mn3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Negate Roth's heat-evolved sign, multiply by 4184 J/kcal, and divide by four atoms per formula unit.",
+        "sample_mmol_per_g": {"Mn3C": 4.099, "MnO": 3.038, "FeSi2": 0.283, "Fe2P": 0.042, "Fe3C": 0.003, "graphite_as_C_atoms": 1.798},
+        "corrected_combustion_heat_evolved_cal_for_4_099_mmol": [1741, 1722, 1710, 1737],
+        "reported_combustion_heat_evolved_kcal_per_mol_formula": 421,
+        "sample_notes": "Roth subtracts 384 cal per g specimen for other constituents, including estimated correction terms. He assumes 55% oxidation to Mn3O4; for 60% he reports a 3 kcal/mol higher heat evolved for formation. Product analysis did not establish that split."
+    }
+}

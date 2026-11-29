@@ -1,0 +1,32 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [3, 1], "sublattice_configurations": [["FE", "C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0]},
+    "output": "HM_FORM",
+    "values": [[[5648.4]]],
+    "reference": "Roth (1929), p. 984, constant-pressure column, Fe3C",
+    "bibtex": "Roth1929",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only. Roth's recommended value combines his group's bomb-calorimetry result with a value inferred from Watasé's experiments. Not an independent measurement or a fit anchor at 0 K or 298.15 K. T=0 indexes the result only; the source temperature is unknown.",
+    "source": {
+        "doi": "10.1002/ange.19290424102",
+        "snapshot_sha256": "700ab8a95de593d51ef46e691248007a52ca2c6a0341674141135cf5fab07a6a",
+        "locator": "Summary table, p. 984 (PDF p. 4), Bei konstantem Druck; adoption and graphite conventions in §I(d), p. 982 (PDF p. 2).",
+        "formula": "Fe3C",
+        "elemental_stoichiometry": {"FE": 3, "C": 1},
+        "evidence_type": "author recommendation combining bomb-calorimetry-derived results",
+        "reference_convention": "3 Fe(s) + ordinary beta-graphite -> Fe3C(s). The iron section uses alpha-Fe. The alternate recommendation of -5.7 kcal/mol Fe3C uses Temperkohle (alpha-graphite in Roth's terminology), not the ordinary graphite reference.",
+        "temperature_K": null,
+        "pressure": "Constant-pressure result as tabulated; numerical reference pressure not stated. Stored 101325 Pa is nominal; no additional pressure correction.",
+        "reported_heat_evolved_kcal_per_mol_formula": -5.4,
+        "reported_probable_error_percent": 30,
+        "reported_inputs_kcal_per_mol_formula": {"Roth_and_Doepke": -3.9, "Watase_as_inferred_by_Roth": -7.0},
+        "reported_alternate_carbon_reference_kcal_per_mol_formula": -5.7,
+        "units": "kcal evolved per mol Fe3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Use the printed rounded recommendation: negate Roth's heat-evolved sign, multiply by 4184 J/kcal, and divide by four atoms per formula unit."
+    }
+}

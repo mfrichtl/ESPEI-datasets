@@ -1,0 +1,33 @@
+{
+    "disabled": true,
+    "components": ["NI3C"],
+    "phases": ["MESCHEL1997_NI3C"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["NI3C"]]},
+    "atoms": 4,
+    "conditions": {"P": 101325, "T": [0]},
+    "output": "HM_FORM",
+    "values": [[[9623.2]]],
+    "reference": "Roth (1929), §II(b) and p. 984, constant-pressure column, Ni3C",
+    "bibtex": "Roth1929",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Extracted prior to phase implementation. Reuses the Ni3C archival configuration from Meschel1997, not its data or carbon reference. Comparison only. The four trials, text mean, and summary-table value are not independent targets. T=0 indexes the result, not a physical condition.",
+    "source": {
+        "doi": "10.1002/ange.19290424102",
+        "snapshot_sha256": "700ab8a95de593d51ef46e691248007a52ca2c6a0341674141135cf5fab07a6a",
+        "locator": "§II(b), p. 983 (PDF p. 3); summary table, p. 984 (PDF p. 4), Bei konstantem Druck.",
+        "formula": "Ni3C",
+        "elemental_stoichiometry": {"NI": 3, "C": 1},
+        "evidence_type": "mean formation heat derived from four bomb-calorimetry trials and oxidation corrections",
+        "reference_convention": "3 Ni(s) + C(s) -> Ni3C(s). The source reaction labels carbon [C] without specifying the allotrope in §II(b).",
+        "temperature_K": null,
+        "pressure": "Constant-pressure result as tabulated; numerical reference pressure not stated. Stored 101325 Pa is nominal; no additional pressure correction.",
+        "reported_heat_evolved_kcal_per_mol_formula": -9.2,
+        "reported_trial_heat_evolved_kcal_per_mol_formula": [-7.9, -10.6, -7.7, -10.5],
+        "reported_text_plus_minus_kcal_per_mol_formula": 0.8,
+        "reported_probable_error_percent": 10,
+        "units": "kcal evolved per mol Ni3C",
+        "stored_units": "J/mol atoms",
+        "conversion": "Use the printed mean: negate Roth's heat-evolved sign, multiply by 4184 J/kcal, and divide by four atoms per formula unit.",
+        "sample_notes": "Reported 96.37% Ni3C and 3.63% Ni, with no free graphite detected by XRD. Carbon oxidized fully to CO2 but Ni oxidized only 8–17%. The net thermal effect averaged about 5% of the total. 18 degrees C is the density measurement temperature, not the formation enthalpy reference."
+    }
+}
