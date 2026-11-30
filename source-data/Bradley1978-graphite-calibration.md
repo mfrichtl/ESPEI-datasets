@@ -9,8 +9,9 @@ issued as [ORNL/TM-6282](https://doi.org/10.2172/5004927), April 1978,
 It agrees with [the full INIS scan](https://inis.iaea.org/records/ra0m7-bbt09/files/9401111.pdf?download=1)
 (PDF pp. 55–56, full-scan SHA-256
 `48845fcd22e12e4cd9b5f8795eef1e48f8bd143b370ea2b68d078cfac6b8eaf8`).
-This audit is scoped to the gas calibration; the thesis predates the
-unrecovered [Bradley–Leitnaker–Horne (1980) article](https://www.osti.gov/biblio/7150568).
+This audit separates the gas calibration from the Fe–C comparison.
+The thesis predates the unrecovered
+[Bradley–Leitnaker–Horne (1980) article](https://www.osti.gov/biblio/7150568).
 Do not attribute the thesis coefficients or isotherm selection to that article.
 
 ## Table 3.1 and Eq. (3.3)
@@ -68,6 +69,27 @@ compare against the direct Smith and bracketed Wagman reference choices,
 and leave CH₄–H₂ untouched. Do not adopt this calibration by default,
 pool re-reductions, or infer pressure dependence.
 
+## Fe–C comparison on pp. 29–37
+
+Table 3.2 (p. 29) reports **calculated** graphite solubilities for the
+four literature fits and quotes Gurry and Buckley–Hume-Rothery for
+comparison. Its percentage residuals are fit statistics, not
+uncertainties on independent solubility measurements. Bradley excluded
+Ban-ya's 1300 and 1400 °C runs from that table's fit. Fig. 3.3 still
+shows those temperatures for comparison; that does not verify a
+high-temperature graphite calibration.
+
+Table 3.3 (pp. 32–33) reproduces **47** Smith CO–CO₂ rows: 19 at
+800 °C, 16 at 1000 °C and 12 at 1200 °C. The 800 °C listing ends
+at \(q_2=7.24\); Smith's 0.878 wt% C row (\(q_2=7.31\)) and four
+higher-assay rows are absent. The final 1200 °C assay is **0.942 wt% C**
+at \(q_2=352.2\) in both Bradley and Smith. The printed \(y_C=X_C/X_\mathrm{Fe}\)
+is an atom ratio, not the alloy atomic fraction. Prefer Smith's primary
+table; the thesis listing does not add experiments or define an approved
+row selection. Eq. (3.6) on p. 31 is Bradley's Smith-based FCC activity
+fit, distinct from the gas calibration in Eq. (3.3). Figs. 3.2–3.5 show
+transformed literature results and model comparisons, not new data.
+
 ## Citation and overlap
 
 - Thesis §III.B traces the CO-entropy difference to the older
@@ -80,13 +102,21 @@ pool re-reductions, or infer pressure dependence.
   additional graphite-buffer measurements.
 - Thesis §III.C reuses Smith (1946), Ban-ya et al. (1969, 1970),
   Scheil–Schmidt–Wünning (1961) and Dünwald–Wagner (1931). Prefer their
-  primary observations, not the thesis transcriptions or fitted
-  curves. Its Table 3.3, for example, prints 0.944 wt% C rather than
-  Smith's 0.942 at the same 1200 °C quotient of 352.2.
+  primary observations, not the thesis transcriptions or fitted curves.
 - [Naraghi et al.](Naraghi2014-Fe-C.md#citation-and-overlap-audit)
   cites the **1980 article** but uses the 1998 fourth-edition
   JANAF tables for its own reductions. That is not the 1971
   reference archived here.
+
+For a separate Ni-based audit, start with Table 6.1 (pp. 89–90) for
+Bradley's own C–Ni carburization runs, Table 8.1 (p. 132) for C–Ni–Ti,
+and Chapter IX for the Mo- and Cr-bearing alloys. Appendix A identifies
+individual carburization runs and the co-carburized iron standards.
+The alloy assays are new measurements, but the activity scale depends
+on the iron standards and the Smith-based Eq. (3.6), not an independent
+measurement of gas composition. Chapter X's Fe–Ni–C Tables 10.3–10.4
+re-reduce Smith (1960) and Wada et al. (1971). No Ni-based data were
+extracted or added in this audit.
 
 Follow the [carbon reference checklist](future-sources/C.md#open)
 and the [Fe–C activity checklist](future-sources/C-Fe.md#fcc-activities-and-solid-boundaries)
