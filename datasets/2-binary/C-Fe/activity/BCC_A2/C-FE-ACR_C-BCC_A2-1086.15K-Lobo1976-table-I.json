@@ -1,0 +1,20 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1086.15, "X_C": [0.000167359579, 0.000246375208, 0.000334675193, 0.000441548272, 0.000460133063]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1086.15, "X_C": 1.0}},
+    "values": [[[0.088, 0.131, 0.175, 0.219, 0.244]]],
+    "reference": "Lobo and Geiger (1976), Table I, ferrite at 813 °C",
+    "bibtex": "Lobo1976",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "As-published graphite-reference activities. Replaces the legacy Figure 1 digitization for audited use; do not pool the two. Boundary row 6 is separate.",
+    "source": {
+        "doi": "10.1007/BF02658820",
+        "snapshot_sha256": "a1fcdfe45d64cff16d1035e75f0ace34a5cedf1b225499f099d1802dbfa7869b",
+        "locator": "Table I, p. 1350 (PDF p. 4), 813 °C rows 1–5.",
+        "raw_table": "source-data/Lobo1976-ferrite-table-I.csv",
+        "audit": "source-data/Lobo1976-ferrite.md",
+        "rows_within_isotherm": [1, 2, 3, 4, 5]
+    }
+}

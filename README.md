@@ -85,6 +85,15 @@ papers and check for shared evidence before adding data.
   Yermilov (1911) and Schenck (1926) as cited by Watasé. A secondary
   quote or “no measurable heat” is not a point target.
 - **Solid-phase solubilities and carbon activities:** The
+  [BCC Fe–C audit](source-data/Lobo1976-ferrite.md) replaces the Lobo–Geiger
+  ferrite digitization for audited use with Table I data and distinguishes
+  gas-imposed graphite saturation from measured ferrite–austenite
+  endpoints. For independent BCC evidence, check the originals of
+  [Dunn–McLellan (1971)](https://doi.org/10.1007/BF02664239) (gas quotients,
+  reference and any supersaturation), [Stanley (1949)](https://doi.org/10.1007/BF03398933)
+  (ferrite-side carbon profiles), and Schürmann–Schmidt–Tillmann (1967)
+  (Lobo–Geiger Ref. 8; phase and reference assignment). Compare with the
+  source overlap in Lobo–Geiger rather than their re-reduced values.
   [Smith (1946) audit](source-data/Smith1946-carbon-activities.md)
   separates primary BCC/FCC gas quotients, direct graphite
   calibrations, and derived quantities; it documents problems
