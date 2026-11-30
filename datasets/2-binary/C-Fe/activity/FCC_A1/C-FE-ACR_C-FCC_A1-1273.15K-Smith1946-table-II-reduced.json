@@ -1,0 +1,33 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1273.15, "X_C": [
+        0.014979119244, 0.015206118233, 0.015523779337, 0.024353655251, 0.028677867438, 0.033016374340,
+        0.039642360146, 0.043731531251, 0.045506632427, 0.051743546039, 0.055923097984, 0.056602760977,
+        0.063609766445, 0.065118728204
+    ]},
+    "output": "ACR_C",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1273.15, "X_C": 1.0}},
+    "values": [[[
+        0.160083160083, 0.156964656965, 0.163201663202, 0.264033264033, 0.316008316008, 0.369022869023,
+        0.480249480249, 0.532224532225, 0.561330561331, 0.672557172557, 0.750519750520, 0.775467775468,
+        0.945945945946, 0.962577962578
+    ]]],
+    "reference": "Smith (1946), Table II, CH4–H2 with austenite at 1000 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Dimensionless a_C = q1/K3 relative to pure graphite. Use a separate unary graphite evaluation. X_C uses total measured carbon without a ferrite blank or Si pickup correction; P is nominal atmospheric pressure.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table II, p. 1166 (PDF p. 4), 1000 °C column; Si pickup discussion, pp. 1166–1167.",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "quotient_record": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CH4_H2-FCC_A1-1273.15K-Smith1946-table-II.json",
+        "calibration_record": "datasets/1-unary/C/equilibrium-thermochemical/Smith1946/C-KP_CH4_FORM-GRAPHITE-Smith1946-table-IV.json",
+        "calibration_bibtex": "Smith1946",
+        "calibration_method": "Direct, Table IV column 1, p. 1168 (PDF p. 6), at the 1 atm gas standard.",
+        "K3_used": 0.00962,
+        "rows_in_column": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    }
+}

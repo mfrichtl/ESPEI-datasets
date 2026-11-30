@@ -1,0 +1,35 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [
+        0.016339886471, 0.020764632919, 0.022112929559, 0.023547918638, 0.025828145388, 0.029698810467,
+        0.033192814245, 0.033325111253, 0.035701642511, 0.036272411293, 0.038419049501, 0.039293090062,
+        0.039511407023
+    ]},
+    "output": "ACR_C",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1073.15, "X_C": 1.0}},
+    "values": [[[
+        0.350993377483, 0.461368653422, 0.503311258278, 0.532008830022, 0.589403973510, 0.697571743929,
+        0.796909492274, 0.810154525386, 0.874172185430, 0.905077262693, 0.966887417219, 0.980132450331,
+        0.991169977925
+    ]]],
+    "reference": "Smith (1946), Table II, CH4–H2 with austenite at 800 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Dimensionless a_C = q1/K3 relative to pure graphite. Use a separate unary graphite evaluation. X_C uses total measured carbon without a ferrite blank correction; P is nominal atmospheric pressure.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table II and footnotes, p. 1166 (PDF p. 4), 800 °C column.",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "quotient_record": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CH4_H2-FCC_A1-1073.15K-Smith1946-table-II.json",
+        "calibration_record": "datasets/1-unary/C/equilibrium-thermochemical/Smith1946/C-KP_CH4_FORM-GRAPHITE-Smith1946-table-IV.json",
+        "calibration_bibtex": "Smith1946",
+        "calibration_method": "Direct, Table IV column 1, p. 1168 (PDF p. 6), at the 1 atm gas standard.",
+        "K3_used": 0.0453,
+        "rows_in_column": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        "decarburization_rows": [1, 2, 4, 5, 6, 7, 8, 9],
+        "different_methane_stock_mixture_row": 3
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [
+        0.040427495821, 0.040993917377, 0.041777335190, 0.041211633341
+    ]},
+    "output": "ACR_C",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1073.15, "X_C": 1.0}},
+    "values": [[[0.998635743520, 1.025920873124, 1.057298772169, 1.060027285130]]],
+    "reference": "Smith (1946), Table III, CO–CO2 with austenite at 800 °C above adopted graphite solubility",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Disabled for ordinary FCC use: all four assays exceed the adopted 0.88 wt% graphite solubility. Preserve a_C = q2/K4 as calculated, including row 21 below unity. Only rows 23–24 were explicitly discussed as metastable FCC; none is a graphite tie line. X_C uses total measured carbon; P is nominal atmospheric pressure.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table III, p. 1167 (PDF p. 5), 800 °C column, rows 21–24; graphite solubility and metastable FCC discussion, pp. 1168–1169.",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "quotient_record": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CO_CO2-FCC_A1-1073.15K-Smith1946-table-III.json",
+        "calibration_record": "datasets/1-unary/C/equilibrium-thermochemical/Smith1946/C-KP_CO_GRAPHITE-GRAPHITE-Smith1946-table-IV.json",
+        "calibration_bibtex": "Smith1946",
+        "calibration_method": "Direct, Table IV column 1, p. 1168 (PDF p. 6), at the 1 atm gas standard.",
+        "K4_used": 7.33,
+        "rows_in_column": [21, 22, 23, 24],
+        "explicitly_discussed_metastable_rows": [23, 24]
+    }
+}

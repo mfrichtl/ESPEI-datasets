@@ -136,7 +136,8 @@ numeric values were transferred from its figures.
    audit](Banya1970-austenite.md), their distinct [1150 °C study
    (1969)](Banya1969-austenite.md), and the [Lobo–Geiger austenite
    audit](Lobo1976-austenite.md) for lower-temperature FCC activities.
-   Finish the FCC reduction of Smith's archived gas runs.
+   Review [Smith's FCC reduction](Smith1946-carbon-activities.md#fcc-reduction-of-tables-ii-and-iii)
+   with the gas/isotherm groups separate.
    Read [Bradley–Leitnaker–Horne
    (1980)](https://www.osti.gov/biblio/7150568) for the CO/CO₂
    reference sensitivity. It helps assess the FCC activities but reuses

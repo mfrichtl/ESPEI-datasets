@@ -1,0 +1,31 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1473.15, "X_C": [
+        0.000687752748, 0.000655240631, 0.001008140504, 0.001170594407, 0.001268046848, 0.002088839149,
+        0.005047861786, 0.009918574043, 0.019052615620, 0.018917257125, 0.033413293586, 0.042342518103
+    ]},
+    "output": "ACR_C",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1473.15, "X_C": 1.0}},
+    "values": [[[
+        0.002943236588, 0.002982479742, 0.004575751815, 0.005603922463, 0.005674560141, 0.009779394103,
+        0.023781351630, 0.048190593732, 0.096145728537, 0.096616646391, 0.191192648748, 0.276428780332
+    ]]],
+    "reference": "Smith (1946), Table III, CO–CO2 with austenite at 1200 °C, reduced with Wagman graphite reference",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Dimensionless a_C = q2/K4 relative to pure graphite. Use a separate unary graphite evaluation. Smith did not report a direct K4 at this temperature. The external denominator is shared across the full isotherm. X_C uses total measured carbon; P is nominal atmospheric pressure.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table III, p. 1167 (PDF p. 5), 1200 °C column.",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "quotient_record": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CO_CO2-FCC_A1-1473.15K-Smith1946-table-III.json",
+        "calibration_record": "datasets/1-unary/C/equilibrium-thermochemical/Wagman1945/C-LOG10_KP_CO_GRAPHITE-GRAPHITE-Wagman1945-1000-1500K.json",
+        "calibration_bibtex": "Wagman1945",
+        "calibration_method": "External, Wagman Table 11 (Eq. 40), linear interpolation of log10 K4 in 1/T between 1400 and 1500 K, at the 1 atm gas standard.",
+        "K4_used": 1274.1075642585877,
+        "rows_in_column": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    }
+}

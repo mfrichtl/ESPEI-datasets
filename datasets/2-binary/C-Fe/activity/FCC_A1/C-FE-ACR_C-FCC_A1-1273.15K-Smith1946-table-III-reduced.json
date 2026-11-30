@@ -1,0 +1,34 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1273.15, "X_C": [
+        0.001671619469, 0.002260283438, 0.002612294346, 0.003431354309, 0.006153948845, 0.011153257978,
+        0.020809622929, 0.029743161323, 0.036579530446, 0.043254411490, 0.048353377546, 0.053708942623,
+        0.058594891806, 0.064532357026, 0.064699949685, 0.064909375206
+    ]},
+    "output": "ACR_C",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1273.15, "X_C": 1.0}},
+    "values": [[[
+        0.014285714286, 0.017965367965, 0.022510822511, 0.030375180375, 0.052597402597, 0.099567099567,
+        0.197691197691, 0.313131313131, 0.405483405483, 0.510822510823, 0.606782106782, 0.717171717172,
+        0.817460317460, 0.939393939394, 0.950216450216, 0.955266955267
+    ]]],
+    "reference": "Smith (1946), Table III, CO–CO2 with austenite at 1000 °C",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Dimensionless a_C = q2/K4 relative to pure graphite. Use a separate unary graphite evaluation. X_C uses total measured carbon without a ferrite blank correction; P is nominal atmospheric pressure. The thick specimen remains flagged.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table III and footnote b, p. 1167 (PDF p. 5), 1000 °C column.",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "quotient_record": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CO_CO2-FCC_A1-1273.15K-Smith1946-table-III.json",
+        "calibration_record": "datasets/1-unary/C/equilibrium-thermochemical/Smith1946/C-KP_CO_GRAPHITE-GRAPHITE-Smith1946-table-IV.json",
+        "calibration_bibtex": "Smith1946",
+        "calibration_method": "Direct, Table IV column 1, p. 1168 (PDF p. 6), at the 1 atm gas standard.",
+        "K4_used": 138.6,
+        "rows_in_column": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+        "thick_specimen_row": 16
+    }
+}

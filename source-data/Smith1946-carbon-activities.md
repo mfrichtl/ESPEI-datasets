@@ -139,15 +139,62 @@ experiments **and** adopted graphite solubilities of 0.88 and
 1.50 wt% C interpolated from Wells and Gurry. The columns share
 the gas preparation, so agreement is not an independent gas
 calibration check. Columns 3 and 4 are secondary comparisons, not
-new Smith measurements. No K is tabulated at 750 or 1200 °C:
-750 °C ferrite needs a justified methane reference and 1200 °C
-FCC needs a CO/CO₂/graphite reference. The Table IV values are
-too hot to substitute for a methane function over Browning's
-593.65–741.15 K interval.
+new Smith measurements. No K is tabulated at 750 or 1200 °C.
+Both reductions use bracketed Wagman references as described below.
+The Table IV values are too hot to substitute for a methane function
+over Browning's 593.65–741.15 K interval.
 The [Wagman reference audit](Wagman1945-smith-graphite-calibration.md)
 archives evaluated 1-atm nodes bracketing both temperatures without
 direct Smith calibrations. These are external reference functions, not
 additional Smith measurements or a change to the historical raw records.
+
+## FCC reduction of Tables II and III
+
+All **79** tabulated FCC gas quotients were converted using \(a_C=q_1/K_3\)
+or \(a_C=q_2/K_4\), on the 1-atm convention above. The original carbon
+assays, specimen flags, and printed row order are retained in the linked
+raw CSV and quotient records. The \(X_C\) arrays use total measured carbon:
+Smith applied the grade-specific blanks to the ferrite comparison, not
+to the FCC assays. No silicon or other impurity correction, pressure
+correction, or row weighting was applied. Digits retained for reproducible
+conversion do not imply extra measurement precision.
+
+| Table and gas | °C | Graphite denominator | Converted rows |
+|---|---:|---:|---|
+| II, CH₄–H₂ | 800 | \(K_3=0.0453\), Smith IV col. 1 | [13 eligible](../datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-ACR_C-FCC_A1-1073.15K-Smith1946-table-II-reduced.json) |
+| II, CH₄–H₂ | 1000 | \(K_3=0.00962\), Smith IV col. 1 | [14 eligible](../datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-ACR_C-FCC_A1-1273.15K-Smith1946-table-II-reduced.json) |
+| III, CO–CO₂ | 800 | \(K_4=7.33\), Smith IV col. 1 | [20 eligible](../datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-ACR_C-FCC_A1-1073.15K-Smith1946-table-III-reduced.json), [4 held](../datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-ACR_C-FCC_A1-1073.15K-Smith1946-table-III-reduced-phase-constrained.json) |
+| III, CO–CO₂ | 1000 | \(K_4=138.6\), Smith IV col. 1 | [16 eligible](../datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-ACR_C-FCC_A1-1273.15K-Smith1946-table-III-reduced.json) |
+| III, CO–CO₂ | 1200 | \(K_4=1274.10756426\), Wagman Table 11 | [12 eligible](../datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-ACR_C-FCC_A1-1473.15K-Smith1946-table-III-reduced.json) |
+
+At \(T=1473.15\) K, interpolate \(\log_{10}K_4=2.79835+
+(3.21033-2.79835)\,(1/T-1/T_1)/(1/T_2-1/T_1)\) with \(T_1=1400\) K
+and \(T_2=1500\) K; then exponentiate base 10. This gives
+\(\log_{10}K_4=3.10520609408\). The evaluated denominator is common to all
+12 rows, not an independent uncertainty for each. At 800 and 1000 °C,
+use the directly calibrated column 1, not column 2, which uses the same
+alloy trends and adopted graphite solubilities. Keep the gas/isotherm
+groups separate when reviewing shared calibration effects. At 800 °C
+and the same measured 0.356 wt% C, for example, the two gas routes give
+\(a_C=0.350993\) (CH₄–H₂) and \(0.335607\) (CO–CO₂); neither is averaged
+or shifted to force agreement.
+
+The 800 °C CO–CO₂ rows 21–24 were held based on their **assays**, not
+by filtering on \(a_C>1\). At 0.898 wt% C, row 21 is above the adopted
+0.88 wt% limit but \(7.32/7.33=0.998636\). Only rows 23–24 are explicitly
+discussed as metastable by Smith. Keep all four for phase-constrained FCC
+review only; none of the 79 runs was promoted to a graphite tie line.
+
+The 75 eligible rows are enabled for workflows with
+[explicit unary graphite evaluation](Lobo1976-austenite.md#disposition-of-table-i-rows).
+For LC-steels, evaluate pure `GRAPHITE_A9` at the same \(T,P\) independently
+of the alloy, not through the stock binary ESPEI activity reference call.
+Use the five eligible files explicitly; do not pool them with either
+legacy FCC file, Table V, or replot values. No pre-existing record, flag,
+approved selection, or database changed, and no optimization was performed.
+This reduction uses already audited sources; it adds no new citation leads.
+See the [FCC checklist](future-sources/C-Fe.md#fcc-activities-and-solid-boundaries)
+for independent experiments and calibration comparisons.
 
 ## Derived activities and phase boundaries
 
@@ -206,8 +253,8 @@ the 27 positive runs in the detached `activity-001` reduction:
 20 at 800 °C using Smith's direct graphite constant, and seven at
 750 °C using bracketed Wagman log-\(K\) interpolation in \(1/T\).
 The records cite the archived raw and calibration inputs separately.
-This follow-up does not revise the raw custom outputs or the legacy
-FCC selection. In particular, do not use the following legacy
+The BCC and FCC reductions do not revise the raw custom outputs or
+legacy FCC files. In particular, do not use the following legacy
 records as independent activity or calorimetric targets:
 
 - The two `C-FE-ACR_C-FCC_A1-1273.15K-Smith1946{,_1}.json` files
@@ -292,5 +339,5 @@ the source's tabulated or narrative values were digitized. A future
 BCC/FCC assessment can use Tables I–III with explicit gas references,
 keeping gas routes and sample grades identifiable; do not pool
 Table V, Appendix quantities, and derivative boundaries as
-independent confirmations. No fit or gas-reference reduction was
-performed in this ingestion.
+independent confirmations. No fit was performed in the raw archive or
+in either activity reduction.

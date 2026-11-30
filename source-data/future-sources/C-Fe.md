@@ -8,7 +8,6 @@ for the independent FCC assessment.
 
 ## FCC activities and solid boundaries
 
-- [ ] Smith (1946), full FCC reduction — extend the [raw-run audit](../Smith1946-carbon-activities.md) to a validated FCC selection. Separate gas/calibration groups and the 800 °C phase-constrained rows from stable graphite tie lines.
 - [ ] Ellis–Davidson–Bodsworth (1963), *J. Iron Steel Inst.* **201**, 582–587 — [Lobo–Geiger FCC](../Lobo1976-austenite.md#citation-and-overlap-audit) [6] / [Ban-ya 1969](../Banya1969-austenite.md#citation-and-overlap-audit) [4]; recover the primary 925 and 1050 °C CH₄/H₂ data and verify water-vapor control. Do not use the Lobo Eq. [25] predictions or Ban-ya Model VII as new observations.
 - [ ] [Bradley–Leitnaker–Horne (1980)](https://www.osti.gov/biblio/7150568) — Naraghi [47], secondary FCC calibration sensitivity; trace the reference constants and do not count the reused CO/CO₂ runs twice.
 - [ ] Scheil–Schmidt–Wünning (1961), *Arch. Eisenhüttenw.* **32**, 251–260 — [Ban-ya](../Banya1970-austenite.md#citation-and-overlap-audit) [10] / Lobo–Geiger FCC [3]; verify original CO/CO₂ runs and distinguish FCC-only from cementite-buffered results. Ban-ya Figs. 4 and 7 reuse two high-temperature gas points; Poirier also reuses these data.
@@ -145,7 +144,8 @@ for the independent FCC assessment.
 - [x] [Ban-ya–Elliott–Chipman (1969)](../Banya1969-austenite.md) — original 1150 °C Table II: 26 heats, 25 enabled activities and one enabled gas-imposed graphite endpoint. Fig. 6 and Table III are disabled evaluations. The 1970 Fig. 8 replot is not independent.
 - [x] [Lobo–Geiger austenite (1976), binary](../Lobo1976-austenite.md) — 16 enabled activities, two enabled FCC-side α/γ endpoints, one held phase assignment, and disabled derived comparisons. See [C–Fe–Mo](C-Fe-Mo.md) for the companion scope.
 - [x] [Ban-ya–Elliott–Chipman (1970)](../Banya1970-austenite.md) — 41 raw runs, 33 enabled derived FCC activities, two gas-imposed saturation endpoints, six unreduced 1400 °C runs, and disabled evaluated Table III. The 1969 primary series is tracked separately.
-- [x] [Smith (1946), raw gas runs and binary BCC reductions](../Smith1946-carbon-activities.md) — original quotients, censored data and blanks retained; FCC selection remains open above.
+- [x] [Smith (1946), raw gas runs and binary BCC reductions](../Smith1946-carbon-activities.md) — original quotients, censored data and blanks retained; 27 finite BCC activities.
+- [x] [Smith (1946), FCC reduction](../Smith1946-carbon-activities.md#fcc-reduction-of-tables-ii-and-iii) — all 79 runs converted: 75 eligible across the five gas/isotherm groups and four held for phase-constrained review. Direct Smith calibrations at 800/1000 °C and bracketed Wagman at 1200 °C; no new graphite tie lines or assessment selection.
 - [x] [Lobo–Geiger ferrite (1976), Table I](../Lobo1976-ferrite.md) — verified binary activities and boundary assignments; see [C–Fe–Mo](C-Fe-Mo.md) for its ternary tables.
 - [x] [Wagman et al. (1945)](../Wagman1945-smith-graphite-calibration.md) — relevant gas calibration transcribed; comparison/reference records rather than another alloy observation set.
 - [x] [Rossini et al. (1947), methane reference](../methane-formation-gibbs.md) — NBS Circular 461 Table 1x methane subrange for Browning; no claim of a full circular audit.
