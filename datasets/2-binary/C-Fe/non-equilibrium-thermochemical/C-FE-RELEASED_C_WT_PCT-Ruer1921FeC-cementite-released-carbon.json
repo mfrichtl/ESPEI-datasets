@@ -1,0 +1,47 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "CEMENTITE_D011",
+        "GRAPHITE",
+        "FCC_A1",
+        "LIQUID"
+    ],
+    "output": "RELEASED_C_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1385.15,
+            1405.15
+        ],
+        "X_C": [
+            0.25
+        ]
+    },
+    "values": [
+        [
+            [
+                0.32
+            ],
+            [
+                3.4
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), pp. 253–255 (PDF pp. 5–7), table on p. 254",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Carbon recovered after the heat treatment, on the specimen mass basis. Ruer's percent decomposition is a derived quantity, not a separate phase-fraction measurement. Evacuated sealed quartz; X_C is nominal Fe3C. Phase labels are context only.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "pp. 253–255 (PDF pp. 5–7), table on p. 254",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "raw_rows": "source-data/Ruer1921-treatments.csv"
+    }
+}

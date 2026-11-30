@@ -1,0 +1,61 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "P",
+        "S",
+        "SI",
+        "VA"
+    ],
+    "phases": [],
+    "output": "BULK_C_ASSAY_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            298.15
+        ],
+        "X_C": [
+            0.154996016662
+        ],
+        "X_P": [
+            0.000949015708
+        ],
+        "X_S": [
+            0.000305620573
+        ],
+        "X_SI": [
+            0.001046629399
+        ]
+    },
+    "values": [
+        [
+            [
+                3.8
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), p. 251 (PDF p. 3)",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Stock chemistry, previously used by Ruer–Biren, not an independent phase assay. T is an archive index, not the unreported assay temperature.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "p. 251 (PDF p. 3)",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "raw_assay": {
+            "id": "swedish-feed",
+            "locator": "p. 251 (PDF p. 3)",
+            "C_wt_pct": "3.8",
+            "P_wt_pct": "0.06",
+            "S_wt_pct": "0.02",
+            "Si_wt_pct": "0.06",
+            "Mn_report": "not detected",
+            "Cu_report": "",
+            "note": "Charcoal pig iron stock previously used by Ruer–Biren; feed for quenches, carbide extraction and prism treatments."
+        },
+        "raw_rows": "source-data/Ruer1921-bulk-assays.csv"
+    }
+}

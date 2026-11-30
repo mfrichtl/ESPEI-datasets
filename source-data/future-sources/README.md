@@ -17,6 +17,8 @@ track only the relevant scope in each.
 - [C–Fe–Mn](C-Fe-Mn.md)
 - [C–Fe–Mo (ternary iron–carbon–molybdenum)](C-Fe-Mo.md)
 - [C–Fe–Ni](C-Fe-Ni.md)
+- [C–Fe–P](C-Fe-P.md)
+- [C–Fe–P–S–Si](C-Fe-P-S-Si.md)
 - [C–Mo–Ni–Ti](C-Mo-Ni-Ti.md)
 - [C–Ni](C-Ni.md)
 - [C–Ni–Ti](C-Ni-Ti.md)

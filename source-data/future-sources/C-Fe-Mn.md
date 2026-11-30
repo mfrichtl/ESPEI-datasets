@@ -2,6 +2,7 @@
 
 ## Open
 
+- [ ] [Mylius–Foerster–Schoene (1897)](https://doi.org/10.1002/zaac.18970130107) — [Ruer p. 253](../Ruer1921-iron-carbon.md#citation-and-overlap-audit); verify the extracted carbide with quoted 1.10 wt% Mn, original chemistry and heating conditions. The Mn was not present at a detectable level in Ruer's feed; the quoted alloy is not a new Ruer observation.
 - [ ] [Smith (1948), *JACS* **70**(8), 2724–2729](https://doi.org/10.1021/ja01188a028) — Hawkes and Morris [10] cite the 1000 °C methane-equilibration study to justify a binary approximation for low-Mn electrodes. Recover the original Fe–Mn–C assays, gas quotients, uncertainties and reference, and assess the size of the Mn effect separately from the paper's Fe–Si–C series.
 - [ ] Hawkes–Morris (1968) ternary use — the nine nominal ternary coordinates are archived, but exact trace-metal contents and repeated cell/assay histories are unavailable. Using the same voltages in an explicit-Mn assessment requires a supported graphite-reference calculation and tracking their reuse from the Fe–C projection; do not fit both copies as independent data.
 - [ ] Kinzel–Moore (1935), *Trans. AIME* **116**, starting p. 318 (September 1934 *Metals Technology* preprint) — Wells [4,14]; recover the commercial alloy preparation and long graphitization history. Wells alloy 10 came from these authors; do not count its assay or preparation twice.

@@ -1,0 +1,11 @@
+series,id,locator,T_C,T_qualifier,hold_min,bulk_C_wt_pct,released_C_wt_pct,author_decomposition_pct,observed_result
+quench,figs-2-3,"pp. 251–252 (PDF pp. 3–4), Figs. 2–3",,,,6.5,,,"Two locations in the same casting (170×); Fig. 2: only cementite observed. Fig. 3: cementite needles, graphite and ledeburite; quench inferred less severe."
+quench,7C,"p. 252 (PDF p. 4)",,,,7,,,"Less cementite and more ledeburite with increasing carbon; no different eutectic or new structural constituent reported."
+quench,7.5C,"p. 252 (PDF p. 4)",,,,7.5,,,"Less cementite and more ledeburite with increasing carbon; no different eutectic or new structural constituent reported."
+powder,1,"p. 254 (PDF p. 6), unnumbered table",1112,printed,10,,0.32,6,nicht geschmolzen (not melted)
+powder,2,"p. 254 (PDF p. 6), unnumbered table",1132,printed,10,,3.40,63,nicht geschmolzen (not melted)
+powder,3,"p. 254 (PDF p. 6), unnumbered table",1164,printed,10,,,,geschmolzen (melted); whitened droplet showed ledeburite
+prism,1,"p. 256 (PDF p. 8)",1140,about,10,3.8,,,"Approximately 0.1 mm graphitized surface; white iron structure unchanged underneath."
+prism,2,"p. 256 (PDF p. 8)",1150,about,,3.8,,,"Graphitized throughout; local droplet-like protrusions indicated incipient melting, but sharp prism edges remained."
+prism,3,"p. 256 (PDF p. 8)",1110,printed,,3.8,,,"Matte surface without resolvable graphite flakes; thin etch-resistant structureless layer above unchanged white iron."
+prism,4,"p. 256 (PDF p. 8)",1030,printed,,3.8,,,"Structureless layer recurred once; it was not reproducible."

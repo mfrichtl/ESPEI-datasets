@@ -1,0 +1,4 @@
+# C–Fe–P–S–Si — source checklist
+
+- [x] [Ruer (1921), pp. 251, 255–257](../Ruer1921-iron-carbon.md#what-the-high-carbon-tests-establish) — Swedish charcoal pig-iron stock chemistry and four finite prism treatments. Disabled: these are qualitative treatments with no isolated impurity effects, post-treatment phase assays or liquid endpoints. See [nominal C–Fe](C-Fe.md) for the separate carbon-enriched quenches and extracted powder, whose final impurity contents were not reported.
+- [ ] [Ruer–Biren (1920)](https://doi.org/10.1002/zaac.19201130108) — Ruer p. 251 cites the same previously used stock. Trace its chemistry and check whether solubilities were measured or corrected for P/S/Si and whether any final assays exist. See [C–Fe](C-Fe.md#high-temperature-and-invariant-checks) for the primary liquid–graphite lead. Do not count the same stock assay twice.

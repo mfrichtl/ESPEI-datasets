@@ -1,0 +1,42 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE"
+    ],
+    "output": "INFERRED_EUTECTOID_FCC_X_C",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1006.15
+        ],
+        "X_C": [
+            0.156952614678
+        ]
+    },
+    "values": [
+        [
+            [
+                0.031735682837
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), pp. 257, 261 (PDF pp. 9, 13)",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Inferred FCC carbon at the estimated 733 °C eutectoid, not a phase assay. On p. 257 the preceding diagram extrapolation already used about 740 °C and 0.7 wt% C. The associated 733 °C temperature is archived separately.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "pp. 257, 261 (PDF pp. 9, 13)",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "inferred_FCC_C_wt_pct": 0.7
+    }
+}

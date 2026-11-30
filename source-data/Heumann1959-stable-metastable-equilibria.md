@@ -154,7 +154,7 @@ liquid–cementite solvus series.
 | [7]–[8] | Ruer–Goerens, *Ferrum* **14** (1916/17), 161–177 and one plate, and Piwowarsky, *Stahl u. Eisen* **54** (1934), 82–84, are primary leads for thermal arrests. The reported 8–10 °C spacing credited to Piwowarsky is a summary; verify the original runs and overlap rather than treating it as another observation. |
 | [9]–[10], [19] | `Scheil1951FeC` and `Smith1946` guide earlier activity methods; only `Mehl1937` supplies Fig. 6 open symbols and the prior cementite branch. Do not duplicate these in Heumann's data. |
 | [11]–[15] | `HoudremontKrisement1953` (a guide to transformation and prior lattice work), `ScheilSaftig1957` (stress and FCC lattice parameter), `FalkenhagenHofmann1952` (quench-retained FCC, not an in-situ determination), W. Schmidt (1933, X-ray proceedings pp. 194–201), and `BasinskiHumeRotherySutton1955` (unary Fe lattice expansion) are separate sources. No unary measurement is reproduced in this paper; the dilute Fe–C value does not become one. |
-| [16], [18] | `Ruer1921FeC` is a separate experimental lead for cementite decomposition and quenched Fe–C melts. `Hillert1955CementiteLiquid` is a thermodynamic argument for liquidus topology, not measured liquid composition. Verify whether any Ruer liquid claims rest on quenched products rather than equilibrated phase assays. |
+| [16], [18] | [Ruer (1921)](Ruer1921-iron-carbon.md) gives cementite decomposition and quenched products, not equilibrated liquid assays. `Hillert1955CementiteLiquid` is a thermodynamic argument for liquidus topology, not measured liquid composition. |
 
 Fe–C–W motivated the binary study (p. 35), but this paper
 contains no W-bearing specimens or data for that system; its

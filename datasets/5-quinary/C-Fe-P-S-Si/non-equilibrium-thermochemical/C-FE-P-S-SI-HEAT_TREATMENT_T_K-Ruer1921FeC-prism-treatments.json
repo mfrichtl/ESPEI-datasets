@@ -1,0 +1,66 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "P",
+        "S",
+        "SI",
+        "VA"
+    ],
+    "phases": [
+        "CEMENTITE_D011",
+        "GRAPHITE",
+        "LIQUID"
+    ],
+    "output": "HEAT_TREATMENT_T_K",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1413.15,
+            1423.15,
+            1383.15,
+            1303.15
+        ],
+        "X_C": [
+            0.154996016662
+        ],
+        "X_P": [
+            0.000949015708
+        ],
+        "X_S": [
+            0.000305620573
+        ],
+        "X_SI": [
+            0.001046629399
+        ]
+    },
+    "values": [
+        [
+            [
+                1413.15
+            ],
+            [
+                1423.15
+            ],
+            [
+                1383.15
+            ],
+            [
+                1303.15
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), p. 256 (PDF p. 8)",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Evacuated sealed quartz; qualitative outcomes after finite treatments. X coordinates describe the initial stock, not the transformed layers. Only the approximately 1140 °C treatment has an explicit 10-minute hold.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "p. 256 (PDF p. 8)",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "raw_rows": "source-data/Ruer1921-treatments.csv"
+    }
+}

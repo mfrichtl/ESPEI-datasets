@@ -1,0 +1,101 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE",
+        "CEMENTITE_D011"
+    ],
+    "output": "THERMAL_ARREST_T_K",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1007.15,
+            993.15,
+            1009.15,
+            1019.15,
+            993.15,
+            1010.15,
+            1019.15,
+            993.15,
+            980.15,
+            1009.15,
+            1020.15,
+            991.15,
+            981.15,
+            1009.15,
+            985.15
+        ],
+        "X_C": [
+            0.156952614678
+        ]
+    },
+    "values": [
+        [
+            [
+                1007.15
+            ],
+            [
+                993.15
+            ],
+            [
+                1009.15
+            ],
+            [
+                1019.15
+            ],
+            [
+                993.15
+            ],
+            [
+                1010.15
+            ],
+            [
+                1019.15
+            ],
+            [
+                993.15
+            ],
+            [
+                980.15
+            ],
+            [
+                1009.15
+            ],
+            [
+                1020.15
+            ],
+            [
+                991.15
+            ],
+            [
+                981.15
+            ],
+            [
+                1009.15
+            ],
+            [
+                985.15
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), pp. 258–261 (PDF pp. 10–13), Fig. 4 on p. 259",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Labelled finite-rate arrests on one cyclically heated specimen; not independent equilibria. Phase labels indicate reaction context, not joint presence. X_C is a nominal binary projection of the reported bulk assay, not a phase endpoint.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "pp. 258–261 (PDF pp. 10–13), Fig. 4 on p. 259",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "precursor_P_wt_pct": 0.025,
+        "post_melt_P_wt_pct": null,
+        "raw_rows": "source-data/Ruer1921-fig-4.csv"
+    }
+}

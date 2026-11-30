@@ -1,0 +1,47 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "CEMENTITE_D011"
+    ],
+    "output": "MAGNETIZABILITY_WINDOW_BOUND_K",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            453.15,
+            493.15
+        ],
+        "X_C": [
+            0.25
+        ]
+    },
+    "values": [
+        [
+            [
+                453.15
+            ],
+            [
+                493.15
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), p. 253 (PDF p. 5)",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Reported bounds for loss of magnetic attraction of extracted cementite on heating; return on cooling was approximately in the same interval. Not two Curie points, a fitted Tc, or magnetic heat capacity. X_C is nominal Fe3C.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "p. 253 (PDF p. 5)",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "heating_window_T_C": [
+            180,
+            220
+        ]
+    }
+}

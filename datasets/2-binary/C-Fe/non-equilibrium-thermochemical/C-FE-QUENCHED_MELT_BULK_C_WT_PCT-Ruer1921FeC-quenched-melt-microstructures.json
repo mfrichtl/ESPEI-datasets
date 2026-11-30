@@ -1,0 +1,50 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "CEMENTITE_D011",
+        "GRAPHITE",
+        "LIQUID"
+    ],
+    "output": "QUENCHED_MELT_BULK_C_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            298.15,
+            298.15,
+            298.15
+        ],
+        "X_C": [
+            0.0
+        ]
+    },
+    "values": [
+        [
+            [
+                6.5
+            ],
+            [
+                7.0
+            ],
+            [
+                7.5
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), pp. 251–252 (PDF pp. 3–4), Figs. 2–3",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Bulk carbon reported for quenched melts made from impurity-bearing pig iron. One casting supplies both figures. The exact quench temperature and phase assays were not reported; T and X_C are archive indices, not thermodynamic conditions.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "pp. 251–252 (PDF pp. 3–4), Figs. 2–3",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "raw_rows": "source-data/Ruer1921-treatments.csv"
+    }
+}

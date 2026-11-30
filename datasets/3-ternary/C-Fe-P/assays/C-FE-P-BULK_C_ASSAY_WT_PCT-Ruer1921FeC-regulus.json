@@ -1,0 +1,53 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "P",
+        "VA"
+    ],
+    "phases": [],
+    "output": "BULK_C_ASSAY_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            298.15
+        ],
+        "X_C": [
+            0.156952614678
+        ],
+        "X_P": [
+            0.0
+        ]
+    },
+    "values": [
+        [
+            [
+                3.85
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), p. 258 (PDF p. 10)",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Only bulk carbon was reported after remelting. X_P=0 is a schema index for unknown post-treatment P, not an assay; X_C is a nominal binary projection. T is an archive index, not the unreported assay temperature.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "p. 258 (PDF p. 10)",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "raw_assay": {
+            "id": "regulus",
+            "locator": "p. 258 (PDF p. 10)",
+            "C_wt_pct": "3.85",
+            "P_wt_pct": "",
+            "S_wt_pct": "",
+            "Si_wt_pct": "",
+            "Mn_report": "",
+            "Cu_report": "",
+            "note": "Later bulk C assay after repeated melting and resolidification. No post-treatment P assay; about 5 wt% C before preparation is not this assay."
+        },
+        "raw_rows": "source-data/Ruer1921-bulk-assays.csv"
+    }
+}

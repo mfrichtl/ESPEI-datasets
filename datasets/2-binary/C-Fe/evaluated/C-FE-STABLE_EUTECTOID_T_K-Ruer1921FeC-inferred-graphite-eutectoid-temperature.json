@@ -1,0 +1,51 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE"
+    ],
+    "output": "STABLE_EUTECTOID_T_K",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1006.15
+        ],
+        "X_C": [
+            0.156952614678
+        ]
+    },
+    "values": [
+        [
+            [
+                1006.15
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), p. 261 (PDF p. 13)",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Author estimate: borrowed 721 °C pearlite equilibrium plus the 746−734 °C heating arrest difference. Not a measured equilibrium or independent of Fig. 4 and Ruer–Goerens.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "p. 261 (PDF p. 13)",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "borrowed_pearlite_T_C": 721,
+        "heating_arrests_T_C": [
+            734,
+            746
+        ],
+        "phase_endpoint_X_C": {
+            "BCC_A2": null,
+            "FCC_A1": null,
+            "GRAPHITE": null
+        }
+    }
+}

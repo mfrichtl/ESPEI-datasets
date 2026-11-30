@@ -1,0 +1,53 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "P",
+        "VA"
+    ],
+    "phases": [],
+    "output": "BULK_C_ASSAY_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            298.15
+        ],
+        "X_C": [
+            5.5780215e-05
+        ],
+        "X_P": [
+            0.00045063421
+        ]
+    },
+    "values": [
+        [
+            [
+                0.0012
+            ]
+        ]
+    ],
+    "reference": "Ruer (1921), p. 258 (PDF p. 10)",
+    "bibtex": "Ruer1921FeC",
+    "comments": "Stock chemistry before carburization; not transferred to the final material. T is an archive index, not the unreported assay temperature.",
+    "source": {
+        "doi": "10.1002/zaac.19211170117",
+        "article_snapshot_sha256": "1f1f251d964f9f122fdda585e889098d2561ace2168dd36c277087589d7a375a",
+        "locator": "p. 258 (PDF p. 10)",
+        "audit": "source-data/Ruer1921-iron-carbon.md",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "reported_uncertainty": null,
+        "raw_assay": {
+            "id": "electrolytic-feed",
+            "locator": "p. 258 (PDF p. 10)",
+            "C_wt_pct": "0.0012",
+            "P_wt_pct": "0.025",
+            "S_wt_pct": "",
+            "Si_wt_pct": "",
+            "Mn_report": "reported free",
+            "Cu_report": "reported free",
+            "note": "Langbein-Pfanhauser-Werke electrolytic iron; Si also reported absent."
+        },
+        "raw_rows": "source-data/Ruer1921-bulk-assays.csv"
+    }
+}
