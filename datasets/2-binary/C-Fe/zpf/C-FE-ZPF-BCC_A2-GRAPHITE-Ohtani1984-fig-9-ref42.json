@@ -1,0 +1,34 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [823.15, 873.15, 923.15, 973.15]},
+    "values": [
+        [["BCC_A2", ["C"], [5.11423e-05]], ["GRAPHITE", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0001162266]], ["GRAPHITE", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0002835556]], ["GRAPHITE", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0006273718]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ohtani, Hasebe and Nishizawa (1984), Fig. 9, p. 862 (PDF p. 6), symbols attributed to ref. 42",
+    "bibtex": "OhtaniHasebeNishizawa1984",
+    "comments": "Held until the companion primary study verifies specimens, exact conditions, and overlap. Only the indicated solution-side composition was read; no paired endpoint is inferred. Compare separately from the curves fitted to these same points.",
+    "source": {
+        "doi": "10.2355/isijinternational1966.24.857",
+        "snapshot_sha256": "bcdc420a1ae84f4f0cafa5fe09b8df1c8dd4f2c380f05d91383fa7c4b6e067f4",
+        "audit": "source-data/Ohtani1984-C-Fe-Co-Ni.md",
+        "locator": "Fig. 9, p. 862 (PDF p. 6), symbols attributed to ref. 42",
+        "evidence_type": "digitized diffusion-couple results attributed to ref. 42",
+        "pressure_convention": "Pressure unreported; 101325 Pa is a nominal index, not a correction.",
+        "transcription": "source-data/Ohtani1984-ref42-markers.csv",
+        "likely_primary_bibtex": "HasebeOhtaniNishizawa1985",
+        "temperature_basis": "Table 1 discrete temperatures matched to marker positions",
+        "digitized_C_wt_pct_in_array_order": [
+            0.0011,
+            0.0025,
+            0.0061,
+            0.0135
+        ]
+    }
+}

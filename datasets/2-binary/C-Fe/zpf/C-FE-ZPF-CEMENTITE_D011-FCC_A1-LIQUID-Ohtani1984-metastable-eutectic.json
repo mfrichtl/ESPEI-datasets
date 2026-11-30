@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1420.15]},
+    "values": [
+        [["FCC_A1", ["C"], [0.0902876699]], ["LIQUID", ["C"], [0.1745434742]], ["CEMENTITE_D011", ["C"], [null]]]
+    ],
+    "reference": "Ohtani, Hasebe and Nishizawa (1984), Figs. 7, 8 and 10, pp. 861–862 (PDF pp. 5–6)",
+    "bibtex": "OhtaniHasebeNishizawa1984",
+    "comments": "Calculated invariant, not a measurement or an independent fit input. Only explicitly labelled compositions are given.",
+    "source": {
+        "doi": "10.2355/isijinternational1966.24.857",
+        "snapshot_sha256": "bcdc420a1ae84f4f0cafa5fe09b8df1c8dd4f2c380f05d91383fa7c4b6e067f4",
+        "audit": "source-data/Ohtani1984-C-Fe-Co-Ni.md",
+        "locator": "Figs. 7, 8 and 10, pp. 861–862 (PDF pp. 5–6)",
+        "evidence_type": "calculated",
+        "pressure_convention": "Pressure unreported; 101325 Pa is a nominal index, not a correction.",
+        "transcription": "source-data/Ohtani1984-invariants.csv",
+        "printed_C_wt_pct": {
+            "FCC_A1": "2.09",
+            "LIQUID": "4.35"
+        }
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "disabled": true,
+    "components": ["C", "CO", "VA"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1078.15, 1122.15, 1173.15, 1223.15, 1273.15, 1326.15, 1372.15, 1424.15]},
+    "values": [
+        [["FCC_A1", ["C"], [0.0024485182]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.003913052]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.0058604488]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.0082861926]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.0107025407]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.0155072674]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.0188485748]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.0231181836]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ohtani, Hasebe and Nishizawa (1984), Fig. 11, p. 863 (PDF p. 7), symbols attributed to ref. 42",
+    "bibtex": "OhtaniHasebeNishizawa1984",
+    "comments": "Held until the companion primary study verifies specimens, exact conditions, and overlap. Only the indicated solution-side composition was read; no paired endpoint is inferred. Compare separately from the curves fitted to these same points.",
+    "source": {
+        "doi": "10.2355/isijinternational1966.24.857",
+        "snapshot_sha256": "bcdc420a1ae84f4f0cafa5fe09b8df1c8dd4f2c380f05d91383fa7c4b6e067f4",
+        "audit": "source-data/Ohtani1984-C-Fe-Co-Ni.md",
+        "locator": "Fig. 11, p. 863 (PDF p. 7), symbols attributed to ref. 42",
+        "evidence_type": "digitized diffusion-couple results attributed to ref. 42",
+        "pressure_convention": "Pressure unreported; 101325 Pa is a nominal index, not a correction.",
+        "transcription": "source-data/Ohtani1984-ref42-markers.csv",
+        "likely_primary_bibtex": "HasebeOhtaniNishizawa1985",
+        "temperature_basis": "Read from the Celsius plot axis and rounded to the nearest degree; approximate",
+        "digitized_C_wt_pct_in_array_order": [
+            0.05,
+            0.08,
+            0.12,
+            0.17,
+            0.22,
+            0.32,
+            0.39,
+            0.48
+        ]
+    }
+}

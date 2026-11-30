@@ -2,6 +2,8 @@
 
 ## Open
 
+- [ ] JANAF (1971) graphite/CH₄/H₂ and high-temperature graphite/CO/CO₂ — [Ohtani (1984), Eqs. (17)–(18)](../Ohtani1984-C-Fe-Co-Ni.md#model-and-calibration-transcription) use this edition, as does Bradley for CO/CO₂. Verify the relevant tabulations, approximation ranges and reference pressure independently before using the equations as alternate reductions or to address the 1400 °C hold.
+
 - [ ] [Coughlin (1954), Bureau of Mines Bulletin 542](https://digital.library.unt.edu/ark:/67531/metadc12702/) — Ban-ya 1969 [6] / [1970 [4]](../Banya1970-austenite.md#citation-and-overlap-audit), a secondary source behind the graphite–CO/CO₂ reference; trace the evaluated values and identify any independent coverage above 1600 K.
 - [ ] [Elliott–Gleiser (1960), *Thermochemistry for Steelmaking*, vol. 1](https://catalog.hathitrust.org/Record/000770182) — Ban-ya 1969 [7] / 1970 [5] for CO/CO₂ and Lobo–Geiger ferrite [14] for CH₄/H₂; audit the distinct calibrations and their gas conventions and overlap with Coughlin or Wagman. See the [Fe–C gas-reference checks](C-Fe.md#ferrite-and-gas-reference-checks).
 - [ ] NBS, *Selected Values of Chemical Thermodynamic Properties*, Series III (1948), as cited in [Ban-ya 1969 [8]](../Banya1969-austenite.md#citation-and-overlap-audit) — trace the common CO/CO₂ reference behind Coughlin and Elliott–Gleiser; verify the exact edition and overlap with [NBS Circular 500 (1952)](https://doi.org/10.6028/NBS.CIRC.500) and Wagman rather than counting these as independent calibrations.

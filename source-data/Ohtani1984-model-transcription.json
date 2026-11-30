@@ -1,0 +1,46 @@
+{
+    "bibtex": "OhtaniHasebeNishizawa1984",
+    "doi": "10.2355/isijinternational1966.24.857",
+    "snapshot_sha256": "bcdc420a1ae84f4f0cafa5fe09b8df1c8dd4f2c380f05d91383fa7c4b6e067f4",
+    "audit": "source-data/Ohtani1984-C-Fe-Co-Ni.md",
+    "disabled": true,
+    "temperature_unit": "K",
+    "table_2": {
+        "locator": "p. 859 (PDF p. 3)",
+        "energy_coefficient_order": ["1", "T", "T*ln(T)"],
+        "energy_coefficient_units": ["J/mol on stated basis", "J/(mol K) on stated basis", "J/(mol K) on stated basis"],
+        "C-Fe": {
+            "BCC_A2": {"delta_G_C_paramagnetic": [99750, -33.6, 0], "delta_T_C_per_x_C_K": -500},
+            "FCC_A1": {"delta_G_C": [45360, -18.4, 0], "L_C_VA": [-28700, -5.6, 0]},
+            "LIQUID": {"delta_G_C": [24000, -16.4, 0], "L_C_VA": [-26, -25.3, 0]},
+            "CEMENTITE_D011": {
+                "delta_G_from_FCC_Fe_and_graphite_per_mol_formula": [-8900, 141.1, -18.99],
+                "formula_units_to_atom_basis_divisor": 4
+            }
+        },
+        "C-Co": {
+            "FCC_A1": {"delta_G_C_paramagnetic": [66650, -16.8, 0], "delta_T_C_per_x_C_K": -1000},
+            "LIQUID": {"delta_G_C": [3375, 9.8, 0], "L_C_VA": [-83620, 40.5, 0]}
+        },
+        "C-Ni": {
+            "FCC_A1": {"delta_G_C": [47200, 0, 0]},
+            "LIQUID": {"delta_G_C": [-16700, 25.0, 0], "L_C_VA": [-192600, 102, 0]}
+        }
+    },
+    "unary_supplement": {
+        "locator": "Supplement to Omissions, p. 864 (PDF p. 8), refs. 64–65",
+        "coefficient_order": ["1", "T", "T*ln(T)", "T^2"],
+        "coefficient_units": ["J/mol element", "J/(mol element K)", "J/(mol element K)", "J/(mol element K^2)"],
+        "Fe": {"G_liquid_minus_G_fcc": [1190, 14.336, -1.018, -0.0041], "G_bcc_paramagnetic_minus_G_fcc": [1145, -11.931, 1.797, -0.0012]},
+        "Co": {"G_liquid_minus_G_fcc_paramagnetic": [16200, -9.16, 0, 0]},
+        "Ni": {"G_liquid_minus_G_fcc": [17500, -10.1, 0, 0]}
+    },
+    "graphite_calibration": {
+        "locator": "Eqs. (15), (17)–(18), p. 858 (PDF p. 2), ref. 13 (JANAF second edition)",
+        "expression": "ln(K) = A + B_K/T",
+        "CO_CO2": {"reaction": "C(graphite) + CO2(g) -> 2 CO(g)", "A": 20.65, "B_K": -20062},
+        "CH4_H2": {"reaction": "C(graphite) + 2 H2(g) -> CH4(g)", "A": -13.28, "B_K": 10970},
+        "standard_pressure": "1 atm from cited JANAF edition; not restated by Ohtani",
+        "validated_temperature_range_K": null
+    }
+}

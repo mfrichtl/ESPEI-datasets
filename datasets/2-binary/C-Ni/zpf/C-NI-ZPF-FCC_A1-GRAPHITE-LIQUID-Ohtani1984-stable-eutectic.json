@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "NI", "VA"],
+    "phases": ["FCC_A1", "LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1594.15]},
+    "values": [
+        [["FCC_A1", ["C"], [0.0272501373]], ["LIQUID", ["C"], [0.0906836555]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ohtani, Hasebe and Nishizawa (1984), Fig. 12, p. 863 (PDF p. 7)",
+    "bibtex": "OhtaniHasebeNishizawa1984",
+    "comments": "Calculated invariant, not a measurement or an independent fit input. Only explicitly labelled compositions are given.",
+    "source": {
+        "doi": "10.2355/isijinternational1966.24.857",
+        "snapshot_sha256": "bcdc420a1ae84f4f0cafa5fe09b8df1c8dd4f2c380f05d91383fa7c4b6e067f4",
+        "audit": "source-data/Ohtani1984-C-Fe-Co-Ni.md",
+        "locator": "Fig. 12, p. 863 (PDF p. 7)",
+        "evidence_type": "calculated",
+        "pressure_convention": "Pressure unreported; 101325 Pa is a nominal index, not a correction.",
+        "transcription": "source-data/Ohtani1984-invariants.csv",
+        "printed_C_wt_pct": {
+            "FCC_A1": "0.57",
+            "LIQUID": "2.00"
+        }
+    }
+}

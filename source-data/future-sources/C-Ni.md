@@ -4,9 +4,16 @@
 
 - [ ] Smith (1960), *Trans. Metall. Soc. AIME* **218**, 62 — Bradley Ch. VI and Table 6.4; obtain original Ni and [Fe–Ni–C](C-Fe-Ni.md) rows and iron-standard assays. Do not treat Bradley's revised activities as new observations.
 - [ ] Wada–Wada–Elliott–Chipman (1971), *Metall. Trans.* **2**, 2199 — Bradley Tables 6.2–6.3 and Ch. X; separate primary gas-based and graphite solubility measurements, verify the gas-reference discrepancy, and cross-link the [Fe–Ni–C](C-Fe-Ni.md) rows.
-- [ ] Dunn–McLellan–Oates (1968), *Trans. Metall. Soc. AIME* **242**, 2129 — Bradley Table 6.5; independently check the carbon activity reference and systematic offset before combining evidence.
+- [ ] [Dunn–McLellan–Oates (1968)](https://ntrs.nasa.gov/citations/19690032071) — Bradley Table 6.5 and Ohtani Table 1/Fig. 12; verify the original vapor-transport graphite-solubility series and distinguish measured saturation from Bradley's inferred activity coefficients. Also covers [Co](C-Co.md#open).
+- [ ] [Hasebe–Ohtani–Nishizawa (1985)](https://doi.org/10.1007/BF02814843) — likely primary for Ohtani (1984) ref. 42; obtain full paper to replace approximate Fig. 12 marker readings and separate Ni-endmember from [Co–Ni alloy](C-Co-Ni.md) results.
+- [ ] Turkdogan–Hancock–Herlitz (1956), *J. Iron Steel Inst.* **182**, 274 — Ohtani Table 1/Fig. 12; verify liquid graphite saturation and the Ni eutectic against the primary source; [shared Co lead](C-Co.md#open).
+- [ ] Kojima–Sano (1961) — Ohtani Fig. 12, liquid graphite saturation; see the [Co checklist](C-Co.md#open) for the edition and alloyed-melt scope.
+- [ ] Schenck–Frohberg–Steinmetz (1963) — Ohtani Fig. 12, liquid graphite saturation; see the [Co checklist](C-Co.md#open) for the edition and alloyed-melt scope.
+- [ ] Schenck–Frohberg–Jaspert (1965), *Arch. Eisenhüttenw.* **36**, 683–693 — Ohtani Figs. 6 and 12; get the original CH₄/H₂ activities and graphite solubilities instead of the replots. Cross-link [Co](C-Co.md#open) and [Fe](C-Fe.md#fcc-activities-and-solid-boundaries).
+- [ ] Rao–Nicholson (1963), *Trans. TMS-AIME* **227**, 1029–1030 — Ohtani Table 1/Fig. 12; verify the 1000 °C Ni endpoint and ingest the [Co–Ni continuation](C-Co-Ni.md) from the original.
 - [ ] A-7783-136 furnace temperature — recover original notebook or same-run publication to resolve 990 °C in Appendix A.33 versus 900 °C in the activity tables; do not choose one silently.
 
 ## Ingested (scoped)
 
+- [x] [Ohtani–Hasebe–Nishizawa (1984)](../Ohtani1984-C-Fe-Co-Ni.md) — seven held FCC/graphite diffusion-couple points, one assessed eutectic and one secondary eutectic summary. No new activity dataset.
 - [x] [Bradley (1978), Table 6.1 and Appendix A](../Bradley1978-nickel-alloys.md#row-disposition) — 25 enabled binary activities for explicit unary graphite, one temperature-conflicted activity held, and held raw bulk assays and post-quench results archived.

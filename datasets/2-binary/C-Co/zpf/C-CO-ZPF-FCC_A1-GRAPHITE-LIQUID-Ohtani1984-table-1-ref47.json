@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "CO", "VA"],
+    "phases": ["FCC_A1", "LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1592.15]},
+    "values": [
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [null]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ohtani, Hasebe and Nishizawa (1984), Table 1 ref. 47, p. 859 (PDF p. 3)",
+    "bibtex": "OhtaniHasebeNishizawa1984",
+    "comments": "Secondary summary of Turkdogan, Hancock and Herlitz (1956). No phase-specific composition is assigned until the primary source is checked.",
+    "source": {
+        "doi": "10.2355/isijinternational1966.24.857",
+        "snapshot_sha256": "bcdc420a1ae84f4f0cafa5fe09b8df1c8dd4f2c380f05d91383fa7c4b6e067f4",
+        "audit": "source-data/Ohtani1984-C-Fe-Co-Ni.md",
+        "locator": "Table 1 ref. 47, p. 859 (PDF p. 3)",
+        "evidence_type": "secondary-summary",
+        "pressure_convention": "Pressure unreported; 101325 Pa is a nominal index, not a correction.",
+        "transcription": "source-data/Ohtani1984-invariants.csv",
+        "printed_C_wt_pct": {},
+        "unassigned_C_wt_pct": "2.68"
+    }
+}

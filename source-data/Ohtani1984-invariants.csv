@@ -1,0 +1,10 @@
+system,locator,evidence,branch,T_C,FCC_A1_C_wt_pct,BCC_A2_C_wt_pct,LIQUID_C_wt_pct,other_phase,unassigned_C_wt_pct
+C-Fe,Figs. 7 and 10,calculated,peritectic,1494,0.170,0.081,0.503,,
+C-Fe,"Figs. 7, 8 and 10",calculated,stable-eutectic,1154,2.07,,4.30,GRAPHITE,
+C-Fe,"Figs. 7, 8 and 10",calculated,metastable-eutectic,1147,2.09,,4.35,CEMENTITE_D011,
+C-Fe,Figs. 8–10,calculated,stable-eutectoid,740,0.655,0.0206,,GRAPHITE,
+C-Fe,Figs. 8–10,calculated,metastable-eutectoid,727,0.764,0.0223,,CEMENTITE_D011,
+C-Co,Fig. 11,calculated,stable-eutectic,1310,0.91,,2.71,GRAPHITE,
+C-Ni,Fig. 12,calculated,stable-eutectic,1321,0.57,,2.00,GRAPHITE,
+C-Co,Table 1 ref. 47,secondary-summary,stable-eutectic,1319,,,,GRAPHITE,2.68
+C-Ni,Table 1 ref. 47,secondary-summary,stable-eutectic,1314,,,,GRAPHITE,1.96

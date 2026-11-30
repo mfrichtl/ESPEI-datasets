@@ -29,7 +29,7 @@ for the independent FCC assessment.
 ## Ferrite and gas-reference checks
 
 - [ ] [Dunn–McLellan (1971)](https://doi.org/10.1007/BF02664239) — Jacob Fig. 14 and Lobo's re-reduction; check original gas quotients, foil-dependent blanks, phase, and supersaturation.
-- [ ] [Hasebe–Ohtani–Nishizawa (1985)](https://doi.org/10.1007/BF02814843) — Jacob Figs. 13 and 16; distinguish measured ferrite-side branches from evaluations and check overlap with their earlier assessment.
+- [ ] [Hasebe–Ohtani–Nishizawa (1985)](https://doi.org/10.1007/BF02814843) — Jacob Figs. 13 and 16 and likely primary for Ohtani (1984) ref. 42. The [1984 plots](../Ohtani1984-C-Fe-Co-Ni.md#extracted-observations-and-calculated-comparisons) are archived held; obtain the full primary paper to verify specimen conditions, exact compositions and any paired BCC/FCC endpoints.
 - [ ] [Lindstrand (1955)](https://doi.org/10.1016/0001-6160(55)90130-9) — Jacob Fig. 16(b); audit elastic relaxation as a derived ferrite solubility and verify the precipitate assignments.
 - [ ] [Dijkstra (1949)](https://doi.org/10.1007/BF03398106) — Jacob Fig. 16(b) and Swartz; distinguish precipitation kinetics from inferred α/θ solubility and Chipman's reuse.
 - [ ] [Stanley (1949)](https://doi.org/10.1007/BF03398933) — Lobo/Naraghi; check the primary ferrite-side carbon profiles and phase assignment.
@@ -55,6 +55,10 @@ for the independent FCC assessment.
 - [ ] Cahill–Kirshenbaum–Grosse (1964), *Trans. ASM* **57**, 417–426 — Naraghi [86]; high-temperature liquid/graphite solubility, not cementite.
 - [ ] von Neumann–Schenck (1959), *Arch. Eisenhüttenw.* **30**, 477 — legacy liquid review; verify phases and measured versus extrapolated boundaries.
 - [ ] Richardson–Dennis (1953), *Trans. Faraday Soc.* **49**, 171–180 — Naraghi [91]; verify original liquid activities and reference before reusing legacy thermochemical reductions.
+- [ ] Schenck–Perbix (1961), *Arch. Eisenhüttenw.* **32**, 123 — Ohtani Table 1/Fig. 7; verify primary liquid/graphite saturation from 1200 to 1600 °C, not a liquid/cementite branch.
+- [ ] Ban-ya–Matoba (1961), *Physical Chemistry of Process Metallurgy*, pp. 373–402 — Ohtani Table 1/Fig. 4; identify independent liquid activity rows at 1560, 1660 and 1760 °C and their gas calibration. Ohtani selected only <1% C.
+- [ ] Mori–Fujimura–Okajima–Yamauchi (1968), *Tetsu-to-Hagané* **54**, 321 — Ohtani Table 1/Fig. 4; verify original 1550 °C liquid activities, not the 1560 °C comparison label.
+- [ ] El-Kaddah–Robertson (1977), *Metall. Trans. B* **8**, 569 — Ohtani Fig. 4 comparison; verify method, standard state and temperatures in the original before using the offset from Richardson–Dennis.
 - [ ] Ruer–Goerens (1917), *Ferrum* **14**, 161 — Darken–Gurry Table II; separate stable and metastable eutectic and heating versus cooling.
 - [ ] Kasé (1930), *Sci. Repts. Tohoku Imp. Univ.*, ser. 1, **19**, 17 — Darken–Gurry Table II / Epstein; check paired eutectic compositions and temperatures against the primary paper. The preliminary Darken–Filer citation remains unresolved; Gurry's 1135 °C extrapolation is not a measurement.
 
@@ -129,7 +133,6 @@ for the independent FCC assessment.
 - [ ] F. D. Richardson (1953), *J. Iron Steel Inst.* **175**, 33–51 — [Lee (1974)](../Lee1974-austenite.md#useful-source-leads-and-overlap) [35], Fig. 3 entropy triangles. Identify the original observations, derivation and reference before using them; distinct from the Richardson–Dennis liquid activity citation.
 - [ ] [Okamoto (1992)](https://doi.org/10.1007/BF02665767) — Jacob [99]; trace primary stable and metastable equilibrium sources. Assessed Table 1 and the model comparison in Table 2 are not independent data.
 - [ ] [Hallstedt–Djurovic (2009)](https://doi.org/10.1016/j.calphad.2008.09.013) — Jacob [98] and Naraghi; guide for BCC extrapolation and solution stability, not another constraint on the dilute activity fit.
-- [ ] [Ohtani–Hasebe–Nishizawa (1984)](https://doi.org/10.2355/isijinternational1966.24.857) — Jacob [97]; magnetic ferrite-solubility comparator; check shared input with Hasebe (1985), Chipman and Okamoto.
 - [ ] [Ågren (1979)](https://doi.org/10.1007/BF02811728) — Jacob [96]; historical solution reference and phase-diagram comparison, not primary data.
 - [ ] Gustafson (1985), *Scand. J. Metall.* **14**, 259–267 — Jacob [36] / Naraghi [4]; audit original model and data overlap before invoking derived MatCalc parameters as the original baseline.
 - [ ] [Shubhank–Kang (2014)](https://doi.org/10.1016/j.calphad.2013.12.002) — Naraghi [92]; high-temperature liquid and δ comparator, not new measurements.
@@ -143,6 +146,7 @@ for the independent FCC assessment.
 
 ## Ingested (scoped)
 
+- [x] [Ohtani–Hasebe–Nishizawa (1984)](../Ohtani1984-C-Fe-Co-Ni.md) — 21 held diffusion-couple endpoints, five calculated invariants, Table 2 coefficients and JANAF-based equations archived. No new gas activity inputs or transferred parameters.
 - [x] [Bradley (1978), Appendix A iron standards](../Bradley1978-nickel-alloys.md#primary-carburization-records) — 32 standard assays archived disabled. The gas activity was assigned by a Smith-based Fe–C calibration; these standards do not add independent Fe–C activities.
 - [x] [Bradley (1978), thesis gas calibration](../Bradley1978-graphite-calibration.md) — Table 3.1 and Eq. (3.3) archived for CO/CO₂ sensitivity only. No alloy observations or selection changes; the 1980 article remains open.
 - [x] [Lee (1974), FCC activity model and Ellis citation](../Lee1974-austenite.md) — Fig. 1 reuses Ban-ya CO/CO₂ data; none of the figures reproduces Ellis's methane runs. No new dataset.
