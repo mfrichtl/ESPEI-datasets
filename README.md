@@ -37,6 +37,16 @@ These are leads from the [cementite source audits](source-data/C-Fe-cementite.md
 and related bibliography searches, not approved targets. Inspect the primary
 papers and check for shared evidence before adding data.
 
+- **Fe–C assessment comparisons:** The [Naraghi–Selleby–Ågren
+  audit](source-data/Naraghi2014-Fe-C.md) records the 2014 evaluation,
+  its publisher supplement, and five temperature-only model benchmarks.
+  For model comparison, see [Jacob et al. (2023)](https://doi.org/10.1016/j.calphad.2023.102531)
+  for low-temperature BCC/FCC and \(T_0\), [Hallstedt–Djurovic (2009)](https://doi.org/10.1016/j.calphad.2008.09.013)
+  for BCC interstitial extrapolation, and
+  [Bhadeshia–Chintha–Lenka (2019)](https://doi.org/10.1080/02670836.2019.1625526)
+  for a direct critique of the inferred Hägg/eta phase fields. These
+  use overlapping evidence; read the [audit's follow-up list](source-data/Naraghi2014-Fe-C.md#most-useful-follow-ups)
+  for the primary FCC, ferrite, and eutectic sources to request next.
 - **Cp intervals and extra calorimetry:** Näser (1934), *Mitt.
   Kaiser-Wilhelm-Inst. Eisenforschg.* **16**, 207–210 (Hallstedt Ref. 12;
   Dick Ref. 49), is the priority for recovering the actual temperature

@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011", "FCC_A1"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 100000, "T": [1001]},
+    "values": [[
+        ["BCC_A2", ["C"], [null]],
+        ["CEMENTITE_D011", ["C"], [null]],
+        ["FCC_A1", ["C"], [null]]
+    ]],
+    "reference": "Naraghi, Selleby and Ågren (2014), calculated metastable cementite eutectoid",
+    "bibtex": "Naraghi2014",
+    "comments": "Temperature-only model benchmark with graphite suppressed. Compare an independently computed invariant temperature, not a ZPF residual. No phase composition is taken from the graph. This is not the 1000.8 ± 0.4 K result cited separately from Smith and Darken.",
+    "source": {
+        "doi": "10.1016/j.calphad.2014.03.004",
+        "snapshot_sha256": "0c30ae37582491e29e73142d73e34a3500253881c2b2d244085aee0b3f566543",
+        "locator": "Section 5, p. 153 (PDF p. 6) and Fig. 6, p. 154 (PDF p. 7).",
+        "audit": "source-data/Naraghi2014-Fe-C.md",
+        "evidence_type": "assessed invariant temperature",
+        "pressure_convention": "1 bar, article's model standard; no pressure correction."
+    }
+}

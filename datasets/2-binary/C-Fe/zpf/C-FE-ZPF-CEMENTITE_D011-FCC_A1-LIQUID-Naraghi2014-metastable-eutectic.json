@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["CEMENTITE_D011", "FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 100000, "T": [1421]},
+    "values": [[
+        ["CEMENTITE_D011", ["C"], [null]],
+        ["FCC_A1", ["C"], [null]],
+        ["LIQUID", ["C"], [null]]
+    ]],
+    "reference": "Naraghi, Selleby and Ågren (2014), calculated metastable cementite eutectic",
+    "bibtex": "Naraghi2014",
+    "comments": "Temperature-only model benchmark with graphite suppressed. Compare an independently computed invariant temperature, not a ZPF residual. The same temperature from Chicco and Thorpe was used in the assessment. This is not independent liquid–cementite solubility; no phase composition is taken from the graph.",
+    "source": {
+        "doi": "10.1016/j.calphad.2014.03.004",
+        "snapshot_sha256": "0c30ae37582491e29e73142d73e34a3500253881c2b2d244085aee0b3f566543",
+        "locator": "Fig. 8, p. 155 (PDF p. 8), parenthesized metastable label; input discussed in Section 4, p. 152 (PDF p. 5), Ref. 64.",
+        "audit": "source-data/Naraghi2014-Fe-C.md",
+        "evidence_type": "assessed invariant temperature",
+        "pressure_convention": "1 bar, article's model standard; no pressure correction."
+    }
+}

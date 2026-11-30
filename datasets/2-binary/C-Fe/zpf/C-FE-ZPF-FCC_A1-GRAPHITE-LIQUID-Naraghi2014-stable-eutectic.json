@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "GRAPHITE", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 100000, "T": [1427]},
+    "values": [[
+        ["FCC_A1", ["C"], [null]],
+        ["GRAPHITE", ["C"], [null]],
+        ["LIQUID", ["C"], [null]]
+    ]],
+    "reference": "Naraghi, Selleby and Ågren (2014), calculated stable graphite eutectic",
+    "bibtex": "Naraghi2014",
+    "comments": "Temperature-only model benchmark. Compare an independently computed invariant temperature, not a ZPF residual. The printed Figure 8 label is also shown in Fig. 9; count it once. No phase composition is taken from the graph.",
+    "source": {
+        "doi": "10.1016/j.calphad.2014.03.004",
+        "snapshot_sha256": "0c30ae37582491e29e73142d73e34a3500253881c2b2d244085aee0b3f566543",
+        "locator": "Figs. 8 and 9, p. 155 (PDF p. 8), stable graphite branch.",
+        "audit": "source-data/Naraghi2014-Fe-C.md",
+        "evidence_type": "assessed invariant temperature",
+        "pressure_convention": "1 bar, article's model standard; no pressure correction."
+    }
+}

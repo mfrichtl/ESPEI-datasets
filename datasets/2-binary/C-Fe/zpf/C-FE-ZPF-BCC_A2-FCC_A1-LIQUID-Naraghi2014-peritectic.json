@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 100000, "T": [1768]},
+    "values": [[
+        ["BCC_A2", ["C"], [null]],
+        ["FCC_A1", ["C"], [null]],
+        ["LIQUID", ["C"], [null]]
+    ]],
+    "reference": "Naraghi, Selleby and Ågren (2014), assessed peritectic diagram temperature",
+    "bibtex": "Naraghi2014",
+    "comments": "Temperature-only phase-diagram label for the δ-ferrite peritectic. The paper describes this region as essentially unchanged from Gustafson and does not resolve separate label values for the two curves. Not a dilute α-ferrite constraint, an experimental temperature, or a ZPF residual; no phase composition is taken from the graph.",
+    "source": {
+        "doi": "10.1016/j.calphad.2014.03.004",
+        "snapshot_sha256": "0c30ae37582491e29e73142d73e34a3500253881c2b2d244085aee0b3f566543",
+        "locator": "Fig. 7, p. 155 (PDF p. 8); Section 5 comparison on p. 153 (PDF p. 6).",
+        "audit": "source-data/Naraghi2014-Fe-C.md",
+        "evidence_type": "assessed invariant temperature",
+        "pressure_convention": "1 bar, article's model standard; no pressure correction."
+    }
+}
