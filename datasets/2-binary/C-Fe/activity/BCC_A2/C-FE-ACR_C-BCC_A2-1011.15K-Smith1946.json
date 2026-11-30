@@ -1,4 +1,5 @@
 {
+    "disabled": true,
     "components": [
         "C",
         "FE",
@@ -20,7 +21,7 @@
     "reference": "Smith (1946)",
     "bibtex": "Smith1946",
     "weight": 1,
-    "comments": "Table I and Narrative, page 1171",
+    "comments": "Legacy page 1171 narrative transcription. Incorrect temperature assignment: 0.242 belongs to 800 °C, not 738 °C. Preserve the original value as an archive; see the disabled 1011.15 K narrative record for the printed extrapolation.",
     "output": "ACR_C",
     "conditions": {
         "P": 101325,

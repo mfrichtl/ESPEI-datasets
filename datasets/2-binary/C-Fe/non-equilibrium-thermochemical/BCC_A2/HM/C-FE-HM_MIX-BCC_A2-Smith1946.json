@@ -1,4 +1,5 @@
 {
+    "disabled": true,
     "components": ["C", "FE", "VA"],
     "phases": ["BCC_A2"],
     "solver": {
@@ -21,5 +22,6 @@
     ]]],
     "reference": "Smith (1946)",
     "bibtex": "Smith1946",
-    "comment": "From text on page 1171. Converted from cal/gram-atomic."
+    "comment": "From text on page 1171. Converted from cal/gram-atomic.",
+    "comments": "Unsupported as stored. Smith reports a slope-derived partial molar heat of dissolution of graphite in ferrite (per mole C), not an integral mixing enthalpy at the specified composition and temperature. No replacement state assigned."
 }

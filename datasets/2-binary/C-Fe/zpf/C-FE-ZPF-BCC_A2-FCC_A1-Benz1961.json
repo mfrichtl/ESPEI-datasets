@@ -1,4 +1,5 @@
 {
+    "disabled": true,
     "components": [
         "C",
         "FE",
@@ -7,7 +8,7 @@
     "reference": "Benz and Elliott (1961)",
     "bibtex": "Benz1961",
     "weight": 1,
-    "comments": "The 1000.15 K row was transferred to the separate three-phase Benz-Elliott eutectoid record. Other legacy rows are retained as stored.",
+    "comments": "Archive of evaluated diagram rows, not primary BCC–FCC measurements. The 1000.15 K row was previously transferred to the separate metastable eutectoid record. The 1011.15 K row is now represented once in the three-phase stable-eutectoid benchmark.",
     "broadcast_conditions": false,
     "output": "ZPF",
     "values": [

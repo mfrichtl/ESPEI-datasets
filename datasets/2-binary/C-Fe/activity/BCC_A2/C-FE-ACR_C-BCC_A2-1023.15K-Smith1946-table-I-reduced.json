@@ -1,0 +1,36 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1023.15, "X_C": [
+        0.00023243198558131728, 0.0003811439531053772, 0.0004926551432163799,
+        0.0005948565820699722, 0.0006598853210665859, 0.0007249074188393645,
+        0.0009477899203757034
+    ]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1023.15, "X_C": 1.0}},
+    "values": [[[
+        0.18712756631854177, 0.2936863193610447, 0.383351611555346,
+        0.47171740676132407, 0.502905334481081, 0.5665806869089182,
+        0.6874339068229764
+    ]]],
+    "reference": "Smith (1946), Table I, electrolytic ferrite at 750 °C, reduced with Wagman graphite reference",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Source-derived dimensionless a_C = q/K3 relative to pure graphite at the same T and nominal atmospheric pressure. No direct 750 °C graphite K3 was reported by Smith. Retain external-reference provenance and shared calibration; no per-row uncertainty or fit weighting is assigned.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table I, p. 1165 (PDF p. 3), 750 °C electrolytic rows 2–8.",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "quotient_record": "datasets/2-binary/C-Fe/activity/BCC_A2/C-FE-RP_CH4_H2-BCC_A2-1023.15K-Smith1946-table-I.json",
+        "calibration_record": "datasets/1-unary/C/equilibrium-thermochemical/Wagman1945/C-LOG10_KP_CH4_FORM-GRAPHITE-Wagman1945-1000-1300K.json",
+        "calibration_bibtex": "Wagman1945",
+        "calibration_method": "External; linear interpolation of log10 K3 in 1/T between 1000 and 1100 K at the same 1 atm gas standard.",
+        "K3_used": 0.07695285244872635,
+        "blank_subtracted_wt_percent_C": {"electrolytic": 0.0040},
+        "composition_conversion": "Subtract the blank in wt% C before conversion to atomic mole fraction using masses C 12.011 and Fe 55.845 g/mol.",
+        "rows_by_iron_grade_in_array_order": {"electrolytic": [2, 3, 4, 5, 6, 7, 8]},
+        "shared_reduction_manifest_sha256": "925b5c6cfb1ab0d6c22b0385bab273ce168bd1703af12c4b8ff255d3ea1e3249"
+    }
+}

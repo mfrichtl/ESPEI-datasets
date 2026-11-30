@@ -198,10 +198,17 @@ graphite-reference activity observations.
 
 ## Legacy records and appendix
 
-No existing JSON values or default selection flags were changed.
-Choose the audited records explicitly for new work; in particular,
-do not use the following legacy records as independent activity
-or calorimetric targets:
+The initial audit left existing JSON untouched. The follow-up
+[BCC cleanup](Lobo1976-ferrite.md) disables the four superseded
+or unsupported BCC legacy files without changing their numeric values.
+The enabled `*-Smith1946-table-I-reduced.json` BCC records contain
+the 27 positive runs in the detached `activity-001` reduction:
+20 at 800 °C using Smith's direct graphite constant, and seven at
+750 °C using bracketed Wagman log-\(K\) interpolation in \(1/T\).
+The records cite the archived raw and calibration inputs separately.
+This follow-up does not revise the raw custom outputs or the legacy
+FCC selection. In particular, do not use the following legacy
+records as independent activity or calorimetric targets:
 
 - The two `C-FE-ACR_C-FCC_A1-1273.15K-Smith1946{,_1}.json` files
   are byte-identical, each with 32 entries including a zero

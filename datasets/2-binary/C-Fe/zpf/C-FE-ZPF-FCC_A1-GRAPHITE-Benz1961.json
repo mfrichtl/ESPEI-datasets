@@ -7,7 +7,7 @@
     "reference": "Benz and Elliot (1961)",
     "bibtex": "Benz1961",
     "weight": 1,
-    "comments": "",
+    "comments": "Legacy evaluated austenite–graphite rows. The 1011.15 K point is represented only in the three-phase stable-eutectoid benchmark; other rows are unchanged and not newly audited.",
     "broadcast_conditions": false,
     "output": "ZPF",
     "values": [
@@ -110,26 +110,6 @@
                     null
                 ]
             ]
-        ],
-        [
-            [
-                "FCC_A1",
-                [
-                    "C"
-                ],
-                [
-                    0.03129453761378882
-                ]
-            ],
-            [
-                "GRAPHITE",
-                [
-                    "C"
-                ],
-                [
-                    null
-                ]
-            ]
         ]
     ],
     "phases": [
@@ -143,8 +123,7 @@
             1273.15,
             1184.15,
             1173.15,
-            1073.15,
-            1011.15
+            1073.15
         ]
     }
 }

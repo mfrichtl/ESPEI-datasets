@@ -1,4 +1,5 @@
 {
+    "disabled": true,
     "components": [
         "C",
         "FE",
@@ -7,7 +8,7 @@
     "reference": "Benz and Elliot (1961)",
     "bibtex": "Benz1961",
     "weight": 1,
-    "comments": "",
+    "comments": "Legacy pairwise encoding of the evaluated 738 °C stable eutectoid, not an independent ferrite–graphite measurement. See the three-phase stable-eutectoid benchmark.",
     "broadcast_conditions": false,
     "output": "ZPF",
     "values": [

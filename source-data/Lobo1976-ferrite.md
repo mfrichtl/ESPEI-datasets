@@ -1,10 +1,12 @@
 # Fe–C ferrite datasets before fitting
 
-This audit covers the 24 pre-existing binary JSON records listing `BCC_A2`
-in `datasets/2-binary/C-Fe` (19 enabled, five disabled), and adds
-source-verified Lobo–Geiger Table I records. It is not a fit or a change to
-any previous selection or flag. In particular, **do not recursively load
-all enabled Fe–C files as the new fit selection**.
+The initial audit covered the 24 pre-existing binary JSON records
+listing `BCC_A2` in `datasets/2-binary/C-Fe` (19 enabled, five disabled
+at that revision). The follow-up cleanup disables superseded BCC
+records, enables the audited Smith activity reduction, and consolidates
+two evaluated invariants for comparison only. No fit or historical
+assessment was rerun. **Do not recursively load all enabled Fe–C
+files as the new fit selection**.
 
 ## Lobo and Geiger (1976): use Table I, not Figure 1
 
@@ -61,7 +63,7 @@ fraction, not interstitial occupancy; no pressure correction is implied.
 | Activity, 702 °C, rows 2–3 | 2 | Disabled `ACR_C` archive. Printed quotients 0.0077 and 0.0136 yield \(a_C=0.05946\) and 0.10502, not 0.600 and 0.800. Fig. 1 replots the activities, so does not settle which quotients were measured. |
 | Ferrite–austenite boundary, 848 and 813 °C | 2 | Disabled `ZPF` archive. The 848 °C boundary quotient 0.039 gives \(a_C=1.279\), not 0.127. The 813 °C boundary is 0.010 wt% in Table I but 0.0103 wt% in the p. 1354 narrative; 0.0103 also appears at **797 °C** in Table I, without `b` and with extrapolation beyond that point in Fig. 1. Retain that 797 °C entry only as a single-phase activity. No decimal or temperature was repaired. |
 
-The eight legacy `...-Lobo1976.json` activity files are enabled and
+The eight legacy `...-Lobo1976.json` activity files are now disabled and
 contain 45 digitized pairs: eight artificial `(x_C,a_C)=(0,0)`
 origins and 37 nonzero points representing this same table, including
 six boundary rows and the disputed readings. The digitized unit
@@ -111,12 +113,12 @@ The Fe–Mo runs (Tables II–III) are outside the binary assessment.
 | Existing records | Files | Finding and use |
 | --- | ---: | --- |
 | Smith 1946 raw Table I gas quotients | 2 | Validated custom outputs. The detached `activity-001` reduction gives **27** positive BCC rows: 20 at 1073.15 K with direct graphite calibration and seven at 1023.15 K with bracketed Wagman calibration. Three H₂ blanks and two censored transition bounds are not targets. Retain grade-specific 0.0040/0.0008 wt% corrections (electrolytic/carbonyl) and flag the two corrected 0.0005 and 0.0006 wt% observations against the reported 0.0007 wt% combustion-accuracy scale. Direct vs external reference is a group distinction, not a row uncertainty; replacing Smith's direct 800 °C constant by Wagman shifts all 20 activities by −334 J/mol C on the log-energy scale. |
-| Smith 1946 legacy and narrative `ACR_C` | 5 | Exclude all from this fit. The enabled 738 and 800 °C narrative values are swapped (correct 0.454 and 0.242 respectively); the enabled 800 °C array also turns a censored `>0.03 wt%` row into a point and uses the extrapolated \(K_3=0.0456\) rather than the direct 0.0453. The correctly assigned 750 °C value of 0.365 and two disabled corrected narrative values are derivative estimates, not extra observations. |
-| Smith 1946 `HM_MIX` | 1 | **Unsupported as stored**: 1500 J/mol alloy at 1073.15 K. Smith's p. 1171 gives a slope-derived graphite-to-ferrite dissolution enthalpy of about 20,000 cal/mol **C**, not an integral mixing enthalpy at that state and not independent calorimetry. No replacement state assigned. |
-| Lobo 1976 legacy Figure 1 `ACR_C` | 8 | Exclude; see Table I audit above. Both selections are visible to an unfiltered loader because legacy flags were left untouched. |
+| Smith 1946 legacy and narrative `ACR_C` | 5 | All disabled. The legacy 738 and 800 °C narrative values are swapped (correct 0.454 and 0.242 respectively); the legacy 800 °C array also turns a censored `>0.03 wt%` row into a point and uses the extrapolated \(K_3=0.0456\) rather than the direct 0.0453. The correctly assigned 750 °C value of 0.365 and two corrected narrative values are derivative estimates, not extra observations. |
+| Smith 1946 `HM_MIX` | 1 | Disabled, **unsupported as stored**: 1500 J/mol alloy at 1073.15 K. Smith's p. 1171 gives a slope-derived graphite-to-ferrite dissolution enthalpy of about 20,000 cal/mol **C**, not an integral mixing enthalpy at that state and not independent calorimetry. No replacement state assigned. |
+| Lobo 1976 legacy Figure 1 `ACR_C` | 8 | Disabled in favor of Table I; archived numeric values unchanged. |
 | Smith 1946 `BCC_A2–FCC_A1` | 1 | Disabled graphical transition estimates, sharing the Table I–III runs. Not independent constraints or a measurement of the missing endpoints. |
 | Mehl–Wells 1937 and Smith 1959 `BCC_A2–FCC_A1` | 2 | Keep 12 zero-rate \(A_3\) estimates and two local austenite interface compositions for the joint boundary review. All 14 give only the **FCC** endpoint. Smith's two rods also give distinct FCC–cementite interfaces; do not infer a three-phase tie line or treat later comparisons as fully independent. |
-| Benz–Elliott 1961 `BCC_A2–FCC_A1`, `BCC_A2–GRAPHITE`, `BCC_A2–LIQUID` | 3 | Evaluated diagram records, not three sets of primary measurements from the authors' austenite solidus runs. At 738 °C the BCC–FCC, BCC–graphite and companion FCC–graphite files reuse the **same stable eutectoid** (0.02 wt% C in ferrite, 0.69 wt% in austenite). At 1499 °C the BCC–liquid and companion FCC–liquid share the **same peritectic**. The 1536 °C pure-Fe point cannot constrain carbon. The δ/liq records (1772.15–1809.15 K) do not validate a dilute α fit at high temperature. Hold these legacy records out of the new fit selection; recover primary ferrite/liquid evidence and review the companion liquid branch separately. |
+| Benz–Elliott 1961 `BCC_A2–FCC_A1`, `BCC_A2–GRAPHITE`, `BCC_A2–LIQUID` | 3 | Disabled evaluated diagram records, not primary measurements from the authors' austenite solidus runs. The 738 °C stable eutectoid (0.02 wt% C in ferrite, 0.69 wt% in austenite) and 1499 °C peritectic each have one separate disabled three-phase benchmark. The corresponding pairwise rows no longer load from the otherwise unchanged FCC companion files. The 1536 °C pure-Fe point cannot constrain carbon. The δ/liquid coordinates do not validate a dilute α fit at high temperature. Recover primary ferrite/liquid evidence and audit the remaining companion rows before using them. |
 | Swartz 1967 `BCC_A2–CEMENTITE_D011` and Benz–Elliott 1961 metastable eutectoid | 2 | Preserve for later graphite-suppressed checks, never use to select the independent BCC fit. The 14 Swartz rows come from two specimens with one calibration to Smith's ferrite eutectoid solubility. Benz–Elliott is one evaluated three-phase invariant at 727 °C, not another independent solvus. |
 
 Detailed primary provenance for records already audited is in the
@@ -132,8 +134,11 @@ and previously verified Table V context; individual legacy α/γ and
 ## Recommended first assessment
 
 - Start a **detached dilute α-ferrite** trial with the 29 tabulated Lobo
-  and 27 reduced Smith activities, and track the two gas-imposed
-  graphite-saturation compositions separately. Keep source/isotherm,
+  and 27 reduced Smith activities. Select the eight enabled
+  `*-Lobo1976-table-I.json` `ACR_C` files and the two
+  `*-Smith1946-table-I-reduced.json` `ACR_C` files from
+  `activity/BCC_A2`. Track the two gas-imposed graphite-saturation
+  compositions separately. Keep source/isotherm,
   specimen/grade where known, and calibration grouping visible.
   Compare source-separated results and test the two near-blank Smith
   points and the seven externally calibrated points as sensitivities.
@@ -143,17 +148,18 @@ and previously verified Table V context; individual legacy α/γ and
   The present BCC structure is `(FE)1:(VA)3`; for a detached
   `(FE)1:(C,VA)3` trial \(y_C=x_C/[3(1-x_C)]\). This occupancy is not
   interchangeable with \(x_C\). The observed range is very dilute
-  (\(x_C<0.001\)); a dilute solution energy can be constrained, but
+  (\(2.32\times10^{-5}\le x_C\le9.48\times10^{-4}\), rounded),
+  with ten distinct isotherms at 955.15–1121.15 K. This is enough to
+  start with a local two-coefficient temperature dependence for
+  the effective dilute solution energy, but
   its decomposition into a hypothetical fully occupied endmember,
   higher-order interactions and carbon-dependent magnetism is not
   independently established. This evidence does not cover δ-ferrite.
-- Select inputs explicitly. The historical `activities.py` is a plotting
-  script (`and` does not combine TinyDB predicates; it leaves only
-  `output == "ACR_C"` here). The installed stock ESPEI activity
+- Select inputs explicitly; the `activities.py` plotting script is not
+  a fitting input selector. The installed stock ESPEI activity
   residual uses the caller's phase list rather than each record's
   single-phase label, and evaluates `log(a_C)`; neither an unrestricted
-  multiphase call nor the legacy zero rows is suitable. No driver or
-  database was changed in this audit.
+  multiphase call nor the legacy zero rows is suitable.
 - Hold the BCC–FCC endpoints (two verified BCC and 14 FCC) for checking
   or reconciling the two independently assessed solution phases.
   Keep cementite detached and unchanged; test graphite-enabled

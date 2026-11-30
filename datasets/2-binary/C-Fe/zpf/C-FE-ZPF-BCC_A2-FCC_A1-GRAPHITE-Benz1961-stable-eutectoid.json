@@ -1,0 +1,28 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1011.15]},
+    "values": [[
+        ["BCC_A2", ["C"], [0.0009292526064897498]],
+        ["FCC_A1", ["C"], [0.03129453761378882]],
+        ["GRAPHITE", ["C"], [null]]
+    ]],
+    "reference": "Benz and Elliott (1961), evaluated stable graphite eutectoid",
+    "bibtex": "Benz1961",
+    "author": "OpenAI assistant (legacy record consolidation)",
+    "comments": "One comparison-only invariant, not three independent pairwise observations or part of the authors' diffusion-couple measurements. Not the 727 °C metastable cementite eutectoid.",
+    "source": {
+        "url": "https://www.ceesvandevelde.eu/ironcarbondiagrams/BenzElliott1961a.htm",
+        "figure_url": "https://www.ceesvandevelde.eu/imagesfeccent/BenzElliott1961a.gif",
+        "snapshot_sha256": "be01c253bcafeb05498c0bec69d350b1a1fbb767e35d8132120dea1f13bfb98a",
+        "locator": "Reproduced revised Fe–C diagram, stable 738 °C tie line; legacy Table V encodings.",
+        "audit": "source-data/Lobo1976-ferrite.md",
+        "evidence_type": "evaluated diagram benchmark",
+        "T_degC": 738,
+        "C_wt_percent": {"BCC_A2": 0.02, "FCC_A1": 0.69},
+        "conversion": "Copied legacy atomic mole fractions, equivalent to 12.011 g/mol C and 55.847 g/mol Fe; no measured graphite endpoint. Pressure nominal."
+    }
+}

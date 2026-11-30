@@ -1,0 +1,28 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1772.15]},
+    "values": [[
+        ["BCC_A2", ["C"], [0.004632746559140248]],
+        ["FCC_A1", ["C"], [0.007396257120687048]],
+        ["LIQUID", ["C"], [0.023279923118794368]]
+    ]],
+    "reference": "Benz and Elliott (1961), evaluated δ-ferrite–austenite–liquid peritectic",
+    "bibtex": "Benz1961",
+    "author": "OpenAI assistant (legacy record consolidation)",
+    "comments": "One comparison-only invariant, not two independent liquid tie lines or a constraint on the dilute α-ferrite fit.",
+    "source": {
+        "url": "https://www.ceesvandevelde.eu/ironcarbondiagrams/BenzElliott1961a.htm",
+        "figure_url": "https://www.ceesvandevelde.eu/imagesfeccent/BenzElliott1961a.gif",
+        "snapshot_sha256": "be01c253bcafeb05498c0bec69d350b1a1fbb767e35d8132120dea1f13bfb98a",
+        "locator": "Reproduced revised Fe–C diagram, 1499 °C peritectic; legacy Table V encodings.",
+        "audit": "source-data/Lobo1976-ferrite.md",
+        "evidence_type": "evaluated diagram benchmark",
+        "T_degC": 1499,
+        "C_wt_percent": {"BCC_A2": 0.10, "FCC_A1": 0.16, "LIQUID": 0.51},
+        "conversion": "Copied legacy atomic mole fractions, equivalent to 12.011 g/mol C and 55.847 g/mol Fe; pressure nominal."
+    }
+}

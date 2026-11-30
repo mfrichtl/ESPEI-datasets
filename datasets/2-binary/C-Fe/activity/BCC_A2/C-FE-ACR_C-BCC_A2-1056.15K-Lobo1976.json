@@ -1,4 +1,5 @@
 {
+    "disabled": true,
     "components": [
         "C",
         "FE",
@@ -20,7 +21,7 @@
     "reference": "Lobo (1976)",
     "bibtex": "Lobo1976",
     "weight": 1,
-    "comments": "Figure 1, converted to K.",
+    "comments": "Legacy Figure 1 digitization, including an artificial origin. Superseded by audited Table I records; do not pool with the table.",
     "output": "ACR_C",
     "conditions": {
         "P": 101325,

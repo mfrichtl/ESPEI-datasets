@@ -7,30 +7,10 @@
     "reference": "Benz and Elliot (1961)",
     "bibtex": "Benz1961",
     "weight": 1,
-    "comments": "",
+    "comments": "Legacy austenite–liquid diagram rows. The 1772.15 K row is represented only in the three-phase peritectic benchmark; other rows are unchanged and not newly audited.",
     "broadcast_conditions": false,
     "output": "ZPF",
     "values": [
-        [
-            [
-                "FCC_A1",
-                [
-                    "C"
-                ],
-                [
-                    0.007396257120687048
-                ]
-            ],
-            [
-                "LIQUID",
-                [
-                    "C"
-                ],
-                [
-                    0.023279923118794368
-                ]
-            ]
-        ],
         [
             [
                 "FCC_A1",
@@ -199,7 +179,6 @@
     "conditions": {
         "P": 101325,
         "T": [
-            1772.15,
             1748.15,
             1723.15,
             1673.15,

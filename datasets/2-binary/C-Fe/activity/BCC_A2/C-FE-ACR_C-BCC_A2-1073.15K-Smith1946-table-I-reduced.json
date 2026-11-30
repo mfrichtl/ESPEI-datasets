@@ -1,0 +1,48 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1073.15, "X_C": [
+        2.3247015648287438e-05, 2.789631697252942e-05, 5.114231458709569e-05,
+        0.00011157793840842122, 0.0001580629780944317, 0.00022313633452766558,
+        0.00027890820583318044, 0.0002974977443150482, 0.00041831651954303653,
+        0.0003950839198046823, 0.0004926551432163799, 0.0005205298898005807,
+        0.0005623397217947564, 0.0006087918709885646, 8.833414630418677e-05,
+        0.00020454462539332138, 0.0002556705196581693, 0.0004461945204314024,
+        0.0004415482717043143, 0.0005251755622635604
+    ]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1073.15, "X_C": 1.0}},
+    "values": [[[
+        0.009933774834437087, 0.020309050772626933, 0.030905077262693155,
+        0.05518763796909493, 0.0728476821192053, 0.11037527593818985,
+        0.14348785871964678, 0.1456953642384106, 0.1986754966887417,
+        0.20088300220750552, 0.2384105960264901, 0.282560706401766,
+        0.2847682119205298, 0.304635761589404, 0.05518763796909493,
+        0.11258278145695365, 0.14348785871964678, 0.25165562913907286,
+        0.24503311258278146, 0.2803532008830022
+    ]]],
+    "reference": "Smith (1946), Table I, electrolytic and carbonyl ferrite at 800 °C, reduced with direct graphite reference",
+    "bibtex": "Smith1946",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Source-derived dimensionless a_C = q/K3 relative to pure graphite at the same T and nominal atmospheric pressure. The first two corrected electrolytic compositions are near the combustion method resolution; retain and test separately. Blanks and the censored transition are not point activities.",
+    "source": {
+        "doi": "10.1021/ja01211a010",
+        "snapshot_sha256": "13606ac2ac70705b03ea0697fbd784d81515ef56253d662f4c7ac0ff56f43a51",
+        "locator": "Table I, p. 1165 (PDF p. 3), 800 °C electrolytic rows 2–15 and carbonyl rows 2–7; direct K3 from Table IV, column 1, p. 1168 (PDF p. 6).",
+        "audit": "source-data/Smith1946-carbon-activities.md",
+        "raw_table": "source-data/Smith1946-tables-I-III.csv",
+        "quotient_record": "datasets/2-binary/C-Fe/activity/BCC_A2/C-FE-RP_CH4_H2-BCC_A2-1073.15K-Smith1946-table-I.json",
+        "calibration_record": "datasets/1-unary/C/equilibrium-thermochemical/Smith1946/C-KP_CH4_FORM-GRAPHITE-Smith1946-table-IV.json",
+        "calibration_bibtex": "Smith1946",
+        "calibration_method": "Direct Smith graphite calibration at the exact temperature and same 1 atm gas standard.",
+        "K3_used": 0.0453,
+        "blank_subtracted_wt_percent_C": {"electrolytic": 0.0040, "carbonyl": 0.0008},
+        "composition_conversion": "Subtract grade-specific blanks in wt% C before conversion to atomic mole fraction using masses C 12.011 and Fe 55.845 g/mol.",
+        "rows_by_iron_grade_in_array_order": {
+            "electrolytic": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+            "carbonyl": [2, 3, 4, 5, 6, 7]
+        },
+        "near_blank_electrolytic_rows": [2, 3],
+        "shared_reduction_manifest_sha256": "925b5c6cfb1ab0d6c22b0385bab273ce168bd1703af12c4b8ff255d3ea1e3249"
+    }
+}
