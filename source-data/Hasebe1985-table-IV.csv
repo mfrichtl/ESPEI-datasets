@@ -1,0 +1,15 @@
+arm,T_C,C_wt_pct,X_C,footnote
+alpha-cementite,500,0.00045,0.000021,
+alpha-cementite,550,0.00097,0.000045,
+alpha-cementite,600,0.0024,0.00011,
+alpha-cementite,650,0.0054,0.00025,
+alpha-cementite,675,0.0084,0.00039,
+alpha-cementite,700,0.0127,0.00059,
+alpha-cementite,720,0.0165,0.00077,
+alpha-gamma,740,0.0212,0.00099,
+alpha-gamma,750,0.0249,0.00117,
+alpha-gamma,775,0.0361,0.00161,
+alpha-gamma,800,0.0475,0.00212,
+alpha-gamma,850,0.0763,0.00355,
+peritectic,1495,5.40,0.210,* Chipman ref. 18
+peritectic,1494,4.77,0.189,** Ohtani et al. ref. 34

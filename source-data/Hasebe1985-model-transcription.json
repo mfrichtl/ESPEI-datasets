@@ -1,0 +1,29 @@
+{
+    "bibtex": "HasebeOhtaniNishizawa1985",
+    "doi": "10.1007/BF02814843",
+    "snapshot_sha256": "5ca20304cbb2bd7e6afc61e16a8648fe0e58e6386c93637f717d064be1ba483e",
+    "audit": "source-data/Hasebe1985-carbon-solubility.md",
+    "disabled": true,
+    "temperature_unit": "K",
+    "repeated_binary_coefficients": {
+        "transcription": "source-data/Ohtani1984-model-transcription.json",
+        "Hasebe_eq_12_13": "C-Fe FCC_A1 carbon and carbon-vacancy energies",
+        "Hasebe_eq_16_17": "C-Fe BCC_A2 paramagnetic carbon energy and Curie slope",
+        "Hasebe_eq_21": "C-Fe cementite relative to FCC Fe and graphite, per mole of formula units; divide once by four",
+        "Hasebe_eq_32_33_35": "C-Co and C-Ni FCC_A1 carbon energies and the Co-based Co-Ni-C Curie slope"
+    },
+    "C-Co-Ni": {
+        "locator": "Eqs. [24]–[35], pp. 919–920 (PDF pp. 7–8)",
+        "Eq_30": {
+            "expressions": ["X_Co", "X_Ni", "X_Co * X_Ni"],
+            "coefficients_K": [1367, 631, 470],
+            "basis": "Authors' dilute model using alloy atomic fractions"
+        },
+        "Eq_34": {
+            "expression": "L(Co,Ni:C) - L(Co,Ni:VA), paramagnetic, = A + B*T",
+            "A_J_per_mol": -25700,
+            "B_J_per_mol_K": 33.3,
+            "basis": "Coefficient in the paper's FCC carbon chemical potential, not a separately measured interaction"
+        }
+    }
+}

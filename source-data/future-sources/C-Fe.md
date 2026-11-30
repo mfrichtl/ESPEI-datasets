@@ -17,9 +17,9 @@ for the independent FCC assessment.
 - [ ] Schenck–Frohberg–Jaspert (1965), *Arch. Eisenhüttenw.* **36**, 683–693 — [Lee (1974)](../Lee1974-austenite.md#useful-source-leads-and-overlap) [7]; verify independent binary coverage and overlap with earlier Schenck gas studies before extracting points.
 - [ ] Wells (1938) — [Gurry Fig. 3](../Gurry1942-graphite-solubility.md) / Ban-ya [8]; check the 738 °C graphite eutectoid and 840 °C solvus in the primary work, rather than ingesting the replot. Audit any liquid assignments separately.
 - [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Gurry Fig. 3; verify graphite versus cementite branches and overlap with the differently cited legacy `piwowarsky1929` series.
-- [ ] Smith (1948) — [Smith citation audit](../Smith1959-cementite-solubility.md); identify the original phase and distinguish new observations from reused data.
+- [ ] [Smith (1948)](https://doi.org/10.1021/ja01188a028) — [Smith citation audit](../Smith1959-cementite-solubility.md) and Hasebe Fig. 7/ref. 37; separate the measured Fe–Si–C results from the 1000 °C zero-Si extrapolation. Do not store the latter as measured binary graphite saturation.
 - [ ] Smith (1953) — Smith citation audit; verify phase and calibration.
-- [ ] Smith (1962) — Smith citation audit; isolate the new observations and check calibration reuse.
+- [ ] Smith (1962), *Trans. TMS-AIME* **224**, 105–111 — Smith citation audit and Hasebe Fig. 4/ref. 14; recover the 619 °C methane-buffered estimate and distinguish new graphite/cementite runs from the earlier Smith gas calibration.
 - [ ] Heumann–Große-Wördemann (1959) — Smith citation audit; check activity reference and precipitate stress.
 - [ ] Smith–Darken (1959), primary eutectoid evaluation — Smith citation audit / Naraghi [77]; separate the invariant from Smith's FCC–cementite solvus results and later replots.
 - [ ] Schenck–Kaiser (1960), *Arch. Eisenhüttenw.* **31**, 227–235 — Smith/Chipman/Swartz source trail / Lobo–Geiger FCC [5] / Ban-ya 1969 [22]; recover Fig. 3 and its methane calibration, verifying phase assignments before digitizing. Ban-ya's Model VIII adapts their equation, not their measurements.
@@ -29,7 +29,8 @@ for the independent FCC assessment.
 ## Ferrite and gas-reference checks
 
 - [ ] [Dunn–McLellan (1971)](https://doi.org/10.1007/BF02664239) — Jacob Fig. 14 and Lobo's re-reduction; check original gas quotients, foil-dependent blanks, phase, and supersaturation.
-- [ ] [Hasebe–Ohtani–Nishizawa (1985)](https://doi.org/10.1007/BF02814843) — Jacob Figs. 13 and 16 and likely primary for Ohtani (1984) ref. 42. The [1984 plots](../Ohtani1984-C-Fe-Co-Ni.md#extracted-observations-and-calculated-comparisons) are archived held; obtain the full primary paper to verify specimen conditions, exact compositions and any paired BCC/FCC endpoints.
+- [ ] Wert (1950), *Trans. AIME* **188**, 1242–1244 — Hasebe Fig. 8/ref. 25; recover the original internal-friction data and annealing durations, distinct from the fitted Eq. [22].
+- [ ] Swartz (1969), *Trans. TMS-AIME* **245**, 1083–1092 — Hasebe Figs. 4, 7–8/ref. 17; distinguish the graphite regression from cementite results and trace shared inputs with Swartz 1967.
 - [ ] [Lindstrand (1955)](https://doi.org/10.1016/0001-6160(55)90130-9) — Jacob Fig. 16(b); audit elastic relaxation as a derived ferrite solubility and verify the precipitate assignments.
 - [ ] [Dijkstra (1949)](https://doi.org/10.1007/BF03398106) — Jacob Fig. 16(b) and Swartz; distinguish precipitation kinetics from inferred α/θ solubility and Chipman's reuse.
 - [ ] [Stanley (1949)](https://doi.org/10.1007/BF03398933) — Lobo/Naraghi; check the primary ferrite-side carbon profiles and phase assignment.
@@ -146,6 +147,7 @@ for the independent FCC assessment.
 
 ## Ingested (scoped)
 
+- [x] [Hasebe–Ohtani–Nishizawa (1985)](../Hasebe1985-carbon-solubility.md) — four graphite-buffered ferrite solvus points, seven ferrite–cementite solvus points, and five paired α/γ tie lines. Table IV is disabled, model-dependent evidence. Supersedes the 1984 ref. 42 plot readings without changing fit selections.
 - [x] [Ohtani–Hasebe–Nishizawa (1984)](../Ohtani1984-C-Fe-Co-Ni.md) — 21 held diffusion-couple endpoints, five calculated invariants, Table 2 coefficients and JANAF-based equations archived. No new gas activity inputs or transferred parameters.
 - [x] [Bradley (1978), Appendix A iron standards](../Bradley1978-nickel-alloys.md#primary-carburization-records) — 32 standard assays archived disabled. The gas activity was assigned by a Smith-based Fe–C calibration; these standards do not add independent Fe–C activities.
 - [x] [Bradley (1978), thesis gas calibration](../Bradley1978-graphite-calibration.md) — Table 3.1 and Eq. (3.3) archived for CO/CO₂ sensitivity only. No alloy observations or selection changes; the 1980 article remains open.

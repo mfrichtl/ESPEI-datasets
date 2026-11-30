@@ -15,6 +15,12 @@ performed in this ingestion.
 
 ## Extracted observations and calculated comparisons
 
+**Primary tables now available:** [Hasebe et al. (1985)](Hasebe1985-carbon-solubility.md)
+resolves ref. 42 for these branches. Use its tables instead of the 36
+plot readings below. The original, disabled digitized records are
+retained unchanged to preserve provenance; they are not holdout data
+independent of the 1985 tables.
+
 | System | Held diffusion-couple comparison | Other disabled records |
 | --- | --- | --- |
 | [C–Fe](../datasets/2-binary/C-Fe/zpf/) | 5 FCC-side α/γ endpoints (Fig. 8); Fig. 9 has 5 BCC-side α/γ, 4 BCC/graphite and 7 BCC/cementite endpoints | 5 calculated invariants from the annotations in Figs. 7–10 |

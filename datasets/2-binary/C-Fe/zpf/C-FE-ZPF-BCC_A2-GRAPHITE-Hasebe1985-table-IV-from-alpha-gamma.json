@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1013.15, 1023.15, 1048.15, 1073.15, 1123.15]},
+    "values": [
+        [["BCC_A2", ["C"], [0.00099]], ["GRAPHITE", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00117]], ["GRAPHITE", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00161]], ["GRAPHITE", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00212]], ["GRAPHITE", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00355]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Hasebe, Ohtani and Nishizawa (1985), Table IV, p. 918 (PDF p. 6)",
+    "bibtex": "HasebeOhtaniNishizawa1985",
+    "comments": "Hypothetical graphite-saturation values from the authors' thermodynamic reduction, not measurements. Retains the printed atom fraction column; several rows disagree with the paired printed wt% column. Do not use alongside the underlying equilibria.",
+    "source": {
+        "doi": "10.1007/BF02814843",
+        "snapshot_sha256": "5ca20304cbb2bd7e6afc61e16a8648fe0e58e6386c93637f717d064be1ba483e",
+        "locator": "Table IV, p. 918 (PDF p. 6)",
+        "audit": "source-data/Hasebe1985-carbon-solubility.md",
+        "raw_table": "source-data/Hasebe1985-table-IV.csv",
+        "pressure_convention": "Equilibration pressure unreported; 101325 Pa is a nominal index only."
+    }
+}

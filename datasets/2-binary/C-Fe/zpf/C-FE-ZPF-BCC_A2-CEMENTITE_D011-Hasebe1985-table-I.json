@@ -1,0 +1,28 @@
+{
+    "disabled": false,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [773.15, 823.15, 873.15, 923.15, 948.15, 973.15, 993.15]},
+    "values": [
+        [["BCC_A2", ["C"], [6.5089506e-05]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.000106929248]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.000213840548]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.000409023581]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.000576275722]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.000808497502]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.001003498354]], ["CEMENTITE_D011", ["C"], [null]]]
+    ],
+    "reference": "Hasebe, Ohtani and Nishizawa (1985), Table I, p. 915 (PDF p. 3)",
+    "bibtex": "HasebeOhtaniNishizawa1985",
+    "comments": "Metastable ferrite/cementite solvus; graphite suppressed in comparisons. Only ferrite carbon was assayed for these endpoints; X_C is converted from wt%.",
+    "source": {
+        "doi": "10.1007/BF02814843",
+        "snapshot_sha256": "5ca20304cbb2bd7e6afc61e16a8648fe0e58e6386c93637f717d064be1ba483e",
+        "locator": "Table I, p. 915 (PDF p. 3)",
+        "audit": "source-data/Hasebe1985-carbon-solubility.md",
+        "raw_table": "source-data/Hasebe1985-table-I.csv",
+        "pressure_convention": "Equilibration pressure unreported; 101325 Pa is a nominal index only."
+    }
+}

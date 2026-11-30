@@ -1,0 +1,26 @@
+{
+    "disabled": false,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1013.15, 1023.15, 1048.15, 1073.15, 1123.15]},
+    "values": [
+        [["BCC_A2", ["C"], [0.001017424701]], ["FCC_A1", ["C"], [0.031204968001]]],
+        [["BCC_A2", ["C"], [0.000943147331]], ["FCC_A1", ["C"], [0.027744237814]]],
+        [["BCC_A2", ["C"], [0.000785279135]], ["FCC_A1", ["C"], [0.01995426]]],
+        [["BCC_A2", ["C"], [0.000636661534]], ["FCC_A1", ["C"], [0.014661183084]]],
+        [["BCC_A2", ["C"], [0.00037649723]], ["FCC_A1", ["C"], [0.007028234538]]]
+    ],
+    "reference": "Hasebe, Ohtani and Nishizawa (1985), Table II, p. 915 (PDF p. 3)",
+    "bibtex": "HasebeOhtaniNishizawa1985",
+    "comments": "Paired ferrite/austenite endpoints at a common temperature. Convert both assayed wt% C columns; the printed austenite X_C at 750 °C disagrees with the wt% assay and is retained only in the raw table.",
+    "source": {
+        "doi": "10.1007/BF02814843",
+        "snapshot_sha256": "5ca20304cbb2bd7e6afc61e16a8648fe0e58e6386c93637f717d064be1ba483e",
+        "locator": "Table II, p. 915 (PDF p. 3)",
+        "audit": "source-data/Hasebe1985-carbon-solubility.md",
+        "raw_table": "source-data/Hasebe1985-table-II.csv",
+        "pressure_convention": "Equilibration pressure unreported; 101325 Pa is a nominal index only."
+    }
+}

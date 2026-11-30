@@ -2,7 +2,6 @@
 
 ## Open
 
-- [ ] [Hasebe–Ohtani–Nishizawa (1985)](https://doi.org/10.1007/BF02814843) — likely primary for Ohtani (1984) ref. 42; obtain the full paper to replace the approximate Fig. 11 marker readings with exact Co-endmember conditions and identify the [Co–Ni alloy](C-Co-Ni.md) records.
 - [ ] Turkdogan–Hancock–Herlitz (1956), *J. Iron Steel Inst.* **182**, 274 — Ohtani Table 1/Figs. 11–12; confirm liquid graphite saturation, the measured/derived status and composition basis of the Co eutectic, and [the Ni overlap](C-Ni.md#open). Check for further systems in the original.
 - [ ] Kojima–Sano (1961), *Tetsu-to-Hagané* **47**, 897–902 — Ohtani Table 1/Figs. 11–12; recover original Co/Ni liquid graphite saturation and separate alloyed melts.
 - [ ] Schenck–Frohberg–Jaspert (1965), *Arch. Eisenhüttenw.* **36**, 683–693 — Ohtani Table 1 and Figs. 3, 6, 11–12; verify CH₄/H₂ calibration and distinguish measured FCC solubilities and activities across Co, Fe and Ni.
@@ -12,7 +11,10 @@
 - [ ] Hashimoto–Kawai (1932), *Kinzoku no Kenkyu* **9**, 57–73 — Ohtani Table 1/Fig. 11; verify the liquidus/solidus assignments.
 - [ ] Daines–Pehlke (1964), *Trans. ASM* **57**, 1011 — Ohtani Table 1/Fig. 11; recover the liquid graphite-saturation endpoints.
 - [ ] Hansen–Anderko (1958), *Constitution of Binary Alloys* — diagram comparator cited in Ohtani's summary; trace shared primary boundary evidence rather than digitizing an additional dataset.
+- [ ] Smith (1965), *Trans. TMS-AIME* **233**, 397–401 — Hasebe Fig. 5(a)/ref. 28; obtain the Co limit and distinguish original Fe–Co–C observations. Fig. 10 labels Smith “37” but that reference is the Fe–Si–C paper; do not assign the Co marks from the legend alone.
+- [ ] [Normanton (1975)](https://doi.org/10.1179/030634575790444676) — Hasebe Fig. 9/ref. 38; verify the pure-Co calorimetry and how its magnetic contribution was separated. A unary model input, not a solubility measurement.
 
 ## Ingested (scoped)
 
+- [x] [Hasebe–Ohtani–Nishizawa (1985)](../Hasebe1985-carbon-solubility.md) — eight primary FCC/graphite carbon assays from Table III, replacing the rounded temperature and composition reads in the 1984 figure.
 - [x] [Ohtani–Hasebe–Nishizawa (1984)](../Ohtani1984-C-Fe-Co-Ni.md) — eight held FCC/graphite diffusion-couple points, one assessed eutectic, and one secondary eutectic summary. Archived FCC and liquid parameters without applying them.

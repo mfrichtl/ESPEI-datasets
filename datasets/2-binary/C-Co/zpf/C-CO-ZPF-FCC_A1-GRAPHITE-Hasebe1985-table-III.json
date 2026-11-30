@@ -1,0 +1,39 @@
+{
+    "disabled": false,
+    "components": ["C", "CO", "VA"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1073.15, 1123.15, 1173.15, 1223.15, 1273.15, 1323.15, 1373.15, 1423.15]},
+    "values": [
+        [["FCC_A1", ["C"], [0.003083569966]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.004595330675]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.006831877301]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.00867343824]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.011714618214]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.016368183389]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.01951467746]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.024062986381]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Hasebe, Ohtani and Nishizawa (1985), Table III, p. 916 (PDF p. 4)",
+    "bibtex": "HasebeOhtaniNishizawa1985",
+    "comments": "Graphite-saturated FCC carbon assays, not gas activities. Table III's Ni headers are wt% Ni on the host-metal basis; no graphite composition was assayed.",
+    "source": {
+        "doi": "10.1007/BF02814843",
+        "snapshot_sha256": "5ca20304cbb2bd7e6afc61e16a8648fe0e58e6386c93637f717d064be1ba483e",
+        "locator": "Table III, p. 916 (PDF p. 4)",
+        "audit": "source-data/Hasebe1985-carbon-solubility.md",
+        "raw_table": "source-data/Hasebe1985-table-III.csv",
+        "pressure_convention": "Equilibration pressure unreported; 101325 Pa is a nominal index only.",
+        "Ni_host_wt_pct_in_array_order": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    }
+}
