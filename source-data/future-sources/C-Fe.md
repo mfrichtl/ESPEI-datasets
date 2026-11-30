@@ -13,8 +13,11 @@ for the independent FCC assessment.
 - [ ] [Bodsworth–Davidson–Atkinson (1968), *Trans. Metall. Soc. AIME* **242**, 1135–1143](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html) — Lobo–Geiger FCC [9]; separate binary from alloy runs and verify overlap in methods and use of Ellis–Davidson–Bodsworth.
 - [ ] Bungardt–Preisendanz–Lehnert (1964), *Arch. Eisenhüttenw.* **35**, 999–1007 — Lobo–Geiger FCC [8]; verify the binary baseline and exclude alloy-specific observations, then trace Poirier's reuse.
 - [ ] Schenck–Frohberg–Jaspert (1965), *Arch. Eisenhüttenw.* **36**, 683–693 — [Lee (1974)](../Lee1974-austenite.md#useful-source-leads-and-overlap) [7]; verify independent binary coverage and overlap with earlier Schenck gas studies before extracting points.
-- [ ] Wells (1938) — [Gurry Fig. 3](../Gurry1942-graphite-solubility.md) / Ban-ya [8]; check the 738 °C graphite eutectoid and 840 °C solvus in the primary work, rather than ingesting the replot. Audit any liquid assignments separately.
-- [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Gurry Fig. 3; verify graphite versus cementite branches and overlap with the differently cited legacy `piwowarsky1929` series.
+- [x] [Wells (1938)](../Wells1938-graphitization.md) — [Gurry Fig. 3](../Gurry1942-graphite-solubility.md) / Ban-ya [8]; one enabled 840 °C / 0.96 wt% FCC–graphite estimate. The 738 ± 3 °C temperature and inferred 0.69 wt% composition are separate archives. The 1125 °C test gives no measured liquid endpoint; separate commercial observations are in [C–Fe–Mn](C-Fe-Mn.md).
+- [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Gurry Fig. 3 and Wells Fig. 51 [21]; verify graphite versus cementite branches, duplicate quenches, Ni/Si/Al/P samples, and overlap with the differently cited legacy `piwowarsky1929` series.
+- [ ] Ruer–Iljin (1911), *Metallurgie* **8**, 97–101 — Wells [20]; trace the ~3.75 wt% bulk specimens, approximately six-hour holds and combined-carbon assay after water quench. Check Mn and possible decarburization. Distinct from Ruer (1921) and Ruer–Goerens (1916/17).
+- [ ] Gutowsky (1909), *Metallurgie* **6**, starting p. 737 — Wells [22], Fig. 51 and Epstein; recover the original cooling/solvus runs and separate measured total carbon from assumed total carbon. Wells used only rows with a printed total assay, graphite and combined-C reduction.
+- [ ] Schwartz (1935), *Trans. ASM* **23**, starting p. 126 — Wells [3,13,18] and the published discussion; recover the high-carbon heating arrests and specimen histories. Check overlap with Schwartz's later discussion of Wells and the separate 1938 Schwartz–Barnett paper (same issue, starts at p. 358).
 - [ ] [Smith (1948)](https://doi.org/10.1021/ja01188a028) — [Smith citation audit](../Smith1959-cementite-solubility.md), Hasebe Fig. 7/ref. 37 and Hawkes [10]; recover the Fe–Si–C and [Fe–Mn–C](C-Fe-Mn.md) runs. Do not store the 1000 °C zero-Si extrapolation as measured binary graphite saturation.
 - [ ] Smith (1953) — Smith citation audit; verify phase and calibration.
 - [ ] Smith (1962), *Trans. TMS-AIME* **224**, 105–111 — Smith citation audit and Hasebe Fig. 4/ref. 14; recover the 619 °C methane-buffered estimate and distinguish new graphite/cementite runs from the earlier Smith gas calibration.
@@ -64,7 +67,9 @@ for the independent FCC assessment.
 - [ ] El-Kaddah–Robertson (1977), *Metall. Trans. B* **8**, 569 — Ohtani Fig. 4 comparison; verify method, standard state and temperatures in the original before using the offset from Richardson–Dennis.
 - [ ] Ruer–Goerens (1916/17), *Ferrum* **14**, 161–177 and one plate — Darken–Gurry Table II and Heumann [7]; separate stable and metastable eutectic and heating versus cooling; audit the liquid branches against the plate.
 - [ ] Piwowarsky (1934), *Stahl u. Eisen* **54**, 82–84 — Heumann [8]; inspect the two-arrest series, cooling rates and any specimen overlap with Söhnchen–Piwowarsky (1931) before assigning independent temperatures.
-- [ ] [Ruer (1921)](https://doi.org/10.1002/zaac.19211170117) — Heumann [16]; recover cementite decomposition treatments and distinguish quenched primary cementite observations from quantitative liquid–cementite endpoints.
+- [ ] [Ruer (1921)](https://doi.org/10.1002/zaac.19211170117) — Heumann [16], Wells [17]; recover cementite decomposition and double-eutectoid treatments, distinguish quenched primary cementite observations from quantitative liquid–cementite endpoints, and do not treat Wells's 736 °C rate correction as an observed temperature.
+- [ ] Boyles (1937), “The Freezing of Cast Iron,” *Metals Technology*, AIME Technical Publication 809 — Wells [54]; separate freezing microstructures from measured eutectic arrests or liquid assays and retain commercial alloy chemistry.
+- [ ] Gröber–Hanemann (1937), *Arch. Eisenhüttenw.*, starting p. 199 — high-carbon microscopy cited in Wells's closure, p. 352; trace preparation and phase identification, not evidence of liquid coexistence by itself.
 - [ ] Kasé (1930), *Sci. Repts. Tohoku Imp. Univ.*, ser. 1, **19**, 17 — Darken–Gurry Table II / Epstein; check paired eutectic compositions and temperatures against the primary paper. The preliminary Darken–Filer citation remains unresolved; Gurry's 1135 °C extrapolation is not a measurement.
 
 ## Cementite calorimetry and formation
@@ -126,6 +131,8 @@ for the independent FCC assessment.
 - [ ] Kummer–Browning–Emmett (1948), *J. Chem. Phys.* **16**, 739 — Browning [15]; overlapping early reduction, not a second run set.
 
 ## Secondary guides and comparator assessments
+
+- [ ] Epstein (1936), *The Alloys of Iron and Carbon, I: Constitution*, pp. 115–160 — Wells [1] and Gurry [5]; trace inherited graphite solvi, cast-iron temperatures and sources behind the schematic. Not a primary source for Wells Fig. 52's proposed liquid–cementite field.
 
 - [ ] Chipman (1934), *Trans. ASM* **22**, 385–436 — Ban-ya [13]; guide to early gas/solid studies by Takahashi, Becker and Dünwald–Wagner, not independent observations.
 - [ ] Schürmann–Schmidt–Wagener (1964), pp. 91–98 — Ban-ya 1969 [5] and 1970 [16]; [Schürmann's own later bibliography](https://doi.org/10.1007/978-3-322-88337-7_1) also gives Wagener and *Gießerei techn. Beihefte*, issue 2 (Lobo–Geiger FCC [7] prints “Wegener”). Trace Scheil's gas evidence and check for independent methane runs. Not the 1967 Schürmann–Schmidt–Tillmann ferrite source.

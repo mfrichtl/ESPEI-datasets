@@ -1,0 +1,117 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1",
+        "GRAPHITE"
+    ],
+    "output": "DILATOMETRIC_RAMP_RATE_ABS_K_PER_MIN",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1129.15,
+            1083.15,
+            1122.15,
+            1096.15,
+            1118.15,
+            1101.15
+        ],
+        "X_C": [
+            0.04269006535
+        ]
+    },
+    "values": [
+        [
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                0.5
+            ],
+            [
+                0.5
+            ],
+            [
+                0.125
+            ],
+            [
+                0.125
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), Fig. 17 p. 311 (PDF p. 23), labelled features",
+    "bibtex": "Wells1938",
+    "comments": "Finite-rate dilatometric features; branch and direction are in the raw rows. The composition is bulk, not a phase endpoint. Phase labels indicate possible reaction context, not joint presence. Not a thermodynamic equilibrium constraint.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "Fig. 17 p. 311 (PDF p. 23), labelled features",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "raw_rows": "source-data/Wells1938-finite-rates.csv",
+        "series": "graphite-solvus",
+        "rows": [
+            {
+                "series": "graphite-solvus",
+                "alloy": "7",
+                "locator": "Fig. 17A p. 311 (PDF p. 23)",
+                "branch": "dissolution_end",
+                "rate_K_per_min": "2",
+                "T_C": "856",
+                "note": "Fig. 18A uses the same series"
+            },
+            {
+                "series": "graphite-solvus",
+                "alloy": "7",
+                "locator": "Fig. 17A p. 311 (PDF p. 23)",
+                "branch": "precipitation_start",
+                "rate_K_per_min": "2",
+                "T_C": "810",
+                "note": "Fig. 18A uses the same series"
+            },
+            {
+                "series": "graphite-solvus",
+                "alloy": "7",
+                "locator": "Fig. 17B p. 311 (PDF p. 23)",
+                "branch": "dissolution_end",
+                "rate_K_per_min": "0.5",
+                "T_C": "849",
+                "note": "Fig. 18A uses the same series"
+            },
+            {
+                "series": "graphite-solvus",
+                "alloy": "7",
+                "locator": "Fig. 17B p. 311 (PDF p. 23)",
+                "branch": "precipitation_start",
+                "rate_K_per_min": "0.5",
+                "T_C": "823",
+                "note": "Fig. 18A uses the same series"
+            },
+            {
+                "series": "graphite-solvus",
+                "alloy": "7",
+                "locator": "Fig. 17C p. 311 (PDF p. 23)",
+                "branch": "dissolution_end",
+                "rate_K_per_min": "0.125",
+                "T_C": "845",
+                "note": "Fig. 18A uses the same series"
+            },
+            {
+                "series": "graphite-solvus",
+                "alloy": "7",
+                "locator": "Fig. 17C p. 311 (PDF p. 23)",
+                "branch": "precipitation_start",
+                "rate_K_per_min": "0.125",
+                "T_C": "828",
+                "note": "Fig. 18A uses the same series"
+            }
+        ]
+    }
+}

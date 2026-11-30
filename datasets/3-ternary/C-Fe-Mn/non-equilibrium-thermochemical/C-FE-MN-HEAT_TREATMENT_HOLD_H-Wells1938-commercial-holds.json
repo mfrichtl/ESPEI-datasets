@@ -1,0 +1,76 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "MN",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE",
+        "CEMENTITE_D011"
+    ],
+    "output": "HEAT_TREATMENT_HOLD_H",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1003.15,
+            1007.15
+        ],
+        "X_C": [
+            0.006935703258
+        ],
+        "X_MN": [
+            0.004953376037
+        ]
+    },
+    "values": [
+        [
+            [
+                50.0
+            ],
+            [
+                50.0
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), Hold observations; individual figure and page locators in raw rows",
+    "bibtex": "Wells1938",
+    "comments": "Finite heat treatments with qualitative post-treatment results, or dilatometric holds. A zero-hour entry means immediate cooling, not a zero phase fraction. For binary rows X_C is an archive index; use the actual bulk assays in each row. Phases indicate reaction context only; no liquid endpoint is identified.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "Hold observations; individual figure and page locators in raw rows",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "raw_rows": "source-data/Wells1938-holds.csv",
+        "rows": [
+            {
+                "system": "commercial",
+                "locator": "Fig. 19 p. 313 and text p. 314 (PDF pp. 25–26)",
+                "alloy": "10",
+                "bulk_C_wt_pct": "0.15",
+                "T_C": "730",
+                "T_accuracy_K": "",
+                "hold_h": "50",
+                "atmosphere": "microscopy vacuum method",
+                "cooling": "6 K/min",
+                "observation": "no evidence of eutectoid reaction"
+            },
+            {
+                "system": "commercial",
+                "locator": "Fig. 20 p. 313 and text pp. 314–315 (PDF pp. 25–27)",
+                "alloy": "10",
+                "bulk_C_wt_pct": "0.15",
+                "T_C": "734",
+                "T_accuracy_K": "",
+                "hold_h": "50",
+                "atmosphere": "microscopy vacuum method",
+                "cooling": "6 K/min",
+                "observation": "evidence that graphite had dissolved in austenite during heating"
+            }
+        ]
+    }
+}

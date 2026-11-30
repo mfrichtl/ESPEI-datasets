@@ -103,7 +103,7 @@ derived values as independent validation of these points.
 | 1 | `Roberts1925`, furnace thermostat design; not Fe–C data. |
 | 2 | `AndrewsJohnston1924`, diffusion solution borrowed from a rubber/water study; the calculated 99.9% saturation assumes the surface stays saturated. |
 | 3 | `Soehnchen1931`, graphite symbols in Fig. 3. The similar legacy `Piwowarsky1929` record has a different citation; check the originals and possible overlap before reassigning the series. |
-| 4 | `Wells1938`, the 738 °C/0.69 wt% C graphite eutectoid anchor, the 840 °C solvus point, and a cited stability test at 1125 °C. Verify the primary methods and phase endpoints; do not ingest Gurry's replot or extrapolation as Wells observations. |
+| 4 | [Wells (1938)](Wells1938-graphitization.md): the microscopy-based 738 °C estimate and diagram-inferred 0.69 wt% C share an invariant, but the latter was not measured. The 840 °C solvus is one author-reduced point; the 1125 °C stability test has no measured liquid endpoint. Do not ingest Gurry's replot or extrapolation as Wells observations. |
 | 5 | `Epstein1936`, secondary diagram and high-temperature estimate; not new measurements. |
 | 6 | `BramleyLord1932`, gas-equilibrium work. Gurry's inferred cementite curve uses Kelley's interpretation, not a direct reproduction of the authors' phase assignments. |
 | 7 | `Mehl1937`, existing metastable cementite data and eutectoid estimates; keep separate from Wells's 1938 graphite study. |

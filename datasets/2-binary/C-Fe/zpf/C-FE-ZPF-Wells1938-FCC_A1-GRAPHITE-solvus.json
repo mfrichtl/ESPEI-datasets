@@ -1,0 +1,68 @@
+{
+    "disabled": false,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1",
+        "GRAPHITE"
+    ],
+    "output": "ZPF",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1113.15
+        ]
+    },
+    "broadcast_conditions": false,
+    "values": [
+        [
+            [
+                "FCC_A1",
+                [
+                    "C"
+                ],
+                [
+                    0.043124223685
+                ]
+            ],
+            [
+                "GRAPHITE",
+                [
+                    "C"
+                ],
+                [
+                    null
+                ]
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), p. 314 (PDF p. 26); Figs. 17–18, p. 311 (PDF p. 23)",
+    "bibtex": "Wells1938",
+    "comments": "One author-reduced FCC-side equilibrium estimate from finite-rate dilatometry on two adjacent bulk compositions, not two independent equilibrium points or a direct phase assay. Complete dissolution assigns the FCC composition to the adopted bulk carbon. Use GRAPHITE_A9 explicitly for LC-steels comparisons.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "p. 314 (PDF p. 26); Figs. 17–18, p. 311 (PDF p. 23)",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "evidence_type": "experimentally based finite-rate extrapolation",
+        "bulk_C_wt_pct_used_as_FCC_C_wt_pct": 0.96,
+        "T_C": 840,
+        "accuracy_as_printed": "±5 °C or 0.01 wt% C; not independent standard deviations",
+        "assay_alloys": [
+            7,
+            8
+        ],
+        "post_test_bulk_C_wt_pct": [
+            0.95,
+            0.972
+        ],
+        "supporting_figures": [
+            "source-data/Wells1938-finite-rates.csv",
+            "source-data/Wells1938-fig-18.csv"
+        ]
+    }
+}

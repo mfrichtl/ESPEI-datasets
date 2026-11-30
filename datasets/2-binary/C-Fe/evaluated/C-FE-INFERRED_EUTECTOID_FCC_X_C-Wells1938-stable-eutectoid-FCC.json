@@ -1,0 +1,50 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE"
+    ],
+    "output": "INFERRED_EUTECTOID_FCC_X_C",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1011.15
+        ],
+        "X_C": [
+            0.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.031293451961
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), Fig. 49 p. 331 (PDF p. 43), p. 333 (PDF p. 45), and author's closure p. 353 (issue leaf n68)",
+    "bibtex": "Wells1938",
+    "comments": "Comparison only. FCC composition is an intersection of the measured temperature with the assumed common GS/GS′ boundary, not a phase assay. X_C condition is an archive index. The associated temperature is already archived separately.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "Fig. 49 p. 331 (PDF p. 43), p. 333 (PDF p. 45), and author's closure p. 353 (issue leaf n68)",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "T_C": 738,
+        "FCC_C_wt_pct": 0.69,
+        "authors_closure_accuracy_wt_pct": 0.015,
+        "Schwartz_estimated_precision_wt_pct": 0.03,
+        "closure_url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n68/mode/1up",
+        "closure_leaf_jpeg_sha256": "4a36f26d6b3038d2955289ab78dfd15e0d070a18bf8e2a758973d3ddafd08a8e",
+        "underlying_sources": [
+            "Wells1938",
+            "Mehl1937"
+        ]
+    }
+}

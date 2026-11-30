@@ -1,0 +1,50 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE"
+    ],
+    "output": "STABLE_EUTECTOID_T_K",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1011.15
+        ],
+        "X_C": [
+            0.0
+        ]
+    },
+    "values": [
+        [
+            [
+                1011.15
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), p. 314 (PDF p. 26), with method on p. 299 (PDF p. 11)",
+    "bibtex": "Wells1938",
+    "comments": "Microscopy-based author estimate of reaction temperature only; no coexisting endpoint was measured. Disabled because stock ESPEI does not fit a temperature-only invariant. 2.98 wt% C is the bulk specimen; X_C is an archive index, not any phase composition.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "p. 314 (PDF p. 26), with method on p. 299 (PDF p. 11)",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "T_C": 738,
+        "reported_accuracy_K": 3,
+        "alloy": 9,
+        "bulk_C_wt_pct": 2.98,
+        "phase_endpoint_X_C": {
+            "BCC_A2": null,
+            "FCC_A1": null,
+            "GRAPHITE": null
+        },
+        "raw_rows": "source-data/Wells1938-holds.csv"
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "MN",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE"
+    ],
+    "output": "BULK_C_ASSAY_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": 298.15,
+        "X_C": [
+            0.006935703258
+        ],
+        "X_MN": [
+            0.004953376037
+        ]
+    },
+    "values": [
+        [
+            [
+                0.15
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), Table II p. 296 (PDF p. 8), alloy 10",
+    "bibtex": "Wells1938",
+    "comments": "Bulk composition, no phase attribution; phase labels are experimental context only. 298.15 K is an archive index, not the unreported assay temperature. X_C/X_MN use Fe balance after C and Mn only; measured Si, S and P are preserved in the assay.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "Table II p. 296 (PDF p. 8), alloy 10",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "raw_table": "source-data/Wells1938-table-II.csv",
+        "reported_bulk_assay_wt_pct": {
+            "alloy": "10",
+            "C_1": "0.15",
+            "C_2": "",
+            "C_average": "0.15",
+            "Cu": "",
+            "Ni": "",
+            "Si": "0.02",
+            "Mn": "0.49",
+            "Cr": "",
+            "Mo": "",
+            "S": "0.023",
+            "P": "0.015"
+        }
+    }
+}

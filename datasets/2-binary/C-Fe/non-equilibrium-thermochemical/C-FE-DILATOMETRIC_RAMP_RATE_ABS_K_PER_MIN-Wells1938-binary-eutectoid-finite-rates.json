@@ -1,0 +1,184 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE",
+        "CEMENTITE_D011"
+    ],
+    "output": "DILATOMETRIC_RAMP_RATE_ABS_K_PER_MIN",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1028.15,
+            997.15,
+            1022.15,
+            1002.15,
+            1007.15,
+            1010.15,
+            994.15,
+            988.15,
+            1005.15,
+            1033.15,
+            1017.15
+        ],
+        "X_C": [
+            0.124964283175
+        ]
+    },
+    "values": [
+        [
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                0.5
+            ],
+            [
+                0.5
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), Figs. 15–16, 50 and text, pp. 309–311, 316, 332–335 (PDF pp. 21–23, 28, 44–47)",
+    "bibtex": "Wells1938",
+    "comments": "Finite-rate dilatometric features; branch and direction are in the raw rows. The composition is bulk, not a phase endpoint. Phase labels indicate possible reaction context, not joint presence. Not a thermodynamic equilibrium constraint.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "Figs. 15–16, 50 and text, pp. 309–311, 316, 332–335 (PDF pp. 21–23, 28, 44–47)",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "raw_rows": "source-data/Wells1938-finite-rates.csv",
+        "series": "binary-eutectoid",
+        "rows": [
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 15A p. 309 (PDF p. 21)",
+                "branch": "stable_heating_end",
+                "rate_K_per_min": "2",
+                "T_C": "755",
+                "note": "also Fig. 13A"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 15A p. 309 (PDF p. 21)",
+                "branch": "stable_cooling_start",
+                "rate_K_per_min": "2",
+                "T_C": "724",
+                "note": "also Fig. 13A and B"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 15B p. 309 (PDF p. 21)",
+                "branch": "stable_heating_end",
+                "rate_K_per_min": "0.5",
+                "T_C": "749",
+                "note": "also Fig. 13A"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 15B p. 309 (PDF p. 21)",
+                "branch": "stable_cooling_start",
+                "rate_K_per_min": "0.5",
+                "T_C": "729",
+                "note": "also Fig. 13A and B"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 16A p. 310 (PDF p. 22)",
+                "branch": "metastable_heating_start",
+                "rate_K_per_min": "2",
+                "T_C": "734",
+                "note": "no graphite"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 16A p. 310 (PDF p. 22)",
+                "branch": "metastable_heating_end",
+                "rate_K_per_min": "2",
+                "T_C": "737",
+                "note": "no graphite"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 16A p. 310 (PDF p. 22)",
+                "branch": "metastable_cooling_start",
+                "rate_K_per_min": "2",
+                "T_C": "721",
+                "note": "no graphite"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 16A p. 310 (PDF p. 22)",
+                "branch": "metastable_cooling_end",
+                "rate_K_per_min": "2",
+                "T_C": "715",
+                "note": "no graphite"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 16B p. 310 (PDF p. 22)",
+                "branch": "metastable_heating_start",
+                "rate_K_per_min": "2",
+                "T_C": "732",
+                "note": "overlapping reactions with residual carbide"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 16B p. 310 (PDF p. 22)",
+                "branch": "stable_heating_end",
+                "rate_K_per_min": "2",
+                "T_C": "760",
+                "note": "approximate; overlapping reactions with residual carbide"
+            },
+            {
+                "series": "binary-eutectoid",
+                "alloy": "9",
+                "locator": "Fig. 50A pp. 332 and 335 (PDF pp. 44 and 47)",
+                "branch": "stable_heating_end",
+                "rate_K_per_min": "2",
+                "T_C": "744",
+                "note": "following the 734 C hold"
+            }
+        ]
+    }
+}

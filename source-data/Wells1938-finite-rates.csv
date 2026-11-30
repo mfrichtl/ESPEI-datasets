@@ -1,0 +1,34 @@
+series,alloy,locator,branch,rate_K_per_min,T_C,note
+graphite-solvus,7,Fig. 17A p. 311 (PDF p. 23),dissolution_end,2,856,Fig. 18A uses the same series
+graphite-solvus,7,Fig. 17A p. 311 (PDF p. 23),precipitation_start,2,810,Fig. 18A uses the same series
+graphite-solvus,7,Fig. 17B p. 311 (PDF p. 23),dissolution_end,0.5,849,Fig. 18A uses the same series
+graphite-solvus,7,Fig. 17B p. 311 (PDF p. 23),precipitation_start,0.5,823,Fig. 18A uses the same series
+graphite-solvus,7,Fig. 17C p. 311 (PDF p. 23),dissolution_end,0.125,845,Fig. 18A uses the same series
+graphite-solvus,7,Fig. 17C p. 311 (PDF p. 23),precipitation_start,0.125,828,Fig. 18A uses the same series
+binary-eutectoid,9,Fig. 15A p. 309 (PDF p. 21),stable_heating_end,2,755,also Fig. 13A
+binary-eutectoid,9,Fig. 15A p. 309 (PDF p. 21),stable_cooling_start,2,724,also Fig. 13A and B
+binary-eutectoid,9,Fig. 15B p. 309 (PDF p. 21),stable_heating_end,0.5,749,also Fig. 13A
+binary-eutectoid,9,Fig. 15B p. 309 (PDF p. 21),stable_cooling_start,0.5,729,also Fig. 13A and B
+binary-eutectoid,9,Fig. 16A p. 310 (PDF p. 22),metastable_heating_start,2,734,no graphite
+binary-eutectoid,9,Fig. 16A p. 310 (PDF p. 22),metastable_heating_end,2,737,no graphite
+binary-eutectoid,9,Fig. 16A p. 310 (PDF p. 22),metastable_cooling_start,2,721,no graphite
+binary-eutectoid,9,Fig. 16A p. 310 (PDF p. 22),metastable_cooling_end,2,715,no graphite
+binary-eutectoid,9,Fig. 16B p. 310 (PDF p. 22),metastable_heating_start,2,732,overlapping reactions with residual carbide
+binary-eutectoid,9,Fig. 16B p. 310 (PDF p. 22),stable_heating_end,2,760,approximate; overlapping reactions with residual carbide
+binary-eutectoid,9,Fig. 50A pp. 332 and 335 (PDF pp. 44 and 47),stable_heating_end,2,744,following the 734 C hold
+commercial,10,Fig. 14A p. 308 (PDF p. 20) and p. 309,stable_heating_start,2,748,completely graphitized; also Fig. 13B
+commercial,10,Fig. 14A p. 308 (PDF p. 20),stable_heating_end,2,756,completely graphitized
+commercial,10,Fig. 13B p. 307 (PDF p. 19) and p. 309,stable_heating_start,0.125,740,completely graphitized
+commercial,10,Fig. 14B p. 308 (PDF p. 20),heating_feature,2,735,partially graphitized; overlapping reactions
+commercial-held-label,10,Fig. 14B p. 308 (PDF p. 20),heating_feature,2,855,as printed; arrow near 755 C on axis; unresolved label excluded from numerical record
+commercial,10,Fig. 14C p. 308 (PDF p. 20),heating_feature,2,875,initially completely graphitized
+commercial,10,Fig. 14C p. 308 (PDF p. 20),heating_feature,2,736,ungraphitized dotted trace
+commercial,10,Fig. 14C p. 308 (PDF p. 20),heating_feature,2,867,ungraphitized dotted trace
+commercial,10,Fig. 14D p. 308 (PDF p. 20),heating_feature,2,736,ungraphitized
+commercial,10,Fig. 14D p. 308 (PDF p. 20),heating_feature,2,867,ungraphitized
+commercial,10,Fig. 14D p. 308 (PDF p. 20),cooling_feature,2,842,ungraphitized
+commercial,10,Fig. 14D p. 308 (PDF p. 20),cooling_feature,2,692,ungraphitized
+commercial,10,Fig. 53A p. 341 (PDF p. 53),heating_feature,2,858,heterogeneous initial specimen
+commercial,10,Fig. 53A p. 341 (PDF p. 53),heating_feature,2,882,heterogeneous initial specimen
+commercial,10,Fig. 53B p. 341 (PDF p. 53) and closure p. 354,Ac3_heating,2,852,carbon previously dissolved from graphite
+commercial,10,Fig. 53C p. 341 (PDF p. 53) and closure p. 354,Ac3_heating,2,852,carbon previously dissolved from carbide

@@ -1,0 +1,19 @@
+system,locator,alloy,bulk_C_wt_pct,T_C,T_accuracy_K,hold_h,atmosphere,cooling,observation
+binary,text p. 314 (PDF p. 26),9,2.98,742,,50,microscopy vacuum method,6 K/min,troostite-like constituent near graphite masses; evidence of prior austenite
+binary,text p. 314 (PDF p. 26),9,2.98,738,,20,microscopy vacuum method,cooled,no evidence of eutectoid reaction after the reported holds
+binary,text p. 314 (PDF p. 26),9,2.98,738,,150,microscopy vacuum method,cooled,later hold; no evidence of eutectoid reaction
+binary,Fig. 23 p. 318 and text p. 319 (PDF pp. 30–31),9,2.98,1120,10,200,vacuum 1 micron Hg,room temperature in a few minutes,considerable graphite formed
+binary,text p. 319 (PDF p. 31),9,2.98,1120,,0,not separately specified,immediately cooled faster than 10 K/min,no graphite detectable after a control heated at 10 K/min and immediately cooled
+binary,Fig. 24 p. 318 and text pp. 319–322 (PDF pp. 30–34),9,2.98,1125,10,150,hydrogen–dipentene–benzene gas,1 K/min,graphite formed; specimen became somewhat ellipsoidal; liquid not directly identified
+binary,Figs. 25–26 pp. 318 and 320 and text p. 322 (PDF pp. 30 and 32–34),9,2.98,1050,,100,vacuum 1 micron Hg,quenched,graphite formed; no evidence of near-edge decarburization in Fig. 26
+binary,text p. 322 and Figs. 47–48 p. 330 (PDF pp. 34 and 42),9,2.98,1050,,100,hydrogen–hydrocarbon gas,quenched in text; cooled to room temperature in a few minutes in captions,graphite formed; overlap between text specimen and Figs. 47–48 not resolved; stored once
+binary,Fig. 31 p. 321 (PDF p. 33),1,0.13,700,,150,not individually specified,quenched,possible traces of graphite
+binary,Fig. 32 p. 321 (PDF p. 33),2,0.28,700,,150,not individually specified,quenched,slight evidence of traces of graphite
+binary,Fig. 33 p. 321 (PDF p. 33),6,0.77,700,,150,not individually specified,quenched,traces of graphite
+binary,Fig. 34 p. 323 (PDF p. 35),9,2.98,700,,150,not individually specified,quenched,traces of graphite
+binary,Fig. 35 p. 323 (PDF p. 35),9,2.98,750,,100,not individually specified,50 K/min,traces of graphite
+binary,Fig. 36 p. 323 and text p. 325 (PDF pp. 35 and 37),,1,1050,,2,not individually specified,quenched,graphite persisted; approximate bulk C only
+binary,Fig. 50A and text pp. 332 and 335 (PDF pp. 44 and 47),9,2.98,734,,22,not individually specified,2 K/min,after cooling from 1000 C; contraction then expansion; smaller Ar1 on further cooling
+binary,Fig. 50B and text pp. 332 and 335 (PDF pp. 44 and 47),9,2.98,728,,36,not individually specified,2 K/min,after cooling from 780 C; little evidence of Ar1 on further cooling
+commercial,Fig. 19 p. 313 and text p. 314 (PDF pp. 25–26),10,0.15,730,,50,microscopy vacuum method,6 K/min,no evidence of eutectoid reaction
+commercial,Fig. 20 p. 313 and text pp. 314–315 (PDF pp. 25–27),10,0.15,734,,50,microscopy vacuum method,6 K/min,evidence that graphite had dissolved in austenite during heating

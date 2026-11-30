@@ -1,0 +1,17 @@
+panel,alloy,branch,rate_K_per_min,x_px,y_px
+A,7,dissolution_end,2,224,198
+A,7,dissolution_end,2,224,214
+A,7,dissolution_end,0.5,290,253
+A,7,dissolution_end,0.125,357,253
+A,7,dissolution_end,0.125,357,273
+A,7,precipitation_start,2,224,432
+A,7,precipitation_start,2,224,445
+A,7,precipitation_start,0.5,291,392
+A,7,precipitation_start,0.5,292,419
+A,7,precipitation_start,0.125,357,374
+A,7,precipitation_start,0.125,357,386
+B,8,dissolution_end,0.5,822,180
+B,8,dissolution_end,0.125,890,234
+B,8,precipitation_start,2,757,453
+B,8,precipitation_start,0.5,823,418
+B,8,precipitation_start,0.125,891,379

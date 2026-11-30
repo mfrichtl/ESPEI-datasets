@@ -1,0 +1,296 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE",
+        "CEMENTITE_D011"
+    ],
+    "output": "HEAT_TREATMENT_HOLD_H",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1015.15,
+            1011.15,
+            1011.15,
+            1393.15,
+            1393.15,
+            1398.15,
+            1323.15,
+            1323.15,
+            973.15,
+            973.15,
+            973.15,
+            973.15,
+            1023.15,
+            1323.15,
+            1007.15,
+            1001.15
+        ],
+        "X_C": [
+            0.0
+        ]
+    },
+    "values": [
+        [
+            [
+                50.0
+            ],
+            [
+                20.0
+            ],
+            [
+                150.0
+            ],
+            [
+                200.0
+            ],
+            [
+                0.0
+            ],
+            [
+                150.0
+            ],
+            [
+                100.0
+            ],
+            [
+                100.0
+            ],
+            [
+                150.0
+            ],
+            [
+                150.0
+            ],
+            [
+                150.0
+            ],
+            [
+                150.0
+            ],
+            [
+                100.0
+            ],
+            [
+                2.0
+            ],
+            [
+                22.0
+            ],
+            [
+                36.0
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), Hold observations; individual figure and page locators in raw rows",
+    "bibtex": "Wells1938",
+    "comments": "Finite heat treatments with qualitative post-treatment results, or dilatometric holds. A zero-hour entry means immediate cooling, not a zero phase fraction. For binary rows X_C is an archive index; use the actual bulk assays in each row. Phases indicate reaction context only; no liquid endpoint is identified.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "Hold observations; individual figure and page locators in raw rows",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "raw_rows": "source-data/Wells1938-holds.csv",
+        "rows": [
+            {
+                "system": "binary",
+                "locator": "text p. 314 (PDF p. 26)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "742",
+                "T_accuracy_K": "",
+                "hold_h": "50",
+                "atmosphere": "microscopy vacuum method",
+                "cooling": "6 K/min",
+                "observation": "troostite-like constituent near graphite masses; evidence of prior austenite"
+            },
+            {
+                "system": "binary",
+                "locator": "text p. 314 (PDF p. 26)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "738",
+                "T_accuracy_K": "",
+                "hold_h": "20",
+                "atmosphere": "microscopy vacuum method",
+                "cooling": "cooled",
+                "observation": "no evidence of eutectoid reaction after the reported holds"
+            },
+            {
+                "system": "binary",
+                "locator": "text p. 314 (PDF p. 26)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "738",
+                "T_accuracy_K": "",
+                "hold_h": "150",
+                "atmosphere": "microscopy vacuum method",
+                "cooling": "cooled",
+                "observation": "later hold; no evidence of eutectoid reaction"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 23 p. 318 and text p. 319 (PDF pp. 30–31)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "1120",
+                "T_accuracy_K": "10",
+                "hold_h": "200",
+                "atmosphere": "vacuum 1 micron Hg",
+                "cooling": "room temperature in a few minutes",
+                "observation": "considerable graphite formed"
+            },
+            {
+                "system": "binary",
+                "locator": "text p. 319 (PDF p. 31)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "1120",
+                "T_accuracy_K": "",
+                "hold_h": "0",
+                "atmosphere": "not separately specified",
+                "cooling": "immediately cooled faster than 10 K/min",
+                "observation": "no graphite detectable after a control heated at 10 K/min and immediately cooled"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 24 p. 318 and text pp. 319–322 (PDF pp. 30–34)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "1125",
+                "T_accuracy_K": "10",
+                "hold_h": "150",
+                "atmosphere": "hydrogen–dipentene–benzene gas",
+                "cooling": "1 K/min",
+                "observation": "graphite formed; specimen became somewhat ellipsoidal; liquid not directly identified"
+            },
+            {
+                "system": "binary",
+                "locator": "Figs. 25–26 pp. 318 and 320 and text p. 322 (PDF pp. 30 and 32–34)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "1050",
+                "T_accuracy_K": "",
+                "hold_h": "100",
+                "atmosphere": "vacuum 1 micron Hg",
+                "cooling": "quenched",
+                "observation": "graphite formed; no evidence of near-edge decarburization in Fig. 26"
+            },
+            {
+                "system": "binary",
+                "locator": "text p. 322 and Figs. 47–48 p. 330 (PDF pp. 34 and 42)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "1050",
+                "T_accuracy_K": "",
+                "hold_h": "100",
+                "atmosphere": "hydrogen–hydrocarbon gas",
+                "cooling": "quenched in text; cooled to room temperature in a few minutes in captions",
+                "observation": "graphite formed; overlap between text specimen and Figs. 47–48 not resolved; stored once"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 31 p. 321 (PDF p. 33)",
+                "alloy": "1",
+                "bulk_C_wt_pct": "0.13",
+                "T_C": "700",
+                "T_accuracy_K": "",
+                "hold_h": "150",
+                "atmosphere": "not individually specified",
+                "cooling": "quenched",
+                "observation": "possible traces of graphite"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 32 p. 321 (PDF p. 33)",
+                "alloy": "2",
+                "bulk_C_wt_pct": "0.28",
+                "T_C": "700",
+                "T_accuracy_K": "",
+                "hold_h": "150",
+                "atmosphere": "not individually specified",
+                "cooling": "quenched",
+                "observation": "slight evidence of traces of graphite"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 33 p. 321 (PDF p. 33)",
+                "alloy": "6",
+                "bulk_C_wt_pct": "0.77",
+                "T_C": "700",
+                "T_accuracy_K": "",
+                "hold_h": "150",
+                "atmosphere": "not individually specified",
+                "cooling": "quenched",
+                "observation": "traces of graphite"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 34 p. 323 (PDF p. 35)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "700",
+                "T_accuracy_K": "",
+                "hold_h": "150",
+                "atmosphere": "not individually specified",
+                "cooling": "quenched",
+                "observation": "traces of graphite"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 35 p. 323 (PDF p. 35)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "750",
+                "T_accuracy_K": "",
+                "hold_h": "100",
+                "atmosphere": "not individually specified",
+                "cooling": "50 K/min",
+                "observation": "traces of graphite"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 36 p. 323 and text p. 325 (PDF pp. 35 and 37)",
+                "alloy": "",
+                "bulk_C_wt_pct": "1",
+                "T_C": "1050",
+                "T_accuracy_K": "",
+                "hold_h": "2",
+                "atmosphere": "not individually specified",
+                "cooling": "quenched",
+                "observation": "graphite persisted; approximate bulk C only"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 50A and text pp. 332 and 335 (PDF pp. 44 and 47)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "734",
+                "T_accuracy_K": "",
+                "hold_h": "22",
+                "atmosphere": "not individually specified",
+                "cooling": "2 K/min",
+                "observation": "after cooling from 1000 C; contraction then expansion; smaller Ar1 on further cooling"
+            },
+            {
+                "system": "binary",
+                "locator": "Fig. 50B and text pp. 332 and 335 (PDF pp. 44 and 47)",
+                "alloy": "9",
+                "bulk_C_wt_pct": "2.98",
+                "T_C": "728",
+                "T_accuracy_K": "",
+                "hold_h": "36",
+                "atmosphere": "not individually specified",
+                "cooling": "2 K/min",
+                "observation": "after cooling from 780 C; little evidence of Ar1 on further cooling"
+            }
+        ]
+    }
+}

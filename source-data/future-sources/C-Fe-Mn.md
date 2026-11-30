@@ -4,7 +4,10 @@
 
 - [ ] [Smith (1948), *JACS* **70**(8), 2724–2729](https://doi.org/10.1021/ja01188a028) — Hawkes and Morris [10] cite the 1000 °C methane-equilibration study to justify a binary approximation for low-Mn electrodes. Recover the original Fe–Mn–C assays, gas quotients, uncertainties and reference, and assess the size of the Mn effect separately from the paper's Fe–Si–C series.
 - [ ] Hawkes–Morris (1968) ternary use — the nine nominal ternary coordinates are archived, but exact trace-metal contents and repeated cell/assay histories are unavailable. Using the same voltages in an explicit-Mn assessment requires a supported graphite-reference calculation and tracking their reuse from the Fe–C projection; do not fit both copies as independent data.
+- [ ] Kinzel–Moore (1935), *Trans. AIME* **116**, starting p. 318 (September 1934 *Metals Technology* preprint) — Wells [4,14]; recover the commercial alloy preparation and long graphitization history. Wells alloy 10 came from these authors; do not count its assay or preparation twice.
+- [ ] Hays–Flanders–Moore (1924), *Trans. Am. Soc. Steel Treat.* **5**, starting p. 183 — Diederichs in Wells's discussion, p. 350; identify the commercial chemistries, raw thermal runs and rate extrapolations before assigning an alloy system or equilibrium constraints.
 
 ## Ingested (scoped)
 
 - [x] [Hawkes–Morris (1968), Table I](../Hawkes1968-austenite.md#assays-and-system-boundary) — all nine low-Mn steel anode assays, retaining the reported Mn and the individual pre/post carbon analyses. Disabled bulk assay record, not a ternary equilibrium or a second activity series. The underlying EMFs are archived in [C–Fe](C-Fe.md).
+- [x] [Wells (1938), alloy 10](../Wells1938-graphitization.md#commercial-fecmn-specimen) — Table II bulk assay, Figs. 19–20 microscopy holds, finite-rate dilatometry, and the 730 ± 3 °C apparent graphite eutectoid are disabled archives. The specimen contains Si, S and P, with no coexisting-phase assays or controlled Mn series; no ternary tie line or quantitative Mn slope.

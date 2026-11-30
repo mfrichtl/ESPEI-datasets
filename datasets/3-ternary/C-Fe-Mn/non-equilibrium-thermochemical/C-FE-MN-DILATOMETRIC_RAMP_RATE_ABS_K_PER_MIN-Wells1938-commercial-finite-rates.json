@@ -1,0 +1,240 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "MN",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2",
+        "FCC_A1",
+        "GRAPHITE",
+        "CEMENTITE_D011"
+    ],
+    "output": "DILATOMETRIC_RAMP_RATE_ABS_K_PER_MIN",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1021.15,
+            1029.15,
+            1013.15,
+            1008.15,
+            1148.15,
+            1009.15,
+            1140.15,
+            1009.15,
+            1140.15,
+            1115.15,
+            965.15,
+            1131.15,
+            1155.15,
+            1125.15,
+            1125.15
+        ],
+        "X_C": [
+            0.006935703258
+        ],
+        "X_MN": [
+            0.004953376037
+        ]
+    },
+    "values": [
+        [
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                0.125
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ],
+            [
+                2.0
+            ]
+        ]
+    ],
+    "reference": "Wells (1938), Figs. 13–14, 53 and text, pp. 307–309, 341 (PDF pp. 19–21, 53); closure p. 354 (leaf n69)",
+    "bibtex": "Wells1938",
+    "comments": "Finite-rate dilatometric features; branch and direction are in the raw rows. The composition is bulk, not a phase endpoint. Phase labels indicate possible reaction context, not joint presence. Not a thermodynamic equilibrium constraint.",
+    "source": {
+        "url": "https://archive.org/details/sim_american-society-for-metals-asm-transactions-quarterly_1938-06_26_2/page/n4/mode/1up",
+        "article_snapshot_sha256": "95994fab6c0d761008a04e33f3fc2ca2b3c4e6babccad3164d3b2a877d8106e9",
+        "locator": "Figs. 13–14, 53 and text, pp. 307–309, 341 (PDF pp. 19–21, 53); closure p. 354 (leaf n69)",
+        "audit": "source-data/Wells1938-graphitization.md",
+        "pressure_convention": "101325 Pa is a nominal archive/condensed-phase comparison index, not measured. Reported apparatus vacuum or gas atmosphere is described in the audit or run rows; no pressure correction or dependence is inferred.",
+        "raw_rows": "source-data/Wells1938-finite-rates.csv",
+        "series": "commercial",
+        "rows": [
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14A p. 308 (PDF p. 20) and p. 309",
+                "branch": "stable_heating_start",
+                "rate_K_per_min": "2",
+                "T_C": "748",
+                "note": "completely graphitized; also Fig. 13B"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14A p. 308 (PDF p. 20)",
+                "branch": "stable_heating_end",
+                "rate_K_per_min": "2",
+                "T_C": "756",
+                "note": "completely graphitized"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 13B p. 307 (PDF p. 19) and p. 309",
+                "branch": "stable_heating_start",
+                "rate_K_per_min": "0.125",
+                "T_C": "740",
+                "note": "completely graphitized"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14B p. 308 (PDF p. 20)",
+                "branch": "heating_feature",
+                "rate_K_per_min": "2",
+                "T_C": "735",
+                "note": "partially graphitized; overlapping reactions"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14C p. 308 (PDF p. 20)",
+                "branch": "heating_feature",
+                "rate_K_per_min": "2",
+                "T_C": "875",
+                "note": "initially completely graphitized"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14C p. 308 (PDF p. 20)",
+                "branch": "heating_feature",
+                "rate_K_per_min": "2",
+                "T_C": "736",
+                "note": "ungraphitized dotted trace"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14C p. 308 (PDF p. 20)",
+                "branch": "heating_feature",
+                "rate_K_per_min": "2",
+                "T_C": "867",
+                "note": "ungraphitized dotted trace"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14D p. 308 (PDF p. 20)",
+                "branch": "heating_feature",
+                "rate_K_per_min": "2",
+                "T_C": "736",
+                "note": "ungraphitized"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14D p. 308 (PDF p. 20)",
+                "branch": "heating_feature",
+                "rate_K_per_min": "2",
+                "T_C": "867",
+                "note": "ungraphitized"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14D p. 308 (PDF p. 20)",
+                "branch": "cooling_feature",
+                "rate_K_per_min": "2",
+                "T_C": "842",
+                "note": "ungraphitized"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 14D p. 308 (PDF p. 20)",
+                "branch": "cooling_feature",
+                "rate_K_per_min": "2",
+                "T_C": "692",
+                "note": "ungraphitized"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 53A p. 341 (PDF p. 53)",
+                "branch": "heating_feature",
+                "rate_K_per_min": "2",
+                "T_C": "858",
+                "note": "heterogeneous initial specimen"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 53A p. 341 (PDF p. 53)",
+                "branch": "heating_feature",
+                "rate_K_per_min": "2",
+                "T_C": "882",
+                "note": "heterogeneous initial specimen"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 53B p. 341 (PDF p. 53) and closure p. 354",
+                "branch": "Ac3_heating",
+                "rate_K_per_min": "2",
+                "T_C": "852",
+                "note": "carbon previously dissolved from graphite"
+            },
+            {
+                "series": "commercial",
+                "alloy": "10",
+                "locator": "Fig. 53C p. 341 (PDF p. 53) and closure p. 354",
+                "branch": "Ac3_heating",
+                "rate_K_per_min": "2",
+                "T_C": "852",
+                "note": "carbon previously dissolved from carbide"
+            }
+        ]
+    }
+}
