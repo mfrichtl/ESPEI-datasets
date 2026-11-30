@@ -1,5 +1,9 @@
 # Fe — source checklist
 
+- [x] [Neutral Fe I levels and JANAF atomic Fe gas](../Fe-gas-spectroscopy-and-JANAF.md) — 148 Handbook levels cross-checked with Nave et al. Table 1; evaluated 1-bar gas series and Fe(l) → Fe(g) transition. No existing Hultgren record changed.
+- [ ] [Nave et al. (1994) Table 1, remaining levels](https://doi.org/10.1086/192079) and [NIST ASD](https://physics.nist.gov/asd) — extend the level inventory for a truncation sensitivity near the top of the gas review range. The Handbook is a subset; reconcile the few shared values that differ before choosing between editions.
+- [ ] Hultgren et al. (1973), *Selected Values of the Thermodynamic Properties of the Elements*, Fe gaseous table and its source notes — verify the evaluated Cp lineage and the extent of its shared spectroscopic evidence with [JANAF](../Fe-gas-spectroscopy-and-JANAF.md). Do not count columns integrated from the same evaluation as independent data.
+
 - [ ] Ruer–Goerens, *Ferrum* **13**, starting p. 1 (1915 as cited by Ruer) — [Ruer p. 258](../Ruer1921-iron-carbon.md#citation-and-overlap-audit); recover the original heating and cooling of pure iron and its temperature scale. The later paper only reuses the furnace; not the Fe–C paper in vol. 14, p. 161.
 - [ ] [Basinski–Hume-Rothery–Sutton (1955)](https://doi.org/10.1098/rspa.1955.0102) — [Heumann](../Heumann1959-stable-metastable-equilibria.md#citation-audit-and-system-scope) [15]; inspect the primary high-purity Fe lattice expansion, resolving the historical spacing units and phase transitions. Heumann's near-dilute Fe–C lattice value is not a unary measurement.
 - [ ] W. Schmidt (1933), “Über thermische Ausdehnungsmessungen an Eisen mittels Röntgenstrahlen,” *Wechselwirkung zwischen Röntgenstrahlen und Materie in Theorie und Praxis*, Bd. 3, pp. 194–201 — Heumann [14]; recover the proceedings and check the Fe purity and applicable FCC range before comparing to the 1000 °C value.

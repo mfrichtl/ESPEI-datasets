@@ -1,0 +1,37 @@
+{
+    "disabled": true,
+    "components": [
+        "FE"
+    ],
+    "phases": [
+        "LIQUID",
+        "GAS"
+    ],
+    "conditions": {
+        "P": 100000,
+        "T": [
+            3133.345
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "output": "GM_VAP",
+    "values": [
+        [
+            [
+                0.0
+            ]
+        ]
+    ],
+    "units": "J/mol Fe",
+    "basis": "G°(GAS) − G°(LIQUID) at reported coexistence",
+    "source_note": "source-data/Fe-gas-spectroscopy-and-JANAF.md",
+    "reported_uncertainty": null,
+    "reference": "NIST–JANAF Fe-003, March 1978 evaluation (1 bar), paired LIQUID and IDEAL GAS rows",
+    "bibtex": "Chase_1998_NISTJAN-Thermoc-Tables",
+    "source_url": "https://janaf.nist.gov/tables/Fe-003.html",
+    "source_snapshot_sha256": "45f0482d04a071cfa335c65be80f248df47f9e217fab253f5bbd77bfb725cb93",
+    "transcription": "source-data/JANAF-Fe-003-boiling.tsv",
+    "comments": "Evaluated Fe(l) → Fe(g) transition. Stock ESPEI cannot fit these custom interphase observables. Both values refer to one coexistence, at 1 bar."
+}

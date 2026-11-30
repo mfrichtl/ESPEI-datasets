@@ -1,0 +1,4 @@
+Iron (Fe)	Fe1(ref)
+T(K)	Cp	S	-[G-H(Tr)]/T	H-H(Tr)	delta-f H	delta-f G	log Kf
+3133.345	46.024	125.105	82.529	133.404	LIQUID <--> IDEAL GAS
+3133.345	26.642	236.674	82.530	482.989	FUGACITY = 1 bar
