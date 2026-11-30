@@ -1,0 +1,142 @@
+{
+    "disabled": false,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "ACR_C",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1099.65,
+            1108.45,
+            1122.45,
+            1136.35,
+            1149.45,
+            1175.45,
+            1196.45,
+            1214.45,
+            1234.85
+        ],
+        "X_C": [
+            0.012886880867
+        ]
+    },
+    "values": [
+        [
+            [
+                0.2002361763
+            ],
+            [
+                0.1957171718
+            ],
+            [
+                0.1825583034
+            ],
+            [
+                0.1650666289
+            ],
+            [
+                0.1608447017
+            ],
+            [
+                0.1428668472
+            ],
+            [
+                0.1371922747
+            ],
+            [
+                0.1271943049
+            ],
+            [
+                0.1137633537
+            ]
+        ]
+    ],
+    "reference": "Hawkes and Morris (1968), Fig. 2, p. 1086 (PDF p. 4), electrode 22",
+    "bibtex": "HawkesMorris1968",
+    "comments": "Electrochemical activity relative to graphite at the same T and P. Digitized measurement crosses, not the fitted lines, Eq. [18], or Fig. 3. Binary projection as in the paper; use an explicit unary graphite reference. Rows sharing an electrode also share the composition assay.",
+    "source": {
+        "url": "https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html",
+        "snapshot_sha256": "f4bdf6ec848db194c61e9a8ca786675334444245fc8c8cde7580ca26882e10ff",
+        "locator": "Fig. 2, p. 1086 (PDF p. 4), electrode 22",
+        "raw": "source-data/Hawkes1968-fig-2.csv",
+        "audit": "source-data/Hawkes1968-austenite.md",
+        "assays": "source-data/Hawkes1968-table-I.csv",
+        "sample": 22,
+        "C_wt_pct": 0.28,
+        "C_wt_pct_uncertainty": 0.02,
+        "Mn_wt_pct": 0.16,
+        "observations_in_array_order": [
+            {
+                "csv_row": 18,
+                "emf_mV": 152.4,
+                "hold": null
+            },
+            {
+                "csv_row": 19,
+                "emf_mV": 155.8,
+                "hold": null
+            },
+            {
+                "csv_row": 20,
+                "emf_mV": 164.5,
+                "hold": null
+            },
+            {
+                "csv_row": 21,
+                "emf_mV": 176.4,
+                "hold": null
+            },
+            {
+                "csv_row": 22,
+                "emf_mV": 181.0,
+                "hold": null
+            },
+            {
+                "csv_row": 23,
+                "emf_mV": 197.1,
+                "hold": null
+            },
+            {
+                "csv_row": 24,
+                "emf_mV": 204.8,
+                "hold": null
+            },
+            {
+                "csv_row": 25,
+                "emf_mV": 215.8,
+                "hold": null
+            },
+            {
+                "csv_row": 26,
+                "emf_mV": 231.3,
+                "hold": null
+            }
+        ]
+    },
+    "reference_state": {
+        "phases": [
+            "GRAPHITE"
+        ],
+        "conditions": {
+            "P": 101325,
+            "T": [
+                1099.65,
+                1108.45,
+                1122.45,
+                1136.35,
+                1149.45,
+                1175.45,
+                1196.45,
+                1214.45,
+                1234.85
+            ],
+            "X_C": 1.0
+        }
+    }
+}

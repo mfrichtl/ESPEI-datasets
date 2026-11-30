@@ -1,0 +1,212 @@
+{
+    "disabled": false,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "ACR_C",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1075.45,
+            1081.25,
+            1090.15,
+            1096.25,
+            1111.85,
+            1118.25,
+            1126.15,
+            1135.25,
+            1142.15,
+            1166.25,
+            1180.35,
+            1208.15,
+            1220.05,
+            1225.55,
+            1247.25,
+            1257.85
+        ],
+        "X_C": [
+            0.033060489021
+        ]
+    },
+    "values": [
+        [
+            [
+                0.6825101606
+            ],
+            [
+                0.6586964566
+            ],
+            [
+                0.6484017761
+            ],
+            [
+                0.6397278708
+            ],
+            [
+                0.6091070553
+            ],
+            [
+                0.5811565328
+            ],
+            [
+                0.5535069252
+            ],
+            [
+                0.5387908449
+            ],
+            [
+                0.5197972151
+            ],
+            [
+                0.4769718696
+            ],
+            [
+                0.4599310049
+            ],
+            [
+                0.4015233612
+            ],
+            [
+                0.4028075821
+            ],
+            [
+                0.3957416138
+            ],
+            [
+                0.3524018734
+            ],
+            [
+                0.3578162029
+            ]
+        ]
+    ],
+    "reference": "Hawkes and Morris (1968), Fig. 2, p. 1086 (PDF p. 4), electrode 12",
+    "bibtex": "HawkesMorris1968",
+    "comments": "Electrochemical activity relative to graphite at the same T and P. Digitized measurement crosses, not the fitted lines, Eq. [18], or Fig. 3. Binary projection as in the paper; use an explicit unary graphite reference. Rows sharing an electrode also share the composition assay.",
+    "source": {
+        "url": "https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html",
+        "snapshot_sha256": "f4bdf6ec848db194c61e9a8ca786675334444245fc8c8cde7580ca26882e10ff",
+        "locator": "Fig. 2, p. 1086 (PDF p. 4), electrode 12",
+        "raw": "source-data/Hawkes1968-fig-2.csv",
+        "audit": "source-data/Hawkes1968-austenite.md",
+        "assays": "source-data/Hawkes1968-table-I.csv",
+        "sample": 12,
+        "C_wt_pct": 0.73,
+        "C_wt_pct_uncertainty": 0.02,
+        "Mn_wt_pct": 0.28,
+        "observations_in_array_order": [
+            {
+                "csv_row": 81,
+                "emf_mV": 35.4,
+                "hold": null
+            },
+            {
+                "csv_row": 82,
+                "emf_mV": 38.9,
+                "hold": null
+            },
+            {
+                "csv_row": 83,
+                "emf_mV": 40.7,
+                "hold": null
+            },
+            {
+                "csv_row": 84,
+                "emf_mV": 42.2,
+                "hold": null
+            },
+            {
+                "csv_row": 85,
+                "emf_mV": 47.5,
+                "hold": null
+            },
+            {
+                "csv_row": 86,
+                "emf_mV": 52.3,
+                "hold": null
+            },
+            {
+                "csv_row": 87,
+                "emf_mV": 57.4,
+                "hold": null
+            },
+            {
+                "csv_row": 88,
+                "emf_mV": 60.5,
+                "hold": null
+            },
+            {
+                "csv_row": 89,
+                "emf_mV": 64.4,
+                "hold": null
+            },
+            {
+                "csv_row": 90,
+                "emf_mV": 74.4,
+                "hold": null
+            },
+            {
+                "csv_row": 91,
+                "emf_mV": 79.0,
+                "hold": null
+            },
+            {
+                "csv_row": 92,
+                "emf_mV": 95.0,
+                "hold": null
+            },
+            {
+                "csv_row": 93,
+                "emf_mV": 95.6,
+                "hold": null
+            },
+            {
+                "csv_row": 94,
+                "emf_mV": 97.9,
+                "hold": null
+            },
+            {
+                "csv_row": 95,
+                "emf_mV": 112.1,
+                "hold": null
+            },
+            {
+                "csv_row": 96,
+                "emf_mV": 111.4,
+                "hold": null
+            }
+        ]
+    },
+    "reference_state": {
+        "phases": [
+            "GRAPHITE"
+        ],
+        "conditions": {
+            "P": 101325,
+            "T": [
+                1075.45,
+                1081.25,
+                1090.15,
+                1096.25,
+                1111.85,
+                1118.25,
+                1126.15,
+                1135.25,
+                1142.15,
+                1166.25,
+                1180.35,
+                1208.15,
+                1220.05,
+                1225.55,
+                1247.25,
+                1257.85
+            ],
+            "X_C": 1.0
+        }
+    }
+}

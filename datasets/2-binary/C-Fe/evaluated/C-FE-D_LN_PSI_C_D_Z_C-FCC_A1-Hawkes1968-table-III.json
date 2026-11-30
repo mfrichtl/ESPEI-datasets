@@ -1,0 +1,81 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "D_LN_PSI_C_D_Z_C",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1073.15,
+            1098.15,
+            1123.15,
+            1148.15,
+            1173.15,
+            1198.15,
+            1223.15,
+            1248.15,
+            1273.15
+        ],
+        "X_C": [
+            0.0
+        ]
+    },
+    "values": [
+        [
+            [
+                10.74
+            ],
+            [
+                10.72
+            ],
+            [
+                10.71
+            ],
+            [
+                10.69
+            ],
+            [
+                10.69
+            ],
+            [
+                10.66
+            ],
+            [
+                10.65
+            ],
+            [
+                10.64
+            ],
+            [
+                10.62
+            ]
+        ]
+    ],
+    "reference": "Hawkes and Morris (1968), Table III, p. 1087 (PDF p. 5)",
+    "bibtex": "HawkesMorris1968",
+    "comments": "Published dimensionless isothermal regression slopes across each composition series, from the same smoothed EMF data. X_C=0 indexes the series; it is not an infinite-dilution datum.",
+    "source": {
+        "url": "https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html",
+        "snapshot_sha256": "f4bdf6ec848db194c61e9a8ca786675334444245fc8c8cde7580ca26882e10ff",
+        "locator": "Table III, p. 1087 (PDF p. 5)",
+        "raw": "source-data/Hawkes1968-table-III.csv",
+        "audit": "source-data/Hawkes1968-austenite.md",
+        "slope_uncertainties_in_array_order": [
+            1.04,
+            1.02,
+            0.99,
+            0.97,
+            0.94,
+            0.92,
+            0.9,
+            0.88,
+            0.87
+        ]
+    }
+}

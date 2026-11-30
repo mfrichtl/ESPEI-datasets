@@ -14,6 +14,7 @@ track only the relevant scope in each.
 - [C–Cr–Mo–Ni–Ti](C-Cr-Mo-Ni-Ti.md)
 - [C–Cr–Ni–Ti](C-Cr-Ni-Ti.md)
 - [C–Fe (binary iron–carbon)](C-Fe.md)
+- [C–Fe–Mn](C-Fe-Mn.md)
 - [C–Fe–Mo (ternary iron–carbon–molybdenum)](C-Fe-Mo.md)
 - [C–Fe–Ni](C-Fe-Ni.md)
 - [C–Mo–Ni–Ti](C-Mo-Ni-Ti.md)

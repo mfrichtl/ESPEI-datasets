@@ -1,0 +1,88 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "MN",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "BULK_C_ASSAY_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": 1173.15,
+        "X_C": [
+            0.043556756449,
+            0.038767573123,
+            0.033059000544,
+            0.029519947291,
+            0.025067777288,
+            0.020133484764,
+            0.014251892823,
+            0.012886543926,
+            0.00831420092
+        ],
+        "X_MN": [
+            0.00186527716,
+            0.001971088541,
+            0.002772240252,
+            0.002978718412,
+            0.002989374785,
+            0.002901150414,
+            0.001206140982,
+            0.001609920327,
+            0.001918702252
+        ]
+    },
+    "values": [
+        [
+            [
+                0.97,
+                0.86,
+                0.73,
+                0.65,
+                0.55,
+                0.44,
+                0.31,
+                0.28,
+                0.18
+            ]
+        ]
+    ],
+    "reference": "Hawkes and Morris (1968), Table I, p. 1084 (PDF p. 2)",
+    "bibtex": "HawkesMorris1968",
+    "comments": "Weighted bulk carbon assays in wt%, with measured Mn retained and unquantified minor elements omitted from the Fe balance. No equilibrium phase composition or separate ternary activity series. FCC_A1 is the authors' intended test phase; T and P index the cell campaign, not the assay conditions.",
+    "source": {
+        "url": "https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html",
+        "snapshot_sha256": "f4bdf6ec848db194c61e9a8ca786675334444245fc8c8cde7580ca26882e10ff",
+        "locator": "Table I, p. 1084 (PDF p. 2)",
+        "raw": "source-data/Hawkes1968-table-I.csv",
+        "audit": "source-data/Hawkes1968-austenite.md",
+        "sample_ids_in_array_order": [
+            5,
+            7,
+            12,
+            14,
+            16,
+            18,
+            21,
+            22,
+            24
+        ],
+        "C_wt_pct_uncertainty": 0.02,
+        "Mn_wt_pct_in_array_order": [
+            0.19,
+            0.2,
+            0.28,
+            0.3,
+            0.3,
+            0.29,
+            0.12,
+            0.16,
+            0.19
+        ],
+        "shared_emf_observations": "source-data/Hawkes1968-fig-2.csv"
+    }
+}

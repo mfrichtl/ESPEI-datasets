@@ -1,0 +1,63 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "DELTA_S_PARTIAL_C_GRAPHITE",
+    "conditions": {
+        "P": 101325,
+        "T": 1173.15,
+        "X_C": [
+            0.008314460006,
+            0.012886880867,
+            0.014252172001,
+            0.020134433426,
+            0.025068994368,
+            0.029521375422,
+            0.033060489021,
+            0.038768814177,
+            0.043558075963
+        ]
+    },
+    "values": [
+        [
+            [
+                58.090656,
+                55.178592,
+                53.509176,
+                50.827232,
+                46.998872,
+                44.676752,
+                44.279272,
+                43.362976,
+                40.827472
+            ]
+        ]
+    ],
+    "reference": "Hawkes and Morris (1968), Table II, p. 1085 (PDF p. 3)",
+    "bibtex": "HawkesMorris1968",
+    "comments": "J/(mol C K) relative to graphite; derived from the published EMF fits. Not independent of Fig. 2. T is an index only, not a state point.",
+    "source": {
+        "url": "https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html",
+        "snapshot_sha256": "f4bdf6ec848db194c61e9a8ca786675334444245fc8c8cde7580ca26882e10ff",
+        "locator": "Table II, p. 1085 (PDF p. 3)",
+        "raw": "source-data/Hawkes1968-table-II.csv",
+        "audit": "source-data/Hawkes1968-austenite.md",
+        "sample_ids_in_array_order": [
+            24,
+            22,
+            21,
+            18,
+            16,
+            14,
+            12,
+            7,
+            5
+        ]
+    }
+}

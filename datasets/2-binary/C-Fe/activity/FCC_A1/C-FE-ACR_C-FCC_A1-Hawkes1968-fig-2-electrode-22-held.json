@@ -1,0 +1,62 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "ACR_C",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1087.55
+        ],
+        "X_C": [
+            0.012886880867
+        ]
+    },
+    "values": [
+        [
+            [
+                0.2074635392
+            ]
+        ]
+    ],
+    "reference": "Hawkes and Morris (1968), Fig. 2, p. 1086 (PDF p. 4), electrode 22",
+    "bibtex": "HawkesMorris1968",
+    "comments": "Electrochemical activity relative to graphite at the same T and P. Digitized measurement crosses, not the fitted lines, Eq. [18], or Fig. 3. Binary projection as in the paper; use an explicit unary graphite reference. Rows sharing an electrode also share the composition assay. Phase assignment held; see row reasons.",
+    "source": {
+        "url": "https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html",
+        "snapshot_sha256": "f4bdf6ec848db194c61e9a8ca786675334444245fc8c8cde7580ca26882e10ff",
+        "locator": "Fig. 2, p. 1086 (PDF p. 4), electrode 22",
+        "raw": "source-data/Hawkes1968-fig-2.csv",
+        "audit": "source-data/Hawkes1968-austenite.md",
+        "assays": "source-data/Hawkes1968-table-I.csv",
+        "sample": 22,
+        "C_wt_pct": 0.28,
+        "C_wt_pct_uncertainty": 0.02,
+        "Mn_wt_pct": 0.16,
+        "observations_in_array_order": [
+            {
+                "csv_row": 17,
+                "emf_mV": 147.4,
+                "hold": "Near the ferrite/austenite boundary given the reported carbon and temperature precision."
+            }
+        ]
+    },
+    "reference_state": {
+        "phases": [
+            "GRAPHITE"
+        ],
+        "conditions": {
+            "P": 101325,
+            "T": [
+                1087.55
+            ],
+            "X_C": 1.0
+        }
+    }
+}

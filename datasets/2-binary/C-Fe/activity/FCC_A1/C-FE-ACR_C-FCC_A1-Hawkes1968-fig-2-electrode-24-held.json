@@ -1,0 +1,212 @@
+{
+    "disabled": true,
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "ACR_C",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1081.45,
+            1091.35,
+            1096.85,
+            1102.65,
+            1117.75,
+            1125.25,
+            1130.35,
+            1152.45,
+            1156.15,
+            1160.25,
+            1165.75,
+            1182.05,
+            1195.45,
+            1203.55,
+            1214.65,
+            1241.45
+        ],
+        "X_C": [
+            0.008314460006
+        ]
+    },
+    "values": [
+        [
+            [
+                0.1007364712
+            ],
+            [
+                0.0986777668
+            ],
+            [
+                0.0905713674
+            ],
+            [
+                0.0902861912
+            ],
+            [
+                0.0841574613
+            ],
+            [
+                0.0853810174
+            ],
+            [
+                0.0752381181
+            ],
+            [
+                0.077566662
+            ],
+            [
+                0.0754285476
+            ],
+            [
+                0.0722628493
+            ],
+            [
+                0.0705887088
+            ],
+            [
+                0.0697781125
+            ],
+            [
+                0.0656223564
+            ],
+            [
+                0.0601686706
+            ],
+            [
+                0.0556819357
+            ],
+            [
+                0.0580577711
+            ]
+        ]
+    ],
+    "reference": "Hawkes and Morris (1968), Fig. 2, p. 1086 (PDF p. 4), electrode 24",
+    "bibtex": "HawkesMorris1968",
+    "comments": "Electrochemical activity relative to graphite at the same T and P. Digitized measurement crosses, not the fitted lines, Eq. [18], or Fig. 3. Binary projection as in the paper; use an explicit unary graphite reference. Rows sharing an electrode also share the composition assay. Phase assignment held; see row reasons.",
+    "source": {
+        "url": "https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html",
+        "snapshot_sha256": "f4bdf6ec848db194c61e9a8ca786675334444245fc8c8cde7580ca26882e10ff",
+        "locator": "Fig. 2, p. 1086 (PDF p. 4), electrode 24",
+        "raw": "source-data/Hawkes1968-fig-2.csv",
+        "audit": "source-data/Hawkes1968-austenite.md",
+        "assays": "source-data/Hawkes1968-table-I.csv",
+        "sample": 24,
+        "C_wt_pct": 0.18,
+        "C_wt_pct_uncertainty": 0.02,
+        "Mn_wt_pct": 0.19,
+        "observations_in_array_order": [
+            {
+                "csv_row": 1,
+                "emf_mV": 213.9,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 2,
+                "emf_mV": 217.8,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 3,
+                "emf_mV": 227.0,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 4,
+                "emf_mV": 228.5,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 5,
+                "emf_mV": 238.4,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 6,
+                "emf_mV": 238.6,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 7,
+                "emf_mV": 252.0,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 8,
+                "emf_mV": 253.9,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 9,
+                "emf_mV": 257.5,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 10,
+                "emf_mV": 262.7,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 11,
+                "emf_mV": 266.3,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 12,
+                "emf_mV": 271.2,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 13,
+                "emf_mV": 280.6,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 14,
+                "emf_mV": 291.5,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 15,
+                "emf_mV": 302.3,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            },
+            {
+                "csv_row": 16,
+                "emf_mV": 304.5,
+                "hold": "Authors questioned the entire 0.18 wt% C trace; no expected ferrite onset was resolved."
+            }
+        ]
+    },
+    "reference_state": {
+        "phases": [
+            "GRAPHITE"
+        ],
+        "conditions": {
+            "P": 101325,
+            "T": [
+                1081.45,
+                1091.35,
+                1096.85,
+                1102.65,
+                1117.75,
+                1125.25,
+                1130.35,
+                1152.45,
+                1156.15,
+                1160.25,
+                1165.75,
+                1182.05,
+                1195.45,
+                1203.55,
+                1214.65,
+                1241.45
+            ],
+            "X_C": 1.0
+        }
+    }
+}
