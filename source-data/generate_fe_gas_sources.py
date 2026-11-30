@@ -11,6 +11,7 @@ HERE = Path(__file__).resolve().parent
 NIST_LEVELS = "https://physics.nist.gov/PhysRefData/Handbook/Tables/irontable5_a.htm"
 NAVE = "https://articles.adsabs.harvard.edu/pdf/1994ApJS...94..221N"
 NAVE_AAS = "https://aasfiles.blob.core.windows.net/files/archive/cdrom/volume4/volume3/apjs/v94/p221"
+PETERSON_KURUCZ = "https://iopscience.iop.org/article/10.3847/1538-4365/ac596b/pdf"
 NOTE = "source-data/Fe-gas-spectroscopy-and-JANAF.md"
 GAS = "1-unary/Fe/non-equilibrium-thermochemical/GAS"
 JANAF_KEY = "Chase_1998_NISTJAN-Thermoc-Tables"
@@ -95,6 +96,47 @@ def nave_levels():
     )
 
 
+def peterson_kurucz_levels():
+    filename = "PetersonKurucz2022-FeI.csv"
+    with (HERE / filename).open(newline="", encoding="utf-8") as stream:
+        rows = list(csv.DictReader(stream))
+    source = {
+        "bibtex": "PetersonKurucz2022FeI",
+        "source_url": PETERSON_KURUCZ,
+        "source_snapshot_sha256": "e7cb71315e7a136992217c386d5332b042f6c1d22c8a3bcbedaa180ddb89a2e1",
+        "transcription": f"source-data/{filename}",
+    }
+    new = [row for row in rows if row["table"] == "2"]
+    revised = [row for row in rows if row["table"] == "1"]
+    basis = "per neutral Fe atom, excitation wavenumber from the ground level"
+    yield "FE-LEVEL_WAVENUMBER-GAS-PetersonKurucz2022-FeI.json", record(
+        "LEVEL_WAVENUMBER", [0] * len(new),
+        [float(row["energy_cm-1"].replace(",", "")) for row in new],
+        "cm^-1", basis, pressure=101325, **source,
+        J=[int(row["J"]) for row in new],
+        reference="Peterson and Kurucz (2022), Fe I, Table 2, pp. 9–10",
+        comments="New level assignments derived from line identifications. "
+        "No row-wise uncertainties in Table 2; see the source audit for section 8 estimates. "
+        "T=0 and P=101325 Pa are archive indices. Stock ESPEI cannot fit level data. "
+        "This record is a supplement, not a standalone inventory or an approved union with Nave.",
+    )
+    yield "FE-LEVEL_WAVENUMBER_REVIEW-GAS-PetersonKurucz2022-FeI.json", record(
+        "LEVEL_WAVENUMBER_REVIEW", [0] * len(revised),
+        [float(row["former_energy_cm-1"].replace(",", "")) for row in revised],
+        "cm^-1", basis, pressure=101325, **source,
+        J=[int(row["J"]) for row in revised],
+        revised_wavenumber_cm_1=[
+            None if row["energy_cm-1"] == "Drop" else float(row["energy_cm-1"].replace(",", ""))
+            for row in revised
+        ],
+        nave_table1_row=[int(row["nave_row"]) if row["nave_row"] else None for row in revised],
+        reference="Peterson and Kurucz (2022), Fe I, Table 1, p. 3",
+        comments="Table 1 review of prior level assignments, not additional levels. Values are "
+        "the former wavenumbers as quoted in 2022; null revisions indicate 'Drop'. "
+        "T=0 and P=101325 Pa are archive indices. Unsupported by stock ESPEI.",
+    )
+
+
 def janaf_record(table, locator, output, temperatures, values, units, basis, **kwargs):
     return record(
         output, temperatures, values, units, basis,
@@ -109,6 +151,8 @@ def janaf_record(table, locator, output, temperatures, values, units, basis, **k
 def datasets():
     yield f"{GAS}/LEVELS/FE-LEVEL_WAVENUMBER-GAS-NISTHandbook-FeI.json", levels()
     yield f"{GAS}/LEVELS/FE-LEVEL_WAVENUMBER-GAS-Nave1994-FeI.json", nave_levels()
+    for filename, data in peterson_kurucz_levels():
+        yield f"{GAS}/LEVELS/{filename}", data
     gas_rows = [line.split("\t") for line in
                 (HERE / "JANAF-Fe-008-gas.tsv").read_text(encoding="utf-8").splitlines()[2:]]
     for output, col, factor, units, basis in (

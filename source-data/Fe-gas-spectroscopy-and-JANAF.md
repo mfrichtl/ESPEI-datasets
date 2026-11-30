@@ -94,6 +94,56 @@ additional assigned neutral levels or thermodynamic observations. Neon and
 argon are lamp gases, and the Ar II lines are calibration standards. The
 paper yields no separate chemical-system dataset for this assessment.
 
+### Peterson–Kurucz (2022) supplement and revisions
+
+[Peterson and Kurucz (2022)](https://doi.org/10.3847/1538-4365/ac596b),
+*ApJS* **260**, 28 (`PetersonKurucz2022FeI`), used observed stellar
+and laboratory lines, supported by calculated spectra, to assign additional
+ground-referenced Fe I excitation energies. The
+[transcription](PetersonKurucz2022-FeI.csv) retains Tables 1 and 2 from the
+[published PDF](https://iopscience.iop.org/article/10.3847/1538-4365/ac596b/pdf)
+(SHA-256 `e7cb71315e7a136992217c386d5332b042f6c1d22c8a3bcbedaa180ddb89a2e1`).
+Printed and PDF pages coincide: Table 1 is on p. 3 and Table 2 on pp. 9–10.
+The numerical columns and row order also match [arXiv v2](https://arxiv.org/abs/2112.14742v2).
+
+- Table 2 gives 99 assignments: 39 LS (one even, 38 odd) and 60 odd jK;
+  the energies span 42880.56–63571.96 cm⁻¹. These are author-assigned
+  levels, not a complete inventory or the calculated Kurucz line list.
+  Sections 3 and 8 report two matches for three high-\(J\) LS levels and a
+  possible interchange of the two highest LS labels. Section 8 gives
+  approximate level uncertainties, not row-wise uncertainties: LS
+  comparable to 0.01–0.03 cm⁻¹; most s5f/s6f levels about 0.015 cm⁻¹,
+  four specified s6f levels about 0.020 cm⁻¹ and one about 0.026 cm⁻¹.
+  The JSON leaves pointwise uncertainty unspecified.
+- Table 1 prints 14 reviews of earlier assignments: eight numerical
+  revisions and six `Drop` entries. The “Five even levels” heading
+  contains six printed rows; all are retained. None is an additive new
+  level. Seven rows cite `N+94` (Nave): three revisions, four drops.
+  `nave_row` identifies each by \(J\) and its former wavenumber, which
+  is 0.004 cm⁻¹ above the corresponding Nave printed value in all seven
+  cases. Use the identities and the respective edition values separately.
+  Apparent core-label differences are retained as printed. The other
+  seven rows cite [PK15](https://doi.org/10.1088/0067-0049/216/1/1) or
+  [PKA17](https://doi.org/10.3847/1538-4365/aa6253); the two quoted
+  revisions above the first ionization limit are archived as assignments,
+  not bound states eligible for the neutral partition sum.
+- No Table 2 row has a Nave row of the same \(J\) within 1 cm⁻¹. This
+  screens proximity; it does not resolve all identity changes or
+  establish a merged inventory. PK15 and PKA17 include shared assignments
+  and should be compared by level identity before any combination. The
+  2022 text also identifies two PK15 odd levels it reassigned in §3 outside
+  Table 1. [Brown et al. (1988)](https://doi.org/10.1364/JOSAB.5.002125)
+  supplies lines used in the 2022 LS assignments; do not count that
+  shared evidence twice. [Schoenfeld et al. (1995)](https://ui.adsabs.harvard.edu/abs/1995A%26A...301..583S/abstract)
+  is a possible high-lying level and ionization-limit source as well as
+  an uncertainty comparator.
+
+Figure 1 compares solar/Arcturus infrared spectra with synthesis and
+identifies transitions, including one already in Nave. Table 3 gives predicted
+line lists and astrophysical oscillator-strength adjustments. Neither adds
+independent thermodynamic inputs or data for another chemical system;
+other species in the figure are spectral blends/comparators.
+
 ## Evaluated Fe vapor and boiling references
 
 [JANAF Fe-008](https://janaf.nist.gov/tables/Fe-008.html) is the March
@@ -130,9 +180,9 @@ represented by the scoped Fe I and elemental Fe tables.
 The [Nave JSON](../datasets/1-unary/Fe/non-equilibrium-thermochemical/GAS/LEVELS/FE-LEVEL_WAVENUMBER-GAS-Nave1994-FeI.json)
 contains all 846 rows, with wavenumbers, \(J\), reported errors, and novelty
 flags aligned in source order.
-Both level records use archive indices for unreported thermodynamic
+The level and level-review records use archive indices for unreported thermodynamic
 conditions; the transition records have custom interphase outputs.
-All eight records are disabled for stock ESPEI fitting: the levels
+All ten records are disabled for stock ESPEI fitting: the levels
 are fixed spectroscopic inputs, the transition outputs are unsupported,
 and Fe-008 is an evaluated comparison series that is retained outside
 the selected Hultgren Cp review to avoid pooling related evaluations.

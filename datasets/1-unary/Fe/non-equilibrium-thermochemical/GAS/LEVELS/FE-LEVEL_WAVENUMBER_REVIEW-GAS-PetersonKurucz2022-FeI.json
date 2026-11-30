@@ -1,0 +1,144 @@
+{
+    "disabled": true,
+    "components": [
+        "FE"
+    ],
+    "phases": [
+        "GAS"
+    ],
+    "conditions": {
+        "P": 101325,
+        "T": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    "output": "LEVEL_WAVENUMBER_REVIEW",
+    "values": [
+        [
+            [
+                60078.83
+            ],
+            [
+                61724.84
+            ],
+            [
+                59532.97
+            ],
+            [
+                61198.49
+            ],
+            [
+                67245.33
+            ],
+            [
+                67167.95
+            ],
+            [
+                59254.76
+            ],
+            [
+                59680.306
+            ],
+            [
+                58714.648
+            ],
+            [
+                59960.956
+            ],
+            [
+                58700.834
+            ],
+            [
+                59663.964
+            ],
+            [
+                59275.884
+            ],
+            [
+                59670.084
+            ]
+        ]
+    ],
+    "units": "cm^-1",
+    "basis": "per neutral Fe atom, excitation wavenumber from the ground level",
+    "source_note": "source-data/Fe-gas-spectroscopy-and-JANAF.md",
+    "reported_uncertainty": null,
+    "bibtex": "PetersonKurucz2022FeI",
+    "source_url": "https://iopscience.iop.org/article/10.3847/1538-4365/ac596b/pdf",
+    "source_snapshot_sha256": "e7cb71315e7a136992217c386d5332b042f6c1d22c8a3bcbedaa180ddb89a2e1",
+    "transcription": "source-data/PetersonKurucz2022-FeI.csv",
+    "J": [
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        6
+    ],
+    "revised_wavenumber_cm_1": [
+        null,
+        null,
+        59532.84,
+        61198.48,
+        67185.97,
+        67167.93,
+        59265.72,
+        null,
+        null,
+        null,
+        58700.81,
+        null,
+        59280.56,
+        59670.06
+    ],
+    "nave_table1_row": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        769,
+        685,
+        795,
+        681,
+        729,
+        725,
+        728
+    ],
+    "reference": "Peterson and Kurucz (2022), Fe I, Table 1, p. 3",
+    "comments": "Table 1 review of prior level assignments, not additional levels. Values are the former wavenumbers as quoted in 2022; null revisions indicate 'Drop'. T=0 and P=101325 Pa are archive indices. Unsupported by stock ESPEI.",
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [
+            1
+        ],
+        "sublattice_configurations": [
+            [
+                "FE"
+            ]
+        ]
+    }
+}
