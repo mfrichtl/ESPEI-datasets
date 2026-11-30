@@ -1,0 +1,8 @@
+T_C,annealing_h,quench,replicate,precipitate_wt_percent,mean_as_printed_wt_percent,rms_as_printed_wt_percent
+1100,16,Cz,1,0.122,0.118,0.013
+1100,16,Cz,2,0.129,,
+1100,16,Cz,3,0.103,,
+1260,4,Cz,1,0.128,0.112,0.013
+1260,4,Cz,2,0.115,,
+1260,4,Cz,3,0.098,,
+1260,4,Cz,4,0.108,,

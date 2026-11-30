@@ -1,0 +1,42 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "MO", "NI", "TI"],
+    "phases": [],
+    "output": "BULK_C_ASSAY_WT_PCT",
+    "conditions": {"P": 101325, "T": 1373.15, "X_C": [0.009558672837, 0.004325954195, 0.002847055555, 0.040941383046, 0.030322799041, 0.022677510223, 0.030851941994, 0.023004237053, 0.01514571461, 0.003200925969, 0.001160605165, 0.001407876242, 0.000972638156, 0.000677282922, 0.000810532844, 0.037517430184, 0.025697933859, 0.015435247665], "X_CR": [0.082163117231, 0.044157532691, 0.083507459436, 0.079559731016, 0.043004588581, 0.081846740388, 0.080396711365, 0.043329162312, 0.082477497304, 0.082690530907, 0.044297913977, 0.083627984786, 0.0828753809, 0.044319349022, 0.08367800984, 0.079843768679, 0.043209698513, 0.082453250101], "X_MO": [0.080245394376, 0.082070629591, 0.04111699026, 0.077702772326, 0.079927782308, 0.040299293621, 0.07852021719, 0.080531030924, 0.040609862594, 0.080760497987, 0.082331540467, 0.041176333936, 0.080941033501, 0.08237137937, 0.041200965025, 0.077980180427, 0.080308997023, 0.040597923876], "X_TI": [0.024077510349, 0.024810334586, 0.02475060693, 0.023314600413, 0.024162541845, 0.024258389772, 0.02355987352, 0.024344906719, 0.024445338538, 0.024232066416, 0.024889209162, 0.024786329195, 0.024286235827, 0.024901252648, 0.024801156019, 0.023397836298, 0.024277784834, 0.024438151959]},
+    "values": [[[0.19, 0.0852, 0.0577, 0.835, 0.61, 0.467, 0.624, 0.46, 0.31, 0.0633, 0.0228, 0.0285, 0.0192, 0.0133, 0.0164, 0.763, 0.515, 0.316]]],
+    "reference": "Bradley (1978), Tables A.2–A.33, pp. 223–242 (PDF pp. 240–259)",
+    "bibtex": "Bradley1978Thesis",
+    "author": "OpenAI assistant (source transcription and reduction)",
+    "comments": "Raw final bulk wt% C on the as-printed analytical standard. Not a phase composition or an activity. X coordinates describe the same bulk specimen, not a tie-line endpoint. A.33 is indexed at the disputed as-printed appendix temperature; see the audit.",
+    "source": {
+        "doi": "10.2172/5004927",
+        "url": "https://inis.iaea.org/records/ra0m7-bbt09/files/9401111.pdf?download=1",
+        "snapshot_sha256": "48845fcd22e12e4cd9b5f8795eef1e48f8bd143b370ea2b68d078cfac6b8eaf8",
+        "locator": "Tables A.2–A.33, pp. 223–242 (PDF pp. 240–259)",
+        "audit": "source-data/Bradley1978-nickel-alloys.md",
+        "raw_table": "source-data/Bradley1978-appendix-A-assays.csv",
+        "runs": "source-data/Bradley1978-appendix-A-runs.csv",
+        "alloys": "source-data/Bradley1978-alloy-compositions.csv",
+        "observations_in_array_order": [
+            {"id": "A.8:4", "run": "A-7783-4", "alloy": "7266", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.9:3", "run": "A-7783-14", "alloy": "7267", "note": "spread printed as 001", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.9:4", "run": "A-7783-14", "alloy": "7268", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.10:2", "run": "A-7783-15", "alloy": "7266", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.10:3", "run": "A-7783-15", "alloy": "7267", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.10:4", "run": "A-7783-15", "alloy": "7268", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.14:2", "run": "A-7783-19", "alloy": "7266", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.14:3", "run": "A-7783-19", "alloy": "7267", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.14:4", "run": "A-7783-19", "alloy": "7268", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.15:2", "run": "A-7783-20", "alloy": "7266", "hold": "small-aliquot analytical problem"},
+            {"id": "A.15:3", "run": "A-7783-20", "alloy": "7267", "hold": "small-aliquot analytical problem"},
+            {"id": "A.15:4", "run": "A-7783-20", "alloy": "7268", "hold": "small-aliquot analytical problem"},
+            {"id": "A.16:2", "run": "A-7783-21", "alloy": "7266", "hold": "small-aliquot analytical problem"},
+            {"id": "A.16:3", "run": "A-7783-21", "alloy": "7267", "hold": "small-aliquot analytical problem"},
+            {"id": "A.16:4", "run": "A-7783-21", "alloy": "7268", "hold": "small-aliquot analytical problem"},
+            {"id": "A.32:6", "run": "A-7783-125", "alloy": "7266", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.32:7", "run": "A-7783-125", "alloy": "7267", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."},
+            {"id": "A.32:8", "run": "A-7783-125", "alloy": "7268", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."}
+        ]
+    }
+}

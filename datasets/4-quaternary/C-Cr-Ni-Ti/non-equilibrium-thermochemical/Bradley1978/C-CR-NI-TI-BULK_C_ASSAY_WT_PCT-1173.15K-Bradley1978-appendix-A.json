@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "NI", "TI"],
+    "phases": [],
+    "output": "BULK_C_ASSAY_WT_PCT",
+    "conditions": {"P": 101325, "T": 1173.15, "X_C": [0.010413048617], "X_CR": [0.085656751639], "X_TI": [0.02415838699]},
+    "values": [[[0.218]]],
+    "reference": "Bradley (1978), Tables A.2–A.33, pp. 223–242 (PDF pp. 240–259)",
+    "bibtex": "Bradley1978Thesis",
+    "author": "OpenAI assistant (source transcription and reduction)",
+    "comments": "Raw final bulk wt% C on the as-printed analytical standard. Not a phase composition or an activity. X coordinates describe the same bulk specimen, not a tie-line endpoint. A.33 is indexed at the disputed as-printed appendix temperature; see the audit.",
+    "source": {
+        "doi": "10.2172/5004927",
+        "url": "https://inis.iaea.org/records/ra0m7-bbt09/files/9401111.pdf?download=1",
+        "snapshot_sha256": "48845fcd22e12e4cd9b5f8795eef1e48f8bd143b370ea2b68d078cfac6b8eaf8",
+        "locator": "Tables A.2–A.33, pp. 223–242 (PDF pp. 240–259)",
+        "audit": "source-data/Bradley1978-nickel-alloys.md",
+        "raw_table": "source-data/Bradley1978-appendix-A-assays.csv",
+        "runs": "source-data/Bradley1978-appendix-A-runs.csv",
+        "alloys": "source-data/Bradley1978-alloy-compositions.csv",
+        "observations_in_array_order": [
+            {"id": "A.23:2", "run": "A-7783-44", "alloy": "7263", "hold": "Extracted residue or source TP flag; bulk assay is not a phase composition."}
+        ]
+    }
+}

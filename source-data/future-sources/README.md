@@ -8,6 +8,13 @@ audited. For a paper covering several systems, cross-link the queues and
 track only the relevant scope in each.
 
 - [C (unary carbon)](C.md)
+- [C–Cr–Fe–Mo–Ni–Ti](C-Cr-Fe-Mo-Ni-Ti.md)
+- [C–Cr–Mo–Ni–Ti](C-Cr-Mo-Ni-Ti.md)
+- [C–Cr–Ni–Ti](C-Cr-Ni-Ti.md)
 - [C–Fe (binary iron–carbon)](C-Fe.md)
 - [C–Fe–Mo (ternary iron–carbon–molybdenum)](C-Fe-Mo.md)
+- [C–Fe–Ni](C-Fe-Ni.md)
+- [C–Mo–Ni–Ti](C-Mo-Ni-Ti.md)
+- [C–Ni](C-Ni.md)
+- [C–Ni–Ti](C-Ni-Ti.md)
 - [Fe (unary iron)](Fe.md)

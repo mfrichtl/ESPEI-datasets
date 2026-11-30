@@ -108,15 +108,12 @@ transformed literature results and model comparisons, not new data.
   JANAF tables for its own reductions. That is not the 1971
   reference archived here.
 
-For a separate Ni-based audit, start with Table 6.1 (pp. 89–90) for
-Bradley's own C–Ni carburization runs, Table 8.1 (p. 132) for C–Ni–Ti,
-and Chapter IX for the Mo- and Cr-bearing alloys. Appendix A identifies
-individual carburization runs and the co-carburized iron standards.
-The alloy assays are new measurements, but the activity scale depends
-on the iron standards and the Smith-based Eq. (3.6), not an independent
-measurement of gas composition. Chapter X's Fe–Ni–C Tables 10.3–10.4
-re-reduce Smith (1960) and Wada et al. (1971). No Ni-based data were
-extracted or added in this audit.
+See the separate [Ni-alloy extraction](Bradley1978-nickel-alloys.md)
+for Bradley's own carburization assays, iron standards, and
+precipitate measurements. The activity scale uses the iron standards
+and the Smith-based Eq. (3.6), not a measurement of gas composition.
+Chapter X's Fe–Ni–C Tables 10.3–10.4 re-reduce Smith (1960) and Wada
+et al. (1971).
 
 Follow the [carbon reference checklist](future-sources/C.md#open)
 and the [Fe–C activity checklist](future-sources/C-Fe.md#fcc-activities-and-solid-boundaries)

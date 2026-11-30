@@ -1,0 +1,32 @@
+{
+    "disabled": false,
+    "components": ["C", "NI", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1173.15, "X_C": [0.00449, 0.00257, 0.00254, 0.00201, 0.002, 0.000782, 0.00141]},
+    "values": [[[0.601, 0.356, 0.356, 0.278, 0.252, 0.11, 0.187]]],
+    "reference": "Bradley (1978), Table 6.1, pp. 89–90 (PDF pp. 118–119)",
+    "bibtex": "Bradley1978Thesis",
+    "author": "OpenAI assistant (source transcription and reduction)",
+    "comments": "Table 6.1 published activities relative to graphite and nickel atomic fractions. Use explicit unary graphite, not stock ESPEI ACR on the alloy component list.",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1173.15, "X_C": 1.0}},
+    "source": {
+        "doi": "10.2172/5004927",
+        "url": "https://inis.iaea.org/records/ra0m7-bbt09/files/9401111.pdf?download=1",
+        "snapshot_sha256": "48845fcd22e12e4cd9b5f8795eef1e48f8bd143b370ea2b68d078cfac6b8eaf8",
+        "locator": "Table 6.1, pp. 89–90 (PDF pp. 118–119)",
+        "audit": "source-data/Bradley1978-nickel-alloys.md",
+        "raw_table": "source-data/Bradley1978-table-6.1.csv",
+        "assays": "source-data/Bradley1978-appendix-A-assays.csv",
+        "runs": "source-data/Bradley1978-appendix-A-runs.csv",
+        "observations_in_array_order": [
+            {"id": "A.23:6", "run": "A-7783-44", "alloy": "Ni-270", "table_6_1_row": 19, "decarburization": false},
+            {"id": "A.24:6", "run": "A-7783-45", "alloy": "Ni-270", "table_6_1_row": 20, "decarburization": false},
+            {"id": "A.24:7", "run": "A-7783-45", "alloy": "Ni-270", "note": "decarburization", "table_6_1_row": 21, "decarburization": true},
+            {"id": "A.25:6", "run": "A-7783-47", "alloy": "Ni-270", "table_6_1_row": 22, "decarburization": false},
+            {"id": "A.26:5", "run": "A-7783-48", "alloy": "Ni-270", "table_6_1_row": 23, "decarburization": false},
+            {"id": "A.27:5", "run": "A-7783-49", "alloy": "Ni-270", "table_6_1_row": 24, "decarburization": false},
+            {"id": "A.28:5", "run": "A-7783-57", "alloy": "Ni-270", "table_6_1_row": 25, "decarburization": false}
+        ]
+    }
+}

@@ -1,0 +1,33 @@
+table,printed_page,pdf_page,run,date_as_printed,T_C_as_printed,duration_h,H2O_ppm,quench,run_note
+A.2,223,240,A-7603-97,4/28/76,1215,40,1.5,Water,no iron standard
+A.3,223,240,A-7603-105,5/4/76,1215,36,1,Cold Zone,no iron standard
+A.4,224,241,A-7603-106,5/6/76,1215,36,1,Cold Zone,
+A.5,225,242,A-7603-118,5/17/76,1215,22,1,Cold Zone,small-aliquot analytical problem
+A.6,226,243,A-7603-121,5/18/76,1215,46,1,Cold Zone,small-aliquot analytical problem
+A.7,227,244,A-7603-123,5/20/76,215,64,1,Cold Zone,Table 8.1 gives 1215 C; no iron standard
+A.8,227,244,A-7783-4,6/16/76,1100,48,1,Cold Zone,
+A.9,228,245,A-7783-14,7/1/76,1100,48,2.5,Cold Zone,
+A.10,228,245,A-7783-15,7/3/76,1100,72,1,Cold Zone,
+A.11,229,246,A-7783-16,7/6/76,1100,48,1,Cold Zone,
+A.12,229,246,A-7783-17,7/8/76,1100,46,1,Cold Zone,
+A.13,230,247,A-7783-18,7/10/76,1100,48,1,Cold Zone,
+A.14,230,247,A-7783-19,7/13/76,1100,48,2,Cold Zone,
+A.15,231,248,A-7783-20,7/16/76,1100,60,2,Cold Zone,small-aliquot analytical problem
+A.16,231,248,A-7783-21,7/16/76,1100,60,2.5,Cold Zone,small-aliquot analytical problem
+A.17,232,249,A-7783-32,7/22/76,1100,85,1,Cold Zone,two opposed iron standards
+A.18,232,249,A-7783-33,7/24/76,1100,60,1,Cold Zone,
+A.19,233,250,A-7783-35,7/29/76,1100,90,1,Cold Zone,
+A.20,233,250,A-7783-36,8/2/76,1215,96,1,Cold Zone,run rejected for nonreproducible carbon analysis
+A.21,234,251,A-7783-37,9/8/76,1215,108,1,Cold Zone,
+A.22,234,251,A-7783-38,9/14/76,1215,60,1,Cold Zone,
+A.23,235,252,A-7783-44,10/9/76,900,108,1,Cold Zone,
+A.24,235,252,A-7783-45,10/16/76,900,132,0.5,Cold Zone,
+A.25,236,253,A-7783-47,10/23/76,900,120,0.5,Cold Zone,
+A.26,236,253,A-7783-48,10/28/76,900,120,0.5,Cold Zone,
+A.27,237,254,A-7783-49,11/3/76,900,120,0.5,Cold Zone,
+A.28,237,254,A-7783-57,11/9/76,900,144,0.5,Cold Zone,
+A.29,238,255,A-7783-116,1/22/77,1215,48,0.5,Cold Zone,
+A.30,239,256,A-7783-120,1/25/77,1215,60,,Cold Zone,water concentration blank in print
+A.31,240,257,A-7783-123,2/8/77,1215,72,0.5,Cold Zone,decarburization
+A.32,241,258,A-7783-125,2/11/77,1100,96,0.5,Cold Zone,decarburization
+A.33,242,259,A-7783-136,2/17/77,990,192,0.5,Cold Zone,decarburization; Tables 6.1 and 8.1 assign 900 C

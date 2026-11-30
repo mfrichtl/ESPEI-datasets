@@ -1,0 +1,36 @@
+{
+    "disabled": true,
+    "components": ["C", "NI", "TI", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1373.15, "X_C": [0.00197679588, 0.004490489102, 0.011362628793, 0.009421405484, 0.010324173907, 0.004080205457, 0.009493388416, 0.008106287469, 0.003238815935, 0.003474290784], "X_TI": [0.024364840753, 0.024303473708, 0.024135703471, 0.024183094751, 0.035833011186, 0.036059085407, 0.035863091284, 0.035913313794, 0.024334030931, 0.036081023649]},
+    "values": [[[0.112352323582, 0.296040174693, 0.709726032346, 0.541814291372, 0.541814291372, 0.211515110401, 0.518666103076, 0.42290760257, 0.190931082907, 0.190931082907]]],
+    "reference": "Bradley (1978), Tables A.1–A.33, pp. 222–242 (PDF pp. 239–259); Eq. (3.6), p. 31 (PDF p. 60)",
+    "bibtex": "Bradley1978Thesis",
+    "author": "OpenAI assistant (source transcription and reduction)",
+    "comments": "Direct iron-standard reduction of single-FCC specimens. Disabled: stock ESPEI cannot resolve the unary graphite reference in these alloy component lists; a supported multicomponent activity workflow has not been established.",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1373.15, "X_C": 1.0, "X_TI": 0.0}},
+    "source": {
+        "doi": "10.2172/5004927",
+        "url": "https://inis.iaea.org/records/ra0m7-bbt09/files/9401111.pdf?download=1",
+        "snapshot_sha256": "48845fcd22e12e4cd9b5f8795eef1e48f8bd143b370ea2b68d078cfac6b8eaf8",
+        "locator": "Tables A.1–A.33, pp. 222–242 (PDF pp. 239–259); Eq. (3.6), p. 31 (PDF p. 60)",
+        "audit": "source-data/Bradley1978-nickel-alloys.md",
+        "raw_table": "source-data/Bradley1978-appendix-A-assays.csv",
+        "runs": "source-data/Bradley1978-appendix-A-runs.csv",
+        "alloys": "source-data/Bradley1978-alloy-compositions.csv",
+        "activity_reduction": {"log10_a_C": "(A_K/T)*y_C + B + D_K/T + log10(y_C), y_C = n_C/n_Fe", "A_K": 3981, "B": -0.8108, "D_K": 2212, "SRM_121B_to_19E": 0.966, "standard_state": "Pure graphite at the same temperature and nominal pressure"},
+        "observations_in_array_order": [
+            {"id": "A.8:1", "run": "A-7783-4", "alloy": "7261", "Fe_assay_rows": ["A.8:6"]},
+            {"id": "A.11:1", "run": "A-7783-16", "alloy": "7261", "Fe_assay_rows": ["A.11:6"]},
+            {"id": "A.12:1", "run": "A-7783-17", "alloy": "7261", "Fe_assay_rows": ["A.12:6"]},
+            {"id": "A.13:1", "run": "A-7783-18", "alloy": "7261", "Fe_assay_rows": ["A.13:7"]},
+            {"id": "A.13:5", "run": "A-7783-18", "alloy": "7068", "Fe_assay_rows": ["A.13:7"]},
+            {"id": "A.14:5", "run": "A-7783-19", "alloy": "7068", "Fe_assay_rows": ["A.14:7"]},
+            {"id": "A.17:5", "run": "A-7783-32", "alloy": "7068", "Fe_assay_rows": ["A.17:3", "A.17:4"]},
+            {"id": "A.19:1", "run": "A-7783-35", "alloy": "7068", "Fe_assay_rows": ["A.19:4"]},
+            {"id": "A.32:1", "run": "A-7783-125", "alloy": "7261", "Fe_assay_rows": ["A.32:11"]},
+            {"id": "A.32:9", "run": "A-7783-125", "alloy": "7068", "Fe_assay_rows": ["A.32:11"]}
+        ]
+    }
+}

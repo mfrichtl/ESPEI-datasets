@@ -143,6 +143,7 @@ for the independent FCC assessment.
 
 ## Ingested (scoped)
 
+- [x] [Bradley (1978), Appendix A iron standards](../Bradley1978-nickel-alloys.md#primary-carburization-records) — 32 standard assays archived disabled. The gas activity was assigned by a Smith-based Fe–C calibration; these standards do not add independent Fe–C activities.
 - [x] [Bradley (1978), thesis gas calibration](../Bradley1978-graphite-calibration.md) — Table 3.1 and Eq. (3.3) archived for CO/CO₂ sensitivity only. No alloy observations or selection changes; the 1980 article remains open.
 - [x] [Lee (1974), FCC activity model and Ellis citation](../Lee1974-austenite.md) — Fig. 1 reuses Ban-ya CO/CO₂ data; none of the figures reproduces Ellis's methane runs. No new dataset.
 - [x] [Ban-ya–Elliott–Chipman (1969)](../Banya1969-austenite.md) — original 1150 °C Table II: 26 heats, 25 enabled activities and one enabled gas-imposed graphite endpoint. Fig. 6 and Table III are disabled evaluations. The 1970 Fig. 8 replot is not independent.

@@ -1,0 +1,12 @@
+alloy_as_printed,run,extraction_row,carburization_h,quench,carburization_weight_change_as_printed,C_wt_percent_by_analysis,extraction_weight_change_g,residue_g,residue_percent,C_wt_percent_of_residue,C_in_residue_wt_percent_of_specimen,C_not_in_residue_wt_percent_of_specimen,note
+Ni,A-7603-132,1,,,,0.0020,0.77753,-.00003,,,,,as received
+Ni,A-7603-121,1,46,Argon,0.041,0.050,0.94700,0.00068,0.072,75.4,0.054,-0.003,
+Ni,A-7603-106,1,36,Argon,0.141,0.147,0.67918,0.00149,0.219,53.4,0.117,0.030,
+Ni,A-7603-106,2,36,Argon,0.11,0.150,0.34883,0.00095,0.27,,,,
+Ni,A-7603-97,1,38,Water,0.128,0.139,0.90901,0.00182,0.20,,,,
+Ni,A-7603-97,2,38,Water,,,0.60160,0.00126,0.21,45.9,0.096,0.043,
+Ni,A-7603-97,3,38,Water,,,0.39749,0.00103,0.26,,,,
+Ni-2.4 at.% Ti,A-7603-97,1,38,Water,0.124,0.140,1.08390,0.00196,0.18,63.5,0.114,0.026,
+Ni-2.4 at.% Ti,A-7603-97,2,38,Water,,,0.40205,0.00120,0.30,,,,
+Ni-2.4 at.% Ti,A-7603-121,1,46,Argon,0.035,0.0383,0.9470,0.00068,0.047,58.3,0.0274,0.011,
+Ni-3.6 at.% Ti,A-7603-106,1,36,Argon,0.066,0.149,0.63558,0.00145,0.228,66.6,0.152,-0.002,footnote e
