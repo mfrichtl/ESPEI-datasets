@@ -1,0 +1,30 @@
+{
+    "disabled": true,
+    "components": ["C"],
+    "phases": ["GRAPHITE"],
+    "conditions": {"P": 101325, "T": [1000, 1100, 1200, 1300, 1400, 1500], "X_C": [1.0]},
+    "output": "LOG10_KP_CO_GRAPHITE",
+    "values": [[[0.238], [1.046], [1.715], [2.278], [2.757], [3.170]]],
+    "reference": "Bradley (1978), Table 3.1, JANAF-based graphite–CO–CO2 log10 K",
+    "bibtex": "Bradley1978Thesis",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Disabled custom reaction reference, not a new experiment or a phase-fitting target. The printed nodes and Eq. (3.3) are one evaluation. Use only as a separate CO/CO2 calibration comparison; not the unrecovered 1980 article.",
+    "source": {
+        "doi": "10.2172/5004927",
+        "url": "https://inis.iaea.org/records/ra0m7-bbt09/files/9401111.pdf?download=1",
+        "snapshot_sha256": "93a3338bb0d66446bbbf76b7c0e7a93b9c11e1cbf2a1bb3da8220cb0d726267e",
+        "locator": "Thesis Table 3.1, printed p. 27 (supplied excerpt PDF p. 2); Eq. (3.3), printed p. 26 (excerpt PDF p. 1).",
+        "raw_table": "source-data/Bradley1978-table-3.1.csv",
+        "audit": "source-data/Bradley1978-graphite-calibration.md",
+        "calibration_bibtex": "JANAF1971",
+        "reaction_stoichiometry": {"C(graphite)": -1, "CO2(g)": -1, "CO(g)": 2},
+        "stored_units": "Dimensionless common logarithm of K for the stated reaction; ideal gases with p° = 1 atm per JANAF second edition, printed p. 3.",
+        "uncertainty": "Table footnote d reports sigma(log10 K) = 0.014 from formation enthalpy and entropy uncertainties assumed temperature independent. Not independent alloy-row uncertainty.",
+        "published_equation": {
+            "formula": "log10 K = A/T + B + C*T",
+            "T_range_K": [1000, 1500],
+            "coefficients": {"A_K": -9137, "B": 9.602, "C_per_K": -0.0002272},
+            "reported_sigma": {"A_K": 4.9, "B": 0.0083, "C_per_K": 0.00000338}
+        }
+    }
+}

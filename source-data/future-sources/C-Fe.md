@@ -9,7 +9,7 @@ for the independent FCC assessment.
 ## FCC activities and solid boundaries
 
 - [ ] Ellis–Davidson–Bodsworth (1963), *J. Iron Steel Inst.* **201**, 582–587 — [Lobo–Geiger FCC](../Lobo1976-austenite.md#citation-and-overlap-audit) [6] / [Ban-ya 1969](../Banya1969-austenite.md#citation-and-overlap-audit) [4]; recover the primary 925 and 1050 °C CH₄/H₂ data or an identifiable point-by-point reproduction, and verify water-vapor control. The primary is unavailable for this review; [Lee (1974)](../Lee1974-austenite.md#no-ellis-measurements-in-the-figures) cites but does not reproduce the runs. Do not use the Lobo Eq. [25] predictions or Ban-ya Model VII as new observations.
-- [ ] [Bradley–Leitnaker–Horne (1980)](https://www.osti.gov/biblio/7150568) — Naraghi [47], secondary FCC calibration sensitivity; trace the reference constants and do not count the reused CO/CO₂ runs twice.
+- [ ] [Bradley–Leitnaker–Horne (1980)](https://www.osti.gov/biblio/7150568) — Naraghi [47], secondary FCC calibration sensitivity. The [1978 thesis calibration](../Bradley1978-graphite-calibration.md) is available; verify the final article's constants and row choices if recovered. Do not count the reused CO/CO₂ runs twice.
 - [ ] Scheil–Schmidt–Wünning (1961), *Arch. Eisenhüttenw.* **32**, 251–260 — [Ban-ya](../Banya1970-austenite.md#citation-and-overlap-audit) [10] / Lobo–Geiger FCC [3]; verify original CO/CO₂ runs and distinguish FCC-only from cementite-buffered results. Ban-ya Figs. 4 and 7 reuse two high-temperature gas points; Poirier also reuses these data.
 - [ ] [Hawkes–Morris (1968), *Trans. Metall. Soc. AIME* **242**, 1083–1089](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html) — Lobo–Geiger FCC [10]; primary electrochemical check independent of gas calibration. Verify the cell reference, temperatures, and phase assignments.
 - [ ] [Bodsworth–Davidson–Atkinson (1968), *Trans. Metall. Soc. AIME* **242**, 1135–1143](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html) — Lobo–Geiger FCC [9]; separate binary from alloy runs and verify overlap in methods and use of Ellis–Davidson–Bodsworth.
@@ -143,6 +143,7 @@ for the independent FCC assessment.
 
 ## Ingested (scoped)
 
+- [x] [Bradley (1978), thesis gas calibration](../Bradley1978-graphite-calibration.md) — Table 3.1 and Eq. (3.3) archived for CO/CO₂ sensitivity only. No alloy observations or selection changes; the 1980 article remains open.
 - [x] [Lee (1974), FCC activity model and Ellis citation](../Lee1974-austenite.md) — Fig. 1 reuses Ban-ya CO/CO₂ data; none of the figures reproduces Ellis's methane runs. No new dataset.
 - [x] [Ban-ya–Elliott–Chipman (1969)](../Banya1969-austenite.md) — original 1150 °C Table II: 26 heats, 25 enabled activities and one enabled gas-imposed graphite endpoint. Fig. 6 and Table III are disabled evaluations. The 1970 Fig. 8 replot is not independent.
 - [x] [Lobo–Geiger austenite (1976), binary](../Lobo1976-austenite.md) — 16 enabled activities, two enabled FCC-side α/γ endpoints, one held phase assignment, and disabled derived comparisons. See [C–Fe–Mo](C-Fe-Mo.md) for the companion scope.
