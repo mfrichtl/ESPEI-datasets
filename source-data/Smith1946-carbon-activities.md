@@ -144,6 +144,10 @@ new Smith measurements. No K is tabulated at 750 or 1200 °C:
 FCC needs a CO/CO₂/graphite reference. The Table IV values are
 too hot to substitute for a methane function over Browning's
 593.65–741.15 K interval.
+The [Wagman reference audit](Wagman1945-smith-graphite-calibration.md)
+archives evaluated 1-atm nodes bracketing both temperatures without
+direct Smith calibrations. These are external reference functions, not
+additional Smith measurements or a change to the historical raw records.
 
 ## Derived activities and phase boundaries
 
