@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "CEMENTITE_D011", "LIQUID"],
+    "output": "EXTRAPOLATED_FCC_SOLUBILITY_X_C",
+    "conditions": {"P": 101325, "T": 1417.15, "X_C": [0.0]},
+    "values": [[[0.085451392563]]],
+    "reference": "Heumann and Große-Wördemann (1959), text, p. 38 (PDF p. 4)",
+    "bibtex": "Heumann1959",
+    "comments": "Authors' extrapolation beyond the five Fig. 6 isotherms; FCC composition only, not independently measured. For eutectics T is the associated cooling arrest.",
+    "source": {
+        "doi": "10.1002/srin.195902819",
+        "snapshot_sha256": "3a8b379e95f27235aeba40fd9530c06c39d29eb3804c088dce242380e0235167",
+        "locator": "text, p. 38 (PDF p. 4)",
+        "raw_table": "source-data/Heumann1959-printed-values.csv",
+        "audit": "source-data/Heumann1959-stable-metastable-equilibria.md",
+        "pressure_convention": "Pressure at the observation was not reported; 101325 Pa is a nominal index only.",
+        "series": "metastable",
+        "observand": "extrapolated_eutectic_FCC",
+        "reported_value": 1.97,
+        "reported_unit": "wt% C"
+    }
+}

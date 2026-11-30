@@ -1,3 +1,5 @@
 # Fe — source checklist
 
+- [ ] [Basinski–Hume-Rothery–Sutton (1955)](https://doi.org/10.1098/rspa.1955.0102) — [Heumann](../Heumann1959-stable-metastable-equilibria.md#citation-audit-and-system-scope) [15]; inspect the primary high-purity Fe lattice expansion, resolving the historical spacing units and phase transitions. Heumann's near-dilute Fe–C lattice value is not a unary measurement.
+- [ ] W. Schmidt (1933), “Über thermische Ausdehnungsmessungen an Eisen mittels Röntgenstrahlen,” *Wechselwirkung zwischen Röntgenstrahlen und Materie in Theorie und Praxis*, Bd. 3, pp. 194–201 — Heumann [14]; recover the proceedings and check the Fe purity and applicable FCC range before comparing to the 1000 °C value.
 - [ ] [Chen–Sundman (2001)](https://doi.org/10.1007/s11669-001-0027-9) — secondary unary Gibbs-energy model cited by Naraghi [14] ([source audit](../Naraghi2014-Fe-C.md#citation-and-overlap-audit)). Useful for tracing the BCC/FCC and liquid reference functions and comparing magnetic and two-state conventions. Compare only; no transfer to installed references.

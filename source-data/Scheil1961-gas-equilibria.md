@@ -222,9 +222,10 @@ explicit reference conversion.
   outline. `Gurry1942`, `Smith1946` (and shared NBS 16d),
   `Heumann1959`, `DunwaldWagner1931` and `Wells1938` are earlier
   sources. Figs. 4–6 replot or interpolate them; no new rows were
-  attributed to them. Fig. 6 differs materially from Heumann's two
-  saturation lines; inspect that primary work and the Wells
-  graphite/eutectoid assignments before use. The independent Smith
+  attributed to them. Fig. 6 reuses the [primary Heumann XRD
+  breakpoints](Heumann1959-stable-metastable-equilibria.md#comparison-and-overlap),
+  with the largest differences on the graphite branch. The Wells
+  graphite/eutectoid assignments are still unaudited. The independent Smith
   1946 foil runs are separate from Scheil's 1959 recalculation.
 - **[6]–[10]**: Neumann–Schenck–Patterson is an alloy-activity review
   (*Gießerei, Techn.-Wiss. Beihefte*, 1959, nos. 23–24).

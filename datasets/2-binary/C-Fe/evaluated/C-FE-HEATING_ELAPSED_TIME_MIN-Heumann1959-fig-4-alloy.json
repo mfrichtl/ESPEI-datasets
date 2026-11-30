@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID", "CEMENTITE_D011"],
+    "output": "HEATING_ELAPSED_TIME_MIN",
+    "conditions": {"P": 101325, "T": [1335.15, 1353.15, 1373.15, 1384.15, 1395.15, 1407.15, 1413.15, 1416.15, 1418.15, 1421.15, 1425.15, 1437.15, 1453.15, 1471.15, 1484.15, 1500.15, 1513.15, 1527.15, 1542.15], "X_C": [0.0]},
+    "values": [[[0.0], [0.26], [0.47], [0.7], [0.96], [1.2], [1.46], [1.72], [1.95], [2.19], [2.42], [2.71], [2.94], [3.23], [3.49], [3.75], [4.01], [4.24], [4.56]]],
+    "reference": "Heumann and Große-Wördemann (1959), Fig. 4, p. 37 (PDF p. 3), open circles",
+    "bibtex": "Heumann1959",
+    "comments": "Thermal-analysis heating trace; plotted elapsed time and temperature, not a Cp, enthalpy, or phase-equilibrium constraint. Phases name the process context only. X_C is an archive index; caption labels the alloy about 4.3 wt% C.",
+    "source": {
+        "doi": "10.1002/srin.195902819",
+        "snapshot_sha256": "3a8b379e95f27235aeba40fd9530c06c39d29eb3804c088dce242380e0235167",
+        "locator": "Fig. 4, p. 37 (PDF p. 3), open circles",
+        "raw_table": "source-data/Heumann1959-fig-4.csv",
+        "audit": "source-data/Heumann1959-stable-metastable-equilibria.md",
+        "pressure_convention": "Pressure at the observation was not reported; 101325 Pa is a nominal index only.",
+        "heating_rate_range_K_per_min": [
+            30,
+            40
+        ]
+    }
+}

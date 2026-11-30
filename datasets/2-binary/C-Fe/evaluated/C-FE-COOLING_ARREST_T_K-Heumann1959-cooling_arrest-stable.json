@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID", "FCC_A1", "GRAPHITE"],
+    "output": "COOLING_ARREST_T_K",
+    "conditions": {"P": 101325, "T": 1425.15, "X_C": [0.0]},
+    "values": [[[1425.15]]],
+    "reference": "Heumann and Große-Wördemann (1959), text, p. 36 (PDF p. 2)",
+    "bibtex": "Heumann1959",
+    "comments": "Cooling arrest at ~10–15 K/min assigned to the named eutectic reaction. Comparison only: no equilibrium temperature uncertainty or coexisting compositions reported.",
+    "source": {
+        "doi": "10.1002/srin.195902819",
+        "snapshot_sha256": "3a8b379e95f27235aeba40fd9530c06c39d29eb3804c088dce242380e0235167",
+        "locator": "text, p. 36 (PDF p. 2)",
+        "raw_table": "source-data/Heumann1959-printed-values.csv",
+        "audit": "source-data/Heumann1959-stable-metastable-equilibria.md",
+        "pressure_convention": "Pressure at the observation was not reported; 101325 Pa is a nominal index only.",
+        "series": "stable",
+        "observand": "cooling_arrest",
+        "reported_value": 1152.0,
+        "reported_unit": "degC",
+        "cooling_rate_range_K_per_min": [
+            10,
+            15
+        ]
+    }
+}

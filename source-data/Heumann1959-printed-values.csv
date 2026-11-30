@@ -1,0 +1,8 @@
+series,observand,T_C,value,unit,printed_page
+stable,cooling_arrest,1152,1152,degC,36
+metastable,cooling_arrest,1144,1144,degC,36
+stable,extrapolated_eutectic_FCC,1152,1.86,wt% C,38
+metastable,extrapolated_eutectic_FCC,1144,1.97,wt% C,38
+stable,extrapolated_eutectoid_FCC,735,0.77,wt% C,38
+saturated,FCC_lattice_parameter,1000,3.659,kX,38
+0.02_wt_pct_C,FCC_lattice_parameter,1000,3.648,kX,38
