@@ -10,6 +10,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 NIST_LEVELS = "https://physics.nist.gov/PhysRefData/Handbook/Tables/irontable5_a.htm"
 NAVE = "https://articles.adsabs.harvard.edu/pdf/1994ApJS...94..221N"
+NAVE_AAS = "https://aasfiles.blob.core.windows.net/files/archive/cdrom/volume4/volume3/apjs/v94/p221"
 NOTE = "source-data/Fe-gas-spectroscopy-and-JANAF.md"
 GAS = "1-unary/Fe/non-equilibrium-thermochemical/GAS"
 JANAF_KEY = "Chase_1998_NISTJAN-Thermoc-Tables"
@@ -65,6 +66,35 @@ def levels():
     )
 
 
+def nave_levels():
+    filename = "Nave1994-FeI-Table1.csv"
+    with (HERE / filename).open(newline="", encoding="utf-8") as stream:
+        rows = list(csv.DictReader(stream))
+    return record(
+        "LEVEL_WAVENUMBER", [0] * len(rows), [float(row["wavenumber_cm-1"]) for row in rows],
+        "cm^-1", "per neutral Fe atom, measured from the ground level", pressure=101325,
+        J=[int(row["J"]) for row in rows],
+        reported_uncertainty=[
+            float(row["reported_error_cm-1"]) if row["reported_error_cm-1"] else None
+            for row in rows
+        ],
+        new_level_flags=[row["new_level_flag"] == "*" for row in rows],
+        reference="Nave et al. (1994), Fe I, Table 1, printed pp. 224–230 (PDF pp. 4–10)",
+        bibtex="NaveEtAl1994FeI",
+        source_url=NAVE,
+        source_snapshot_sha256="6c337186c71be50b65c0333018d300647d79090754bd73b25e6a3f725c334fcf",
+        electronic_table={
+            "url": f"{NAVE_AAS}/table1.dat",
+            "sha256": "566d800c258686159b6745ab36fd52e2c76e348cafca2d3c256d5c77033b8873",
+        },
+        transcription=f"source-data/{filename}",
+        comments="Fixed spectroscopic inputs; stock ESPEI does not fit this observable. "
+        "T=0 and P=101325 Pa are archive indices, not measurement conditions. Row-aligned "
+        "errors are in cm^-1 (null when blank); flags mark levels reported as new in 1994. "
+        "The 148 Handbook levels are a subset; use either edition without pooling.",
+    )
+
+
 def janaf_record(table, locator, output, temperatures, values, units, basis, **kwargs):
     return record(
         output, temperatures, values, units, basis,
@@ -78,6 +108,7 @@ def janaf_record(table, locator, output, temperatures, values, units, basis, **k
 
 def datasets():
     yield f"{GAS}/LEVELS/FE-LEVEL_WAVENUMBER-GAS-NISTHandbook-FeI.json", levels()
+    yield f"{GAS}/LEVELS/FE-LEVEL_WAVENUMBER-GAS-Nave1994-FeI.json", nave_levels()
     gas_rows = [line.split("\t") for line in
                 (HERE / "JANAF-Fe-008-gas.tsv").read_text(encoding="utf-8").splitlines()[2:]]
     for output, col, factor, units, basis in (
