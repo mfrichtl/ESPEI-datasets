@@ -105,6 +105,9 @@ existing records, or revise an approved assessment's input selection.
 
 ## Decide eligibility and validate
 
+- Validate ingestion within `ESPEI-datasets` using the checks below. This
+  repository is independent of the LibreCalphad repositories; do not run
+  their test suites for dataset-only changes.
 - Enable new, source-verified data by default when the observation has a
   defensible reference, state and phase assignment, and a supported
   fitting workflow can use it. Disagreement with a model or with other
