@@ -8,12 +8,13 @@ for the independent FCC assessment.
 
 ## FCC activities and solid boundaries
 
-- [ ] Ellis–Davidson–Bodsworth (1963), *J. Iron Steel Inst.* **201**, 582–587 — [Lobo–Geiger FCC](../Lobo1976-austenite.md#citation-and-overlap-audit) [6] / [Ban-ya 1969](../Banya1969-austenite.md#citation-and-overlap-audit) [4]; recover the primary 925 and 1050 °C CH₄/H₂ data and verify water-vapor control. Do not use the Lobo Eq. [25] predictions or Ban-ya Model VII as new observations.
+- [ ] Ellis–Davidson–Bodsworth (1963), *J. Iron Steel Inst.* **201**, 582–587 — [Lobo–Geiger FCC](../Lobo1976-austenite.md#citation-and-overlap-audit) [6] / [Ban-ya 1969](../Banya1969-austenite.md#citation-and-overlap-audit) [4]; recover the primary 925 and 1050 °C CH₄/H₂ data or an identifiable point-by-point reproduction, and verify water-vapor control. The primary is unavailable for this review; [Lee (1974)](../Lee1974-austenite.md#no-ellis-measurements-in-the-figures) cites but does not reproduce the runs. Do not use the Lobo Eq. [25] predictions or Ban-ya Model VII as new observations.
 - [ ] [Bradley–Leitnaker–Horne (1980)](https://www.osti.gov/biblio/7150568) — Naraghi [47], secondary FCC calibration sensitivity; trace the reference constants and do not count the reused CO/CO₂ runs twice.
 - [ ] Scheil–Schmidt–Wünning (1961), *Arch. Eisenhüttenw.* **32**, 251–260 — [Ban-ya](../Banya1970-austenite.md#citation-and-overlap-audit) [10] / Lobo–Geiger FCC [3]; verify original CO/CO₂ runs and distinguish FCC-only from cementite-buffered results. Ban-ya Figs. 4 and 7 reuse two high-temperature gas points; Poirier also reuses these data.
 - [ ] [Hawkes–Morris (1968), *Trans. Metall. Soc. AIME* **242**, 1083–1089](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html) — Lobo–Geiger FCC [10]; primary electrochemical check independent of gas calibration. Verify the cell reference, temperatures, and phase assignments.
 - [ ] [Bodsworth–Davidson–Atkinson (1968), *Trans. Metall. Soc. AIME* **242**, 1135–1143](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol242.html) — Lobo–Geiger FCC [9]; separate binary from alloy runs and verify overlap in methods and use of Ellis–Davidson–Bodsworth.
 - [ ] Bungardt–Preisendanz–Lehnert (1964), *Arch. Eisenhüttenw.* **35**, 999–1007 — Lobo–Geiger FCC [8]; verify the binary baseline and exclude alloy-specific observations, then trace Poirier's reuse.
+- [ ] Schenck–Frohberg–Jaspert (1965), *Arch. Eisenhüttenw.* **36**, 683–693 — [Lee (1974)](../Lee1974-austenite.md#useful-source-leads-and-overlap) [7]; verify independent binary coverage and overlap with earlier Schenck gas studies before extracting points.
 - [ ] Wells (1938) — [Gurry Fig. 3](../Gurry1942-graphite-solubility.md) / Ban-ya [8]; check the 738 °C graphite eutectoid and 840 °C solvus in the primary work, rather than ingesting the replot. Audit any liquid assignments separately.
 - [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Gurry Fig. 3; verify graphite versus cementite branches and overlap with the differently cited legacy `piwowarsky1929` series.
 - [ ] Smith (1948) — [Smith citation audit](../Smith1959-cementite-solubility.md); identify the original phase and distinguish new observations from reused data.
@@ -125,6 +126,7 @@ for the independent FCC assessment.
 - [ ] Aaronson–Domian–Pound (1966), *Trans. Metall. Soc. AIME* **236**, 753–767 — Ban-ya [20]; Fig. 8 model comparator, not independent activity data. Trace its parameter definition before comparing to a CALPHAD interaction.
 - [ ] McLellan–Garrard–Horowitz–Sprague (1967), *Trans. Metall. Soc. AIME* **239**, 528–535 — Ban-ya [25]; overlapping site-exclusion model. Eq. [29] applies the approach to the same 1150 °C evidence.
 - [ ] [Gallagher–Lambert–Oates (1969), *Trans. Metall. Soc. AIME* **245**, 887–889](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol245.html) — Ban-ya [26]; Fig. 9 replots the Monte Carlo site-blocking result, not an experiment. Compare the configuration and limiting standard before using it.
+- [ ] F. D. Richardson (1953), *J. Iron Steel Inst.* **175**, 33–51 — [Lee (1974)](../Lee1974-austenite.md#useful-source-leads-and-overlap) [35], Fig. 3 entropy triangles. Identify the original observations, derivation and reference before using them; distinct from the Richardson–Dennis liquid activity citation.
 - [ ] [Okamoto (1992)](https://doi.org/10.1007/BF02665767) — Jacob [99]; trace primary stable and metastable equilibrium sources. Assessed Table 1 and the model comparison in Table 2 are not independent data.
 - [ ] [Hallstedt–Djurovic (2009)](https://doi.org/10.1016/j.calphad.2008.09.013) — Jacob [98] and Naraghi; guide for BCC extrapolation and solution stability, not another constraint on the dilute activity fit.
 - [ ] [Ohtani–Hasebe–Nishizawa (1984)](https://doi.org/10.2355/isijinternational1966.24.857) — Jacob [97]; magnetic ferrite-solubility comparator; check shared input with Hasebe (1985), Chipman and Okamoto.
@@ -141,6 +143,7 @@ for the independent FCC assessment.
 
 ## Ingested (scoped)
 
+- [x] [Lee (1974), FCC activity model and Ellis citation](../Lee1974-austenite.md) — Fig. 1 reuses Ban-ya CO/CO₂ data; none of the figures reproduces Ellis's methane runs. No new dataset.
 - [x] [Ban-ya–Elliott–Chipman (1969)](../Banya1969-austenite.md) — original 1150 °C Table II: 26 heats, 25 enabled activities and one enabled gas-imposed graphite endpoint. Fig. 6 and Table III are disabled evaluations. The 1970 Fig. 8 replot is not independent.
 - [x] [Lobo–Geiger austenite (1976), binary](../Lobo1976-austenite.md) — 16 enabled activities, two enabled FCC-side α/γ endpoints, one held phase assignment, and disabled derived comparisons. See [C–Fe–Mo](C-Fe-Mo.md) for the companion scope.
 - [x] [Ban-ya–Elliott–Chipman (1970)](../Banya1970-austenite.md) — 41 raw runs, 33 enabled derived FCC activities, two gas-imposed saturation endpoints, six unreduced 1400 °C runs, and disabled evaluated Table III. The 1969 primary series is tracked separately.
