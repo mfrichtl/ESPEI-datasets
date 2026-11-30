@@ -106,5 +106,5 @@ Reuse `Dick2011`, `Hallstedt2010`, `Umemoto2001`, `Chipman1972`,
 The plotted Andes 1936 paper and Seltz 1940 publication are leads
 to check against the existing thesis/earlier records, not extra
 series here. Dick's primary-reference leads are listed in the
-[README](../README.md#potential-future-sources-for-fe-c).
+[C–Fe source checklist](future-sources/C-Fe.md#cementite-calorimetry-and-formation).
 No fits or model comparisons were run.

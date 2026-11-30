@@ -24,10 +24,33 @@ existing records, or revise an approved assessment's input selection.
   notes when helpful. Identify unresolved, malformed, and likely duplicate
   citations without inventing metadata or treating citation lookup as data
   verification. Every explicit JSON `bibtex` key must resolve uniquely.
-- Add relevant unprocessed references to the README's future-source list
-  with their provenance, the property or range they might constrain, and
-  possible overlap with existing data. Do not promise that a lead contains
-  usable data or encode a secondary summary as a new primary observation.
+
+## Track follow-up sources by system
+
+- For every source audited, flag useful primary **and secondary** references
+  (reviews, compilations, model assessments and reanalyses) in the source
+  note. State why each is useful, what evidence it might share, and whether
+  it is a source guide, a model comparison, or a potential observation.
+  If there are no useful new leads, say so. Do not turn a secondary summary
+  into a new primary observation.
+- Keep one Markdown checklist per system under `source-data/future-sources/`,
+  named with the same alphabetically ordered elements as `datasets/`.
+  Create and index the checklist when you first audit that system. Use one
+  item per paper/edition (or per independently auditable part of a paper),
+  with a DOI or identifying citation, discovery source and locator,
+  expected use, and a concrete caveat or blocker if known. Link shared
+  sources across affected checklists rather than rediscovering them.
+- Keep leads unchecked until the relevant primary paper or secondary
+  assessment itself has been inspected and the scoped outcome documented
+  and validated. On completion, check it off in the same change and link
+  the audit or records, stating whether it supplied observations, disabled
+  comparisons, or no usable new data. Checking a box does not enable a
+  record or authorize fitting. A metadata lookup, legacy JSON, or partial
+  result alone is not completion; keep the unresolved scope visible.
+- At the end of each ingestion batch and at assessment handoffs or when
+  resuming a system, give a short "still to ingest" reminder: link the
+  system checklist, name the next two or three open sources, and call out
+  important blockers. Use the current checklist rather than an old summary.
 
 ## Preserve what was observed
 

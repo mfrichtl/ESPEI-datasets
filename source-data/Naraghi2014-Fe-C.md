@@ -158,7 +158,7 @@ numeric values were transferred from its figures.
    (2014)](https://doi.org/10.1016/j.calphad.2013.12.002) evaluation.
    The latter is a model comparator, not independent liquid data.
 4. **Transition carbides:** [Bhadeshia–Chintha–Lenka
-   (2019)](https://doi.org/10.1080/02670836.2019.1625526) directly
+   (2019)](Bhadeshia2019-transition-carbides.md) directly
    challenges the inferred \(\alpha+\chi\) and \(\alpha+\eta\) fields,
    using a literature review and additional observations. Distinguish
    its reuse of Naraghi's model (Fig. 1) from new evidence. The

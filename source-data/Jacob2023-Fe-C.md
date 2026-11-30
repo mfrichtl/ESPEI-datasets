@@ -89,3 +89,15 @@ Useful next primary audits are Jiang–Carter and Hristova for the
 low-temperature ferrite energy scale, and Dijkstra alongside Hasebe and
 Lindstrand for the graphite-suppressed ferrite solvus. Neither replaces
 the planned audit of primary FCC activity data.
+
+Useful secondary follow-ups are Okamoto [99] for tracing the original
+stable and metastable boundaries, Hallstedt–Djurovic [98] for testing BCC
+interstitial extrapolation, and Ohtani–Hasebe–Nishizawa [97] for a
+magnetic ferrite-solubility comparison. For the separate transformation
+review, `Palumbo2008Martensite` [2] discusses inferred \(T_0\); the DOI
+printed by Jacob (`10.1016/j.calphad.2008.06.005`) resolves to an
+unrelated paper. The review is [10.1016/j.calphad.2008.08.006](https://doi.org/10.1016/j.calphad.2008.08.006).
+`LeachEtAl2019` [3] separates binary Fe–C bainite trends from
+alloying effects while reusing published transformation starts. See the
+[C–Fe checklist](future-sources/C-Fe.md#secondary-guides-and-comparator-assessments)
+for status and intended use.

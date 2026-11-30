@@ -1,0 +1,33 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["CEMENTITE_D011"],
+    "conditions": {"P": 101325, "T": [673.15, 573.15], "X_C": [0.07028758818987278]},
+    "output": "VOL_FRAC_AFTER_TEMPERING",
+    "values": [[[0.237], [0.24]]],
+    "reference": "Bhadeshia, Chintha and Lenka (2019), post-temper XRD on samples A and B",
+    "bibtex": "BhadeshiaChinthaLenka2019",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Primary Rietveld cementite volume fractions in specimens from one melt after separate finite-time treatments. Custom comparison-only processing observable, not an ESPEI equilibrium, phase-presence or thermochemical fit target. The phase label identifies the measured phase, not a calculation phase set.",
+    "source": {
+        "doi": "10.1080/02670836.2019.1625526",
+        "snapshot_sha256": "3d2aacc6d697f628bb42b03540e49b818c960e7600547a3ed72159a96f1ef8a5",
+        "locator": "Section 4, printed p. 1304 (PDF p. 4); Figs. 4–5, printed p. 1303 (PDF p. 3). Fig. 3 crosses replot the same two specimens.",
+        "audit": "source-data/Bhadeshia2019-transition-carbides.md",
+        "units": "dimensionless cementite volume fraction of the specimen, not mass or mole fraction",
+        "sample": ["A", "B"],
+        "reported_volume_fraction_plus_minus": [0.001, 0.002],
+        "uncertainty_convention": "As printed; no confidence level stated.",
+        "bulk_carbon_wt_pct": 1.60,
+        "composition": "Bulk composition of the chemically analyzed shared melt. X_C=(w_C/M_C)/(w_C/M_C+(1-w_C)/M_Fe), w_C=0.016, M_C=12.011 and M_Fe=55.845 g/mol. This is not the composition of a phase.",
+        "tempering_temperature_degC": [400, 300],
+        "tempering_duration_h": [406, 295],
+        "temperature": "T indexes the heat treatment (degC + 273.15), not the unreported XRD measurement temperature.",
+        "pressure": "Not reported. P=101325 Pa is a nominal storage condition only, not experimental pressure or a correction.",
+        "austenitization_degC": 1120,
+        "austenitization_h": 1,
+        "quench": "Water, then liquid nitrogen",
+        "liquid_nitrogen_duration_h": [27, 36],
+        "chi_carbide": "Not detected in either sample; no detection limit or zero fraction assigned."
+    }
+}

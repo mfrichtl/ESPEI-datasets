@@ -216,7 +216,7 @@ series. The 0 K values must be distinguished by carbon reference
 and zero-point treatment; the shifted static value is not an
 independent constraint alongside Hallstedt's corrected static result.
 The 200 K-aligned free-energy curves do not supply an absolute anchor.
-See the [README source leads](../README.md#potential-future-sources-for-fe-c)
+See the [C–Fe source checklist](future-sources/C-Fe.md)
 for unprocessed references.
 
 ## Darken and Gurry (1951), Tables I–IV and Fig. 5

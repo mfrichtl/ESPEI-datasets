@@ -1,0 +1,143 @@
+# C–Fe — source checklist
+
+The open items are leads for source review, not selected fitting inputs.
+Read the [cementite source audit](../C-Fe-cementite.md) and
+[Naraghi follow-ups](../Naraghi2014-Fe-C.md#most-useful-follow-ups)
+for details on shared evidence. The first section is the current priority
+for the independent FCC assessment.
+
+## FCC activities and solid boundaries
+
+- [ ] [Ban-ya–Elliott–Chipman (1970)](https://doi.org/10.1007/BF02900248) — Jacob Fig. 17 / Naraghi Fig. 3. Recover primary gas runs; distinguish them from legacy Fig. 8 curve samples and audit the Table 3 limits for shared eutectic evidence.
+- [ ] [Lobo–Geiger austenite (1976)](https://doi.org/10.1007/BF02658821) — ferrite paper Ref. 18; verify binary FCC activities and austenite-side limits, shared methane calibration, and any extrapolations. The [ternary scope](C-Fe-Mo.md) is tracked separately.
+- [ ] Smith (1946), full FCC reduction — extend the [raw-run audit](../Smith1946-carbon-activities.md) to a validated FCC selection. Separate gas/calibration groups and the 800 °C phase-constrained rows from stable graphite tie lines.
+- [ ] [Bradley–Leitnaker–Horne (1980)](https://www.osti.gov/biblio/7150568) — Naraghi [47], secondary FCC calibration sensitivity; trace the reference constants and do not count the reused CO/CO₂ runs twice.
+- [ ] Wells (1938) — [Gurry Fig. 3](../Gurry1942-graphite-solubility.md); check the 738 °C graphite eutectoid and 840 °C solvus in the primary work, rather than ingesting the replot. Audit any liquid assignments separately.
+- [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Gurry Fig. 3; verify graphite versus cementite branches and overlap with the differently cited legacy `piwowarsky1929` series.
+- [ ] Smith (1948) — [Smith citation audit](../Smith1959-cementite-solubility.md); identify the original phase and distinguish new observations from reused data.
+- [ ] Smith (1953) — Smith citation audit; verify phase and calibration.
+- [ ] Smith (1962) — Smith citation audit; isolate the new observations and check calibration reuse.
+- [ ] Heumann–Große-Wördemann (1959) — Smith citation audit; check activity reference and precipitate stress.
+- [ ] Smith–Darken (1959), primary eutectoid evaluation — Smith citation audit / Naraghi [77]; separate the invariant from Smith's FCC–cementite solvus results and later replots.
+- [ ] Schenck–Kaiser (1960), *Arch. Eisenhüttenw.* **31**, 227–235 — Smith/Chipman/Swartz source trail; confirm phase and reference conventions.
+- [ ] Gurry–Christakos–Stricker — Swartz citation; identify primary evidence and any overlap with Gurry or the Smith calibration.
+
+## Ferrite and gas-reference checks
+
+- [ ] [Dunn–McLellan (1971)](https://doi.org/10.1007/BF02664239) — Jacob Fig. 14 and Lobo's re-reduction; check original gas quotients, foil-dependent blanks, phase, and supersaturation.
+- [ ] [Hasebe–Ohtani–Nishizawa (1985)](https://doi.org/10.1007/BF02814843) — Jacob Figs. 13 and 16; distinguish measured ferrite-side branches from evaluations and check overlap with their earlier assessment.
+- [ ] [Lindstrand (1955)](https://doi.org/10.1016/0001-6160(55)90130-9) — Jacob Fig. 16(b); audit elastic relaxation as a derived ferrite solubility and verify the precipitate assignments.
+- [ ] [Dijkstra (1949)](https://doi.org/10.1007/BF03398106) — Jacob Fig. 16(b) and Swartz; distinguish precipitation kinetics from inferred α/θ solubility and Chipman's reuse.
+- [ ] [Stanley (1949)](https://doi.org/10.1007/BF03398933) — Lobo/Naraghi; check the primary ferrite-side carbon profiles and phase assignment.
+- [ ] Schürmann–Schmidt–Tillmann (1967) — Lobo [8]; check ferrite phase and graphite reference.
+- [ ] [Jiang–Carter (2003)](https://doi.org/10.1103/PhysRevB.67.214103) — Jacob Fig. 15 uses the 0 K ferrite DFT; check supercell, magnetic state, and carbon reference per mol C versus per mol atoms. FCC high-spin results are not paramagnetic FCC measurements.
+- [ ] [Hristova et al. (2011)](https://doi.org/10.1016/j.commatsci.2010.11.006) — Jacob Fig. 15; identify the stress-free bulk DFT case and separate strain and grain-boundary configurations.
+- [ ] [Dünwald–Wagner (1931)](https://doi.org/10.1002/zaac.19311990132) — Smith citations; verify raw gas/solid quotients and phase.
+- [ ] [Bramley–Lord (1932)](https://doi.org/10.1039/JR9320001641) — Smith citations; verify methane/CO calibration and phase.
+- [ ] Johansson–von Seth — Smith's gas/solid citation trail; recover original pressures and reference.
+- [ ] Becker — Smith's gas/solid citation trail; identify the primary data and phase.
+- [ ] Takahashi — Smith's gas/solid citation trail; identify the original activity convention.
+- [ ] [Schenck–Kurzen–Wesselkock](https://doi.org/10.1002/zaac.19312030118) — Smith's gas/solid citation trail; verify phase and overlap with earlier Schenck runs.
+
+## High-temperature and invariant checks
+
+- [ ] [Chicco–Thorpe (1982)](https://doi.org/10.1007/BF02645513) — Naraghi [64]; audit the metastable eutectic temperature and distinguish it from liquid–cementite solubility and FCC/liquid observations.
+- [ ] [Chicco–Thorpe (1983)](https://doi.org/10.1007/BF02651629) — Naraghi [78]; distinguish new FCC solidus measurements from repeated points.
+- [ ] Benz–Elliott (1961), Table IV — legacy Fe–C sources; verify measured austenite solidus and do not count the sketched liquid–cementite branch.
+- [ ] Adcock (1937), *J. Iron Steel Inst.* **135**, 281–292 — Jacob [112]; verify δ-region phases, temperature scales and overlap with Chipman.
+- [ ] Buckley–Hume-Rothery (1960), *J. Iron Steel Inst.* **196**, 403–406 — Jacob [113]; primary peritectic-side boundaries, distinct from 1963.
+- [ ] Buckley–Hume-Rothery (1963), *J. Iron Steel Inst.* **201**, 227–232 — Ban-ya [12]; distinguish original liquid/graphite evidence from legacy digitization.
+- [ ] Cahill–Kirshenbaum–Grosse (1964), *Trans. ASM* **57**, 417–426 — Naraghi [86]; high-temperature liquid/graphite solubility, not cementite.
+- [ ] von Neumann–Schenck (1959), *Arch. Eisenhüttenw.* **30**, 477 — legacy liquid review; verify phases and measured versus extrapolated boundaries.
+- [ ] Richardson–Dennis (1953), *Trans. Faraday Soc.* **49**, 171–180 — Naraghi [91]; verify original liquid activities and reference before reusing legacy thermochemical reductions.
+- [ ] Ruer–Goerens (1917), *Ferrum* **14**, 161 — Darken–Gurry Table II; separate stable and metastable eutectic and heating versus cooling.
+- [ ] Kasé (1930), *Sci. Repts. Tohoku Imp. Univ.*, ser. 1, **19**, 17 — Darken–Gurry Table II / Epstein; check paired eutectic compositions and temperatures against the primary paper. The preliminary Darken–Filer citation remains unresolved; Gurry's 1135 °C extrapolation is not a measurement.
+
+## Cementite calorimetry and formation
+
+- [ ] Näser (1934), *Mitt. Kaiser-Wilhelm-Inst. Eisenforschg.* **16**, 207–210 — Hallstedt [12] / Dick [49]; recover the original Cp intervals and specimen corrections.
+- [ ] Seltz–McDonald–Wells (1940), *Trans. AIME* **140**, 263–278 — Naraghi [61]; verify the legacy numbers against the reprint of the 1939 paper, not a second series.
+- [ ] Andes (1936), Iowa State College **11**, 26–28 — Naraghi [62]; verify overlap with the 1935 thesis before treating any points as new.
+- [ ] [Umemoto et al. companion](https://doi.org/10.1007/s11661-001-0024-y) — Cp source audit Ref. 5; check specimen and conditions against Fig. 3(d) and the existing undoped subset.
+- [ ] Umino (1926), *Sci. Repts. Tohoku Imp. Univ.*, ser. 1, **15**, 331 — Darken–Gurry; recover quench enthalpy intervals and alloy corrections.
+- [ ] Umino (1935), same journal **23**, 665 — Darken–Gurry; check whether any high-T enthalpies are independent of the earlier series.
+- [ ] Kelley, Bulletin 476 (1949) — Darken–Gurry; secondary high-T compilation reusing Umino and Näser, not another Cp dataset.
+- [ ] Kelley, Bulletin 407 (1937) — Browning [8] and Naraghi Fig. 12; trace shared heat-capacity and carbide equilibrium reductions, not an independent anchor.
+- [ ] Darken–Smith (1951) — Darken–Gurry; check shared unary references, not new cementite thermochemistry.
+- [ ] Näser (1934), vol. **16**, p. 1 — historical formation energy, distinct from the p. 207 calorimetry.
+- [ ] [Schwarz–Ulich (1936)](https://doi.org/10.1002/srin.193600794) — historical formation energy; check overlap with Näser.
+- [ ] [Lee–Simkovich (1988)](https://doi.org/10.1007/BF02645214) — Naraghi Fig. 12; verify method/references and reuse of Browning before comparing values.
+- [ ] Watasé (1933), *J. Chem. Soc. Japan* **54**, 110–132 — Browning [12a] / Chipman [49]; distinct from the audited 1930 paper; verify carbide and reaction.
+- [ ] [Schenck (1927)](https://doi.org/10.1002/zaac.19271640111) — Browning [13]; investigate the reported disagreement after checking reaction and phase.
+- [ ] [Maxwell–Hayes (1926)](https://doi.org/10.1021/ja01414a005) — Watasé Table 1; confirm composition and gas-equilibrium basis.
+- [ ] [Yap–Liu (1932)](https://doi.org/10.1039/tf9322800788) — related gas/solid lead; check relation to the Watasé/Maxwell–Hayes evidence.
+- [ ] [Roth's longer 1929 paper](https://doi.org/10.1002/srin.192901296) — [Roth audit](../Roth1929-carbides.md); resolve reference temperature and corrections without double-counting the short communication.
+- [ ] Campbell (1901), *J. Iron Steel Inst.* **59**, 211–228 — [Watasé Table 1](../Watase1930-cementite.md#citation-audit); verify product and combustion corrections.
+- [ ] [Schenck–Semiller–Falcke (1907)](https://doi.org/10.1002/cber.19070400268) — Watasé Table 1; recover the original phase and reference.
+- [ ] [Baykoff (1911)](https://doi.org/10.1051/metal/191108040315) — Watasé Table 1; verify original energy basis.
+- [ ] [Ruff–Gersten (1912)](https://doi.org/10.1002/cber.19120400112) — Watasé Table 1; check overlap with 1913.
+- [ ] [Ruff–Gersten (1913)](https://doi.org/10.1002/cber.19130460158) — Watasé Table 1; check overlap with 1912.
+- [ ] Brodie–Jennings–Hayes (1926), *Trans. Am. Soc. Steel Treat.* **10**, starting at 615 — [Watasé Table 1](../Watase1930-cementite.md#citation-audit); verify the original result and its reduction.
+- [ ] Yermilov (1911) — Watasé Table 1; recover primary assignment and units.
+- [ ] Schenck (1926) — Watasé Table 1; recover primary assignment; do not turn “no measurable heat” into a zero target.
+- [ ] [Jang–Kim–Bhadeshia (2009)](https://doi.org/10.1016/j.commatsci.2008.08.022) — Dick Table I and Bhadeshia [7]; check carbon references/zero-point convention and shared pure-cementite calculations with Refs. [8–9].
+- [ ] [Jang–Kim–Bhadeshia (2010)](https://doi.org/10.4028/www.scientific.net/MSF.638-642.3319) — Bhadeshia [8]; trace the pure-cementite calculations and check reuse of their 2009 result.
+- [ ] [Kim et al. (2010)](https://doi.org/10.4028/www.scientific.net/MSF.654-656.47) — Bhadeshia [9]; same compiled energy row as Jang; check shared calculations.
+- [ ] [Henriksson et al.](https://doi.org/10.1063/1.3026175) — Dick Table I; compare only on matched reference and zero-point conventions.
+- [ ] [Fang et al. (2009)](https://doi.org/10.1103/PhysRevB.80.224108) — Dick Table I; verify method and overlap with later Fang calculations.
+- [ ] [Wood et al.](https://doi.org/10.1107/S0021889803024695) — Dick Figs. 1–2; cementite structure, not Cp.
+- [ ] [Vočadlo et al.](https://doi.org/10.1016/S0012-821X(02)00839-7) — Dick Figs. 1–2; structural comparison, not Cp.
+- [ ] [Reed–Root](https://doi.org/10.1016/S1359-6462(97)00438-7) — Dick Figs. 1–2; verify magnetic conditions and sample composition.
+- [ ] [Duman et al.](https://doi.org/10.1063/1.1803634) — Dick Figs. 1–2; verify magnetic conditions and sample composition.
+
+## Transition carbides and tempering (separate from the solution fits)
+
+- [ ] [Schneider–Inden (2001)](https://doi.org/10.1002/srin.200100158) — Naraghi [97]; audit the separate 773 K χ carburization constraint without reusing Browning as new evidence.
+- [ ] [Nagakura et al. (1983)](https://doi.org/10.1007/BF02670441) — Naraghi's adopted kinetic constraints; recover original phases, times and compositions before use; check links to the same group's later TEM.
+- [ ] [Ma et al. (1983)](https://doi.org/10.1007/BF02659852) — Bhadeshia Table 3 [18]; audit χ versus χ+θ assignments at finite tempering times, distinguishing TEM and Mössbauer results.
+- [ ] [Nakamura–Mikami–Nagakura (1985)](https://doi.org/10.2320/matertrans1960.26.876) — Bhadeshia Table 3 [19]; trace χ-to-θ evidence and overlap with Nagakura (1983).
+- [ ] [Hirotsu–Nagakura (1972)](https://doi.org/10.1016/0001-6160(72)90020-X) — Bhadeshia Table 3 [20]; verify η indexing and state.
+- [ ] [Williamson et al. (1979)](https://doi.org/10.1007/BF02811991) — Bhadeshia Table 3 [21]; verify η assignment and relation to Jack's historical work.
+- [ ] Jack (1951), *J. Iron Steel Inst.* **169**, 26–36 — Bhadeshia Table 3 [22]; ε and θ from different treatments of the same source family.
+- [ ] Austin–Schwartz (1952), *Proc. ASTM* **52**, 592–596 — Bhadeshia Table 3 [23]; verify which observations are bainite versus tempered martensite and keep the ε and θ conditions distinct.
+- [ ] [Okamoto–Oka (1985)](https://doi.org/10.1007/BF02670425) — Bhadeshia Table 3 [24]; identify ε and distinguish precipitation from transformation kinetics.
+- [ ] [Murphy–Whiteman (1970)](https://doi.org/10.1007/BF02811763) — Bhadeshia Table 3 [25]; verify ε assignment in twinned martensite.
+- [ ] [Langer (1968)](https://doi.org/10.1179/030634568790443495) — Bhadeshia Table 3 [26]; check very dilute ferrite precipitation and any missing low-temperature history or detection limit.
+- [ ] [Leslie–Fisher–Sen (1959)](https://doi.org/10.1016/0001-6160(59)90133-6) — Bhadeshia Table 3 [27]; audit low-carbon α-iron precipitate identity and finite-time limitations.
+- [ ] [Fang–van Huis–Zandbergen (2011)](https://doi.org/10.1016/j.scriptamat.2010.08.048) — Bhadeshia Table 2 [12]; audit χ, η and θ static energies, structure, reference and basis; check shared calculations with Fang et al. (2010).
+- [ ] [Fang et al. (2010)](https://doi.org/10.1103/PhysRevLett.105.055503) — Bhadeshia [17]; check finite-T magnetic/vibrational contributions and the comparison basis behind the quoted crossing, not a measured invariant.
+- [ ] [Hofer–Cohn–Peebles (1949)](../Browning1950-cementite.md#citation-audit) — Browning [18]; distinguish the historical carbide forms before identifying the archived “Fe₂C.”
+- [ ] Hägg — Browning [2b]; verify phase identity in the original before reassigning the historical “Fe₂C.”
+- [ ] Kummer–Browning–Emmett (1948), *J. Chem. Phys.* **16**, 739 — Browning [15]; overlapping early reduction, not a second run set.
+
+## Secondary guides and comparator assessments
+
+- [ ] [Okamoto (1992)](https://doi.org/10.1007/BF02665767) — Jacob [99]; trace primary stable and metastable equilibrium sources. Assessed Table 1 and the model comparison in Table 2 are not independent data.
+- [ ] [Hallstedt–Djurovic (2009)](https://doi.org/10.1016/j.calphad.2008.09.013) — Jacob [98] and Naraghi; guide for BCC extrapolation and solution stability, not another constraint on the dilute activity fit.
+- [ ] [Ohtani–Hasebe–Nishizawa (1984)](https://doi.org/10.2355/isijinternational1966.24.857) — Jacob [97]; magnetic ferrite-solubility comparator; check shared input with Hasebe (1985), Chipman and Okamoto.
+- [ ] [Ågren (1979)](https://doi.org/10.1007/BF02811728) — Jacob [96]; historical solution reference and phase-diagram comparison, not primary data.
+- [ ] Gustafson (1985), *Scand. J. Metall.* **14**, 259–267 — Jacob [36] / Naraghi [4]; audit original model and data overlap before invoking derived MatCalc parameters as the original baseline.
+- [ ] [Shubhank–Kang (2014)](https://doi.org/10.1016/j.calphad.2013.12.002) — Naraghi [92]; high-temperature liquid and δ comparator, not new measurements.
+- [ ] [Bhadeshia, *Cementite* (2020; online 2019)](https://doi.org/10.1080/09506608.2018.1560984) — Bhadeshia [16]; guide to heat capacity, magnetism, and unresolved energetics. Trace reused Hallstedt and primary measurements.
+- [ ] [Jack & Jack (1973)](https://doi.org/10.1016/0025-5416(73)90055-4) — Bhadeshia [2]; map early carbide nomenclature and indexing to primary diffraction studies; check overlap with Jack (1951).
+- [ ] [Canale et al. (2008)](https://doi.org/10.1504/IJMMP.2008.022033) — Bhadeshia [30]; limitations of time–temperature parameters, not an equilibrium or additional tempering series.
+- [ ] [Bhadeshia solid-state review (2026)](https://doi.org/10.1007/s13632-026-01362-y) — Naraghi-audit follow-up; include the [Table 1 correction](https://doi.org/10.1007/s13632-026-01402-7); check reuse of Naraghi and the 2019 review.
+- [ ] [Palumbo (2008)](https://doi.org/10.1016/j.calphad.2008.08.006) — Jacob [2] gives a wrong DOI; use this martensite review for the limitations of inferred \(T_0\).
+- [ ] [Leach et al. (2019)](https://doi.org/10.1007/s11661-019-05371-1) — Jacob [3]; separate binary Fe–C bainite trends from alloying effects and trace the primary starts; not a direct \(T_0\) measurement.
+- [ ] [van Bohemen (2012)](https://doi.org/10.1179/1743284711Y.0000000097) — Jacob Fig. 19 [105]; trace the multicomponent \(B_s\) rows to their original source; do not infer binary equilibrium from the reanalysis.
+
+## Ingested (scoped)
+
+- [x] [Smith (1946), raw gas runs and binary BCC reductions](../Smith1946-carbon-activities.md) — original quotients, censored data and blanks retained; FCC selection remains open above.
+- [x] [Lobo–Geiger ferrite (1976), Table I](../Lobo1976-ferrite.md) — verified binary activities and boundary assignments; see [C–Fe–Mo](C-Fe-Mo.md) for its ternary tables.
+- [x] [Wagman et al. (1945)](../Wagman1945-smith-graphite-calibration.md) — relevant gas calibration transcribed; comparison/reference records rather than another alloy observation set.
+- [x] [Rossini et al. (1947), methane reference](../methane-formation-gibbs.md) — NBS Circular 461 Table 1x methane subrange for Browning; no claim of a full circular audit.
+- [x] [Gurry (1942)](../Gurry1942-graphite-solubility.md) — three sealed-tube graphite points separated from toluene and replots. The legacy `gurry142` remains unsuitable for a new audited graphite fit.
+- [x] [Smith (1959), FCC cementite solvus](../Smith1959-cementite-solubility.md) — primary and derived information separated; distinct from Smith–Darken.
+- [x] [Darken–Gurry (1951)](../DarkenGurry1951-cementite.md) — evaluated cementite curves and solid solvi archived; Table IV graphite column reuses Wells, Gurry and Smith.
+- [x] [Browning–DeWitt–Emmett (1950)](../Browning1950-cementite.md) — carbide gas equilibria archived; Table I phase assignment still held and tracked through Hägg/Hofer above.
+- [x] [Mazur–Zacharko (1969)](../Mazur1969-cementite.md) — 2–20 K inferred Cp and related integral properties archived disabled; the dedicated model assessment is not source ingestion.
+- [x] [Dick et al. (2011)](../Dick2011-cementite.md) — theoretical comparisons, not new Cp coverage in the 20–68 K or high-T gaps.
+- [x] [Naraghi et al. (2014)](../Naraghi2014-Fe-C.md) — model and five disabled model temperatures, not measurements.
+- [x] [Jacob et al. (2023), binary Fe–C](../Jacob2023-Fe-C.md) — verified model expressions and refs, no new measurement records.
+- [x] [Bhadeshia–Chintha–Lenka (2019)](../Bhadeshia2019-transition-carbides.md) — two primary tempering observations archived disabled; literature tables retained as secondary evidence.
