@@ -2,8 +2,12 @@
 
 ## Open
 
-- [ ] [Lobo–Geiger austenite (1976)](https://doi.org/10.1007/BF02658821) — Ref. 18 of the ferrite paper; audit the ternary FCC activities and phase limits. Verify foil versus partitioned compositions and shared methane calibration before pooling. See also the [binary scope](C-Fe.md#fcc-activities-and-solid-boundaries).
+- [ ] [Wada, Wada, Elliott & Chipman (1972)](https://doi.org/10.1007/BF02652854) — [Lobo–Geiger FCC](../Lobo1976-austenite.md#citation-and-overlap-audit) [14]; primary CH₄/H₂ series and carbide limits. Verify the 848 °C overlap, use the Fe–Mo–C subset, and separate measured activities from evaluated interaction coefficients and carbide assignments.
+- [ ] Greenbank (1971), *J. Iron Steel Inst.* **209**, 986–990 — Lobo–Geiger FCC [13]; check the 975–1125 °C Fe–Mo–C primary gas data and their graphite standard; distinguish the separate Cr and W subsets.
+- [ ] Nishizawa (1967), Swedish Council for Applied Research Report 4602 — Lobo–Geiger FCC [11]; recover the 1000 °C CH₄/H₂ data and distinguish Fe–Mo observations from the other alloy systems and derived slopes.
+- [ ] Bungardt et al. (1969), *DEW-Techn. Ber.* **9**, 439–462 — Lobo–Geiger FCC [12]; verify Fe–Mo results at 1000 and 1100 °C, gas references, and overlap (if any) with the distinct Bungardt (1964) study on the [binary checklist](C-Fe.md#fcc-activities-and-solid-boundaries).
 
 ## Ingested (scoped)
 
+- [x] [Lobo–Geiger austenite (1976), ternary](../Lobo1976-austenite.md) — one enabled FCC-side α/γ point, 23 held FCC activities and disabled derived comparisons. The stock ESPEI graphite-reference problem applies to these activities too. See also the [binary scope](C-Fe.md#ingested-scoped).
 - [x] [Lobo–Geiger ferrite (1976), Tables II–III and VI–VIII](../Lobo1976-ferrite-C-Fe-Mo.md) — raw tables, measured ferrite-side boundaries, derived comparisons and held activities. Stock ESPEI's ternary graphite reference still blocks automatic use of the archived activities.

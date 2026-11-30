@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1121.15, "X_C": [0.009414862228]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1121.15, "X_C": 1.0}},
+    "values": [[[0.169]]],
+    "reference": "Lobo and Geiger (1976), austenite Table I, 848 °C phase assignment held",
+    "bibtex": "LoboGeiger1976Austenite",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Fig. 1 marks a boundary at this composition and gas ratio; Fig. 2 shows the point on the FCC curve without a boundary marker and p. 1359 lists only 813 and 800 °C for binary boundaries. FCC is the authors' tabular heading, not a resolved single-phase assignment here. Exclude from activity and ZPF use.",
+    "source": {
+        "doi": "10.1007/BF02658821",
+        "snapshot_sha256": "efe237b45d1dfc1e3e897f094fc2e73032873de5d7bfe0088fdd8e5851ac2320",
+        "locator": "Table I and Fig. 1, p. 1360 (PDF p. 2), 848 °C row 5; Fig. 2, p. 1361 (PDF p. 3); Table III, p. 1363 (PDF p. 5).",
+        "raw_table": "source-data/Lobo1976-austenite-table-I.csv",
+        "audit": "source-data/Lobo1976-austenite.md",
+        "rows_within_isotherm": [5],
+        "calibration_bibtex": "ElliottGleiser1960"
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MO", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1056.15,
+        "X_C": [0.034361002077, 0.031753161176, 0.028733862803, 0.022066430144, 0.035427948173, 0.032418053456, 0.026174853317],
+        "X_MO": [0.002703133833, 0.002710434018, 0.002718886004, 0.002737550291, 0.006543992574, 0.006564412747, 0.006606768790]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1056.15, "X_C": 1.0, "X_MO": 0.0}},
+    "values": [[[0.869, 0.782, 0.695, 0.521, 0.869, 0.782, 0.608]]],
+    "reference": "Lobo and Geiger (1976), austenite Table I, Fe–Mo alloys at 783 °C",
+    "bibtex": "LoboGeiger1976Austenite",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Printed activities at paired X_C and inferred X_MO. Disabled because the stock ESPEI ternary activity workflow cannot evaluate the unary graphite reference; use a separately evaluated unary reference in a later assessment. No measured Mo partitioning.",
+    "source": {
+        "doi": "10.1007/BF02658821",
+        "snapshot_sha256": "efe237b45d1dfc1e3e897f094fc2e73032873de5d7bfe0088fdd8e5851ac2320",
+        "locator": "Table I, Fe–Mo columns, p. 1360 (PDF p. 2), 783 °C; Figs. 3–4, p. 1361 (PDF p. 3).",
+        "raw_table": "source-data/Lobo1976-austenite-table-I.csv",
+        "audit": "source-data/Lobo1976-austenite.md",
+        "rows_by_nominal_Mo_wt_percent_in_array_order": {"0.48": [1, 2, 3, 5], "1.16": [1, 2, 4]},
+        "calibration_bibtex": "ElliottGleiser1960"
+    }
+}

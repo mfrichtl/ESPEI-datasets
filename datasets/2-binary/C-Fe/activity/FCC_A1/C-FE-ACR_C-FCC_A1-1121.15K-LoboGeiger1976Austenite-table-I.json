@@ -1,0 +1,21 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1121.15, "X_C": [0.041646834695, 0.034646531364, 0.026720083541, 0.022471985505]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1121.15, "X_C": 1.0}},
+    "values": [[[0.844, 0.675, 0.507, 0.422]]],
+    "reference": "Lobo and Geiger (1976), austenite Table I, 848 °C",
+    "bibtex": "LoboGeiger1976Austenite",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Printed activities relative to pure graphite, from the common methane calibration. The lowest-carbon row is archived separately because its phase assignment conflicts across the paper.",
+    "source": {
+        "doi": "10.1007/BF02658821",
+        "snapshot_sha256": "efe237b45d1dfc1e3e897f094fc2e73032873de5d7bfe0088fdd8e5851ac2320",
+        "locator": "Table I, Fe column, p. 1360 (PDF p. 2), 848 °C.",
+        "raw_table": "source-data/Lobo1976-austenite-table-I.csv",
+        "audit": "source-data/Lobo1976-austenite.md",
+        "rows_within_isotherm": [1, 2, 3, 4],
+        "calibration_bibtex": "ElliottGleiser1960"
+    }
+}

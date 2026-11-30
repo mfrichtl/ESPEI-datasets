@@ -1,0 +1,19 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MO", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "EPSILON_C_MO",
+    "conditions": {"P": 101325, "T": [1121.15, 1086.15, 1056.15], "X_C": [0.0], "X_MO": [0.0]},
+    "values": [[[-11.3], [-12.1], [-12.9]]],
+    "reference": "Lobo and Geiger (1976), reported austenite interaction coefficients following Eq. [24]",
+    "bibtex": "LoboGeiger1976Austenite",
+    "comments": "Comparison only. Reported dilute-limit derivative of ln(gamma_C) with respect to atomic mole fraction of Mo. The zero coordinates denote derivative limits, not measured compositions. Reuses Table I through Figs. 6–8; not a CALPHAD interaction energy.",
+    "source": {
+        "doi": "10.1007/BF02658821",
+        "snapshot_sha256": "efe237b45d1dfc1e3e897f094fc2e73032873de5d7bfe0088fdd8e5851ac2320",
+        "locator": "Prose following Eq. [24], p. 1362 (PDF p. 4), and Conclusions, p. 1364 (PDF p. 6). Values as printed, not recomputed from the rounded fit.",
+        "raw_table": "source-data/Lobo1976-austenite-table-I.csv",
+        "audit": "source-data/Lobo1976-austenite.md",
+        "units": "Dimensionless; natural logarithm and atomic mole fraction."
+    }
+}

@@ -123,10 +123,9 @@ independent observations.
 
 The [binary citation audit](Lobo1976-ferrite.md#citation-and-overlap-checks)
 covers the prior ferrite comparisons and the methane reference. Ref. 18
-is the distinct [Lobo–Geiger austenite paper](https://doi.org/10.1007/BF02658821),
+is the distinct [Lobo–Geiger austenite paper](Lobo1976-austenite.md),
 *Metallurgical Transactions A* **7A**, 1359–1364,
-`LoboGeiger1976Austenite` (publisher metadata verified; primary results
-not ingested). This is a lead for binary and ternary austenite
-activities and limits; check for shared calibration and boundary
-evidence before pooling. No FCC series, fit, or database export is
-part of this ingestion.
+`LoboGeiger1976Austenite`. Its audit covers eligible FCC activities,
+shared calibration, and what cannot be paired across the measured
+and extrapolated limits. The FCC ingestion is separate from these
+ferrite records.

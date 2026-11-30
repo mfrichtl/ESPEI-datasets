@@ -67,6 +67,9 @@ not use the infinite-dilution standard in Eqs. [2]–[5]. \(a_C\) is
 dimensionless, relative to pure graphite at the same \(T,P\).
 Use \(RT\ln a_C\) for the chemical-potential difference in J/mol **C**;
 map `GRAPHITE` to `GRAPHITE_A9` explicitly for LC-steels.
+On the tested engine, use a separate unary graphite calculation
+instead of passing Fe to the stock ESPEI reference evaluation
+([FCC compatibility check](Lobo1976-austenite.md#disposition-of-table-i-rows)).
 
 Use \(T=t_{^\circ\rm C}+273.15\), \(w=\mathrm{wt\%\,C}/100\), and
 \(X_C=(w/12.011)/[(w/12.011)+(1-w)/55.845]\), with molar masses in

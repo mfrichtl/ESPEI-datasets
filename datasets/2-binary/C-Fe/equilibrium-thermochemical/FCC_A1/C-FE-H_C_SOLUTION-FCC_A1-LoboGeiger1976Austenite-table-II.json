@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "H_C_SOLUTION",
+    "conditions": {"P": 101325, "T": 1056.15, "X_C": [0.025, 0.030, 0.035]},
+    "values": [[[40036.696, 40559.696, 41191.480]]],
+    "reference": "Lobo and Geiger (1976), Table II, inferred partial molar enthalpy of carbon solution in austenite",
+    "bibtex": "LoboGeiger1976Austenite",
+    "comments": "Comparison only: graphite-to-FCC partial molar solution enthalpy, derived from the activity slopes in Fig. 5. Not calorimetry or integral enthalpy of mixing. Numeric T indexes the low end of the source range and is not a single measurement temperature.",
+    "source": {
+        "doi": "10.1007/BF02658821",
+        "snapshot_sha256": "efe237b45d1dfc1e3e897f094fc2e73032873de5d7bfe0088fdd8e5851ac2320",
+        "locator": "Table II, p. 1362 (PDF p. 4), Fe column; Fig. 5, p. 1361 (PDF p. 3).",
+        "raw_table": "source-data/Lobo1976-austenite-table-II.csv",
+        "audit": "source-data/Lobo1976-austenite.md",
+        "activity_isotherms_degC": [848, 813, 800, 783],
+        "units": "J/mol C; factor 4.184 J/cal",
+        "reported_uncertainty_cal_per_mol_C": 500
+    }
+}

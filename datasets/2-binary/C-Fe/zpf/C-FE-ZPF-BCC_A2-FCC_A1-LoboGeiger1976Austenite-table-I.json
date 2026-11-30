@@ -1,0 +1,24 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1086.15, 1073.15]},
+    "values": [
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.012567887014]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.014070304006]]]
+    ],
+    "reference": "Lobo and Geiger (1976), austenite Table I, reported FCC-side α/γ endpoints",
+    "bibtex": "LoboGeiger1976Austenite",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Compositions at the lower austenite limit. The ferrite endpoint is not reported here. Do not fill it from the companion paper or treat the printed activities for the same rows as independent observations.",
+    "source": {
+        "doi": "10.1007/BF02658821",
+        "snapshot_sha256": "efe237b45d1dfc1e3e897f094fc2e73032873de5d7bfe0088fdd8e5851ac2320",
+        "locator": "Experiments, p. 1359 (PDF p. 1); Table I, p. 1360 (PDF p. 2), Fe at 813 °C row 8 and 800 °C row 7; Fig. 2 arrows, p. 1361 (PDF p. 3).",
+        "raw_table": "source-data/Lobo1976-austenite-table-I.csv",
+        "audit": "source-data/Lobo1976-austenite.md",
+        "rows_within_isotherm": [8, 7],
+        "calibration_bibtex": "ElliottGleiser1960"
+    }
+}

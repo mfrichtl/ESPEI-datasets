@@ -1,0 +1,24 @@
+{
+    "components": ["C", "FE", "MO", "VA"],
+    "phases": ["BCC_A2", "FCC_A1"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1086.15]},
+    "values": [
+        [["BCC_A2", ["C", "MO"], [null, null]], ["FCC_A1", ["C", "MO"], [0.013589382458, 0.006692153006]]]
+    ],
+    "reference": "Lobo and Geiger (1976), austenite Table I, reported FCC-side α/γ limit at 813 °C",
+    "bibtex": "LoboGeiger1976Austenite",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "FCC carbon content at the reported lower austenite limit, with Mo inferred from the nominal foil at vanishing ferrite fraction. Neither ferrite coordinate was reported; do not complete the tie line using the companion's extrapolated ferrite limit.",
+    "source": {
+        "doi": "10.1007/BF02658821",
+        "snapshot_sha256": "efe237b45d1dfc1e3e897f094fc2e73032873de5d7bfe0088fdd8e5851ac2320",
+        "locator": "Experiments, p. 1359 (PDF p. 1); Table I, p. 1360 (PDF p. 2), 813 °C row 8, Fe–1.16 wt% Mo; Fig. 4 arrow, p. 1361 (PDF p. 3).",
+        "raw_table": "source-data/Lobo1976-austenite-table-I.csv",
+        "audit": "source-data/Lobo1976-austenite.md",
+        "rows_within_isotherm": [8],
+        "Mo_nominal_wt_percent": 1.16,
+        "calibration_bibtex": "ElliottGleiser1960"
+    }
+}

@@ -103,8 +103,9 @@ The Fe–Mo runs are outside the binary assessment; see the separate
 - Ref. 15 is Rist–Chipman (δ-Fe evidence lead); Ref. 16 is
   [Stanley (1949)](https://doi.org/10.1007/BF03398933), re-plotted in
   Fig. 6. Ref. 17 is background. Ref. 18 is the [companion austenite
-  paper](https://doi.org/10.1007/BF02658821), `LoboGeiger1976Austenite`,
-  used for some extrapolated α/γ limits. Ref. 19 is `DarkenGurry1953`,
+  paper](Lobo1976-austenite.md), `LoboGeiger1976Austenite`,
+  used for some extrapolated α/γ limits. Its verified FCC-side
+  endpoints do not resolve the held ferrite rows. Ref. 19 is `DarkenGurry1953`,
   a thermochemistry comparison. Ref. 20 is the distinct Smith 1962 work (volume 224
   per the Dunn–McLellan bibliography; Lobo–Geiger print 244). Do not
   add values from the secondary plots.

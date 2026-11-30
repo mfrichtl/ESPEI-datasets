@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MO", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1086.15,
+        "X_C": [0.038361855041, 0.035330615388, 0.031974590330, 0.024759875266, 0.020805508147,
+                0.039476975066, 0.029304292644, 0.017509801874],
+        "X_MO": [0.002691934160, 0.002700419574, 0.002709814167, 0.002730010472, 0.002741080016,
+                 0.006516522566, 0.006585537585, 0.006665555516]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1086.15, "X_C": 1.0, "X_MO": 0.0}},
+    "values": [[[0.875, 0.787, 0.700, 0.525, 0.438, 0.875, 0.613, 0.350]]],
+    "reference": "Lobo and Geiger (1976), austenite Table I, Fe–Mo alloys at 813 °C",
+    "bibtex": "LoboGeiger1976Austenite",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Printed activities at paired X_C and inferred X_MO. Disabled because the stock ESPEI ternary activity workflow cannot evaluate the unary graphite reference. The lower FCC limit for the 1.16 wt% Mo foil is represented separately as a partial ZPF point.",
+    "source": {
+        "doi": "10.1007/BF02658821",
+        "snapshot_sha256": "efe237b45d1dfc1e3e897f094fc2e73032873de5d7bfe0088fdd8e5851ac2320",
+        "locator": "Table I, Fe–Mo columns, p. 1360 (PDF p. 2), 813 °C; Figs. 3–4, p. 1361 (PDF p. 3).",
+        "raw_table": "source-data/Lobo1976-austenite-table-I.csv",
+        "audit": "source-data/Lobo1976-austenite.md",
+        "rows_by_nominal_Mo_wt_percent_in_array_order": {"0.48": [1, 2, 3, 5, 6], "1.16": [1, 4, 7]},
+        "calibration_bibtex": "ElliottGleiser1960"
+    }
+}
