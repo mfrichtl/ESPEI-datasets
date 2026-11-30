@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MO", "VA"],
+    "phases": ["BCC_A2", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1000.15, 955.15, 1000.15, 955.15]},
+    "values": [
+        [["BCC_A2", ["C", "MO"], [0.000647248883748507, 0.00279750946132946]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["BCC_A2", ["C", "MO"], [0.00033534777486534094, 0.002798382572752954]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["BCC_A2", ["C", "MO"], [0.0005837496811987147, 0.0067803877458611165]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["BCC_A2", ["C", "MO"], [0.000289606810189653, 0.006782383313491206]], ["GRAPHITE", ["C", "MO"], [null, null]]]
+    ],
+    "reference": "Lobo and Geiger (1976), Table VIII, extrapolated ferrite–graphite limits",
+    "bibtex": "Lobo1976",
+    "comments": "Comparison only: ferrite compositions extrapolated to unit graphite activity, not measured graphite saturation in these ternary alloys. No second endpoint was measured. X_MO comes from the nominal starting foil composition.",
+    "source": {
+        "doi": "10.1007/BF02658820",
+        "snapshot_sha256": "a1fcdfe45d64cff16d1035e75f0ace34a5cedf1b225499f099d1802dbfa7869b",
+        "locator": "Table VIII (superscript b) and Fig. 10, p. 1356 (PDF p. 10); unit-activity extrapolations in Figs. 2–3, pp. 1351–1352 (PDF pp. 5–6).",
+        "audit": "source-data/Lobo1976-ferrite-C-Fe-Mo.md",
+        "raw_table": "source-data/Lobo1976-ferrite-table-VIII.csv",
+        "Mo_nominal_wt_percent_in_array_order": [0.48, 0.48, 1.16, 1.16]
+    }
+}

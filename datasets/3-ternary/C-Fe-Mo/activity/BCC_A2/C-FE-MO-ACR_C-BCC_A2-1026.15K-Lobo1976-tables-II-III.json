@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MO", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1026.15,
+        "X_C": [0.0001956410042268487, 0.00039122189820375137, 0.00048433453809125054, 0.0005913972349734304, 0.0006705189573406092, 0.00021955273711068846, 0.00043902971488171216, 0.0007891021289274278],
+        "X_MO": [0.002798773656894401, 0.0027982261631283164, 0.0027979655109304177, 0.002797665808040573, 0.0027974443209163604, 0.006782858584709281, 0.006781369576490631, 0.00677899456337112]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1026.15, "X_C": 1.0, "X_MO": 0.0}},
+    "values": [[[0.172, 0.345, 0.431, 0.517, 0.603, 0.172, 0.345, 0.603]]],
+    "reference": "Lobo and Geiger (1976), Tables II–III, 753 °C",
+    "bibtex": "Lobo1976",
+    "comments": "Dimensionless printed carbon activities relative to pure graphite at the gas-run T and P. Stock ESPEI does not evaluate the unary graphite reference correctly within the ternary components. Use an explicit unary reference in a later assessment. X_MO is inferred from nominal foil Mo, not measured partitioning.",
+    "source": {
+        "doi": "10.1007/BF02658820",
+        "snapshot_sha256": "a1fcdfe45d64cff16d1035e75f0ace34a5cedf1b225499f099d1802dbfa7869b",
+        "locator": "Tables II–III, p. 1351 (PDF p. 5), 753 °C.",
+        "audit": "source-data/Lobo1976-ferrite-C-Fe-Mo.md",
+        "raw_table": "source-data/Lobo1976-ferrite-tables-II-III.csv",
+        "rows_by_table_in_array_order": {"II": [1, 2, 3, 4, 5], "III": [1, 2, 3]},
+        "calibration_bibtex": "ElliottGleiser1960"
+    }
+}

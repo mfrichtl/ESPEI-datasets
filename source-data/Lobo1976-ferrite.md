@@ -78,7 +78,8 @@ at 727 °C as “Experimental Value”, but the same page explicitly calls
 is an intersection of fitted curves, not a measured invariant point.
 Do not impose either as an independent observation or introduce a
 sharp magnetic break from the authors' two temperature regressions.
-The Fe–Mo runs (Tables II–III) are outside the binary assessment.
+The Fe–Mo runs are outside the binary assessment; see the separate
+[C–Fe–Mo audit](Lobo1976-ferrite-C-Fe-Mo.md) for Tables II–III and VI–VIII.
 
 ### Citation and overlap checks
 
@@ -102,9 +103,9 @@ The Fe–Mo runs (Tables II–III) are outside the binary assessment.
 - Ref. 15 is Rist–Chipman (δ-Fe evidence lead); Ref. 16 is
   [Stanley (1949)](https://doi.org/10.1007/BF03398933), re-plotted in
   Fig. 6. Ref. 17 is background. Ref. 18 is the [companion austenite
-  paper](https://doi.org/10.1007/BF02658821), used for some extrapolated
-  α/γ limits. Ref. 19 is `DarkenGurry1953`, a thermochemistry
-  comparison. Ref. 20 is the distinct Smith 1962 work (volume 224
+  paper](https://doi.org/10.1007/BF02658821), `LoboGeiger1976Austenite`,
+  used for some extrapolated α/γ limits. Ref. 19 is `DarkenGurry1953`,
+  a thermochemistry comparison. Ref. 20 is the distinct Smith 1962 work (volume 224
   per the Dunn–McLellan bibliography; Lobo–Geiger print 244). Do not
   add values from the secondary plots.
 

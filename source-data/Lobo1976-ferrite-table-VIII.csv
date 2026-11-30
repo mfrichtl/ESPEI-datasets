@@ -1,0 +1,13 @@
+Mo_nominal_wt_percent,T_C,C_wt_percent,footnote,thermodynamic_branch,evidence_type
+0.48,848,0.0080,a,alpha-gamma,measured
+0.48,813,0.0118,a,alpha-gamma,measured
+0.48,783,0.0148,a,alpha-gamma,measured
+0.48,753,0.0177,b,alpha-gamma,extrapolated
+0.48,727,0.0139,b,alpha-graphite,extrapolated
+0.48,682,0.0072,b,alpha-graphite,extrapolated
+1.16,848,0.0086,a,alpha-gamma,measured
+1.16,813,0.0129,b,alpha-gamma,extrapolated
+1.16,783,0.0160,a,alpha-gamma,measured
+1.16,753,0.0204,b,alpha-gamma,extrapolated
+1.16,727,0.0125,b,alpha-graphite,extrapolated
+1.16,682,0.0062,b,alpha-graphite,extrapolated

@@ -88,7 +88,13 @@ papers and check for shared evidence before adding data.
   [BCC Fe–C audit](source-data/Lobo1976-ferrite.md) replaces the Lobo–Geiger
   ferrite digitization for audited use with Table I data and distinguishes
   gas-imposed graphite saturation from measured ferrite–austenite
-  endpoints. For independent BCC evidence, check the originals of
+  endpoints. The [C–Fe–Mo audit](source-data/Lobo1976-ferrite-C-Fe-Mo.md)
+  extends it to the ferrite-side ternary measurements. Check the distinct
+  [Lobo–Geiger austenite paper](https://doi.org/10.1007/BF02658821)
+  (ferrite paper Ref. 18) for binary and ternary FCC activities and
+  austenite-side limits. Audit shared methane calibration and extrapolated
+  limits before treating companion results as independent. For independent
+  BCC evidence, check the originals of
   [Dunn–McLellan (1971)](https://doi.org/10.1007/BF02664239) (gas quotients,
   reference and any supersaturation), [Stanley (1949)](https://doi.org/10.1007/BF03398933)
   (ferrite-side carbon profiles), and Schürmann–Schmidt–Tillmann (1967)
