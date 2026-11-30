@@ -1,0 +1,23 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1173.15, "X_C": 1.0}},
+    "conditions": {"P": 101325, "N": 1, "T": 1173.15, "X_C": [
+        0.005093987276, 0.009689663881, 0.010604807460, 0.018330366076, 0.029077566341,
+        0.037894030938, 0.043991622508, 0.047879836575, 0.054731859874
+    ]},
+    "output": "ACR_C",
+    "values": [[[0.056955766752, 0.121900803953, 0.130405511205, 0.231946561433, 0.420080994595,
+                 0.595329507677, 0.734497444537, 0.832430437142, 0.997370214160]]],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table I FCC activities reduced with Eq. [7], 900 °C",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Dimensionless a_C=q/K(gr) at the measured carbon content, not Eq. [9] or digitized Figure 8. Run 89 is unstarred and near unit activity; it is not an observed graphite tie line.",
+    "source": {
+        "audit": "source-data/Banya1970-austenite.md",
+        "quotients": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CO_CO2-FCC_A1-1173.15K-Banya1970-table-I.json",
+        "calibration": "datasets/1-unary/C/equilibrium-thermochemical/Banya1970/C-KP_CO_GRAPHITE-GRAPHITE-Banya1970-eq-7.json",
+        "pressure": "Nominal 101325 Pa; no pressure correction.",
+        "runs": [90, 91, 93, 94, 95, 88, 87, 86, 89]
+    }
+}

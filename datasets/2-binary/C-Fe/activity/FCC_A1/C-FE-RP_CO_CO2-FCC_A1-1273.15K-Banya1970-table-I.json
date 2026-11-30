@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1273.15, "X_C": [
+        0.005555057823, 0.006476194446, 0.009231594751, 0.019233048204, 0.030850906119, 0.042255600634,
+        0.048310343482, 0.054305852836, 0.059398371962, 0.062769825498, 0.066122614262, 0.068208697785
+    ]},
+    "output": "RP_CO_CO2",
+    "values": [[[6.63, 8.19, 12.30, 27.9, 48.9, 73.9, 90.4, 105.0, 120.0, 136.0, 150.0, 150.0]]],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table I, 1000 °C",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Raw gas quotients; disabled because the custom observable requires an explicit reference reduction. Runs 75 and 70 are starred saturation runs; their printed gas ratios are for graphite, not independent measured gas quotients. Do not pool with the ACR_C and ZPF records.",
+    "source": {
+        "doi": "10.1007/BF02900248",
+        "snapshot_sha256": "62b1843dc6adffac823d69a412bcae5883b4877f9f051e8194c3752aaa7a47d3",
+        "locator": "Table I and its asterisk footnote, p. 1313 (PDF p. 1), 1000 °C.",
+        "raw_table": "source-data/Banya1970-table-I.csv",
+        "audit": "source-data/Banya1970-austenite.md",
+        "raw_units": "Carbon wt%; p_CO^2/p_CO2 on the atm scale.",
+        "stored_units": "Atomic mole fraction of carbon; numeric gas quotient equals the dimensionless ideal-gas quotient at p°=1 atm.",
+        "pressure": "Nominal 101325 Pa for indexing; no run pressures reported in this paper.",
+        "runs": [77, 85, 79, 83, 82, 71, 76, 72, 74, 73, 75, 70],
+        "graphite_saturation_runs": [75, 70]
+    }
+}

@@ -8,11 +8,12 @@ for the independent FCC assessment.
 
 ## FCC activities and solid boundaries
 
-- [ ] [Ban-ya–Elliott–Chipman (1970)](https://doi.org/10.1007/BF02900248) — Jacob Fig. 17 / Naraghi Fig. 3. Recover primary gas runs; distinguish them from legacy Fig. 8 curve samples and audit the Table 3 limits for shared eutectic evidence.
 - [ ] [Lobo–Geiger austenite (1976)](https://doi.org/10.1007/BF02658821) — ferrite paper Ref. 18; verify binary FCC activities and austenite-side limits, shared methane calibration, and any extrapolations. The [ternary scope](C-Fe-Mo.md) is tracked separately.
+- [ ] [Ban-ya–Elliott–Chipman (1969), *Trans. Metall. Soc. AIME* **245**, 1199–1206](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol245.html) — 1970 Ref. 1; recover original 1150 °C gas runs and verify the apparatus, standards and pressure. The 1970 Fig. 8 symbols reuse these observations; the AIME index's PDF link did not serve the paper.
 - [ ] Smith (1946), full FCC reduction — extend the [raw-run audit](../Smith1946-carbon-activities.md) to a validated FCC selection. Separate gas/calibration groups and the 800 °C phase-constrained rows from stable graphite tie lines.
 - [ ] [Bradley–Leitnaker–Horne (1980)](https://www.osti.gov/biblio/7150568) — Naraghi [47], secondary FCC calibration sensitivity; trace the reference constants and do not count the reused CO/CO₂ runs twice.
-- [ ] Wells (1938) — [Gurry Fig. 3](../Gurry1942-graphite-solubility.md); check the 738 °C graphite eutectoid and 840 °C solvus in the primary work, rather than ingesting the replot. Audit any liquid assignments separately.
+- [ ] Scheil–Schmidt–Wünning (1961), *Arch. Eisenhüttenw.* **32**, 251–260 — [Ban-ya](../Banya1970-austenite.md#citation-and-overlap-audit) [10]; verify original CO/CO₂ runs and distinguish FCC-only from cementite-buffered results. Figs. 4 and 7 reuse two high-temperature gas points.
+- [ ] Wells (1938) — [Gurry Fig. 3](../Gurry1942-graphite-solubility.md) / Ban-ya [8]; check the 738 °C graphite eutectoid and 840 °C solvus in the primary work, rather than ingesting the replot. Audit any liquid assignments separately.
 - [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Gurry Fig. 3; verify graphite versus cementite branches and overlap with the differently cited legacy `piwowarsky1929` series.
 - [ ] Smith (1948) — [Smith citation audit](../Smith1959-cementite-solubility.md); identify the original phase and distinguish new observations from reused data.
 - [ ] Smith (1953) — Smith citation audit; verify phase and calibration.
@@ -32,21 +33,22 @@ for the independent FCC assessment.
 - [ ] Schürmann–Schmidt–Tillmann (1967) — Lobo [8]; check ferrite phase and graphite reference.
 - [ ] [Jiang–Carter (2003)](https://doi.org/10.1103/PhysRevB.67.214103) — Jacob Fig. 15 uses the 0 K ferrite DFT; check supercell, magnetic state, and carbon reference per mol C versus per mol atoms. FCC high-spin results are not paramagnetic FCC measurements.
 - [ ] [Hristova et al. (2011)](https://doi.org/10.1016/j.commatsci.2010.11.006) — Jacob Fig. 15; identify the stress-free bulk DFT case and separate strain and grain-boundary configurations.
-- [ ] [Dünwald–Wagner (1931)](https://doi.org/10.1002/zaac.19311990132) — Smith citations; verify raw gas/solid quotients and phase.
+- [ ] [Dünwald–Wagner (1931)](https://doi.org/10.1002/zaac.19311990132) — Smith citations / Ban-ya [2]; verify raw gas/solid quotients, phases and ±7 °C uncertainty. Ban-ya's FCC intercept curve also uses this evidence.
 - [ ] [Bramley–Lord (1932)](https://doi.org/10.1039/JR9320001641) — Smith citations; verify methane/CO calibration and phase.
 - [ ] Johansson–von Seth — Smith's gas/solid citation trail; recover original pressures and reference.
-- [ ] Becker — Smith's gas/solid citation trail; identify the primary data and phase.
-- [ ] Takahashi — Smith's gas/solid citation trail; identify the original activity convention.
+- [ ] Becker (1930), *J. Iron Steel Inst.* **121**, 337 — Smith's gas/solid citation trail / Ban-ya [15]; identify primary rows and phase, not Chipman's re-reduction.
+- [ ] Takahashi (1926), *Sci. Rep. Tohoku Imp. Univ.*, ser. 1, **15**, 157 — Smith's gas/solid citation trail / Ban-ya [14]; identify the original activity convention and overlap with Chipman's review.
+- [ ] Graphite calibration above 1600 K for Ban-ya's 1400 °C runs — trace [Coughlin and Elliott–Gleiser](C.md#open) and compare appropriate CO/CO₂ thermochemical references before reducing the six archived gas quotients. Do not extrapolate the 1970 Eq. [7] silently.
 - [ ] [Schenck–Kurzen–Wesselkock](https://doi.org/10.1002/zaac.19312030118) — Smith's gas/solid citation trail; verify phase and overlap with earlier Schenck runs.
 
 ## High-temperature and invariant checks
 
 - [ ] [Chicco–Thorpe (1982)](https://doi.org/10.1007/BF02645513) — Naraghi [64]; audit the metastable eutectic temperature and distinguish it from liquid–cementite solubility and FCC/liquid observations.
 - [ ] [Chicco–Thorpe (1983)](https://doi.org/10.1007/BF02651629) — Naraghi [78]; distinguish new FCC solidus measurements from repeated points.
-- [ ] Benz–Elliott (1961), Table IV — legacy Fe–C sources; verify measured austenite solidus and do not count the sketched liquid–cementite branch.
+- [ ] Benz–Elliott (1961), Table IV — legacy Fe–C sources / Ban-ya [7]; verify measured austenite solidus and separate Ban-ya's curved extrapolation and the shared 1153 °C anchor from primary solidus observations.
 - [ ] Adcock (1937), *J. Iron Steel Inst.* **135**, 281–292 — Jacob [112]; verify δ-region phases, temperature scales and overlap with Chipman.
 - [ ] Buckley–Hume-Rothery (1960), *J. Iron Steel Inst.* **196**, 403–406 — Jacob [113]; primary peritectic-side boundaries, distinct from 1963.
-- [ ] Buckley–Hume-Rothery (1963), *J. Iron Steel Inst.* **201**, 227–232 — Ban-ya [12]; distinguish original liquid/graphite evidence from legacy digitization.
+- [ ] Buckley–Hume-Rothery (1963), *J. Iron Steel Inst.* **201**, 227–232 — Ban-ya [12]; recover the original liquid/graphite evidence; two legacy Fig. 4 digitizations contain the same five states and appear to use the wrong composition basis.
 - [ ] Cahill–Kirshenbaum–Grosse (1964), *Trans. ASM* **57**, 417–426 — Naraghi [86]; high-temperature liquid/graphite solubility, not cementite.
 - [ ] von Neumann–Schenck (1959), *Arch. Eisenhüttenw.* **30**, 477 — legacy liquid review; verify phases and measured versus extrapolated boundaries.
 - [ ] Richardson–Dennis (1953), *Trans. Faraday Soc.* **49**, 171–180 — Naraghi [91]; verify original liquid activities and reference before reusing legacy thermochemical reductions.
@@ -89,6 +91,7 @@ for the independent FCC assessment.
 - [ ] [Vočadlo et al.](https://doi.org/10.1016/S0012-821X(02)00839-7) — Dick Figs. 1–2; structural comparison, not Cp.
 - [ ] [Reed–Root](https://doi.org/10.1016/S1359-6462(97)00438-7) — Dick Figs. 1–2; verify magnetic conditions and sample composition.
 - [ ] [Duman et al.](https://doi.org/10.1063/1.1803634) — Dick Figs. 1–2; verify magnetic conditions and sample composition.
+- [ ] Petch (1944), *J. Iron Steel Inst.* **149**, 143–150 — Ban-ya [27] (printed “Perch”); check the original lattice parameters and reported specimen conditions before interpreting composition variation in cementite.
 
 ## Transition carbides and tempering (separate from the solution fits)
 
@@ -112,6 +115,11 @@ for the independent FCC assessment.
 
 ## Secondary guides and comparator assessments
 
+- [ ] Chipman (1934), *Trans. ASM* **22**, 385–436 — Ban-ya [13]; guide to early gas/solid studies by Takahashi, Becker and Dünwald–Wagner, not independent observations.
+- [ ] Schürmann–Schmidt–Wagener (1964), *Giesserei* **16**, 91–98 as cited — Ban-ya [16], Fig. 6; use to trace Scheil's gas evidence and check whether any independent FCC observations were included. Not the 1967 Schürmann–Schmidt–Tillmann ferrite source.
+- [ ] Aaronson–Domian–Pound (1966), *Trans. Metall. Soc. AIME* **236**, 753–767 — Ban-ya [20]; Fig. 8 model comparator, not independent activity data. Trace its parameter definition before comparing to a CALPHAD interaction.
+- [ ] McLellan–Garrard–Horowitz–Sprague (1967), *Trans. Metall. Soc. AIME* **239**, 528–535 — Ban-ya [25]; overlapping site-exclusion model. Eq. [29] applies the approach to the same 1150 °C evidence.
+- [ ] [Gallagher–Lambert–Oates (1969), *Trans. Metall. Soc. AIME* **245**, 887–889](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol245.html) — Ban-ya [26]; Fig. 9 replots the Monte Carlo site-blocking result, not an experiment. Compare the configuration and limiting standard before using it.
 - [ ] [Okamoto (1992)](https://doi.org/10.1007/BF02665767) — Jacob [99]; trace primary stable and metastable equilibrium sources. Assessed Table 1 and the model comparison in Table 2 are not independent data.
 - [ ] [Hallstedt–Djurovic (2009)](https://doi.org/10.1016/j.calphad.2008.09.013) — Jacob [98] and Naraghi; guide for BCC extrapolation and solution stability, not another constraint on the dilute activity fit.
 - [ ] [Ohtani–Hasebe–Nishizawa (1984)](https://doi.org/10.2355/isijinternational1966.24.857) — Jacob [97]; magnetic ferrite-solubility comparator; check shared input with Hasebe (1985), Chipman and Okamoto.
@@ -128,6 +136,7 @@ for the independent FCC assessment.
 
 ## Ingested (scoped)
 
+- [x] [Ban-ya–Elliott–Chipman (1970)](../Banya1970-austenite.md) — 41 raw runs, 33 enabled derived FCC activities, two gas-imposed saturation endpoints, six unreduced 1400 °C runs, and disabled evaluated Table III. The 1969 primary series is tracked separately.
 - [x] [Smith (1946), raw gas runs and binary BCC reductions](../Smith1946-carbon-activities.md) — original quotients, censored data and blanks retained; FCC selection remains open above.
 - [x] [Lobo–Geiger ferrite (1976), Table I](../Lobo1976-ferrite.md) — verified binary activities and boundary assignments; see [C–Fe–Mo](C-Fe-Mo.md) for its ternary tables.
 - [x] [Wagman et al. (1945)](../Wagman1945-smith-graphite-calibration.md) — relevant gas calibration transcribed; comparison/reference records rather than another alloy observation set.

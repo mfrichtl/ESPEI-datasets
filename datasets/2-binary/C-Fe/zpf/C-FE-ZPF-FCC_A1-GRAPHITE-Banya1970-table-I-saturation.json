@@ -1,0 +1,24 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "conditions": {"P": 101325, "T": [1273.15, 1273.15]},
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "values": [
+        [["FCC_A1", ["C"], [0.066122614262]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.068208697785]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table I gas-imposed graphite saturation",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Two separate reported austenite compositions at carbon saturation, indexed as graphite-activity endpoints. No measured graphite composition or demonstrated graphite contact. The quotients are identified as graphite values in the authors' footnote; do not reduce them again as two activity measurements.",
+    "source": {
+        "locator": "Table I and asterisk footnote, p. 1313 (PDF p. 1), 1000 °C, runs 75* and 70*.",
+        "audit": "source-data/Banya1970-austenite.md",
+        "quotients": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CO_CO2-FCC_A1-1273.15K-Banya1970-table-I.json",
+        "runs": [75, 70],
+        "carbon_wt_percent": [1.50, 1.55],
+        "printed_graphite_quotient_atm": 150.0,
+        "pressure": "Nominal 101325 Pa; no pressure correction."
+    }
+}

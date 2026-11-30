@@ -123,7 +123,7 @@ numeric values were transferred from its figures.
 | Locator | References and how to use them |
 | --- | --- |
 | §2; Figs. 1–2 | `Dinsdale1991` [13], `ChenSundman2001` [14] and Vřešt'ál et al. [15] are unary models. `Chase_1998_NISTJAN-Thermoc-Tables` [48], `DeSorbo1953` [65] and Vasil'ev et al. [66] are the plot's unary evidence; audit overlap with existing carbon records, not new binary evidence. `Chipman1972` [2], `Gustafson1985` [4] and `Hallstedt2010` [5] are evaluations, not fresh measurements. |
-| Figs. 3–4, activities | `Smith1946` [67] and `Banya1970` [68] for FCC; `DunnMcLellan1971` [69] and `Lobo1976` [70] for BCC. Existing Ban-ya legacy activity files say “curve taken from Figure 8,” not verified individual gas runs; its legacy Table 3 file also needs a measured/derived and shared-eutectic audit. Use the [Smith](Smith1946-carbon-activities.md) and [Lobo](Lobo1976-ferrite.md) original-source audits. Dunn was also re-reduced in Lobo; recover the original runs, note the foil-dependent blanks, and check above-unit activities and actual phase assignment. `Bradley1980FCC` [47] is a useful **secondary** calibration analysis, not new runs. The distinct `LoboGeiger1976Austenite` is not the ferrite paper [70]. |
+| Figs. 3–4, activities | `Smith1946` [67] and `Banya1970` [68] for FCC; `DunnMcLellan1971` [69] and `Lobo1976` [70] for BCC. The [Ban-ya audit](Banya1970-austenite.md) replaces Fig. 8 digitizations for audited use with primary Table I runs; Table III is a shared, evaluated comparison. See also the [Smith](Smith1946-carbon-activities.md) and [Lobo](Lobo1976-ferrite.md) original-source audits. Dunn was also re-reduced in Lobo; recover the original runs, note the foil-dependent blanks, and check above-unit activities and actual phase assignment. `Bradley1980FCC` [47] is a useful **secondary** calibration analysis, not new runs. The distinct `LoboGeiger1976Austenite` is not the ferrite paper [70]. |
 | Figs. 5–6, solvi | Hasebe [71], Lindstrand [72] and Stanley [73] are primary leads for ferrite solubility; verify the reported phase on each branch and separate new runs from replots. `Mehl1937` [74], `Gurry1942` [76] and `Smith1959` [63] already have primary audits or records. Wada [75] is a Fe–Ni–C/Ni–C paper: check whether the plotted Fe–C marks are binary measurements or limiting evaluations before using them. Smith–Darken [77] is distinct from Smith's 1959 cementite solvus [63]; “ion–carbon” in [77] is a printed typo for “iron–carbon.” |
 | Figs. 7–10, liquid | `Benz1961` [1] and `Banya1970` [68] are already represented; do not count their replots. Chicco–Thorpe [64,78] and Buckley–Hume-Rothery [79] are primary leads; check overlap of the two Chicco articles and distinguish Buckley **1960**, vol. 196, from `Buckley1963`, vol. 201, already in datasets from Ban-ya's plot. [80–87] are graphite/liquid sources, including Cahill [86] to 3160 K and ternary-context sources [81,83,84,87], not all independent binary series. Åkesson [85] is an internal report, not recovered. [88–91] supply liquid activity leads; `Richardson1953` [91] is already cataloged. Check source temperature scales and liquid/graphite vs metastable cementite before using any points. |
 | Fig. 11, cementite Cp | `Naeser1934` [60], `Seltz1939` [61] (1940 reprint), Andes [62] (1936 publication, check against `Andes1935`) and `Umemoto2001` [29] are existing source families. The authors cite only [60–62] as Cp fit inputs; Umemoto, `Dick2011` [94], Gustafson and Hallstedt are comparisons. Their line does not add measured coverage below 68 K or above the highest verified Cp temperatures; the original Näser intervals remain a priority. |
@@ -132,10 +132,11 @@ numeric values were transferred from its figures.
 
 ## Most useful follow-ups
 
-1. **Independent FCC fit:** recover the original [Ban-ya–Elliott–Chipman
-   (1970)](https://doi.org/10.1007/BF02900248) and [Lobo–Geiger austenite
-   (1976)](https://doi.org/10.1007/BF02658821) papers, alongside the
-   existing raw Smith gas runs. Read [Bradley–Leitnaker–Horne
+1. **Independent FCC fit:** use the [Ban-ya–Elliott–Chipman (1970)
+   audit](Banya1970-austenite.md), recover their distinct 1150 °C study
+   (1969) and the [Lobo–Geiger austenite (1976)](https://doi.org/10.1007/BF02658821)
+   paper, and finish the FCC reduction of Smith's archived gas runs.
+   Read [Bradley–Leitnaker–Horne
    (1980)](https://www.osti.gov/biblio/7150568) for the CO/CO₂
    reference sensitivity. It helps assess the FCC activities but reuses
    the experimental evidence.

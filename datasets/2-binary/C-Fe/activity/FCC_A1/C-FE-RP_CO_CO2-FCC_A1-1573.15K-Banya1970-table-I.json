@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1573.15, "X_C": [
+        0.004170839885, 0.005093987276, 0.006936261251, 0.011061882628, 0.011975041518, 0.017426384241, 0.021484085669,
+        0.025068994368, 0.033060489021, 0.034382472575, 0.040950364957, 0.043558075963, 0.050887049746, 0.051743546039
+    ]},
+    "output": "RP_CO_CO2",
+    "values": [[[52.1, 66.8, 92.0, 162.0, 159.0, 234.0, 300.0, 382.0, 504.0, 580.0, 727.0, 788.0, 970.0, 970.0]]],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table I, 1300 °C",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Raw gas quotients; disabled because the custom observable requires an explicit reference reduction. Retain the inversion at runs 51–52 and repeated quotient at 46–47. High CO/CO2 ratios have systematic uncertainty from CO decomposition.",
+    "source": {
+        "doi": "10.1007/BF02900248",
+        "snapshot_sha256": "62b1843dc6adffac823d69a412bcae5883b4877f9f051e8194c3752aaa7a47d3",
+        "locator": "Table I, p. 1313 (PDF p. 1), 1300 °C.",
+        "raw_table": "source-data/Banya1970-table-I.csv",
+        "audit": "source-data/Banya1970-austenite.md",
+        "raw_units": "Carbon wt%; p_CO^2/p_CO2 on the atm scale.",
+        "stored_units": "Atomic mole fraction of carbon; numeric gas quotient equals the dimensionless ideal-gas quotient at p°=1 atm.",
+        "pressure": "Nominal 101325 Pa for indexing; no run pressures reported in this paper.",
+        "runs": [55, 58, 54, 51, 52, 36, 49, 42, 43, 48, 44, 45, 46, 47]
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1573.15, "X_C": 1.0}},
+    "conditions": {"P": 101325, "N": 1, "T": 1573.15, "X_C": [
+        0.004170839885, 0.005093987276, 0.006936261251, 0.011061882628, 0.011975041518, 0.017426384241,
+        0.021484085669, 0.025068994368, 0.033060489021, 0.034382472575, 0.040950364957, 0.043558075963,
+        0.050887049746, 0.051743546039
+    ]},
+    "output": "ACR_C",
+    "values": [[[0.017305361375, 0.022188064105, 0.030558411641, 0.053809377020, 0.052812907075, 0.077724655696,
+                 0.099646994482, 0.126883839640, 0.167406950729, 0.192650855998, 0.241477883294, 0.261739438838,
+                 0.322191948824, 0.322191948824]]],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table I FCC activities reduced with Eq. [7], 1300 °C",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Dimensionless a_C=q/K(gr) at the measured carbon content. High-CO/CO2 composition control is less certain because of CO decomposition; no validated row-specific correction or uncertainty is available. Keep this isotherm identifiable in any assessment.",
+    "source": {
+        "audit": "source-data/Banya1970-austenite.md",
+        "quotients": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CO_CO2-FCC_A1-1573.15K-Banya1970-table-I.json",
+        "calibration": "datasets/1-unary/C/equilibrium-thermochemical/Banya1970/C-KP_CO_GRAPHITE-GRAPHITE-Banya1970-eq-7.json",
+        "pressure": "Nominal 101325 Pa; no pressure correction.",
+        "runs": [55, 58, 54, 51, 52, 36, 49, 42, 43, 48, 44, 45, 46, 47]
+    }
+}

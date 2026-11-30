@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1173.15, "X_C": [
+        0.005093987276, 0.009689663881, 0.010604807460, 0.018330366076, 0.029077566341,
+        0.037894030938, 0.043991622508, 0.047879836575, 0.054731859874
+    ]},
+    "output": "RP_CO_CO2",
+    "values": [[[2.21, 4.73, 5.06, 9.00, 16.30, 23.1, 28.5, 32.3, 38.7]]],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table I, 900 °C",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Raw gas quotients; disabled because the custom observable requires an explicit reference reduction. Do not pool with its ACR_C reduction.",
+    "source": {
+        "doi": "10.1007/BF02900248",
+        "snapshot_sha256": "62b1843dc6adffac823d69a412bcae5883b4877f9f051e8194c3752aaa7a47d3",
+        "locator": "Table I, p. 1313 (PDF p. 1), 900 °C.",
+        "raw_table": "source-data/Banya1970-table-I.csv",
+        "audit": "source-data/Banya1970-austenite.md",
+        "raw_units": "Carbon wt%; p_CO^2/p_CO2 on the atm scale.",
+        "stored_units": "Atomic mole fraction of carbon; numeric gas quotient equals the dimensionless ideal-gas quotient at p°=1 atm.",
+        "pressure": "Nominal 101325 Pa for indexing; no run pressures reported in this paper.",
+        "runs": [90, 91, 93, 94, 95, 88, 87, 86, 89]
+    }
+}

@@ -1,0 +1,13 @@
+printed_branch,T_degC,y_C_nC_per_nFe,C_wt_percent
+Graphite Saturation,740,0.0313,0.67
+Graphite Saturation,800,0.0403,0.86
+Graphite Saturation,900,0.0564,1.20
+Graphite Saturation,1000,0.0730,1.54
+Graphite Saturation,1100,0.0896,1.89
+Graphite Saturation,1150,0.0976,2.06
+Graphite Saturation,1153,0.0981,2.07
+Solidus Line,1153,0.0981,2.07
+Solidus Line,1200,0.0877,1.85
+Solidus Line,1300,0.0614,1.30
+Solidus Line,1400,0.0333,0.71
+Solidus Line,1493,0.0085,0.18

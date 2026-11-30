@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1673.15, "X_C": [
+        0.005093987276, 0.005555057823, 0.005555057823, 0.006015793425, 0.009689663881, 0.011975041518
+    ]},
+    "output": "RP_CO_CO2",
+    "values": [[[106.0, 104.0, 113.0, 114.0, 207.0, 274.0]]],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table I, 1400 °C",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Raw gas quotients; disabled for the custom observable. No ACR_C reduction because 1673.15 K is outside Eq. [7]'s stated 1000–1600 K graphite calibration range and no other reduction was verified. High-temperature CO decomposition is an additional systematic caveat.",
+    "source": {
+        "doi": "10.1007/BF02900248",
+        "snapshot_sha256": "62b1843dc6adffac823d69a412bcae5883b4877f9f051e8194c3752aaa7a47d3",
+        "locator": "Table I, p. 1313 (PDF p. 1), 1400 °C.",
+        "raw_table": "source-data/Banya1970-table-I.csv",
+        "audit": "source-data/Banya1970-austenite.md",
+        "raw_units": "Carbon wt%; p_CO^2/p_CO2 on the atm scale.",
+        "stored_units": "Atomic mole fraction of carbon; numeric gas quotient equals the dimensionless ideal-gas quotient at p°=1 atm.",
+        "pressure": "Nominal 101325 Pa for indexing; no run pressures reported in this paper.",
+        "runs": [101, 100, 65, 63, 61, 66]
+    }
+}

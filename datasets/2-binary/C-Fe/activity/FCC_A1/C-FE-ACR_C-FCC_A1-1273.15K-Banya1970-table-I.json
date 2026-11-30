@@ -1,0 +1,23 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1273.15, "X_C": 1.0}},
+    "conditions": {"P": 101325, "N": 1, "T": 1273.15, "X_C": [
+        0.005555057823, 0.006476194446, 0.009231594751, 0.019233048204, 0.030850906119,
+        0.042255600634, 0.048310343482, 0.054305852836, 0.059398371962, 0.062769825498
+    ]},
+    "output": "ACR_C",
+    "values": [[[0.044060658577, 0.054427872360, 0.081741493287, 0.185413631115, 0.324972278191,
+                 0.491113524711, 0.600766747413, 0.697793235380, 0.797477983292, 0.903808381064]]],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table I FCC activities reduced with Eq. [7], 1000 °C",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Dimensionless a_C=q/K(gr) at the measured carbon content. The two starred runs, 75 and 70, are represented separately as gas-imposed graphite saturation, not as activity targets.",
+    "source": {
+        "audit": "source-data/Banya1970-austenite.md",
+        "quotients": "datasets/2-binary/C-Fe/activity/FCC_A1/C-FE-RP_CO_CO2-FCC_A1-1273.15K-Banya1970-table-I.json",
+        "calibration": "datasets/1-unary/C/equilibrium-thermochemical/Banya1970/C-KP_CO_GRAPHITE-GRAPHITE-Banya1970-eq-7.json",
+        "pressure": "Nominal 101325 Pa; no pressure correction.",
+        "runs": [77, 85, 79, 83, 82, 71, 76, 72, 74, 73]
+    }
+}

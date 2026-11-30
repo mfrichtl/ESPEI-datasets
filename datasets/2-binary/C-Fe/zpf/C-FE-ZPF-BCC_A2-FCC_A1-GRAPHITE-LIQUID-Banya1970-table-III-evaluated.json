@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2", "FCC_A1", "GRAPHITE", "LIQUID"],
+    "conditions": {"P": 101325, "T": [1013.15, 1073.15, 1173.15, 1273.15, 1373.15, 1423.15, 1426.15,
+                                   1473.15, 1573.15, 1673.15, 1766.15]},
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "values": [
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.030350043634]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.038738825339]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.053388867853]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.068033550792]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.082232011747]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.088921282799]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.089336126036]], ["GRAPHITE", ["C"], [null]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.080628849867]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.057848125118]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.032226846027]], ["LIQUID", ["C"], [null]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.008428358949]], ["LIQUID", ["C"], [null]]]
+    ],
+    "reference": "Ban-ya, Elliott and Chipman (1970), Table III evaluated austenite-field bounds",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Comparison only: graphite branch calculated from Eq. [9], which uses gas runs, Gurry and the extrapolated Benz–Elliott solidus; solidus branch is Ban-ya's curved evaluation of Benz–Elliott. Fig. 4 supplies invariant phase assignments. The two 1153 °C entries are one stable eutectic with one reported FCC endpoint. No other phase composition is inferred.",
+    "source": {
+        "doi": "10.1007/BF02900248",
+        "snapshot_sha256": "62b1843dc6adffac823d69a412bcae5883b4877f9f051e8194c3752aaa7a47d3",
+        "locator": "Table III and Fig. 4, p. 1315 (PDF p. 3).",
+        "raw_table": "source-data/Banya1970-table-III.csv",
+        "audit": "source-data/Banya1970-austenite.md",
+        "conversion": "T in K = printed degrees C + 273.15; X_C = y_C/(1+y_C) from the printed C/Fe atomic ratio, not from rounded wt%.",
+        "pressure": "Nominal 101325 Pa for condensed-phase comparison only."
+    }
+}

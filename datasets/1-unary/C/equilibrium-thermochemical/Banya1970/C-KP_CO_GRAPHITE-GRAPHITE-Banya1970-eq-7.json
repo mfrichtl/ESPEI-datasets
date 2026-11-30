@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["C"],
+    "phases": ["GRAPHITE"],
+    "conditions": {"P": 101325, "T": [1173.15, 1273.15, 1573.15], "X_C": [1.0]},
+    "output": "KP_CO_GRAPHITE",
+    "values": [[[38.8020410581], [150.474373605], [3010.62768186]]],
+    "reference": "Ban-ya, Elliott and Chipman (1970), evaluated graphite reference for Table I",
+    "bibtex": "Banya1970",
+    "author": "OpenAI assistant (source reduction)",
+    "comments": "Custom reaction observable and evaluated reference, not new measurements. Only Table I isotherms within Eq. [7]'s stated range are included. The starred Table I entries use a separately printed rounded graphite gas ratio and are not additional calibration measurements.",
+    "source": {
+        "doi": "10.1007/BF02900248",
+        "snapshot_sha256": "62b1843dc6adffac823d69a412bcae5883b4877f9f051e8194c3752aaa7a47d3",
+        "locator": "Eq. [7], p. 1315 (PDF p. 3), citing Coughlin (1954) and Elliott–Gleiser (1960).",
+        "audit": "source-data/Banya1970-austenite.md",
+        "reaction_stoichiometry": {"C(graphite)": -1, "CO2(g)": -1, "CO(g)": 2},
+        "equation": "log10(K) = -9460/T - 1.26*log10(T) + 13.52; T in K, stated range 1000–1600 K.",
+        "stored_units": "Dimensionless ideal-gas K on the p°=1 atm convention.",
+        "pressure": "P indexes the gas reference convention, not a measured run pressure."
+    }
+}
