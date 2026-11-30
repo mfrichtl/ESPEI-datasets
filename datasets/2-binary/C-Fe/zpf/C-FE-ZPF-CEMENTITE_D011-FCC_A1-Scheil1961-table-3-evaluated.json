@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "conditions": {"P": 101325, "T": [1014.15, 1015.15, 1044.15, 1070.15, 1097.15, 1126.15, 1164.65, 1220.15, 1266.15, 1301.65, 1344.15, 1377.65]},
+    "values": [[["FCC_A1", ["C"], [0.0363]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0365]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0395]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0427]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0461]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.05]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0538]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0612]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0669]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0716]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0772]], ["CEMENTITE_D011", ["C"], [null]]], [["FCC_A1", ["C"], [0.0816]], ["CEMENTITE_D011", ["C"], [null]]]],
+    "reference": "Scheil, Schmidt and Wünning (1961), Table 3, p. 256 (PDF p. 6)",
+    "bibtex": "ScheilSchmidtWuenning1961",
+    "comments": "Metastable FCC/cementite solvus derived from Table 2 transition brackets with Table 1's composition interpolation. Comparison only, not independent FCC compositions or direct tie lines. Pressure is a nominal index; no second phase composition was assayed.",
+    "source": {
+        "doi": "10.1002/srin.196103213",
+        "snapshot_sha256": "d8c005696ef45fd7f2d69407b698d76233345bdd5811b7621e378d57874a366b",
+        "locator": "Table 3, p. 256 (PDF p. 6)",
+        "raw_table": "source-data/Scheil1961-table-3.csv",
+        "audit": "source-data/Scheil1961-gas-equilibria.md",
+        "underlying_tables": [
+            1,
+            2
+        ]
+    },
+    "broadcast_conditions": false
+}

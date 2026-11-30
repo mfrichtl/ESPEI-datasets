@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["CEMENTITE_D011"],
+    "output": "DELTA_FORM_H_CEMENTITE_FCC_GRAPHITE",
+    "conditions": {"P": 101325, "T": 298.15, "X_C": [0.25]},
+    "values": [[[5753.0]]],
+    "reference": "Scheil, Schmidt and Wünning (1961), p. 260 (PDF p. 10), text following Fig. 10",
+    "bibtex": "ScheilSchmidtWuenning1961",
+    "comments": "Room-temperature estimate on p. 260 from differentiating the solvus-derived formation potential and applying Kelley thermal functions. J/mol atoms relative to FCC Fe and graphite. Authors specify no exact room temperature; 298.15 K is an archive index only, not a measurement.",
+    "source": {
+        "doi": "10.1002/srin.196103213",
+        "snapshot_sha256": "d8c005696ef45fd7f2d69407b698d76233345bdd5811b7621e378d57874a366b",
+        "locator": "p. 260 (PDF p. 10), text following Fig. 10",
+        "audit": "source-data/Scheil1961-gas-equilibria.md",
+        "reported_cal_per_mol_Fe3C_formula_units": 5500,
+        "underlying_tables": [
+            1,
+            2,
+            3,
+            5,
+            6
+        ]
+    }
+}

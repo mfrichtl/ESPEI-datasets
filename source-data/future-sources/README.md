@@ -20,4 +20,5 @@ track only the relevant scope in each.
 - [C–Mo–Ni–Ti](C-Mo-Ni-Ti.md)
 - [C–Ni](C-Ni.md)
 - [C–Ni–Ti](C-Ni-Ti.md)
+- [C–O](C-O.md)
 - [Fe (unary iron)](Fe.md)

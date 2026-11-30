@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "output": "ZPF",
+    "conditions": {"P": 101325, "T": [1076.15, 1165.15, 1268.65, 1344.15]},
+    "values": [[["FCC_A1", ["C"], [0.0405]], ["GRAPHITE", ["C"], [null]]], [["FCC_A1", ["C"], [0.0535]], ["GRAPHITE", ["C"], [null]]], [["FCC_A1", ["C"], [0.0674]], ["GRAPHITE", ["C"], [null]]], [["FCC_A1", ["C"], [0.0773]], ["GRAPHITE", ["C"], [null]]]],
+    "reference": "Scheil, Schmidt and Wünning (1961), Table 5, p. 257 (PDF p. 7)",
+    "bibtex": "ScheilSchmidtWuenning1961",
+    "comments": "Authors' calculated FCC/graphite solvus, own calibration; combines Table 1 interpolation with a gas/graphite reference. No direct FCC/graphite observation. Pressure is a nominal index; no second phase composition was assayed.",
+    "source": {
+        "doi": "10.1002/srin.196103213",
+        "snapshot_sha256": "d8c005696ef45fd7f2d69407b698d76233345bdd5811b7621e378d57874a366b",
+        "locator": "Table 5, p. 257 (PDF p. 7)",
+        "raw_table": "source-data/Scheil1961-table-5.csv",
+        "audit": "source-data/Scheil1961-gas-equilibria.md",
+        "calibration_arm": "own",
+        "parenthesized_T_C": [],
+        "underlying_tables": [
+            1,
+            6
+        ]
+    },
+    "broadcast_conditions": false
+}

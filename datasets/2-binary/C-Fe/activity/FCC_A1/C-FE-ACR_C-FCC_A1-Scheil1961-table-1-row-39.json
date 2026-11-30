@@ -1,0 +1,26 @@
+{
+    "disabled": false,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "ACR_C",
+    "conditions": {"P": 96525.39473684, "T": 1414.65, "X_C": [0.02806]},
+    "values": [[[0.187220556108]]],
+    "reference": "Scheil, Schmidt and Wünning (1961), Table 1, p. 254 (PDF p. 4)",
+    "bibtex": "ScheilSchmidtWuenning1961",
+    "comments": "Reported foil carbon and gas quotient at the measured barometric pressure and unshifted T, reduced against pure graphite using Wagman 1945 Table 11. Use an explicit unary graphite reference. The tabulated pressure-corrected plotting temperatures are not activities or run conditions.",
+    "source": {
+        "doi": "10.1002/srin.196103213",
+        "snapshot_sha256": "d8c005696ef45fd7f2d69407b698d76233345bdd5811b7621e378d57874a366b",
+        "locator": "Table 1, p. 254 (PDF p. 4)",
+        "raw_table": "source-data/Scheil1961-table-1.csv",
+        "audit": "source-data/Scheil1961-gas-equilibria.md",
+        "row": 39,
+        "P_Torr": 724,
+        "log10_Q": 2.1347,
+        "log10_K_graphite": 2.862346469091,
+        "calibration_bibtex": "Wagman1945",
+        "calibration_dataset": "datasets/1-unary/C/equilibrium-thermochemical/Wagman1945/C-LOG10_KP_CO_GRAPHITE-GRAPHITE-Wagman1945-1000-1500K.json",
+        "hold": null
+    },
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 96525.39473684, "T": 1414.65, "X_C": 1.0}}
+}

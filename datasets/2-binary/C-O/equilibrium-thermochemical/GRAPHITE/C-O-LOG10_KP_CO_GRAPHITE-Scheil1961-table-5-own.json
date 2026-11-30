@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["C", "O"],
+    "phases": ["GRAPHITE"],
+    "output": "LOG10_KP_CO_GRAPHITE",
+    "conditions": {"P": 101325, "T": [1076.15, 1165.15, 1268.65, 1344.15], "X_O": [0.0]},
+    "values": [[[0.9085], [1.5353], [2.1523], [2.5514]]],
+    "reference": "Scheil, Schmidt and Wünning (1961), Table 5, p. 257 (PDF p. 7)",
+    "bibtex": "ScheilSchmidtWuenning1961",
+    "comments": "Four evaluated Boudouard nodes from the Table 6 graphite-rod brackets. P is the 1 atm standard state for the quotient, not the run pressure. Custom reference data, not a graphite or GAS phase fit.",
+    "source": {
+        "doi": "10.1002/srin.196103213",
+        "snapshot_sha256": "d8c005696ef45fd7f2d69407b698d76233345bdd5811b7621e378d57874a366b",
+        "locator": "Table 5, p. 257 (PDF p. 7)",
+        "raw_table": "source-data/Scheil1961-table-5.csv",
+        "audit": "source-data/Scheil1961-gas-equilibria.md",
+        "log10_K_reaction": "C(graphite) + CO2(g) -> 2 CO(g)",
+        "underlying_tables": [
+            6
+        ]
+    }
+}
