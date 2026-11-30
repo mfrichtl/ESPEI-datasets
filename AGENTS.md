@@ -7,6 +7,13 @@ existing records, or revise an approved assessment's input selection.
 
 ## Verify the source
 
+- While ingesting a source, look for usable data in other chemical systems
+  it covers. Extract and validate those datasets under their own systems in
+  the same ingestion workflow; do not stop at listing leads just because
+  the data are outside the current assessment. Apply the same provenance,
+  overlap, and eligibility checks to each system. Track evidence that cannot
+  yet be verified or extracted in the affected system's checklist, with the
+  specific blocker.
 - Confirm the edition and citation against the paper and publisher metadata.
   Inspect the rendered pages, captions, axes, legends, table headings, and
   footnotes; OCR is a locator, not evidence. Prefer primary tables to plots
