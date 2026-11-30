@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["C"],
+    "phases": ["GRAPHITE"],
+    "conditions": {"P": 101325, "T": 1423.15, "X_C": [1.0]},
+    "output": "KP_CO_GRAPHITE",
+    "values": [[[795]]],
+    "reference": "Ban-ya, Elliott and Chipman (1969), adopted graphite reference for Eq. [4]",
+    "bibtex": "Banya1969",
+    "comments": "Custom gas-reaction reference observable. Authors adopted the evaluated graphite denominator; Fig. 3 is an experimental check, not a second numerical calibration or an alloy observation. Do not use the 1970 equation in place of this denominator when interpreting the published 1969 activities.",
+    "source": {
+        "snapshot_sha256": "1a248dd6c5feabf88a8a84ef1792f516da48aeeadaaec92041d683c660912525",
+        "locator": "Eq. [4] and following text, p. 1202 (PDF p. 4); Fig. 3, p. 1201 (PDF p. 3).",
+        "audit": "source-data/Banya1969-austenite.md",
+        "calibration_bibtex": ["Coughlin1954", "ElliottGleiser1960"],
+        "reaction_stoichiometry": {"C(graphite)": -1, "CO2(g)": -1, "CO(g)": 2},
+        "stored_units": "Dimensionless ideal-gas K on the p°=1 atm convention.",
+        "pressure": "P indexes the reference convention; Fig. 3 explicitly states 1 atm."
+    }
+}

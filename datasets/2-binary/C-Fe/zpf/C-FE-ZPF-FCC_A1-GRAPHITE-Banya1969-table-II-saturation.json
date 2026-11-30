@@ -1,0 +1,22 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "conditions": {"P": 101325, "T": [1423.15]},
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "values": [[["FCC_A1", ["C"], [0.091089892225]], ["GRAPHITE", ["C"], [null]]]],
+    "reference": "Ban-ya, Elliott and Chipman (1969), Table II gas-imposed graphite saturation",
+    "bibtex": "Banya1969",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Heat 16 at the adopted graphite quotient, using final chemical analysis. Unit carbon activity is imposed by the gas; no observed graphite contact or graphite composition. Not the fitted 2.08 wt% limit and not another activity measurement.",
+    "source": {
+        "snapshot_sha256": "1a248dd6c5feabf88a8a84ef1792f516da48aeeadaaec92041d683c660912525",
+        "locator": "Table II heat 16, p. 1201 (PDF p. 3); graphite quotient discussion after Eq. [4], p. 1202 (PDF p. 4).",
+        "raw_table": "source-data/Banya1969-table-II.csv",
+        "audit": "source-data/Banya1969-austenite.md",
+        "heat": 16,
+        "carbon_wt_percent_final_analysis": 2.11,
+        "printed_graphite_quotient_atm": 795,
+        "pressure": "101325 Pa, nominal working pressure from the same-conditions graphite check; no run-resolved pressures."
+    }
+}

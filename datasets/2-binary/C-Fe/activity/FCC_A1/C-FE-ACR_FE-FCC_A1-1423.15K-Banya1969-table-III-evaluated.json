@@ -1,0 +1,18 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1423.15, "X_C": [0.00, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.0902]},
+    "output": "ACR_FE",
+    "reference_state": {"phases": ["FCC_A1"], "conditions": {"P": 101325, "T": 1423.15, "X_C": 0.0}},
+    "values": [[[1.0000, 0.9896, 0.9783, 0.9661, 0.9531, 0.9391, 0.9241, 0.9082, 0.8914, 0.8732]]],
+    "reference": "Ban-ya, Elliott and Chipman (1969), Table III model iron activities",
+    "bibtex": "Banya1969",
+    "comments": "Comparison only. Gibbs–Duhem integration of the authors' carbon activity model, normalized at pure FCC Fe. Not an independent Fe activity measurement.",
+    "source": {
+        "snapshot_sha256": "1a248dd6c5feabf88a8a84ef1792f516da48aeeadaaec92041d683c660912525",
+        "locator": "Table III and accompanying text, p. 1206 (PDF p. 8); Eq. [IIa], p. 1204 (PDF p. 6).",
+        "raw_table": "source-data/Banya1969-table-III.csv",
+        "audit": "source-data/Banya1969-austenite.md"
+    }
+}

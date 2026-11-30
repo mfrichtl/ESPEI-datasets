@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1", "GRAPHITE"],
+    "conditions": {"P": 101325, "T": [1423.15]},
+    "broadcast_conditions": false,
+    "output": "ZPF",
+    "values": [[["FCC_A1", ["C"], [0.0902]], ["GRAPHITE", ["C"], [null]]]],
+    "reference": "Ban-ya, Elliott and Chipman (1969), Fig. 6 evaluated graphite solubility in austenite",
+    "bibtex": "Banya1969",
+    "comments": "Comparison only: intersection from a regression of the same gas runs. X_C uses the printed atomic fraction, not a recomputation from the rounded, not exactly equivalent wt% value. Not independent of Table II or the last entry in Table III.",
+    "source": {
+        "snapshot_sha256": "1a248dd6c5feabf88a8a84ef1792f516da48aeeadaaec92041d683c660912525",
+        "locator": "Fig. 6, p. 1203 (PDF p. 5), interpretation on p. 1204 (PDF p. 6), and final row of Table III, p. 1206 (PDF p. 8).",
+        "raw_table": "source-data/Banya1969-table-III.csv",
+        "audit": "source-data/Banya1969-austenite.md",
+        "carbon_wt_percent_as_reported": 2.08,
+        "reported_uncertainty_wt_percent": 0.02
+    }
+}

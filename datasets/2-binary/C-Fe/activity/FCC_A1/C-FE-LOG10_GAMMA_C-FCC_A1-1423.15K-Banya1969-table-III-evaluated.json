@@ -1,0 +1,17 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1423.15, "X_C": [0.00, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.0902]},
+    "output": "LOG10_GAMMA_C",
+    "values": [[[0.0000, 0.0366, 0.0741, 0.1122, 0.1512, 0.1910, 0.2317, 0.2732, 0.3157, 0.3598]]],
+    "reference": "Ban-ya, Elliott and Chipman (1969), Table III evaluated carbon activity coefficient",
+    "bibtex": "Banya1969",
+    "comments": "Comparison only, dimensionless base-10 logarithm of the atom-fraction activity coefficient normalized to unity at infinite dilution in FCC Fe. This is not log10(a_C/X_C) on the graphite activity scale. The X_C=0 entry is a limit.",
+    "source": {
+        "snapshot_sha256": "1a248dd6c5feabf88a8a84ef1792f516da48aeeadaaec92041d683c660912525",
+        "locator": "Table III and footnote b, p. 1206 (PDF p. 8).",
+        "raw_table": "source-data/Banya1969-table-III.csv",
+        "audit": "source-data/Banya1969-austenite.md"
+    }
+}

@@ -132,11 +132,11 @@ numeric values were transferred from its figures.
 
 ## Most useful follow-ups
 
-1. **Independent FCC fit:** use the [Ban-ya–Elliott–Chipman (1970)
-   audit](Banya1970-austenite.md), recover their distinct 1150 °C study
-   (1969), use the [Lobo–Geiger austenite audit](Lobo1976-austenite.md)
-   for lower-temperature FCC activities, and finish the FCC reduction
-   of Smith's archived gas runs.
+1. **Independent FCC fit:** review the [Ban-ya–Elliott–Chipman (1970)
+   audit](Banya1970-austenite.md), their distinct [1150 °C study
+   (1969)](Banya1969-austenite.md), and the [Lobo–Geiger austenite
+   audit](Lobo1976-austenite.md) for lower-temperature FCC activities.
+   Finish the FCC reduction of Smith's archived gas runs.
    Read [Bradley–Leitnaker–Horne
    (1980)](https://www.osti.gov/biblio/7150568) for the CO/CO₂
    reference sensitivity. It helps assess the FCC activities but reuses

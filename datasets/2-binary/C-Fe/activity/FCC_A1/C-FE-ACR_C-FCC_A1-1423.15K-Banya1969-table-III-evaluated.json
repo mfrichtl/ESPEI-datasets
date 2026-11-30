@@ -1,0 +1,18 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1423.15, "X_C": [0.00, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.0902]},
+    "output": "ACR_C",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1423.15, "X_C": 1.0}},
+    "values": [[[0.000, 0.053, 0.115, 0.188, 0.274, 0.376, 0.495, 0.636, 0.801, 1.000]]],
+    "reference": "Ban-ya, Elliott and Chipman (1969), Table III model carbon activities",
+    "bibtex": "Banya1969",
+    "comments": "Comparison only. Eq. [IIa] using Table II; contains an exact pure-Fe zero-activity limit, not a finite log-residual target. The final row is the evaluated Fig. 6 graphite endpoint, not heat 16.",
+    "source": {
+        "snapshot_sha256": "1a248dd6c5feabf88a8a84ef1792f516da48aeeadaaec92041d683c660912525",
+        "locator": "Table III, p. 1206 (PDF p. 8); Eq. [IIa], p. 1204 (PDF p. 6).",
+        "raw_table": "source-data/Banya1969-table-III.csv",
+        "audit": "source-data/Banya1969-austenite.md"
+    }
+}

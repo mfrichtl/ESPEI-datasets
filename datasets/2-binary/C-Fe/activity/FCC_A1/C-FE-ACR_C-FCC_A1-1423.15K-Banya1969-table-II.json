@@ -1,0 +1,35 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1423.15, "X_C": [
+        0.002366833622, 0.003570073453, 0.003616306436, 0.004032251914, 0.005093987276, 0.005555057823,
+        0.010147401331, 0.012886880867, 0.021484085669, 0.020584640571, 0.024174692417, 0.029521375422,
+        0.035701642511, 0.036140742126, 0.036140742126, 0.037894030938, 0.045290430973, 0.049170451000,
+        0.049600052247, 0.056432916345, 0.066540408207, 0.076481470830, 0.082611937266, 0.085451392563,
+        0.090688917013
+    ]},
+    "output": "ACR_C",
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1423.15, "X_C": 1.0}},
+    "values": [[[
+        0.0115, 0.0180, 0.0176, 0.0206, 0.0259, 0.0273, 0.0550, 0.0691, 0.119, 0.123, 0.141, 0.183, 0.248,
+        0.242, 0.228, 0.257, 0.325, 0.385, 0.385, 0.462, 0.585, 0.725, 0.854, 0.905, 0.995
+    ]]],
+    "reference": "Ban-ya, Elliott and Chipman (1969), Table II, 1150 °C",
+    "bibtex": "Banya1969",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "Printed graphite-reference activities, not regression values or recalculations from rounded quotients. Use a separate unary graphite evaluation. Heat 16 is represented only as a gas-imposed saturation endpoint. Heat 14 is near, but not specified at, unit activity. Never pool with the 1970 Fig. 8 digitization.",
+    "source": {
+        "snapshot_sha256": "1a248dd6c5feabf88a8a84ef1792f516da48aeeadaaec92041d683c660912525",
+        "locator": "Table II, p. 1201 (PDF p. 3); Eq. [4], reference and uncertainty discussion, p. 1202 (PDF p. 4).",
+        "raw_table": "source-data/Banya1969-table-II.csv",
+        "audit": "source-data/Banya1969-austenite.md",
+        "graphite_calibration": "datasets/1-unary/C/equilibrium-thermochemical/Banya1969/C-KP_CO_GRAPHITE-GRAPHITE-Banya1969-eq-4.json",
+        "heats": [27, 31, 5, 33, 34, 32, 35, 11, 2, 22, 12, 21, 20, 13, 10, 24, 19, 29, 30, 9, 17, 18, 15, 28, 14],
+        "most_doubtful_equilibration_heats": [22, 30],
+        "thick_foil_equilibration_caution_heats": [2, 5, 9],
+        "high_carbon_approach_heat": 29,
+        "missing_weight_gain_heat": 13,
+        "near_saturation_heat": 14,
+        "pressure": "101325 Pa, nominal working pressure from the same-conditions graphite check; no run-resolved pressures."
+    }
+}

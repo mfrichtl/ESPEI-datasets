@@ -1,0 +1,30 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": 1423.15, "X_C": [
+        0.002366833622, 0.003570073453, 0.003616306436, 0.004032251914, 0.005093987276, 0.005555057823,
+        0.010147401331, 0.012886880867, 0.021484085669, 0.020584640571, 0.024174692417, 0.029521375422,
+        0.035701642511, 0.036140742126, 0.036140742126, 0.037894030938, 0.045290430973, 0.049170451000,
+        0.049600052247, 0.056432916345, 0.066540408207, 0.076481470830, 0.082611937266, 0.085451392563,
+        0.090688917013, 0.091089892225
+    ]},
+    "output": "RP_CO_CO2",
+    "values": [[[
+        9.10, 14.3, 14.0, 16.4, 20.6, 21.7, 43.7, 54.9, 94.8, 97.4, 112, 145, 197, 192, 181, 204,
+        258, 306, 306, 367, 465, 576, 678, 719, 790, 795
+    ]]],
+    "reference": "Ban-ya, Elliott and Chipman (1969), Table II",
+    "bibtex": "Banya1969",
+    "author": "OpenAI assistant (source transcription)",
+    "comments": "All 26 as-printed gas quotients; disabled custom observable. Compositions use the final chemical analysis. Do not pool with the corresponding activity or gas-imposed endpoint records.",
+    "source": {
+        "snapshot_sha256": "1a248dd6c5feabf88a8a84ef1792f516da48aeeadaaec92041d683c660912525",
+        "locator": "Table II and footnote, p. 1201 (PDF p. 3); equilibration cautions on p. 1202 (PDF p. 4).",
+        "raw_table": "source-data/Banya1969-table-II.csv",
+        "audit": "source-data/Banya1969-austenite.md",
+        "raw_units": "Carbon wt%; p_CO^2/p_CO2 on the atm scale.",
+        "pressure": "101325 Pa, nominal working pressure from the same-conditions graphite check; no run-resolved pressures.",
+        "heats": [27, 31, 5, 33, 34, 32, 35, 11, 2, 22, 12, 21, 20, 13, 10, 24, 19, 29, 30, 9, 17, 18, 15, 28, 14, 16]
+    }
+}

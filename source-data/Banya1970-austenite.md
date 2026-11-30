@@ -6,7 +6,7 @@ The supplied eight-page scan agrees with the publisher citation.
 SHA-256 `62b1843dc6adffac823d69a412bcae5883b4877f9f051e8194c3752aaa7a47d3`.
 Table entries, flags, figure axes and captions were checked on the
 rendered pages. This paper extends the authors' [1969 1150 °C
-study](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol245.html);
+study](Banya1969-austenite.md);
 its original 1150 °C table is not printed here.
 
 ## Table I: primary CO/CO₂ runs
@@ -122,8 +122,10 @@ example, for run 89 the stored pair is about (0.05802, 0.93988);
 Table I gives \(y_C=0.05790\), \(X_C=0.05473\) and \(a_C=0.99737\).
 The 1000 °C digitization includes both starred runs as ordinary
 activities; 1300 °C has fewer points than Table I. Do not attempt
-to repair or pool these files. Use the tabulated primary runs; the
-1150 °C values await the 1969 original. No new figure digitization
+to repair or pool these files. Use the tabulated primary runs,
+including the [1969 Table II archive](Banya1969-austenite.md#table-ii-primary-runs)
+for 1150 °C. The same composition and activity basis problem is
+consistent with the 1150 °C digitization. No new figure digitization
 was needed.
 
 ## Table III and Fig. 4: evaluated limits, not new tie lines
@@ -185,11 +187,11 @@ are not independent calorimetry. No new targets were generated from them.
 
 | Refs. | Source and follow-up |
 | --- | --- |
-| [1] | `Banya1969`, *Trans. Metall. Soc. AIME* **245**(6), 1199–1206. **Primary priority:** recover the 1150 °C foil/gas table, apparatus and pressure convention. Fig. 8 reuses those runs despite its Table I caption. The AIME volume index lists the paper, but its PDF link redirected to the general library during this audit. |
+| [1] | [Ban-ya 1969](Banya1969-austenite.md), *Trans. Metall. Soc. AIME* **245**(6), 1199–1206. Original 1150 °C Table II and its graphite reference are archived separately. Fig. 8 reuses the runs despite its Table I caption. |
 | [2–3,13–15] | `DunwaldWagner1931`, `Smith1946`, Takahashi (1926, *Sci. Rep. Tohoku Imp. Univ.*, ser. 1, **15**, 157) and Becker (1930, *J. Iron Steel Inst.* **121**, 337) are primary gas leads; Fig. 2 uses earlier reductions of Dünwald–Wagner (reported ±7 °C, not a Ban-ya error) and Smith. Chipman (1934, *Trans. ASM* **22**, 385–436) is a **secondary** source guide to the same early runs. Smith's original data are [already archived](Smith1946-carbon-activities.md); audit its FCC reduction separately. |
 | [4–5] | `Coughlin1954` and `ElliottGleiser1960` are **secondary** sources behind Eq. [7]. Trace graphite/CO/CO₂ values, range and pressure convention and check shared evaluations before treating any as a reference sensitivity. Elliott–Gleiser is also cited by Lobo–Geiger for methane, not a shared alloy run. |
 | [6–9,11–12] | `Gurry1942`, `Benz1961`, `Wells1938`, `Smith1959`, `Mehl1937` and `Buckley1963` are sources behind Fig. 4. The p. 1314 prose shifts the Gurry/Benz numbers by one; the reference list and following page identify them. Retain the three [Gurry sealed-tube](Gurry1942-graphite-solubility.md) observations independently of the Table III model, not the toluene series. Verify primary Benz Table IV, Wells and Buckley before using their replotted data. |
-| [10,16–18] | Scheil–Schmidt–Wünning (*Arch. Eisenhüttenw.* **32**, 251–260, 1961) is a **primary** lead for separate FCC and cementite-buffered gas runs. Schürmann–Schmidt–Wagener (*Giesserei* **16**, 91–98, 1964, as cited) is a **secondary** route to parts of the same evidence; check for any genuinely new runs. Chipman [17] prints 1957 with vol. 239; citation unresolved and not used here. [Darken–Gurry 1951](DarkenGurry1951-cementite.md) is the **secondary** eutectic offset source and does not verify a new invariant. |
+| [10,16–18] | Scheil–Schmidt–Wünning (*Arch. Eisenhüttenw.* **32**, 251–260, 1961) is a **primary** lead for separate FCC and cementite-buffered gas runs. Schürmann–Schmidt–Wagener (*Giesserei* **16**, 91–98, 1964, as cited) is a **secondary** route to parts of the same evidence; check for any genuinely new runs. Chipman [17] prints 1957 with vol. 239, pp. 2–7; the AIME index and Ban-ya 1969 [3] resolve this to `Chipman1967AusteniteCementite`. [Darken–Gurry 1951](DarkenGurry1951-cementite.md) is the **secondary** eutectic offset source and does not verify a new invariant. |
 | [19–26] | Darken–Smith [19] is the modeling appendix to Smith 1946; not independent. Aaronson–Domian–Pound [20] and McLellan et al. [25] are model comparators for Fig. 8/Table V; Gallagher et al. [26] is the [Monte Carlo calculation](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol245.html) replotted in Fig. 9 (caption misnumbers it [28]). Lacher [21], Fowler–Guggenheim [22], Moon [23] and Takeuchi–Kachi [24] are model background. Takeuchi–Kachi's quoted energies already use Smith. These works can guide interpretation of interactions and site blocking, not add measurements. |
 | [27] | N. J. **Petch** (*J. Iron Steel Inst.* **149**, 143–150, 1944; reference list reads “Perch”, prose “Petch”) is a structural lead. Verify lattice-parameter evidence before attributing composition changes to cementite. |
 
