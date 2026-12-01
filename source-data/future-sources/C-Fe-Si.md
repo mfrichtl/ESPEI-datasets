@@ -1,7 +1,8 @@
 # C–Fe–Si — source checklist
 
+- [ ] [Ban-ya–Matoba (1958)](https://doi.org/10.2355/tetsutohagane1955.44.6_643) — Mori (1968) [24], primary Si graphite-saturation assays alongside [Cr](C-Cr-Fe.md) and [Mn](C-Fe-Mn.md). Audit the [oxygen scope](C-Fe-O-Si.md) and compare with the independent silicon-correction references below.
 - [x] [Mori–Aketa–Ono–Sugita (1960), §IV.1](../Mori1960-graphite-saturation.md#binary-reference-and-feed) — raw 5.28 wt% C from Si-bearing feed is held because 0.11 wt% Si was assayed in the mother alloy only. The corrected 5.31 wt% C appears once under [nominal C–Fe](C-Fe.md#high-temperature-and-invariant-checks).
-- [ ] Sanbongi–Ohtani–Toita (1956), *Senken Ihō* **12**(2), 97–106 — Mori [6], §IV.1 and Table 5; recover Si saturation assays and the basis for the +0.03 wt% C correction together with Chipman et al. (1952). Keep the [Cr](C-Cr-Fe.md) and [Mn](C-Fe-Mn.md) series separate.
+- [ ] Sanbongi–Ohtani–Toita (1956), [*Senken Ihō*](https://ci.nii.ac.jp/ncid/AN00168425?l=en) **12**(2), 97–106 — Mori (1960) [6], §IV.1 and Table 5; recover Si saturation assays and the basis for the +0.03 wt% C correction together with Chipman et al. (1952). Holdings found; no verified scan. Keep the [Cr](C-Cr-Fe.md) and [Mn](C-Fe-Mn.md) series separate.
 - [ ] Chipman (1955), *JISI* **180**, 97–106 — Mori [16], Table 4; trace the dilute Si interaction back to its measurements and distinguish from the saturated derivative from the 1952 paper.
 
 - [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison. Audit actual Si assays separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Mn](C-Fe-Mn.md)/[P](C-Fe-P.md) series.

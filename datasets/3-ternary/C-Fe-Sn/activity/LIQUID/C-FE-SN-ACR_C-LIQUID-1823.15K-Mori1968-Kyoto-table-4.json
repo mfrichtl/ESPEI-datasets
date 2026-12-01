@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "SN", "VA"],
+    "phases": ["LIQUID"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1823.15,
+        "X_C": [0.0260, 0.0237, 0.0228, 0.0232, 0.0204, 0.0185, 0.0214, 0.0189, 0.0269],
+        "X_SN": [0.0321, 0.0347, 0.0345, 0.0498, 0.0530, 0.0788, 0.0546, 0.0766, 0.0172]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1823.15, "X_C": 1.0, "X_SN": 0.0}},
+    "values": [[[0.029625, 0.029625, 0.029625, 0.029625, 0.029625, 0.029625, 0.029625, 0.029625, 0.029625]]],
+    "reference": "Mori, Fujimura, Okajima and Yamauchi (1968), Kyoto Table 4",
+    "bibtex": "MoriFujimuraOkajimaYamauchi1968Kyoto",
+    "comments": "Paired analyzed liquid compositions, with a shared nominal graphite-relative activity inferred from the common setpoint, not individually measured activities. Excludes inconsistent heat 184. Disabled because stock ESPEI cannot evaluate the unary graphite reference with ternary sample components.",
+    "source": {
+        "url": "https://hdl.handle.net/2433/280738",
+        "snapshot_sha256": "ef925265fb2e6b6d3bff229b3e6fa8d7ef249fe09984029d6522bab2d7ea6e1d",
+        "locator": "Kyoto Table 4, p. 338 (PDF p. 12); plotted in Kyoto Fig. 6 and Japanese Fig. 8.",
+        "other_edition_bibtex": "MoriFujimuraOkajimaYamauchi1968LiquidCarbon",
+        "calibration_bibtex": "RistChipman1956FrenchLiquidFeC",
+        "nominal_q_atm_from_binary_controls": 474,
+        "graphite_q_atm": 16000,
+        "holding_temperature_tolerance_K": 10,
+        "heat_ids": [185, 189, 190, 193, 194, 196, 202, 224, 225],
+        "raw_table": "source-data/Mori1968-ternary-gas-equilibria.csv",
+        "audit": "source-data/Mori1968-liquid-carbon-activities.md"
+    }
+}

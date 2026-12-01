@@ -1,0 +1,17 @@
+addition,regime,japanese_table_4,kyoto_table_5,citation_number,kind
+Cr,dilute,-5.1,-5.1,20,prior work
+Cu,dilute,4.2,4.2,20,prior work
+Sn,dilute,0,0,20,prior work
+Cr,medium,-3.9,-3.9,,this study regression
+Cu,medium,4.8,4.8,,this study regression
+Sn,medium,9.8,9.8,,this study regression
+Cr,saturated,-3.55,-3.55,23,prior work
+Cr,saturated,-2.7,-2.7,24,prior work
+Cr,saturated,-2.8,-2.8,19,calculated from compilation
+Cu,saturated,4.77,4.77,25,prior work
+Cu,saturated,11.8,11.8,26,prior work
+Cu,saturated,6.67,6.67,27,prior work
+Cu,saturated,3.7,3.7,19,calculated from compilation
+Sn,saturated,20.1,20.1,28,prior work
+Sn,saturated,23.1,23.1,27,prior work
+Sn,saturated,9.7,9.4,19,conflicting calculations from compilation

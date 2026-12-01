@@ -1,5 +1,7 @@
 # C–Fe–Mo — source checklist
 
+- [ ] [Mori–Fujimura–Noda (1967), Kyoto Table 3](https://hdl.handle.net/2433/280696) — Mori (1968) [1], primary 1550 °C unsaturated Mo gas-equilibration assays. Heats 72/78 are [shared binary controls](../Mori1968-liquid-carbon-activities.md#disposition-and-overlap); verify the 1966 edition and distinguish 1960 graphite-saturated Mo measurements.
+
 ## Open
 
 - [x] [Mori–Aketa–Ono–Sugita (1960), Fig. 2](../Mori1960-graphite-saturation.md#ternary-figures) — 13 enabled 1550 °C graphite-saturation points distinct from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and the [higher-order heats](C-Cu-Fe-Mo-W.md). The hold-time control and derived slopes share the study's evidence.

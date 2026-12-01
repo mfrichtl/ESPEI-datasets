@@ -6,6 +6,9 @@
 
 - [ ] [Coughlin (1954)](https://digital.library.unt.edu/ark:/67531/metadc12702/) — Ban-ya 1969 [6] and 1970 [4]; trace the high-temperature CO/CO₂–graphite evaluation to Wagman/NBS and check coverage for six unreduced Ban-ya runs above 1600 K. Scheil's measured graphite brackets do not extend that far.
 - [ ] [Elliott–Gleiser (1960)](https://catalog.hathitrust.org/Record/000770182) — Ban-ya 1969 [7] and 1970 [5]; verify the C–O calibration and its overlap with Coughlin before counting either as independent. See the [unary-carbon checklist](C.md#open) for the shared reference trail.
+- [ ] [Rist–Chipman (1956)](https://doi.org/10.1051/metal/195653100796) — Mori (1968) [8], \(p_{\rm CO}^2/p_{\rm CO_2}=1.6\times10^4\) atm over graphite at 1550 °C. Trace the thermodynamic source and temperature range before using beyond this one documented calibration; [the Fe–C measurements](C-Fe.md#high-temperature-and-invariant-checks) are separate.
+- [ ] Richardson (1953), *JISI* **175**, 33–51 — Mori (1968) [18], secondary graphite gas reference for the Marshall–Chipman replot. Trace the underlying calibration before comparing with NBS and Rist–Chipman; Mori did not use it for their own gas series.
+- [ ] JSPS Committee 19 (1960), recommended equilibrium values for C–CO₂–CO and C–O–CO — Mori (1968) [2]. Recover report and reference conventions; used for starting estimates in Mori, not their Table 3 graphite denominator. See [C–Fe–O](C-Fe-O.md#open).
 - [ ] [Wagman et al. (1945), Table 11](../Wagman1945-smith-graphite-calibration.md) — evaluated equilibrium nodes are archived; separate the underlying primary experiments before assigning any independent calibration weights.
 
 ## Ingested (scoped)

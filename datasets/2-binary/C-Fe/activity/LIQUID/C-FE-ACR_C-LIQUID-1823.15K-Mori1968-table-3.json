@@ -1,0 +1,24 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1823.15,
+        "X_C": [0.0199, 0.0127, 0.0123, 0.0426, 0.0432, 0.0433, 0.0307, 0.0320, 0.0300, 0.0300, 0.0291, 0.0313, 0.0322, 0.0326, 0.0335, 0.0317, 0.0335, 0.0313, 0.0309, 0.0335]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1823.15, "X_C": 1.0}},
+    "values": [[[0.0178125, 0.0095625, 0.0095, 0.0519375, 0.0519375, 0.05375, 0.029625, 0.029625, 0.031125, 0.031125, 0.031125, 0.031125, 0.029625, 0.029625, 0.029625, 0.029625, 0.029625, 0.029625, 0.029625, 0.029625]]],
+    "reference": "Mori, Fujimura, Okajima and Yamauchi (1968), Japanese Table 3",
+    "bibtex": "MoriFujimuraOkajimaYamauchi1968LiquidCarbon",
+    "comments": "Single-phase, nominal binary liquid assays paired with graphite-relative a_C from the gas quotient divided by the table's Rist–Chipman graphite quotient. Repeat coordinates are distinct numbered heats with shared gas setpoints and calibration. Evaluate graphite in a separate unary calculation. Excludes inconsistent heat 3 and the literature saturation row.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.54.4_321",
+        "snapshot_sha256": "fffde6905903c221324d54f9a8af54ed33346d5b8736e587fe1f224a65b11854",
+        "locator": "Table 3, p. 324 (PDF p. 4); Kyoto Table 1, p. 331 (PDF p. 5), repeats these heats.",
+        "other_edition_bibtex": "MoriFujimuraOkajimaYamauchi1968Kyoto",
+        "calibration_bibtex": "RistChipman1956FrenchLiquidFeC",
+        "graphite_q_atm": 16000,
+        "holding_temperature_tolerance_K": 10,
+        "heat_ids": [4, 5, 6, 7, 8, 36, 72, 78, 119, 122, 136, 139, 167, 168, 169, 175, 176, 177, 178, 179],
+        "raw_table": "source-data/Mori1968-binary-gas-equilibria.csv",
+        "audit": "source-data/Mori1968-liquid-carbon-activities.md"
+    }
+}

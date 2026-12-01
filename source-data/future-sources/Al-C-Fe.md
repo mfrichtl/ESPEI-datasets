@@ -2,6 +2,7 @@
 
 ## Open
 
+- [ ] [Mori–Fujimura–Kanoshima (1963)](https://hdl.handle.net/2433/280551) — Mori (1968) [7], primary Al graphite-saturation measurements at 1550 °C. Verify corrections and final Al assays; separate the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks), [S](C-Fe-S.md) and [V](C-Fe-V.md) series.
 - [ ] Chipman/Floridis (1955), *Acta Metall.* **3**, 456–459 — Mori et al. (1960) [17], Tables 4–5; trace liquid Al partitioning and the reciprocity reduction. Verify the author order and any overlap with Mori (1956).
 - [ ] Mori (1956), *Suiyō Kaishi* **13**(3), 139–141 — Mori et al. (1960) [18], Tables 4–5; identify whether the Al–C interaction is an independent result or derived from the Chipman/Floridis partition data.
 

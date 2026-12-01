@@ -1,0 +1,23 @@
+heat,q_atm,C_initial_wt_pct,C_final_wt_pct,X_C_printed,log10_K_prime_printed,crucible,overlap
+3,285,0.523,0.565,0.0275,3.972,MgO,
+4,285,0.439,0.434,0.0199,4.156,MgO,
+5,153,0.200,0.276,0.0127,4.081,MgO,
+6,152,0.319,0.266,0.0123,4.092,MgO,
+7,831,0.957,0.948,0.0426,4.290,MgO,Mori1967 table 2
+8,831,1.049,0.961,0.0432,4.284,MgO,Mori1967 table 2
+36,860,1.017,0.963,0.0433,4.298,MgO,Mori1967 table 2
+72,474,0.648,0.676,0.0307,4.189,CaO,Mori1967 table 3
+78,474,0.715,0.705,0.0320,4.171,CaO,Mori1967 table 3
+119,498,0.665,0.66,0.0300,4.220,CaO,Mori1967 table 5
+122,498,0.730,0.66,0.0300,4.220,CaO,Mori1967 table 5
+136,498,0.657,0.64,0.0291,4.233,CaO,Mori1967 table 5
+139,498,0.706,0.69,0.0313,4.202,CaO,Mori1967 table 5
+167,474,0.70,0.71,0.0322,4.168,CaO,1968 ternary baseline
+168,474,0.70,0.72,0.0326,4.163,CaO,1968 ternary baseline
+169,474,0.70,0.74,0.0335,4.151,CaO,1968 ternary baseline
+175,474,0.78,0.70,0.0317,4.175,CaO,1968 ternary baseline
+176,474,0.70,0.74,0.0335,4.151,CaO,1968 ternary baseline
+177,474,0.78,0.69,0.0313,4.180,CaO,1968 ternary baseline
+178,474,0.76,0.68,0.0309,4.186,CaO,1968 ternary baseline
+179,474,0.75,0.74,0.0335,4.151,CaO,1968 ternary baseline
+,1.6e4,,5.31,0.207,4.888,Graphite,Mori1960 saturation; quotient from Rist–Chipman

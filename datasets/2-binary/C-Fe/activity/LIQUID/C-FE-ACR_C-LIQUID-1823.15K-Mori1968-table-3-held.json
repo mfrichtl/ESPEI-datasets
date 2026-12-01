@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1823.15, "X_C": [0.0275]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1823.15, "X_C": 1.0}},
+    "values": [[[0.0178125]]],
+    "reference": "Mori, Fujimura, Okajima and Yamauchi (1968), Japanese Table 3, heat 3",
+    "bibtex": "MoriFujimuraOkajimaYamauchi1968LiquidCarbon",
+    "comments": "Archive of the candidate pairing from printed X_C and q/16000 only. The reported carbon mass percentage and log10 K prime are inconsistent with that pairing in both editions. Exclude from quantitative use until reconciled.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.54.4_321",
+        "snapshot_sha256": "fffde6905903c221324d54f9a8af54ed33346d5b8736e587fe1f224a65b11854",
+        "locator": "Table 3, p. 324 (PDF p. 4), heat 3; also Kyoto Table 1, p. 331 (PDF p. 5).",
+        "other_edition_bibtex": "MoriFujimuraOkajimaYamauchi1968Kyoto",
+        "calibration_bibtex": "RistChipman1956FrenchLiquidFeC",
+        "graphite_q_atm": 16000,
+        "holding_temperature_tolerance_K": 10,
+        "heat_ids": [3],
+        "raw_table": "source-data/Mori1968-binary-gas-equilibria.csv",
+        "audit": "source-data/Mori1968-liquid-carbon-activities.md"
+    }
+}
