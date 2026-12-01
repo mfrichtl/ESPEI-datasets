@@ -10,6 +10,7 @@ track only the relevant scope in each.
 - [C (unary carbon)](C.md)
 - [C–Co](C-Co.md)
 - [C–Co–Ni](C-Co-Ni.md)
+- [C–Cr–Fe](C-Cr-Fe.md)
 - [C–Cr–Fe–Mo–Ni–Ti](C-Cr-Fe-Mo-Ni-Ti.md)
 - [C–Cr–Mo–Ni–Ti](C-Cr-Mo-Ni-Ti.md)
 - [C–Cr–Ni–Ti](C-Cr-Ni-Ti.md)
