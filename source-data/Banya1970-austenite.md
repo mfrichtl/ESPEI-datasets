@@ -162,11 +162,13 @@ another measurement of Wells's 738 °C eutectoid.
 
 Fig. 4 also replots Mehl–Wells α/FCC, Wells and Gurry graphite,
 Buckley–Hume-Rothery liquidus and Smith's cementite solvus. The two
-legacy `*Buckley163.json`/`*buckley1963.json` files have identical
-conditions and five endpoint arrays from Fig. 4, not two series.
-Their stored liquid compositions also appear to use the \(y_C\)
-axis as \(X_C\). Recover Buckley–Hume-Rothery's original before using
-either. The metastable 1147 °C label comes from the 6 °C offset
+legacy `*Buckley163.json`/`*buckley1963.json` files had identical
+conditions and five endpoint arrays from Fig. 4. Both were replaced
+with a single [primary-source record](Buckley1960-liquidus.md) from
+Buckley–Hume-Rothery's 1960 Table I. The five points belong to the
+austenite liquidus; comparing the triangles with the stored values
+indicates that the digitization had already converted \(y_C\) to
+\(X_C\). The metastable 1147 °C label comes from the 6 °C offset
 discussed by Darken–Gurry, not a new observed eutectic or a
 liquid–cementite solubility series.
 
@@ -190,14 +192,14 @@ are not independent calorimetry. No new targets were generated from them.
 | [1] | [Ban-ya 1969](Banya1969-austenite.md), *Trans. Metall. Soc. AIME* **245**(6), 1199–1206. Original 1150 °C Table II and its graphite reference are archived separately. Fig. 8 reuses the runs despite its Table I caption. |
 | [2–3,13–15] | `DunwaldWagner1931`, `Smith1946`, Takahashi (1926, *Sci. Rep. Tohoku Imp. Univ.*, ser. 1, **15**, 157) and Becker (1930, *J. Iron Steel Inst.* **121**, 337) are primary gas leads; Fig. 2 uses earlier reductions of Dünwald–Wagner (reported ±7 °C, not a Ban-ya error) and Smith. Chipman (1934, *Trans. ASM* **22**, 385–436) is a **secondary** source guide to the same early runs. Use the [separate reduction of Smith's original FCC tables](Smith1946-carbon-activities.md#fcc-reduction-of-tables-ii-and-iii), not the replot. |
 | [4–5] | `Coughlin1954` and `ElliottGleiser1960` are **secondary** sources behind Eq. [7]. Trace graphite/CO/CO₂ values, range and pressure convention and check shared evaluations before treating any as a reference sensitivity. Elliott–Gleiser is also cited by Lobo–Geiger for methane, not a shared alloy run. |
-| [6–9,11–12] | `Gurry1942`, `Benz1961`, `Wells1938`, `Smith1959`, `Mehl1937` and `Buckley1963` are sources behind Fig. 4. The p. 1314 prose shifts the Gurry/Benz numbers by one; the reference list and following page identify them. Retain the three [Gurry sealed-tube](Gurry1942-graphite-solubility.md) observations independently of the Table III model, not the toluene series. Verify primary Benz Table IV, Wells and Buckley before using their replotted data. |
+| [6–9,11–12] | `Gurry1942`, `Benz1961`, `Wells1938`, `Smith1959`, `Mehl1937` and `Buckley1963` are sources behind Fig. 4. The p. 1314 prose shifts the Gurry/Benz numbers by one; the reference list and following page identify them. Retain the three [Gurry sealed-tube](Gurry1942-graphite-solubility.md) observations independently of the Table III model, not the toluene series. Use [Buckley's primary 1960 table](Buckley1960-liquidus.md) in place of its replot. Verify primary Benz Table IV and Wells before using their replotted data. |
 | [10,16–18] | Scheil–Schmidt–Wünning (*Arch. Eisenhüttenw.* **32**, 251–260, 1961) is a **primary** lead for separate FCC and cementite-buffered gas runs. Schürmann–Schmidt–Wagener (*Giesserei* **16**, 91–98, 1964, as cited) is a **secondary** route to parts of the same evidence; check for any genuinely new runs. Chipman [17] prints 1957 with vol. 239, pp. 2–7; the AIME index and Ban-ya 1969 [3] resolve this to `Chipman1967AusteniteCementite`. [Darken–Gurry 1951](DarkenGurry1951-cementite.md) is the **secondary** eutectic offset source and does not verify a new invariant. |
 | [19–26] | Darken–Smith [19] is the modeling appendix to Smith 1946; not independent. Aaronson–Domian–Pound [20] and McLellan et al. [25] are model comparators for Fig. 8/Table V; Gallagher et al. [26] is the [Monte Carlo calculation](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol245.html) replotted in Fig. 9 (caption misnumbers it [28]). Lacher [21], Fowler–Guggenheim [22], Moon [23] and Takeuchi–Kachi [24] are model background. Takeuchi–Kachi's quoted energies already use Smith. These works can guide interpretation of interactions and site blocking, not add measurements. |
 | [27] | N. J. **Petch** (*J. Iron Steel Inst.* **149**, 143–150, 1944; reference list reads “Perch”, prose “Petch”) is a structural lead. Verify lattice-parameter evidence before attributing composition changes to cementite. |
 
 See the [C–Fe checklist](future-sources/C-Fe.md#fcc-activities-and-solid-boundaries)
 for the next primary and secondary audits and the [unary C checklist](future-sources/C.md)
-for the gas-reference sources. All existing dataset flags and values
-are unchanged. For a new audited assessment, use explicit file
+for the gas-reference sources. This audit left the Ban-ya dataset flags
+and values unchanged. For a new audited assessment, use explicit file
 selection, not all enabled files or all records with `bibtex: Banya1970`.
 No fit or database update was performed.

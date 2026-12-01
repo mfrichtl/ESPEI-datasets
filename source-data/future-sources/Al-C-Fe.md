@@ -2,6 +2,8 @@
 
 ## Open
 
+- [ ] [Buckley–Hume-Rothery (1960), p. 403 crucible comparison](../Buckley1960-liquidus.md#citations-and-follow-up) — reports below 0.01% Al in alumina-melted ingots below 4 at.% C. No individual Al assays, explicit Al basis, or alloy IDs are reported for this comparison. Recover per-ingot data before assigning paired compositions.
+
 - [ ] Geller–Dicke (1943), *Arch. Eisenhüttenwes.* **16**, 431 — Richardson–Dennis [6]. Recover their primary Al pickup at 1775 °C and verify the published C assay, crucible and finite hold. The citing paper gives a summary only.
 - [ ] [Niwa–Shinmei–Kudo–Miyamura (1962)](https://www.jstage.jst.go.jp/article/jinstmet1952/26/12/26_12_769/_article/-char/en) — alumina/carbon/liquid iron reactions, 1430–1700 °C. Separate direct assays from alumina reduction estimates and verify the dissolved Al standard state.
 

@@ -1,0 +1,29 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "weight": 1,
+    "conditions": {"P": 101325, "T": [1756.55, 1706.55, 1738.75, 1755.65, 1643.65]},
+    "values": [
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.0335]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.063]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.0427]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.03]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.095]]]
+    ],
+    "reference": "Buckley and Hume-Rothery (1960), Table I, austenite liquidus",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "Five primary cooling-curve liquidus arrests corresponding to the duplicate legacy readings of Ban-ya et al. Fig. 4. Liquid composition is the analyzed ingot carbon content (nominal for alloy 21), divided by 100 from at.%; the coexisting FCC composition is unreported. P is nominal for assessment; no pressure or historical temperature-scale correction was applied.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/405/mode/1up",
+        "snapshot_sha256": "df7156a457bc1bedb8ee0412f00e674420599461144494faa251f2ec246990d5",
+        "locator": "Table I, p. 405 (PDF p. 3), type L, alloys 1, 6, 10, 21, and the 10.0 nominal at.% C entry printed as alloy 29; phase assignment from Results and Figs. 1–2, p. 404 (PDF p. 2).",
+        "raw_table": "source-data/Buckley1960-table-I-liquidus-subset.csv",
+        "audit": "source-data/Buckley1960-liquidus.md",
+        "alloy_numbers_in_array_order": [1, 6, 10, 21, 29],
+        "nominal_composition_rows": [21],
+        "temperature_calibration": "Pt/Pt–13% Rh thermocouples calibrated against pure Ni freezing at 1453 °C, consistent with the 1948 temperature scale",
+        "reported_liquidus_accuracy_K": [1, 2]
+    }
+}

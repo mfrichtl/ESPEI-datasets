@@ -12,3 +12,4 @@
 ## Reviewed (scoped)
 
 - [x] [Richardson–Dennis (1953)](../Richardson1953-liquid-activities.md#other-systems-and-citation-audit) — no oxygen assay for the beads. The footnote's 0.0025 carbon–oxygen product at nominal 1 atm is borrowed from Marshall–Chipman, so there is no new paired C/O datum.
+- [x] [Buckley–Hume-Rothery (1960)](../Buckley1960-liquidus.md#citations-and-follow-up) — p. 405 hypothesizes that carbon removes traces of oxygen that could contaminate pure iron. No paired oxygen assay is reported.
