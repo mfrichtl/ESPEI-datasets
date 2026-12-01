@@ -1,0 +1,19 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID"],
+    "output": "GAMMA_C_GRAPHITE_INFINITE_DILUTION",
+    "conditions": {"P": 0.0073327, "T": [1823.15, 1903.15], "X_C": [0.0]},
+    "values": [[[0.62], [0.60]]],
+    "reference": "Ueda, Fujimura and Mori (1975), Eqs. (28)–(31) and Table 4",
+    "bibtex": "UedaFujimuraMori1975LiquidFeC",
+    "comments": "Comparison only: dimensionless limiting coefficient of dissolved carbon, lim(X_C -> 0) a_C/X_C with graphite chosen so a_C=1 at saturation. The activity at X_C=0 is not 0.62 or 0.60. These rounded limits share the published iron-activity fits and graphite saturation inputs.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.61.14_2962",
+        "locator": "Eqs. (28)–(31), p. 2968 (PDF p. 7); Table 4, p. 2969 (PDF p. 8), present authors",
+        "snapshot_sha256": "292bae4c39867e9a131385466f9a9ba1aab3fee10927911f4a6a2d8410cb3515",
+        "audit": "source-data/Ueda1975-liquid-effusion.md#derived-thermodynamics",
+        "log10_gamma_C_infinite_dilution_as_printed": [-0.206, -0.222],
+        "pressure_convention": "Indexed with the midpoint of the parent effusion experiments' external vacuum range, in Pa"
+    }
+}

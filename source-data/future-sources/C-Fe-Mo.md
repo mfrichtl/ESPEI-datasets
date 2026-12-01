@@ -2,6 +2,8 @@
 
 ## Open
 
+- [ ] [Mori–Aketa–Ono–Sugita (1960)](https://doi.org/10.2355/tetsutohagane1955.46.11_1429) — Ueda [14]; recover 1550 °C Mo-addition graphite-saturation assays and their [binary baseline](C-Fe.md#high-temperature-and-invariant-checks). Keep the [W](C-Fe-W.md) and [Cu](C-Cu-Fe.md) runs separate.
+
 - [ ] [Richardson–Dennis (1953), p. 176 Mo-cup control](../Richardson1953-liquid-activities.md#other-systems-and-citation-audit) — reports <0.01 wt% Mo in a bead from a lime boat supported in a molybdenum cup. No run ID, temperature, hold time, or carbon assay is attached. Check the separately reported impurity trials in [Dennis's thesis](https://hdl.handle.net/10044/1/12505) before encoding paired compositions.
 - [ ] [Benz–Elliott (1961), p. 326 impurity check](../Benz1961-austenite-solidus.md#figure-and-system-scope) — reported <0.003 wt% Mo for nominally binary diffusion couples. The reported limit has no paired carbon assay or controlled Mo series; recover per-cell assays before assigning ternary compositions.
 

@@ -8,8 +8,8 @@ values, and two thermochemistry files with six values. The other 19 files
 were disabled. Counts are encodings, not independent observations. The
 unary liquid references and higher-order alloys are separate scopes. After
 the Richardson–Dennis and Buckley–Hume-Rothery corrections and the
-Ruer–Biren, Benz–Elliott and Okamoto et al. ingestions below, the binary
-inventory contains **47 records (12 enabled, 35 disabled)**.
+Ruer–Biren, Benz–Elliott, Okamoto et al. and Ueda et al. ingestions below,
+the binary inventory contains **53 records (15 enabled, 38 disabled)**.
 
 **Do not select all enabled files for a new liquid assessment.** The
 enabled records still include shared boundaries, secondary evaluations,
@@ -34,6 +34,17 @@ Table 1 runs, 37 group estimates, and held Fig. 3/4 and Table 2
 comparisons. The original gas calibration is still needed for an
 independent Table 1 activity reduction.
 
+### Ueda–Fujimura–Mori (1975)
+
+The [source audit](Ueda1975-liquid-effusion.md#fe-activity-from-effusion)
+extracts 15 and six identifiable Fe-activity markers at **1823.15 and
+1903.15 K**, respectively, normalized to pure liquid Fe. The record
+counts use the Fig. 5 and Fig. 6 representations once per selected point;
+two identified small-orifice marks are disabled for possible CO interference.
+Carbon activity and partial H/S in the paper were derived from the same
+Fe effusion data and the adopted/measured saturation inputs. The disabled
+Table 4 limits are comparison-only. The derived H/S are not calorimetry.
+
 ## Phase boundaries and invariants
 
 | Existing records | Findings |
@@ -46,6 +57,7 @@ independent Table 1 activity reduction.
 | [Benz–Elliott δ/liquid](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-BCC_A2-LIQUID-Benz1961.json) and [April peritectic](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-BCC_A2-FCC_A1-LIQUID-Benz1961-peritectic.json), disabled | Both contain the superseded 1499 °C setting. The [August discussion](Benz1961-austenite-solidus.md#august-discussion) gives a revised 1496 ± 2 °C and 0.10/0.18/0.51 wt% C in δ/γ/liquid, archived separately as a disabled evaluation. The 1536 °C melt is a pure-Fe point. |
 | [Chipman graphite saturation](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-LIQUID-GRAPHITE-Chipman1972.json), enabled | [Published Table III](Chipman1972-liquid.md#table-iii-graphite-solubility-in-liquid-iron) confirms all 19 **evaluated** values, including 11.12 wt% C at 2800 °C. The JSON now links the raw transcription and preserves all nine printed estimates of probable accuracy as metadata. The first row shares the selected 1154 °C stable eutectic. Treat the series as a historical comparison when the underlying primary graphite-saturation sources are used. |
 | [Ruer–Biren (1920)](RuerBiren1920-liquid.md), two enabled and three disabled records | Table 1 and reverse approaches supply 14 nominal C–Fe total-carbon assays; Table 2 supplies ten printed means through 2400 °C. Its 2500–2650 °C means are held for smoke-affected pyrometry. Table 3 comes from the curve drawn through those same measurements, with 4.25 wt% C extrapolated to an inherited 1152 °C stable eutectic. The inferred 1145 °C/4.30 wt% C cementite eutectic is a separate historical comparison. |
+| [Ueda et al. Table 3](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-LIQUID-GRAPHITE-Ueda1975-table-3.json), enabled | The [primary assay](Ueda1975-liquid-effusion.md#graphite-saturation) is **5.51 wt% C at 1630 °C**, reproduced in two graphite-crucible runs. Four separate literature equation values are disabled; the 1550 °C anchor comes from Mori et al. (1960). |
 | [Naraghi 2014](Naraghi2014-Fe-C.md) and [Ohtani 1984](Ohtani1984-C-Fe-Co-Ni.md), six disabled liquid ZPF files | Calculated/inferred invariant comparisons for the peritectic and stable/metastable eutectics, not six primary observations. Preserve the graphite-suppressed distinction and do not infer unreported liquid endpoints. |
 | [Heumann 1959](Heumann1959-stable-metastable-equilibria.md), [Scheil 1961](Scheil1961-gas-equilibria.md) and [Ruer 1921](Ruer1921-iron-carbon.md), ten disabled non-ZPF files | The Heumann cooling arrests, extrapolated FCC values and heating markers, the Scheil melt-identification codes, and the Ruer quench/treatment records do not assay a coexisting liquid endpoint. The existing holds are appropriate. |
 
@@ -55,7 +67,7 @@ explicitly in both ZPF endpoints and graphite activity references for an
 LC-steels comparison. ESPEI accepting a JSON does not verify that mapping.
 The scope contains no validated direct binary mixing calorimetry or liquid
 Cp and no measured liquid–cementite solubility series. The disabled
-`ACR_FE` record shares the carbon evidence. Pure
+Richardson–Dennis `ACR_FE` comparison shares their carbon evidence. Pure
 endmember thermochemistry belongs to the unary inputs.
 
 ## Validation and next sources
@@ -68,13 +80,14 @@ See the [Richardson–Dennis](Richardson1953-liquid-activities.md#validation),
 [Buckley–Hume-Rothery](Buckley1960-liquidus.md#validation),
 [Chipman](Chipman1972-liquid.md#validation),
 [Ruer–Biren](RuerBiren1920-liquid.md#validation),
-[Benz–Elliott](Benz1961-austenite-solidus.md#validation), and
-[Okamoto et al.](Okamoto1983-carbon-partition.md#validation) checks for the source updates.
+[Benz–Elliott](Benz1961-austenite-solidus.md#validation),
+[Okamoto et al.](Okamoto1983-carbon-partition.md#validation), and
+[Ueda et al.](Ueda1975-liquid-effusion.md#validation) checks for the source updates.
 
 Next recover the [historical graphite gas reference](future-sources/C-O.md#open)
 for the Table 1 reduction, [Buckley–Hume-Rothery's 1962 discussion and Chicco–Thorpe](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for independent liquid/solid evidence, and [Cahill et al. and Ruer–Goerens](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for primary high-temperature saturation and the inherited eutectic arrests.
-The checklist also tracks independent
-liquid activity runs, including the open Ueda–Fujimura–Mori effusion paper,
-and comparators that reuse those sources.
+The checklist also tracks independent liquid activity runs, including
+Mori et al. (1968) and Shui–Polyakov–Samarin, and the primary origin of
+the 1550 °C saturation reference in Mori et al. (1960).

@@ -1,5 +1,7 @@
 # C–Fe–Mn — source checklist
 
+- [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison. Audit Mn additions separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [P](C-Fe-P.md)/[Si](C-Fe-Si.md) series; Ueda reports only a binary equation value.
+
 - [x] [Okamoto et al. (1982/1983), Table 1](Al-C-Fe-Mn-P-S-Si.md) — bulk Mn was <0.005 wt% in four specimens in the Japanese original and 0.010 wt% in specimen 4. No phase-specific Mn or isolated Mn additions.
 
 ## Open

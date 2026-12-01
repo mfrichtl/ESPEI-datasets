@@ -1,0 +1,8 @@
+temperature_C,source,carbon_wt_pct,disposition
+1630,Ueda et al. (1975) replicate 1,5.51,measured
+1630,Ueda et al. (1975) replicate 2,5.51,measured
+1630,Chipman et al. [16],5.48,evaluated_as_printed
+1630,Kitchener et al. [17],5.46,evaluated_as_printed
+1630,Neumann et al. [18],5.49,evaluated_as_printed
+1630,Turkdogan et al. [19],5.56,evaluated_as_printed
+1550,Mori et al. [14],5.31,adopted_reference

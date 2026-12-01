@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID"],
+    "output": "ACR_FE",
+    "conditions": {"P": 0.0073327, "T": 1823.15, "X_C": [0.08985, 0.18937]},
+    "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 0.0073327, "T": 1823.15, "X_FE": 1.0}},
+    "values": [[[0.86672, 0.64791]]],
+    "reference": "Ueda, Fujimura and Mori (1975), Fig. 6, nominal 1 mm orifice",
+    "bibtex": "UedaFujimuraMori1975LiquidFeC",
+    "comments": "Held: the authors report an apparent effusion enhancement for orifices about 1 mm or smaller and identify CO evolution as a likely interference. The plotted nominal class cannot be resolved to individual measured diameters or corrected.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.61.14_2962",
+        "locator": "Fig. 6, p. 2967 (PDF p. 6), 1550 °C crossed-circle markers",
+        "snapshot_sha256": "292bae4c39867e9a131385466f9a9ba1aab3fee10927911f4a6a2d8410cb3515",
+        "audit": "source-data/Ueda1975-liquid-effusion.md",
+        "raw_data": "source-data/Ueda1975-iron-activity.csv",
+        "pressure_convention": "Midpoint of the reported external vacuum range, in Pa"
+    }
+}

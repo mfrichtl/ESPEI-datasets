@@ -1,5 +1,7 @@
 # C–Fe–Si — source checklist
 
+- [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison. Audit actual Si assays separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Mn](C-Fe-Mn.md)/[P](C-Fe-P.md) series.
+
 - [x] [Okamoto et al. (1982/1983), Table 1](Al-C-Fe-Mn-P-S-Si.md) — 0.065–0.164 wt% bulk Si, with Al and other co-impurities. No phase-specific Si assay or isolated Si effect on the EPMA boundaries.
 
 - [ ] Chipman–Alfred–Gott et al. (1952), *Trans. ASM* **44**, starting p. 1215 — Benz–Elliott [25] and Okamoto [115]; recover primary liquid Fe–Si graphite-saturation assays. Verify the Si basis and saturation phase separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Mn series](C-Fe-Mn.md#open).

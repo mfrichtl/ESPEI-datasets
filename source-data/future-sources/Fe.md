@@ -1,5 +1,7 @@
 # Fe — source checklist
 
+- [x] [Ueda–Fujimura–Mori (1975), Fig. 3](../Ueda1975-liquid-effusion.md#method-controls-and-other-systems) — nine nominal pure-liquid Fe effusion/area controls archived disabled, at 1550 and 1630 °C. They share the normalization of the [C–Fe activities](C-Fe.md#high-temperature-and-invariant-checks) and do not establish absolute vapor pressure.
+
 - [x] [Neutral Fe I levels and JANAF atomic Fe gas](../Fe-gas-spectroscopy-and-JANAF.md) — 148 Handbook levels cross-checked with Nave et al. Table 1; evaluated 1-bar gas series and Fe(l) → Fe(g) transition. No existing Hultgren record changed.
 - [x] [Nave et al. (1994), full Table 1](../Fe-gas-spectroscopy-and-JANAF.md#full-nave-table-1) — archived and validated all 846 neutral levels as one disabled fixed-input record, including the crosswalk to the 148 Handbook levels. The transition tables add no independent level or thermodynamic targets.
 - [ ] [NIST ASD v5.12](https://doi.org/10.18434/T4W30F), Fe I level query — [Nave audit](../Fe-gas-spectroscopy-and-JANAF.md#calibration-related-evidence-and-system-scope); reconcile the calibrated edition row by row, including values beyond simple rescaling of printed digits. The separately cited Fe II limit is not a neutral level.

@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1903.15, 1903.15, 1903.15, 1903.15]},
+    "values": [
+        [["LIQUID", ["C"], [0.21232804327662]], ["GRAPHITE", ["C"], [1.0]]],
+        [["LIQUID", ["C"], [0.21168187935405]], ["GRAPHITE", ["C"], [1.0]]],
+        [["LIQUID", ["C"], [0.21265083055461]], ["GRAPHITE", ["C"], [1.0]]],
+        [["LIQUID", ["C"], [0.21490485743441]], ["GRAPHITE", ["C"], [1.0]]]
+    ],
+    "reference": "Ueda, Fujimura and Mori (1975), Table 3, literature equation comparisons",
+    "bibtex": "UedaFujimuraMori1975LiquidFeC",
+    "comments": "Four equation-derived literature comparisons at 1630 °C; they are not four new saturation runs. Pressure is nominal for comparing condensed phases.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.61.14_2962",
+        "locator": "Table 3, p. 2965 (PDF p. 4), refs. 16–19",
+        "snapshot_sha256": "292bae4c39867e9a131385466f9a9ba1aab3fee10927911f4a6a2d8410cb3515",
+        "audit": "source-data/Ueda1975-liquid-effusion.md",
+        "raw_data": "source-data/Ueda1975-saturation.csv",
+        "sources_in_order": ["Chipman et al. [16]", "Kitchener et al. [17]", "Neumann et al. [18]", "Turkdogan et al. [19]"]
+    }
+}

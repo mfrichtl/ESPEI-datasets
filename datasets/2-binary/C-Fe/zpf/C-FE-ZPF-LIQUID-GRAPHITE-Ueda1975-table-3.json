@@ -1,0 +1,23 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1903.15]},
+    "values": [
+        [["LIQUID", ["C"], [0.21329581663941]], ["GRAPHITE", ["C"], [1.0]]]
+    ],
+    "reference": "Ueda, Fujimura and Mori (1975), Table 3 and §4.1, measured graphite saturation",
+    "bibtex": "UedaFujimuraMori1975LiquidFeC",
+    "comments": "Two graphite-crucible assays both gave 5.51 wt% C at 1630 °C; represented once at the common state. This is separate from the Fe effusion runs. The 1550 °C saturation used in the carbon-activity reduction was adopted from Mori et al. (1960).",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.61.14_2962",
+        "locator": "Table 3 and §§3.3.4, 4.1, p. 2965 (PDF p. 4)",
+        "snapshot_sha256": "292bae4c39867e9a131385466f9a9ba1aab3fee10927911f4a6a2d8410cb3515",
+        "audit": "source-data/Ueda1975-liquid-effusion.md",
+        "raw_data": "source-data/Ueda1975-saturation.csv",
+        "assays_wt_pct_C": [5.51, 5.51],
+        "hold_time_min": 90,
+        "pressure_convention": "Nominal 101325 Pa for the condensed-phase record; graphite-crucible runs in vacuum, numeric pressure unreported"
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID"],
+    "output": "ACR_FE",
+    "conditions": {
+        "P": 0.0073327,
+        "T": 1823.15,
+        "X_C": [0.01171, 0.02398, 0.02813, 0.03379, 0.04885, 0.06866, 0.07107, 0.09048, 0.12844, 0.15369, 0.17700, 0.17907, 0.19074, 0.20608, 0.20652]
+    },
+    "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 0.0073327, "T": 1823.15, "X_FE": 1.0}},
+    "values": [[[0.98594, 0.97047, 0.96391, 0.95781, 0.94096, 0.91634, 0.90812, 0.87516, 0.79699, 0.74010, 0.68225, 0.67606, 0.64767, 0.60738, 0.61765]]],
+    "reference": "Ueda, Fujimura and Mori (1975), 1550 °C Fe effusion, Figs. 5–6",
+    "bibtex": "UedaFujimuraMori1975LiquidFeC",
+    "comments": "Dimensionless Fe activity relative to pure liquid Fe at the same temperature, from experiment symbols with identifiable temperature and orifice. Fig. 6 is a coordinate transformation of Fig. 5; no point is used from both plots. The two smallest-orifice marks with resolvable assignments are held separately.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.61.14_2962",
+        "locator": "Figs. 5–6, pp. 2966–2967 (PDF pp. 5–6)",
+        "snapshot_sha256": "292bae4c39867e9a131385466f9a9ba1aab3fee10927911f4a6a2d8410cb3515",
+        "audit": "source-data/Ueda1975-liquid-effusion.md",
+        "raw_data": "source-data/Ueda1975-iron-activity.csv",
+        "holding_temperature_tolerance_K": 2,
+        "pressure_convention": "Midpoint of 5–6 × 10^-5 Torr external vacuum during hold, in Pa; not the Fe vapor pressure inside the cell"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID"],
+    "output": "FE_EFFUSION_RATE_G_PER_H",
+    "conditions": {"P": 0.0073327, "T": [1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1903.15, 1903.15, 1903.15], "X_FE": [1.0]},
+    "values": [[[0.0157], [0.0711], [0.1639], [0.1735], [0.3686], [0.3849], [0.1148], [0.2784], [0.6187]]],
+    "reference": "Ueda, Fujimura and Mori (1975), Fig. 3, pure Fe effusion controls",
+    "bibtex": "UedaFujimuraMori1975LiquidFeC",
+    "comments": "Nominal pure Fe comparison only. Values are apparatus-dependent Fe effusion rates (g/h) at the separately listed orifice areas, not equilibrium vapor pressures or unary Gibbs energy observations. These controls share the Fe reference experiment of the alloy-activity series.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.61.14_2962",
+        "locator": "Fig. 3, p. 2965 (PDF p. 4), resolvable markers",
+        "snapshot_sha256": "292bae4c39867e9a131385466f9a9ba1aab3fee10927911f4a6a2d8410cb3515",
+        "audit": "source-data/Ueda1975-liquid-effusion.md",
+        "raw_data": "source-data/Ueda1975-effusion-controls.csv",
+        "orifice_area_cm2": [0.0108, 0.0750, 0.1779, 0.1877, 0.4012, 0.4193, 0.0718, 0.1838, 0.4171],
+        "holding_temperature_tolerance_K": 2,
+        "pressure_convention": "Midpoint of the reported external vacuum range, in Pa"
+    }
+}
