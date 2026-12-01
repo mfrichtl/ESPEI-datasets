@@ -3,7 +3,8 @@
 ## Open
 
 - [ ] [Mori–Fujimura–Noda (1967), Kyoto Table 2](https://hdl.handle.net/2433/280696) — Mori (1968) [1], primary 1550 °C gas-equilibrated Ni heats. Heats 7/8/36 are already [encoded binary controls](../Mori1968-liquid-carbon-activities.md#disposition-and-overlap). Check the 1966 edition and the Ni-rich extent before assigning composition coverage.
-- [ ] Turkdogan et al. (1956), *JISI* **183**, 69–72 — Mori [14], Table 5; recover original Ni saturation assays at 1350 and 1550 °C separately from [Co](C-Co-Fe.md) and [Mn](C-Fe-Mn.md).
+- [ ] Turkdogan–Hancock–Herlitz–Dentan (1956), *JISI* **183**, 69–72 — Mori (1960) [14] and Mori (1963) [21]; recover original Ni saturation assays at 1350 and 1550 °C separately from [Co](C-Co-Fe.md) and [Mn](C-Fe-Mn.md).
+- [ ] Mori–Ogasawara–Hasegawa–Yamada (1962), *Suiyō Kaishi* **14**(8), 387–392 — Mori (1963) [3], primary Ni saturation lead. Verify overlap with the 1960 proceedings and keep [P](C-Fe-P.md) and [Sn](C-Fe-Sn.md) separate.
 - [ ] [Fuwa–Fujikura–Matoba (1960), pp. 235–237](https://doi.org/10.2355/tetsutohagane1955.46.3_235) — Mori [9], Table 5; check the 1450 °C Ni graphite-saturation data and overlap with the 1959 committee report.
 - [ ] Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716 — Mori [15], Table 4; recover the dilute-C Ni activity observations used for the 1560 °C interaction derivative.
 - [ ] [Mori–Ogasawara et al. (1960), pp. 1147–1150](https://doi.org/10.2355/tetsutohagane1955.46.10_1138) — Mori [24], Table 5; recover primary 1550 °C Ni assays and compare the Fe–C baseline with the companion paper. Separate [P](C-Fe-P.md), [S](C-Fe-S.md) and [Sn](C-Fe-Sn.md).

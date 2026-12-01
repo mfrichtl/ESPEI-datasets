@@ -9,8 +9,8 @@ were disabled. Counts are encodings, not independent observations. The
 unary liquid references and higher-order alloys are separate scopes. After
 the Richardson–Dennis and Buckley–Hume-Rothery corrections and the
 Ruer–Biren, Benz–Elliott, Okamoto et al., Ueda et al. and Mori et al.
-ingestions below, the binary inventory contains **56 records
-(17 enabled, 39 disabled)**.
+ingestions below, the binary inventory contains **57 records
+(18 enabled, 39 disabled)**.
 
 **Do not select all enabled files for a new liquid assessment.** The
 enabled records still include shared boundaries, secondary evaluations,
@@ -54,8 +54,8 @@ printed gas quotients on the graphite standard. Heat 3 is held for
 inconsistent printed values. The Kyoto article repeats the binary
 runs and adds primary Cr, Cu and Sn tables for the plotted series.
 Nine binary heats already appear in Mori–Fujimura–Noda (1967).
-The 5.31 wt% saturation row borrows the corrected Mori–Fujimura–Kanoshima
-(1963) value, distinct from the 1960 measurement adopted by Ueda.
+The 5.31 wt% saturation row borrows the [corrected 1963 value](Mori1963-graphite-saturation.md#binary-reference-and-feed),
+distinct from the 1960 measurement adopted by Ueda.
 
 ## Phase boundaries and invariants
 
@@ -71,6 +71,7 @@ The 5.31 wt% saturation row borrows the corrected Mori–Fujimura–Kanoshima
 | [Ruer–Biren (1920)](RuerBiren1920-liquid.md), two enabled and three disabled records | Table 1 and reverse approaches supply 14 nominal C–Fe total-carbon assays; Table 2 supplies ten printed means through 2400 °C. Its 2500–2650 °C means are held for smoke-affected pyrometry. Table 3 comes from the curve drawn through those same measurements, with 4.25 wt% C extrapolated to an inherited 1152 °C stable eutectic. The inferred 1145 °C/4.30 wt% C cementite eutectic is a separate historical comparison. |
 | [Ueda et al. Table 3](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-LIQUID-GRAPHITE-Ueda1975-table-3.json), enabled | The [primary assay](Ueda1975-liquid-effusion.md#graphite-saturation) is **5.51 wt% C at 1630 °C**, reproduced in two graphite-crucible runs. Four separate literature equation values are disabled; the 1550 °C anchor comes from Mori et al. (1960). |
 | [Mori et al. (1960)](Mori1960-graphite-saturation.md#binary-reference-and-feed), enabled | At **1550 °C**, 5.28 wt% measured C was corrected to **5.31 wt%** for 0.11 wt% Si in the mother alloy. This is the nominal binary point Ueda adopted; the two papers do not provide independent saturation points at 1550 °C. |
+| [Mori et al. (1963)](Mori1963-graphite-saturation.md#binary-reference-and-feed), enabled | Three Si/S-corrected nominal binary liquid assays at **1350, 1450 and 1550 °C**: 4.80, 5.03 and 5.31 wt% C. At 1550 °C this melt gave 5.29 wt% before correction and is independent of the 1960 melt. The 1968 gas paper reuses the corrected row. |
 | [Naraghi 2014](Naraghi2014-Fe-C.md) and [Ohtani 1984](Ohtani1984-C-Fe-Co-Ni.md), six disabled liquid ZPF files | Calculated/inferred invariant comparisons for the peritectic and stable/metastable eutectics, not six primary observations. Preserve the graphite-suppressed distinction and do not infer unreported liquid endpoints. |
 | [Heumann 1959](Heumann1959-stable-metastable-equilibria.md), [Scheil 1961](Scheil1961-gas-equilibria.md) and [Ruer 1921](Ruer1921-iron-carbon.md), ten disabled non-ZPF files | The Heumann cooling arrests, extrapolated FCC values and heating markers, the Scheil melt-identification codes, and the Ruer quench/treatment records do not assay a coexisting liquid endpoint. The existing holds are appropriate. |
 
@@ -96,13 +97,14 @@ See the [Richardson–Dennis](Richardson1953-liquid-activities.md#validation),
 [Benz–Elliott](Benz1961-austenite-solidus.md#validation),
 [Okamoto et al.](Okamoto1983-carbon-partition.md#validation),
 [Ueda et al.](Ueda1975-liquid-effusion.md#validation),
-[Mori et al. (1960)](Mori1960-graphite-saturation.md#validation), and
+[Mori et al. (1960)](Mori1960-graphite-saturation.md#validation),
+[Mori et al. (1963)](Mori1963-graphite-saturation.md#validation), and
 [Mori et al. (1968)](Mori1968-liquid-carbon-activities.md#validation) checks for the source updates.
 
 Next recover the [historical graphite gas reference](future-sources/C-O.md#open)
 for the Table 1 reduction, [Buckley–Hume-Rothery's 1962 discussion and Chicco–Thorpe](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for independent liquid/solid evidence, and [Cahill et al. and Ruer–Goerens](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for primary high-temperature saturation and the inherited eutectic arrests.
-The checklist also tracks the independent liquid activity and saturation
-leads from Mori et al. (1967 and 1963) and Shui–Polyakov–Samarin, and the
-sources for the silicon correction to the 1550 °C saturation reference.
+The checklist also tracks the independent liquid activity leads from
+Mori et al. (1967) and Shui–Polyakov–Samarin, and the sources for the
+silicon correction to the 1550 °C saturation reference.

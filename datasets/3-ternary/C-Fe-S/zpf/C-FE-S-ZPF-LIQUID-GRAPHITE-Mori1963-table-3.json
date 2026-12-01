@@ -1,0 +1,37 @@
+{
+    "components": ["C", "FE", "S", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15]},
+    "values": [
+        [["LIQUID", ["C", "S"], [0.2053, 0.00161]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.2043, 0.00219]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1993, 0.00674]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.2009, 0.00775]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1981, 0.00878]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1917, 0.01541]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1922, 0.01598]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1904, 0.01849]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1884, 0.01867]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1910, 0.01921]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1865, 0.02147]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1846, 0.02340]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1833, 0.02401]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1838, 0.02545]], ["GRAPHITE", ["C", "S"], [null, null]]],
+        [["LIQUID", ["C", "S"], [0.1796, 0.02788]], ["GRAPHITE", ["C", "S"], [null, null]]]
+    ],
+    "reference": "Mori, Fujimura and Kanoshima (1963), Table 3, liquid C–Fe–S graphite saturation",
+    "bibtex": "MoriFujimuraKanoshima1963GraphiteSolubility",
+    "comments": "Printed liquid mole fractions including the authors' Si/S correction to carbon. The wt% columns corroborate these fractions; the inconsistent derived log-C entries are not used. Excludes the shared binary intercept and the two-layer specimen S-7-5.",
+    "source": {
+        "locator": "Table 3, p. 90 (PDF p. 8); §4.4 and Figs. 8–9, p. 91 (PDF p. 9)",
+        "snapshot_sha256": "311d11ed2a6dd4b864f418bc0ea991402155daa2e16b5066f6388cdc3237ea40",
+        "audit": "source-data/Mori1963-graphite-saturation.md#alloy-saturation-assays",
+        "raw_data": "source-data/Mori1963-graphite-tables-2-to-7.csv",
+        "heat_ids": ["S-8-1", "S-8-3", "S-10-3", "S-6-2", "S-0", "S-9-3", "S-6-4", "S-11-3", "S-9-1", "S-9-2", "S-12-4", "S-6-5", "S-12-1", "S-12-3", "S-12-2"],
+        "hold_time_h": 4,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

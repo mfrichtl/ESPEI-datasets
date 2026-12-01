@@ -1,0 +1,28 @@
+{
+    "components": ["AL", "C", "FE", "S", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15]},
+    "values": [
+        [["LIQUID", ["C", "AL", "S"], [0.1716, 0.0776, 0.0030]], ["GRAPHITE", ["C", "AL", "S"], [null, null, null]]],
+        [["LIQUID", ["C", "AL", "S"], [0.1868, 0.0089, 0.0156]], ["GRAPHITE", ["C", "AL", "S"], [null, null, null]]],
+        [["LIQUID", ["C", "AL", "S"], [0.1949, 0.0134, 0.0085]], ["GRAPHITE", ["C", "AL", "S"], [null, null, null]]],
+        [["LIQUID", ["C", "AL", "S"], [0.1943, 0.0192, 0.0044]], ["GRAPHITE", ["C", "AL", "S"], [null, null, null]]],
+        [["LIQUID", ["C", "AL", "S"], [0.1434, 0.1530, 0.0023]], ["GRAPHITE", ["C", "AL", "S"], [null, null, null]]],
+        [["LIQUID", ["C", "AL", "S"], [0.1760, 0.0299, 0.0192]], ["GRAPHITE", ["C", "AL", "S"], [null, null, null]]]
+    ],
+    "reference": "Mori, Fujimura and Kanoshima (1963), Table 7, liquid Al–C–Fe–S graphite saturation",
+    "bibtex": "MoriFujimuraKanoshima1963GraphiteSolubility",
+    "comments": "Printed liquid mole fractions including the authors' Si/S correction to carbon. Excludes two heats with inconsistent mass and mole fractions. Table 10 recalculates activities for these same heats.",
+    "source": {
+        "locator": "Table 7, p. 93 (PDF p. 11)",
+        "snapshot_sha256": "311d11ed2a6dd4b864f418bc0ea991402155daa2e16b5066f6388cdc3237ea40",
+        "audit": "source-data/Mori1963-graphite-saturation.md#alloy-saturation-assays",
+        "raw_data": "source-data/Mori1963-graphite-tables-2-to-7.csv",
+        "heat_ids": ["S-Al-2", "S-Al-3", "S-Al-4", "S-Al-5", "S-Al-7", "S-Al-9"],
+        "hold_time_h": 4.5,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

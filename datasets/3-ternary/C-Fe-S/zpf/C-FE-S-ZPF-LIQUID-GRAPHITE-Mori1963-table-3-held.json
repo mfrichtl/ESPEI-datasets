@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "S", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15]},
+    "values": [
+        [["LIQUID", ["C", "S"], [null, null]], ["GRAPHITE", ["C", "S"], [null, null]]]
+    ],
+    "reference": "Mori, Fujimura and Kanoshima (1963), Table 3 and Fig. 9, separated C–Fe–S specimen",
+    "bibtex": "MoriFujimuraKanoshima1963GraphiteSolubility",
+    "comments": "Disabled: the specimen split into S-rich and C-rich layers. The paper reports one sample composition and does not unambiguously assign it to a layer or supply both endpoints. Fig. 13 marks the two-liquid range; the quenched FeS label is not a measured high-temperature solid endpoint.",
+    "source": {
+        "locator": "Table 3, p. 90 (PDF p. 8); §4.4 and Figs. 8–9, p. 91 (PDF p. 9); Fig. 13, p. 97 (PDF p. 15)",
+        "snapshot_sha256": "311d11ed2a6dd4b864f418bc0ea991402155daa2e16b5066f6388cdc3237ea40",
+        "audit": "source-data/Mori1963-graphite-saturation.md#alloy-saturation-assays",
+        "raw_data": "source-data/Mori1963-graphite-tables-2-to-7.csv",
+        "heat_ids": ["S-7-5"],
+        "reported_sample_wt_pct": {"C": 4.73, "S": 2.04},
+        "reported_sample_mole_fractions": {"C": 0.1851, "S": 0.02991},
+        "hold_time_h": 4,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

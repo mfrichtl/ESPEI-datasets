@@ -17,6 +17,7 @@ cross-link the queues and track only the relevant scope in each.
 - [Al–C–Fe](Al-C-Fe.md)
 - [Al–C–Fe–Mn–P–S–Si](Al-C-Fe-Mn-P-S-Si.md)
 - [Al–C–Fe–S](Al-C-Fe-S.md)
+- [Al–C–Fe–Si](Al-C-Fe-Si.md)
 - [Al–Fe](Al-Fe.md)
 - [As–C–Fe](As-C-Fe.md)
 - [C (unary carbon)](C.md)

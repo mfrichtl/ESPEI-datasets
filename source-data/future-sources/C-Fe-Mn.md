@@ -1,6 +1,6 @@
 # C–Fe–Mn — source checklist
 
-- [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison. Audit Mn additions separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [P](C-Fe-P.md)/[Si](C-Fe-Si.md) series; Ueda reports only a binary equation value.
+- [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison; Mori (1963) [14], Eq. (8) model. Audit Mn additions separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [P](C-Fe-P.md)/[Si](C-Fe-Si.md) series; Ueda reports only a binary equation value.
 
 - [x] [Okamoto et al. (1982/1983), Table 1](Al-C-Fe-Mn-P-S-Si.md) — bulk Mn was <0.005 wt% in four specimens in the Japanese original and 0.010 wt% in specimen 4. No phase-specific Mn or isolated Mn additions.
 
@@ -8,8 +8,8 @@
 
 - [ ] [Ban-ya–Matoba (1958)](https://doi.org/10.2355/tetsutohagane1955.44.6_643) — Mori (1968) [24], cited for the Cr comparison but includes primary Mn graphite-saturation assays. Preserve Mn and check whether oxygen must be part of the [composition basis](C-Fe-Mn-O.md); separate [Cr](C-Cr-Fe.md) and [Si](C-Fe-Si.md).
 - [ ] Chipman–Alfred–Gott et al. (1952), *Trans. ASM* **44**, starting p. 1215 — Benz–Elliott [25], Okamoto [115], and Mori [7]; recover primary liquid Fe–Mn graphite-saturation runs, preserving analyzed Mn and separating the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Si series](C-Fe-Si.md).
-- [ ] Sanbongi–Ohtani–Toita (1956), *Senken Ihō* **12**(2), 97–106 — Mori [6], Table 5; recover 1500 °C Mn assays and confirm the graphite reference, separately from the [Cr](C-Cr-Fe.md) and [Si](C-Fe-Si.md) data.
-- [ ] Turkdogan et al. (1956), *JISI* **183**, 69–72 — Mori [14], Table 5; trace original 1490/1290 °C Mn observations separately from the [Co](C-Co-Fe.md) and [Ni](C-Fe-Ni.md) series.
+- [ ] Sanbongi–Ohtani–Toita (1956), *Senken Ihō* **12**(2), 97–106 — Mori (1960) [6] and Mori (1963) [20]; recover 1500 °C Mn assays and confirm the graphite reference, separately from the [Cr](C-Cr-Fe.md) and [Si](C-Fe-Si.md) data.
+- [ ] Turkdogan–Hancock–Herlitz–Dentan (1956), *JISI* **183**, 69–72 — Mori (1960) [14] and Mori (1963) [21]; trace original 1490/1290 °C Mn observations separately from the [Co](C-Co-Fe.md) and [Ni](C-Fe-Ni.md) series.
 - [ ] Ward (1956), *JISI* **184**, 52–57 — Mori [19], Table 5; determine which Mn results are original and which discuss Chipman et al. (1952). Mori's 1550 °C entry is interpolated.
 - [ ] [Ohtani (1957)](https://doi.org/10.2355/tetsutohagane1955.43.11_1211) — Mori [23]; recover EMF cell/reference and primary intermediate-carbon activities instead of Mori's secondary derivative comparison.
 - [ ] [Mylius–Foerster–Schoene (1897)](https://doi.org/10.1002/zaac.18970130107) — [Ruer p. 253](../Ruer1921-iron-carbon.md#citation-and-overlap-audit); verify the extracted carbide with quoted 1.10 wt% Mn, original chemistry and heating conditions. The Mn was not present at a detectable level in Ruer's feed; the quoted alloy is not a new Ruer observation.

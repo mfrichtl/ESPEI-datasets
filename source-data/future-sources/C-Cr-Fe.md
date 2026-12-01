@@ -2,7 +2,7 @@
 
 ## Open
 
-- [ ] Sanbongi–Ohtani–Toita (1956), [*Senken Ihō*](https://ci.nii.ac.jp/ncid/AN00168425?l=en) **12**(2), 97–106 — Mori (1960) [6], Table 5/Figs. 5–6, and Mori (1968) [23], saturation comparison. Verify whether −1.15 (1960 prose) / −1.25 (1960 Table 5) reflects the source or its reduction. The CiNii entry is a holdings catalog, and no primary scan is verified; the Japanese 1968 citation gives 87–106. See [Si](C-Fe-Si.md) and [Mn](C-Fe-Mn.md) separately.
+- [ ] Sanbongi–Ohtani–Toita (1956), [*Senken Ihō*](https://ci.nii.ac.jp/ncid/AN00168425?l=en) **12**(2), 97–106 — Mori (1960) [6], Table 5/Figs. 5–6, Mori (1963) [20], and Mori (1968) [23]. Verify whether −1.15 (1960 prose) / −1.25 (1960 Table 5) reflects the source or its reduction. No primary scan verified; the Japanese 1968 citation gives 87–106. See [Si](C-Fe-Si.md) and [Mn](C-Fe-Mn.md) separately.
 - [ ] [Ohtani (1956)](https://doi.org/10.2355/tetsutohagane1955.42.12_1095) — Mori [22]; recover the primary EMF runs and cell reference. Mori omitted the derivative from the plots due to scatter from the source figure.
 - [ ] Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716 — Mori (1960) [15] and Mori (1968) [20], Table 4; verify the dilute Cr coefficient and associated primary activities before comparing with the Richardson–Dennis reanalysis.
 

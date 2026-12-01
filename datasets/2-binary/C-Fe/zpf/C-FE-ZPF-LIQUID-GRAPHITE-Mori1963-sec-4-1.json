@@ -1,0 +1,25 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1623.15, 1723.15, 1823.15]},
+    "values": [
+        [["LIQUID", ["C"], [0.1899]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.1976]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.2068]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Mori, Fujimura and Kanoshima (1963), §4.1, liquid Fe–C graphite saturation",
+    "bibtex": "MoriFujimuraKanoshima1963GraphiteSolubility",
+    "comments": "Authors' Si/S-corrected liquid carbon mole fractions on the nominal binary basis. The 1550 °C assay was 5.29 wt% C before correction; Mori et al. (1968) reused its corrected value, while Mori et al. (1960) measured a different melt. The zero-addition entries in Tables 2–6 repeat these reference coordinates.",
+    "source": {
+        "locator": "§4.1 and Fig. 2, p. 87 (PDF p. 5); Table 1 feed, p. 84 (PDF p. 2)",
+        "snapshot_sha256": "311d11ed2a6dd4b864f418bc0ea991402155daa2e16b5066f6388cdc3237ea40",
+        "audit": "source-data/Mori1963-graphite-saturation.md#binary-reference-and-feed",
+        "reported_corrected_carbon_wt_pct": [4.80, 5.03, 5.31],
+        "reported_uncorrected_carbon_wt_pct": [null, null, 5.29],
+        "mother_alloy_impurities_wt_pct": {"Si": 0.022, "S": 0.010},
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

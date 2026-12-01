@@ -2,8 +2,8 @@
 
 ## Open
 
-- [ ] [Mori–Fujimura–Kanoshima (1963)](https://hdl.handle.net/2433/280551) — Mori (1968) [7], primary Al graphite-saturation measurements at 1550 °C. Verify corrections and final Al assays; separate the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks), [S](C-Fe-S.md) and [V](C-Fe-V.md) series.
-- [ ] Chipman/Floridis (1955), *Acta Metall.* **3**, 456–459 — Mori et al. (1960) [17], Tables 4–5; trace liquid Al partitioning and the reciprocity reduction. Verify the author order and any overlap with Mori (1956).
+- [ ] [Chipman–Floridis (1955)](https://doi.org/10.1016/0001-6160(55)90135-8) — Mori (1960) [17] and Mori (1963) [13], Fig. 11. Publisher confirms author order. Recover the 1600 °C Al partition measurements, trace how Mori inferred the carbon-saturation slope, and check overlap with Mori (1956). Separate [Al–Fe](Al-Fe.md), [Ag–Al](Ag-Al.md) and [Al–C–Fe–Si](Al-C-Fe-Si.md).
+- [ ] [Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716](https://onetunnel.org/documents/iron-and-steel-division-activity-of-carbon-in-liquid-iron-alloys) — Mori (1963) [19], cited for V but its abstract also reports a positive Al effect. Verify whether Al was directly measured or taken from Chipman–Floridis; distinguish graphite saturation from dilute gas runs and Al pickup from alumina.
 - [ ] Mori (1956), *Suiyō Kaishi* **13**(3), 139–141 — Mori et al. (1960) [18], Tables 4–5; identify whether the Al–C interaction is an independent result or derived from the Chipman/Floridis partition data.
 
 - [ ] [Ueda et al. (1975), §5.1](../Ueda1975-liquid-effusion.md#method-controls-and-other-systems) — 0.06 wt% maximum post-run Al without sample ID or paired C assay; ion ratios were uncalibrated. Recover individual assays and control conditions before claiming an Al–C–Fe equilibrium.
@@ -17,4 +17,5 @@
 
 ## Ingested (scoped)
 
+- [x] [Mori–Fujimura–Kanoshima (1963), Table 2](../Mori1963-graphite-saturation.md#alloy-saturation-assays) — 14 enabled 1550 °C states and three mass/mole conflicts held. Fig. 3 time controls and the [binary intercept](C-Fe.md#high-temperature-and-invariant-checks) are not repeated as ternary measurements.
 - [x] [Richardson–Dennis (1953), p. 176 control](../Richardson1953-liquid-activities.md#other-systems-and-citation-audit) — disabled Al pickup observation. The paper does not report its bead carbon assay or establish equilibrium.

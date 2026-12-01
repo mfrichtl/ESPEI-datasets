@@ -89,16 +89,15 @@ in 1967 and 0.730 wt% in 1968; the final assay is unchanged. The distinct
 alloyed heats are tracked under their own systems for that paper.
 
 The unnumbered **5.31 wt% C / \(X_C=0.207\)** row explicitly cites
-[Mori–Fujimura–Kanoshima (1963)](https://hdl.handle.net/2433/280551) [7],
+[Mori–Fujimura–Kanoshima (1963)](Mori1963-graphite-saturation.md#binary-reference-and-feed) [7],
 which reports a **5.29 wt%** determination at 1550 °C corrected to
 **5.31 wt%** for its own Si/S-bearing feed (§4.1, p. 87/PDF 5).
 [Mori–Aketa–Ono–Sugita (1960)](Mori1960-graphite-saturation.md#binary-reference-and-feed)
 [25] measured **5.28 wt%** on different feed and corrected it to the
-same 5.31 wt% value. The 1968 paper only reuses a saturation value; the
-1963 primary series, including its distinct lower-temperature runs,
-requires its own full audit. It is not the 1960 measurement adopted by
-Ueda. The 1968 Cu saturation comparison **+4.77** does reuse Mori
-et al. (1960), separately from the unsaturated 1968 Cu heats.
+same 5.31 wt% value. The 1968 paper only reuses the 1963 saturation
+value, while Ueda adopts the separate 1960 result. The 1968 Cu
+saturation comparison **+4.77** also reuses Mori et al. (1960),
+separately from the unsaturated 1968 Cu heats.
 
 The binary \(\log_{10}\gamma_C=2.33(2X_C-X_C^2)-0.181\)
 is the authors' regression and graphite saturation normalization. The
@@ -124,7 +123,7 @@ unstarred saturation entries. No assessment uses these comparisons.
 | [1] | `MoriFujimuraNoda1967LiquidCarbon`; same apparatus and nine binary heats identified above; the separately reported Co, Mo, Ni, V and W runs are primary leads. The Japanese bibliography also cites the 1966 *Suiyō Kaishi* **16**, 95–100 version; verify coverage before pooling. |
 | [2], [8], [18] | JSPS Committee 19 (1960) recommended reactions supplied starting estimates, not the graphite constant used in these records. `RistChipman1956FrenchLiquidFeC` supplies the graphite quotient and a secondary binary curve that partly reuses `Richardson1953` [10]. Richardson's separate 1953 review (JISI **175**, 33–51) supplied the graphite quotient class used to recalculate `MarshallChipman1942` [9] in Fig. 4, not these heats. |
 | [3–6] | Thermometry reference in the Japanese edition, JIS G-1211 carbon assay in Kyoto, and JIS G-1217/1219/1226 Cr/Cu/Sn assays in both. No new thermodynamic observations. |
-| [7], [25] | `MoriFujimuraKanoshima1963GraphiteSolubility` for the binary saturation row and Al/S/V plus [Al–C–Fe–S](future-sources/Al-C-Fe-S.md) leads; `MoriAketaOnoSugita1960GraphiteSaturation` for earlier Cu saturation. |
+| [7], [25] | `MoriFujimuraKanoshima1963GraphiteSolubility` for the binary saturation row. Its Al/S/V and joint Al/S saturation assays are [audited separately](Mori1963-graphite-saturation.md#alloy-saturation-assays); `MoriAketaOnoSugita1960GraphiteSaturation` supplies earlier Cu saturation. |
 | [9], [11–15], [21–22] | `MarshallChipman1942`, Ban-ya–Matoba (1961), [Feldmann (1963)](https://doi.org/10.1002/srin.196303415), Sanbongi–Ohtani (1953), `TurkdoganLeakeMasson1956LiquidFeC`, Syu–Polyakov–Samarin (1959), Turkdogan–Davis–Leake–Stevens (1955), and Chipman (1955). Figures or equations in Mori are secondary comparisons. The Kyoto text gives JISI **181**, 123–128 for [21]. |
 | [16–17], [19], [29–31] | `YagiOno1963LiquidFeC` and Shvartsman–Tomilin (1967) are binary model comparisons. Schenck–Frohberg (1965) provides a saturation-trend compilation, not the gas heats; use pp. 95–101 from the Kyoto bibliography. Wada–Saito (1961) and Hildebrand–Scott (1950; final misnumbered [20] in Japan) are theory sources. Kyoto [31] adds the Schenck–Steinmetz (1968) interaction-parameter compilation. |
 | [20], [23–24], [26–28] | Fuwa–Chipman (1959), 708–716 in the Japanese bibliography (Kyoto prints 608–716); distinguish dilute observations from the fit. Sanbongi–Ohtani–Toita (1956), pp. 97–106 per Kyoto (87–106 in Japan); no primary scan verified. `BanyaMatoba1958GraphiteSaturation` has Si, Cr and Mn plus oxygen scope. Koros–Chipman (1956) is a Cu saturation lead. Committee report 19-5430 appears as 1959 in Kyoto, 1954 in Japan; compare with the 1960 printed abstract. Mori–Yamada (1962) is a Sn saturation lead. |

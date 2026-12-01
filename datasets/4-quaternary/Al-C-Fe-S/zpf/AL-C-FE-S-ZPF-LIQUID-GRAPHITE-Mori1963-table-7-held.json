@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["AL", "C", "FE", "S", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15, 1823.15]},
+    "values": [
+        [["LIQUID", ["C", "AL", "S"], [0.1873, 0.0064, 0.0213]], ["GRAPHITE", ["C", "AL", "S"], [null, null, null]]],
+        [["LIQUID", ["C", "AL", "S"], [0.1829, 0.0263, 0.0142]], ["GRAPHITE", ["C", "AL", "S"], [null, null, null]]]
+    ],
+    "reference": "Mori, Fujimura and Kanoshima (1963), Table 7, conflicting liquid Al–C–Fe–S assays",
+    "bibtex": "MoriFujimuraKanoshima1963GraphiteSolubility",
+    "comments": "Disabled: the printed sulfur for S-Al-1 and aluminium for S-Al-6 disagree on the printed mass and mole bases. Values archive the printed mole fractions; the paired mass values remain in the transcription. The Table 10 calculations use the same heats and cannot resolve the discrepancy independently.",
+    "source": {
+        "locator": "Table 7, p. 93 (PDF p. 11); Table 10, p. 103 (PDF p. 21)",
+        "snapshot_sha256": "311d11ed2a6dd4b864f418bc0ea991402155daa2e16b5066f6388cdc3237ea40",
+        "audit": "source-data/Mori1963-graphite-saturation.md#alloy-saturation-assays",
+        "raw_data": "source-data/Mori1963-graphite-tables-2-to-7.csv",
+        "heat_ids": ["S-Al-1", "S-Al-6"],
+        "hold_time_h": 4.5,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

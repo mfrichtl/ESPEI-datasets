@@ -2,10 +2,11 @@
 
 - [ ] [Ban-ya–Matoba (1958)](https://doi.org/10.2355/tetsutohagane1955.44.6_643) — Mori (1968) [24], primary Si graphite-saturation assays alongside [Cr](C-Cr-Fe.md) and [Mn](C-Fe-Mn.md). Audit the [oxygen scope](C-Fe-O-Si.md) and compare with the independent silicon-correction references below.
 - [x] [Mori–Aketa–Ono–Sugita (1960), §IV.1](../Mori1960-graphite-saturation.md#binary-reference-and-feed) — raw 5.28 wt% C from Si-bearing feed is held because 0.11 wt% Si was assayed in the mother alloy only. The corrected 5.31 wt% C appears once under [nominal C–Fe](C-Fe.md#high-temperature-and-invariant-checks).
+- [x] [Mori–Fujimura–Kanoshima (1963), §4.1](../Mori1963-graphite-saturation.md#binary-reference-and-feed) — 0.022 wt% Si and 0.010 wt% S are feed assays. The separate corrections and final Si are unreported; the corrected saturation states belong to nominal systems, including [C–Fe](C-Fe.md#high-temperature-and-invariant-checks).
 - [ ] Sanbongi–Ohtani–Toita (1956), [*Senken Ihō*](https://ci.nii.ac.jp/ncid/AN00168425?l=en) **12**(2), 97–106 — Mori (1960) [6], §IV.1 and Table 5; recover Si saturation assays and the basis for the +0.03 wt% C correction together with Chipman et al. (1952). Holdings found; no verified scan. Keep the [Cr](C-Cr-Fe.md) and [Mn](C-Fe-Mn.md) series separate.
 - [ ] Chipman (1955), *JISI* **180**, 97–106 — Mori [16], Table 4; trace the dilute Si interaction back to its measurements and distinguish from the saturated derivative from the 1952 paper.
 
-- [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison. Audit actual Si assays separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Mn](C-Fe-Mn.md)/[P](C-Fe-P.md) series.
+- [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison; Mori (1963) [14], Eq. (8) model. Audit actual Si assays separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Mn](C-Fe-Mn.md)/[P](C-Fe-P.md) series.
 
 - [x] [Okamoto et al. (1982/1983), Table 1](Al-C-Fe-Mn-P-S-Si.md) — 0.065–0.164 wt% bulk Si, with Al and other co-impurities. No phase-specific Si assay or isolated Si effect on the EPMA boundaries.
 
