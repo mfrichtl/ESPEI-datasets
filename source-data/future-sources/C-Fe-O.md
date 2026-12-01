@@ -1,0 +1,14 @@
+# C–Fe–O — source checklist
+
+## Open
+
+- [ ] [Vacher–Hamilton (1931)](https://onemine.org/documents/papers-carbon-oxygen-equilibrium-in-liquid-iron-with-discussion-) — Richardson–Dennis [16]. Primary carbon–oxygen assays in liquid Fe; recover individual ingots, pressures and preparation. `VacherHamilton1931`, pp. 124–140, rather than starting page 125 in the citing paper.
+- [ ] [Vacher (1933)](https://doi.org/10.6028/jres.011.036) — Richardson–Dennis [15]. Check measured C/O Tables 1–2, alumina segregation and gas loss on freezing. Separate computed Table 6 and the distinct H₂/H₂O measurements.
+- [ ] Phragmén–Kalling (1939), *Jernkontorets Ann.* **123**, 199 — Richardson–Dennis [9]. Recover low-C points near 1550 and 1700 °C and verify whether oxygen was assayed before deciding the system basis.
+- [ ] Marshall–Chipman (1942), *Trans. ASM* **30**, 695 — Richardson–Dennis [8]. Recover liquid CO/CO₂ series and distinguish oxygen assays, pressures, and carbon lost or deposited during sampling. Check against the original runs before using the cited 0.0025 product.
+- [ ] [Fuwa–Chipman (1961)](https://onetunnel.org/documents/iron-and-steel-division-the-carbon-oxygen-equilibria-in-liquid-iron) — source guide and original high-carbon oxygen assays; separate the compiled early measurements from the new series.
+- [ ] [Ban-ya–Matoba (1963)](https://doi.org/10.2355/isijintoverseas.3.1_21) — primary carbon and oxygen results plus evaluated activities. Reconcile with the related 1961 chapter listed on the [binary checklist](C-Fe.md#high-temperature-and-invariant-checks), and trace the shared [NBS graphite calibration](C-O.md#open).
+
+## Reviewed (scoped)
+
+- [x] [Richardson–Dennis (1953)](../Richardson1953-liquid-activities.md#other-systems-and-citation-audit) — no oxygen assay for the beads. The footnote's 0.0025 carbon–oxygen product at nominal 1 atm is borrowed from Marshall–Chipman, so there is no new paired C/O datum.

@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["AL", "C", "FE"],
+    "phases": ["LIQUID"],
+    "output": "AL_PICKUP_WT_PCT",
+    "conditions": {"P": 101325, "T": 2033.15, "X_AL": [0.0], "X_C": [0.0]},
+    "values": [[[0.15]]],
+    "reference": "Richardson and Dennis (1953), p. 176",
+    "bibtex": "Richardson1953",
+    "comments": "Reported Al pickup (wt%) from an alumina boat after one hour, outside the Table 1 run inventory. The bead carbon content was not reported. X_AL and X_C only index the archive; P is nominal. A contamination check, not an equilibrium solubility or activity.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "p. 176 (PDF p. 6), paragraph before Fig. 2",
+        "audit": "source-data/Richardson1953-liquid-activities.md",
+        "temperature_C": 1760,
+        "hold_time_h": 1,
+        "pCO_squared_over_pCO2_atm": 800
+    }
+}

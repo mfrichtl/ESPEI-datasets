@@ -1,73 +1,39 @@
 # Binary C–Fe LIQUID: existing dataset audit
 
-Reviewed the 30 existing records in
+The initial inventory reviewed 30 records in
 [`datasets/2-binary/C-Fe`](../datasets/2-binary/C-Fe/) declaring `LIQUID`
-and the binary components (with or without `VA`). The load has **11 enabled
+and the binary components (with or without `VA`). That load had **11 enabled
 files**: six ZPF files with 50 states, three carbon-activity files with 12
 values, and two thermochemistry files with six values. The other 19 files
-are disabled. Counts are encodings, not independent observations. The
-unary liquid references and higher-order alloys are separate scopes.
+were disabled. Counts are encodings, not independent observations. The
+unary liquid references and higher-order alloys are separate scopes. After
+the Richardson–Dennis correction below, the binary inventory contains
+**37 records (9 enabled, 28 disabled)**.
 
 **Do not select all enabled files for a new liquid assessment.** The
 enabled records include duplicate or misassigned boundaries, secondary
-evaluations, and unverified reductions. This audit changes no JSON,
-dataset flags, or existing fit selection.
+evaluations, and unverified reductions. The original inventory audit did
+not change any datasets; the Richardson–Dennis follow-up corrects that
+source only.
 
 ## Carbon activity and thermochemistry
 
 ### Richardson–Dennis (1953)
 
-[Richardson–Dennis, *Trans. Faraday Soc.* **49**, 171–180](https://doi.org/10.1039/TF9534900171)
-is the source cited by the three files in
-[`activity/LIQUID`](../datasets/2-binary/C-Fe/activity/LIQUID/) and by the
-[`HM_MIX`](../datasets/2-binary/C-Fe/non-equilibrium-thermochemical/LIQUID/HM/C-FE-HM_MIX-LIQUID-Richardson1953.json)
-and [`SM_MIX`](../datasets/2-binary/C-Fe/non-equilibrium-thermochemical/LIQUID/SM/C-FE-SM_MIX-LIQUID-Richardson1953.json)
-files. The publisher metadata was accessible; the journal PDF (Fig. 4
-and Table 2) was not. Dennis's [same-year thesis](https://hdl.handle.net/10044/1/12505)
-has the underlying run inventory (Table 4) and reduction. Its accessible
-[text layer](https://spiral.imperial.ac.uk/server/api/core/bitstreams/7ddf7df9-a06c-48f4-8098-6832da35ba8d/content)
-(SHA-256 `fbd13a9b56b3a4a68fec4574d63c8dcd3e6a209d1d3271ba19b65d50ef16e0ee`)
-supports the method and state assignments below; scan pages are still
-needed for a numeric transcription. Thesis and article should be checked
-for shared runs, not counted as two independent experiments.
+The [primary-source audit](Richardson1953-liquid-activities.md) supersedes
+the original flags for this article. The 12 Fig. 4 carbon activities were
+re-digitized and the three enabled files now use **1833.15, 1933.15,
+and 2033.15 K** for both alloy and graphite reference, correcting the
+25 K offset. They are author reductions at fixed compositions; they
+do not represent individual runs.
 
-- **Activity temperatures are offset by +25 K.** Dennis's binary Results
-  section and [Chipman's revised review, §IV](https://escholarship.org/uc/item/1p155860)
-  give **1560, 1660 and 1760 °C**, equivalent to **1833.15, 1933.15 and
-  2033.15 K** by conversion alone. Chipman identifies the reported
-  temperatures as on the 1948 scale. The three JSONs use **1858.15, 1958.15
-  and 2058.15 K** both for the alloy conditions and graphite reference,
-  without documenting any scale adjustment. Do not simply move the values
-  to new temperatures: the graphite/CO/CO₂ equilibrium conversion itself
-  is temperature-dependent.
-- **The 12 activity values lack specimen provenance.** All three files
-  sample the same `X_C = 0.010, 0.015, 0.020, 0.025` grid from Fig. 4,
-  without run IDs, gas quotients, reduction equation or digitizer
-  evidence. The thesis describes Fig. 4 as activities calculated from
-  CO/CO₂ equilibrium, using graphite for carbon and pure liquid Fe for
-  iron (Gibbs–Duhem integration for Fe). Treat the JSON as curve
-  reductions pending comparison with the primary results, not as 12
-  individually identified heats. Retain crucible and gas-analysis
-  caveats and verify pressure and the graphite gas calibration before
-  reconstructing activities.
-- **The two mixing files encode nearly pure carbon.** For configuration
-  `["C", "FE"]`, occupancies `[0.99, 0.01]`, `[0.98, 0.02]` and
-  `[0.975, 0.025]` mean `X_C = 0.990, 0.980, 0.975`. If they were
-  intended to represent 1, 2 and 2.5 at.% C, the occupancies are
-  reversed. Verify the actual Table 2 compositions before repairing.
-  `1933.16 K` is an undocumented average; the three reported isotherms
-  average to `1933.15 K` before any scale correction.
-- **The thermochemical observable and units are unresolved.** The files
-  enter `487, 487, 487` as `HM_MIX` and `1.01, 0.893, 0.852` as
-  `SM_MIX`; their comments claim conversion to SI but do not preserve
-  the original column, units, uncertainty or reference phases. The
-  thesis (pp. 54–57) derives partial-molar H/S from activity versus
-  inverse temperature, and discusses integral formation from graphite
-  and liquid Fe. Neither is automatically mixing of the two pure
-  **liquid** endmembers. Verify both the numerator and denominator
-  (per mole C versus per mole alloy atoms) before assigning an output.
-  Even a corrected reduction would share evidence with the activities
-  and would not be independent calorimetry.
+The two mixing files previously used \(X_C=0.975\)–0.990 and the
+wrong quantities. Their disabled replacements archive Table 2's
+partial dissolved-carbon H/S relative to graphite at 1.0, 2.0, and
+2.5 at.% C, on a per-mole-C basis. The source audit links the 68
+Table 1 runs, 37 group estimates, and held Fig. 3/4 and Table 2
+comparisons. The original gas calibration is still needed for an
+independent Table 1 activity reduction.
 
 ## Phase boundaries and invariants
 
@@ -86,19 +52,21 @@ appears. The installed LC-steels phase is `GRAPHITE_A9`; map that
 explicitly in both ZPF endpoints and graphite activity references for an
 LC-steels comparison. ESPEI accepting a JSON does not verify that mapping.
 The scope contains no validated direct binary mixing calorimetry or liquid
-Cp, no `ACR_FE` (Dennis's calculated Fe activities would share the C
-evidence), and no measured liquid–cementite solubility series. Pure
+Cp and no measured liquid–cementite solubility series. The disabled
+`ACR_FE` record shares the carbon evidence. Pure
 endmember thermochemistry belongs to the unary inputs.
 
 ## Validation and next sources
 
-All 30 JSON files passed ESPEI's `check_dataset`, and their explicit
+All 30 original JSON files passed ESPEI's `check_dataset`, and their explicit
 `bibtex` keys each resolved once in `references.bib`. ESPEI loaded 11
 without disabled records and 30 with them; `espei --check-datasets
 datasets` passed. These are encoding checks, not scientific eligibility.
+See the [Richardson–Dennis validation](Richardson1953-liquid-activities.md#validation)
+for the updated inventory.
 
-First recover [Richardson–Dennis and Dennis's Table 4](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
-for dilute activities, [Buckley–Hume-Rothery (1960) and Benz–Elliott Table IV](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
+Next recover the [historical graphite gas reference](future-sources/C-O.md#open)
+for the Table 1 reduction, [Buckley–Hume-Rothery (1960) and Benz–Elliott Table IV](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for Fe-rich liquid/solid boundaries, and [Ruer–Biren Table 3 and Cahill et al.](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for primary graphite saturation. The checklist also tracks independent
 liquid activity runs and comparators that reuse those sources.

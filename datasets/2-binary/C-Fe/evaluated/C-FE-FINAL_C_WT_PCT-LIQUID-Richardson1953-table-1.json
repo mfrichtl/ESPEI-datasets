@@ -1,0 +1,42 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["LIQUID"],
+    "output": "FINAL_C_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": [
+            1833.15, 1833.15, 1833.15, 1833.15, 1833.15, 1833.15, 1833.15, 1833.15,
+            1833.15, 1833.15, 1833.15, 1833.15, 1833.15, 1833.15,
+            1933.15, 1933.15, 1933.15, 2033.15, 2033.15, 2033.15,
+            1833.15, 1833.15, 1833.15, 1833.15,
+            1933.15, 1933.15, 1933.15, 1933.15, 1933.15, 1933.15, 1933.15, 1933.15, 1933.15,
+            2033.15, 2033.15, 2033.15, 2033.15, 2033.15, 2033.15, 2033.15, 2033.15,
+            1833.15, 1833.15, 1833.15, 1833.15, 1833.15, 1833.15, 1833.15, 1833.15,
+            1833.15, 1833.15, 1833.15,
+            1933.15, 1933.15, 1933.15, 1933.15, 1933.15, 1933.15, 1933.15, 1933.15, 1933.15,
+            2033.15, 2033.15, 2033.15, 2033.15, 2033.15, 2033.15, 2033.15
+        ],
+        "X_C": [0.0]
+    },
+    "values": [[
+        [0.37], [0.34], [0.35], [0.41], [0.54], [0.47], [0.51], [0.48], [0.50], [0.47],
+        [0.50], [0.44], [0.54], [1.08], [0.29], [0.31], [0.65], [0.48], [0.45], [0.53],
+        [0.365], [0.59], [0.69], [0.88], [0.235], [0.445], [0.45], [0.57], [0.57], [0.62],
+        [0.62], [0.74], [0.72], [0.16], [0.15], [0.30], [0.41], [0.43], [0.57], [0.56], [0.55],
+        [0.15], [0.16], [0.14], [0.61], [0.62], [0.75], [0.74], [0.92], [0.85], [1.01], [1.07],
+        [0.27], [0.26], [0.42], [0.48], [0.51], [0.57], [0.60], [0.61], [0.63], [0.16], [0.17],
+        [0.25], [0.23], [0.31], [0.30], [0.10]
+    ]],
+    "reference": "Richardson and Dennis (1953), Table 1, pp. 174–175",
+    "bibtex": "Richardson1953",
+    "comments": "Final carbon assay per bead, in wt% C, after a finite hold and quench. Individual assays need not represent an equilibrium state. ESPEI has no residual for this test. X_C is an archive index and P is nominal. The CSV preserves each initial assay, gas pressure quotient, hold time, boat, and procedure variant.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Table 1, pp. 174–175 (PDF pp. 4–5), C_f column; run 1 to 68 in array order",
+        "raw_table": "source-data/Richardson1953-table-1.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md",
+        "carbon_assay_reproducibility_wt_pct": 0.01
+    }
+}

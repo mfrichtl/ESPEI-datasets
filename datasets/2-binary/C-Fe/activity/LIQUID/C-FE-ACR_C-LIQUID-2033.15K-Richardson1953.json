@@ -1,0 +1,53 @@
+{
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "LIQUID"
+    ],
+    "reference_state": {
+        "phases": [
+            "GRAPHITE"
+        ],
+        "conditions": {
+            "P": 101325,
+            "X_C": 1.0,
+            "T": 2033.15
+        }
+    },
+    "reference": "Richardson and Dennis (1953), Fig. 4, p. 178",
+    "bibtex": "Richardson1953",
+    "weight": 1,
+    "comments": "Open-circle activities from the authors' reduction of Table 1, relative to pure beta-graphite. Not individual bead assays. P is nominal; use a separate unary graphite reference calculation.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Fig. 4, p. 178 (PDF p. 8), open circles",
+        "digitization": "source-data/Richardson1953-fig-4.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md",
+        "temperature_C": 1760
+    },
+    "output": "ACR_C",
+    "conditions": {
+        "P": 101325,
+        "T": 2033.15,
+        "X_C": [
+            0.01,
+            0.015,
+            0.02,
+            0.025
+        ]
+    },
+    "values": [
+        [
+            [
+                0.00593,
+                0.00887,
+                0.01247,
+                0.01679
+            ]
+        ]
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["LIQUID"],
+    "output": "S_C_PARTIAL_REL_GRAPHITE",
+    "conditions": {"P": 101325, "T": 1933.15, "X_C": [0.01, 0.02, 0.025]},
+    "values": [[[55.73088, 49.45488, 47.15368]]],
+    "reference": "Richardson and Dennis (1953), Table 2, p. 178",
+    "bibtex": "Richardson1953",
+    "comments": "Unsupported partial molar entropy difference Sbar_C(LIQUID)-S_C(beta-graphite) in J/(mol C K), from the same activity series as Fig. 4. T indexes the archive only: the estimate comes from a fit across three temperatures. P is nominal.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Table 2, p. 178 (PDF p. 8), Delta Sbar_C",
+        "raw_table": "source-data/Richardson1953-table-2.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md",
+        "temperature_K_in_fit": [1833.15, 1933.15, 2033.15],
+        "reported_accuracy_cal_per_K_mol_C": 1.2,
+        "accuracy_J_per_K_mol_C": 5.0208
+    }
+}

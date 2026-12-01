@@ -1,0 +1,18 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["LIQUID"],
+    "output": "S_C_PARTIAL_IDEAL_MIX",
+    "conditions": {"P": 101325, "T": 1933.15, "X_C": [0.01, 0.02, 0.025]},
+    "values": [[[38.2836, 32.50968, 30.66872]]],
+    "reference": "Richardson and Dennis (1953), Table 2, p. 178",
+    "bibtex": "Richardson1953",
+    "comments": "Printed ideal configurational comparison (-R ln X_C), in J/(mol C K); not a measured entropy or a fit target. T and P only index this comparison.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Table 2, p. 178 (PDF p. 8), Delta Sbar_ideal",
+        "raw_table": "source-data/Richardson1953-table-2.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md"
+    }
+}

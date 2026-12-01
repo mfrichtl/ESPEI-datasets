@@ -7,6 +7,7 @@ scope and says what was archived. Add a checklist here when a new system is
 audited. For a paper covering several systems, cross-link the queues and
 track only the relevant scope in each.
 
+- [Al–C–Fe](Al-C-Fe.md)
 - [C (unary carbon)](C.md)
 - [C–Co](C-Co.md)
 - [C–Co–Ni](C-Co-Ni.md)
@@ -18,6 +19,7 @@ track only the relevant scope in each.
 - [C–Fe–Mn](C-Fe-Mn.md)
 - [C–Fe–Mo (ternary iron–carbon–molybdenum)](C-Fe-Mo.md)
 - [C–Fe–Ni](C-Fe-Ni.md)
+- [C–Fe–O](C-Fe-O.md)
 - [C–Fe–P](C-Fe-P.md)
 - [C–Fe–P–S–Si](C-Fe-P-S-Si.md)
 - [C–Mo–Ni–Ti](C-Mo-Ni-Ti.md)

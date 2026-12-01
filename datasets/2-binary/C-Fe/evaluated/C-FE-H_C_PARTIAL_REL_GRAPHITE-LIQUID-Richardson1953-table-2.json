@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["LIQUID"],
+    "output": "H_C_PARTIAL_REL_GRAPHITE",
+    "conditions": {"P": 101325, "T": 1933.15, "X_C": [0.01, 0.02, 0.025]},
+    "values": [[[26777.6, 26777.6, 26777.6]]],
+    "reference": "Richardson and Dennis (1953), Table 2, p. 178",
+    "bibtex": "Richardson1953",
+    "comments": "Unsupported partial molar enthalpy difference Hbar_C(LIQUID)-H_C(beta-graphite) in J/mol C, from the same activity series as Fig. 4. T indexes the archive only: the estimate comes from a fit across three temperatures. P is nominal.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Table 2, p. 178 (PDF p. 8), Delta Hbar_C",
+        "raw_table": "source-data/Richardson1953-table-2.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md",
+        "temperature_K_in_fit": [1833.15, 1933.15, 2033.15],
+        "reported_accuracy_kcal_per_mol_C": 2.0,
+        "accuracy_J_per_mol_C": 8368
+    }
+}

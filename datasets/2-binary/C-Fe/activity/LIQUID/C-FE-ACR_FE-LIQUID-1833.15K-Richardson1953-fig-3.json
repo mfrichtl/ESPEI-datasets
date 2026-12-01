@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID"],
+    "output": "ACR_FE",
+    "conditions": {"P": 101325, "T": 1833.15, "X_C": [0.01, 0.015, 0.02, 0.024, 0.0325, 0.035, 0.04, 0.044]},
+    "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1833.15, "X_FE": 1.0}},
+    "values": [[[0.9891, 0.9840, 0.9784, 0.9737, 0.9623, 0.9590, 0.9520, 0.9462]]],
+    "reference": "Richardson and Dennis (1953), Fig. 3, p. 177",
+    "bibtex": "Richardson1953",
+    "comments": "Digitized comparison relative to pure liquid Fe. Fig. 3 shows one common low-C trace for all three isotherms and only a 1560 °C trace at higher C. Archive the shared samples once, at a temperature to which they apply. Preserve the break; the Gibbs–Duhem reduction shares the carbon activity evidence. P is nominal.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Fig. 3, p. 177 (PDF p. 7), descending solid traces",
+        "digitization": "source-data/Richardson1953-fig-3.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md",
+        "segments": [
+            {"temperature_K": [1833.15, 1933.15, 2033.15], "X_C": [0.01, 0.015, 0.02, 0.024]},
+            {"temperature_K": [1833.15], "X_C": [0.0325, 0.035, 0.04, 0.044]}
+        ]
+    }
+}

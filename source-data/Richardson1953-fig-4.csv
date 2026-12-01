@@ -1,0 +1,15 @@
+series,temperature_C,carbon_at_pct,x_px,y_px,minus_log10_a_C
+open_circle,1560,1.0,227,153,2.157
+open_circle,1560,1.5,227,305,1.975
+open_circle,1560,2.0,227,424,1.832
+open_circle,1560,2.5,227,533,1.701
+open_circle,1660,1.0,464,132,2.183
+open_circle,1660,1.5,464,277,2.009
+open_circle,1660,2.0,464,406,1.854
+open_circle,1660,2.5,464,512,1.727
+open_circle,1760,1.0,673,95,2.227
+open_circle,1760,1.5,673,241,2.052
+open_circle,1760,2.0,673,364,1.904
+open_circle,1760,2.5,673,472,1.775
+MgO_cross,1660,1.0,464,149,2.162
+MgO_cross,1760,1.0,674,231,2.064

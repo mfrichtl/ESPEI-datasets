@@ -1,0 +1,19 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 1933.15, "X_C": [0.0275]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1933.15, "X_C": 1.0}},
+    "values": [[[0.0215]]],
+    "reference": "Richardson and Dennis (1953), Fig. 3, p. 177",
+    "bibtex": "Richardson1953",
+    "comments": "Author-smoothed carbon activity curve above the Fig. 4 composition range. This comparison sample is not an independent observation; it reuses Table 1. P is nominal.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Fig. 3, p. 177 (PDF p. 7), ascending 1660 °C solid curve",
+        "digitization": "source-data/Richardson1953-fig-3.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md"
+    }
+}

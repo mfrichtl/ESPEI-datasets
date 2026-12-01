@@ -1,0 +1,18 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["LIQUID"],
+    "output": "A_C_GRAPHITE_MGO",
+    "conditions": {"P": 101325, "T": [1933.15, 2033.15], "X_C": [0.01]},
+    "values": [[[0.00689], [0.00863]]],
+    "reference": "Richardson and Dennis (1953), Fig. 4, p. 178",
+    "bibtex": "Richardson1953",
+    "comments": "Apparent carbon activity relative to beta-graphite for the distinct magnesia cross markers on the broken 1 at.% C branch. The authors show systematic gas-composition bias from MgO reduction at both temperatures. Comparator only. P is nominal.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Fig. 4, p. 178 (PDF p. 8), broken MgO curve crosses",
+        "digitization": "source-data/Richardson1953-fig-4.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md"
+    }
+}
