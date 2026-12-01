@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID", "GAS"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1184.65, 1800.15, 1811.15, 3143.15]},
+    "values": [
+        [["BCC_A2", [], []], ["FCC_A1", [], []]],
+        [["FCC_A1", [], []], ["LIQUID", [], []]],
+        [["BCC_A2", [], []], ["LIQUID", [], []]],
+        [["LIQUID", [], []], ["GAS", [], []]]
+    ],
+    "reference": "Chipman (1972), evaluated pure-iron transition temperatures",
+    "bibtex": "Chipman1972",
+    "comments": "Historical comparison only: evaluated unary endpoints from the diagram and text reuse other sources. In row order: stable alpha/gamma, metastable gamma melting (suppress BCC_A2), stable delta melting, and normal boiling. For comparison use phase-specific coexistence temperatures, not a unary ZPF residual. The conflicting gamma/delta labels are documented in the source audit and excluded.",
+    "source": {
+        "doi": "10.1007/BF02680585",
+        "snapshot_sha256": "32887cbcd52347e9cf9767a950b67875620337ed8689368f32c45a57ba83592e",
+        "locator": "Fig. 1 pure-Fe end, p. 56 (PDF p. 2); Table II and Section III, p. 57 (PDF p. 3); Section IV and Fig. 4, p. 58 (PDF p. 4).",
+        "audit": "source-data/Chipman1972-liquid.md#pure-iron-reference-points",
+        "temperature_C_as_printed": [911.5, 1527, 1538, 2870],
+        "pressure_convention": "Nominal atmospheric pressure for condensed transitions; normal boiling at 1 atm. No pressure correction."
+    }
+}

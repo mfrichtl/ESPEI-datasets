@@ -5,6 +5,21 @@
     ],
     "reference": "Chipman (1972)",
     "bibtex": "Chipman1972",
+    "comments": "Evaluated graphite saturation in liquid Fe–C, including the selected stable eutectic liquid composition in the first row. These interpolated values share the primary saturation evidence cited in Section III. The probable accuracy estimates are absolute wt% C as printed; they are not fit weights.",
+    "source": {
+        "doi": "10.1007/BF02680585",
+        "snapshot_sha256": "32887cbcd52347e9cf9767a950b67875620337ed8689368f32c45a57ba83592e",
+        "locator": "Table III, p. 58 (PDF p. 4); Section III, p. 57 (PDF p. 3).",
+        "raw_table": "source-data/Chipman1972-table-III.csv",
+        "audit": "source-data/Chipman1972-liquid.md",
+        "evidence_type": "evaluated and interpolated equilibrium compositions",
+        "pressure_convention": "Atmospheric-pressure evaluation, encoded as 101325 Pa.",
+        "composition_conversion": "Legacy molar masses: C 12.011 and Fe 55.847 g/mol; graphite endpoint is implicit in the source and remains null in the legacy encoding.",
+        "probable_accuracy_wt_pct_C": [
+            0.02, null, null, null, null, 0.03, null, 0.05, 0.10, 0.10,
+            0.2, 0.3, null, null, 0.4, null, null, null, 0.5
+        ]
+    },
     "weight": 1,
     "broadcast_conditions": false,
     "output": "ZPF",
