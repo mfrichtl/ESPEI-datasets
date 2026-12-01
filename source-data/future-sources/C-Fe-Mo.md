@@ -3,6 +3,7 @@
 ## Open
 
 - [ ] [Richardson–Dennis (1953), p. 176 Mo-cup control](../Richardson1953-liquid-activities.md#other-systems-and-citation-audit) — reports <0.01 wt% Mo in a bead from a lime boat supported in a molybdenum cup. No run ID, temperature, hold time, or carbon assay is attached. Check the separately reported impurity trials in [Dennis's thesis](https://hdl.handle.net/10044/1/12505) before encoding paired compositions.
+- [ ] [Benz–Elliott (1961), p. 326 impurity check](../Benz1961-austenite-solidus.md#figure-and-system-scope) — reported <0.003 wt% Mo for nominally binary diffusion couples. The reported limit has no paired carbon assay or controlled Mo series; recover per-cell assays before assigning ternary compositions.
 
 - [ ] [Wada, Wada, Elliott & Chipman (1972)](https://doi.org/10.1007/BF02652854) — [Lobo–Geiger FCC](../Lobo1976-austenite.md#citation-and-overlap-audit) [14]; primary CH₄/H₂ series and carbide limits. Verify the 848 °C overlap, use the Fe–Mo–C subset, and separate measured activities from evaluated interaction coefficients and carbide assignments.
 - [ ] Greenbank (1971), *J. Iron Steel Inst.* **209**, 986–990 — Lobo–Geiger FCC [13]; check the 975–1125 °C Fe–Mo–C primary gas data and their graphite standard; distinguish the separate Cr and W subsets.

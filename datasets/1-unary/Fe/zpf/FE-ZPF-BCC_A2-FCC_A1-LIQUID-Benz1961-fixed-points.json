@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1809.15, 1665.15, 1184.15]},
+    "values": [
+        [["BCC_A2", [], []], ["LIQUID", [], []]],
+        [["BCC_A2", [], []], ["FCC_A1", [], []]],
+        [["BCC_A2", [], []], ["FCC_A1", [], []]]
+    ],
+    "reference": "Benz and Elliott (1961), Table V pure-iron transition temperatures",
+    "bibtex": "Benz1961",
+    "comments": "Historical comparison only. In row order: stable delta melting, gamma/delta, alpha/gamma. The authors adopted Elliott-Gleiser's selection, mainly based on Boulanger; none was measured in the diffusion couples. Compare phase-specific coexistence temperatures, not a unary ZPF residual.",
+    "source": {
+        "locator": "Pure Iron, p. 326 (PDF p. 4); Table V, p. 327 (PDF p. 5); Figs. 5-8, p. 328 (PDF p. 6)",
+        "snapshot_sha256": "375634e431b6904886d8978a0ccef3caa1ce4324019eecb952a9f21d21af70c4",
+        "audit": "source-data/Benz1961-austenite-solidus.md#figure-and-system-scope",
+        "temperature_C_as_printed": [1536, 1392, 911],
+        "pressure_convention": "Nominal 101325 Pa; no pressure or historical temperature-scale correction"
+    }
+}

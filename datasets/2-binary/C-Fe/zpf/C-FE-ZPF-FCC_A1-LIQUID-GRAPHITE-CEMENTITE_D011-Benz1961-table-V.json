@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID", "GRAPHITE", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {
+        "P": 101325,
+        "T": [1809.15, 1803.15, 1788.15, 1773.15, 1772.15, 1748.15, 1748.15, 1723.15, 1723.15, 1673.15, 1673.15, 1665.15, 1665.15, 1573.15, 1573.15, 1473.15, 1473.15, 1426.15, 1420.15]
+    },
+    "values": [
+        [["LIQUID", ["C"], [0.20484936542278]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.20419406324802]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.20288104608485]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.20189416616506]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.20156480195362]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.01379740353347]], ["LIQUID", ["C"], [0.03876881417656]]],
+        [["LIQUID", ["C"], [0.19958435912060]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.02013443342594]], ["LIQUID", ["C"], [0.05430585283581]]],
+        [["LIQUID", ["C"], [0.19759658834897]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.03261920103093]], ["LIQUID", ["C"], [0.08179817075067]]],
+        [["LIQUID", ["C"], [0.19326441820976]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.03482250806732]], ["LIQUID", ["C"], [0.08585592455115]]],
+        [["LIQUID", ["C"], [0.19259483354011]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.05685743909645]], ["LIQUID", ["C"], [0.15980488166744]]],
+        [["LIQUID", ["C"], [0.18449461674964]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.08057543447636]], ["LIQUID", ["C"], [0.15695261467788]]],
+        [["LIQUID", ["C"], [0.17558132446757]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.09108989222503]], ["LIQUID", ["C"], [0.17141812266094]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.09229118904467]], ["LIQUID", ["C"], [0.17280935864216]], ["CEMENTITE_D011", ["C"], [null]]]
+    ],
+    "reference": "Benz and Elliott (1961), evaluated Table V liquid boundaries and eutectics",
+    "bibtex": "Benz1961",
+    "comments": "Historical comparison only. FCC solidus values reuse Table IV via Eq. [1]; liquidus and graphite saturation are literature evaluations. The as-printed 1300 degC FCC/liquid row contradicts Fig. 7 and is held from quantitative use. The 1147 degC row is the graphite-suppressed cementite eutectic. The delta/liquid branch and peritectic are separately archived.",
+    "source": {
+        "locator": "Table V, printed p. 327 (PDF p. 5), gamma solidus and liquidus and liquid saturation columns",
+        "snapshot_sha256": "375634e431b6904886d8978a0ccef3caa1ce4324019eecb952a9f21d21af70c4",
+        "audit": "source-data/Benz1961-austenite-solidus.md#table-v-and-legacy-crosswalk",
+        "raw_data": "source-data/Benz1961-table-V.csv",
+        "held_row": {"temperature_K": 1573.15, "phases": ["FCC_A1", "LIQUID"], "liquid_C_wt_pct_as_printed": 3.93},
+        "temperature_convention": "Reported historical Celsius values + 273.15, without rescaling",
+        "pressure_convention": "Nominal 101325 Pa; pressure unreported",
+        "composition_convention": "Binary wt% C converted with M(C)=12.011 and M(Fe)=55.845 g/mol"
+    }
+}

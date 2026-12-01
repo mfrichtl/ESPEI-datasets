@@ -13,7 +13,7 @@
     "reference": "Benz and Elliott (1961), evaluated δ-ferrite–austenite–liquid peritectic",
     "bibtex": "Benz1961",
     "author": "OpenAI assistant (legacy record consolidation)",
-    "comments": "One comparison-only invariant, not two independent liquid tie lines or a constraint on the dilute α-ferrite fit.",
+    "comments": "Comparison only: April Table V peritectic, superseded by Elliott and Benz's August 1961 discussion (p. 888). See the separate discussion record; neither is an independent measurement or a constraint on the dilute α-ferrite fit.",
     "source": {
         "url": "https://www.ceesvandevelde.eu/ironcarbondiagrams/BenzElliott1961a.htm",
         "figure_url": "https://www.ceesvandevelde.eu/imagesfeccent/BenzElliott1961a.gif",

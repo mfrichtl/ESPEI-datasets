@@ -1,0 +1,5 @@
+# C–Fe–Si — source checklist
+
+- [ ] Chipman–Alfred–Gott et al. (1952), *Trans. ASM* **44**, starting p. 1215 — Benz–Elliott [25] and Okamoto [115]; recover primary liquid Fe–Si graphite-saturation assays. Verify the Si basis and saturation phase separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Mn series](C-Fe-Mn.md#open).
+- [ ] Schichtel–Piwowarsky (1929/30), *Arch. Eisenhüttenw.* **3**, 139–147 — Benz–Elliott [24] and Okamoto [61]; recover the Si-addition liquid graphite-saturation assays. Check for overlap in baselines with the [binary evaluation](C-Fe.md#high-temperature-and-invariant-checks) and the separate [P](C-Fe-P.md) and [Ni](C-Fe-Ni.md#open) subsets.
+- [ ] [Benz–Elliott (1961), p. 326 impurity check](../Benz1961-austenite-solidus.md#figure-and-system-scope) — reported <0.006 wt% Si for the nominally binary couples, without per-cell Si assays or Si additions. Only revisit for ternary use if the thesis or lab records identify paired Si and C assays.

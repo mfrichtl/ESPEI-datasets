@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1666.85, 1616.25]},
+    "values": [
+        [["FCC_A1", ["C"], [0.03040804497291]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.04658649944121]], ["LIQUID", ["C"], [null]]]
+    ],
+    "reference": "Benz and Elliott (1961), Table IV rejected austenite solidus determinations",
+    "bibtex": "Benz1961",
+    "comments": "Archive only: the authors rejected both determinations because of excessive variation between analyses. The reported compositions are not accepted equilibrium endpoints.",
+    "source": {
+        "locator": "Table IV, printed p. 326 (PDF p. 4), asterisk footnote",
+        "snapshot_sha256": "375634e431b6904886d8978a0ccef3caa1ce4324019eecb952a9f21d21af70c4",
+        "audit": "source-data/Benz1961-austenite-solidus.md",
+        "raw_data": "source-data/Benz1961-table-IV.csv",
+        "cell_ids": ["C1395B", "C1340A"],
+        "variation_in_analyses_wt_pct_C": [0.04, 0.06],
+        "temperature_convention": "Reported ITS-48 degrees Celsius + 273.15, without rescaling",
+        "pressure_convention": "Nominal 101325 Pa; pressure unreported",
+        "composition_convention": "Nominal binary C-Fe; wt% C converted with M(C)=12.011 and M(Fe)=55.845 g/mol"
+    }
+}

@@ -29,6 +29,8 @@ cross-link the queues and track only the relevant scope in each.
 - [C–Fe–O](C-Fe-O.md)
 - [C–Fe–P](C-Fe-P.md)
 - [C–Fe–P–S–Si](C-Fe-P-S-Si.md)
+- [C–Fe–S](C-Fe-S.md)
+- [C–Fe–Si](C-Fe-Si.md)
 - [C–Mo–Ni–Ti](C-Mo-Ni-Ti.md)
 - [C–Ni](C-Ni.md)
 - [C–Ni–Ti](C-Ni-Ti.md)

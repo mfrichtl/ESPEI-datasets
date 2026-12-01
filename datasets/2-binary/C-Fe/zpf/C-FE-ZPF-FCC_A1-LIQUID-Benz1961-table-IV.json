@@ -1,0 +1,47 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {
+        "P": 101325,
+        "T": [1759.85, 1766.25, 1700.75, 1695.65, 1695.85, 1673.55, 1685.45, 1655.95, 1654.95, 1572.45, 1577.35, 1556.55, 1554.15, 1499.85, 1502.35, 1491.45, 1490.45, 1469.95, 1441.35]
+    },
+    "values": [
+        [["FCC_A1", ["C"], [0.00968966388096]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.00877319357939]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.02551566558673]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.02596201742492]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.02774423781416]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.03085090611873]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.02907756634125]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.03614074212615]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.03526223126848]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.05728166592144]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.05812923302907]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.05939837196154]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.06276982549840]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.07524779895640]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.07483600995799]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.07648147082957]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.07648147082957]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.08098329181503]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.08747130256064]], ["LIQUID", ["C"], [null]]]
+    ],
+    "reference": "Benz and Elliott (1961), Table IV accepted austenite solidus",
+    "bibtex": "Benz1961",
+    "comments": "Accepted diffusion-couple FCC solidus assays in printed order. The coexisting liquid composition could not be determined; the cooled section assays are not liquid endpoints. C1395C, C1300A and C1300B were accepted using section 5 after rejecting section 4 samples.",
+    "source": {
+        "locator": "Table IV, printed p. 326 (PDF p. 4), accepted solidus temperature and composition columns",
+        "snapshot_sha256": "375634e431b6904886d8978a0ccef3caa1ce4324019eecb952a9f21d21af70c4",
+        "audit": "source-data/Benz1961-austenite-solidus.md",
+        "raw_data": "source-data/Benz1961-table-IV.csv",
+        "cell_ids": ["C1480A", "C1480B", "C1420A", "C1420B", "C1410B", "C1395A", "C1395C", "C1370A", "C1370B", "C1300A", "C1300B", "C1280A", "C1280B", "C1220A", "C1220B", "C1215A", "C1215B", "C1195B", "C1160B"],
+        "probable_temperature_uncertainty_C": 1.5,
+        "probable_composition_uncertainty_wt_pct_C": 0.01,
+        "variation_in_analyses_wt_pct_C": [0.01, 0.01, 0.01, 0.01, 0.02, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.02, 0.02, 0.02, 0.01, 0.01, 0.01, 0.01],
+        "temperature_convention": "Reported ITS-48 degrees Celsius + 273.15, without rescaling",
+        "pressure_convention": "Nominal 101325 Pa; heat treatment under argon, pressure unreported",
+        "composition_convention": "Nominal binary C-Fe; measured wt% C converted to atomic mole fraction with M(C)=12.011 and M(Fe)=55.845 g/mol"
+    }
+}

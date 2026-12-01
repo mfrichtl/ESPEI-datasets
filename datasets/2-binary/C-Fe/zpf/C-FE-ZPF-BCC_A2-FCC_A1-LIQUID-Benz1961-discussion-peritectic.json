@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1769.15]},
+    "values": [
+        [["BCC_A2", ["C"], [0.00463258141920]], ["FCC_A1", ["C"], [0.00831446000568]], ["LIQUID", ["C"], [0.02327910882305]]]
+    ],
+    "reference": "Elliott and Benz (1961), August discussion, revised peritectic",
+    "bibtex": "ElliottBenz1961Discussion",
+    "comments": "Historical evaluation superseding the April Table V peritectic. The authors revised their selection after comparing Adcock and Buckley-Hume-Rothery; this is not another direct peritectic measurement.",
+    "source": {
+        "locator": "Printed p. 888, Eq. [1], August 1961 discussion",
+        "snapshot_sha256": "73e3bedc4a6f2fc68d5120d7feb81d942d745c378b3a2c43d6069611ff1ec198",
+        "audit": "source-data/Benz1961-austenite-solidus.md#august-discussion",
+        "temperature_C_as_printed": 1496,
+        "temperature_uncertainty_C": 2,
+        "composition_wt_pct_C_in_phase_order": [0.10, 0.18, 0.51],
+        "temperature_convention": "Reported historical Celsius value + 273.15, without rescaling",
+        "pressure_convention": "Nominal 101325 Pa; pressure unreported",
+        "composition_convention": "Binary wt% C converted with M(C)=12.011 and M(Fe)=55.845 g/mol"
+    }
+}
