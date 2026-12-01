@@ -34,19 +34,28 @@ existing records, or revise an approved assessment's input selection.
 
 ## Track follow-up sources by system
 
-- For every source audited, flag useful primary **and secondary** references
-  (reviews, compilations, model assessments and reanalyses) in the source
-  note. State why each is useful, what evidence it might share, and whether
-  it is a source guide, a model comparison, or a potential observation.
-  If there are no useful new leads, say so. Do not turn a secondary summary
-  into a new primary observation.
-- Keep one Markdown checklist per system under `source-data/future-sources/`,
-  named with the same alphabetically ordered elements as `datasets/`.
-  Create and index the checklist when you first audit that system. Use one
-  item per paper/edition (or per independently auditable part of a paper),
-  with a DOI or identifying citation, discovery source and locator,
-  expected use, and a concrete caveat or blocker if known. Link shared
-  sources across affected checklists rather than rediscovering them.
+- During every ingestion or audit, scan the introduction, discussion,
+  table and figure citations, and bibliography for useful primary **and
+  secondary** leads. Capture reviews, handbooks, compilations, assessments,
+  and reanalyses that can locate primary evidence, clarify units or reference
+  conventions, identify reused data, or provide a model comparison. Note
+  useful leads in the source audit even when the current source yields no
+  dataset. If there are no useful new leads, say so in the audit.
+- In the same change, file each useful lead in the [checklist for the system
+  it informs](source-data/future-sources/README.md), including systems
+  outside the active assessment. A mention in a source note or BibTeX entry
+  alone is not enough. Keep one Markdown checklist per system, named with
+  the same alphabetically ordered elements as `datasets/`; create and index
+  it if missing. For a source that informs several systems, cross-link
+  their checklists and describe the relevant scope in each.
+- Add or update one checklist item per paper/edition (or independently
+  auditable part). Include a DOI, stable link, or identifying citation; the
+  source that led to it and its reference number or locator when known;
+  what to check; and any known evidence overlap or access blocker. Mark
+  whether it is a potential primary observation, a source guide, or an
+  evaluated/model comparison. File useful secondary leads even if their
+  full text has not been recovered; leave them unchecked. Do not count
+  secondary summaries, replots, or reanalyses as new primary observations.
 - Keep leads unchecked until the relevant primary paper or secondary
   assessment itself has been inspected and the scoped outcome documented
   and validated. On completion, check it off in the same change and link

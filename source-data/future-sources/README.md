@@ -3,9 +3,15 @@
 These are literature queues, not approved assessment inputs. See the
 [ingestion workflow](../../AGENTS.md#track-follow-up-sources-by-system).
 An unchecked item needs source review; a checked item links the completed
-scope and says what was archived. Add a checklist here when a new system is
-audited. For a paper covering several systems, cross-link the queues and
-track only the relevant scope in each.
+scope and says what was archived.
+
+File useful secondary references alongside primary leads in the checklist
+for each alloy or unary system they inform. The
+[C–Fe secondary guides](C-Fe.md#secondary-guides-and-comparator-assessments)
+show how to record where a reference was found, what it can help verify,
+and where it may reuse existing evidence. Add a checklist to this index
+when a new system is audited. For a paper covering several systems,
+cross-link the queues and track only the relevant scope in each.
 
 - [Al–C–Fe](Al-C-Fe.md)
 - [C (unary carbon)](C.md)
