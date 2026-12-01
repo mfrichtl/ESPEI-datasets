@@ -24,6 +24,7 @@ cross-link the queues and track only the relevant scope in each.
 - [C–Fe (binary iron–carbon)](C-Fe.md)
 - [C–Fe–Mn](C-Fe-Mn.md)
 - [C–Fe–Mo (ternary iron–carbon–molybdenum)](C-Fe-Mo.md)
+- [C–Fe–N](C-Fe-N.md)
 - [C–Fe–Ni](C-Fe-Ni.md)
 - [C–Fe–O](C-Fe-O.md)
 - [C–Fe–P](C-Fe-P.md)

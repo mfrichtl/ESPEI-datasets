@@ -1,0 +1,40 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {
+        "P": 101325,
+        "T": [1463.15, 1488.15, 1538.15, 1578.15, 1658.15, 1693.15, 1753.15, 1803.15, 1853.15, 1888.15, 1943.15, 1983.15, 1543.15, 1543.15]
+    },
+    "values": [
+        [["LIQUID", ["C"], [0.174197088164]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.176617217197]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.180056126170]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.184494616750]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.191588899415]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.195268206371]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.197928394088]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.203866110836]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.207136614562]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.208113871165]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.213295816639]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.220021141862]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.182109145502]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.181425662458]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ruer and Biren (1920), Table 1 and reverse-approach checks",
+    "bibtex": "RuerBiren1920",
+    "comments": "Thermocouple-series graphite saturation, using measured total carbon after cooling as the authors' proxy for dissolved carbon before quenching. The residual graphite and chemically bound carbon are post-quench quantities. Swedish charcoal pig iron is projected onto nominal C–Fe without an impurity correction.",
+    "source": {
+        "doi": "10.1002/zaac.19201130108",
+        "snapshot_sha256": "46b3cd49eb53200dfe88ec2ed25864b66818b7957c72b1cd593a831aafab4b18",
+        "locator": "Table 1, p. 100 (PDF p. 3), runs 1–12 in order; p. 103 (PDF p. 6), both 1270 °C reverse-approach checks in prose order.",
+        "raw_table": "source-data/RuerBiren1920-table-1.csv",
+        "raw_reverse_approach": "source-data/RuerBiren1920-eutectic-and-reverse-approach.csv",
+        "audit": "source-data/RuerBiren1920-liquid.md",
+        "composition_conversion": "Total C in wt%, binary Fe balance; molar masses C 12.011 and Fe 55.845 g/mol. Graphite composition implicit.",
+        "temperature_convention": "Historical thermocouple temperatures +273.15 without scale correction. Cu/Ni/Fe/Pt calibration points 1084/1451/1528/1764 °C.",
+        "pressure_convention": "Unreported; 101325 Pa is nominal."
+    }
+}

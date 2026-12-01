@@ -1,0 +1,29 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [2773.15, 2823.15, 2873.15, 2923.15]},
+    "values": [
+        [["LIQUID", ["C"], [0.328500064953]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.352218291492]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.368477723839]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.375007265928]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ruer and Biren (1920), Table 2, smoke-affected high-temperature means",
+    "bibtex": "RuerBiren1920",
+    "comments": "Held because smoke impaired pyrometry: the 2500 °C assays span 0.91 wt% C and the authors describe higher temperatures as approximate. The final 12.26 wt% C mean has no measured temperature and remains in the transcription only.",
+    "source": {
+        "doi": "10.1002/zaac.19201130108",
+        "snapshot_sha256": "46b3cd49eb53200dfe88ec2ed25864b66818b7957c72b1cd593a831aafab4b18",
+        "locator": "Table 2, p. 107 (PDF p. 10), 2500–2650 °C, Mittel column; smoke caveat p. 108 (PDF p. 11).",
+        "raw_table": "source-data/RuerBiren1920-table-2.csv",
+        "audit": "source-data/RuerBiren1920-liquid.md",
+        "assay_counts": [4, 2, 2, 1],
+        "assay_ranges_wt_pct_C": [0.91, 0.14, 0.28, null],
+        "composition_conversion": "Printed wt% C means projected onto binary Fe balance, C 12.011 and Fe 55.845 g/mol. Graphite composition implicit.",
+        "temperature_convention": "Historical optical-pyrometer readings as printed +273.15; no scale or smoke correction.",
+        "pressure_convention": "Unreported; 101325 Pa is nominal."
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {
+        "P": 101325,
+        "T": [1425.15, 1473.15, 1573.15, 1673.15, 1773.15, 1873.15, 1973.15, 2073.15, 2173.15, 2273.15, 2373.15, 2473.15, 2573.15, 2673.15, 2773.15]
+    },
+    "values": [
+        [["LIQUID", ["C"], [0.171069764224]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.175235592160]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.183132768209]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.191588899415]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.199914940715]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.208764381545]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.218427620983]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.228856693240]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.240307521351]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.252706724176]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.266268647139]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.280041458696]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.295092691331]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.311821216858]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.329011966802]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ruer and Biren (1920), Table 3, smoothed graphite-saturation curve",
+    "bibtex": "RuerBiren1920",
+    "comments": "Historical comparison only. Table 3 samples the authors' curve through the Table 1 total-carbon assays and Table 2 means. The first row is the liquid/graphite projection of the stable eutectic estimate: 4.25 wt% C extrapolated at 1152 °C from Ruer–Goerens; no FCC composition was reported.",
+    "source": {
+        "doi": "10.1002/zaac.19201130108",
+        "snapshot_sha256": "46b3cd49eb53200dfe88ec2ed25864b66818b7957c72b1cd593a831aafab4b18",
+        "locator": "Table 3, p. 109 (PDF p. 12); Fig. 5, p. 108 (PDF p. 11); eutectic extrapolation p. 103 (PDF p. 6).",
+        "raw_table": "source-data/RuerBiren1920-table-3.csv",
+        "audit": "source-data/RuerBiren1920-liquid.md",
+        "composition_conversion": "Printed wt% C projected onto binary Fe balance, C 12.011 and Fe 55.845 g/mol. Graphite composition implicit.",
+        "temperature_convention": "Historical Celsius values +273.15 without scale correction.",
+        "pressure_convention": "Unreported; 101325 Pa is nominal."
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1418.15]},
+    "values": [
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.172809358642]], ["CEMENTITE_D011", ["C"], [null]]]
+    ],
+    "reference": "Ruer and Biren (1920), inferred cementite eutectic",
+    "bibtex": "RuerBiren1920",
+    "comments": "Historical graphite-suppressed comparison. The liquid composition is inferred as 4.25 + 0.05 wt% C, combining the authors' extrapolated graphite eutectic with the offset from Ruer–Goerens. The temperature is inherited, and neither solid endpoint was reported for this comparison.",
+    "source": {
+        "doi": "10.1002/zaac.19201130108",
+        "snapshot_sha256": "46b3cd49eb53200dfe88ec2ed25864b66818b7957c72b1cd593a831aafab4b18",
+        "locator": "Inference and footnote 2, p. 103 (PDF p. 6); 1145 °C and 4.30 wt% C together p. 112 (PDF p. 15).",
+        "raw_table": "source-data/RuerBiren1920-eutectic-and-reverse-approach.csv",
+        "audit": "source-data/RuerBiren1920-liquid.md",
+        "composition_conversion": "4.30 wt% C with binary Fe balance, C 12.011 and Fe 55.845 g/mol.",
+        "temperature_convention": "1145 °C +273.15 without scale correction.",
+        "pressure_convention": "Unreported; 101325 Pa is nominal."
+    }
+}

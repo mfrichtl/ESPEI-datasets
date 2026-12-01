@@ -1,0 +1,37 @@
+{
+    "components": ["C", "FE"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {
+        "P": 101325,
+        "T": [1738.15, 1843.15, 1953.15, 2073.15, 2173.15, 2273.15, 2373.15, 2473.15, 2573.15, 2673.15]
+    },
+    "values": [
+        [["LIQUID", ["C"], [0.198922585085]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.207788317951]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.217149330781]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.230730787430]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.239388431524]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.251809560518]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.268011085748]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.281172219071]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.296189484691]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.312351332868]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ruer and Biren (1920), Table 2, printed means through 2400 °C",
+    "bibtex": "RuerBiren1920",
+    "comments": "Optical-pyrometry series. Each row uses the authors' printed mean of total-carbon measurements under several protective gas atmospheres at the same nominal temperature. The individual assays in the transcription must not also be counted as additional constraints. Projected onto nominal C–Fe without an impurity correction.",
+    "source": {
+        "doi": "10.1002/zaac.19201130108",
+        "snapshot_sha256": "46b3cd49eb53200dfe88ec2ed25864b66818b7957c72b1cd593a831aafab4b18",
+        "locator": "Table 2, p. 107 (PDF p. 10), first ten rows, Mittel column; pp. 104–109 (PDF pp. 7–12) for methods and scatter.",
+        "raw_table": "source-data/RuerBiren1920-table-2.csv",
+        "audit": "source-data/RuerBiren1920-liquid.md",
+        "assay_counts": [3, 3, 6, 7, 7, 6, 7, 7, 7, 5],
+        "assay_ranges_wt_pct_C": [0.07, 0.12, 0.09, 0.09, 0.08, 0.28, 0.28, 0.26, 0.08, 0.30],
+        "composition_conversion": "Convert the printed wt% C mean, with binary Fe balance; molar masses C 12.011 and Fe 55.845 g/mol. Graphite composition implicit.",
+        "temperature_convention": "Historical optical-pyrometer temperatures +273.15 without scale correction.",
+        "pressure_convention": "Unreported; 101325 Pa is nominal."
+    }
+}
