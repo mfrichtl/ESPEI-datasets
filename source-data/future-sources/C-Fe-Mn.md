@@ -1,5 +1,7 @@
 # C–Fe–Mn — source checklist
 
+- [x] [Okamoto et al. (1982/1983), Table 1](Al-C-Fe-Mn-P-S-Si.md) — bulk Mn was <0.005 wt% in four specimens in the Japanese original and 0.010 wt% in specimen 4. No phase-specific Mn or isolated Mn additions.
+
 ## Open
 
 - [ ] Chipman–Alfred–Gott et al. (1952), *Trans. ASM* **44**, starting p. 1215 — Benz–Elliott [25] and Okamoto [115]; recover primary liquid Fe–Mn graphite-saturation runs, preserving analyzed Mn and separating the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Si series](C-Fe-Si.md).

@@ -132,6 +132,7 @@ is a separate article.
 | [27–31] `Wells1938`, `Gurry1942`, `Smith1946`, `Smith1959`, `SmithDarken1959` | Austenite graphite/cementite solvi and the cementite eutectoid. The graphite solvus is extrapolated to the Table V eutectic. Track the original gas standards and zero-boron extrapolation separately. |
 | [32–34] Glasstone (1947), Rist–Chipman (1958), Darken–Smith (1946) | Definitions and secondary activity treatments. Fig. 9 extrapolates the FCC curves above 1000 °C to match the liquid at the evaluated boundary; the authors limit the fixed interaction factor \(A=6.6\) to 800–1000 °C. Trace the cited Darken–Smith p. 1172 attribution: the publisher's `Smith1946` entry spans pp. 1163–1175. |
 | [Ban-ya (1970)](Banya1970-austenite.md#table-iii-and-fig-4-evaluated-limits-not-new-tie-lines), [Chipman (1972)](Chipman1972-liquid.md) | Ban-ya's Fig. 4 and Table III evaluate the FCC boundary using Benz–Elliott, and the extrapolated solidus enters their activity reduction. Chipman's Table II interpolates the γ solidus/liquidus and adjusts the solidus near the eutectic; it shares this evidence and adopts a different, IPTS-68 peritectic. |
+| [Okamoto et al. (1983)](Okamoto1983-carbon-partition.md#comparisons-and-citation-audit) | Fig. 5 replots this solidus for comparison. Its five measured EPMA pairs are independent of the Table IV diffusion couples, but the calculated Okamoto solidus uses Ban-ya's activity model, which in turn uses the Benz–Elliott diagram. |
 | Chicco–Thorpe [1982](https://doi.org/10.1007/BF02645513), [1983](https://doi.org/10.1007/BF02651629) | The 1982 abstract reports new DTA, revised eutectics and a possible γ-solidus revision; the 1983 publisher bibliography cites that article plus Benz–Elliott's April paper and August discussion. Full text is restricted. Check which points are new, repeated, or replotted and separate thermal arrests from evaluated endpoints before pooling. |
 
 ## Validation
@@ -140,6 +141,5 @@ All five new JSON records were validated against their source rows and
 loaded with disabled records both excluded and included. The complete
 `espei --check-datasets datasets` check passed. See the
 [C–Fe checklist](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
-for Chicco–Thorpe, the Buckley–Hume-Rothery discussion and the independent
-Okamoto–Morita–Kagawa–Tanaka measurements. No assessment fit or selection
-was run or changed.
+for Chicco–Thorpe and the Buckley–Hume-Rothery discussion. No assessment
+fit or selection was run or changed.

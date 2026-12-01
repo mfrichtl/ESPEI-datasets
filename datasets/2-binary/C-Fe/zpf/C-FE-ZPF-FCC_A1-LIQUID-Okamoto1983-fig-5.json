@@ -1,0 +1,30 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1446.15, 1521.15, 1596.15, 1632.15, 1672.15]},
+    "values": [
+        [["FCC_A1", ["C"], [0.07853195762629]], ["LIQUID", ["C"], [0.16476145584982]]],
+        [["FCC_A1", ["C"], [0.06820869778456]], ["LIQUID", ["C"], [0.14173536729000]]],
+        [["FCC_A1", ["C"], [0.05600809735754]], ["LIQUID", ["C"], [0.11581494277543]]],
+        [["FCC_A1", ["C"], [0.04960005224701]], ["LIQUID", ["C"], [0.10417131096693]]],
+        [["FCC_A1", ["C"], [0.03394212445871]], ["LIQUID", ["C"], [0.08504658501787]]]
+    ],
+    "reference": "Okamoto, Morita, Kagawa and Tanaka (1983), Fig. 5, measured FCC/liquid EPMA",
+    "bibtex": "OkamotoMoritaKagawaTanaka1983",
+    "comments": "Five nominal-binary tie lines from the experimental open circles, paired by the Table 1 holding temperatures. Austenite grain centers and averaged scans of the former liquid regions were measured after oil quenching. The effects of quenching on the liquid measurement and of bulk impurities were not quantified. Raw data retain horizontal bars of unspecified statistical meaning, not fit weights. The 1982 Japanese original reports the same experiments.",
+    "source": {
+        "doi": "10.2355/isijinternational1966.23.266",
+        "locator": "Fig. 5, p. 268 (PDF p. 3); temperatures from Table 1, p. 267 (PDF p. 2)",
+        "snapshot_sha256": "36b82427a10478a87ebde9026d2632162e72a78f07bfc04eaea8e6753c495f6f",
+        "audit": "source-data/Okamoto1983-carbon-partition.md",
+        "raw_data": "source-data/Okamoto1983-fig-5.csv",
+        "bulk_assays": "source-data/Okamoto1983-table-1.csv",
+        "specimens": [1, 2, 3, 4, 5],
+        "hold_time_min": 60,
+        "temperature_convention": "Table 1 equilibration temperature in degrees Celsius + 273.15; original temperature scale unspecified",
+        "pressure_convention": "Nominal 101325 Pa; experiments under purified argon, pressure unreported",
+        "composition_convention": "Original phase wt% carbon treated as nominal binary, with remaining mass taken as Fe for the conversion to atomic mole fraction. M(C)=12.011 and M(Fe)=55.845 g/mol. Bulk impurities were not subtracted or assigned to phases."
+    }
+}

@@ -8,8 +8,8 @@ values, and two thermochemistry files with six values. The other 19 files
 were disabled. Counts are encodings, not independent observations. The
 unary liquid references and higher-order alloys are separate scopes. After
 the Richardson–Dennis and Buckley–Hume-Rothery corrections and the
-Ruer–Biren and Benz–Elliott ingestions below, the binary inventory
-contains **45 records (11 enabled, 34 disabled)**.
+Ruer–Biren, Benz–Elliott and Okamoto et al. ingestions below, the binary
+inventory contains **47 records (12 enabled, 35 disabled)**.
 
 **Do not select all enabled files for a new liquid assessment.** The
 enabled records still include shared boundaries, secondary evaluations,
@@ -41,6 +41,7 @@ independent Table 1 activity reduction.
 | [Buckley–Hume-Rothery Table I FCC/liquid](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-FCC_A1-LIQUID-Buckley1960-table-I.json), enabled | One source-verified record replaces both duplicate Ban-ya replots. [The audit](Buckley1960-liquidus.md) matches all five to primary austenite liquidus arrests, checks the composition basis, and documents why the FCC endpoints remain unknown. No graphite-saturation constraint remains from this source. |
 | [Ban-ya 1970 legacy Table III](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-FCC_A1-GRAPHITE-LIQUID-banya1970.json), enabled | Confirmed atom ratio substituted for atomic mole fraction, two rows for the 1153 °C eutectic, and 1766.16 instead of 1766.15 K at 1493 °C. The [disabled source-checked transcription](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-BCC_A2-FCC_A1-GRAPHITE-LIQUID-Banya1970-table-III-evaluated.json) fixes encoding and retains unknown liquid compositions. Table III is an FCC-field evaluation that reuses Benz–Elliott; it supplies no independent liquid assays. |
 | [Benz–Elliott Table IV solidus](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-FCC_A1-LIQUID-Benz1961-table-IV.json), enabled | The [primary audit](Benz1961-austenite-solidus.md#table-iv-diffusion-couples) records 19 accepted FCC solidus assays with unknown liquid endpoints and archives two rejected cells separately. Cooled section assays are not liquid compositions. |
+| [Okamoto et al. Fig. 5 FCC/liquid](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-FCC_A1-LIQUID-Okamoto1983-fig-5.json), enabled | The [primary audit](Okamoto1983-carbon-partition.md) records five measured pairs, 1173–1399 °C, from EPMA on quenched specimens on a nominal binary basis. Bulk impurities and the horizontal bars are preserved separately. The 1982 Japanese original repeats these runs; the Buckley/Benz curves, calculated solidus and disabled hold-time test are not additional equilibrium constraints. |
 | [Benz–Elliott legacy FCC/liquid](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-FCC_A1-LIQUID-Benz1961.json) and [liquid/graphite](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-LIQUID-GRAPHITE-Benz1961.json), enabled legacy flags | The [Table V crosswalk](Benz1961-austenite-solidus.md#table-v-and-legacy-crosswalk) corrects the earlier inventory: the duplicate is the 1147 °C **metastable cementite** eutectic, mislabeled as graphite; the 1153 °C stable eutectic occurs only in the legacy FCC/liquid file. The 3.93 wt% C liquid at 1300 °C is printed but contradicts Fig. 7. The phase-resolved archive is disabled; do not select the legacy diagram rows as primary evidence. |
 | [Benz–Elliott δ/liquid](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-BCC_A2-LIQUID-Benz1961.json) and [April peritectic](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-BCC_A2-FCC_A1-LIQUID-Benz1961-peritectic.json), disabled | Both contain the superseded 1499 °C setting. The [August discussion](Benz1961-austenite-solidus.md#august-discussion) gives a revised 1496 ± 2 °C and 0.10/0.18/0.51 wt% C in δ/γ/liquid, archived separately as a disabled evaluation. The 1536 °C melt is a pure-Fe point. |
 | [Chipman graphite saturation](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-LIQUID-GRAPHITE-Chipman1972.json), enabled | [Published Table III](Chipman1972-liquid.md#table-iii-graphite-solubility-in-liquid-iron) confirms all 19 **evaluated** values, including 11.12 wt% C at 2800 °C. The JSON now links the raw transcription and preserves all nine printed estimates of probable accuracy as metadata. The first row shares the selected 1154 °C stable eutectic. Treat the series as a historical comparison when the underlying primary graphite-saturation sources are used. |
@@ -66,12 +67,14 @@ datasets` passed. These are encoding checks, not scientific eligibility.
 See the [Richardson–Dennis](Richardson1953-liquid-activities.md#validation),
 [Buckley–Hume-Rothery](Buckley1960-liquidus.md#validation),
 [Chipman](Chipman1972-liquid.md#validation),
-[Ruer–Biren](RuerBiren1920-liquid.md#validation), and
-[Benz–Elliott](Benz1961-austenite-solidus.md#validation) checks for the source updates.
+[Ruer–Biren](RuerBiren1920-liquid.md#validation),
+[Benz–Elliott](Benz1961-austenite-solidus.md#validation), and
+[Okamoto et al.](Okamoto1983-carbon-partition.md#validation) checks for the source updates.
 
 Next recover the [historical graphite gas reference](future-sources/C-O.md#open)
 for the Table 1 reduction, [Buckley–Hume-Rothery's 1962 discussion and Chicco–Thorpe](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for independent liquid/solid evidence, and [Cahill et al. and Ruer–Goerens](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for primary high-temperature saturation and the inherited eutectic arrests.
 The checklist also tracks independent
-liquid activity runs and comparators that reuse those sources.
+liquid activity runs, including the open Ueda–Fujimura–Mori effusion paper,
+and comparators that reuse those sources.

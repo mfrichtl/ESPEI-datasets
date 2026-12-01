@@ -1,0 +1,29 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "FCC_CENTER_C_WT_PCT",
+    "conditions": {
+        "P": 101325,
+        "T": 1446.15,
+        "X_C": [
+            0.15516252029365, 0.15516252029365, 0.15516252029365, 0.15516252029365,
+            0.15516252029365, 0.15516252029365, 0.15516252029365, 0.15516252029365,
+            0.15516252029365, 0.15516252029365, 0.15516252029365
+        ]
+    },
+    "values": [[[1.72, 1.85, 1.95, 1.82, 1.93, 1.73, 1.89, 1.85, 1.87, 1.98, 2.01]]],
+    "reference": "Okamoto, Morita, Kagawa and Tanaka (1983), Fig. 2, hold-time series",
+    "bibtex": "OkamotoMoritaKagawaTanaka1983",
+    "comments": "Comparison only: austenite grain-center carbon after different holding times in nominal Fe–3.8 wt% C. These are hold-time observations, with possible overlap with Fig. 5 at 1173 °C. The repeated X_C condition indexes the nominal bulk carbon, not the measured FCC endpoint; hold times are in the source metadata.",
+    "source": {
+        "doi": "10.2355/isijinternational1966.23.266",
+        "locator": "Fig. 2 and §II.3, p. 267 (PDF p. 2), open circles",
+        "snapshot_sha256": "36b82427a10478a87ebde9026d2632162e72a78f07bfc04eaea8e6753c495f6f",
+        "audit": "source-data/Okamoto1983-carbon-partition.md",
+        "raw_data": "source-data/Okamoto1983-fig-2.csv",
+        "hold_time_min": [15, 30, 35, 35, 45, 45, 60, 60, 90, 120, 180],
+        "bulk_C_wt_pct": 3.8,
+        "pressure_convention": "Nominal 101325 Pa; pressure unreported"
+    }
+}

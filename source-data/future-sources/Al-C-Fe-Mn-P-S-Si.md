@@ -1,0 +1,4 @@
+# Al–C–Fe–Mn–P–S–Si — source checklist
+
+- [x] [Okamoto et al. (1982/1983), Table 1](../Okamoto1983-carbon-partition.md#measurement-limits-and-sample-chemistry) — five bulk assays preserved with the original Japanese Mn limits. Specimen-specific impurity assays are bulk only; no phase-resolved Al, Mn, P, S or Si, no isolated addition series, and no measured phase fractions. The carbon measurements are indexed under [nominal C–Fe](C-Fe.md#high-temperature-and-invariant-checks). See the related [Al](Al-C-Fe.md), [Mn](C-Fe-Mn.md), [P](C-Fe-P.md), [S](C-Fe-S.md) and [Si](C-Fe-Si.md) scopes.
+- [ ] Okamoto et al. (1982/1983), underlying EPMA or lab records — seek solute assays of both phases, or replicated specimens with a controlled impurity series, before interpreting Fig. 5 as a multicomponent tie line or attributing a shift to one element. Published profiles are carbon only.

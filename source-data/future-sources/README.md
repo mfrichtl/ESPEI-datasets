@@ -14,6 +14,7 @@ when a new system is audited. For a paper covering several systems,
 cross-link the queues and track only the relevant scope in each.
 
 - [Al–C–Fe](Al-C-Fe.md)
+- [Al–C–Fe–Mn–P–S–Si](Al-C-Fe-Mn-P-S-Si.md)
 - [C (unary carbon)](C.md)
 - [C–Co](C-Co.md)
 - [C–Co–Ni](C-Co-Ni.md)
