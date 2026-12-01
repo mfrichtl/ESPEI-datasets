@@ -1,0 +1,34 @@
+{
+    "components": ["C", "FE", "MO", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15]},
+    "values": [
+        [["LIQUID", ["C", "MO"], [0.206983, 0.001427]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.207939, 0.002833]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.208963, 0.003297]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.207877, 0.005188]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.209803, 0.011633]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.212853, 0.017395]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.211942, 0.019286]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.213873, 0.031782]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.214895, 0.038365]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.217885, 0.049906]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.219764, 0.054260]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.228176, 0.085036]], ["GRAPHITE", ["C", "MO"], [null, null]]],
+        [["LIQUID", ["C", "MO"], [0.226991, 0.085048]], ["GRAPHITE", ["C", "MO"], [null, null]]]
+    ],
+    "reference": "Mori, Aketa, Ono and Sugita (1960), Fig. 2, liquid C–Fe–Mo graphite saturation",
+    "bibtex": "MoriAketaOnoSugita1960GraphiteSaturation",
+    "comments": "Digitized centers of resolvable open and filled experimental circles at 1550 °C. The plotted carbon is Si-corrected by the authors. Excludes the binary intercept, holding-time cross, and literature triangles.",
+    "source": {
+        "locator": "Fig. 2, p. 1431 (PDF p. 3)",
+        "snapshot_sha256": "8766c40a6993605d900e4d67c959001974f75fb6ba85f5662d7e8ee225bc357f",
+        "audit": "source-data/Mori1960-graphite-saturation.md#ternary-figures",
+        "raw_data": "source-data/Mori1960-graphite-ternary.csv",
+        "hold_time_after_stirring_h": 2.5,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

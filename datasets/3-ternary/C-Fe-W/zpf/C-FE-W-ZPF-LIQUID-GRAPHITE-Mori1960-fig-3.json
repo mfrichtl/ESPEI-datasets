@@ -1,0 +1,32 @@
+{
+    "components": ["C", "FE", "W", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15, 1823.15]},
+    "values": [
+        [["LIQUID", ["C", "W"], [0.208056, 0.000821]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.207953, 0.001308]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.206087, 0.001762]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.208050, 0.009145]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.208027, 0.010227]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.207983, 0.013416]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.210982, 0.017977]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.208993, 0.021351]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.208953, 0.026757]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.209864, 0.035828]], ["GRAPHITE", ["C", "W"], [null, null]]],
+        [["LIQUID", ["C", "W"], [0.212847, 0.048174]], ["GRAPHITE", ["C", "W"], [null, null]]]
+    ],
+    "reference": "Mori, Aketa, Ono and Sugita (1960), Fig. 3, liquid C–Fe–W graphite saturation",
+    "bibtex": "MoriAketaOnoSugita1960GraphiteSaturation",
+    "comments": "Digitized centers of resolvable experimental circles at 1550 °C. The plotted carbon is Si-corrected by the authors. Excludes the binary intercept, a circle merged with the holding-time control, the control itself, and literature triangles.",
+    "source": {
+        "locator": "Fig. 3, p. 1431 (PDF p. 3)",
+        "snapshot_sha256": "8766c40a6993605d900e4d67c959001974f75fb6ba85f5662d7e8ee225bc357f",
+        "audit": "source-data/Mori1960-graphite-saturation.md#ternary-figures",
+        "raw_data": "source-data/Mori1960-graphite-ternary.csv",
+        "hold_time_after_stirring_h": 2.5,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

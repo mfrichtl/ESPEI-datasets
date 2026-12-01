@@ -2,7 +2,12 @@
 
 ## Open
 
-- [ ] Schichtel–Piwowarsky (1929/30), *Arch. Eisenhüttenw.* **3**, 139–147 — Benz–Elliott [24] and Okamoto [61]; recover the Ni-addition liquid graphite-saturation assays and verify the phases, distinct from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and the [P](C-Fe-P.md) and [Si](C-Fe-Si.md) series.
+- [ ] Turkdogan et al. (1956), *JISI* **183**, 69–72 — Mori [14], Table 5; recover original Ni saturation assays at 1350 and 1550 °C separately from [Co](C-Co-Fe.md) and [Mn](C-Fe-Mn.md).
+- [ ] [Fuwa–Fujikura–Matoba (1960), pp. 235–237](https://doi.org/10.2355/tetsutohagane1955.46.3_235) — Mori [9], Table 5; check the 1450 °C Ni graphite-saturation data and overlap with the 1959 committee report.
+- [ ] Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716 — Mori [15], Table 4; recover the dilute-C Ni activity observations used for the 1560 °C interaction derivative.
+- [ ] [Mori–Ogasawara et al. (1960), pp. 1147–1150](https://doi.org/10.2355/tetsutohagane1955.46.10_1138) — Mori [24], Table 5; recover primary 1550 °C Ni assays and compare the Fe–C baseline with the companion paper. Separate [P](C-Fe-P.md), [S](C-Fe-S.md) and [Sn](C-Fe-Sn.md).
+
+- [ ] Schichtel–Piwowarsky (1929/30), *Arch. Eisenhüttenw.* **3**, 139–147 — Benz–Elliott [24], Okamoto [61], and Mori [20]; recover the Ni-addition liquid graphite-saturation assays, distinct from the Table 5 recalculation, [binary baseline](C-Fe.md#high-temperature-and-invariant-checks), and [P](C-Fe-P.md) and [Si](C-Fe-Si.md) series.
 - [ ] Smith (1960), *Trans. Metall. Soc. AIME* **218**, 62 — Bradley Table 10.3; recover the original alloy and iron-standard runs and audit the change in graphite activity scale. Cross-link [C–Ni](C-Ni.md#open).
 - [ ] Wada–Wada–Elliott–Chipman (1971), *Metall. Trans.* **2**, 2199 — Bradley Table 10.4; recover independent alloy runs and verify the Fe calibration and shared evidence with the [binary reference series](C-Ni.md#open).
 - [ ] Kaufman–Nesor (1975), *Treatise on Solid State Chemistry*, vol. 5, pp. 179–232 — Bradley Table 10.5 and Ch. X; model comparison only, auditing shared binary inputs rather than adopting fitted interaction terms.

@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "SI", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15]},
+    "values": [
+        [["LIQUID", ["C", "SI"], [null, null]], ["GRAPHITE", ["C", "SI"], [null, null]]]
+    ],
+    "reference": "Mori, Aketa, Ono and Sugita (1960), §IV.1, uncorrected saturation assay",
+    "bibtex": "MoriAketaOnoSugita1960GraphiteSaturation",
+    "comments": "The measured 5.28 wt% C is retained in source metadata as the uncorrected graphite-saturation assay. Disabled: the 0.11 wt% Si is a mother-alloy assay, and the equilibrated liquid Si was not reported. No ternary mole fractions are assigned. Shares the same determination as the Si-corrected nominal binary ZPF.",
+    "source": {
+        "locator": "§IV.1, p. 1430 (PDF p. 2); Table 1 feed, p. 1429 (PDF p. 1)",
+        "snapshot_sha256": "8766c40a6993605d900e4d67c959001974f75fb6ba85f5662d7e8ee225bc357f",
+        "audit": "source-data/Mori1960-graphite-saturation.md#binary-reference-and-feed",
+        "measured_carbon_wt_pct": 5.28,
+        "mother_alloy_silicon_wt_pct": 0.11,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

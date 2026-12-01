@@ -146,9 +146,10 @@ The four other Table 3 entries (5.48, 5.46, 5.49, 5.56 wt% C)
 come from equations cited as refs. [16–19] and are
 [disabled comparisons](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-LIQUID-GRAPHITE-Ueda1975-table-3-literature.json).
 The authors adopted 5.31 wt% at 1550 °C from their laboratory's earlier
-[Mori et al.](https://doi.org/10.2355/tetsutohagane1955.46.11_1429);
-it is recorded in the CSV as an adopted reference. Its provenance
-should be resolved from that paper before another primary dataset is added.
+[Mori et al.](Mori1960-graphite-saturation.md#binary-reference-and-feed).
+Mori et al. measured 5.28 wt% C and corrected it for the silicon in their
+mother alloy. The Ueda CSV preserves the adopted value; only the Mori
+record represents the 1550 °C saturation determination.
 
 ## Derived thermodynamics
 

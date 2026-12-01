@@ -1,3 +1,6 @@
 # C–Fe–W — source checklist
 
-- [ ] [Mori–Aketa–Ono–Sugita (1960)](https://doi.org/10.2355/tetsutohagane1955.46.11_1429) — Ueda [14]; verify the 1550 °C W graphite-saturation assays, applicable phase range and the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks). Keep [Mo](C-Fe-Mo.md) and [Cu](C-Cu-Fe.md) additions separate.
+- [x] [Mori–Aketa–Ono–Sugita (1960), Fig. 3](../Mori1960-graphite-saturation.md#ternary-figures) — 11 enabled 1550 °C graphite-saturation points; one open circle overlaps the holding-time region and is held in the source transcription. Compare the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and the [higher-order heats](C-Cu-Fe-Mo-W.md) separately.
+- [ ] Mori et al. (1960), Fig. 3 original assay sheets — recover the W heat identities and resolve the merged marker near \(X_W=0.0046\); the Table 3 residuals do not identify its composition.
+- [ ] [Fuwa–Fujikura–Matoba (1960), pp. 235–237](https://doi.org/10.2355/tetsutohagane1955.46.3_235) — Mori [9], Fig. 3 and Table 5; verify the 1450 °C W assays and flat fitted slope separately, and check overlap with the 1959 committee report.
+- [ ] Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716 — Mori [15], Table 4; recover the 1560 °C dilute W interaction and verify which activities support it.

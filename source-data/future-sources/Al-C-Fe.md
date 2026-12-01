@@ -2,6 +2,9 @@
 
 ## Open
 
+- [ ] Chipman/Floridis (1955), *Acta Metall.* **3**, 456–459 — Mori et al. (1960) [17], Tables 4–5; trace liquid Al partitioning and the reciprocity reduction. Verify the author order and any overlap with Mori (1956).
+- [ ] Mori (1956), *Suiyō Kaishi* **13**(3), 139–141 — Mori et al. (1960) [18], Tables 4–5; identify whether the Al–C interaction is an independent result or derived from the Chipman/Floridis partition data.
+
 - [ ] [Ueda et al. (1975), §5.1](../Ueda1975-liquid-effusion.md#method-controls-and-other-systems) — 0.06 wt% maximum post-run Al without sample ID or paired C assay; ion ratios were uncalibrated. Recover individual assays and control conditions before claiming an Al–C–Fe equilibrium.
 
 - [ ] [Buckley–Hume-Rothery (1960), p. 403 crucible comparison](../Buckley1960-liquidus.md#citations-and-follow-up) — reports below 0.01% Al in alumina-melted ingots below 4 at.% C. No individual Al assays, explicit Al basis, or alloy IDs are reported for this comparison. Recover per-ingot data before assigning paired compositions.

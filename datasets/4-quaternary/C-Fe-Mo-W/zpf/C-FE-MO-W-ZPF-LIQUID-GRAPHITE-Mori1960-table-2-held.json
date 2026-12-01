@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MO", "W", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15]},
+    "values": [
+        [["LIQUID", ["C", "MO", "W"], [0.212, 0.0265, 0.00529]], ["GRAPHITE", ["C", "MO", "W"], [null, null, null]]]
+    ],
+    "reference": "Mori, Aketa, Ono and Sugita (1960), Table 2, held heat Mo5 W2 Cu0",
+    "bibtex": "MoriAketaOnoSugita1960GraphiteSaturation",
+    "comments": "The printed mole fractions are archived without repair. The printed wt% yields X_C near 0.21119 and X_W near 0.00523, inconsistent with the printed fractions at their precision. Residual Cu is in the transcription.",
+    "source": {
+        "locator": "Table 2, p. 1431 (PDF p. 3), heat Mo5 W2 Cu0",
+        "snapshot_sha256": "8766c40a6993605d900e4d67c959001974f75fb6ba85f5662d7e8ee225bc357f",
+        "audit": "source-data/Mori1960-graphite-saturation.md#higher-order-heats",
+        "raw_data": "source-data/Mori1960-graphite-table-2.csv",
+        "heat_ids": ["Mo5 W2 Cu0"],
+        "hold_time_h": 2.5,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

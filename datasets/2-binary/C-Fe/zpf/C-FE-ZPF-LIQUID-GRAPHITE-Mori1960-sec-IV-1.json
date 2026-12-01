@@ -1,0 +1,24 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15]},
+    "values": [
+        [["LIQUID", ["C"], [0.20681046402248]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Mori, Aketa, Ono and Sugita (1960), §IV.1, Si-corrected graphite saturation",
+    "bibtex": "MoriAketaOnoSugita1960GraphiteSaturation",
+    "comments": "Nominal binary liquid–graphite equilibrium after the authors' correction for 0.11 wt% Si in the mother alloy. One saturation determination; Ueda et al. (1975) adopted the same value as their 1550 °C reference.",
+    "source": {
+        "locator": "§IV.1, p. 1430 (PDF p. 2); Table 1 feed, p. 1429 (PDF p. 1)",
+        "snapshot_sha256": "8766c40a6993605d900e4d67c959001974f75fb6ba85f5662d7e8ee225bc357f",
+        "audit": "source-data/Mori1960-graphite-saturation.md#binary-reference-and-feed",
+        "measured_carbon_wt_pct": 5.28,
+        "corrected_carbon_wt_pct": 5.31,
+        "corrected_X_C_as_printed": 0.207,
+        "mother_alloy_silicon_wt_pct": 0.11,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}

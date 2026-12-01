@@ -1,0 +1,23 @@
+{
+    "components": ["C", "CU", "FE", "MO", "VA"],
+    "phases": ["LIQUID", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1823.15]},
+    "values": [
+        [["LIQUID", ["C", "CU", "MO"], [0.203, 0.0145, 0.0128]], ["GRAPHITE", ["C", "CU", "MO"], [null, null, null]]]
+    ],
+    "reference": "Mori, Aketa, Ono and Sugita (1960), Table 2, C–Cu–Fe–Mo heat",
+    "bibtex": "MoriAketaOnoSugita1960GraphiteSaturation",
+    "comments": "Authors' published mole fractions, with Si-corrected carbon. The authors report zero W for this heat.",
+    "source": {
+        "locator": "Table 2, p. 1431 (PDF p. 3), heat Mo2 W0 Cu2",
+        "snapshot_sha256": "8766c40a6993605d900e4d67c959001974f75fb6ba85f5662d7e8ee225bc357f",
+        "audit": "source-data/Mori1960-graphite-saturation.md#higher-order-heats",
+        "raw_data": "source-data/Mori1960-graphite-table-2.csv",
+        "heat_ids": ["Mo2 W0 Cu2"],
+        "hold_time_h": 2.5,
+        "holding_temperature_tolerance_K": 10,
+        "pressure_convention": "Nominal 101325 Pa; Ar atmosphere, numeric pressure unreported"
+    }
+}
