@@ -1,0 +1,33 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["CEMENTITE_D011", "FCC_A1", "GRAPHITE", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1420.15, 1423.65, 1428.15, 1473.15, 1523.15, 1573.15, 1623.15, 1673.15]},
+    "values": [
+        [["CEMENTITE_D011", ["C"], [null]], ["FCC_A1", ["C"], [0.089082294100]], ["LIQUID", ["C"], [0.176962080725]]],
+        [["FCC_A1", ["C"], [0.088277345522]], ["GRAPHITE", ["C"], [null]], ["LIQUID", ["C"], [0.175926839273]]],
+        [["FCC_A1", ["C"], [0.087874460978]], ["LIQUID", ["C"], [0.175235592160]]],
+        [["FCC_A1", ["C"], [0.079350187545]], ["LIQUID", ["C"], [0.162642619950]]],
+        [["FCC_A1", ["C"], [0.069041115035]], ["LIQUID", ["C"], [0.146125294066]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.127982024757]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.106128146894]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.081798170751]]]
+    ],
+    "reference": "Chicco and Thorpe (1982), Table III, present-work evaluated boundaries",
+    "bibtex": "ChiccoThorpe1982",
+    "comments": "Comparison only. The eutectic temperatures summarize Table I arrests, the eutectic endpoints come from extending the solidus and liquidus, and the other endpoints are read from drawn curves. Neither graphite nor cementite was composition-assayed. The first row is graphite-suppressed; the second is the stable eutectic. The Chipman columns are source comparisons transcribed separately in the CSV.",
+    "source": {
+        "doi": "10.1007/BF02645513",
+        "snapshot_sha256": "c0c225681180a39892664ce96d77b8fa2f5756e7b9fdb6494b587b7b58961295",
+        "locator": "Table III, p. 1297 (PDF p. 5), both Present Work columns; Sec. III.B–C, p. 1296, and Figs. 6–8.",
+        "raw_table": "source-data/Chicco1982-table-III.csv",
+        "audit": "source-data/Chicco1982-1983-austenite-boundaries.md#evaluations-and-replots",
+        "raw_rows": [1, 3, 5, 6, 7, 8, 9, 10],
+        "temperature_conversion": "Printed degrees Celsius + 273.15; no historical scale correction.",
+        "composition_basis": "Curve endpoints in wt% C projected to C–Fe using 12.011 g/mol C and 55.845 g/mol Fe; X_C on a mole-of-atoms basis.",
+        "pressure_convention": "Nominal 101325 Pa, no pressure correction.",
+        "reported_eutectic_endpoint_error_wt_pct": 0.02
+    }
+}

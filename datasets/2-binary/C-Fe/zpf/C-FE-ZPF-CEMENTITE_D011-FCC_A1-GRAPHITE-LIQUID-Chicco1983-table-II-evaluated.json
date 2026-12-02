@@ -1,0 +1,33 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["CEMENTITE_D011", "FCC_A1", "GRAPHITE", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1420.15, 1423.65, 1473.15, 1523.15, 1573.15, 1623.15, 1673.15, 1723.15]},
+    "values": [
+        [["CEMENTITE_D011", ["C"], [null]], ["FCC_A1", ["C"], [0.089484358693]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.088679956470]], ["GRAPHITE", ["C"], [null]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.078941212640]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.068625050123]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.057705597129]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.046154780527]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.033501463385]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.020584640571]], ["LIQUID", ["C"], [null]]]
+    ],
+    "reference": "Chicco and Thorpe (1983), Table II, present-work evaluated austenite solidus",
+    "bibtex": "ChiccoThorpe1983",
+    "comments": "Comparison only: solidus curve from Eq. [1], which fits the ten Table I measurements with an inherited pure-Fe intercept. Eutectic temperatures repeat the 1982 estimates. The first row is graphite-suppressed; the second is the stable eutectic. No new liquid or other phase compositions reported. The discrepant 1494 C peritectic and the inherited pure-Fe intercept are documented in the audit and excluded from this file.",
+    "source": {
+        "doi": "10.1007/BF02651629",
+        "snapshot_sha256": "273f99f09eb7490864b8b97fc137f19c17cfb082c748134a0ffae5fa65dc2b4a",
+        "locator": "Table II, p. 313 (PDF p. 2), Present Work column, first eight populated alloy entries; Eq. [1], Fig. 3 and p. 314 discussion.",
+        "raw_table": "source-data/Chicco1983-table-II.csv",
+        "audit": "source-data/Chicco1982-1983-austenite-boundaries.md#evaluations-and-replots",
+        "raw_rows": [1, 3, 5, 6, 7, 8, 9, 10],
+        "temperature_conversion": "Printed degrees Celsius + 273.15; no historical scale correction.",
+        "composition_basis": "Fitted solidus in wt% C projected to C–Fe using 12.011 g/mol C and 55.845 g/mol Fe; X_C on a mole-of-atoms basis.",
+        "pressure_convention": "Nominal 101325 Pa, no pressure correction.",
+        "reported_eutectic_solidus_error_wt_pct": 0.02
+    }
+}

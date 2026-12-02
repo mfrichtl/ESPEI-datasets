@@ -1,0 +1,34 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1718.65, 1677.15, 1645.65, 1604.65, 1568.15, 1495.15, 1427.15]},
+    "values": [
+        [["FCC_A1", ["C"], [0.021484085669]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.032619201031]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.040514671469]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.050029352243]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.059398371962]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.074011582652]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.087874460978]], ["LIQUID", ["C"], [null]]]
+    ],
+    "reference": "Chicco and Thorpe (1983), Table I, new observed austenite solidus",
+    "bibtex": "ChiccoThorpe1983",
+    "comments": "Seven new zero-rate DTA heating onsets after one hour of homogenization below the solidus. The solid just before incipient melting is FCC at the bulk C assay; liquid composition is unreported. The three footnote (a) observations are in the 1982 record. No fitted temperatures used.",
+    "source": {
+        "doi": "10.1007/BF02651629",
+        "snapshot_sha256": "273f99f09eb7490864b8b97fc137f19c17cfb082c748134a0ffae5fa65dc2b4a",
+        "locator": "Table I, p. 313 (PDF p. 2), Observed column, rows without footnote (a); Figs. 1–3.",
+        "raw_table": "source-data/Chicco1983-table-I.csv",
+        "audit": "source-data/Chicco1982-1983-austenite-boundaries.md#primary-boundaries",
+        "raw_rows": [1, 2, 3, 4, 5, 7, 10],
+        "temperature_conversion": "Printed thermocouple-corrected degrees Celsius + 273.15; no historical scale correction.",
+        "composition_basis": "Combustion assay in wt% C projected to C–Fe using 12.011 g/mol C and 55.845 g/mol Fe; X_C on a mole-of-atoms basis.",
+        "pressure_convention": "Paper refers to the 1982 experimental procedure; nominal 101325 Pa, no pressure correction.",
+        "uncertainty_basis": "The 1983 paper refers to the 1982 error analysis; the 1.7 K regression residual standard deviation is not an assay or arrest uncertainty.",
+        "estimated_temperature_error_K": 2,
+        "estimated_carbon_assay_error_wt_pct": 0.02,
+        "estimated_apparent_boundary_temperature_error_with_assay_K": 4
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1706.15, 1682.15, 1663.15, 1640.65, 1631.65, 1606.15, 1588.15, 1559.15, 1531.15, 1501.15, 1472.65, 1458.65, 1439.15]},
+    "values": [
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.064867495905]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.077712606119]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.085451392563]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.098261259302]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.100632431362]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.112346263278]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.123070110856]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.133597776205]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.143568649656]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.153366679422]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.161225559950]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.166872227956]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.172809358642]]]
+    ],
+    "reference": "Chicco and Thorpe (1982), Table I, austenite liquidus",
+    "bibtex": "ChiccoThorpe1982",
+    "comments": "Liquidus from the DTA heating-peak apex corrected for thermocouple response and extrapolated to zero heating rate. Bulk C at completion of melting represents the liquid endpoint; FCC composition is unreported. The first three alloys share bulk assays with the solidus record measured at lower temperatures.",
+    "source": {
+        "doi": "10.1007/BF02645513",
+        "snapshot_sha256": "c0c225681180a39892664ce96d77b8fa2f5756e7b9fdb6494b587b7b58961295",
+        "locator": "Table I, p. 1295 (PDF p. 3), Liquidus column, all 13 rows; Figs. 2–4 and 6.",
+        "raw_table": "source-data/Chicco1982-table-I.csv",
+        "audit": "source-data/Chicco1982-1983-austenite-boundaries.md#primary-boundaries",
+        "raw_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        "temperature_conversion": "Printed thermocouple-calibrated degrees Celsius + 273.15; no historical scale correction.",
+        "composition_basis": "Combustion assay in wt% C projected to C–Fe using 12.011 g/mol C and 55.845 g/mol Fe; X_C on a mole-of-atoms basis.",
+        "pressure_convention": "Near-atmospheric argon; nominal 101325 Pa, no pressure correction.",
+        "estimated_temperature_error_K": 2,
+        "estimated_carbon_assay_error_wt_pct": 0.02,
+        "estimated_apparent_boundary_temperature_error_with_assay_K": 3
+    }
+}

@@ -2,7 +2,8 @@
 
 ## Open
 
-- [ ] Turkdogan–Hancock–Herlitz (1956), *J. Iron Steel Inst.* **182**, 274 — Ohtani Table 1/Figs. 11–12; confirm liquid graphite saturation, the measured/derived status and composition basis of the Co eutectic, and [the Ni overlap](C-Ni.md#open). Check for further systems in the original.
+- [ ] Turkdogan–Hancock–Herlitz (1956), *J. Iron Steel Inst.* **182**, 274–277 — Ohtani Table 1/Figs. 11–12 and Chicco–Thorpe (1982) [16]; confirm primary liquid graphite saturation, the measured/derived status and composition basis of the Co eutectic, and [the Ni overlap](C-Ni.md#open). Check for further systems in the original.
+- [ ] Ruth–Turpin (1967), *Comptes Rendus* **264**, 928–929 — Chicco–Thorpe (1982) [15] quotes only the 0.15 wt% C difference from Turkdogan et al. Recover the primary zone-refined Co eutectic composition, experimental rate and impurity analysis; no primary scan verified. Shared with [C–Ni](C-Ni.md#open), distinct from their [C–Fe](C-Fe.md#high-temperature-and-invariant-checks) paper.
 - [ ] Kojima–Sano (1961), *Tetsu-to-Hagané* **47**, 897–902 — Ohtani Table 1/Figs. 11–12; recover original Co/Ni liquid graphite saturation and separate alloyed melts.
 - [ ] Schenck–Frohberg–Jaspert (1965), *Arch. Eisenhüttenw.* **36**, 683–693 — Ohtani Table 1 and Figs. 3, 6, 11–12; verify CH₄/H₂ calibration and distinguish measured FCC solubilities and activities across Co, Fe and Ni.
 - [ ] Schenck–Frohberg–Steinmetz (1963), *Arch. Eisenhüttenw.* **34**, 37–42 — Ohtani Table 1/Figs. 11–12; verify original liquid graphite-saturation data and distinguish binary from alloyed melts. Not the 1965 solid-phase paper.

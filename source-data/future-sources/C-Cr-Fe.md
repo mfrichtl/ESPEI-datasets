@@ -2,6 +2,8 @@
 
 ## Open
 
+- [ ] Jackson (1970), *J. Iron Steel Inst.* **208**, 163–167 — Chicco–Thorpe (1982) [12]; primary lead for the metastable Fe-rich liquidus and M₃C/M₇C₃ primary-carbide fields. Verify the alloy analyses and distinguish actual arrests and phase identification from the constructed liquidus surface.
+- [ ] [Thorpe–Chicco (1985)](https://doi.org/10.1007/BF02663011), *Metall. Trans. A* **16**, 1541–1549 — follow-up to the ternary DTA project announced in Chicco–Thorpe (1982) §I. Recover primary ternary arrests and phase identifications; verify which binary limits are borrowed from 1982–83 and which parts of the projection are inferred. The two supplied Fe–C papers contain no Cr-addition assays.
 - [ ] Sanbongi–Ohtani–Toita (1956), [*Senken Ihō*](https://ci.nii.ac.jp/ncid/AN00168425?l=en) **12**(2), 97–106 — Mori (1960) [6], Table 5/Figs. 5–6, Mori (1963) [20], and Mori (1968) [23]. Verify whether −1.15 (1960 prose) / −1.25 (1960 Table 5) reflects the source or its reduction. No primary scan verified; the Japanese 1968 citation gives 87–106. See [Si](C-Fe-Si.md) and [Mn](C-Fe-Mn.md) separately.
 - [ ] [Ohtani (1956)](https://doi.org/10.2355/tetsutohagane1955.42.12_1095) — Mori [22]; recover the primary EMF runs and cell reference. Mori omitted the derivative from the plots due to scatter from the source figure.
 - [ ] Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716 — Mori (1960) [15] and Mori (1968) [20], Table 4; verify the dilute Cr coefficient and associated primary activities before comparing with the Richardson–Dennis reanalysis.

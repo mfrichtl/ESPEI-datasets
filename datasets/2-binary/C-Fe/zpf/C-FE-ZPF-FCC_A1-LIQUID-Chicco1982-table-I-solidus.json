@@ -1,0 +1,29 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1541.15, 1481.15, 1440.65]},
+    "values": [
+        [["FCC_A1", ["C"], [0.064867495905]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.077712606119]], ["LIQUID", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.085451392563]], ["LIQUID", ["C"], [null]]]
+    ],
+    "reference": "Chicco and Thorpe (1982), Table I, austenite solidus",
+    "bibtex": "ChiccoThorpe1982",
+    "comments": "DTA heating-peak onset after one hour of homogenization below the solidus, extrapolated to zero heating rate. Bulk C at onset represents the FCC endpoint; liquid composition is unreported. These three measurements are repeated in Chicco and Thorpe (1983), Table I footnote (a), and are encoded here only.",
+    "source": {
+        "doi": "10.1007/BF02645513",
+        "snapshot_sha256": "c0c225681180a39892664ce96d77b8fa2f5756e7b9fdb6494b587b7b58961295",
+        "locator": "Table I, p. 1295 (PDF p. 3), gamma-Fe Solidus column, first three rows; Figs. 3 and 7.",
+        "raw_table": "source-data/Chicco1982-table-I.csv",
+        "audit": "source-data/Chicco1982-1983-austenite-boundaries.md#primary-boundaries",
+        "raw_rows": [1, 2, 3],
+        "temperature_conversion": "Printed thermocouple-calibrated degrees Celsius + 273.15; no historical scale correction.",
+        "composition_basis": "Combustion assay in wt% C projected to C–Fe using 12.011 g/mol C and 55.845 g/mol Fe; X_C on a mole-of-atoms basis.",
+        "pressure_convention": "Near-atmospheric argon; nominal 101325 Pa, no pressure correction.",
+        "estimated_temperature_error_K": 2,
+        "estimated_carbon_assay_error_wt_pct": 0.02,
+        "estimated_apparent_boundary_temperature_error_with_assay_K": 4
+    }
+}
