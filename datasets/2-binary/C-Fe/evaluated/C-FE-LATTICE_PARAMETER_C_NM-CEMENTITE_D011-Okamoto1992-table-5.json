@@ -1,0 +1,51 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["CEMENTITE_D011"],
+    "output": "LATTICE_PARAMETER_C_NM",
+    "conditions": {"P": -1, "T": [-1, -1, 294.15, 298.15, 292.05, -1, -1, -1, -1, -1, -1, -1, -1], "X_C": [0.25]},
+    "values": [
+        [[0.6744], [0.675], [0.67433], [0.67401], [0.67428], [0.67431], [0.6746], [0.673], [0.6744], [0.6741], [0.6744], [0.6727], [0.6748]]
+    ],
+    "reference": "Okamoto (1992), Table 5, p. 557 (PDF p. 15)",
+    "bibtex": "Okamoto1992CFe",
+    "comments": "Secondary lattice comparison in nm. ESPEI has no lattice-parameter likelihood. A temperature or pressure of −1 is an archive index for an unreported condition.",
+    "source": {
+        "doi": "10.1007/BF02665767",
+        "snapshot_sha256": "706014e31bb5c04fa6269f0b296cd3e5a630bf0eafc6276f3d2260b688122cb3",
+        "locator": "Table 5, p. 557 (PDF p. 15)",
+        "raw_table": "source-data/Okamoto1992-C-Fe-lattice.csv",
+        "audit": "source-data/Okamoto1992-C-Fe.md",
+        "raw_rows": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+        ],
+        "original_citations_in_array_order": [
+            "22Wes2",
+            "30Hen",
+            "40Lip",
+            "42Hum",
+            "44Pet",
+            "48Jac",
+            "49Gol",
+            "56Pop",
+            "57Fru",
+            "59Nag",
+            "61Stu",
+            "62Oke",
+            "64Her1"
+        ],
+        "composition_basis": "Nominal Fe3C (25 at.% C); individual assays are not supplied."
+    }
+}

@@ -11,9 +11,13 @@
 - [ ] [Kern (1956)](../Drowart1959-carbon-vapor.md#atomic-carbon) — review behind Drowart's adopted atomic-carbon enthalpy. Trace the primary measurements and check overlap with later JANAF evaluations; do not count the adopted value as a new atomic-carbon observation.
 - [ ] [Steinbeck (1987), thesis](https://hdl.handle.net/1721.1/14646) — Dresselhaus–Steinbeck's density inputs. Check whether the values are measured or modeled and recover the pressure/temperature assumptions.
 - [ ] [Bundy (1963)](https://doi.org/10.1063/1.1733715) — source cited by Dresselhaus–Steinbeck for fusion enthalpy. Verify the phase and pressure and resolve the conflicting secondary entropy before use.
+- [ ] Massalski et al. (eds., 1990), *Binary Alloy Phase Diagrams*, 2nd ed. — Okamoto [Massalski2], source guide to the reported graphite sublimation temperature and diamond lattice constant. Trace pressure and gas composition independently; compare the [Fe](Fe.md) scope.
+- [ ] King1/King2 structure and lattice tables — Okamoto Tables 3–4 attribute the graphite structure and basal lattice parameter to King1. Recover the exact edition from the issue's general references and verify the original lattice temperature and pressure.
+- [ ] Grigorovich (1969), *Russ. Metall.*, no. 1, 17–29 — Okamoto [69Gri], source for the adopted carbon pressure–temperature topology. Check underlying graphite/diamond equilibria and pressure scale independently of the [Fe–C diagrams](C-Fe.md#secondary-guides-and-comparator-assessments).
 
 ## Ingested (scoped)
 
+- [x] [Okamoto (1992), unary carbon](../Okamoto1992-C-Fe.md#structure-lattice-parameters-and-magnetism) — graphite and diamond lattice values, and the Table 1 graphite sublimation comparator, archived disabled. No vapor-speciation data.
 - [x] [Bradley (1978), Table 3.1 and Eq. (3.3)](../Bradley1978-graphite-calibration.md) — six JANAF 1971-based graphite–CO/CO₂ reference nodes and published fit archived disabled, with the edition's 1-atm convention verified. No calibration above 1500 K was taken from Bradley.
 - [x] [Ban-ya et al. (1969), Eq. [4]](../Banya1969-austenite.md#graphite-reference-and-row-disposition) — adopted 1150 °C graphite denominator archived disabled. Fig. 3 corroborates it but is not a second tabulated calibration.
 - [x] [Ban-ya et al. (1970), Eq. [7]](../Banya1970-austenite.md#reference-and-composition-reduction) — in-range evaluated graphite calibration at the FCC run temperatures archived disabled; not a new graphite experiment or an extrapolation.

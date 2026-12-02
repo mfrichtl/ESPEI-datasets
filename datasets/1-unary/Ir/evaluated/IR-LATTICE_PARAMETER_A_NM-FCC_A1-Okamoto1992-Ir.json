@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["IR"],
+    "phases": ["FCC_A1"],
+    "output": "LATTICE_PARAMETER_A_NM",
+    "conditions": {"T": -1, "P": -1},
+    "values": [
+        [[0.38391]]
+    ],
+    "reference": "Okamoto (1992), Ir–Ru Table 2, p. 565 (PDF p. 23)",
+    "bibtex": "Okamoto1992IrRu",
+    "comments": "Secondary lattice comparison in nm, unsupported in ESPEI. The single-component solver entry supplies the array layout only. A temperature or pressure of −1 is an archive index for an unreported condition.",
+    "source": {
+        "doi": "10.1007/BF02665768",
+        "snapshot_sha256": "706014e31bb5c04fa6269f0b296cd3e5a630bf0eafc6276f3d2260b688122cb3",
+        "locator": "Ir–Ru Table 2, p. 565 (PDF p. 23)",
+        "raw_table": "source-data/Okamoto1992-Ir-Ru-table-2.csv",
+        "audit": "source-data/Okamoto1992-Ir-Ru.md",
+        "raw_row": 1,
+        "original_citation": "King1"
+    },
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["IR"]]}
+}

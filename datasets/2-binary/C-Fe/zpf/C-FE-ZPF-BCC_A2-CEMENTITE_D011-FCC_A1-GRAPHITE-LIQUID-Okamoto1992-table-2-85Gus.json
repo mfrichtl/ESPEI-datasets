@@ -1,0 +1,57 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011", "FCC_A1", "GRAPHITE", "LIQUID"],
+    "output": "ZPF",
+    "conditions": {"P": 101325, "T": [1768.15, 1011.15, 1427.15, 1000.15, 1421.15]},
+    "values": [
+        [["LIQUID", ["C"], [0.0241]], ["BCC_A2", ["C"], [0.0042]], ["FCC_A1", ["C"], [0.0083]]],
+        [["FCC_A1", ["C"], [0.0309]], ["BCC_A2", ["C"], [0.00083]], ["GRAPHITE", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.1987]], ["FCC_A1", ["C"], [0.0936]], ["GRAPHITE", ["C"], [null]]],
+        [["FCC_A1", ["C"], [0.0344]], ["BCC_A2", ["C"], [0.00088]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["LIQUID", ["C"], [0.2004]], ["FCC_A1", ["C"], [0.0946]], ["CEMENTITE_D011", ["C"], [null]]]
+    ],
+    "reference": "Okamoto (1992), Table 2, p. 545 (PDF p. 3)",
+    "bibtex": "Okamoto1992CFe",
+    "comments": "Secondary transcription of model results; related comparisons only. Use the original assessment to verify the model, phase scope and printed values.",
+    "source": {
+        "doi": "10.1007/BF02665767",
+        "snapshot_sha256": "706014e31bb5c04fa6269f0b296cd3e5a630bf0eafc6276f3d2260b688122cb3",
+        "locator": "Table 2, p. 545 (PDF p. 3)",
+        "raw_table": "source-data/Okamoto1992-table-2.csv",
+        "audit": "source-data/Okamoto1992-C-Fe.md",
+        "model": "85Gus",
+        "reactions_in_array_order": [
+            "peritectic",
+            "stable-eutectoid",
+            "stable-eutectic",
+            "metastable-eutectoid",
+            "metastable-eutectic"
+        ],
+        "points_in_array_order": [
+            [
+                "B",
+                "H",
+                "J"
+            ],
+            [
+                "S'",
+                "P'"
+            ],
+            [
+                "C'",
+                "E'"
+            ],
+            [
+                "S",
+                "P"
+            ],
+            [
+                "C",
+                "E"
+            ]
+        ],
+        "conditions_basis": "Ambient diagram at 1 atm; printed °C + 273.15; atomic percent divided by 100."
+    },
+    "broadcast_conditions": false
+}

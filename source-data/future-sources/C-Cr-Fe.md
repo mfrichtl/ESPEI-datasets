@@ -2,6 +2,8 @@
 
 ## Open
 
+- [ ] Bungardt–Preisendanz–Lehnert (1964), *Arch. Eisenhüttenw.* **35**, 999–1007 — Okamoto [64Bun] and Lobo–Geiger [8]. Recover carbon activities in Cr-bearing material at 1000 °C and phase/configuration assignments; check [binary reference](C-Fe.md#fcc-activities-and-solid-boundaries) and Poirier's reuse.
+- [ ] Westgren–Phragmén–Negresco (1928), *J. Iron Steel Inst.* **117**, 383–400 — Okamoto [28Wes]. Recover measured Cr-bearing carbide structures and compositions, distinguishing the Fe₃C end member cited in Table 3 and possible later refinements.
 - [ ] Jackson (1970), *J. Iron Steel Inst.* **208**, 163–167 — Chicco–Thorpe (1982) [12]; primary lead for the metastable Fe-rich liquidus and M₃C/M₇C₃ primary-carbide fields. Verify the alloy analyses and distinguish actual arrests and phase identification from the constructed liquidus surface.
 - [ ] [Thorpe–Chicco (1985)](https://doi.org/10.1007/BF02663011), *Metall. Trans. A* **16**, 1541–1549 — follow-up to the ternary DTA project announced in Chicco–Thorpe (1982) §I. Recover primary ternary arrests and phase identifications; verify which binary limits are borrowed from 1982–83 and which parts of the projection are inferred. The two supplied Fe–C papers contain no Cr-addition assays.
 - [ ] Sanbongi–Ohtani–Toita (1956), [*Senken Ihō*](https://ci.nii.ac.jp/ncid/AN00168425?l=en) **12**(2), 97–106 — Mori (1960) [6], Table 5/Figs. 5–6, Mori (1963) [20], and Mori (1968) [23]. Verify whether −1.15 (1960 prose) / −1.25 (1960 Table 5) reflects the source or its reduction. No primary scan verified; the Japanese 1968 citation gives 87–106. See [Si](C-Fe-Si.md) and [Mn](C-Fe-Mn.md) separately.

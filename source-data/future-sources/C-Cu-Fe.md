@@ -1,5 +1,6 @@
 # C–Cu–Fe — source checklist
 
+- [ ] [Schenck–Perbix (1961)](https://doi.org/10.1002/srin.196103198) — Okamoto [61Sch2], primary liquid/graphite saturation with Cu. Recover phase-specific assays and check one- versus two-liquid conditions; trace the [binary control](C-Fe.md#high-temperature-and-invariant-checks) separately from [Sn](C-Fe-Sn.md) and [Sb](C-Fe-Sb.md).
 - [x] [Mori–Aketa–Ono–Sugita (1960), Fig. 4](../Mori1960-graphite-saturation.md#ternary-figures) — nine enabled 1550 °C graphite-saturation points in the single-liquid preparation range. The 1450/1600 °C symbols are other authors' evidence. See the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [higher-order heats](C-Cu-Fe-Mo-W.md).
 - [x] [Mori–Fujimura–Okajima–Yamauchi (1968), Kyoto Table 3 and Japanese Fig. 9](../Mori1968-liquid-carbon-activities.md#disposition-and-overlap) — 16 paired 1550 °C Cu/C assays archived once, disabled for the stock graphite-reference limitation. The measured gas series is distinct from the 1960 saturation data; the +4.77 comparison reuses 1960. See [Cr](C-Cr-Fe.md) and [Sn](C-Fe-Sn.md).
 - [ ] Koros–Chipman (1956), *J. Metals* **8**, 1102–1104 — Mori (1960) [8] and Mori (1968) [26]; verify original 1600 °C graphite saturation and phase range, and distinguish the dilute interactions from the saturation reductions in both replots.

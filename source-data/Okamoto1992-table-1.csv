@@ -1,0 +1,12 @@
+row,diagram,reaction,T_C,C1_at_pct,C2_at_pct,C3_at_pct,kind,lineage
+1,graphite,g ↔ L,2862,0,,,Boiling,Massalski2
+2,graphite,L ↔ δFe,1536,0,,,Melting,"Hultgren E; same value as Benz–Elliott Table V"
+3,graphite,δFe ↔ γFe,1392,0,,,Allotropic,"Hultgren E; same value as Benz–Elliott Table V"
+4,graphite,γFe ↔ αFe,911,0,,,Allotropic,"Hultgren E; same value as Benz–Elliott Table V"
+5,graphite,L + (δFe) ↔ (γFe),1493,2.43,0.40,0.74,Peritectic,79Sch1
+6,graphite,(γFe) ↔ (αFe) + (C),740,2.97,0.096,100,Eutectoid,84Oht
+7,graphite,L ↔ (γFe) + (C),1153,17.1,9.06,100,Eutectic,79Sch1
+8,graphite,g ↔ C (graphite),3826,100,,,Sublimation,Massalski2
+9,cementite,(γFe) ↔ (αFe) + Fe3C,727,3.46,0.104,25,Eutectoid,84Oht
+10,cementite,L ↔ (γFe) + Fe3C,1147,17.3,9.23,25,Eutectic,79Sch1
+11,cementite,L ↔ Fe3C,1252,25,,,Congruent,"79Sch1; also reported for 84Oht"

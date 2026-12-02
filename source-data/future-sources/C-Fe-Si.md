@@ -1,5 +1,7 @@
 # C–Fe–Si — source checklist
 
+- [ ] Kraume (1969), TU Clausthal thesis — Okamoto [69Kra]; recover Si-dependent liquidus onsets, measured carbon and silicon and phase identity. Cross-check binary controls and distinguish from P/Ni/Mn or mixed alloy runs.
+- [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Okamoto [31Soh]; recover measured Si in liquid or solid and identify the coexisting phase. Audit overlap with [binary and alloy subsets](C-Fe.md#fcc-activities-and-solid-boundaries) and distinguish the earlier Schichtel measurements.
 - [x] [Ruer–Goerens (1917), pp. 166, 168 and plate](../RuerGoerens1917-iron-carbon.md#cross-system-scope) — two paired bulk C/Si assays archived disabled with graphite and combined C. Repeatedly cooled specimens have no hot endpoint assays or isolated Si effect.
 - [ ] Heyn–Bauer (1907), “Zur Metallurgie des Roheisens,” *Stahl und Eisen* **27**, 1565–1571, 1621–1625 — [Ruer–Goerens p. 163 n. 1](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary quench and graphite formation lead for 3.12 wt% C/4.16 wt% Si. Verify original thermal and composition histories; the citing paper gives only a summary.
 

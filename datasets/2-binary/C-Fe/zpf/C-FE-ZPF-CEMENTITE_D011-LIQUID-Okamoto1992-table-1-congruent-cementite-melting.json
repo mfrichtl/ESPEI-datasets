@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["CEMENTITE_D011", "LIQUID"],
+    "output": "ZPF",
+    "conditions": {"P": 101325, "T": [1525.15]},
+    "values": [
+        [["LIQUID", ["C"], [0.25]], ["CEMENTITE_D011", ["C"], [0.25]]]
+    ],
+    "reference": "Okamoto (1992), Table 1, p. 543 (PDF p. 1)",
+    "bibtex": "Okamoto1992CFe",
+    "comments": "Selected historical diagram value. Comparison only; not a primary observation.",
+    "source": {
+        "doi": "10.1007/BF02665767",
+        "snapshot_sha256": "706014e31bb5c04fa6269f0b296cd3e5a630bf0eafc6276f3d2260b688122cb3",
+        "locator": "Table 1, p. 543 (PDF p. 1)",
+        "raw_table": "source-data/Okamoto1992-table-1.csv",
+        "audit": "source-data/Okamoto1992-C-Fe.md",
+        "raw_row": 11,
+        "diagram": "cementite",
+        "lineage": "79Sch1; also reported for 84Oht",
+        "conditions_basis": "1 atm = 101325 Pa; printed °C + 273.15; atomic percent divided by 100."
+    },
+    "broadcast_conditions": false
+}

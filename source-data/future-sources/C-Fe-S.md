@@ -1,5 +1,7 @@
 # C–Fe–S — source checklist
 
+- [ ] [Dünwald–Wagner (1931)](https://doi.org/10.1002/zaac.19311990132) — Okamoto [31Dun], primary Fe–C–S equilibrium lead. Recover phase, sulfur/C analyses and gas activity convention; trace the [binary Fe–C](C-Fe.md#ferrite-and-gas-reference-checks) component that was reused.
+- [ ] Loentaritis (1963), D. Eng. thesis, Aachen — Okamoto [63Loe]; check for Mn-free primary sulfur controls from the [combined Mn/S series](C-Fe-Mn-S.md) and verify liquid demixing and graphite saturation before comparison.
 - [x] [Mori–Fujimura–Kanoshima (1963), Table 3](../Mori1963-graphite-saturation.md#alloy-saturation-assays) — 15 enabled 1550 °C states. S-7-5 split into two layers and is held without phase endpoints. Fig. 4 time controls do not supply independent equilibrium points.
 - [ ] Turkdogan–Hancock (1955), *JISI* **179**, 155–159 — Mori (1960) [13] and Mori (1963) [10], Fig. 13/Table 8; recover the primary 1200/1350/1500 °C assays and distinguish the single- and two-liquid ranges. Compare with the replot in Ohtani–Gokcen only after matching heat IDs.
 - [ ] [Mori–Ogasawara–Hasegawa–Hatakeyama–Yamada (1960), pp. 1147–1150](https://doi.org/10.2355/tetsutohagane1955.46.10_1138) and Hatakeyama's 1960 thesis — Mori (1960) [24] and Mori (1963) [4], Fig. 13/Table 8. Trace overlap between thesis and proceedings, the two concentration intervals, and whether the earlier points share heats with later publications. Audit [Ni](C-Fe-Ni.md), [P](C-Fe-P.md), and [Sn](C-Fe-Sn.md) separately.

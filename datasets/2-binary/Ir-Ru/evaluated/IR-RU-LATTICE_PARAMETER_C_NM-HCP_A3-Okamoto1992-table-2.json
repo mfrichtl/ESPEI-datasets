@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["IR", "RU", "VA"],
+    "phases": ["HCP_A3"],
+    "output": "LATTICE_PARAMETER_C_NM",
+    "conditions": {"P": -1, "T": -1, "X_RU": [0.56, 0.7, 0.74, 0.85, 0.915]},
+    "values": [
+        [[0.4322, 0.4317, 0.4312, 0.4311, 0.431]]
+    ],
+    "reference": "Okamoto (1992), Ir–Ru Table 2, p. 565 (PDF p. 23)",
+    "bibtex": "Okamoto1992IrRu",
+    "comments": "Secondary lattice comparison in nm. ESPEI has no lattice-parameter likelihood. A temperature or pressure of −1 is an archive index for an unreported condition.",
+    "source": {
+        "doi": "10.1007/BF02665768",
+        "snapshot_sha256": "706014e31bb5c04fa6269f0b296cd3e5a630bf0eafc6276f3d2260b688122cb3",
+        "locator": "Ir–Ru Table 2, p. 565 (PDF p. 23)",
+        "raw_table": "source-data/Okamoto1992-Ir-Ru-table-2.csv",
+        "audit": "source-data/Okamoto1992-Ir-Ru.md",
+        "raw_rows": [
+            9,
+            10,
+            11,
+            12,
+            13
+        ],
+        "original_citations_in_array_order": [
+            "64Rau",
+            "64Rau",
+            "64Rau",
+            "64Rau",
+            "64Rau"
+        ],
+        "composition_basis": "Printed atomic percent divided by 100."
+    }
+}

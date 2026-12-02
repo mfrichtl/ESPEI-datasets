@@ -6,6 +6,9 @@
 
 ## Open
 
+- [ ] Kraume (1969), TU Clausthal thesis — Okamoto [69Kra], Mn effect on liquidus. Recover the assayed Mn range and distinguish measured liquidus onsets from proposed ternary/higher-order surfaces; check [Fe–C](C-Fe.md#high-temperature-and-invariant-checks) controls.
+- [ ] Loentaritis (1963), D. Eng. thesis, Aachen — Okamoto [63Loe]; identify any independent sulfur-free liquid/graphite series distinct from the [Mn and S additions](C-Fe-Mn-S.md).
+- [ ] Tanaka–Shimizu (1981), *Trans. Jpn. Inst. Met.* **22**, 779–788 — Okamoto [81Tan], low-temperature tempering in Fe–Mn–C. Verify alloy assays, times and η-carbide structure; compare Table 5's reported cell without inferring a thermodynamic phase boundary.
 - [ ] [Ban-ya–Matoba (1958)](https://doi.org/10.2355/tetsutohagane1955.44.6_643) — Mori (1968) [24], cited for the Cr comparison but includes primary Mn graphite-saturation assays. Preserve Mn and check whether oxygen must be part of the [composition basis](C-Fe-Mn-O.md); separate [Cr](C-Cr-Fe.md) and [Si](C-Fe-Si.md).
 - [ ] Chipman–Alfred–Gott et al. (1952), *Trans. ASM* **44**, starting p. 1215 — Benz–Elliott [25], Okamoto [115], and Mori [7]; recover primary liquid Fe–Mn graphite-saturation runs, preserving analyzed Mn and separating the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Si series](C-Fe-Si.md).
 - [ ] Sanbongi–Ohtani–Toita (1956), *Senken Ihō* **12**(2), 97–106 — Mori (1960) [6] and Mori (1963) [20]; recover 1500 °C Mn assays and confirm the graphite reference, separately from the [Cr](C-Cr-Fe.md) and [Si](C-Fe-Si.md) data.

@@ -1,5 +1,6 @@
 # C–Fe–P — source checklist
 
+- [ ] Kraume (1969), TU Clausthal thesis — Okamoto [69Kra]; recover P-dependent liquidus onsets and specimen assays independently of the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and other alloy additions.
 - [x] [Ruer–Goerens (1917), p. 164](../RuerGoerens1917-iron-carbon.md#cross-system-scope) — confirms the electrolytic stock specification archived under Ruer (1921) (same supplier, 0.0012 wt% C and 0.025 wt% P); no distinguishable second feed assay or final phosphorus measurements.
 
 - [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], Mori (1960) [12] and Mori (1963) [14], Eq. (8). Audit actual P assays at 1290, 1490 and 1575 °C separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Mn](C-Fe-Mn.md)/[Si](C-Fe-Si.md) series.

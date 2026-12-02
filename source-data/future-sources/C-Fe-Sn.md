@@ -1,5 +1,6 @@
 # C–Fe–Sn — source checklist
 
+- [ ] [Schenck–Perbix (1961)](https://doi.org/10.1002/srin.196103198) — Okamoto [61Sch2], primary Sn-bearing liquid/graphite saturation. Recover matched assays and temperatures, distinguish from the [Cu](C-Cu-Fe.md) and [Sb](C-Fe-Sb.md) heats and crosswalk the [binary reference](C-Fe.md#high-temperature-and-invariant-checks).
 - [x] [Mori–Fujimura–Okajima–Yamauchi (1968), Kyoto Table 4 and Japanese Fig. 8](../Mori1968-liquid-carbon-activities.md#disposition-and-overlap) — nine paired 1550 °C Sn/C assays archived once, disabled for the stock graphite-reference limitation. Heat 184 is separately held for inconsistent Sn composition. See the [binary controls](C-Fe.md#high-temperature-and-invariant-checks), [Cr](C-Cr-Fe.md) and [Cu](C-Cu-Fe.md) runs.
 - [ ] Sawamura–Mori–Kobayashi–Miyashita (1959), *Suiyō Kaishi* **13**, 771–774 — Mori (1960) [1] and Mori (1963) [1]; recover 1550 °C Sn saturation assays, separate from [As](As-C-Fe.md), and check overlap with Mori–Ogasawara et al.
 - [ ] [Mori–Ogasawara et al. (1960), pp. 1147–1150](https://doi.org/10.2355/tetsutohagane1955.46.10_1138) — Mori [24], Table 5; verify original Sn saturation and whether the 1550 °C result reuses Sawamura et al. See [Ni](C-Fe-Ni.md), [P](C-Fe-P.md) and [S](C-Fe-S.md) subsets.

@@ -2,6 +2,7 @@
 
 ## Open
 
+- [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Okamoto [31Soh] names separate Al additions in liquid and solid iron. Recover measured Al and C and identify saturation partners; distinguish the [binary](C-Fe.md#fcc-activities-and-solid-boundaries) and [Ni](C-Fe-Ni.md), [Si](C-Fe-Si.md), [P](C-Fe-P.md) runs.
 - [ ] [Chipman–Floridis (1955)](https://doi.org/10.1016/0001-6160(55)90135-8) — Mori (1960) [17] and Mori (1963) [13], Fig. 11. Publisher confirms author order. Recover the 1600 °C Al partition measurements, trace how Mori inferred the carbon-saturation slope, and check overlap with Mori (1956). Separate [Al–Fe](Al-Fe.md), [Ag–Al](Ag-Al.md) and [Al–C–Fe–Si](Al-C-Fe-Si.md).
 - [ ] [Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716](https://onetunnel.org/documents/iron-and-steel-division-activity-of-carbon-in-liquid-iron-alloys) — Mori (1963) [19], cited for V but its abstract also reports a positive Al effect. Verify whether Al was directly measured or taken from Chipman–Floridis; distinguish graphite saturation from dilute gas runs and Al pickup from alumina.
 - [ ] Mori (1956), *Suiyō Kaishi* **13**(3), 139–141 — Mori et al. (1960) [18], Tables 4–5; identify whether the Al–C interaction is an independent result or derived from the Chipman/Floridis partition data.

@@ -2,6 +2,8 @@
 
 ## Open
 
+- [ ] Matoba–Ban-ya (1955), *Tech. Rep. Tohoku Univ.* **20**, 131–141 — Okamoto [55Mat]; recover paired C/O at graphite saturation and trace any shared gas calibration or repeated assays in the later Ban-ya–Matoba series.
+- [ ] Nakagawa–Suzuki–Fukumoto (1966), *Trans. Jpn. Inst. Met.* **7**, 23–31 — Okamoto [66Nak], primary graphite-saturated liquid C/O. Recover assays, temperature and gas reference; a marker on the Fe–C diagram does not establish negligible oxygen.
 - [ ] [Vacher–Hamilton (1931)](https://onemine.org/documents/papers-carbon-oxygen-equilibrium-in-liquid-iron-with-discussion-) — Richardson–Dennis [16]. Primary carbon–oxygen assays in liquid Fe; recover individual ingots, pressures and preparation. `VacherHamilton1931`, pp. 124–140, rather than starting page 125 in the citing paper.
 - [ ] [Vacher (1933)](https://doi.org/10.6028/jres.011.036) — Richardson–Dennis [15]. Check measured C/O Tables 1–2, alumina segregation and gas loss on freezing. Separate computed Table 6 and the distinct H₂/H₂O measurements.
 - [ ] Phragmén–Kalling (1939), *Jernkontorets Ann.* **123**, 199 — Richardson–Dennis [9]. Recover low-C points near 1550 and 1700 °C and verify whether oxygen was assayed before deciding the system basis.

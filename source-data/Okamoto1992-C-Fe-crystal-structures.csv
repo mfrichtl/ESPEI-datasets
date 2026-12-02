@@ -1,0 +1,16 @@
+phase,C_at_pct_as_printed,Pearson,space_group,Strukturbericht,prototype,citation
+δFe,0 to 0.4,cI2,Im-3m,A2,W,King2
+γFe,0 to 9.06,cF4,Fm-3m,A1,Cu,King2
+αFe,0 to 0.096,cI2,Im-3m,A2,W,King1
+C (graphite),100,hP4,P63/mmc,A9,C (graphite),King1
+εFe,0,hP2,P63/mmc,A3,Mg,82Swa
+Martensite,<9,tI4,I4/mmm,L'2,,43Pet
+Fe4C,20,cP5,P-43m,,,56Pin
+Fe3C (θ),25,oP16,Pnma,D011,Fe3C,28Wes
+Fe5C2 (χ),28.6,mC28,C2/c,,,66Jac
+Fe7C3,30,hP20,P63mc,D102,Fe3Th7,64Her2
+Fe7C3,30,oP40,Pnma,,,69Fru
+Fe2C (η),33.3,oP6,Pnnm,,,72Hir
+Fe2C (ε),33.3,hP*,P6322,,,50Jac
+Fe2C,33.3,hP*,P-3m1,,,68Dug
+C (diamond),100,cF8,Fd-3m,A4,C (diamond),King2
