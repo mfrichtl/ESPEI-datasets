@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "output": "THERMAL_ARREST_T_K",
+    "conditions": {"P": 101325, "T": 1767.15, "X_C": [0.01, 0.01, 0.0211, 0.0211, 0.0082, 0.0082, 0.0152, 0.0152, 0.0055, 0.005, 0.005]},
+    "values": [[[1763.95, 1765.55, 1764.45, 1765.85, 1762.45, 1763.75, 1765.15, 1766.45, 1763.95, 1763.05, 1763.15]]],
+    "reference": "Buckley and Hume-Rothery (1960), Table I, peritectic arrests",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "Heating and cooling peritectic arrests at bulk alloy compositions. ESPEI has no temperature-arrest likelihood; the distinct phase compositions were not assayed. The scalar T is the authors' evaluated peritectic used only for archive indexing; P is nominal.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/405/mode/1up",
+        "snapshot_sha256": "e617f11fadb7ec35fc9aebd4061828ffe7f122b431f28f99c171b4369e0bcec0",
+        "locator": "Table I, p. 405 (article p. 3), types P_C and P_H; experimental and Results text on p. 404.",
+        "raw_table": "source-data/Buckley1960-table-I.csv",
+        "audit": "source-data/Buckley1960-liquidus.md#thermal-arrests-and-invariants",
+        "raw_rows": [5, 6, 10, 11, 13, 14, 19, 20, 22, 32, 33],
+        "curves": ["cooling", "heating", "cooling", "heating", "cooling", "heating", "cooling", "heating", "cooling", "cooling", "heating"],
+        "nominal_composition_raw_rows": [5, 6, 32, 33],
+        "reported_reproducibility_K": 2,
+        "reported_typical_supercooling_K": 1,
+        "composition_basis": "Analyzed or, when absent, synthetic (nominal) bulk at.% C divided by 100.",
+        "temperature_conversion": "Printed Ni-calibrated °C + 273.15, without a historical scale correction."
+    }
+}

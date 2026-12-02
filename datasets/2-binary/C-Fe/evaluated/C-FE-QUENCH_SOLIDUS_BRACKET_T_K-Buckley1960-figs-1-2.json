@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "QUENCH_SOLIDUS_BRACKET_T_K",
+    "conditions": {"P": 101325, "T": 1600, "X_C": [0.018, 0.018, 0.023, 0.023, 0.0435, 0.0435, 0.062, 0.062]},
+    "values": [[[1721.15, 1727.15, 1698.15, 1707.15, 1624.15, 1627.15, 1525.15, 1536.15]]],
+    "reference": "Buckley and Hume-Rothery (1960), Figs. 1–2, austenite solidus quench brackets",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "Figure readings of four anneal-and-quench intervals at approximate plotted bulk compositions. No specimen IDs or individual assays are given for the brackets. The two dilute brackets are plotted twice. The ends bound incipient liquid detection and are not two separate equilibrium points; ESPEI has no interval likelihood. Scalar T and P are archive indices only.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/404/mode/1up",
+        "snapshot_sha256": "525a1709d7f6b79d2a2f7877bec1d09efcf183258381d6f934cd6752067a2bdc",
+        "locator": "Experimental and Results text and open chevrons in Figs. 1–2, p. 404 (article p. 2).",
+        "raw_table": "source-data/Buckley1960-quench-brackets.csv",
+        "audit": "source-data/Buckley1960-liquidus.md#quench-brackets",
+        "raw_rows": [1, 1, 2, 2, 3, 3, 4, 4],
+        "bound_order_per_bracket": ["lower", "upper"],
+        "composition_basis": "Digitized bulk at.% C divided by 100.",
+        "temperature_conversion": "Digitized °C + 273.15, without a historical scale correction."
+    }
+}

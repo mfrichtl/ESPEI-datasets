@@ -61,7 +61,7 @@ distinct from the 1960 measurement adopted by Ueda.
 
 | Existing records | Findings |
 | --- | --- |
-| [Buckley–Hume-Rothery Table I FCC/liquid](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-FCC_A1-LIQUID-Buckley1960-table-I.json), enabled | One source-verified record replaces both duplicate Ban-ya replots. [The audit](Buckley1960-liquidus.md) matches all five to primary austenite liquidus arrests, checks the composition basis, and documents why the FCC endpoints remain unknown. No graphite-saturation constraint remains from this source. |
+| [Buckley–Hume-Rothery (1960), Table I and Figs. 1–2](Buckley1960-liquidus.md#complete-table-i) | 11 δ liquidus, four δ solidus, 11 FCC liquidus and six FCC solidus states on the authors' temperature scale; only one endpoint is known for each. Five FCC liquidus points retain the earlier record that replaced the duplicate Ban-ya replots. The δ–γ, peritectic and graphite eutectic arrests, four FCC solidus quench brackets and evaluated peritectic are disabled. No graphite-saturation data. |
 | [Ban-ya 1970 legacy Table III](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-FCC_A1-GRAPHITE-LIQUID-banya1970.json), enabled | Confirmed atom ratio substituted for atomic mole fraction, two rows for the 1153 °C eutectic, and 1766.16 instead of 1766.15 K at 1493 °C. The [disabled source-checked transcription](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-BCC_A2-FCC_A1-GRAPHITE-LIQUID-Banya1970-table-III-evaluated.json) fixes encoding and retains unknown liquid compositions. Table III is an FCC-field evaluation that reuses Benz–Elliott; it supplies no independent liquid assays. |
 | [Benz–Elliott Table IV solidus](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-FCC_A1-LIQUID-Benz1961-table-IV.json), enabled | The [primary audit](Benz1961-austenite-solidus.md#table-iv-diffusion-couples) records 19 accepted FCC solidus assays with unknown liquid endpoints and archives two rejected cells separately. Cooled section assays are not liquid compositions. |
 | [Chicco–Thorpe (1982, 1983)](Chicco1982-1983-austenite-boundaries.md), three enabled and four disabled records | 13 liquidus and ten solidus DTA states, with only the observed endpoint specified at each temperature. The 1983 study repeats three 1982 solidus points encoded only under 1982. Eight graphite and ten cementite heating arrests are archived as temperature observations on bulk alloys (means 1423.65 and 1420.15 K). The eutectic compositions and other curve-derived rows remain comparison-only. |
@@ -107,8 +107,8 @@ See the [Richardson–Dennis](Richardson1953-liquid-activities.md#validation),
 
 Next recover the [historical graphite gas reference](future-sources/C-O.md#open)
 for the Table 1 reduction; see the [C–Fe checklist](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
-for Ruth–Turpin's eutectic composition assays, the remaining Buckley–Hume-Rothery
-and Adcock δ-region evidence, and Cahill et al.'s high-temperature saturation data.
+for Ruth–Turpin's eutectic composition assays, the open Adcock and 1962
+Buckley–Hume-Rothery δ-region sources, and Cahill et al.'s high-temperature saturation data.
 The checklist also tracks the independent liquid activity leads from
 Mori et al. (1967) and Shui–Polyakov–Samarin, and the sources for the
 silicon correction to the 1550 °C saturation reference.

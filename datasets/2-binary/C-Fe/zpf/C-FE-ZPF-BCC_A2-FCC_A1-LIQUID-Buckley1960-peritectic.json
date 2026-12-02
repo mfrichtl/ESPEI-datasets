@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1767.15]},
+    "values": [
+        [["BCC_A2", ["C"], [0.005]], ["FCC_A1", ["C"], [0.0075]], ["LIQUID", ["C"], [0.0247]]]
+    ],
+    "reference": "Buckley and Hume-Rothery (1960), Results, evaluated peritectic",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "Authors' diagram evaluation at 1494 °C; the phase compositions are not independent assays. This comparison shares the Table I evidence and should not be counted in addition to the measured arrests or the boundaries.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/404/mode/1up",
+        "snapshot_sha256": "525a1709d7f6b79d2a2f7877bec1d09efcf183258381d6f934cd6752067a2bdc",
+        "locator": "Results, p. 404 (article p. 2), printed delta + liquid → gamma reaction and Fig. 1.",
+        "audit": "source-data/Buckley1960-liquidus.md#thermal-arrests-and-invariants",
+        "temperature_C_as_printed": 1494,
+        "composition_at_pct_C_in_phase_order": [0.5, 0.75, 2.47],
+        "temperature_conversion": "Printed Ni-calibrated °C + 273.15, without a historical scale correction.",
+        "pressure_convention": "Nominal 101325 Pa for comparison, not a reported pressure."
+    }
+}

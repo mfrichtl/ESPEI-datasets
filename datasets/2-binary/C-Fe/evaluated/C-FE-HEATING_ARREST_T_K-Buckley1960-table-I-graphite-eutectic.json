@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "GRAPHITE", "LIQUID"],
+    "output": "HEATING_ARREST_T_K",
+    "conditions": {"P": 101325, "T": 1425.15, "X_C": [0.171]},
+    "values": [[[1425.15]]],
+    "reference": "Buckley and Hume-Rothery (1960), Table I, graphite eutectic heating arrest",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "One bulk-alloy heating arrest from a nominal 17.1 at.% C alloy. ESPEI has no temperature-arrest likelihood. The authors' 17.3 at.% liquid estimate comes from extrapolating their liquidus and was not measured in this specimen. T and P are archive indices.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/405/mode/1up",
+        "snapshot_sha256": "e617f11fadb7ec35fc9aebd4061828ffe7f122b431f28f99c171b4369e0bcec0",
+        "locator": "Table I, p. 405 (article p. 3), alloy 38, type Eg.",
+        "raw_table": "source-data/Buckley1960-table-I.csv",
+        "audit": "source-data/Buckley1960-liquidus.md#thermal-arrests-and-invariants",
+        "raw_rows": [51],
+        "nominal_composition_raw_rows": [51],
+        "composition_basis": "Synthetic (nominal) bulk at.% C divided by 100.",
+        "temperature_conversion": "Printed Ni-calibrated °C + 273.15, without a historical scale correction."
+    }
+}

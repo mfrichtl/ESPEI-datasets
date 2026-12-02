@@ -84,6 +84,9 @@ liquid–cementite solubility away from the eutectic.
   use the existing [Buckley](Buckley1960-liquidus.md) and
   [Benz](Benz1961-austenite-solidus.md) source records and the raw
   crosswalk rather than loading additional constraints from this reprint.
+  The [full Buckley audit](Buckley1960-liquidus.md#later-reprints)
+  matches Table II's temperature lineage and notes where the reported
+  carbon compositions still differ.
 - [1982 Table III](Chicco1982-table-III.csv), p. 1297 / PDF p. 5, and
   Fig. 8 give an evaluated diagram. The eight populated *Present Work*
   rows are in a [disabled record](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-CEMENTITE_D011-FCC_A1-GRAPHITE-LIQUID-Chicco1982-table-III-evaluated.json).

@@ -1,0 +1,30 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1503.05, 1581.65, 1538.85, 1491.85, 1454.95, 1472.65]},
+    "values": [
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.153]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.12]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.138]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.15]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.165]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.16]]]
+    ],
+    "reference": "Buckley and Hume-Rothery (1960), Table I, additional austenite liquidus",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "Cooling-curve liquidus arrests with primary austenite; the coexisting austenite composition was not measured. These six specimens are disjoint from the five points in the existing Buckley1960-table-I liquidus record. The paper notes that higher-carbon liquidus arrests were less sharp.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/405/mode/1up",
+        "snapshot_sha256": "e617f11fadb7ec35fc9aebd4061828ffe7f122b431f28f99c171b4369e0bcec0",
+        "locator": "Table I, p. 405 (article p. 3), type L; Results and Fig. 2 on p. 404.",
+        "raw_table": "source-data/Buckley1960-table-I.csv",
+        "audit": "source-data/Buckley1960-liquidus.md#complete-table-i",
+        "raw_rows": [48, 49, 50, 52, 53, 54],
+        "nominal_composition_raw_rows": [49, 53, 54],
+        "composition_basis": "Analyzed or, when absent, synthetic (nominal) at.% C divided by 100. The paper explicitly used synthetic compositions at 16.0 and 16.5 at.% C.",
+        "temperature_conversion": "Printed Ni-calibrated °C + 273.15, without a historical scale correction.",
+        "pressure_convention": "Nominal 101325 Pa; no per-arrest pressure reported or pressure correction applied."
+    }
+}

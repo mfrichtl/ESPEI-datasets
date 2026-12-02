@@ -1,0 +1,36 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1790.75, 1802.15, 1771.85, 1795.75, 1781.45, 1797.05, 1804.85, 1800.85, 1801.15, 1804.05, 1806.05]},
+    "values": [
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.01]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.0046]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.0211]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.0082]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.0152]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.0055]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.0019]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.005]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.003]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.0024]]],
+        [["BCC_A2", ["C"], [null]], ["LIQUID", ["C"], [0.00065]]]
+    ],
+    "reference": "Buckley and Hume-Rothery (1960), Table I, delta liquidus",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "Cooling-curve liquidus arrests with primary delta ferrite. The liquid endpoint is the alloy composition at incipient solidification; the coexisting delta composition was not measured.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/405/mode/1up",
+        "snapshot_sha256": "e617f11fadb7ec35fc9aebd4061828ffe7f122b431f28f99c171b4369e0bcec0",
+        "locator": "Table I, p. 405 (article p. 3), type L; Results and Fig. 1 on p. 404.",
+        "raw_table": "source-data/Buckley1960-table-I.csv",
+        "audit": "source-data/Buckley1960-liquidus.md#complete-table-i",
+        "raw_rows": [3, 7, 9, 12, 17, 21, 26, 30, 34, 40, 44],
+        "nominal_composition_raw_rows": [3, 30, 34],
+        "composition_basis": "Analyzed or, when absent, synthetic (nominal) at.% C divided by 100.",
+        "temperature_conversion": "Printed Ni-calibrated °C + 273.15, without a historical scale correction.",
+        "reported_liquidus_accuracy_K": [1, 2],
+        "pressure_convention": "Nominal 101325 Pa; no per-arrest pressure reported or pressure correction applied."
+    }
+}

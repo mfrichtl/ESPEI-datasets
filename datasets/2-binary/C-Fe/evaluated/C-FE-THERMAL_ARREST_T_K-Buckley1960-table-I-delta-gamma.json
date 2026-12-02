@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1"],
+    "output": "THERMAL_ARREST_T_K",
+    "conditions": {"P": 101325, "T": 1700, "X_C": [0.0046, 0.0055, 0.0019, 0.0019, 0.005, 0.003, 0.0024, 0.0024, 0.00065, 0.00065]},
+    "values": [[[1749.65, 1753.55, 1689.95, 1732.65, 1739.65, 1721.65, 1700.95, 1680.35, 1666.15, 1665.15]]],
+    "reference": "Buckley and Hume-Rothery (1960), Table I, delta–austenite thermal arrests",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "Bulk-alloy arrest temperatures, not equilibrium phase compositions. The authors warn of large hysteresis; no supported ESPEI likelihood interprets these measurements. Heating/cooling follows the printed suffix, even where the phase prefixes vary. Scalar T and P are archive indices only.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/405/mode/1up",
+        "snapshot_sha256": "e617f11fadb7ec35fc9aebd4061828ffe7f122b431f28f99c171b4369e0bcec0",
+        "locator": "Table I and Results, p. 405 (article p. 3).",
+        "raw_table": "source-data/Buckley1960-table-I.csv",
+        "audit": "source-data/Buckley1960-liquidus.md#thermal-arrests-and-invariants",
+        "raw_rows": [8, 23, 28, 29, 31, 36, 42, 43, 46, 47],
+        "curves": ["heating", "heating", "heating", "cooling", "heating", "cooling", "cooling", "heating", "cooling", "heating"],
+        "nominal_composition_raw_rows": [31, 36],
+        "composition_basis": "Analyzed or, when absent, synthetic (nominal) bulk at.% C divided by 100.",
+        "temperature_conversion": "Printed Ni-calibrated °C + 273.15, without a historical scale correction."
+    }
+}

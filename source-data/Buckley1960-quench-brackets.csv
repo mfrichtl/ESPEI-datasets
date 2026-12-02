@@ -1,0 +1,5 @@
+row,figure,lower_x_px,lower_y_px,upper_x_px,upper_y_px,bulk_C_at_pct_approx,lower_T_C_approx,upper_T_C_approx
+1,1,522,724,521,688,1.80,1448,1454
+2,1,597,857,597,804,2.30,1425,1434
+3,2,392,576,393,568,4.35,1351,1354
+4,2,480,808,479,781,6.20,1252,1263

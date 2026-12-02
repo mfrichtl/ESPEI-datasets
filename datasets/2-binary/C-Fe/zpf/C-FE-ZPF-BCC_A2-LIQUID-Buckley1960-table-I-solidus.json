@@ -1,0 +1,29 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1788.65, 1776.15, 1786.85, 1803.75]},
+    "values": [
+        [["BCC_A2", ["C"], [0.0019]], ["LIQUID", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.003]], ["LIQUID", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0024]], ["LIQUID", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00065]], ["LIQUID", ["C"], [null]]]
+    ],
+    "reference": "Buckley and Hume-Rothery (1960), Table I, delta solidus",
+    "bibtex": "BuckleyHumeRothery1960",
+    "comments": "Heating-curve solidus arrests after annealing in the delta phase. The delta endpoint is the alloy composition at incipient melting; the coexisting liquid composition was not measured.",
+    "source": {
+        "url": "https://archive.org/details/sim_iron-and-steel-institute-journal_1960-12_196_4/page/405/mode/1up",
+        "snapshot_sha256": "e617f11fadb7ec35fc9aebd4061828ffe7f122b431f28f99c171b4369e0bcec0",
+        "locator": "Table I, p. 405 (article p. 3), type S above the peritectic; experimental text and Fig. 1 on p. 404.",
+        "raw_table": "source-data/Buckley1960-table-I.csv",
+        "audit": "source-data/Buckley1960-liquidus.md#complete-table-i",
+        "raw_rows": [27, 35, 41, 45],
+        "nominal_composition_raw_rows": [35],
+        "composition_basis": "Analyzed or, when absent, synthetic (nominal) at.% C divided by 100.",
+        "temperature_conversion": "Printed Ni-calibrated °C + 273.15, without a historical scale correction.",
+        "reported_delta_solidus_accuracy_K": 2,
+        "pressure_convention": "Nominal 101325 Pa; no per-arrest pressure reported or pressure correction applied."
+    }
+}
