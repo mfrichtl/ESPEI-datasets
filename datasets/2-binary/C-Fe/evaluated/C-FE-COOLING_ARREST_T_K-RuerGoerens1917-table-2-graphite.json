@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "GRAPHITE", "LIQUID"],
+    "output": "COOLING_ARREST_T_K",
+    "conditions": {"P": 101325, "T": 1425.15, "X_C": [0.106518728756, 0.116199073351, 0.125720207534, 0.144300301435, 0.144300301435, 0.153366679422, 0.153366679422, 0.162288693408, 0.162288693408, 0.171069764224, 0.171069764224, 0.179713205464, 0.179713205464, 0.188222227662, 0.188222227662, 0.196599942264, 0.196599942264]},
+    "values": [[[1420.15, 1421.15, 1421.15, 1420.15, 1423.15, 1420.15, 1423.15, 1422.15, 1423.15, 1422.15, 1422.15, 1422.15, 1422.15, 1422.15, 1423.15, 1423.15, 1424.15]]],
+    "reference": "Ruer and Goerens (1917), Table 2, graphite-branch cooling maxima",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Maximum temperatures selected by the authors at each approximate bulk C, not individual equilibrium ties or liquid endpoints. Rows 1–3 have no printed first-solidification maximum. T is the graphite summary for indexing only. Row 10 after reheating supplies the lower graphite bracket.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "Table 2, p. 170, first solidification and after one or more reheating/cooling cycles.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#eutectic-arrests",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction.",
+        "pressure_convention": "101325 Pa nominal for thermal runs in flowing N₂; pressure was not measured and no correction is applied.",
+        "raw_rows": [1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10],
+        "observation_types": ["after reheating", "after reheating", "after reheating", "first solidification", "after reheating", "first solidification", "after reheating", "first solidification", "after reheating", "first solidification", "after reheating", "first solidification", "after reheating", "first solidification", "after reheating", "first solidification", "after reheating"],
+        "composition_basis": "Approximate bulk C. wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe."
+    }
+}

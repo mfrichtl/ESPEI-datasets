@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["CEMENTITE_D011", "FCC_A1", "GRAPHITE", "LIQUID"],
+    "output": "HEATING_ARREST_T_K",
+    "conditions": {"P": 101325, "T": 298.15, "X_C": [0.144300301435, 0.144300301435]},
+    "values": [[[1419.15, 1426.15]]],
+    "reference": "Ruer and Goerens (1917), Fig. 194 curve 1a, heating arrests",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Both upper eutectic bracket temperatures occur on the same heating curve. X_C indexes approximate bulk alloy and T is solely an archive index. These are heating arrests without endpoint assays, repeated on other curves in the study.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "Fig. 194 curve 1a and prose, p. 168; upper-bound interpretation, p. 169.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#eutectic-arrests",
+        "pressure_convention": "101325 Pa nominal for thermal runs in flowing N₂; pressure was not measured and no correction is applied.",
+        "raw_rows": ["Fig. 194 1a", "Fig. 194 1a"],
+        "observation_types": ["cementite", "graphite"],
+        "composition_basis": "Approximate bulk C. wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe.",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction."
+    }
+}

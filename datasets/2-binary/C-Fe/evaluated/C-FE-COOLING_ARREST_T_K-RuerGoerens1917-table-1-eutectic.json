@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["LIQUID"],
+    "output": "COOLING_ARREST_T_K",
+    "conditions": {"P": 101325, "T": 1418.15, "X_C": [0.125720207534, 0.125720207534, 0.162288693408, 0.162288693408, 0.144300301435, 0.144300301435, 0.144300301435, 0.144300301435, 0.162288693408, 0.162288693408]},
+    "values": [[[1405.15, 1417.15, 1413.15, 1416.15, 1399.15, 1417.15, 1393.15, 1403.15, 1403.15, 1403.15]]],
+    "reference": "Ruer and Goerens (1917), Table 1, illustrative eutectic cooling",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Onset/maximum pairs in printed row order. These demonstrate undercooling; final white/mottled/gray structure does not uniquely assign an equilibrium branch. X_C indexes approximate bulk alloy; T is the cementite summary for indexing only.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "Table 1, p. 165; cooling history in Figs. 193–195 and text, pp. 165–169.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#eutectic-arrests",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction.",
+        "pressure_convention": "101325 Pa nominal for thermal runs in flowing N₂; pressure was not measured and no correction is applied.",
+        "raw_rows": [1, 1, 2, 2, 3, 3, 4, 4, 5, 5],
+        "observation_types": ["onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum"],
+        "composition_basis": "Approximate bulk C. wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe."
+    }
+}

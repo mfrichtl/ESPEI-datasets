@@ -107,6 +107,9 @@ the eutectic point 5 °C; retain both conventions as printed. These
 values are secondary evidence or inputs to the assessment, not new
 three-phase rows or a measured liquid–cementite solvus. No compositions
 are reported in Table II.
+The [1917 primary audit](RuerGoerens1917-iron-carbon.md#eutectic-arrests)
+identifies 1146/1153 °C as the authors' upper heating bounds; their
+reported bracket midpoints are 1145/1152 °C. The pairs share evidence.
 
 Raw Table III, p. 1017 (PDF 3). Temperatures are the printed subscripts
 in K, so 298 is kept as written rather than replaced by Table I's 298.16.

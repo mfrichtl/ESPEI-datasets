@@ -154,9 +154,10 @@ numeric values were transferred from its figures.
    Fe–C evidence.
 3. **Stable versus metastable invariants:** [Chicco–Thorpe
    (1982, 1983)](Chicco1982-1983-austenite-boundaries.md) give separate
-   primary arrests and curve-derived comparisons. For independent checks,
-   recover the original Ruer–Goerens arrests and the remaining
-   Buckley–Hume-Rothery δ-region boundaries. High-temperature comparisons
+   primary arrests and curve-derived comparisons. The independent
+   [Ruer–Goerens arrests](RuerGoerens1917-iron-carbon.md#eutectic-arrests)
+   are archived; Ruth–Turpin's eutectic assays and the remaining
+   Buckley–Hume-Rothery δ-region boundaries are open. High-temperature comparisons
    include Cahill et al. (1964) and the [Shubhank–Kang
    (2014)](https://doi.org/10.1016/j.calphad.2013.12.002) evaluation.
    The latter is a model comparator, not independent liquid data.

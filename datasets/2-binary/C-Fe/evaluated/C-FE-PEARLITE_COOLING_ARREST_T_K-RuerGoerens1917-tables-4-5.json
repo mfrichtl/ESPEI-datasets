@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011", "FCC_A1"],
+    "output": "PEARLITE_COOLING_ARREST_T_K",
+    "conditions": {"P": 101325, "T": 994.15, "X_C": [0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469, 0.040514671469]},
+    "values": [[[966.15, 968.15, 963.15, 968.15, 972.15, 973.15, 975.15, 976.15, 976.15, 981.15, 977.15, 981.15, 982.15, 984.15, 988.15, 988.15, 966.15, 969.15, 973.15, 975.15, 978.15, 978.15]]],
+    "reference": "Ruer and Goerens (1917), Tables 4–5, pearlite cooling kinetics",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Observed onset/maximum pairs depend on thermal history and cooling rate. T and X_C are indexing values from the diagram pearlite point; neither is a common measured state for these runs.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "Table 4, p. 173; Table 5 and Fig. 196, p. 174.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#pearlite-and-quench-records",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction.",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "raw_rows": ["Table 4 row 1", "Table 4 row 1", "Table 4 row 2", "Table 4 row 2", "Table 4 row 3", "Table 4 row 3", "Table 4 row 4", "Table 4 row 4", "Table 4 row 5", "Table 4 row 5", "Table 4 row 6", "Table 4 row 6", "Table 4 row 7", "Table 4 row 7", "Table 4 row 8", "Table 4 row 8", "Table 5 row 1", "Table 5 row 1", "Table 5 row 2", "Table 5 row 2", "Table 5 row 3", "Table 5 row 3"],
+        "observation_types": ["onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum", "onset", "maximum"],
+        "composition_basis": "Specimen only described as approximately pearlitic. Index uses the paper’s separately estimated 0.9 wt% C. wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe."
+    }
+}

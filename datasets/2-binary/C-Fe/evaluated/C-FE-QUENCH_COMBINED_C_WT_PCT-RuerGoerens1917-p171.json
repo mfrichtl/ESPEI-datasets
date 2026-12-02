@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": [],
+    "output": "QUENCH_COMBINED_C_WT_PCT",
+    "conditions": {"P": 101325, "T": [1414.15, 1393.15], "X_C": [0.162288693408]},
+    "values": [[[1.57], [1.32]]],
+    "reference": "Ruer and Goerens (1917), p. 171, bulk combined carbon",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Wt% of the quenched bulk specimen. T is quench-start temperature, not a measured equilibrium temperature. X_C indexes the approximate 4 wt% C recipes; ledeburite was found in both samples. These bulk results do not give a local FCC composition.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "p. 171, paired water quenches described in the next-to-last paragraph.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#pearlite-and-quench-records",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction.",
+        "pressure_convention": "101325 Pa nominal for thermal runs in flowing N₂; pressure was not measured and no correction is applied.",
+        "raw_rows": ["p. 171, first specimen", "p. 171, second specimen"],
+        "composition_basis": "Nominal bulk C for indexing. wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe.",
+        "crystallization_maximum_K": 1423.15,
+        "crystallization_duration_approx_min": 7
+    }
+}

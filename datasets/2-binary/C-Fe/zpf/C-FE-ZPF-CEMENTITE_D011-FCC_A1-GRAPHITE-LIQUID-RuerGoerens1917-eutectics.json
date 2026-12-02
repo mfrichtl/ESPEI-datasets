@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["CEMENTITE_D011", "FCC_A1", "GRAPHITE", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1418.15, 1425.15]},
+    "values": [
+        [["CEMENTITE_D011", ["C"], [null]], ["FCC_A1", ["C"], [0.074423937954]], ["LIQUID", ["C"], [0.169324664952]]],
+        [["FCC_A1", ["C"], [0.057705597129]], ["GRAPHITE", ["C"], [null]], ["LIQUID", ["C"], [0.167574034655]]]
+    ],
+    "reference": "Ruer and Goerens (1917), Fig. 192 and discussion, evaluated eutectics",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Historical diagram comparisons. First row suppresses graphite; second is the stable graphite branch. Temperatures are midpoints of heating/cooling bounds. The cementite liquid composition is assigned by metallography and repeats Table 3 row 30; the graphite liquid composition is a curve intersection. FCC estimates are not local assays. Solid compound/graphite compositions are not specified as measurements.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "Fig. 192, p. 162; bracket discussion, pp. 169–170; Table 3 row 30 and p. 172; diagram endpoints, pp. 175–176.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#diagram-comparisons",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction.",
+        "pressure_convention": "101325 Pa nominal for thermal runs in flowing N₂; pressure was not measured and no correction is applied.",
+        "composition_basis": "Diagram endpoint estimates. wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe.",
+        "cooling_bounds_K": [1417.15, 1424.15],
+        "heating_bounds_K": [1419.15, 1426.15]
+    }
+}

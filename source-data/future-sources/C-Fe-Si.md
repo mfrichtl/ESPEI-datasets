@@ -1,5 +1,8 @@
 # C–Fe–Si — source checklist
 
+- [x] [Ruer–Goerens (1917), pp. 166, 168 and plate](../RuerGoerens1917-iron-carbon.md#cross-system-scope) — two paired bulk C/Si assays archived disabled with graphite and combined C. Repeatedly cooled specimens have no hot endpoint assays or isolated Si effect.
+- [ ] Heyn–Bauer (1907), “Zur Metallurgie des Roheisens,” *Stahl und Eisen* **27**, 1565–1571, 1621–1625 — [Ruer–Goerens p. 163 n. 1](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary quench and graphite formation lead for 3.12 wt% C/4.16 wt% Si. Verify original thermal and composition histories; the citing paper gives only a summary.
+
 - [ ] [Ban-ya–Matoba (1958)](https://doi.org/10.2355/tetsutohagane1955.44.6_643) — Mori (1968) [24], primary Si graphite-saturation assays alongside [Cr](C-Cr-Fe.md) and [Mn](C-Fe-Mn.md). Audit the [oxygen scope](C-Fe-O-Si.md) and compare with the independent silicon-correction references below.
 - [x] [Mori–Aketa–Ono–Sugita (1960), §IV.1](../Mori1960-graphite-saturation.md#binary-reference-and-feed) — raw 5.28 wt% C from Si-bearing feed is held because 0.11 wt% Si was assayed in the mother alloy only. The corrected 5.31 wt% C appears once under [nominal C–Fe](C-Fe.md#high-temperature-and-invariant-checks).
 - [x] [Mori–Fujimura–Kanoshima (1963), §4.1](../Mori1963-graphite-saturation.md#binary-reference-and-feed) — 0.022 wt% Si and 0.010 wt% S are feed assays. The separate corrections and final Si are unreported; the corrected saturation states belong to nominal systems, including [C–Fe](C-Fe.md#high-temperature-and-invariant-checks).

@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011", "FCC_A1"],
+    "output": "PEARLITE_BRACKET_T_K",
+    "conditions": {"P": 101325, "T": 994.15, "X_C": [0.031735682837, 0.031735682837, 0.031735682837, 0.031735682837, 0.044857799691, 0.044857799691, 0.044857799691, 0.044857799691, 0.066122614262, 0.066122614262, 0.066122614262, 0.066122614262, 0.07648147083, 0.07648147083, 0.07648147083, 0.07648147083, 0.086664162984, 0.086664162984, 0.086664162984, 0.086664162984]},
+    "values": [[[996.15, 990.15, 988.15, 993.15, 997.15, 990.15, 988.15, 993.65, 997.15, 991.15, 990.15, 994.15, 997.15, 992.15, 991.15, 994.65, 997.15, 992.15, 991.15, 994.65]]],
+    "reference": "Ruer and Goerens (1917), Table 6, pearlite brackets and midpoints",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Thermal-history-dependent brackets, cooling maxima and derived midpoints on approximate bulk alloys. Do not count midpoints or the 721 °C summary as extra observations. T is the summary for indexing only.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "Procedure, p. 174; Table 6 and summary, p. 175.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#pearlite-and-quench-records",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction.",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "raw_rows": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5],
+        "observation_types": ["heating lower limit", "cooling upper limit", "cooling maximum", "author midpoint", "heating lower limit", "cooling upper limit", "cooling maximum", "author midpoint", "heating lower limit", "cooling upper limit", "cooling maximum", "author midpoint", "heating lower limit", "cooling upper limit", "cooling maximum", "author midpoint", "heating lower limit", "cooling upper limit", "cooling maximum", "author midpoint"],
+        "composition_basis": "Approximate bulk C. wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe.",
+        "reported_midpoint_error_K": 3
+    }
+}

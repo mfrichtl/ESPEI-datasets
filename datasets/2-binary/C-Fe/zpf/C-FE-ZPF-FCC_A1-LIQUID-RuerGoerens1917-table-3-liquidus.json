@@ -1,0 +1,40 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [1751.15, 1734.15, 1719.15, 1701.15, 1682.15, 1663.15, 1644.15, 1617.15, 1599.15, 1576.15, 1538.15, 1517.15, 1488.15, 1447.15]},
+    "values": [
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.030850906119]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.041385750763]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.052598843643]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.063609766445]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.07070250637]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.084236142132]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.091089892225]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.106909049457]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.111185415124]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.122690526747]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.133225105579]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.13878971521]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.150842795298]]],
+        [["FCC_A1", ["C"], [null]], ["LIQUID", ["C"], [0.158023924457]]]
+    ],
+    "reference": "Ruer and Goerens (1917), Table 3, primary austenite liquidus",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Cooling onset of primary iron crystals on the austenite branch BC. At incipient solidification the reported bulk C represents liquid; FCC composition is unmeasured. The inherited rows and the cementite eutectic endpoint are outside this series.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "Table 3, p. 172, rows 16–29; Fig. 192, p. 162.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#primary-liquidus",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction.",
+        "pressure_convention": "101325 Pa nominal for thermal runs in flowing N₂; pressure was not measured and no correction is applied.",
+        "raw_rows": [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29],
+        "composition_basis": "wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe.",
+        "calibration_fixed_points_C": {"Sb": 630.6, "Cu": 1084, "Ni": 1451},
+        "reported_temperature_uncertainty_K": null,
+        "reported_carbon_assay_uncertainty_wt_pct": null
+    }
+}

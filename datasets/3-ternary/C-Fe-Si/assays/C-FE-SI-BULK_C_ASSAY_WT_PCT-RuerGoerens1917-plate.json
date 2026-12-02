@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "SI", "VA"],
+    "phases": [],
+    "output": "BULK_C_ASSAY_WT_PCT",
+    "conditions": {"P": 101325, "T": 298.15, "X_C": [0.103760315568, 0.136187646416], "X_SI": [0.000365224367, 0.000177569597]},
+    "values": [[[2.43, 3.28]]],
+    "reference": "Ruer and Goerens (1917), pp. 166 and 168, Figs. 197–198 and 200–201, bulk chemistry",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Two gray-iron specimens after repeated thermal cycles. The bulk C in the plate captions agrees with graphite plus combined C. Paired Si is a bulk assay; no isolated Si additions, hot phase endpoints, or equilibrium temperatures were measured for these specimens. T is solely an archive index.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "pp. 166 and 168 and separate plate (Figs. 197–198 and 200–201).",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#cross-system-scope",
+        "pressure_convention": "101325 Pa is an archive index, not measured pressure.",
+        "raw_rows": ["p. 166, Figs. 197–198", "p. 168, Figs. 200–201"],
+        "composition_basis": "Wt% bulk C and Si, balance Fe for indexing; atomic masses C 12.011, Fe 55.845, Si 28.085 g/mol.",
+        "graphite_c_wt_pct": [1.1, 1.99],
+        "combined_c_wt_pct": [1.33, 1.29],
+        "si_wt_pct": [0.02, 0.01]
+    }
+}

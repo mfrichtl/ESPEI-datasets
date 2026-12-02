@@ -1,0 +1,5 @@
+# Cu–Fe — source checklist
+
+- [ ] [Ruer–Goerens (1916 as cited), “Das System Eisen-Kupfer,” *Ferrum* **14**, starting p. 49](https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA49) — [Ruer–Goerens (1917) p. 174 n. 2](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary heat/cool bracketing lead for the Fe–Cu transformation. The Fe–C paper reuses the method without adding Cu measurements.
+- [ ] Ruer–Klesper (1914), *Ferrum* **11**, 257–261 — [citation audit](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary γ/δ lead for Cu additions. Separate any Cu-bearing runs from the [Fe](Fe.md) and [Fe–C](C-Fe.md#high-temperature-and-invariant-checks) controls and check overlap with the 1916 work.
+- [ ] [*Handbuch der Eisen- und Stahlgießerei*, vol. 1](http://delibra.bg.polsl.pl/Content/27290/bd1.pdf) — secondary bibliography locates both Ruer–Goerens and Ruer–Fick in *Ferrum*; use it to crosswalk the two “Das System Eisen-Kupfer” papers before treating numerical boundaries as separate observations.

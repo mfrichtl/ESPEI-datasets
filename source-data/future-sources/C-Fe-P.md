@@ -1,5 +1,7 @@
 # C–Fe–P — source checklist
 
+- [x] [Ruer–Goerens (1917), p. 164](../RuerGoerens1917-iron-carbon.md#cross-system-scope) — confirms the electrolytic stock specification archived under Ruer (1921) (same supplier, 0.0012 wt% C and 0.025 wt% P); no distinguishable second feed assay or final phosphorus measurements.
+
 - [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], Mori (1960) [12] and Mori (1963) [14], Eq. (8). Audit actual P assays at 1290, 1490 and 1575 °C separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [Mn](C-Fe-Mn.md)/[Si](C-Fe-Si.md) series.
 - [ ] Mori–Ogasawara–Hasegawa–Yamada (1962), *Suiyō Kaishi* **14**(8), 387–392 — Mori (1963) [3], primary P saturation lead and source for the multicomponent approximation. Check overlap with the 1960 proceedings and separate [Ni](C-Fe-Ni.md) and [Sn](C-Fe-Sn.md).
 - [ ] [Mori–Ogasawara et al. (1960), pp. 1147–1150](https://doi.org/10.2355/tetsutohagane1955.46.10_1138) — Mori [24], Table 5; verify primary 1550 °C P assays and the baseline, separately from [Ni](C-Fe-Ni.md), [S](C-Fe-S.md) and [Sn](C-Fe-Sn.md).

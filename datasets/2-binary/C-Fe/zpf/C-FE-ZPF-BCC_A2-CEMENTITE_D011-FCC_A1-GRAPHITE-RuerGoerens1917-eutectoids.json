@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011", "FCC_A1", "GRAPHITE"],
+    "output": "ZPF",
+    "broadcast_conditions": false,
+    "conditions": {"P": 101325, "T": [994.15, 1013.15]},
+    "values": [
+        [["BCC_A2", ["C"], [null]], ["CEMENTITE_D011", ["C"], [null]], ["FCC_A1", ["C"], [0.040514671469]]],
+        [["BCC_A2", ["C"], [null]], ["FCC_A1", ["C"], [0.031735682837]], ["GRAPHITE", ["C"], [null]]]
+    ],
+    "reference": "Ruer and Goerens (1917), Fig. 192 and discussion, evaluated eutectoids",
+    "bibtex": "RuerGoerens1917FeC",
+    "comments": "Historical diagram comparisons. Pearlite temperature summarizes Table 6; FCC composition is estimated from metallography. The stable eutectoid is an extrapolated intersection using the inherited graphite solvus. Ferrite composition was not measured; the diagram’s practically zero C is not an assay.",
+    "source": {
+        "url": "https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA161",
+        "scan_manifest_sha256": "db9fcfcd7f7387af7114dabf8117f26da44e9b7474fe9752464e4011a5faef03",
+        "locator": "Fig. 192, p. 162; Table 6 and text, p. 175; extrapolation, p. 176; summary, p. 177.",
+        "raw_table": "source-data/RuerGoerens1917-transcription.md",
+        "audit": "source-data/RuerGoerens1917-iron-carbon.md#diagram-comparisons",
+        "temperature_conversion": "Printed °C + 273.15; no historical scale correction.",
+        "pressure_convention": "101325 Pa is an archive index, not a measured pressure.",
+        "composition_basis": "Diagram endpoint estimates. wt% C projected to C–Fe on a mole-of-atoms basis, using 12.011 g/mol for C and 55.845 g/mol for Fe.",
+        "reported_pearlite_temperature_error_K": 3
+    }
+}
