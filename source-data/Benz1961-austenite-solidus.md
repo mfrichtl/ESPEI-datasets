@@ -96,6 +96,13 @@ Table IV is unaffected. This is a
 The separate *J. Iron Steel Inst.* discussion (1962, pp. 142–143)
 remains access-restricted; p. 888 does not verify its contents.
 
+The [June 1962 AIME exchange](Buckley1962-AIME-discussion.md) confirms
+Buckley and Hume-Rothery's objection to the conversion of Adcock's EMFs.
+Benz and Elliott bound the peritectic strictly between 1494 and 1498 °C
+in their reply. The reply has no new phase compositions; its ±1.5 °C
+refers to the uncertainty in their own data, not a stated calibration
+shift.
+
 ## Figure and system scope
 
 Figs. 1 and 6–8 show both literature points and evaluated curves;

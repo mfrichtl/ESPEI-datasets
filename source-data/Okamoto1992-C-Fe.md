@@ -90,9 +90,12 @@ from [79Sch1]. [Buckley (1960)](Buckley1960-liquidus.md#thermal-arrests-and-inva
 and [revised Elliott–Benz (1961)](Benz1961-austenite-solidus.md#august-discussion)
 remain separate evaluations (1494 and 1496 ± 2 °C respectively).
 Okamoto attributes a possible 1.5 °C high bias in the *April* Benz–Elliott
-1499 °C value to [62Buc], the AIME discussion on p. 625, a different
-locator from the 1962 *JISI* discussion. Neither correction nor equivalence
-of the two discussions has been verified.
+1499 °C value to [62Buc], the [June 1962 AIME discussion on p. 625](Buckley1962-AIME-discussion.md).
+The inspected primary page confirms the objection to the conversion
+tables but gives no size for the correction. The only 1.5 °C figure in
+the exchange is the stated ±1.5 °C uncertainty in Benz and Elliott's own
+data. Their reply gives 1494–1498 °C as an open bracket. The separate 1962
+*JISI* discussion is explicitly referenced and remains unverified.
 
 ## Structure, lattice parameters, and magnetism
 
@@ -142,7 +145,7 @@ of the two discussions has been verified.
 | --- | --- |
 | [79Sch1], [79Sch2], [84Oht], [85Gus], [79Agr] | `SchuermannSchmid1979Mixing`, `SchuermannSchmid1979PhaseLines`, `OhtaniHasebeNishizawa1984`, `Gustafson1985`, and `Agren1979FeCFeN`; model lineage only. [85Has] is the subsequent primary Hasebe paper, not another version of [84Oht]. Ågren also informs [Fe–N](future-sources/Fe-N.md); the reprinted invariant table is only Fe–C. |
 | [32Goe], [36Eps], [Hansen], [Metals], [82Kub], [86Ban], [Massalski2], [Hultgren, E/B], [Melt], [82Swa], [King1/2] | Treat as guides to earlier diagrams, unary fixed points and crystal data. [Metals] is likely the handbook already tracked via Chipman (1973); verify the exact handbook section. [King1/2] and [Melt] are shared-reference codes not expanded in the supplied Fe–C pages. They need the issue's general bibliography before assignment to editions. |
-| [14Rue]/[14Ruf], [60Buc]/[62Buc], [17Rue]/[20Rue]/[21Rue] | These are separate papers: Ruer–Klesper, Ruff–Bormann, Buckley 1960 primary and 1962 discussion, and three distinct Ruer publications; the latter share some arrests/legacy measurements. Use the [primary audit index](future-sources/C-Fe.md#high-temperature-and-invariant-checks). |
+| [14Rue]/[14Ruf], [60Buc]/[62Buc], [17Rue]/[20Rue]/[21Rue] | These are separate papers: Ruer–Klesper, Ruff–Bormann, `BuckleyHumeRothery1960` and `BuckleyHumeRothery1962AIME`, and three distinct Ruer publications; the latter share some arrests/legacy measurements. Use the [primary audit index](future-sources/C-Fe.md#high-temperature-and-invariant-checks). |
 | [59Hsu]/[59Syu], [72Yav], [68Mor], [64Sch], [68Poi] | [59Hsu] and [59Syu] have identical issue/pages with different author transliteration: one lead. [72Yav] has the same no. 3, pp. 33–40 and English starting page 24 as the 1971 vapor lead, but the year differs. [68Mor] cites 363–372 in the Kyoto volume; the supplied primary Kyoto paper is 327–344 and repeats the Japanese heats. [64Sch] prints Wegener (later Schürmann gives Wagener). [68Poi] is a reanalysis despite Okamoto's “Experimental” tag. |
 | [29Sch], [31Soh], [52Chi], [55Tur], [69Kra] | Distinct alloy series are tracked under [Al](future-sources/Al-C-Fe.md), [Mn](future-sources/C-Fe-Mn.md), [Ni](future-sources/C-Fe-Ni.md), [P](future-sources/C-Fe-P.md), and [Si](future-sources/C-Fe-Si.md). Their own assays and phase assignments are needed; the Fe–C diagrams contain no separate alloy-composition rows. |
 | [31Dun], [42Mar], [52Kit], [55Mat], [61Sch2], [63Loe], [64Bun], [66Nak], [71Wad] | The cited experiments include separate [C–Fe–O](future-sources/C-Fe-O.md), [C–Fe–S](future-sources/C-Fe-S.md), [C–Fe–Mn–S](future-sources/C-Fe-Mn-S.md), [C–Cr–Fe](future-sources/C-Cr-Fe.md), [C–Cu–Fe](future-sources/C-Cu-Fe.md), [C–Fe–Sn](future-sources/C-Fe-Sn.md), [C–Fe–Sb](future-sources/C-Fe-Sb.md), [C–Fe–Ni](future-sources/C-Fe-Ni.md), and [C–Ni](future-sources/C-Ni.md) scopes. Verify the primary assays and shared zero-addition references. |

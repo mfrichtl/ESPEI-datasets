@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "output": "PERITECTIC_BRACKET_T_K",
+    "conditions": {"P": -1, "T": -1, "X_C": [-1, -1]},
+    "values": [[[1767.15, 1771.15]]],
+    "reference": "Benz and Elliott (1962), authors' reply to Buckley and Hume-Rothery, p. 625",
+    "bibtex": "BenzElliott1962Reply",
+    "comments": "One evaluated open interval based on previously published austenite-solidus diffusion couples and Adcock thermal analysis. Neither endpoint is an independent observation, and the reply reports no revised phase compositions. The -1 condition indices denote no specified pressure, single temperature, or composition. Stock ESPEI has no interval likelihood.",
+    "source": {
+        "url": "https://www.onetunnel.org/documents/iron-and-steel-division-the-austenite-solidus-and-revised-iron-carbon-diagram-discussion-",
+        "snapshot_sha256": "e92bbb4af31ddaeb003780b98f2ba5f07747c8e7e376985ebbfc74a143b6a0ba",
+        "locator": "AIME item 224-121, June 1962, printed p. 625 / PDF p. 1, authors' reply, top of right column.",
+        "audit": "source-data/Buckley1962-AIME-discussion.md#as-printed-on-p-625",
+        "bound_order": ["lower", "upper"],
+        "bounds_inclusive": [false, false],
+        "printed_bounds_degC": [1494, 1498],
+        "temperature_conversion": "Add 273.15 to the printed degC bounds; no historical scale correction.",
+        "reaction": "delta + liquid -> gamma",
+        "related_bibtex": ["BuckleyHumeRothery1962AIME", "ElliottBenz1961Discussion", "Benz1961", "Adcock1937"]
+    }
+}

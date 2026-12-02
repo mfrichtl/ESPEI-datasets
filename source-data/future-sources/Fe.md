@@ -9,6 +9,8 @@
 
 ## Other sources
 
+- [ ] [Schaaber (1962), p. 625 and continuation](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol224.html), AIME item 224-122 — separate steel solidification discussion starting beneath the [Fe–C exchange](../Buckley1962-AIME-discussion.md#citation-and-shared-page-audit). The supplied page leaves the cited heat-transfer experiment [3] and its sample chemistry, calibration and geometry unidentified; resolve the system before extracting observations.
+- [ ] Langenberg–Pestel–Honeycutt (1961), “Grain Refinement of Steel Ingots by Solidification in a Moving Electromagnetic Field,” *Trans. Metall. Soc. AIME* **221**, starting p. 993 — original experimental study cited by Schaaber. Identify the actual alloys and separate casting/solidification measurements from possible equilibrium observations; crosswalk the [*Journal of Metals* summary](https://doi.org/10.1007/BF03378122) before counting runs.
 - [x] [Ueda–Fujimura–Mori (1975), Fig. 3](../Ueda1975-liquid-effusion.md#method-controls-and-other-systems) — nine nominal pure-liquid Fe effusion/area controls archived disabled, at 1550 and 1630 °C. They share the normalization of the [C–Fe activities](C-Fe.md#high-temperature-and-invariant-checks) and do not establish absolute vapor pressure.
 
 - [x] [Neutral Fe I levels and JANAF atomic Fe gas](../Fe-gas-spectroscopy-and-JANAF.md) — 148 Handbook levels cross-checked with Nave et al. Table 1; evaluated 1-bar gas series and Fe(l) → Fe(g) transition. No existing Hultgren record changed.
