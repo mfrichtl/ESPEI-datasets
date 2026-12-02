@@ -55,6 +55,7 @@ cross-link the queues and track only the relevant scope in each.
 - [C–Ni](C-Ni.md)
 - [C–Ni–Ti](C-Ni-Ti.md)
 - [C–O](C-O.md)
+- [Co (unary cobalt)](Co.md)
 - [Co–Fe](Co-Fe.md)
 - [Cu (unary copper)](Cu.md)
 - [Cu–Fe](Cu-Fe.md)
@@ -64,3 +65,4 @@ cross-link the queues and track only the relevant scope in each.
 - [Fe–Si](Fe-Si.md)
 - [Ni (unary nickel)](Ni.md)
 - [Sb (unary antimony)](Sb.md)
+- [Si (unary silicon)](Si.md)

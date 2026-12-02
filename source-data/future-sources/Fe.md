@@ -1,5 +1,14 @@
 # Fe — source checklist
 
+## Vapor pressure
+
+- [ ] [Desai (1986)](https://doi.org/10.1063/1.555761), §2.6 — critical evaluation and guide to the independent pure Fe pressure series; its recommended curve shares older observations. Crosswalk [89] with Ueda [9] and the [Fe–C carrier-gas lead](C-Fe.md#high-temperature-and-invariant-checks). The article's separate elemental Si evaluation is listed under [Si](Si.md).
+- [ ] [Ferguson–Nuth–Johnson (2004)](https://doi.org/10.1021/je034152w), *J. Chem. Eng. Data* **49**, 497–501 — primary Knudsen thermogravimetry, 1573–1973 K. The abstract reports systematically lower pressures than older series; recover the primary table, phase assignments and uncertainty. The [figure supplement](https://acs.figshare.com/articles/figure/Thermogravimetric_Measurement_of_the_Vapor_Pressure_of_Iron_from_1573_K_to_1973_K/3339580) does not by itself establish the full series and methods.
+- [ ] [Svyazhin–Romanovich–Rao (2016)](https://doi.org/10.1007/s11015-016-0250-6), Figs. 1–3 — recover captions and methods to separate the authors' pure Fe pressures from flux/geometry controls and literature pressure points; see [Fe–C alloy scope](C-Fe.md#high-temperature-and-invariant-checks). Their [10] Karasev–Tsemekhman–Vaisburd (1971) also covers pure [Co](Co.md) and [Cu](Cu.md).
+- [ ] [Vintaikin (1957)](https://mathnet.ru/eng/dan22561), Fig. 2 and Eq. (2) — pure FCC Fe vapor pressure; Desai [78] reanalyses this evidence. Recover the original figure for measured points instead of sampling the fitted curve. The [alloy measurements](C-Fe.md#high-temperature-and-invariant-checks) have a separate equilibration issue.
+
+## Other sources
+
 - [x] [Ueda–Fujimura–Mori (1975), Fig. 3](../Ueda1975-liquid-effusion.md#method-controls-and-other-systems) — nine nominal pure-liquid Fe effusion/area controls archived disabled, at 1550 and 1630 °C. They share the normalization of the [C–Fe activities](C-Fe.md#high-temperature-and-invariant-checks) and do not establish absolute vapor pressure.
 
 - [x] [Neutral Fe I levels and JANAF atomic Fe gas](../Fe-gas-spectroscopy-and-JANAF.md) — 148 Handbook levels cross-checked with Nave et al. Table 1; evaluated 1-bar gas series and Fe(l) → Fe(g) transition. No existing Hultgren record changed.
