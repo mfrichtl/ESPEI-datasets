@@ -12,6 +12,7 @@
 - [ ] Schenck–Frohberg–Jaspert (1965), *Arch. Eisenhüttenw.* **36**, 683–693 — Ohtani Figs. 6 and 12; get the original CH₄/H₂ activities and graphite solubilities instead of the replots. Cross-link [Co](C-Co.md#open) and [Fe](C-Fe.md#fcc-activities-and-solid-boundaries).
 - [ ] Rao–Nicholson (1963), *Trans. TMS-AIME* **227**, 1029–1030 — Ohtani Table 1/Fig. 12; verify the 1000 °C Ni endpoint and ingest the [Co–Ni continuation](C-Co-Ni.md) from the original.
 - [ ] A-7783-136 furnace temperature — recover original notebook or same-run publication to resolve 990 °C in Appendix A.33 versus 900 °C in the activity tables; do not choose one silently.
+- [ ] Witusiewicz–Biletski–Shumikhin (1988), *Metally* **4**, p. 61 — [Paek et al.](https://doi.org/10.1007/s11837-020-04487-9) [33], primary dilute liquid Ni–C partial enthalpy lead. Verify the original graphite dissolution convention, data and uncertainty; separate the [C–Fe](C-Fe.md) and [ternary calorimetry](C-Fe-Ni.md) from this control.
 
 ## Ingested (scoped)
 

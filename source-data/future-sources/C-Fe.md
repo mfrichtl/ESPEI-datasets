@@ -240,6 +240,7 @@ for the independent FCC assessment.
 - [ ] [Ågren (1979)](https://doi.org/10.1007/BF02811728) — Jacob [96]; historical solution reference and phase-diagram comparison, not primary data.
 - [ ] Gustafson (1985), *Scand. J. Metall.* **14**, 259–267 — Jacob [36] / Naraghi [4]; audit original model and data overlap before invoking derived MatCalc parameters as the original baseline.
 - [ ] [Shubhank–Kang (2014)](https://doi.org/10.1016/j.calphad.2013.12.002) — Naraghi [92]; high-temperature liquid and δ comparator, not new measurements.
+- [ ] Biletski–Witusiewicz–Shumikin (1984), *Metally* **6**, p. 40 — [Paek et al.](https://doi.org/10.1007/s11837-020-04487-9) [34] cite dilute liquid Fe–C isothermal calorimetry. Recover the primary methods, compositions, temperatures and uncertainties; verify the graphite reference and the [Fe–Ni–C](C-Fe-Ni.md) crosswalk before any conversion to liquid C. The original tables have not been verified.
 - [ ] [Bhadeshia, *Cementite* (2020; online 2019)](https://doi.org/10.1080/09506608.2018.1560984) — Bhadeshia [16]; guide to heat capacity, magnetism, and unresolved energetics. Trace reused Hallstedt and primary measurements.
 - [ ] [Jack & Jack (1973)](https://doi.org/10.1016/0025-5416(73)90055-4) — Bhadeshia [2]; map early carbide nomenclature and indexing to primary diffraction studies; check overlap with Jack (1951).
 - [ ] [Canale et al. (2008)](https://doi.org/10.1504/IJMMP.2008.022033) — Bhadeshia [30]; limitations of time–temperature parameters, not an equilibrium or additional tempering series.

@@ -13,6 +13,8 @@
 - [ ] Smith (1960), *Trans. Metall. Soc. AIME* **218**, 62 — Bradley Table 10.3; recover the original alloy and iron-standard runs and audit the change in graphite activity scale. Cross-link [C–Ni](C-Ni.md#open).
 - [ ] Wada–Wada–Elliott–Chipman (1971), *Metall. Trans.* **2**, 2199 — Bradley Table 10.4; recover independent alloy runs and verify the Fe calibration and shared evidence with the [binary reference series](C-Ni.md#open).
 - [ ] Kaufman–Nesor (1975), *Treatise on Solid State Chemistry*, vol. 5, pp. 179–232 — Bradley Table 10.5 and Ch. X; model comparison only, auditing shared binary inputs rather than adopting fitted interaction terms.
+- [ ] [Paek et al., “Thermodynamic Assessment of Liquid Fe–Ni–C Alloy Using Modified Quasichemical Model”](https://doi.org/10.1007/s11837-020-04487-9) — primary graphite-saturation assays at 1500 and 1600 °C and a pair-MQM comparator. Check assay replicates and source overlap; the calculated pair fractions and liquidus projection are not observations. Also reports [Fe–Ni melting points](Fe-Ni.md) and traces earlier calorimetry.
+- [ ] Witusiewich–Shumikhin (1993), *Rasplavy* **5**, p. 78 — Paek et al. [32], primary isothermal partial enthalpies of graphite dissolution in Fe–Ni melt. Verify original temperatures, compositions, limits and basis; keep the [C–Fe](C-Fe.md) and [C–Ni](C-Ni.md) controls and Paek's liquid-C reference conversion separate. Primary tables are unverified.
 
 ## Ingested (scoped)
 
