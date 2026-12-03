@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "VACANCY_C_BINDING_E_EV",
+    "conditions": {"T": [-1, -1], "P": -1, "X_C": [-1]},
+    "values": [[[1.0], [0.65]]],
+    "reference": "De Schepper et al. (1983), Table III and Eq. (9)",
+    "bibtex": "DeSchepper1983Vacancies",
+    "comments": "Literature-derived binding assumptions used in the three-state positron model, not primary fitted bulk thermochemistry. Archive condition indices do not represent a thermodynamic state. Positive binding lowers pair energy relative to the isolated vacancy and interstitial C.",
+    "source": {
+        "doi": "10.1103/PhysRevB.27.5257",
+        "snapshot_sha256": "512e5645d585690b203302e708d3880dd9b8ed364b3af8e889d2a67c3689a836",
+        "locator": "p. 5264 (PDF p. 8), Table III, Eq. (9) and discussion",
+        "audit": "source-data/DeSchepper1983-iron-vacancies.md#specimens-trapping-and-related-fec-evidence",
+        "magnetic_limits_in_order": ["fully ordered ferromagnetic", "paramagnetic"],
+        "reported_plus_minus_eV_per_pair": [0.1, 0.05],
+        "basis": "eV per one interstitial C–Fe-site monovacancy pair"
+    }
+}

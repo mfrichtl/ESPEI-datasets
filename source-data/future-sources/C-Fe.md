@@ -61,6 +61,13 @@ for the independent FCC assessment.
 - [ ] Petrova–Lapshina–Shvartsman (1958), *Dokl. Akad. Nauk SSSR* **121**, 1021–1024 — Okamoto [58Pet], ferrite solubility plotted near the graphite solvus. Verify the gas buffer/reference and whether graphite or carbide actually coexisted before using the primary series.
 - [ ] Swartz (1967), *Trans. Metall. Soc. AIME* **239**, 68–75 — Okamoto [67Swa] cites it under the graphite solvus but its title concerns cementite precipitates. Recover the original method and phase identification and check overlap with Swartz (1969) before assigning any solvus.
 
+## Carbon–vacancy trapping
+
+- [x] [De Schepper et al. (1983)](../DeSchepper1983-iron-vacancies.md) — archived the Table III binding assumptions and the 750 at. ppm heating signal bracket disabled. The latter is not a tie line; the pure Fe enthalpy is tracked in [Fe](Fe.md#thermal-vacancies).
+- [ ] Johnson–Damask (1964), *Acta Metall.* **12**, 443 — De Schepper [7,21] binding/configuration lineage. Verify the original dissociation and migration partition before treating the reported binding as independent of Table III.
+- [ ] K. Masuda, Yamada Conference V proceedings (1982), and private communication — De Schepper [27,41], primary model lead. Find the printed calculation and identify which part of the adjusted PM binding input was communicated privately.
+- [ ] [Domain–Becquart–Foct (2004)](https://doi.org/10.1103/PhysRevB.69.144112) — independent C and N defect calculations in α-Fe. Verify the reference defects, binding sign, geometry and magnetic state; audit the N results separately in [Fe–N](Fe-N.md).
+
 ## High-temperature and invariant checks
 
 - [ ] Wünning (1960), Dr.-Ing. thesis, TU Berlin — Scheil (1961) title-page note; seek original run details (especially the pure-CO melting assignments) or correction of the published equations. Do not count same-apparatus thesis runs twice.

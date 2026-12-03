@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "VACANCY_FORMATION_H",
+    "conditions": {"T": [-1, -1, -1], "P": -1, "X_FE": [1.0]},
+    "values": [[[172708.74450072492], [192970.66424662003], [169814.18453702563]]],
+    "reference": "De Schepper et al. (1983), Sections III A–B, Table III and Appendix A",
+    "bibtex": "DeSchepper1983Vacancies",
+    "comments": "Inferred isolated Fe-site monovacancy formation enthalpies, unsupported by stock ESPEI. Three archive positions index distinct reductions, not identical states or observations at a specified T. The third row reuses the first row's data. No independently determined formation entropy.",
+    "source": {
+        "doi": "10.1103/PhysRevB.27.5257",
+        "snapshot_sha256": "512e5645d585690b203302e708d3880dd9b8ed364b3af8e889d2a67c3689a836",
+        "audit": "source-data/DeSchepper1983-iron-vacancies.md#primary-enthalpy-inferences",
+        "locator": "pp. 5262, 5264–5265 and 5268 (PDF pp. 6, 8–9 and 12)",
+        "basis": "J/mol of Fe-site vacancies relative to Fe retained in the bulk reservoir; not per mole of sample",
+        "ev_per_defect_to_j_per_mol": 96485.33212331002,
+        "rows": [
+            {"label": "preferred-paramagnetic", "value_eV": 1.79, "reported_plus_minus_eV": 0.10, "reported_plus_minus_J_per_mol_vacancies": 9648.533212331002, "specimen": "very pure, carbon at most 1 atomic ppm", "signal_support_K": [1043, 1183], "method": "two-state positron trapping; Table III"},
+            {"label": "fully-ordered-limit", "value_eV": 2.0, "reported_plus_minus_eV": 0.2, "reported_plus_minus_J_per_mol_vacancies": 19297.066424662004, "specimen": "50 atomic ppm bulk carbon nominal", "signal_support_K": [940, 1043], "method": "three-state positron trapping with assumed C–vacancy binding; Table III and Eq. (4)"},
+            {"label": "alternative-paramagnetic", "value_eV": 1.76, "reported_plus_minus_eV": 0.10, "reported_plus_minus_J_per_mol_vacancies": 9648.533212331002, "specimen": "same pure specimen and signal as first row", "signal_support_K": [1043, 1183], "method": "alternative parameter set (i), Appendix A"}
+        ],
+        "pressure": "No specimen thermodynamic pressure reported; exterior furnace tube vacuum was approximately 1e-6 Torr."
+    }
+}

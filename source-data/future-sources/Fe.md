@@ -1,5 +1,22 @@
 # Fe — source checklist
 
+## Thermal vacancies
+
+- [x] [De Schepper et al. (1983)](../DeSchepper1983-iron-vacancies.md) — paramagnetic α and fully ordered Fe-site formation-enthalpy inferences archived disabled, including the correlated alternate fit. No independent formation entropy or direct δ measurement.
+- [ ] Schulte–Campbell–Jackman (1978), *Appl. Phys.* **16**, 29 — De Schepper [47], Fig. 2, primary near-melting δ signal. Check whether trapping saturated and recover its calibration before using the line-shape ratio or estimating a vacancy fraction.
+- [ ] [Matter–Winter–Triftshäuser (1979)](https://doi.org/10.1007/BF00885934) — De Schepper [23], primary high-temperature positron series. Verify the δ trace, phase assignments, saturation and trapping-rate assumptions.
+- [ ] Schaefer et al. (1977), *Scr. Metall.* **11**, 803 — De Schepper [15], primary Doppler-wing study. Verify the measured phases and trace the theoretical ferromagnetic extrapolation separately.
+- [ ] Maier et al. (1978), *J. Nucl. Mater.* **69–70**, 589 — De Schepper [25], primary Doppler-wing study. Check specimens and the use of a common α/γ formation enthalpy.
+- [ ] [Kim–Buyers (1978)](https://doi.org/10.1088/0305-4608/8/5/001) — De Schepper [24], primary α/γ positron evidence. Check impurity trapping, detrapping and the original reduction before pooling the α estimate.
+- [ ] H. H. Potter (1934), *Proc. R. Soc. A* **146**, 362 — De Schepper [36], Fig. 3 replot. Recover the primary reduced magnetization and its temperature coverage; the dashed Brillouin curve is a model.
+- [ ] [Li–Fu–Schneider (2021)](https://doi.org/10.1103/PhysRevB.104.104406) — primary DFT and magnetic Monte Carlo for BCC/FCC Fe and [Ni](Ni.md). Audit magnetic free energy, vibrational entropy and PM extrapolation; Table IV repeats De Schepper's enthalpies.
+- [ ] [Sandberg et al. (2015)](https://doi.org/10.1103/PhysRevB.92.184102) — primary BCC spin-disorder calculations. Separate vacancy formation from migration and compare predictions across the Curie region.
+- [ ] Hettich–Mehrer–Maier (1977), *Scr. Metall.* **11**, 795 — De Schepper [18], primary self-diffusion measurements. Recover temperature coverage and tracer observables; diffusion does not isolate formation entropy.
+- [ ] De Schepper–Knuyt–Stals (1983), *J. Phys. Chem. Solids* **44**, 171 — De Schepper [19], diffusion reanalysis. Trace reused measurements before assigning any independent constraint.
+- [ ] [Schaefer (1987)](https://doi.org/10.1002/pssa.2211020104) — review, trace newer high-temperature measurements and distinguish reused Schaefer and Maier signals from independent evidence.
+- [ ] [Obaied–Roslyakova–To Baben (2022)](https://doi.org/10.1038/s41598-022-16926-5) — CALPHAD model comparison for separating explicit vacancy and vacancy-free heat capacity. Its case studies do not calibrate Fe.
+- [ ] [Maier et al. (1979)](https://doi.org/10.1080/01418617908234869) — De Schepper [45], primary refractory-metal positron study. Its V/Nb/Ta/Mo/W prefactors motivate the assumed Fe range; they are not independent Fe measurements or formation entropies.
+
 ## Vapor pressure
 
 - [ ] [Desai (1986)](https://doi.org/10.1063/1.555761), §2.6 — critical evaluation and guide to the independent pure Fe pressure series; its recommended curve shares older observations. Crosswalk [89] with Ueda [9] and the [Fe–C carrier-gas lead](C-Fe.md#high-temperature-and-invariant-checks). The article's separate elemental Si evaluation is listed under [Si](Si.md).

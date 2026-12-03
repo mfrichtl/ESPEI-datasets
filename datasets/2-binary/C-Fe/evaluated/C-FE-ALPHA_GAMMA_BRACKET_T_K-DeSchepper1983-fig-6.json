@@ -1,0 +1,19 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1"],
+    "output": "ALPHA_GAMMA_BRACKET_T_K",
+    "conditions": {"T": -1, "P": -1, "X_C": [0.000750, 0.000750]},
+    "values": [[[1160, 1170]]],
+    "reference": "De Schepper et al. (1983), Section III C and Figure 6",
+    "bibtex": "DeSchepper1983Vacancies",
+    "comments": "Reported interval of the positron line-shape drop on heating, interpreted by authors as the alpha-to-gamma transition. Both bounds refer to one bulk specimen. No phase-specific assay, thermodynamic pressure, or stock interval likelihood.",
+    "source": {
+        "doi": "10.1103/PhysRevB.27.5257",
+        "snapshot_sha256": "512e5645d585690b203302e708d3880dd9b8ed364b3af8e889d2a67c3689a836",
+        "locator": "p. 5265 (PDF p. 9), Section III C and Figure 6",
+        "audit": "source-data/DeSchepper1983-iron-vacancies.md#specimens-trapping-and-related-fec-evidence",
+        "bound_order": ["lower", "upper"],
+        "basis": "Kelvin, as printed; nominal 750 atomic ppm bulk C, divided by 1e6; no phase compositions"
+    }
+}
