@@ -1,0 +1,46 @@
+{
+    "disabled": true,
+    "components": [
+        "ZN",
+        "VA"
+    ],
+    "phases": [
+        "HCP_A3"
+    ],
+    "output": "POSITRON_TOTAL_RATE_FRACTIONAL_DECREASE",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_ZN": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.025
+            ]
+        ]
+    ],
+    "reference": "Stott–West (1978), Table 3, Zn",
+    "bibtex": "Stott1978PositronTemperature",
+    "comments": "Reported Eq. (30) prediction; related to Tables 1–2 and Table 3 inputs, and unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/4/015",
+        "snapshot_sha256": "c7d5a0543745dba33918a6c83c77cacb83867983eeb4bac4ed2174764cedac18",
+        "audit": "source-data/Stott1978-positron-temperature.md#table-3",
+        "locator": "Table 3, p. 648 (PDF p. 15), Zn",
+        "transcription": "source-data/Stott1978-table-3.csv",
+        "pressure": "Unreported; P = -1 is an archive index.",
+        "specimen": "Nominal pure element; phase labeled from its ordinary crystal structure.",
+        "temperature_interval_K": [
+            100,
+            300
+        ],
+        "temperature": "T = -1 indexes the interval; no point temperature is implied.",
+        "kind": "calculated model comparison",
+        "basis": "Dimensionless minus fractional change in total annihilation rate (percent divided by 100); positive indicates a decrease on heating.",
+        "method": "Eq. (30) uses the independent-particle core decrease (Table 2), the valence decrease and measured inputs (Table 3).",
+        "valence_rate_fractional_decrease": 0.017
+    }
+}

@@ -1,5 +1,12 @@
 # In — source checklist
 
+- [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K tetragonal rate changes and directional inputs archived disabled. The large vibrational contribution depends on a single displacement source.
+- [ ] [Field (1976)](https://doi.org/10.1088/0305-4608/6/5/001) — [Stott–West Table 1i](../Stott1978-positron-temperature.md#table-1), primary candidate for In displacements; verify directions and the reported near-isotropy relative to the expansion data.
+- [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to separate In basal and axial expansion observations.
+- [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide to the In reference spacing; reconcile the tetragonal cell and shortest-neighbor conventions.
+- [ ] [Yokoyama et al. (1977)](https://doi.org/10.1080/14786437708232642) — [Stott–West Table 1a](../Stott1978-positron-temperature.md#table-1), evaluated In radius; trace liquid data and model conventions before reuse.
+- [ ] [Manninen et al. (1975)](https://doi.org/10.1103/PhysRevB.12.4012) — [Stott–West Table 3](../Stott1978-positron-temperature.md#table-3), source guide to the unmarked In rate and angular fraction. The separate observed change is privately communicated by Fellows.
+
 - [ ] Guelph Doppler study of In to melting — [Schulte–Campbell–Gingerich (1976), §2](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) credits refs. 10–11 collectively. Locate the primary In spectrum series and check overlap with the threshold compilation; ref. 11 concerns Cd.
 - [ ] [Triftshäuser (1975)](https://doi.org/10.1103/PhysRevB.12.4634) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [8], angular-correlation calibrant. Check which In observations and solid-phase baseline underlie Table 1; blank diffusion and dilation columns are not zero values.
 

@@ -1,0 +1,51 @@
+{
+    "disabled": true,
+    "components": [
+        "CD",
+        "VA"
+    ],
+    "phases": [
+        "HCP_A3"
+    ],
+    "output": "POSITRON_CORE_RATE_FRACTIONAL_DECREASE",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_CD": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.127
+            ]
+        ]
+    ],
+    "reference": "Stott–West (1978), Table 2, Cd",
+    "bibtex": "Stott1978PositronTemperature",
+    "comments": "Calculated independent-particle core-rate comparison; unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/4/015",
+        "snapshot_sha256": "c7d5a0543745dba33918a6c83c77cacb83867983eeb4bac4ed2174764cedac18",
+        "audit": "source-data/Stott1978-positron-temperature.md#table-2",
+        "locator": "Table 2, p. 646 (PDF p. 13), Cd",
+        "transcription": "source-data/Stott1978-table-2.csv",
+        "pressure": "Unreported; P = -1 is an archive index.",
+        "specimen": "Nominal pure element; phase labeled from its ordinary crystal structure.",
+        "temperature_interval_K": [
+            100,
+            300
+        ],
+        "temperature": "T = -1 indexes the interval; no point temperature is implied.",
+        "kind": "calculated model comparison",
+        "basis": "Dimensionless minus fractional change in independent-particle core annihilation rate (percent divided by 100); positive indicates a decrease on heating.",
+        "method": "Sections 3–4, Eqs. (21) and (24), using the Table 1 inputs.",
+        "contributions": {
+            "volume": 0.021,
+            "lattice": 0.031,
+            "thermal_expansion": 0.052,
+            "vibration": 0.075
+        }
+    }
+}

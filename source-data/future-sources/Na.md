@@ -1,5 +1,11 @@
 # Na — source checklist
 
+- [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K BCC free-positron rate comparisons and reused inputs archived disabled; the displacement calculation is unpublished.
+- [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to the Na expansion interval. Trace the primary lattice measurements and keep them distinct from [K](K.md).
+- [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide to the room-temperature Na spacing behind \(R_0\); recover the original lattice measurement if using it as an absolute anchor.
+- [ ] [Yokoyama et al. (1977)](https://doi.org/10.1080/14786437708232642) — [Stott–West Table 1a](../Stott1978-positron-temperature.md#table-1), evaluated core radii; verify which liquid data set the Na input before reusing it in solid-state calculations.
+- [ ] [Manninen et al. (1975)](https://doi.org/10.1103/PhysRevB.12.4012) — [Stott–West Table 3](../Stott1978-positron-temperature.md#table-3), source guide for the unmarked Na rate and angular fraction; trace both to primary measurements distinct from McKee's private interval comparison.
+
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — calorimetric vacancy model archived disabled; Table 11 contrasts related but inequivalent experimental reductions.
 - [ ] [Carpenter (1963)](https://doi.org/10.1063/1.1698851) and [Martin (1967)](https://doi.org/10.1103/PhysRev.154.571) — Kraftmakher [39,165], alternative primary calorimetric lineages. Establish the original Cp values and background subtractions; see [K](K.md) for Carpenter's companion case.
 - [ ] [Feder–Charbnau (1966)](https://doi.org/10.1103/PhysRev.149.464) — Kraftmakher [186], primary differential dilatometry. Check thermal expansion, sealed cell and the temperature scale independently of the calorimetry.

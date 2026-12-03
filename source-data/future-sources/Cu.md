@@ -7,6 +7,13 @@
 
 ## Thermal vacancies
 
+- [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 300–800 K FCC rate changes and input compilation archived disabled. Angular \(A_c\) does not calibrate the Cu Doppler signal.
+- [ ] [Jamieson–McKee–Stewart (1974)](https://doi.org/10.1007/BF00884157) — [Stott–West §4](../Stott1978-positron-temperature.md#citation-and-overlap-audit), primary Cu lifetime changes at 100–300 K and model comparator; distinct interval from Table 3. Crosswalk [Al](Al.md), [Ag](Ag.md), and [Au](Au.md).
+- [ ] [Owen–Williams (1947)](https://doi.org/10.1098/rspa.1947.0022) — [Stott–West Table 1j](../Stott1978-positron-temperature.md#table-1), primary Cu X-ray intensity study. Verify conversion to the displacement change; the printed superscript on the scan is damaged.
+- [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to Cu expansion over 300–800 K. Recover the underlying measurements.
+- [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide to the room-temperature Cu spacing used for \(R_0\). Trace the underlying lattice measurement separately from the expansion interval.
+- [ ] [Manninen et al. (1975)](https://doi.org/10.1103/PhysRevB.12.4012) — [Stott–West Table 3](../Stott1978-positron-temperature.md#table-3), source guide to the unmarked Cu reference rate. McKee's angular fraction and interval observation are privately communicated.
+
 - [x] [Schulte–Campbell–Gingerich (1976)](../Schulte1976-positron-apparatus.md) — primary Fig. 7 `Q(T)`, its \(883\pm10\) K onset, and Table 1 source comparison archived disabled; Fig. 6 instrument-response dots retained separately.
 - [ ] [Campbell–Schulte (1976)](https://doi.org/10.1016/0375-9601%2876%2990257-7) — copper short paper with the same threshold and inert-gas method; [Campbell](../Campbell1977-positron-lineshapes.md#citation-and-overlap-audit) [7]. Compare figures and specimens with the apparatus article before treating any signal as independent.
 - [ ] [MacKenzie–Eady–Gingerich (1970)](https://doi.org/10.1016/0375-9601%2870%2990138-6) — Campbell [2], primary Cu dislocation experiment behind the central fraction definition. Separate deformation and hardness from equilibrium thermal trapping; the [Al](Al.md) specimen is an alloy.

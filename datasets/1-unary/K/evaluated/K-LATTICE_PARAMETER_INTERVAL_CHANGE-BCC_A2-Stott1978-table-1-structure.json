@@ -1,0 +1,61 @@
+{
+    "disabled": true,
+    "components": [
+        "K",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "LATTICE_PARAMETER_INTERVAL_CHANGE",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_K": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.0141
+            ]
+        ]
+    ],
+    "reference": "Stott–West (1978), Table 1, K",
+    "bibtex": "Stott1978PositronTemperature",
+    "comments": "Reused interval comparison inputs with no supported stock ESPEI fit.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/4/015",
+        "snapshot_sha256": "c7d5a0543745dba33918a6c83c77cacb83867983eeb4bac4ed2174764cedac18",
+        "audit": "source-data/Stott1978-positron-temperature.md#table-1",
+        "locator": "Table 1, p. 642 (PDF p. 9), K",
+        "transcription": "source-data/Stott1978-table-1.csv",
+        "pressure": "Unreported; P = -1 is an archive index.",
+        "specimen": "Nominal pure element; phase labeled from its ordinary crystal structure.",
+        "temperature_interval_K": [
+            100,
+            300
+        ],
+        "temperature": "T = -1 indexes the interval; no point temperature is implied.",
+        "kind": "compiled model inputs",
+        "basis": "Dimensionless increase in linear lattice parameter over the interval (percent divided by 100). Value uses the first direction; all directions and changes in one Cartesian mean-square displacement (bohr²) follow as metadata.",
+        "structural_inputs": [
+            {
+                "direction": "cubic",
+                "delta_l_over_l": 0.0141,
+                "delta_l_over_l_superscript": "b",
+                "delta_mean_square_displacement_bohr2": 0.188,
+                "displacement_superscripts": [
+                    "c"
+                ]
+            }
+        ],
+        "radii_bohr": {
+            "R0_bohr": 4.36,
+            "Ra_bohr": 4.96,
+            "rc_bohr": 2.18
+        },
+        "rc_superscript": "a"
+    }
+}

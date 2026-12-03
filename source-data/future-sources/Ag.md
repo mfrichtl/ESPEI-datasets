@@ -1,5 +1,11 @@
 # Ag — source checklist
 
+- [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 300–800 K FCC rate changes and inputs archived disabled. Table 3 is attributed to McKee for all three measured quantities; overlap with published spectra has not been verified.
+- [ ] [Jamieson–McKee–Stewart (1974)](https://doi.org/10.1007/BF00884157) — [Stott–West §4](../Stott1978-positron-temperature.md#citation-and-overlap-audit), primary Ag lifetime changes at 100–300 K. Check specimen linkage to McKee's Table 3 change at higher temperatures.
+- [ ] [Killean–Lisher (1975)](https://doi.org/10.1088/0305-4608/5/6/012) — [Stott–West Table 1k](../Stott1978-positron-temperature.md#table-1), secondary Ag/[Au](Au.md)/[Pb](Pb.md) displacement evaluation. Trace the Ag X-ray/neutron observations behind the temperature dependence.
+- [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to the Ag expansion interval; trace the original lattice series independently of differential vacancy dilatometry.
+- [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide to the reference Ag spacing for \(R_0\). Trace the original lattice measurement.
+
 - [x] [Campbell (1977)](../Campbell1977-positron-lineshapes.md#silver-spectra) — Fig. 2 measured Ag spectra digitized by symbol and archived disabled. The caption gives two temperatures without a symbol key; Figs. 3–4 reuse these spectra in method comparisons.
 - [ ] P. C. Lichtenberger, *Annihilation Spectrometry of Defective Metals Using Germanium Detectors*, Waterloo PhD — [Campbell](../Campbell1977-positron-lineshapes.md#citation-and-overlap-audit) [4], window-selection method and potential primary spectra. The [Lambrecht bibliography](https://www.osti.gov/biblio/7144751) gives 1974, Campbell cites 1975; recover the title page and check figure overlap.
 - [ ] [Jackman et al. (1974)](https://doi.org/10.1088/0305-4608/4/1/001) — Campbell [5], primary multi-metal Doppler method and \(S/W\) comparator. Recover the specimen list and test whether it supplies an earlier Ag spectrum.

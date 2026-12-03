@@ -1,5 +1,12 @@
 # Zn — source checklist
 
+- [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K HCP rate changes and reused structural inputs archived disabled. The rounded Eq. (30) reconstruction and printed Zn result differ by 0.087 percentage points.
+- [ ] [Barron–Munn (1967)](https://doi.org/10.1107/S0365110X67000295) — [Stott–West Table 1f](../Stott1978-positron-temperature.md#table-1), Zn displacement analysis. Trace direction-specific primary evidence and the 100–300 K reduction.
+- [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to anisotropic Zn expansion; recover the original measurements.
+- [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide for the Zn reference spacing. Check the shortest-neighbor convention in anisotropic HCP.
+- [ ] [Yokoyama et al. (1977)](https://doi.org/10.1080/14786437708232642) — [Stott–West Table 1a](../Stott1978-positron-temperature.md#table-1), evaluated radius; distinguish inherited liquid thermodynamic inputs from solid displacement data.
+- [ ] [Manninen et al. (1975)](https://doi.org/10.1103/PhysRevB.12.4012) — [Stott–West Table 3](../Stott1978-positron-temperature.md#table-3), source guide to the unmarked rate and angular fraction. The observed interval change is from Fellows, with no identified primary record.
+
 - [ ] Seeger (1973), *Crystal Lattice Defects* **4**, p. 221 — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [19], evaluated thermal-expansion data guide underlying Eq. (4). Trace original HCP Zn data and crosswalk the later [Seeger (1991)](https://doi.org/10.1080/01418619108213945) review before comparing estimates.
 
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — stable HCP calorimetric vacancy model archived disabled, separate from Obaied's metastable FCC case.

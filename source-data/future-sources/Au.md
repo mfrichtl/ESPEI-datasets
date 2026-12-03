@@ -1,5 +1,12 @@
 # Au — source checklist
 
+- [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 300–800 K FCC rate changes and inputs archived disabled. Observed and predicted decreases differ by 3.6 percentage points.
+- [ ] [Jamieson–McKee–Stewart (1974)](https://doi.org/10.1007/BF00884157) — [Stott–West §4](../Stott1978-positron-temperature.md#citation-and-overlap-audit), primary Au lifetime changes at 100–300 K and expansion model. Check whether the specimens link to the higher-temperature McKee comparison.
+- [ ] [Killean–Lisher (1975)](https://doi.org/10.1088/0305-4608/5/6/012) — [Stott–West Table 1k](../Stott1978-positron-temperature.md#table-1), secondary Au/[Ag](Ag.md)/[Pb](Pb.md) displacement evaluation; separate diffraction measurements from the modeled Debye temperature.
+- [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to original Au expansion observations and their normalization.
+- [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide to the room-temperature Au spacing used for \(R_0\). Check the primary measurement before using an absolute lattice value.
+- [ ] [Manninen et al. (1975)](https://doi.org/10.1103/PhysRevB.12.4012) — [Stott–West Table 3](../Stott1978-positron-temperature.md#table-3), source guide for the unmarked Au rate; McKee supplies the separate angular fraction and interval change.
+
 - [ ] Guelph Doppler work on Au to 625 K — [Schulte–Campbell–Gingerich (1976), §2](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) credits refs. 10–11 collectively. Trace the underlying Au series and distinguish the precursor regime from the higher-temperature Herlach measurements.
 - [ ] [Herlach et al. (1977)](https://doi.org/10.1007/BF00900069) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [1], Au and [Cd](Cd.md) equilibrium positron measurements; also examines irradiated and quenched Au. Separate specimen histories and compare with the [Lichtenberger et al. (1975)](https://doi.org/10.1007/BF00883646) primary series [12].
 - [ ] [Triftshäuser–McGervey (1975)](https://doi.org/10.1007/BF00883748) — Schulte [7], Au angular correlation calibrant in Eq. (5). Verify the thermal-expansion baseline; compare [Ag](Ag.md), [Cu](Cu.md#thermal-vacancies), and [Dlubek et al. (1977)](https://doi.org/10.1007/BF00890723) [3] for alternative mono-/divacancy and detrapping reductions.

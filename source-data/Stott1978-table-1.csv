@@ -1,0 +1,15 @@
+element,T_low_K,T_high_K,direction,R0_bohr,Ra_bohr,rc_bohr,rc_superscript,delta_l_over_l_percent,delta_l_over_l_superscript,delta_mean_square_displacement_bohr2,displacement_superscripts
+Na,100,300,cubic,3.52,4.00,1.64,a,1.24,b,0.098,c
+K,100,300,cubic,4.36,4.96,2.18,a,1.41,b,0.188,c
+Mg,100,300,parallel_c,3.09,3.35,1.31,a,0.46,b,0.035,"d,e"
+Mg,100,300,perpendicular_c,,,,,0.43,b,0.035,"d,e"
+Zn,100,300,parallel_c,2.52,2.91,1.04,a,1.29,b,0.069,f
+Zn,100,300,perpendicular_c,,,,,0.19,b,0.019,f
+Cd,100,300,parallel_c,2.82,3.27,1.25,a,1.14,b,0.097,"d,g"
+Cd,100,300,perpendicular_c,,,,,0.32,b,0.030,"d,g"
+Al,100,300,cubic,2.71,3.00,1.08,a,0.38,b,0.020,h
+In,100,300,parallel_c,3.08,3.48,1.15,a,0.21,b,0.087,i
+In,100,300,perpendicular_c,,,,,0.67,b,0.073,i
+Cu,300,800,cubic,2.42,2.67,,,0.91,b,0.050,j
+Ag,300,800,cubic,2.73,3.02,,,1.03,b,0.071,k
+Au,300,800,cubic,2.73,3.02,,,0.75,b,0.047,k

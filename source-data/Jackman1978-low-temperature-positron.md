@@ -142,9 +142,9 @@ printed order.
 | 13–14 | [Triftshäuser–McGervey (1975)](https://doi.org/10.1007/BF00883748), Cu/[Ag](future-sources/Ag.md)/Au expansion-baseline interpretation, and [West (1973)](https://doi.org/10.1080/00018737300101299), secondary trapping review. Recover primary spectra and test the expansion assumption before using their reductions together. |
 
 The discussion's West–Stott private communication has a likely
-published counterpart in [Stott–West (1978)](https://doi.org/10.1088/0305-4608/8/4/015).
-Audit its expansion and lattice-vibration contributions before
-applying them to Fe, V or Ni. [Smedskjaer's 1982 review](https://inis.iaea.org/records/xyqbe-2nk70)
+published counterpart in [Stott–West (1978)](Stott1978-positron-temperature.md#implications-for-iron).
+Its expansion and lattice-vibration contributions do not predict
+the Doppler \(S\) of Fe, V or Ni. [Smedskjaer's 1982 review](https://inis.iaea.org/records/xyqbe-2nk70)
 cites this letter and the published Stott–West work. It is a guide
 to primary measurements and competing baseline explanations,
 not new evidence from the Jackman specimens.

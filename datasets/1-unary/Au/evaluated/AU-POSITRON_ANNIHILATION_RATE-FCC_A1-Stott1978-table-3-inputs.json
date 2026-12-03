@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_ANNIHILATION_RATE",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                8.26
+            ]
+        ]
+    ],
+    "reference": "Stott–West (1978), Table 3, Au",
+    "bibtex": "Stott1978PositronTemperature",
+    "comments": "Reused measured inputs to Eq. (30); temperature and measurement details unreported, and unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/4/015",
+        "snapshot_sha256": "c7d5a0543745dba33918a6c83c77cacb83867983eeb4bac4ed2174764cedac18",
+        "audit": "source-data/Stott1978-positron-temperature.md#table-3",
+        "locator": "Table 3, p. 648 (PDF p. 15), Au",
+        "transcription": "source-data/Stott1978-table-3.csv",
+        "pressure": "Unreported; P = -1 is an archive index.",
+        "specimen": "Nominal pure element; phase labeled from its ordinary crystal structure.",
+        "kind": "compiled measured model inputs",
+        "basis": "Total annihilation rate lambda in ns⁻¹. A_core is the dimensionless broad-component area fraction from long-slit angular distributions.",
+        "temperature": "No individual temperatures for lambda or A_core are given; T = -1 is an archive index. The printed interval applies to the changes only.",
+        "lambda_superscript": null,
+        "lambda_source": "Manninen et al. (1975), remainder in Table 3 footnote",
+        "A_core": 0.88,
+        "A_core_superscript": "b",
+        "A_core_source": "B. T. A. McKee, private communication"
+    }
+}

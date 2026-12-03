@@ -1,0 +1,48 @@
+{
+    "disabled": true,
+    "components": [
+        "IN",
+        "VA"
+    ],
+    "phases": [
+        "TETRAGONAL_A6"
+    ],
+    "output": "POSITRON_TOTAL_RATE_FRACTIONAL_DECREASE",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_IN": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.042
+            ]
+        ]
+    ],
+    "reference": "Stott–West (1978), Table 3, In",
+    "bibtex": "Stott1978PositronTemperature",
+    "comments": "Observed interval change reported via private communication; raw measurements unavailable and unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/4/015",
+        "snapshot_sha256": "c7d5a0543745dba33918a6c83c77cacb83867983eeb4bac4ed2174764cedac18",
+        "audit": "source-data/Stott1978-positron-temperature.md#table-3",
+        "locator": "Table 3, p. 648 (PDF p. 15), In",
+        "transcription": "source-data/Stott1978-table-3.csv",
+        "pressure": "Unreported; P = -1 is an archive index.",
+        "specimen": "Nominal pure element; phase labeled from its ordinary crystal structure.",
+        "temperature_interval_K": [
+            100,
+            300
+        ],
+        "temperature": "T = -1 indexes the interval; no point temperature is implied.",
+        "kind": "compiled observed comparison",
+        "basis": "Dimensionless minus fractional change in total annihilation rate (percent divided by 100); positive indicates a decrease on heating.",
+        "superscript": "a",
+        "attributed_source": "P. D. Fellows, private communication",
+        "as_printed_plus_minus_fraction": 0.005,
+        "uncertainty": "Meaning of the printed ± is unspecified; no fit weight is assigned."
+    }
+}

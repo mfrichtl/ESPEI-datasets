@@ -1,5 +1,13 @@
 # Al — source checklist
 
+- [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K FCC rate changes and model inputs archived disabled. The McKee comparison may overlap Jamieson.
+- [ ] [Jamieson–McKee–Stewart (1974)](https://doi.org/10.1007/BF00884157) — [Stott–West §4](../Stott1978-positron-temperature.md#citation-and-overlap-audit), primary Al lifetime changes and expansion model. Check lineage of the 100–300 K Table 3 comparison and separately audit [Cu](Cu.md), [Ag](Ag.md) and [Au](Au.md).
+- [ ] [James–Brindley–Wood (1929)](https://doi.org/10.1098/rspa.1929.0176) — [Stott–West Table 1h](../Stott1978-positron-temperature.md#table-1), primary Al X-ray vibration evidence; recover the original temperatures and displacement reduction.
+- [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to Al expansion, with table and underlying measurements unspecified.
+- [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide to the reference Al spacing; crosswalk the underlying lattice data before combining with expansion inputs.
+- [ ] [Yokoyama et al. (1977)](https://doi.org/10.1080/14786437708232642) — [Stott–West Table 1a](../Stott1978-positron-temperature.md#table-1), evaluated Al radius; trace the original liquid-alloy evidence behind the fitted radius.
+- [ ] [Manninen et al. (1975)](https://doi.org/10.1103/PhysRevB.12.4012) — [Stott–West Table 3](../Stott1978-positron-temperature.md#table-3), source guide to the unmarked Al angular fraction. The total rate has explicit attribution to Fellows.
+
 - [ ] [MacKenzie–Eady–Gingerich (1970)](https://doi.org/10.1016/0375-9601%2870%2990138-6) — [Campbell](../Campbell1977-positron-lineshapes.md#citation-and-overlap-audit) [2], primary dislocation response of an Al alloy and separate pure [Cu](Cu.md#thermal-vacancies). Recover the alloy composition before assigning a binary or higher-order system.
 - [ ] [Seeger (1973), *J. Phys. F* **3**, 248–294](https://doi.org/10.1088/0305-4608/3/2/003) — [apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [2], secondary review behind the quoted Al enthalpy range. Trace the original positron and expansion data separately from the [Cu](Cu.md#thermal-vacancies) baseline.
 - [ ] [Triftshäuser (1975)](https://doi.org/10.1103/PhysRevB.12.4634) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [8], primary angular-correlation calibrant in Eq. (5). Check linear expansion subtraction and solid/liquid separation; compare the [In](In.md) and [Pb](Pb.md) calibrants.
