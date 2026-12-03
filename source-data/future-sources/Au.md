@@ -1,5 +1,10 @@
 # Au — source checklist
 
+- [ ] [Herlach et al. (1977)](https://doi.org/10.1007/BF00900069) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [1], Au and [Cd](Cd.md) equilibrium positron measurements; also examines irradiated and quenched Au. Separate specimen histories and compare with the [Lichtenberger et al. (1975)](https://doi.org/10.1007/BF00883646) primary series [12].
+- [ ] [Triftshäuser–McGervey (1975)](https://doi.org/10.1007/BF00883748) — Schulte [7], Au angular correlation calibrant in Eq. (5). Verify the thermal-expansion baseline; compare [Ag](Ag.md), [Cu](Cu.md#thermal-vacancies), and [Dlubek et al. (1977)](https://doi.org/10.1007/BF00890723) [3] for alternative mono-/divacancy and detrapping reductions.
+- [ ] Au quench comparison — Schulte §4.4 names Au and Cu, but its ref. [20] is [Cu](Cu.md#thermal-vacancies) only. Identify the intended Au source before assigning a formation or migration energy.
+- [ ] Seeger, *Crystal Lattice Defects* **4**, p. 221 (1973) — Schulte [19], secondary guide to the Au dilatometric formation energy in Eq. (4). Check the primary experiments against Simmons–Balluffi and the expansion baseline in the positron work.
+
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — calorimetric vacancy model archived disabled. Tables 4, 6, 8 and 11 crosswalk slow calorimetry, dilation and resistance; the last table repeats earlier evidence.
 - [ ] [Simmons–Balluffi (1962)](https://doi.org/10.1103/PhysRev.125.862) — Kraftmakher [54], primary FCC Au differential dilatometry. Recover the microscopic and macroscopic thermal expansions and audit the melting-point extrapolation.
 - [ ] [Skelskey–Van den Sype (1974)](https://doi.org/10.1016/0038-1098(74)91357-X) — Kraftmakher [70], primary one-temperature frequency comparison. Recover the measured \(C/(\mathrm dR/\mathrm dT)\) ratio and fit assumptions; it does not independently determine \(C_p\) or \(c_v(T)\).

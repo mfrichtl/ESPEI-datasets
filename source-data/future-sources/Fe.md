@@ -3,7 +3,14 @@
 ## Thermal vacancies
 
 - [x] [De Schepper et al. (1983)](../DeSchepper1983-iron-vacancies.md) — paramagnetic α and fully ordered Fe-site formation-enthalpy inferences archived disabled, including the correlated alternate fit. No independent formation entropy or direct δ measurement.
-- [ ] Schulte–Campbell–Jackman (1978), *Appl. Phys.* **16**, 29 — De Schepper [47], Fig. 2, primary near-melting δ signal. Check whether trapping saturated and recover its calibration before using the line-shape ratio or estimating a vacancy fraction.
+- [x] [Schulte–Campbell–Jackman (1978)](../Schulte1978-positron-annihilation.md) — De Schepper [47], primary α/γ/δ line shapes, γ trapping onset and correlated γ energy estimates archived disabled. No saturation calibration or δ vacancy fraction. The [V](V.md) experiment is independent of the Fe sample.
+- [ ] [Schulte–Campbell–Gingerich (1976)](https://doi.org/10.1016/0029-554X%2876%2990012-4) — Schulte [9], primary apparatus paper. Recover thermocouple calibration, detector settings and spectrum windows for the Fe and [V](V.md) runs; verify whether the later detector used identical windows.
+- [ ] [Campbell (1977)](https://doi.org/10.1007/BF00882612) — Schulte [10], method comparator for Doppler \(S,W,D\); verify normalization and sensitivity to detector resolution for the Fe and [V](V.md) measurements.
+- [ ] [Heumann–Imm (1968)](https://doi.org/10.1016/0022-3697%2868%2990103-0) — Schulte [17], primary γ-Fe self-diffusion. Check phase range, composition and tracer regression behind \(2.95\pm0.06\) eV; the Schulte migration estimates reuse it.
+- [ ] [MacKenzie–Lichtenberger (1976)](https://doi.org/10.1007/BF00900459) — Schulte [6], precursor threshold/diffusion correlation. Trace calibration sources also used in Table 1; extrapolation to [V](V.md) and estimates for γ-Fe do not constrain δ entropy.
+- [ ] [West (1973)](https://doi.org/10.1080/00018737300101299) — Schulte [5], trapping review. Check free/trapped spectra and rate conventions before comparing with De Schepper; see the [V](V.md) series.
+- [ ] [Seeger (1975)](https://doi.org/10.1007/BF00884216) — Schulte [13], alternative model for pre-trapping self-localization. Check assumptions before attributing Fe or [V](V.md) baseline slopes to expansion.
+- [ ] Askill (1970), *Tracer Self-Diffusion Data for Metals, Alloys and Simple Oxides*, Plenum Press — Schulte [16], secondary guide to two γ-Fe activation-energy clusters. Trace the original tracer series rather than treating the compilation as new evidence.
 - [ ] [Matter–Winter–Triftshäuser (1979)](https://doi.org/10.1007/BF00885934) — De Schepper [23], primary high-temperature positron series. Verify the δ trace, phase assignments, saturation and trapping-rate assumptions.
 - [ ] Schaefer et al. (1977), *Scr. Metall.* **11**, 803 — De Schepper [15], primary Doppler-wing study. Verify the measured phases and trace the theoretical ferromagnetic extrapolation separately.
 - [ ] Maier et al. (1978), *J. Nucl. Mater.* **69–70**, 589 — De Schepper [25], primary Doppler-wing study. Check specimens and the use of a common α/γ formation enthalpy.

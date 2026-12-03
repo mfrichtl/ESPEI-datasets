@@ -86,7 +86,8 @@ literature; the present work did not measure δ.
   Different signal observables and impurity trapping make simple
   pooling inappropriate. In particular, Kim–Buyers' specimen contents
   quoted in §III E (110 O, 12 N, 10 C **weight** ppm) are not Table II.
-- Schulte et al. [47] provide the near-melting \(S\) ratio used to
+- [Schulte et al., ref. 47](Schulte1978-positron-annihilation.md#delta-iron-evidence-and-citation-overlap)
+  provide the near-melting \(S\) signal used to estimate a ratio and
   select the preferred preexponential reduction in Appendix A.
   De Schepper flags uncertainty in whether δ trapping saturated and
   does not extract an independent δ formation enthalpy.

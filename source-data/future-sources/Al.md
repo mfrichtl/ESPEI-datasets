@@ -1,5 +1,8 @@
 # Al — source checklist
 
+- [ ] [Triftshäuser (1975)](https://doi.org/10.1103/PhysRevB.12.4634) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [8], primary angular-correlation calibrant in Eq. (5). Check linear expansion subtraction and solid/liquid separation; compare the [In](In.md) and [Pb](Pb.md) calibrants.
+- [ ] Seeger, *Crystal Lattice Defects* **4**, p. 221 (1973) — Schulte [19], secondary guide to the Eq. (4) dilatometric formation energy. Audit the shared Simmons–Balluffi lineage and the unclear exception for the Al diffusion value in Table 1 note b.
+
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — FCC Al assessment and extrapolation, Figs. 2, 4, 7b, 8a, and Tables S1–S2. Separate the fitted melting-point fraction from independent measurements at other temperatures.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], SGTE reference used in Figs. 2 and 4. Trace high-temperature Cp measurements before using a vacancy-free extrapolation.
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — Obaied [6], evaluated entropy bound and high-temperature vacancy model archived disabled. Table 13 lacks a rowwise reduction crosswalk for Al.

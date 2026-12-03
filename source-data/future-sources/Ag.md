@@ -1,5 +1,9 @@
 # Ag — source checklist
 
+- [ ] [Campbell–Jackman–Schulte (1977)](https://doi.org/10.1088/0305-4608/7/10/002) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [2], primary Ag and [Ni](Ni.md#thermal-vacancies) Doppler measurements plus threshold compilation. Check which Ag value in Table 1 supersedes the earlier compilation.
+- [ ] [Triftshäuser–McGervey (1975)](https://doi.org/10.1007/BF00883748) — Schulte [7], Ag angular correlation calibrant in Eq. (5). Trace which thermal-expansion evidence was used for baseline subtraction; see [Cu](Cu.md#thermal-vacancies) and [Au](Au.md).
+- [ ] Seeger, *Fundamental Aspects of Radiation Damage in Metals*, CONF-751006-P1, p. 493 [14], and *Crystal Lattice Defects* **4**, p. 221 (1973) [19] — Schulte's secondary diffusion and formation-energy lineage. Verify the same primary Ag dilation runs are not represented again by the older Simmons–Balluffi record.
+
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — FCC Ag assessment and empty-lattice comparison, Figs. 6c–d, 7a, S1 and Tables S1–S2. Separate original DFT from fitted coefficients and inherited experimental Cp.
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-12-model-dependent-entropy-bounds) — Obaied [6], model-dependent entropy cap archived disabled. Table 6 and Fig. 52 summarize earlier dilatometry.
 - [ ] [Hehenkamp (1994)](https://doi.org/10.1016/0022-3697(94)90110-4) — Obaied [36], Kraftmakher [83], data survey and method guide. Crosswalk pure Ag observations against [Mosig et al. (1992)](https://doi.org/10.1088/0953-8984/4/6/009) (Kraftmakher [81]); its dilute-alloy scope is under [Ag–Sn](Ag-Sn.md).

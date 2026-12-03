@@ -1,0 +1,39 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_TRAPPING_THRESHOLD_T",
+    "conditions": {
+        "T": [
+            -1
+        ],
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                1280
+            ]
+        ]
+    ],
+    "reference": "Schulte–Campbell–Jackman (1978), §3, positron-trapping onset",
+    "bibtex": "Schulte1978Positron",
+    "comments": "Authors' threshold from a change in the positron signal; unsupported by stock ESPEI. Not a phase transition or a calibrated vacancy fraction. T = -1 indexes the record; threshold is the output.",
+    "source": {
+        "doi": "10.1007/BF00931417",
+        "snapshot_sha256": "79272162d0806048deaf4189846971865cec8c5761a6d69c47f8551087c421ab",
+        "pressure": "Unreported; neon carrier gas. P = -1 is an archive placeholder.",
+        "audit": "source-data/Schulte1978-positron-annihilation.md#thresholds-and-energy-comparisons",
+        "locator": "§3.1, p. 31 (PDF p. 3) and Table 1, p. 32 (PDF p. 4).",
+        "basis": "K, as printed.",
+        "reported_plus_minus_K": 25
+    }
+}

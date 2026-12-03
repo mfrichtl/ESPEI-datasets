@@ -1,0 +1,65 @@
+{
+    "disabled": true,
+    "components": [
+        "V",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_MIGRATION_H",
+    "conditions": {
+        "T": [
+            -1,
+            -1
+        ],
+        "P": -1,
+        "X_V": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                149552.26479113052
+            ],
+            [
+                119641.81183290442
+            ]
+        ]
+    ],
+    "reference": "Schulte–Campbell–Jackman (1978), Table 2, two calibrations",
+    "bibtex": "Schulte1978Positron",
+    "comments": "Correlated empirical estimates from the same threshold, not independent measurements or supported ESPEI targets. T = -1 indexes alternative reductions with no separately specified evaluation temperature.",
+    "source": {
+        "doi": "10.1007/BF00931417",
+        "snapshot_sha256": "79272162d0806048deaf4189846971865cec8c5761a6d69c47f8551087c421ab",
+        "pressure": "Unreported; neon carrier gas. P = -1 is an archive placeholder.",
+        "audit": "source-data/Schulte1978-positron-annihilation.md#thresholds-and-energy-comparisons",
+        "locator": "Table 2 and Eqs. (3)–(5), pp. 32–33 (PDF pp. 4–5).",
+        "transcription": "source-data/Schulte1978-table-2.csv",
+        "basis": "J/mol of monovacancy migration events in the indicated elemental phase.",
+        "threshold_K": 1370,
+        "threshold_plus_minus_K": 30,
+        "ev_per_event_to_j_per_mol": 96485.33212331001,
+        "q_sd_reference": {
+            "citation": "Pelleg (1974), ref. [18]",
+            "value_eV": 3.21,
+            "reported_plus_minus_eV": 0.013
+        },
+        "rows": [
+            {
+                "calibration_eq": 4,
+                "value_eV": 1.55,
+                "reported_plus_minus_eV": 0.09,
+                "reported_plus_minus_J_per_mol_events": 8683.679891097901
+            },
+            {
+                "calibration_eq": 5,
+                "value_eV": 1.24,
+                "reported_plus_minus_eV": 0.15,
+                "reported_plus_minus_J_per_mol_events": 14472.799818496504
+            }
+        ]
+    }
+}

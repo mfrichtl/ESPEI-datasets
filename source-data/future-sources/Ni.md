@@ -6,6 +6,9 @@
 
 ## Thermal vacancies
 
+- [ ] [Campbell–Jackman–Schulte (1977)](https://doi.org/10.1088/0305-4608/7/10/002) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [2], primary Ni Doppler experiment and secondary diffusion/threshold source guide. Its inferred formation energy is used in Eq. (5); separate it from primary [Ag](Ag.md) and the deformed-Ni comparison.
+- [ ] [MacKenzie et al. (1975)](https://doi.org/10.1007/BF00884225) — Schulte [4], primary positron response in deformed Ni. Check pre-trapping and the effects of deformation before comparing to the annealed Ni series.
+
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated entropy bound and vacancy model archived disabled. Tables 4, 6 and 8 reuse Glazkov [167] on different physical signals.
 - [ ] Glazkov (1987), *High Temperature* **25**, 51–57 — Kraftmakher [167], primary calorimetry, dilation and resistivity. Determine which specimens/calibrations are shared and recover each background subtraction.
 - [ ] [Neumann–Tölle (1986)](https://doi.org/10.1080/01418618608244022) — Kraftmakher [421], secondary FCC Ni diffusion reanalysis. Trace the primary data and magnetic range; a fitted activation energy includes migration.

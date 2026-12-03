@@ -1,0 +1,124 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_DOPPLER_S",
+    "conditions": {
+        "T": [
+            1192,
+            1218,
+            1247,
+            1252,
+            1271,
+            1309,
+            1341,
+            1365,
+            1378,
+            1379,
+            1412,
+            1430,
+            1443,
+            1472,
+            1478,
+            1491,
+            1517,
+            1581,
+            1614,
+            1615,
+            1649
+        ],
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.3671
+            ],
+            [
+                0.3664
+            ],
+            [
+                0.3668
+            ],
+            [
+                0.3672
+            ],
+            [
+                0.3669
+            ],
+            [
+                0.3688
+            ],
+            [
+                0.3694
+            ],
+            [
+                0.3706
+            ],
+            [
+                0.371
+            ],
+            [
+                0.3716
+            ],
+            [
+                0.372
+            ],
+            [
+                0.3726
+            ],
+            [
+                0.3732
+            ],
+            [
+                0.3757
+            ],
+            [
+                0.3754
+            ],
+            [
+                0.3759
+            ],
+            [
+                0.3786
+            ],
+            [
+                0.3801
+            ],
+            [
+                0.381
+            ],
+            [
+                0.3815
+            ],
+            [
+                0.383
+            ]
+        ]
+    ],
+    "reference": "Schulte–Campbell–Jackman (1978), Fig. 2, Fe-S-run2-gamma",
+    "bibtex": "Schulte1978Positron",
+    "comments": "Digitized measured positron signal, unsupported by stock ESPEI; not a vacancy fraction. Detector-specific scale and graphic phase annotations preserved.",
+    "source": {
+        "doi": "10.1007/BF00931417",
+        "snapshot_sha256": "79272162d0806048deaf4189846971865cec8c5761a6d69c47f8551087c421ab",
+        "pressure": "Unreported; neon carrier gas. P = -1 is an archive placeholder.",
+        "audit": "source-data/Schulte1978-positron-annihilation.md#digitization-and-phase-assignments",
+        "locator": "Fig. 2, p. 30 (PDF p. 2).",
+        "transcription": "source-data/Schulte1978-figures-2-3-pixels.csv",
+        "transcription_series": "Fe-S-run2-gamma",
+        "detector_resolution_keV_at_497_keV": 1.5,
+        "basis": "Dimensionless central area S, normalized to total peak area.",
+        "specimen": "Nominal pure Fe, VP grade, 99.95% reported; 1270 K neon anneal for 12 h.",
+        "temperature": "Figure Kelvin axis with no rescaling or assignment to individual excursions.",
+        "uncertainty": "No pointwise errors printed; marker-picking precision is not experimental uncertainty."
+    }
+}

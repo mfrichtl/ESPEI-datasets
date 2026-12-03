@@ -1,0 +1,140 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "POSITRON_DOPPLER_S",
+    "conditions": {
+        "T": [
+            288,
+            346,
+            418,
+            430,
+            435,
+            461,
+            497,
+            535,
+            564,
+            599,
+            618,
+            649,
+            684,
+            715,
+            766,
+            806,
+            818,
+            842,
+            892,
+            910,
+            941,
+            948,
+            996,
+            1022,
+            1036
+        ],
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.4369
+            ],
+            [
+                0.4382
+            ],
+            [
+                0.44
+            ],
+            [
+                0.4393
+            ],
+            [
+                0.44
+            ],
+            [
+                0.4392
+            ],
+            [
+                0.4405
+            ],
+            [
+                0.4412
+            ],
+            [
+                0.4416
+            ],
+            [
+                0.4422
+            ],
+            [
+                0.4424
+            ],
+            [
+                0.4438
+            ],
+            [
+                0.4424
+            ],
+            [
+                0.4443
+            ],
+            [
+                0.4446
+            ],
+            [
+                0.4445
+            ],
+            [
+                0.4456
+            ],
+            [
+                0.4465
+            ],
+            [
+                0.4467
+            ],
+            [
+                0.4472
+            ],
+            [
+                0.4474
+            ],
+            [
+                0.4472
+            ],
+            [
+                0.4483
+            ],
+            [
+                0.4487
+            ],
+            [
+                0.4492
+            ]
+        ]
+    ],
+    "reference": "Schulte–Campbell–Jackman (1978), Fig. 2, Fe-S-run1",
+    "bibtex": "Schulte1978Positron",
+    "comments": "Digitized measured positron signal, unsupported by stock ESPEI; not a vacancy fraction. Detector-specific scale and graphic phase annotations preserved.",
+    "source": {
+        "doi": "10.1007/BF00931417",
+        "snapshot_sha256": "79272162d0806048deaf4189846971865cec8c5761a6d69c47f8551087c421ab",
+        "pressure": "Unreported; neon carrier gas. P = -1 is an archive placeholder.",
+        "audit": "source-data/Schulte1978-positron-annihilation.md#digitization-and-phase-assignments",
+        "locator": "Fig. 2, p. 30 (PDF p. 2).",
+        "transcription": "source-data/Schulte1978-figures-2-3-pixels.csv",
+        "transcription_series": "Fe-S-run1",
+        "detector_resolution_keV_at_497_keV": 1.25,
+        "basis": "Dimensionless central area S, normalized to total peak area.",
+        "specimen": "Nominal pure Fe, VP grade, 99.95% reported; 1270 K neon anneal for 12 h.",
+        "temperature": "Figure Kelvin axis with no rescaling or assignment to individual excursions.",
+        "uncertainty": "No pointwise errors printed; marker-picking precision is not experimental uncertainty."
+    }
+}

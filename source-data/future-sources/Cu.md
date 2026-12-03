@@ -7,6 +7,10 @@
 
 ## Thermal vacancies
 
+- [ ] [Triftshäuser–McGervey (1975)](https://doi.org/10.1007/BF00883748) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [7], Cu angular correlation in the Eq. (5) calibration. Crosswalk [Ag](Ag.md) and [Au](Au.md) and check the free-positron baseline against the separate [Dlubek et al. (1977)](https://doi.org/10.1007/BF00890723) [3] treatment of detrapping and divacancies.
+- [ ] [Bourassa–Lengeler (1976)](https://doi.org/10.1088/0305-4608/6/8/003) — Schulte [20], primary quenched Cu formation/migration evidence; also listed as Kraftmakher [255]. Trace quench corrections before comparing with equilibrium data. The paper does not cover Au.
+- [ ] Seeger, *Crystal Lattice Defects* **4**, p. 221 (1973) — Schulte [19], secondary guide to the Cu dilation-based calibrant. Check whether this is the same Simmons–Balluffi series used to normalize the angular correlation data.
+
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated entropy bound and vacancy enthalpy model archived disabled. Thermal expansivity and calorimetry in Tables 4 and 6 support different reductions.
 - [ ] [Simmons–Balluffi (1963)](https://doi.org/10.1103/PhysRev.129.1533) — Kraftmakher [55], primary dilatometry; compare directly against [Hehenkamp et al. (1992)](https://doi.org/10.1103/PhysRevB.45.1998) [80]. Check purity, growth history and both temperature scales before combining.
 - [ ] [Foiles (1994)](https://doi.org/10.1103/PhysRevB.49.14930) — Kraftmakher [94], temperature-dependent vacancy free energy calculations. Compare harmonic and Monte Carlo baselines with the calorimetric reanalysis [369].
