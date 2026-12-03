@@ -1,0 +1,151 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "SECTIONED_RADIOISOTOPE_ACTIVITY",
+    "conditions": {
+        "P": -1,
+        "T": [
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310,
+            1310
+        ],
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.00178
+            ],
+            [
+                0.00225
+            ],
+            [
+                0.00837
+            ],
+            [
+                0.0094
+            ],
+            [
+                0.00807
+            ],
+            [
+                0.00589
+            ],
+            [
+                0.00444
+            ],
+            [
+                0.00943
+            ],
+            [
+                0.0256
+            ],
+            [
+                0.167
+            ],
+            [
+                0.469
+            ],
+            [
+                0.495
+            ],
+            [
+                0.242
+            ],
+            [
+                0.106
+            ],
+            [
+                0.03
+            ],
+            [
+                0.00963
+            ],
+            [
+                0.00546
+            ],
+            [
+                0.0068
+            ],
+            [
+                0.01
+            ],
+            [
+                0.00816
+            ],
+            [
+                0.00614
+            ],
+            [
+                0.00256
+            ]
+        ]
+    ],
+    "bibtex": "HerlachMaier1976IntegratedSource",
+    "reference": "Herlach and Maier (1976), Fig. 1b, p. 198 (PDF p. 2)",
+    "comments": "Sectioned relative activity, not thermodynamic activity. Stock ESPEI cannot fit this observable.",
+    "source": {
+        "doi": "10.1007/BF00920606",
+        "snapshot_sha256": "b3ab57070e1d152fbeb0239ca7c08214fbc5b05f7a9a2329e9be534419bf36e1",
+        "audit": "source-data/HerlachMaier1976-integrated-source.md",
+        "units": "arbitrary activity units (linearized from log10 axis)",
+        "basis": "22Na activity per plotted section, with the depth origin as drawn; no spike normalization.",
+        "transcription": "source-data/HerlachMaier1976-fig-1b-pixels.csv",
+        "section_center_depth_um": [
+            4.5,
+            14.0,
+            23.5,
+            34.3,
+            44.9,
+            53.9,
+            63.7,
+            73.8,
+            83.8,
+            93.8,
+            103.8,
+            113.8,
+            123.8,
+            133.9,
+            144.6,
+            154.0,
+            162.6,
+            173.0,
+            183.8,
+            193.9,
+            204.1,
+            215.1
+        ],
+        "anneal_temperature_K": 1310,
+        "anneal_duration_h": 50,
+        "measurement_temperature": "Unreported; 1310 K is the anneal condition.",
+        "pressure": "Unreported for anneal and measurement.",
+        "host_composition": "Nominal Au host; purity for this assay was not quantified."
+    }
+}

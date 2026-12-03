@@ -25,6 +25,7 @@ cross-link the queues and track only the relevant scope in each.
 - [Al–Fe](Al-Fe.md)
 - [Al–Ni](Al-Ni.md)
 - [Al–Ti](Al-Ti.md)
+- [Al–Zn](Al-Zn.md)
 - [As–C–Fe](As-C-Fe.md)
 - [Au (unary gold)](Au.md)
 - [Bi (unary bismuth)](Bi.md)

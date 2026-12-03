@@ -1,0 +1,43 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "SOURCE_CONTAMINATION_ATOM_FRACTION",
+    "conditions": {
+        "P": -1,
+        "T": 1310,
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                5e-08
+            ]
+        ]
+    ],
+    "bibtex": "HerlachMaier1976IntegratedSource",
+    "reference": "Herlach and Maier (1976), text following Fig. 1b, p. 198 (PDF p. 2)",
+    "comments": "Approximate estimate from the same profile; unsupported assay quantity in ESPEI.",
+    "source": {
+        "doi": "10.1007/BF00920606",
+        "snapshot_sha256": "b3ab57070e1d152fbeb0239ca7c08214fbc5b05f7a9a2329e9be534419bf36e1",
+        "audit": "source-data/HerlachMaier1976-integrated-source.md",
+        "units": "atom fraction",
+        "basis": "Mean impurity atoms introduced by source diffusion in the Au test; no species allocation.",
+        "qualifier": "approximately",
+        "transcription": "source-data/HerlachMaier1976-au-reported.csv",
+        "shared_evidence": "Same sectioned activity profile as Fig. 1b, not a direct chemical measurement.",
+        "anneal_temperature_K": 1310,
+        "anneal_duration_h": 50,
+        "measurement_temperature": "Unreported; 1310 K is the anneal condition.",
+        "pressure": "Unreported for anneal and measurement.",
+        "host_composition": "Nominal Au host; purity for this assay was not quantified."
+    }
+}

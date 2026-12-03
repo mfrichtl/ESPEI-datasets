@@ -213,8 +213,10 @@ vacancy formation entropy are available here.
   do not supply the missing Schaefer calibration. The low-T
   [Jackman Fe \(S\) data](Jackman1978-low-temperature-positron.md)
   are a separate apparatus and specimen.
-- **Apparatus and comparison sources:** [8] is [Herlach–Maier](https://doi.org/10.1007/BF00920606),
-  pp. 197–199 (cited as p. 199); [9] is an in-press Argonne conference
+- **Apparatus and comparison sources:** [8] is [Herlach–Maier](HerlachMaier1976-integrated-source.md#what-carries-over-to-schaefers-fe-experiment),
+  pp. 197–199 (cited as p. 199). Its sealed-disc method differs from
+  Schaefer's Fe tube and foil; the Au diffusion and Cd spectrum tests
+  do not calibrate Fe. [9] is an in-press Argonne conference
   item by Maier, Metz, Herlach and Schaefer. The same authors' 1978
   [paper in the Argonne proceedings issue](https://doi.org/10.1016/0022-3115%2878%2990284-2),
   *J. Nucl. Mater.* **69–70**, 589–592 (`Maier1978BccPositron`),

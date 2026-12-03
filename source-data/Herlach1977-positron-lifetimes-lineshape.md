@@ -239,8 +239,11 @@ aggregate fit rather than physical conditions.
   Cd/other-metal work. The thesis year is 1974 here; Campbell cites
   1975. Check shared figures and the primary 368±5 K Cd onset
   lineage: Herlach describes a rise at about 350 K and does not
-  print that threshold. [Herlach–Maier](https://doi.org/10.1007/BF00920606)
-  gives the integrated-source geometry (p. 199 is the last page).
+  print that threshold. [Herlach–Maier](HerlachMaier1976-integrated-source.md)
+  gives the integrated-source geometry (p. 199 is the last page),
+  an Au sectioning assay and a Cd source comparison; this paper is
+  its announced Cd/Au follow-up. Exact specimen or spectrum reuse
+  is unverified.
   [Crisp–MacKenzie–West](https://doi.org/10.1088/0022-3735/6/12/016)
   gives the lifetime instrumentation. [van Cittert](https://doi.org/10.1007/BF01391351)
   provides the general unfolding method, while Herlach–Ziegler is

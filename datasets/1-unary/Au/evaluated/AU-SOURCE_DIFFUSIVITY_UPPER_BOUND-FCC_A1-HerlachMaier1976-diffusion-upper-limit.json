@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "SOURCE_DIFFUSIVITY_UPPER_BOUND",
+    "conditions": {
+        "P": -1,
+        "T": 1310,
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                1e-16
+            ]
+        ]
+    ],
+    "bibtex": "HerlachMaier1976IntegratedSource",
+    "reference": "Herlach and Maier (1976), text following Fig. 1b, p. 198 (PDF p. 2)",
+    "comments": "Source-derived upper bound only; neither an Arrhenius point nor Au self-diffusion.",
+    "source": {
+        "doi": "10.1007/BF00920606",
+        "snapshot_sha256": "b3ab57070e1d152fbeb0239ca7c08214fbc5b05f7a9a2329e9be534419bf36e1",
+        "audit": "source-data/HerlachMaier1976-integrated-source.md",
+        "units": "m^2/s",
+        "basis": "Strict upper bound on the nominal NaCl source-material diffusivity in Au.",
+        "qualifier": "<",
+        "printed_value": 1e-12,
+        "printed_units": "cm^2/s",
+        "transcription": "source-data/HerlachMaier1976-au-reported.csv",
+        "shared_evidence": "Same sectioned activity profile as Fig. 1b.",
+        "anneal_temperature_K": 1310,
+        "anneal_duration_h": 50,
+        "measurement_temperature": "Unreported; 1310 K is the anneal condition.",
+        "pressure": "Unreported for anneal and measurement.",
+        "host_composition": "Nominal Au host; purity for this assay was not quantified."
+    }
+}
