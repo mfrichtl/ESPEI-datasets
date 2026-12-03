@@ -1,0 +1,51 @@
+{
+    "disabled": true,
+    "components": [
+        "CO",
+        "VA"
+    ],
+    "phases": [],
+    "output": "TRANSITION_T_CONTEXT",
+    "conditions": {
+        "T": [
+            -1,
+            -1
+        ],
+        "P": -1,
+        "X_CO": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                1388
+            ],
+            [
+                693
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), Table 1, p. 136 (PDF p. 2)",
+    "bibtex": "Matter1979Positron",
+    "comments": "Labels used by the authors; no independent thermodynamic transition target. T = -1 indexes the context rows.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#tables-and-shared-comparisons",
+        "locator": "Table 1, p. 136 (PDF p. 2)",
+        "basis": "K; contextual transition labels as printed.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "transcription": "source-data/Matter1979-table-1.csv",
+        "rows": [
+            {
+                "kind": "magnetic",
+                "structure": "FCC"
+            },
+            {
+                "kind": "structural",
+                "structure": "HCP → FCC"
+            }
+        ]
+    }
+}

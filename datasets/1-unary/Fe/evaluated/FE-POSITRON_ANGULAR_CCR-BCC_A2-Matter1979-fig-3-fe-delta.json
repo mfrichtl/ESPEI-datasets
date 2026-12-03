@@ -1,0 +1,83 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "POSITRON_ANGULAR_CCR",
+    "conditions": {
+        "T": [
+            1669,
+            1679,
+            1688,
+            1699,
+            1707,
+            1718,
+            1728,
+            1738,
+            1749,
+            1759,
+            1767
+        ],
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                118.74
+            ],
+            [
+                118.96
+            ],
+            [
+                119.35
+            ],
+            [
+                119.02
+            ],
+            [
+                118.63
+            ],
+            [
+                118.9
+            ],
+            [
+                119.32
+            ],
+            [
+                119.41
+            ],
+            [
+                119.05
+            ],
+            [
+                118.87
+            ],
+            [
+                119.55
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), Fig. 3, p. 138 (PDF p. 4), delta branch",
+    "bibtex": "Matter1979Positron",
+    "comments": "Digitized angular correlation signal, unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#digitization",
+        "locator": "Fig. 3, p. 138 (PDF p. 4), delta branch",
+        "basis": "Published normalized angular coincidence peak counts, dimensionless plotted scale; no absolute count normalization reported.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "transcription": "source-data/Matter1979-figures-1-4-pixels.csv",
+        "transcription_series": "fig-3-fe-delta",
+        "history_and_branch": "delta by the drawn steps or separate panels; pointwise scan directions unreported.",
+        "uncertainty": "Bar endpoints are digitized where drawn. Plot-picking precision is not measurement uncertainty.",
+        "evidence_group": "Matter1979-Fe-CCR"
+    }
+}

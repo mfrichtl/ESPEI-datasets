@@ -1,0 +1,248 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_ANGULAR_CCR_EXPANSION_CORRECTED",
+    "conditions": {
+        "T": [
+            1195,
+            1202,
+            1210,
+            1220,
+            1227,
+            1236,
+            1248,
+            1256,
+            1273,
+            1281,
+            1291,
+            1306,
+            1311,
+            1317,
+            1328,
+            1334,
+            1337,
+            1343,
+            1353,
+            1364,
+            1372,
+            1385,
+            1391,
+            1396,
+            1407,
+            1413,
+            1417,
+            1423,
+            1436,
+            1444,
+            1457,
+            1462,
+            1472,
+            1493,
+            1502,
+            1511,
+            1523,
+            1530,
+            1538,
+            1549,
+            1560,
+            1572,
+            1578,
+            1587,
+            1596,
+            1605,
+            1628,
+            1635,
+            1643,
+            1654,
+            1662,
+            1674
+        ],
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                101.31
+            ],
+            [
+                100.39
+            ],
+            [
+                101.73
+            ],
+            [
+                100.97
+            ],
+            [
+                101.73
+            ],
+            [
+                101.26
+            ],
+            [
+                101.31
+            ],
+            [
+                101.63
+            ],
+            [
+                101.25
+            ],
+            [
+                100.95
+            ],
+            [
+                102.24
+            ],
+            [
+                102.01
+            ],
+            [
+                101.82
+            ],
+            [
+                102.25
+            ],
+            [
+                102.3
+            ],
+            [
+                102.43
+            ],
+            [
+                102.15
+            ],
+            [
+                102.42
+            ],
+            [
+                102.6
+            ],
+            [
+                103.36
+            ],
+            [
+                102.48
+            ],
+            [
+                102.73
+            ],
+            [
+                103.14
+            ],
+            [
+                104.02
+            ],
+            [
+                104.33
+            ],
+            [
+                104.21
+            ],
+            [
+                104.07
+            ],
+            [
+                104.28
+            ],
+            [
+                104.33
+            ],
+            [
+                105.01
+            ],
+            [
+                104.96
+            ],
+            [
+                106.19
+            ],
+            [
+                106.09
+            ],
+            [
+                106.65
+            ],
+            [
+                106.47
+            ],
+            [
+                106.36
+            ],
+            [
+                107.02
+            ],
+            [
+                108.27
+            ],
+            [
+                108.02
+            ],
+            [
+                108.8
+            ],
+            [
+                109.36
+            ],
+            [
+                109.34
+            ],
+            [
+                110.38
+            ],
+            [
+                109.9
+            ],
+            [
+                110.97
+            ],
+            [
+                111.45
+            ],
+            [
+                111.73
+            ],
+            [
+                111.22
+            ],
+            [
+                111.83
+            ],
+            [
+                112.69
+            ],
+            [
+                112.24
+            ],
+            [
+                112.42
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), Fig. 4, p. 138 (PDF p. 4), gamma branch",
+    "bibtex": "Matter1979Positron",
+    "comments": "Expansion-corrected reprocessing of Fig. 3; shared evidence, unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#digitization",
+        "locator": "Fig. 4, p. 138 (PDF p. 4), gamma branch",
+        "basis": "Published normalized angular coincidence peak counts, dimensionless plotted scale; no absolute count normalization reported.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "transcription": "source-data/Matter1979-figures-1-4-pixels.csv",
+        "transcription_series": "fig-4-fe-gamma",
+        "history_and_branch": "gamma by the drawn steps or separate panels; pointwise scan directions unreported.",
+        "uncertainty": "Bar endpoints are digitized where drawn. Plot-picking precision is not measurement uncertainty.",
+        "evidence_group": "Matter1979-Fe-CCR",
+        "shared_with": "fig-3-fe-gamma"
+    }
+}

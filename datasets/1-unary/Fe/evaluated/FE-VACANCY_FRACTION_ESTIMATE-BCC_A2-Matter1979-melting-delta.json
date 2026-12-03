@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_FRACTION_ESTIMATE",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.00028
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), §2.3, pp. 138–139 (PDF pp. 4–5), melting estimate",
+    "bibtex": "Matter1979Positron",
+    "comments": "Calculated from the joint BCC formation energy and imported α-Fe entropy; no direct vacancy assay. T = -1; no exact calculation temperature specified.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#two-state-reduction-and-its-limits",
+        "locator": "§2.3, pp. 138–139 (PDF pp. 4–5), melting estimate",
+        "basis": "Dimensionless dilute monovacancy fraction in the BCC Fe parent lattice at melting.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "evidence_group": "Matter1979-Fe-CCR",
+        "reported_state": "BCC iron at melting",
+        "formation_energy_eV": 1.6,
+        "formation_entropy_over_kB": 2.1,
+        "formation_entropy_ref": 13,
+        "tau_free_s": 1.1e-10,
+        "tau_free_ref": 14,
+        "reported_trapping_rate_per_unit_fraction_per_s": 2200000000000000.0,
+        "reported_plus_minus_per_s": 1100000000000000.0
+    }
+}

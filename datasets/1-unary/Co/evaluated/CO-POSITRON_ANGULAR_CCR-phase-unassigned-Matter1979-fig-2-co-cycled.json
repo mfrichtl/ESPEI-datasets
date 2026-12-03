@@ -1,0 +1,194 @@
+{
+    "disabled": true,
+    "components": [
+        "CO",
+        "VA"
+    ],
+    "phases": [],
+    "output": "POSITRON_ANGULAR_CCR",
+    "conditions": {
+        "T": [
+            475,
+            512,
+            552,
+            591,
+            629,
+            666,
+            700,
+            734,
+            770,
+            804,
+            839,
+            872,
+            906,
+            939,
+            973,
+            1005,
+            1037,
+            1070,
+            1105,
+            1136,
+            1168,
+            1205,
+            1236,
+            1270,
+            1306,
+            1338,
+            1375,
+            1405,
+            1443,
+            1479,
+            1512,
+            1546,
+            1585,
+            1621,
+            1656,
+            1691,
+            1727
+        ],
+        "P": -1,
+        "X_CO": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                100.12
+            ],
+            [
+                100.26
+            ],
+            [
+                100.42
+            ],
+            [
+                100.44
+            ],
+            [
+                100.55
+            ],
+            [
+                101.1
+            ],
+            [
+                100.84
+            ],
+            [
+                101.54
+            ],
+            [
+                101.45
+            ],
+            [
+                102.0
+            ],
+            [
+                101.76
+            ],
+            [
+                102.09
+            ],
+            [
+                102.33
+            ],
+            [
+                102.22
+            ],
+            [
+                102.56
+            ],
+            [
+                102.66
+            ],
+            [
+                102.95
+            ],
+            [
+                103.61
+            ],
+            [
+                103.66
+            ],
+            [
+                104.18
+            ],
+            [
+                104.47
+            ],
+            [
+                105.17
+            ],
+            [
+                105.38
+            ],
+            [
+                105.83
+            ],
+            [
+                106.37
+            ],
+            [
+                107.45
+            ],
+            [
+                107.6
+            ],
+            [
+                109.07
+            ],
+            [
+                109.14
+            ],
+            [
+                110.45
+            ],
+            [
+                112.1
+            ],
+            [
+                112.38
+            ],
+            [
+                113.48
+            ],
+            [
+                114.38
+            ],
+            [
+                115.15
+            ],
+            [
+                116.42
+            ],
+            [
+                116.64
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), Fig. 2 main panel, p. 137 (PDF p. 3)",
+    "bibtex": "Matter1979Positron",
+    "comments": "Digitized angular correlation signal, unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#digitization",
+        "locator": "Fig. 2 main panel, p. 137 (PDF p. 3)",
+        "basis": "Published normalized angular coincidence peak counts, dimensionless plotted scale; no absolute count normalization reported.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "transcription": "source-data/Matter1979-figures-1-4-pixels.csv",
+        "transcription_series": "fig-2-co-cycled",
+        "history_and_branch": "Cycled scan. FCC at high T, FCC-rich or mixed/unspecified below the transformation. The source uses an extrapolated FCC expansion baseline.",
+        "uncertainty": "Bar endpoints are digitized where drawn. Plot-picking precision is not measurement uncertainty.",
+        "drawn_bars": {
+            "type": "representative only",
+            "endpoints_in_plotted_units": [
+                {
+                    "marker": 12,
+                    "upper": 102.4,
+                    "lower": 101.72
+                }
+            ]
+        }
+    }
+}

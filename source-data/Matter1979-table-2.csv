@@ -1,0 +1,10 @@
+metal,formation_eV,formation_plus_minus_eV,previous_formation_eV,previous_formation_plus_minus_eV,previous_formation_reference,self_diffusion_eV,self_diffusion_reference,self_diffusion_footnote,migration_eV
+Ni,1.55,0.05,1.58–1.63,0.05,8,2.88,"27,28",,1.3
+Ni,,,1.73,,9,,,,
+Ni,,,1.45,,9,,,,
+Co,1.34,0.07,,,,2.94,29,,1.6
+α-Fe,1.60,0.10,1.53,0.15,15,2.88,30,a,0.85
+α-Fe,,,,,,2.45,30,b,
+γ-Fe,1.40,0.15,1.54,0.15,15,2.95,31,,1.55
+γ-Fe,,,1.55,0.06,25,,,,
+γ-Fe,,,1.83,0.14,25,,,,

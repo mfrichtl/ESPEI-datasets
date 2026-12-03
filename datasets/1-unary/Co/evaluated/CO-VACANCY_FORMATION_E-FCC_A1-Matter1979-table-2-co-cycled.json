@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": [
+        "CO",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_E",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_CO": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                129290.34504523543
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), Table 2 (Co), p. 139 (PDF p. 5), and §2",
+    "bibtex": "Matter1979Positron",
+    "comments": "Reported reduction of the cycled Fig. 2 main scan, analyzed with FCC expansion; no native ESPEI likelihood. T = -1; no single evaluation temperature.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#two-state-reduction-and-its-limits",
+        "locator": "Table 2 (Co), p. 139 (PDF p. 5), and §2",
+        "basis": "J/mol of monovacancy formation events in the elemental parent lattice; effective Arrhenius energy.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "transcription": "source-data/Matter1979-table-2.csv",
+        "value_eV": 1.34,
+        "reported_plus_minus_eV": 0.07,
+        "reported_plus_minus_J_per_mol_events": 6753.973248631702,
+        "ev_per_event_to_j_per_mol": 96485.33212331001,
+        "reported_chi_squared": 1.6,
+        "free_lifetime_ref": 7,
+        "onset_about_K": 1020,
+        "saturation": "Not well defined by the observations."
+    }
+}

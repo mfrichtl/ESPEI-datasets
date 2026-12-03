@@ -1,0 +1,46 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_FORMATION_E",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                154376.53139729603
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), Table 2 (α-Fe), p. 139 (PDF p. 5), and §2",
+    "bibtex": "Matter1979Positron",
+    "comments": "Reported reduction of joint α and δ Fe, Fig. 4 lower panel; no native ESPEI likelihood. T = -1; no single evaluation temperature.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#two-state-reduction-and-its-limits",
+        "locator": "Table 2 (α-Fe), p. 139 (PDF p. 5), and §2",
+        "basis": "J/mol of monovacancy formation events in the elemental parent lattice; effective Arrhenius energy.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "transcription": "source-data/Matter1979-table-2.csv",
+        "value_eV": 1.6,
+        "reported_plus_minus_eV": 0.1,
+        "reported_plus_minus_J_per_mol_events": 9648.533212331002,
+        "ev_per_event_to_j_per_mol": 96485.33212331001,
+        "beta": 6.6,
+        "prefactor_mu_tau_exp_entropy": 2000000.0,
+        "reported_prefactor_plus_minus": 1000000.0,
+        "evidence_group": "Matter1979-Fe-CCR",
+        "as_printed_table_2_label": "α-Fe"
+    }
+}

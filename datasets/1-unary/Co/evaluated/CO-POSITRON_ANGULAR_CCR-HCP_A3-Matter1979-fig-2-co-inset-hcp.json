@@ -1,0 +1,135 @@
+{
+    "disabled": true,
+    "components": [
+        "CO",
+        "VA"
+    ],
+    "phases": [
+        "HCP_A3"
+    ],
+    "output": "POSITRON_ANGULAR_CCR",
+    "conditions": {
+        "T": [
+            499,
+            522,
+            541,
+            562,
+            584,
+            606,
+            625,
+            647,
+            664,
+            684
+        ],
+        "P": -1,
+        "X_CO": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                100.14
+            ],
+            [
+                100.3
+            ],
+            [
+                100.3
+            ],
+            [
+                100.35
+            ],
+            [
+                100.41
+            ],
+            [
+                100.47
+            ],
+            [
+                100.68
+            ],
+            [
+                100.87
+            ],
+            [
+                100.83
+            ],
+            [
+                100.93
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), Fig. 2 inset, p. 137 (PDF p. 3), below the drawn step",
+    "bibtex": "Matter1979Positron",
+    "comments": "Digitized angular correlation signal, unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#digitization",
+        "locator": "Fig. 2 inset, p. 137 (PDF p. 3), below the drawn step",
+        "basis": "Published normalized angular coincidence peak counts, dimensionless plotted scale; no absolute count normalization reported.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "transcription": "source-data/Matter1979-figures-1-4-pixels.csv",
+        "transcription_series": "fig-2-co-inset-hcp",
+        "history_and_branch": "Separate heating scan after annealing >24 h at about 650 K and cooling to ambient; nearly HCP before heating.",
+        "uncertainty": "Bar endpoints are digitized where drawn. Plot-picking precision is not measurement uncertainty.",
+        "evidence_group": "Matter1979-Co-annealed-heating-CCR",
+        "reported_eq_2_beta_shared_across_inset": 3.1,
+        "drawn_bars": {
+            "type": "individual as drawn",
+            "endpoints_in_plotted_units": [
+                {
+                    "marker": 1,
+                    "upper": 100.21,
+                    "lower": 100.07
+                },
+                {
+                    "marker": 2,
+                    "upper": 100.38,
+                    "lower": 100.24
+                },
+                {
+                    "marker": 3,
+                    "upper": 100.36,
+                    "lower": 100.24
+                },
+                {
+                    "marker": 4,
+                    "upper": 100.41,
+                    "lower": 100.29
+                },
+                {
+                    "marker": 5,
+                    "upper": 100.48,
+                    "lower": 100.35
+                },
+                {
+                    "marker": 6,
+                    "upper": 100.53,
+                    "lower": 100.41
+                },
+                {
+                    "marker": 7,
+                    "upper": 100.75,
+                    "lower": 100.6
+                },
+                {
+                    "marker": 8,
+                    "upper": 100.94,
+                    "lower": 100.8
+                },
+                {
+                    "marker": 9,
+                    "upper": 100.9,
+                    "lower": 100.78
+                },
+                {
+                    "marker": 10,
+                    "upper": 101.01,
+                    "lower": 100.87
+                }
+            ]
+        }
+    }
+}

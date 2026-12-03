@@ -1,5 +1,7 @@
 # Zn — source checklist
 
+- [ ] [Rice-Evans–Chaglar–El Khangi (1978)](https://doi.org/10.1103/PhysRevLett.40.716) — [Matter ref. 18](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary Zn low-temperature positron data. Verify specimen preparation and separate possible grain-boundary effects from thermal vacancies; related [In](In.md), [Cd](Cd.md), and [Au](Au.md) runs.
+
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K HCP rate changes and reused structural inputs archived disabled. The rounded Eq. (30) reconstruction and printed Zn result differ by 0.087 percentage points.
 - [ ] [Barron–Munn (1967)](https://doi.org/10.1107/S0365110X67000295) — [Stott–West Table 1f](../Stott1978-positron-temperature.md#table-1), Zn displacement analysis. Trace direction-specific primary evidence and the 100–300 K reduction.
 - [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to anisotropic Zn expansion; recover the original measurements.

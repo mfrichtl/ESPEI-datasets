@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_MIGRATION_E",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                149552.26479113052
+            ]
+        ]
+    ],
+    "reference": "Matter–Winter–Triftshäuser (1979), Table 2 (γ-Fe), p. 139 (PDF p. 5)",
+    "bibtex": "Matter1979Positron",
+    "comments": "As-printed rounded comparison, not an independent fit target; shares the linked formation energy and external tracer inputs. T = -1; no single evaluation temperature.",
+    "source": {
+        "doi": "10.1007/BF00885934",
+        "snapshot_sha256": "8182669858724a24d086de1d19147e37c0b0b86951fd5048e988adb4d2362b92",
+        "audit": "source-data/Matter1979-positron-angular-correlation.md#tables-and-shared-comparisons",
+        "locator": "Table 2 (γ-Fe), p. 139 (PDF p. 5)",
+        "basis": "J/mol of monovacancy migration events; difference of self-diffusion activation and fitted formation energies.",
+        "pressure": "Unreported; measurement in high-purity argon. P = -1 is an archive placeholder.",
+        "transcription": "source-data/Matter1979-table-2.csv",
+        "value_eV": 1.55,
+        "ev_per_event_to_j_per_mol": 96485.33212331001,
+        "formation_suffix": "table-2-gamma",
+        "q_sd_eV": 2.95,
+        "q_sd_refs": [
+            31
+        ],
+        "q_sd_magnetic_branch": null
+    }
+}

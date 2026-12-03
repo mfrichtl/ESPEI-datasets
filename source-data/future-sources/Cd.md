@@ -1,5 +1,7 @@
 # Cd — source checklist
 
+- [ ] [Rice-Evans–Chaglar–El Khangi (1978)](https://doi.org/10.1103/PhysRevLett.40.716) — [Matter ref. 18](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary single-crystal/polycrystal Cd comparator for grain-boundary effects. Verify grain conditions and hold apart from vacancy onset; separate [In](In.md), [Zn](Zn.md), and [Au](Au.md).
+
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K HCP rate changes and directional inputs archived disabled. The observed change and reference rate are attributed to Fellows, without primary spectra.
 - [ ] [Connors–Crisp–West (1971)](https://doi.org/10.1088/0305-4608/1/4/307) — [Stott–West §1](../Stott1978-positron-temperature.md#citation-and-overlap-audit), primary Cd positron study and expansion-baseline reduction. Check if either is reused by Fellows.
 - [ ] [Singh–West (1976)](https://doi.org/10.1088/0305-4608/6/10/001) — Stott–West §1 Cd lifetime comparator; correct pages L267–L270. Verify primary points and any overlap with Fellows; distinguish the pre-vacancy baseline from the higher-temperature trapping regime.
@@ -11,7 +13,7 @@
 - [ ] [Yokoyama et al. (1977)](https://doi.org/10.1080/14786437708232642) — [Stott–West Table 1a](../Stott1978-positron-temperature.md#table-1), evaluated Cd radius; verify the input convention and underlying liquid data.
 - [ ] [Manninen et al. (1975)](https://doi.org/10.1103/PhysRevB.12.4012) — [Stott–West Table 3](../Stott1978-positron-temperature.md#table-3), source guide to unmarked Cd angular fraction. The rate and its interval change have separate explicit attribution to Fellows.
 
-- [ ] [Lichtenberger–Schulte–MacKenzie (1975)](https://doi.org/10.1007/BF00883646) — [apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [11], primary Cd Doppler signal underlying the dilatation-trapping interpretation. Crosswalk the Cd onset against Herlach et al.
+- [ ] [Lichtenberger–Schulte–MacKenzie (1975)](https://doi.org/10.1007/BF00883646) — [apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [11] and [Matter ref. 19](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary Cd Doppler signal underlying the dilatation-trapping interpretation. Crosswalk the Cd onset against Herlach et al.
 - [ ] [Kim–Buyers (1976)](https://doi.org/10.1088/0305-4608/6/3/002) — apparatus [12], primary Cd angular-correlation check on the pre-vacancy signal. Compare instrument sensitivity and self-trapping assumptions against the Doppler experiment [11].
 - [ ] [Herlach et al. (1977)](https://doi.org/10.1007/BF00900069) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [1], primary Cd and [Au](Au.md) positron data. Check the \(368\pm5\) K threshold lineage against [Lichtenberger et al. (1975)](https://doi.org/10.1007/BF00883646) [12] and distinguish lifetime and line-shape normalization.
 - [ ] [Smedskjaer et al. (1977), *J. Phys. F* **7**, 1261](https://doi.org/10.1088/0305-4608/7/7/024) — primary Cd positron series cited in the [Jackman Cu paragraph](../Jackman1978-low-temperature-positron.md#citation-and-overlap-audit); the DOI and title identify Cd. Compare its low-temperature slope and observables with Kim–Buyers and the later Cd measurements before pooling.
