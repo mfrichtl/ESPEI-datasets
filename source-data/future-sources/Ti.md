@@ -1,6 +1,6 @@
 # Ti — source checklist
 
-- [ ] [Hood–Schultz–Carpenter (1976)](https://doi.org/10.1103/PhysRevB.14.1503) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [11], primary positron measurements in Ti, [Zr](Zr.md) and [Ti–Zr](Ti-Zr.md). Check phase ranges and sensitivity before using the weak BCC signal as a comparison.
+- [ ] [Hood–Schultz–Carpenter (1976)](https://doi.org/10.1103/PhysRevB.14.1503) — [1978 Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [11] and in-press [1976 apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [9], primary positron measurements in Ti, [Zr](Zr.md) and [Ti–Zr](Ti-Zr.md). Check phase ranges and sensitivity before using the weak BCC signal as a comparison.
 
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — BCC β-Ti model, Figs. S5 and S11 and Table S2. Recover the vacancy anchor and check the HCP–BCC transition; the main-text Methods list does not identify a Ti DFT series.
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — Obaied [6], β-Ti vacancy model archived disabled. Table 4's fraction comes from calorimetry with an assumed vacancy-free baseline.

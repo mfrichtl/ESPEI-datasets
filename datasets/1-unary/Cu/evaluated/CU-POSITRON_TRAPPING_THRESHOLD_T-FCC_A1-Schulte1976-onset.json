@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["CU", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "POSITRON_TRAPPING_THRESHOLD_T",
+    "conditions": {
+        "T": [-1],
+        "P": -1,
+        "X_CU": [1.0]
+    },
+    "values": [[[883]]],
+    "reference": "Schulte–Campbell–Gingerich (1976), §4.2, Cu trapping onset",
+    "bibtex": "Schulte1976PositronApparatus",
+    "comments": "Author-reported reduction of Fig. 7, unsupported by stock ESPEI. Neither independent of the Fig. 7 signals nor a phase transition or a known vacancy fraction. T = -1 indexes the record; the threshold is the output.",
+    "source": {
+        "doi": "10.1016/0029-554X(76)90012-4",
+        "snapshot_sha256": "2d609e7770fd3fd9d6c341298e248d594fa4149fb88d7a9e33d9e23628a463a3",
+        "audit": "source-data/Schulte1976-positron-apparatus.md#copper-temperature-series",
+        "locator": "§4.2, p. 653 (PDF p. 7).",
+        "basis": "K, as printed; onset of a steeper signal rise above the pre-trapping trend.",
+        "pressure": "Unreported; circulating neon. P = -1 is an archive placeholder.",
+        "reported_plus_minus_K": 10,
+        "derived_from": "CU-POSITRON_DOPPLER_Q-FCC_A1-Schulte1976-fig-7.json",
+        "related_publication_doi": "10.1016/0375-9601(76)90257-7"
+    }
+}

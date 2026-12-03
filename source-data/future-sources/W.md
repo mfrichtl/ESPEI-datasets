@@ -4,6 +4,7 @@
 
 ## Thermal vacancies
 
+- [ ] [Suezawa–Kimura (1973)](https://doi.org/10.1080/14786437308220991) — follow-up to [apparatus ref. 7](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit), primary [Mo](Mo.md) quench correction with a secondary W comparison. Trace the W recovery and surface-loss references independently.
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — BCC W DFT formation enthalpy and fitted model, Tables S1–S2. Figs. 6 and 9 replot earlier assessments; trace the measured Cp and vacancy calibration.
 - [ ] [Franke (2014)](https://doi.org/10.1007/s11669-014-0348-0) — Obaied [20], BCC W CEF assessment and near-empty stability analysis. Verify its endmember convention and shared observations with Tang–Zhang.
 - [ ] [Tang–Zhang (2018)](https://doi.org/10.3390/ma11091648) — Obaied [21], BCC W vacancy/Cp comparator. Recover its source selections and distinguish implicit vacancy subtraction from the explicit term.

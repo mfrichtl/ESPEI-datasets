@@ -1,6 +1,7 @@
 # Ag — source checklist
 
-- [ ] [Campbell–Jackman–Schulte (1977)](https://doi.org/10.1088/0305-4608/7/10/002) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [2], primary Ag and [Ni](Ni.md#thermal-vacancies) Doppler measurements plus threshold compilation. Check which Ag value in Table 1 supersedes the earlier compilation.
+- [ ] [Campbell et al. (1977)](https://doi.org/10.1088/0305-4608/7/10/002) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [2], likely the published successor to the submitted Ag study in [apparatus ref. 18](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit). Primary Ag and [Ni](Ni.md#thermal-vacancies) signals plus a threshold compilation; resolve Ag threshold lineage.
+- [ ] [Campbell–Schulte–Gingerich (1978)](https://doi.org/10.1016/0022-3115%2878%2990290-8) — Cu/Ag/Ni conference article; compare before counting the Ag data separately from the 1977 series.
 - [ ] [Triftshäuser–McGervey (1975)](https://doi.org/10.1007/BF00883748) — Schulte [7], Ag angular correlation calibrant in Eq. (5). Trace which thermal-expansion evidence was used for baseline subtraction; see [Cu](Cu.md#thermal-vacancies) and [Au](Au.md).
 - [ ] Seeger, *Fundamental Aspects of Radiation Damage in Metals*, CONF-751006-P1, p. 493 [14], and *Crystal Lattice Defects* **4**, p. 221 (1973) [19] — Schulte's secondary diffusion and formation-energy lineage. Verify the same primary Ag dilation runs are not represented again by the older Simmons–Balluffi record.
 

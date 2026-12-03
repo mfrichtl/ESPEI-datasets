@@ -1,5 +1,6 @@
 # Pb — source checklist
 
+- [ ] Guelph Doppler study of Pb to melting — [Schulte–Campbell–Gingerich (1976), §2](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) credits refs. 10–11 collectively. Locate the primary Pb series and distinguish it from Triftshäuser's angular correlation.
 - [ ] [Triftshäuser (1975)](https://doi.org/10.1103/PhysRevB.12.4634) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [8], angular-correlation calibrant in Eq. (5). Check phase, thermal expansion and baseline assumptions; see [Al](Al.md) and [In](In.md).
 - [ ] Seeger, *Crystal Lattice Defects* **4**, p. 221 (1973) — Schulte [19], secondary guide to the Eq. (4) Pb dilatometric energy. Resolve the overlap with Feder–Nowick and the independent positron baseline.
 

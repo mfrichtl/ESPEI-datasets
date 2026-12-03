@@ -30,6 +30,9 @@ became unstable during the FCC measurements. The second detector
 (1.5 keV) supplied the Fe run-2 and V plots. The Fe offsets cannot be
 removed by merging the two baselines, nor can V's \(D\) be construed
 as an \(S\) measurement or compared directly with a different instrument.
+The [1976 apparatus crosswalk](Schulte1976-positron-apparatus.md#what-carries-over-to-the-fe-and-v-experiment)
+documents the common rate stabilization and the changed thermometry.
+It does not supply the later numerical windows or a δ-Fe calibration.
 
 | Series | Archived points | Assignment |
 | --- | ---: | --- |
@@ -163,7 +166,7 @@ experiment.
 ## Primary and secondary leads
 
 - [Fe](future-sources/Fe.md#thermal-vacancies) and [V](future-sources/V.md):
-  [apparatus paper [9]](https://doi.org/10.1016/0029-554X%2876%2990012-4),
+  [apparatus paper audit, ref. 9](Schulte1976-positron-apparatus.md),
   [lineshape analysis [10]](https://doi.org/10.1007/BF00882612),
   [West's trapping review [5]](https://doi.org/10.1080/00018737300101299)
   and [MacKenzie–Lichtenberger [6]](https://doi.org/10.1007/BF00900459)

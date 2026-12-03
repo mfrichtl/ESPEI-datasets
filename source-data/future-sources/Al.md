@@ -1,5 +1,6 @@
 # Al — source checklist
 
+- [ ] [Seeger (1973), *J. Phys. F* **3**, 248–294](https://doi.org/10.1088/0305-4608/3/2/003) — [apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [2], secondary review behind the quoted Al enthalpy range. Trace the original positron and expansion data separately from the [Cu](Cu.md#thermal-vacancies) baseline.
 - [ ] [Triftshäuser (1975)](https://doi.org/10.1103/PhysRevB.12.4634) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [8], primary angular-correlation calibrant in Eq. (5). Check linear expansion subtraction and solid/liquid separation; compare the [In](In.md) and [Pb](Pb.md) calibrants.
 - [ ] Seeger, *Crystal Lattice Defects* **4**, p. 221 (1973) — Schulte [19], secondary guide to the Eq. (4) dilatometric formation energy. Audit the shared Simmons–Balluffi lineage and the unclear exception for the Al diffusion value in Table 1 note b.
 

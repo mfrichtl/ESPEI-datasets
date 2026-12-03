@@ -6,7 +6,10 @@
 
 ## Thermal vacancies
 
-- [ ] [Campbell–Jackman–Schulte (1977)](https://doi.org/10.1088/0305-4608/7/10/002) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [2], primary Ni Doppler experiment and secondary diffusion/threshold source guide. Its inferred formation energy is used in Eq. (5); separate it from primary [Ag](Ag.md) and the deformed-Ni comparison.
+- [ ] [Campbell et al. (1977)](https://doi.org/10.1088/0305-4608/7/10/002) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [2], primary Ni Doppler experiment and secondary diffusion/threshold source guide. Its inferred formation energy is used in Eq. (5); separate it from primary [Ag](Ag.md) and the deformed-Ni comparison.
+- [ ] Lynn–Goland–Hurst, *Bull. Am. Phys. Soc.* **21**, 233 (1976) — [apparatus ref. 8](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit), early Ni meeting abstract. Recover original report and check specimen overlap with the later lifetime series.
+- [ ] [Lynn–Snead–Hurst (1980)](https://doi.org/10.1088/0305-4608/10/8/012) — primary Ni lifetimes, complementary to Doppler; check temperature calibration, pre-trapping and any reuse of the 1976 specimens.
+- [ ] [Campbell–Schulte–Gingerich (1978)](https://doi.org/10.1016/0022-3115%2878%2990290-8) — Cu/Ag/Ni conference article; compare before counting the Ni data separately from the 1977 series.
 - [ ] [MacKenzie et al. (1975)](https://doi.org/10.1007/BF00884225) — Schulte [4], primary positron response in deformed Ni. Check pre-trapping and the effects of deformation before comparing to the annealed Ni series.
 
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated entropy bound and vacancy model archived disabled. Tables 4, 6 and 8 reuse Glazkov [167] on different physical signals.

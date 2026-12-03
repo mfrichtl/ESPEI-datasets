@@ -1,0 +1,28 @@
+{
+    "disabled": true,
+    "components": ["CU", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "POSITRON_DOPPLER_VARIANCE",
+    "conditions": {
+        "T": [-1, -1, -1, -1],
+        "P": -1,
+        "X_CU": [1.0]
+    },
+    "values": [[[2.615], [2.40], [2.64], [2.62]]],
+    "reference": "Schulte–Campbell–Gingerich (1976), Table 1, Cu Doppler second moment",
+    "bibtex": "Schulte1976PositronApparatus",
+    "comments": "Copper lineshape comparison across four positron source setups. Instrumental variance removed by the authors. Unsupported by stock ESPEI; not thermochemistry or four replicate observations at one state.",
+    "source": {
+        "doi": "10.1016/0029-554X(76)90012-4",
+        "snapshot_sha256": "2d609e7770fd3fd9d6c341298e248d594fa4149fb88d7a9e33d9e23628a463a3",
+        "audit": "source-data/Schulte1976-positron-apparatus.md#copper-source-comparison",
+        "locator": "Table 1 and §4.1, p. 652 (PDF p. 6).",
+        "transcription": "source-data/Schulte1976-table-1.csv",
+        "basis": "keV^2, as printed; variance of the Doppler contribution to the 511 keV peak.",
+        "specimen": "Nominal pure Cu, 99.98% reported (basis unspecified); hollow specimen and same-material disc annealed 10 h at 870 K. Separate from Fig. 7.",
+        "temperature": "No measurement temperature reported; 870 K is the anneal. T = -1 indexes source configurations.",
+        "pressure": "Unreported. P = -1 is an archive placeholder.",
+        "positron_sources_in_printed_order": ["Internal 64Cu", "22Na on Kapton foil", "68Ge on nickel foil", "19Ne"],
+        "approximate_plus_minus_keV2": 0.01
+    }
+}

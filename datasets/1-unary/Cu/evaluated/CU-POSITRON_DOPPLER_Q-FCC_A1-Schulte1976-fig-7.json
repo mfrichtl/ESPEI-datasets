@@ -1,0 +1,34 @@
+{
+    "disabled": true,
+    "components": ["CU", "VA"],
+    "phases": ["FCC_A1"],
+    "output": "POSITRON_DOPPLER_Q",
+    "conditions": {
+        "T": [290, 318, 371, 423, 473, 523, 572, 627, 673, 722, 771, 792, 834, 849, 865, 907, 951, 979, 1021, 1045, 1064, 1121, 1169, 1210, 1248, 1263, 1296, 1318],
+        "P": -1,
+        "X_CU": [1.0]
+    },
+    "values": [[
+        [0.4124], [0.4124], [0.4133], [0.4151], [0.4143], [0.4150],
+        [0.4159], [0.4165], [0.4172], [0.4186], [0.4193], [0.4189],
+        [0.4192], [0.4208], [0.4203], [0.4226], [0.4258], [0.4271],
+        [0.4313], [0.4323], [0.4341], [0.4376], [0.4397], [0.4409],
+        [0.4409], [0.4409], [0.4425], [0.4430]
+    ]],
+    "reference": "Schulte–Campbell–Gingerich (1976), Fig. 7, Cu annihilation lineshape",
+    "bibtex": "Schulte1976PositronApparatus",
+    "comments": "Digitized copper positron signal, unsupported by stock ESPEI. Q is instrument-specific and is not a vacancy fraction.",
+    "source": {
+        "doi": "10.1016/0029-554X(76)90012-4",
+        "snapshot_sha256": "2d609e7770fd3fd9d6c341298e248d594fa4149fb88d7a9e33d9e23628a463a3",
+        "audit": "source-data/Schulte1976-positron-apparatus.md#copper-temperature-series",
+        "locator": "Fig. 7 and §4.2, p. 652 (PDF p. 6).",
+        "transcription": "source-data/Schulte1976-figures-6-7-pixels.csv",
+        "transcription_series": "fig7-Cu-Q",
+        "basis": "Dimensionless background-subtracted area of the central 511 keV annihilation peak window divided by the total peak area; window bounds unreported.",
+        "specimen": "Nominal pure Cu, 99.999% reported (basis unspecified); annealed 5 h at 950 K and etched before measurement; re-etched between two similar cycles.",
+        "temperature": "Figure Kelvin axis. The paper reports 290–1320 K and does not identify cycle or direction by marker. FCC assigned for elemental solid Cu.",
+        "pressure": "Unreported; circulating neon. P = -1 is an archive placeholder.",
+        "uncertainty": "A bar plotted near 1121 K spans approximately 0.4366–0.4386; no confidence convention, temperature calibration uncertainty, or pointwise error list is given."
+    }
+}

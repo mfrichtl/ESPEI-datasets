@@ -7,6 +7,14 @@
 
 ## Thermal vacancies
 
+- [x] [Schulte–Campbell–Gingerich (1976)](../Schulte1976-positron-apparatus.md) — primary Fig. 7 `Q(T)`, its \(883\pm10\) K onset, and Table 1 source comparison archived disabled; Fig. 6 instrument-response dots retained separately.
+- [ ] [Campbell–Schulte (1976)](https://doi.org/10.1016/0375-9601%2876%2990257-7) — copper short paper with the same threshold and inert-gas method. Compare figures and specimens with the apparatus article before treating any signal as independent.
+- [ ] [MacKenzie–Lichtenberger (1976)](https://doi.org/10.1007/BF00900459) — apparatus [10], primary internal-source Cu comparison plus threshold source guide. Crosswalk the 875 K comparison and the later 880 K compilation against the independent \(^{19}\mathrm{Ne}\) run.
+- [ ] [Campbell et al. (1974)](https://doi.org/10.1016/0029-554X%2874%2990625-9) — apparatus [13], method comparator for source/backing effects. Check whether its spectra share samples with Table 1 before counting any Cu observation.
+- [ ] [Campbell–Schulte–Dieterly (1975)](https://doi.org/10.1007/BF00883650) — apparatus [14], high-temperature emitter method. Audit the Ge–Ni source correction used in the earlier work and compare the Cu variance controls.
+- [ ] [Goland (1972)](https://doi.org/10.2172/4668152) — apparatus [3], secondary guide to separating deformation and dislocation responses from equilibrium vacancy trapping; trace original Cu data before comparing with annealed specimens.
+- [ ] [Campbell–Schulte–Gingerich (1978)](https://doi.org/10.1016/0022-3115%2878%2990290-8) — later Cu/[Ag](Ag.md)/[Ni](Ni.md#thermal-vacancies) conference article; compare with the earlier Doppler series for overlap.
+- [ ] [Seeger (1973), *J. Phys. F* **3**, 248–294](https://doi.org/10.1088/0305-4608/3/2/003) — apparatus [2], secondary trapping and dilatometry comparison; trace Cu and [Al](Al.md) inputs separately from the estimates in *Crystal Lattice Defects* **4**, 221 [5].
 - [ ] [Triftshäuser–McGervey (1975)](https://doi.org/10.1007/BF00883748) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [7], Cu angular correlation in the Eq. (5) calibration. Crosswalk [Ag](Ag.md) and [Au](Au.md) and check the free-positron baseline against the separate [Dlubek et al. (1977)](https://doi.org/10.1007/BF00890723) [3] treatment of detrapping and divacancies.
 - [ ] [Bourassa–Lengeler (1976)](https://doi.org/10.1088/0305-4608/6/8/003) — Schulte [20], primary quenched Cu formation/migration evidence; also listed as Kraftmakher [255]. Trace quench corrections before comparing with equilibrium data. The paper does not cover Au.
 - [ ] Seeger, *Crystal Lattice Defects* **4**, p. 221 (1973) — Schulte [19], secondary guide to the Cu dilation-based calibrant. Check whether this is the same Simmons–Balluffi series used to normalize the angular correlation data.

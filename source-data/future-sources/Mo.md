@@ -1,5 +1,9 @@
 # Mo — source checklist
 
+- [ ] [Chekhovskoy–Petrov, Jülich preprint (1968)](https://juser.fz-juelich.de/record/877565/files/J%C3%BCl_Conf_0002_Vol%20I.pdf) — [apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [6], calorimetric vacancy inference and source guide, printed as “1948.” Recover the original baseline and compare the primary Kirillin et al. series before treating them as independent.
+- [ ] [Chekhovskoy–Petrov (1971)](https://www.osti.gov/biblio/4093929) — related enthalpy reduction; trace original calorimetry and compare with the Jülich preprint before assigning independent weight.
+- [ ] [Suezawa–Kimura (1972)](https://www.osti.gov/biblio/4577911) — apparatus [4,7], primary quenching study at the Mol meeting. Recover the original resistivity and cooling-history reduction.
+- [ ] [Suezawa–Kimura (1973)](https://doi.org/10.1080/14786437308220991) — recovery experiment and surface-loss correction of earlier quenched-in resistivity. Crosswalk the original Mo observations and its secondary [W](W.md#thermal-vacancies) comparison.
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated vacancy model and entropy bound archived disabled. Table 5 is a slow/rapid enthalpy comparison; verify original H references.
 - [ ] [Cezairliyan et al. (1970)](https://doi.org/10.6028/jres.074A.010) — Kraftmakher [65], primary pulse Cp. Appendix A-1/A-2 distinguish fast first versus recommended slow second series and specimen IDs. Preserve the reported 1.3–2.2% differences and do not import the interpolated fit table as observations.
 - [ ] [Rasor–McClelland (1960)](https://doi.org/10.1016/0022-3697(60)90095-0) — Kraftmakher [50], primary Mo and [Ta](Ta.md) Cp. The review's Table 5 vacancy split is secondary; recover the original reference and experimental overlap.

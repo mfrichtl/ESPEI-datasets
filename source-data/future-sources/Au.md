@@ -1,5 +1,6 @@
 # Au — source checklist
 
+- [ ] Guelph Doppler work on Au to 625 K — [Schulte–Campbell–Gingerich (1976), §2](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) credits refs. 10–11 collectively. Trace the underlying Au series and distinguish the precursor regime from the higher-temperature Herlach measurements.
 - [ ] [Herlach et al. (1977)](https://doi.org/10.1007/BF00900069) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [1], Au and [Cd](Cd.md) equilibrium positron measurements; also examines irradiated and quenched Au. Separate specimen histories and compare with the [Lichtenberger et al. (1975)](https://doi.org/10.1007/BF00883646) primary series [12].
 - [ ] [Triftshäuser–McGervey (1975)](https://doi.org/10.1007/BF00883748) — Schulte [7], Au angular correlation calibrant in Eq. (5). Verify the thermal-expansion baseline; compare [Ag](Ag.md), [Cu](Cu.md#thermal-vacancies), and [Dlubek et al. (1977)](https://doi.org/10.1007/BF00890723) [3] for alternative mono-/divacancy and detrapping reductions.
 - [ ] Au quench comparison — Schulte §4.4 names Au and Cu, but its ref. [20] is [Cu](Cu.md#thermal-vacancies) only. Identify the intended Au source before assigning a formation or migration energy.
