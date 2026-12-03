@@ -1,0 +1,49 @@
+{
+    "disabled": true,
+    "components": [
+        "AL",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_H",
+    "conditions": {
+        "T": 933,
+        "P": -1,
+        "X_AL": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                87801.65223221212
+            ]
+        ]
+    ],
+    "reference": "Kraftmakher (1998), Table 13, Al",
+    "bibtex": "Kraftmakher1998Vacancies",
+    "comments": "Printed enthalpy from a high-temperature calorimetric vacancy model, not a direct measurement or supported ESPEI output. The parameters and related Table 4 reductions cannot be counted independently.",
+    "source": {
+        "doi": "10.1016/S0370-1573(97)00082-3",
+        "snapshot_sha256": "287d5bf206916e1d41897bd2f4ba6b348fe9554a069348a9d2a5030e4a0581a9",
+        "formation_reference": "Vacancy in the near-melting host crystal with atom transferred to its surface (§2); excludes configurational site mixing.",
+        "state": "Phase label identifies the elemental high-temperature solid; composition is nominal pure element on the atom basis.",
+        "pressure": "Numerical pressure unspecified; P = -1 is an archive placeholder.",
+        "locator": "Table 13, p. 164 (PDF p. 86); Eqs. (61)–(64), pp. 163–164 (PDF pp. 85–86).",
+        "audit": "source-data/Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model",
+        "transcription": "source-data/Kraftmakher1998-table-13.csv",
+        "basis": "J/mol of vacancies at the printed melting temperature, solid side.",
+        "ev_per_defect_to_j_per_mol": 96485.33212331001,
+        "raw": {
+            "Tm_K": 933.0,
+            "Hf_star_eV": 0.87,
+            "Sf_star_over_kB": 4.5,
+            "H0_eV": 0.71,
+            "A_eV": 0.2,
+            "Hf_at_Tm_eV": 0.91
+        },
+        "uncertainty": "No row-specific error bars; the author cites general S_f uncertainty of 0.5–1 k_B and correlated formation parameters."
+    }
+}

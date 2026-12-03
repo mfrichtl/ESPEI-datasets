@@ -1,0 +1,42 @@
+{
+    "components": [
+        "W",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "conditions": {
+        "P": -1,
+        "T": [
+            293
+        ],
+        "X_W": [
+            1.0
+        ]
+    },
+    "output": "ELECTRICAL_RESISTIVITY",
+    "values": [
+        [
+            [
+                5.45e-08
+            ]
+        ]
+    ],
+    "reference": "Cezairliyan and McClure (1971), Table 5",
+    "bibtex": "CezairliyanMcClure1971W",
+    "comments": "Pre-pulse Kelvin bridge measurement; unsupported by ESPEI.",
+    "source": {
+        "doi": "10.6028/jres.075A.027",
+        "snapshot_sha256": "01f405f51151e03cc0179c88a43dcc687a6474dc54f6627b4d8476d337c8f9f0",
+        "audit": "source-data/CezairliyanMcClure1971-tungsten.md",
+        "temperature_scale": "IPTS-68 for pulse measurements; reported temperatures unchanged.",
+        "specimen": "One annealed tungsten tube; nominally pure W, with 450–740 ppm by mass total detected impurities post-test.",
+        "pressure": "Numerical pressure not reported for the pre-pulse Kelvin bridge measurement; P = -1 is an archive placeholder.",
+        "locator": "Table 5, Present work row, p. 287 (PDF p. 5); §3.2, p. 285 (PDF p. 3).",
+        "raw_value_1e-8_ohm_m": 5.45,
+        "basis": "ohm m.",
+        "uncertainty": "Not stated for this control."
+    },
+    "disabled": true
+}

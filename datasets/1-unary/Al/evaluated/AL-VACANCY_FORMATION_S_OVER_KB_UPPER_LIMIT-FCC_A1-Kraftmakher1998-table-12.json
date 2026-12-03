@@ -1,0 +1,48 @@
+{
+    "disabled": true,
+    "components": [
+        "AL",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_S_OVER_KB_UPPER_LIMIT",
+    "conditions": {
+        "T": 839.7,
+        "P": -1,
+        "X_AL": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                5.8
+            ]
+        ]
+    ],
+    "reference": "Kraftmakher (1998), Table 12, Al",
+    "bibtex": "Kraftmakher1998Vacancies",
+    "comments": "Printed model-dependent entropy upper limit, not a measurement or supported ESPEI output. The printed limits do not reproduce the stated prefactor; retained for comparison only.",
+    "source": {
+        "doi": "10.1016/S0370-1573(97)00082-3",
+        "snapshot_sha256": "287d5bf206916e1d41897bd2f4ba6b348fe9554a069348a9d2a5030e4a0581a9",
+        "formation_reference": "Vacancy in the near-melting host crystal with atom transferred to its surface (§2); excludes configurational site mixing.",
+        "state": "Phase label identifies the elemental high-temperature solid; composition is nominal pure element on the atom basis.",
+        "pressure": "Numerical pressure unspecified; P = -1 is an archive placeholder.",
+        "locator": "Table 12, p. 163 (PDF p. 85); uncertainties and Eq. (60), p. 162 (PDF p. 84).",
+        "audit": "source-data/Kraftmakher1998-vacancies.md#table-12-model-dependent-entropy-bounds",
+        "transcription": "source-data/Kraftmakher1998-table-12.csv",
+        "basis": "Dimensionless S_f/k_B per vacancy (S_f,molar/R).",
+        "T_over_Tm": 0.9,
+        "temperature_index": "0.9 times the paper's adopted 933 K from Table 13.",
+        "raw": {
+            "beta_at_0.9Tm_1e-5_per_K": 10.5,
+            "B_at_300K_1e11_Pa": 0.79,
+            "Omega_at_300K_1e-29_m3": 1.66,
+            "Sf_upper_over_kB_at_0.9Tm": 5.8
+        },
+        "uncertainty": "Paper estimates 30–50% uncertainty in calculated limits; no row-specific errors."
+    }
+}

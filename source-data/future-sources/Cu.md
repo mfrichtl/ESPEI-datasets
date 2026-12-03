@@ -7,7 +7,13 @@
 
 ## Thermal vacancies
 
+- [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated entropy bound and vacancy enthalpy model archived disabled. Thermal expansivity and calorimetry in Tables 4 and 6 support different reductions.
+- [ ] [Simmons–Balluffi (1963)](https://doi.org/10.1103/PhysRev.129.1533) — Kraftmakher [55], primary dilatometry; compare directly against [Hehenkamp et al. (1992)](https://doi.org/10.1103/PhysRevB.45.1998) [80]. Check purity, growth history and both temperature scales before combining.
+- [ ] [Foiles (1994)](https://doi.org/10.1103/PhysRevB.49.14930) — Kraftmakher [94], temperature-dependent vacancy free energy calculations. Compare harmonic and Monte Carlo baselines with the calorimetric reanalysis [369].
+- [ ] [Neumann–Tölle (1986)](https://doi.org/10.1080/01418618608244022) — Kraftmakher [421], secondary FCC Cu diffusion reanalysis. Trace the Cu tracer measurements and distinguish migration effects from vacancy formation.
+- [ ] [Guarini–Schiavini (1966)](https://doi.org/10.1080/14786436608218987) — Kraftmakher [177], primary microcalorimetry control for the [Al](Al.md) relaxation experiment. Establish whether Cu response could be reduced to independent Cp before using it.
+
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — Figs. 3a and 5a contain original DFT; Table S2 is the fitted model. Trace shared vacancy fractions between Figs. 7c and 8b and the unary inputs reused in [Cu–Zn](Cu-Zn.md).
-- [ ] [Hehenkamp (1994)](https://doi.org/10.1016/0022-3697(94)90110-4) — Obaied [36], survey and data guide. Verify overlap with the [original 1992 Cu measurements](https://doi.org/10.1103/PhysRevB.45.1998) [52], especially the melting-point fraction.
+- [ ] [Hehenkamp (1994)](https://doi.org/10.1016/0022-3697(94)90110-4) — Obaied [36], Kraftmakher [83], survey and data guide. Verify overlap with the original 1992 Cu measurements (Kraftmakher [80]), especially the melting-point fraction.
 - [ ] [Glensk et al. (2014)](https://doi.org/10.1103/PhysRevX.4.011018) — Obaied [38], primary Al/Cu atomistic calculations and secondary conversion of experimental vacancy fractions to Gibbs energies; recover the experimental lineage separately from calculated values.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated FCC Cu reference for the Cp comparisons. Trace the original calorimetry before reusing points.

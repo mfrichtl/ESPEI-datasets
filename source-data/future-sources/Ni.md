@@ -6,6 +6,12 @@
 
 ## Thermal vacancies
 
+- [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated entropy bound and vacancy model archived disabled. Tables 4, 6 and 8 reuse Glazkov [167] on different physical signals.
+- [ ] Glazkov (1987), *High Temperature* **25**, 51–57 — Kraftmakher [167], primary calorimetry, dilation and resistivity. Determine which specimens/calibrations are shared and recover each background subtraction.
+- [ ] [Neumann–Tölle (1986)](https://doi.org/10.1080/01418618608244022) — Kraftmakher [421], secondary FCC Ni diffusion reanalysis. Trace the primary data and magnetic range; a fitted activation energy includes migration.
+- [ ] Volkov (1980), *Fiz. Met. Metall.* **50**, 1094–1097 — Kraftmakher [228], theoretical specific vacancy resistivity. Check the temperature and magnetic assumptions; see the [Fe](Fe.md#thermal-vacancies) and [W](W.md#thermal-vacancies) rows.
+- [ ] [Braun–Kohlhaas (1965)](https://doi.org/10.1002/pssb.19650120142) — primary quasiadiabatic high-temperature Ni Cp; recover Ni solid data and calibration separately from [Fe](Fe.md) and [Co](Co.md). The 1968 calorimeter source in Kraftmakher [131] is a separate publication.
+
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — FCC Ni assessment, Figs. 8c and 9a, supplementary Table S2. Distinguish model predictions, derived experimental quantities and atomistic benchmarks.
 - [ ] [Gong et al. (2018)](https://doi.org/10.1103/PhysRevB.97.214106) — Obaied [31], primary calculations and experimental comparison. Check magnetic and vibrational terms and whether replotted experiments reuse the same vacancy fractions.
 - [ ] H. P. Scholz (2002), Göttingen dissertation — Obaied [57], original differential dilatometry of Ni and ordered Ni alloys. Verify pure-Ni subset, original fraction scale and overlap between Gibbs-energy and entropy comparisons.

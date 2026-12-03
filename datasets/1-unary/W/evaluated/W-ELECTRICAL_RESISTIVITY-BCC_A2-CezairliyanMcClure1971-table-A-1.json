@@ -1,0 +1,510 @@
+{
+    "components": [
+        "W",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "conditions": {
+        "P": 0.0133322,
+        "T": [
+            1900,
+            1900,
+            1950,
+            1950,
+            2000,
+            2000,
+            2050,
+            2050,
+            2100,
+            2100,
+            2150,
+            2150,
+            2200,
+            2200,
+            2150,
+            2150,
+            2200,
+            2200,
+            2250,
+            2250,
+            2300,
+            2300,
+            2350,
+            2350,
+            2400,
+            2400,
+            2450,
+            2450,
+            2500,
+            2500,
+            2450,
+            2450,
+            2500,
+            2500,
+            2550,
+            2550,
+            2600,
+            2600,
+            2650,
+            2650,
+            2700,
+            2700,
+            2750,
+            2750,
+            2800,
+            2800,
+            2850,
+            2850,
+            2900,
+            2900,
+            2850,
+            2850,
+            2900,
+            2900,
+            2950,
+            2950,
+            3000,
+            3000,
+            3050,
+            3050,
+            3100,
+            3100,
+            3150,
+            3150,
+            3200,
+            3200,
+            3250,
+            3250,
+            3300,
+            3300,
+            3350,
+            3350,
+            3400,
+            3400,
+            3450,
+            3500,
+            3550,
+            3600
+        ],
+        "X_W": [
+            1.0
+        ]
+    },
+    "output": "ELECTRICAL_RESISTIVITY",
+    "values": [
+        [
+            [
+                5.301e-07
+            ],
+            [
+                5.303e-07
+            ],
+            [
+                5.465e-07
+            ],
+            [
+                5.466e-07
+            ],
+            [
+                5.63e-07
+            ],
+            [
+                5.63e-07
+            ],
+            [
+                5.796e-07
+            ],
+            [
+                5.796e-07
+            ],
+            [
+                5.963e-07
+            ],
+            [
+                5.963e-07
+            ],
+            [
+                6.131e-07
+            ],
+            [
+                6.132e-07
+            ],
+            [
+                6.303e-07
+            ],
+            [
+                6.303e-07
+            ],
+            [
+                6.14e-07
+            ],
+            [
+                6.143e-07
+            ],
+            [
+                6.31e-07
+            ],
+            [
+                6.31e-07
+            ],
+            [
+                6.482e-07
+            ],
+            [
+                6.48e-07
+            ],
+            [
+                6.654e-07
+            ],
+            [
+                6.652e-07
+            ],
+            [
+                6.828e-07
+            ],
+            [
+                6.828e-07
+            ],
+            [
+                7.004e-07
+            ],
+            [
+                7.005e-07
+            ],
+            [
+                7.182e-07
+            ],
+            [
+                7.185e-07
+            ],
+            [
+                7.362e-07
+            ],
+            [
+                7.366e-07
+            ],
+            [
+                7.179e-07
+            ],
+            [
+                7.179e-07
+            ],
+            [
+                7.357e-07
+            ],
+            [
+                7.358e-07
+            ],
+            [
+                7.536e-07
+            ],
+            [
+                7.539e-07
+            ],
+            [
+                7.717e-07
+            ],
+            [
+                7.72e-07
+            ],
+            [
+                7.898e-07
+            ],
+            [
+                7.902e-07
+            ],
+            [
+                8.08e-07
+            ],
+            [
+                8.085e-07
+            ],
+            [
+                8.262e-07
+            ],
+            [
+                8.268e-07
+            ],
+            [
+                8.445e-07
+            ],
+            [
+                8.451e-07
+            ],
+            [
+                8.627e-07
+            ],
+            [
+                8.633e-07
+            ],
+            [
+                8.809e-07
+            ],
+            [
+                8.815e-07
+            ],
+            [
+                8.661e-07
+            ],
+            [
+                8.672e-07
+            ],
+            [
+                8.838e-07
+            ],
+            [
+                8.848e-07
+            ],
+            [
+                9.014e-07
+            ],
+            [
+                9.024e-07
+            ],
+            [
+                9.188e-07
+            ],
+            [
+                9.198e-07
+            ],
+            [
+                9.361e-07
+            ],
+            [
+                9.37e-07
+            ],
+            [
+                9.532e-07
+            ],
+            [
+                9.54e-07
+            ],
+            [
+                9.7e-07
+            ],
+            [
+                9.709e-07
+            ],
+            [
+                9.866e-07
+            ],
+            [
+                9.875e-07
+            ],
+            [
+                1.003e-06
+            ],
+            [
+                1.0039e-06
+            ],
+            [
+                1.0191e-06
+            ],
+            [
+                1.02e-06
+            ],
+            [
+                1.035e-06
+            ],
+            [
+                1.0359e-06
+            ],
+            [
+                1.0506e-06
+            ],
+            [
+                1.0514e-06
+            ],
+            [
+                1.0666e-06
+            ],
+            [
+                1.0814e-06
+            ],
+            [
+                1.0959e-06
+            ],
+            [
+                1.1101e-06
+            ]
+        ]
+    ],
+    "reference": "Cezairliyan and McClure (1971), Table A-1",
+    "bibtex": "CezairliyanMcClure1971W",
+    "comments": "Measured resistivity from the same pulses as the Cp; unsupported by ESPEI.",
+    "source": {
+        "doi": "10.6028/jres.075A.027",
+        "snapshot_sha256": "01f405f51151e03cc0179c88a43dcc687a6474dc54f6627b4d8476d337c8f9f0",
+        "audit": "source-data/CezairliyanMcClure1971-tungsten.md",
+        "temperature_scale": "IPTS-68 for pulse measurements; reported temperatures unchanged.",
+        "specimen": "One annealed tungsten tube; nominally pure W, with 450–740 ppm by mass total detected impurities post-test.",
+        "pressure": "About 10^-4 Torr in the pulse chamber.",
+        "locator": "Table A-1, p. 289 (PDF p. 7).",
+        "transcription": "source-data/CezairliyanMcClure1971-W-table-A-1.csv",
+        "pyrometer_range": [
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Low",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "Medium",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "High",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high",
+            "Very high"
+        ],
+        "run_within_range": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+        ],
+        "basis": "ohm m, room-temperature specimen dimensions; printed unit 10^-8 ohm m.",
+        "uncertainty": "Estimated 1% over the paper's 2000–3600 K range."
+    },
+    "disabled": true
+}

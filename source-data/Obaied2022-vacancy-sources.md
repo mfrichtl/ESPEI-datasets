@@ -29,9 +29,10 @@ state that the underlying data are available on reasonable request.
 
 ## Secondary model and data guides
 
-- [Kraftmakher (1998)](https://doi.org/10.1016/S0370-1573(97)00082-3) [6]
-  reviews vacancy calorimetry and dilatometry. Locate the original
-  high-temperature anchors reused by Obaied and check the proposed cutoff.
+- [Kraftmakher (1998)](Kraftmakher1998-vacancies.md) [6] reviews vacancy
+  calorimetry and dilatometry. The audit preserves its calorimetric
+  vacancy models and entropy bounds; the specific melting-point
+  anchors adopted by Obaied still need a primary-source crosswalk.
 - [Rogal et al. (2014)](https://doi.org/10.1002/pssb.201350155) [8] and
   [Freysoldt et al. (2014)](https://doi.org/10.1103/RevModPhys.86.253) [27]
   review point-defect thermodynamics and first-principles methods. Check

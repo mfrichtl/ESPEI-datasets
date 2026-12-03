@@ -1,0 +1,106 @@
+{
+    "components": [
+        "W",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "conditions": {
+        "P": 0.0133322,
+        "T": [
+            2076,
+            2111,
+            2146,
+            2180,
+            2214,
+            2248,
+            2339,
+            2393,
+            2447,
+            2499,
+            2551,
+            2600,
+            2670,
+            2739,
+            2805,
+            2870,
+            2933
+        ],
+        "X_W": [
+            1.0
+        ]
+    },
+    "output": "NORMAL_SPECTRAL_EMITTANCE",
+    "values": [
+        [
+            [
+                0.38
+            ],
+            [
+                0.379
+            ],
+            [
+                0.379
+            ],
+            [
+                0.379
+            ],
+            [
+                0.379
+            ],
+            [
+                0.381
+            ],
+            [
+                0.378
+            ],
+            [
+                0.378
+            ],
+            [
+                0.379
+            ],
+            [
+                0.379
+            ],
+            [
+                0.38
+            ],
+            [
+                0.38
+            ],
+            [
+                0.379
+            ],
+            [
+                0.378
+            ],
+            [
+                0.379
+            ],
+            [
+                0.379
+            ],
+            [
+                0.38
+            ]
+        ]
+    ],
+    "reference": "Cezairliyan and McClure (1971), Table A-3",
+    "bibtex": "CezairliyanMcClure1971W",
+    "comments": "Thermal radiation property, unsupported by ESPEI. Hemispherical emittance is used in the Cp radiation correction.",
+    "source": {
+        "doi": "10.6028/jres.075A.027",
+        "snapshot_sha256": "01f405f51151e03cc0179c88a43dcc687a6474dc54f6627b4d8476d337c8f9f0",
+        "audit": "source-data/CezairliyanMcClure1971-tungsten.md",
+        "temperature_scale": "IPTS-68 for pulse measurements; reported temperatures unchanged.",
+        "specimen": "One annealed tungsten tube; nominally pure W, with 450–740 ppm by mass total detected impurities post-test.",
+        "pressure": "About 10^-4 Torr in the pulse chamber.",
+        "locator": "Table A-3, p. 289 (PDF p. 7).",
+        "transcription": "source-data/CezairliyanMcClure1971-W-tables-A-2-A-3.csv",
+        "basis": "Dimensionless normal spectral emittance at 650 nm, 10 nm bandwidth.",
+        "uncertainty": "Estimated 3%."
+    },
+    "disabled": true
+}

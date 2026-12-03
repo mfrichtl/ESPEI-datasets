@@ -1,0 +1,75 @@
+{
+    "components": [
+        "W",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "conditions": {
+        "P": 0.0133322,
+        "T": [
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200,
+            3400,
+            3600
+        ],
+        "X_W": [
+            1.0
+        ]
+    },
+    "output": "CPM_EXCESS_FROM_DEBYE_LINEAR_BASELINE",
+    "values": [
+        [
+            [
+                2.07
+            ],
+            [
+                3.24
+            ],
+            [
+                4.37
+            ],
+            [
+                5.62
+            ],
+            [
+                7.18
+            ],
+            [
+                9.21
+            ],
+            [
+                11.9
+            ],
+            [
+                15.41
+            ],
+            [
+                19.93
+            ]
+        ]
+    ],
+    "reference": "Cezairliyan and McClure (1971), Table 6",
+    "bibtex": "CezairliyanMcClure1971W",
+    "comments": "Evaluated comparison, not independently measured vacancy heat capacity and not an ESPEI output.",
+    "source": {
+        "doi": "10.6028/jres.075A.027",
+        "snapshot_sha256": "01f405f51151e03cc0179c88a43dcc687a6474dc54f6627b4d8476d337c8f9f0",
+        "audit": "source-data/CezairliyanMcClure1971-tungsten.md",
+        "temperature_scale": "IPTS-68 for pulse measurements; reported temperatures unchanged.",
+        "specimen": "One annealed tungsten tube; nominally pure W, with 450–740 ppm by mass total detected impurities post-test.",
+        "pressure": "About 10^-4 Torr in the pulse chamber.",
+        "locator": "Table 6, p. 288 (PDF p. 6).",
+        "transcription": "source-data/CezairliyanMcClure1971-W-table-6.csv",
+        "basis": "J/(mol W K).",
+        "method": "Measured total Cp minus a Debye and linear baseline from Eq. (5) and Hultgren et al. (1963).",
+        "uncertainty": "The paper estimates up to 1 J/(mol W K) for the excess; no separate uncertainty for the vacancy estimate."
+    },
+    "disabled": true
+}
