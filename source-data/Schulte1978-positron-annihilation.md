@@ -37,6 +37,10 @@ The [Campbell lineshape audit](Campbell1977-positron-lineshapes.md#what-transfer
 gives the conditional counting variance of \(D\), including the
 covariance of \(S\) and \(W\). The original regional and peak counts
 needed to apply it by observation are unreported.
+The [low-temperature Fe/V/Ni letter](Jackman1978-low-temperature-positron.md#baseline-and-limits-of-transfer)
+uses a separate \(^{68}\mathrm{Ge}\) source and specimen geometry;
+its 497 keV monitor correction and absolute \(S\) values do not
+calibrate the high-temperature runs.
 
 | Series | Archived points | Assignment |
 | --- | ---: | --- |

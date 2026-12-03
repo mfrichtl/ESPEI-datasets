@@ -1,0 +1,103 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "POSITRON_DOPPLER_S",
+    "conditions": {
+        "T": [
+            94,
+            113,
+            118,
+            154,
+            170,
+            186,
+            198,
+            222,
+            229,
+            242,
+            257,
+            266,
+            283,
+            302,
+            318,
+            323
+        ],
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.46438
+            ],
+            [
+                0.46407
+            ],
+            [
+                0.46419
+            ],
+            [
+                0.46475
+            ],
+            [
+                0.46488
+            ],
+            [
+                0.4644
+            ],
+            [
+                0.46486
+            ],
+            [
+                0.46451
+            ],
+            [
+                0.46488
+            ],
+            [
+                0.4646
+            ],
+            [
+                0.46484
+            ],
+            [
+                0.46489
+            ],
+            [
+                0.4651
+            ],
+            [
+                0.4655
+            ],
+            [
+                0.46528
+            ],
+            [
+                0.466
+            ]
+        ]
+    ],
+    "reference": "Jackman–Schulte–Campbell (1978), Fig. 3, Fe",
+    "bibtex": "Jackman1978LowTemperaturePositron",
+    "comments": "Measured low-temperature Doppler lineshape, unsupported by stock ESPEI; pre-trapping baseline comparison only.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/1/004",
+        "snapshot_sha256": "da49241354ed0de3f4061b4f75cb1a6c09c1e6b009786a96a3227282858998a6",
+        "audit": "source-data/Jackman1978-low-temperature-positron.md#digitization",
+        "locator": "Fig. 3, p. L15 (PDF p. 4); methods on p. L14.",
+        "transcription": "source-data/Jackman1978-figures-2-3-pixels.csv",
+        "transcription_series": "Fe",
+        "basis": "Dimensionless central-window counts divided by total 511 keV annihilation peak counts. Exact energy-window bounds are unreported.",
+        "specimen": "Nominal elemental Fe, 99.95% reported (percentage basis unspecified); polished, etched and annealed 10 mm × 1.6 mm disks.",
+        "pressure": "Vacuum cryostat; pressure unreported. P = -1 is an archive placeholder.",
+        "temperature": "Read from the Kelvin axis. Chromel–alumel thermocouple in the specimen. Scan direction not identifiable for individual points.",
+        "uncertainty": "Illustrated ±1 standard deviation bars preserved in raw pixel coordinates at the marked point; no numerical per-row uncertainties or calibration errors supplied."
+    }
+}

@@ -6,7 +6,10 @@
 
 ## Thermal vacancies
 
-- [ ] [Jackman–Schulte–Campbell (1978)](https://doi.org/10.1088/0305-4608/8/1/004) — primary low-temperature Ni/[Fe](Fe.md#thermal-vacancies)/[V](V.md) Doppler data, a pre-trapping comparator. Check settings and whether the Ni specimen overlaps the later high-temperature comparisons.
+- [x] [Jackman–Schulte–Campbell (1978)](../Jackman1978-low-temperature-positron.md) — 15 Ni temperature points and 14 readable 103 K monitor pairs archived disabled. Window bounds and specimen overlap with the high-temperature Ag/Ni paper are unresolved.
+- [ ] Gray (ed., 1972), *American Institute of Physics Handbook*, 3rd ed. — [Jackman Fig. 3](../Jackman1978-low-temperature-positron.md#baseline-and-limits-of-transfer), secondary expansion source; identify the Ni primary measurements behind the 293 K normalization.
+- [ ] [Stott–West (1978)](https://doi.org/10.1088/0305-4608/8/4/015) — likely follow-up to the calculation cited on [Jackman p. L16](../Jackman1978-low-temperature-positron.md#citation-and-overlap-audit); check whether the expansion plus vibration model can explain the Ni \(S\) baseline.
+- [ ] [Smedskjaer (1982)](https://inis.iaea.org/records/xyqbe-2nk70) — secondary guide; trace Jackman [15] and the distinct Ni formation study [18] rather than reusing the low-temperature series as formation evidence.
 - [ ] [Matter–Winter–Triftshäuser (1979)](https://doi.org/10.1007/BF00885934) — primary high-temperature Ni angular correlation; audit the pre-trapping baseline and compare with the Doppler and lifetime series. The same paper has separate [Fe](Fe.md#thermal-vacancies) and [Co](Co.md) runs.
 - [ ] [Campbell et al. (1977)](https://doi.org/10.1088/0305-4608/7/10/002) — [Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [2], primary Ni Doppler experiment and secondary diffusion/threshold source guide. Its inferred formation energy is used in Eq. (5); separate it from primary [Ag](Ag.md) and the deformed-Ni comparison.
 - [ ] Lynn–Goland–Hurst, *Bull. Am. Phys. Soc.* **21**, 233 (1976) — [apparatus ref. 8](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit), early Ni meeting abstract. Recover original report and check specimen overlap with the later lifetime series.

@@ -1,0 +1,117 @@
+{
+    "disabled": true,
+    "components": [
+        "NI",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_DOPPLER_S",
+    "conditions": {
+        "T": [
+            103,
+            103,
+            103,
+            103,
+            103,
+            103,
+            103,
+            103,
+            103,
+            103,
+            103,
+            103,
+            103,
+            103
+        ],
+        "P": -1,
+        "X_NI": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.4022
+            ],
+            [
+                0.40307
+            ],
+            [
+                0.40272
+            ],
+            [
+                0.40287
+            ],
+            [
+                0.40279
+            ],
+            [
+                0.40269
+            ],
+            [
+                0.40337
+            ],
+            [
+                0.40324
+            ],
+            [
+                0.40382
+            ],
+            [
+                0.40347
+            ],
+            [
+                0.40392
+            ],
+            [
+                0.40392
+            ],
+            [
+                0.40376
+            ],
+            [
+                0.40401
+            ]
+        ]
+    ],
+    "reference": "Jackman–Schulte–Campbell (1978), Fig. 2, Ni-monitor",
+    "bibtex": "Jackman1978LowTemperaturePositron",
+    "comments": "Measured Doppler lineshape at constant temperature, for detector stability only. Unsupported by stock ESPEI.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/1/004",
+        "snapshot_sha256": "da49241354ed0de3f4061b4f75cb1a6c09c1e6b009786a96a3227282858998a6",
+        "audit": "source-data/Jackman1978-low-temperature-positron.md#digitization",
+        "locator": "Fig. 2, p. L15 (PDF p. 4); methods on p. L14.",
+        "transcription": "source-data/Jackman1978-figures-2-3-pixels.csv",
+        "transcription_series": "Ni-monitor",
+        "basis": "Dimensionless central-window counts divided by total 511 keV annihilation peak counts. Exact energy-window bounds are unreported.",
+        "specimen": "Nominal elemental Ni, 99.99% reported (percentage basis unspecified); polished, etched and annealed 10 mm × 1.6 mm disks.",
+        "pressure": "Vacuum cryostat; pressure unreported. P = -1 is an archive placeholder.",
+        "temperature": "103 K as printed; paired monitor coordinates are in source.S_497_keV. Left-to-right orders the plot, not the runs.",
+        "uncertainty": "Illustrated ±1 standard deviation bars preserved in raw pixel coordinates at the marked point; no numerical per-row uncertainties or calibration errors supplied.",
+        "S_497_keV": [
+            0.50147,
+            0.50178,
+            0.50222,
+            0.50252,
+            0.50259,
+            0.50267,
+            0.50289,
+            0.50364,
+            0.50491,
+            0.50492,
+            0.50504,
+            0.50552,
+            0.50579,
+            0.50612
+        ],
+        "monitor_relationship_as_printed": {
+            "slope_dS_511_per_dS_497": 0.3,
+            "correlation_coefficient": 0.92,
+            "successive_spectra_reported": 15,
+            "readable_marks": 14
+        }
+    }
+}

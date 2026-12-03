@@ -1,0 +1,99 @@
+{
+    "disabled": true,
+    "components": [
+        "NI",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_DOPPLER_S",
+    "conditions": {
+        "T": [
+            104,
+            110,
+            123,
+            136,
+            146,
+            160,
+            174,
+            182,
+            196,
+            209,
+            222,
+            237,
+            246,
+            268,
+            290
+        ],
+        "P": -1,
+        "X_NI": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.40354
+            ],
+            [
+                0.40299
+            ],
+            [
+                0.40399
+            ],
+            [
+                0.40352
+            ],
+            [
+                0.4038
+            ],
+            [
+                0.40411
+            ],
+            [
+                0.40403
+            ],
+            [
+                0.40407
+            ],
+            [
+                0.404
+            ],
+            [
+                0.40356
+            ],
+            [
+                0.40413
+            ],
+            [
+                0.40455
+            ],
+            [
+                0.40409
+            ],
+            [
+                0.40457
+            ],
+            [
+                0.405
+            ]
+        ]
+    ],
+    "reference": "Jackman–Schulte–Campbell (1978), Fig. 3, Ni",
+    "bibtex": "Jackman1978LowTemperaturePositron",
+    "comments": "Measured low-temperature Doppler lineshape, unsupported by stock ESPEI; pre-trapping baseline comparison only.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/1/004",
+        "snapshot_sha256": "da49241354ed0de3f4061b4f75cb1a6c09c1e6b009786a96a3227282858998a6",
+        "audit": "source-data/Jackman1978-low-temperature-positron.md#digitization",
+        "locator": "Fig. 3, p. L15 (PDF p. 4); methods on p. L14.",
+        "transcription": "source-data/Jackman1978-figures-2-3-pixels.csv",
+        "transcription_series": "Ni",
+        "basis": "Dimensionless central-window counts divided by total 511 keV annihilation peak counts. Exact energy-window bounds are unreported.",
+        "specimen": "Nominal elemental Ni, 99.99% reported (percentage basis unspecified); polished, etched and annealed 10 mm × 1.6 mm disks.",
+        "pressure": "Vacuum cryostat; pressure unreported. P = -1 is an archive placeholder.",
+        "temperature": "Read from the Kelvin axis. Chromel–alumel thermocouple in the specimen. Scan direction not identifiable for individual points.",
+        "uncertainty": "Illustrated ±1 standard deviation bars preserved in raw pixel coordinates at the marked point; no numerical per-row uncertainties or calibration errors supplied."
+    }
+}

@@ -1,0 +1,116 @@
+{
+    "disabled": true,
+    "components": [
+        "V",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "POSITRON_DOPPLER_S",
+    "conditions": {
+        "T": [
+            104,
+            104,
+            118,
+            129,
+            141,
+            149,
+            165,
+            177,
+            191,
+            202,
+            224,
+            240,
+            250,
+            259,
+            274,
+            278,
+            295,
+            304,
+            318
+        ],
+        "P": -1,
+        "X_V": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.48357
+            ],
+            [
+                0.4833
+            ],
+            [
+                0.48338
+            ],
+            [
+                0.48278
+            ],
+            [
+                0.48338
+            ],
+            [
+                0.4831
+            ],
+            [
+                0.48358
+            ],
+            [
+                0.48328
+            ],
+            [
+                0.48336
+            ],
+            [
+                0.48324
+            ],
+            [
+                0.48398
+            ],
+            [
+                0.48384
+            ],
+            [
+                0.48384
+            ],
+            [
+                0.48402
+            ],
+            [
+                0.48436
+            ],
+            [
+                0.48412
+            ],
+            [
+                0.48453
+            ],
+            [
+                0.48476
+            ],
+            [
+                0.48483
+            ]
+        ]
+    ],
+    "reference": "Jackman–Schulte–Campbell (1978), Fig. 3, V",
+    "bibtex": "Jackman1978LowTemperaturePositron",
+    "comments": "Measured low-temperature Doppler lineshape, unsupported by stock ESPEI; pre-trapping baseline comparison only.",
+    "source": {
+        "doi": "10.1088/0305-4608/8/1/004",
+        "snapshot_sha256": "da49241354ed0de3f4061b4f75cb1a6c09c1e6b009786a96a3227282858998a6",
+        "audit": "source-data/Jackman1978-low-temperature-positron.md#digitization",
+        "locator": "Fig. 3, p. L15 (PDF p. 4); methods on p. L14.",
+        "transcription": "source-data/Jackman1978-figures-2-3-pixels.csv",
+        "transcription_series": "V",
+        "basis": "Dimensionless central-window counts divided by total 511 keV annihilation peak counts. Exact energy-window bounds are unreported.",
+        "specimen": "Nominal elemental V, 99.99% reported (percentage basis unspecified); polished, etched and annealed 10 mm × 1.6 mm disks.",
+        "pressure": "Vacuum cryostat; pressure unreported. P = -1 is an archive placeholder.",
+        "temperature": "Read from the Kelvin axis. Chromel–alumel thermocouple in the specimen. Scan direction not identifiable for individual points.",
+        "uncertainty": "Illustrated ±1 standard deviation bars preserved in raw pixel coordinates at the marked point; no numerical per-row uncertainties or calibration errors supplied.",
+        "correction": "Published S includes the authors' Eq. (1) correction to the downward scan after the 497 keV monitor shifted; no second correction applied."
+    }
+}
