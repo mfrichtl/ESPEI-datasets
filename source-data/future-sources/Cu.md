@@ -8,7 +8,8 @@
 ## Thermal vacancies
 
 - [x] [Schulte–Campbell–Gingerich (1976)](../Schulte1976-positron-apparatus.md) — primary Fig. 7 `Q(T)`, its \(883\pm10\) K onset, and Table 1 source comparison archived disabled; Fig. 6 instrument-response dots retained separately.
-- [ ] [Campbell–Schulte (1976)](https://doi.org/10.1016/0375-9601%2876%2990257-7) — copper short paper with the same threshold and inert-gas method. Compare figures and specimens with the apparatus article before treating any signal as independent.
+- [ ] [Campbell–Schulte (1976)](https://doi.org/10.1016/0375-9601%2876%2990257-7) — copper short paper with the same threshold and inert-gas method; [Campbell](../Campbell1977-positron-lineshapes.md#citation-and-overlap-audit) [7]. Compare figures and specimens with the apparatus article before treating any signal as independent.
+- [ ] [MacKenzie–Eady–Gingerich (1970)](https://doi.org/10.1016/0375-9601%2870%2990138-6) — Campbell [2], primary Cu dislocation experiment behind the central fraction definition. Separate deformation and hardness from equilibrium thermal trapping; the [Al](Al.md) specimen is an alloy.
 - [ ] [MacKenzie–Lichtenberger (1976)](https://doi.org/10.1007/BF00900459) — apparatus [10], primary internal-source Cu comparison plus threshold source guide. Crosswalk the 875 K comparison and the later 880 K compilation against the independent \(^{19}\mathrm{Ne}\) run.
 - [ ] [Campbell et al. (1974)](https://doi.org/10.1016/0029-554X%2874%2990625-9) — apparatus [13], method comparator for source/backing effects. Check whether its spectra share samples with Table 1 before counting any Cu observation.
 - [ ] [Campbell–Schulte–Dieterly (1975)](https://doi.org/10.1007/BF00883650) — apparatus [14], high-temperature emitter method. Audit the Ge–Ni source correction used in the earlier work and compare the Cu variance controls.

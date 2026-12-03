@@ -37,6 +37,9 @@ gives absolute free and trapped δ-Fe lineshapes, an absolute capture
 rate, or the numerical windows needed to reproduce the spectra
 reduction. Even a matched instrument would not make the Cu trapped
 spectrum a δ-Fe calibration.
+The [Campbell (1977) audit](Campbell1977-positron-lineshapes.md#what-transfers-to-fe-and-v)
+explains the general window-selection method and the counting errors;
+its worked spectra are from Ag.
 
 ## Copper temperature series
 

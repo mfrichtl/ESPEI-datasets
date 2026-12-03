@@ -1,5 +1,6 @@
 # Mo — source checklist
 
+- [ ] [Petersen–Thrane–Cotterill (1974)](https://doi.org/10.1080/14786437408213550) — [Campbell](../Campbell1977-positron-lineshapes.md#citation-and-overlap-audit) [6], primary post-irradiation annealing and void formation. Recover defect histories and \(S/W\) windows; this is not equilibrium monovacancy evidence.
 - [ ] [Chekhovskoy–Petrov, Jülich preprint (1968)](https://juser.fz-juelich.de/record/877565/files/J%C3%BCl_Conf_0002_Vol%20I.pdf) — [apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [6], calorimetric vacancy inference and source guide, printed as “1948.” Recover the original baseline and compare the primary Kirillin et al. series before treating them as independent.
 - [ ] [Chekhovskoy–Petrov (1971)](https://www.osti.gov/biblio/4093929) — related enthalpy reduction; trace original calorimetry and compare with the Jülich preprint before assigning independent weight.
 - [ ] [Suezawa–Kimura (1972)](https://www.osti.gov/biblio/4577911) — apparatus [4,7], primary quenching study at the Mol meeting. Recover the original resistivity and cooling-history reduction.

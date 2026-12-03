@@ -1,0 +1,63 @@
+{
+    "disabled": true,
+    "components": [
+        "AG",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_DOPPLER_COUNTS_PER_CHANNEL",
+    "conditions": {
+        "T": [
+            -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+            -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+            -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+            -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+            -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+        ],
+        "P": -1,
+        "X_AG": [
+            1.0
+        ]
+    },
+    "values": [[
+        [2400], [3000], [3400], [4000], [4200], [5000], [5500], [6100],
+        [6700], [7600], [8400], [9600], [10400], [11400], [12700], [14000],
+        [15100], [16700], [18300], [19700], [21600], [23800], [25700], [28300],
+        [30300], [32600], [35400], [38400], [40500], [49200], [52500], [54800],
+        [57300], [59800], [62100], [63700], [65200], [66600], [67800], [68400],
+        [67800], [68000], [67600], [66600], [66000], [63300], [60700], [58800],
+        [56100], [54100], [50500], [48100], [39400], [36600], [33400], [31100],
+        [29200], [26500], [24100], [22200], [20800], [19200], [16900], [15700],
+        [14200], [12800], [11600], [10500], [9700], [8900], [8000], [7200],
+        [6600], [6000], [5300], [4600], [4400], [3900], [3300], [2900]
+    ]],
+    "reference": "Campbell (1977), Fig. 2, Ag open-circle spectrum",
+    "bibtex": "Campbell1977Lineshape",
+    "comments": "Partial digitized instrument spectrum for lineshape comparison. Unsupported by stock ESPEI. Temperature-to-symbol mapping is unverified; repeated T = -1 entries index channel rows.",
+    "source": {
+        "doi": "10.1007/BF00882612",
+        "snapshot_sha256": "1e14764b7d888c15e811fd3f39d4f67c238c2d3d8a0ba0823eb38cca57a2d2c4",
+        "audit": "source-data/Campbell1977-positron-lineshapes.md#silver-spectra",
+        "locator": "§1.2 and Fig. 2, pp. 366–367 (PDF pp. 2–3).",
+        "transcription": "source-data/Campbell1977-fig-2-pixels.csv",
+        "transcription_symbol": "open-circle",
+        "basis": "Approximate total plotted counts per channel of the Ag annihilation peak, in instrument channel coordinates. Axis ticks represent thousands of counts. No energy conversion or renormalization applied.",
+        "specimen": "Nominal elemental Ag, FCC assigned; specimen preparation, purity and run-specific detector settings not reported.",
+        "pressure": "Unreported. P = -1 is an archive placeholder.",
+        "temperature_candidates_K": [
+            348,
+            1213
+        ],
+        "temperature": "Caption states both temperatures without a symbol key. The taller, narrower peak and weaker wings suggest 1213 K; this inferred assignment is not used as a measurement condition.",
+        "uncertainty": "No pointwise uncertainty or original counts supplied. Rounding to 100 counts is digitization only. Missing or inseparable pairs are omitted.",
+        "approximate_channel_numbers": [
+            758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773,
+            774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 789, 790, 791,
+            792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807,
+            808, 809, 810, 811, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825,
+            826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841
+        ]
+    }
+}

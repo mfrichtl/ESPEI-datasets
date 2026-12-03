@@ -33,6 +33,10 @@ as an \(S\) measurement or compared directly with a different instrument.
 The [1976 apparatus crosswalk](Schulte1976-positron-apparatus.md#what-carries-over-to-the-fe-and-v-experiment)
 documents the common rate stabilization and the changed thermometry.
 It does not supply the later numerical windows or a δ-Fe calibration.
+The [Campbell lineshape audit](Campbell1977-positron-lineshapes.md#what-transfers-to-fe-and-v)
+gives the conditional counting variance of \(D\), including the
+covariance of \(S\) and \(W\). The original regional and peak counts
+needed to apply it by observation are unreported.
 
 | Series | Archived points | Assignment |
 | --- | ---: | --- |
@@ -167,7 +171,7 @@ experiment.
 
 - [Fe](future-sources/Fe.md#thermal-vacancies) and [V](future-sources/V.md):
   [apparatus paper audit, ref. 9](Schulte1976-positron-apparatus.md),
-  [lineshape analysis [10]](https://doi.org/10.1007/BF00882612),
+  [lineshape analysis audit, ref. 10](Campbell1977-positron-lineshapes.md),
   [West's trapping review [5]](https://doi.org/10.1080/00018737300101299)
   and [MacKenzie–Lichtenberger [6]](https://doi.org/10.1007/BF00900459)
   clarify detector response, free-positron baseline and the calibration
