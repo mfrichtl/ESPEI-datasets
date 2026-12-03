@@ -1,0 +1,46 @@
+{
+    "disabled": true,
+    "components": [
+        "CD",
+        "VA"
+    ],
+    "phases": [
+        "HCP_A3"
+    ],
+    "output": "POSITRON_SELF_TRAPPING_SIGNAL_RATIO",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_CD": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.31
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), Table 1, p. 64 (PDF p. 6)",
+    "comments": "Fitted positron baseline parameters, not lattice vacancy energetics. T = -1 indexes a fit over a range.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "Dimensionless (F_st − F_f)/(F_t − F_f); F_f at 4.2 K, F_t at melting.",
+        "reported_purity_percent": 99.9999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-CD-annealed",
+        "transcription": "source-data/Herlach1977-table-1.csv",
+        "observable": "mean lifetime",
+        "fitted_energy_eV_per_positron": 0.17,
+        "fitted_A_K_to_3_over_2": 1200000.0,
+        "intermediate_regime_K": [
+            200,
+            350
+        ],
+        "notes": "Cd baseline allows anisotropic thermal expansion."
+    }
+}

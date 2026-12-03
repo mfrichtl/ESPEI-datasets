@@ -1,0 +1,230 @@
+{
+    "disabled": true,
+    "components": [
+        "CD",
+        "VA"
+    ],
+    "phases": [
+        "HCP_A3"
+    ],
+    "output": "POSITRON_DOPPLER_W",
+    "conditions": {
+        "P": -1,
+        "T": [
+            7,
+            10,
+            22,
+            38,
+            40,
+            58,
+            63,
+            70,
+            76,
+            85,
+            108,
+            131,
+            144,
+            163,
+            177,
+            188,
+            202,
+            208,
+            214,
+            233,
+            239,
+            246,
+            252,
+            257,
+            268,
+            276,
+            284,
+            301,
+            322,
+            328,
+            349,
+            358,
+            370,
+            383,
+            397,
+            409,
+            420,
+            433,
+            445,
+            457,
+            482,
+            494,
+            519,
+            532,
+            542,
+            557,
+            570
+        ],
+        "X_CD": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.122
+            ],
+            [
+                0.1229
+            ],
+            [
+                0.1228
+            ],
+            [
+                0.1232
+            ],
+            [
+                0.1241
+            ],
+            [
+                0.1232
+            ],
+            [
+                0.1239
+            ],
+            [
+                0.1232
+            ],
+            [
+                0.1234
+            ],
+            [
+                0.123
+            ],
+            [
+                0.1229
+            ],
+            [
+                0.1235
+            ],
+            [
+                0.1221
+            ],
+            [
+                0.1216
+            ],
+            [
+                0.1214
+            ],
+            [
+                0.1217
+            ],
+            [
+                0.1204
+            ],
+            [
+                0.1201
+            ],
+            [
+                0.1195
+            ],
+            [
+                0.1189
+            ],
+            [
+                0.1177
+            ],
+            [
+                0.1175
+            ],
+            [
+                0.1172
+            ],
+            [
+                0.1173
+            ],
+            [
+                0.1158
+            ],
+            [
+                0.116
+            ],
+            [
+                0.1157
+            ],
+            [
+                0.1153
+            ],
+            [
+                0.1141
+            ],
+            [
+                0.1127
+            ],
+            [
+                0.1119
+            ],
+            [
+                0.1101
+            ],
+            [
+                0.1083
+            ],
+            [
+                0.1058
+            ],
+            [
+                0.103
+            ],
+            [
+                0.0995
+            ],
+            [
+                0.0957
+            ],
+            [
+                0.0923
+            ],
+            [
+                0.0893
+            ],
+            [
+                0.087
+            ],
+            [
+                0.0838
+            ],
+            [
+                0.0831
+            ],
+            [
+                0.082
+            ],
+            [
+                0.0823
+            ],
+            [
+                0.0823
+            ],
+            [
+                0.0811
+            ],
+            [
+                0.0811
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), Fig. 2, p. 61 (PDF p. 3)",
+    "comments": "Readable plotted observations only; model and comparator curves excluded. Unsupported observable in native ESPEI.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "Dimensionless fraction of annihilation-line counts with |Eγ−511 keV| > 0.5 p_F c, as plotted.",
+        "reported_purity_percent": 99.9999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-CD-annealed",
+        "transcription": "source-data/Herlach1977-figures-1-4-pixels.csv",
+        "series": "cd-w",
+        "digitization": "Separate linear T and ordinate calibrations using only ticks on that observable's axis segment.",
+        "same_material_sample_for_lifetime_and_W": true,
+        "same_Au_sample_across_fig_3_histories": false,
+        "Doppler_processing": "497 keV 103Ru response used for numerical deconvolution",
+        "thermal_history": "well-annealed sealed-source sample; thermal equilibrium"
+    }
+}

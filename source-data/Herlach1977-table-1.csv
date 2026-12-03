@@ -1,0 +1,5 @@
+element,observable,positron_self_trapping_energy_eV,A_K_to_3_over_2,normalized_self_trapped_signal
+Au,mean lifetime,0.22,3.7e6,0.13
+Au,W,0.22,6.9e6,0.19
+Cd,mean lifetime,0.17,1.2e6,0.31
+Cd,W,0.17,1.6e6,0.30

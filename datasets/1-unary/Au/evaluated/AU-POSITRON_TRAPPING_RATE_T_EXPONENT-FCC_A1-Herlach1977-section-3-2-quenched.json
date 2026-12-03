@@ -1,0 +1,47 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_TRAPPING_RATE_T_EXPONENT",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.09
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), Eq. (17) and §3.2, p. 66 (PDF p. 8)",
+    "comments": "Relative trapping rate inferred with constant defect population and unknown absolute capture rate. No native ESPEI likelihood.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "Dimensionless n in σ ∝ T^n, with T in K.",
+        "reported_purity_percent": 99.999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-Au-fig-3-defect-populations",
+        "transcription": "source-data/Herlach1977-section-3-2.csv",
+        "thermal_history": "after quenching",
+        "temperature_comparison_K": [
+            50,
+            270
+        ],
+        "reported_plus_minus": 0.02,
+        "relative_sigma_change_percent": 14,
+        "relative_sigma_change_plus_minus_percentage_points": 4,
+        "quench_series_specified_for_reported_exponent": false
+    }
+}

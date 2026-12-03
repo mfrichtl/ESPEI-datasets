@@ -1,5 +1,8 @@
 # Cu — source checklist
 
+- [ ] [McGervey–Triftshäuser (1973)](https://doi.org/10.1016/0375-9601%2873%2990957-2) — [Herlach ref. 4](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Cu/[Ag](Ag.md) positron comparator. Check the precursor baseline and reuse in the expanded 1975 paper.
+- [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Cu linear expansion. Recover the reference length and temperature interval separately from its [Au](Au.md), [Ni](Ni.md), [Al](Al.md) and [Fe](Fe.md) runs.
+
 - [ ] Karasev–Tsemekhman–Vaisburd (1971), *Russ. J. Phys. Chem.* **45**, 1172 (Russian original pp. 2068–2070) — [Svyazhin et al.](https://doi.org/10.1007/s11015-016-0250-6) [10], experimental vapor pressures above melting. Recover the copper observations and calibration; distinguish the companion [cobalt](Co.md) and [iron](Fe.md#vapor-pressure) series.
 
 - [ ] Holborn–Day (1900), *Ann. Phys.* IV **2**, p. 545 — [Ruer–Goerens p. 163 n. 3 and p. 164](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary calibration source behind the adopted 1084 °C Cu fixed point (1084.1 °C in the historical comparison table). Verify the reference scale and distinguish it from the Day–Sosman value.

@@ -196,7 +196,7 @@ experiment.
   for recent quench support, [20] is the Cu paper; the intended
   additional Au citation needs verification.
 - [Cd](future-sources/Cd.md) and [Au](future-sources/Au.md):
-  Herlach et al. [1] and Lichtenberger et al. [12] locate primary signals
+  [Herlach et al. [1]](Herlach1977-positron-lifetimes-lineshape.md) and Lichtenberger et al. [12] locate primary signals
   used in the debate over expansion versus self-trapping. Seeger's
   evaluations [14,19] supply the other enthalpy reduction, including
   [Zn](future-sources/Zn.md); trace original thermal-expansion and

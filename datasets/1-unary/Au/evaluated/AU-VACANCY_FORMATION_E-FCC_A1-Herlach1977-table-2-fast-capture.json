@@ -1,0 +1,46 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_E",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                88766.50555344521
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), Table 2 and §3.1c, p. 65 (PDF p. 7)",
+    "comments": "Alternative reductions of the same Au W data, comparable fit quality. No stock ESPEI vacancy-event likelihood or independent constraint.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "J/mol monovacancy formation events, from eV/event; dilute vacancy fraction referred to FCC Au lattice sites.",
+        "reported_purity_percent": 99.999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-AU-annealed",
+        "transcription": "source-data/Herlach1977-table-2.csv",
+        "capture_model": "fast capture",
+        "sigma_temperature_exponent": -0.5,
+        "reported_eV_per_event": 0.92,
+        "sigma_tau_f_exp_S_over_kB": 70000.0,
+        "prefactor_reference_T_K": 1336,
+        "fitted_W_trapped_slope_relative_to_1336_K_per_K": 4e-05,
+        "fitted_detrapping_rate_per_s": 0,
+        "authors_preference_based_on_external_evidence": true
+    }
+}

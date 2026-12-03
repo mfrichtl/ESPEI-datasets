@@ -1,0 +1,187 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_DOPPLER_W",
+    "conditions": {
+        "P": -1,
+        "T": [
+            3,
+            11,
+            19,
+            23,
+            36,
+            45,
+            54,
+            127,
+            155,
+            162,
+            188,
+            194,
+            231,
+            237,
+            243,
+            249,
+            255,
+            261,
+            266,
+            272,
+            278,
+            284,
+            291,
+            297,
+            303,
+            309,
+            315,
+            322,
+            340,
+            346,
+            352,
+            410,
+            416,
+            422,
+            426,
+            431
+        ],
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.3031
+            ],
+            [
+                0.3039
+            ],
+            [
+                0.304
+            ],
+            [
+                0.3043
+            ],
+            [
+                0.3042
+            ],
+            [
+                0.3044
+            ],
+            [
+                0.3045
+            ],
+            [
+                0.3054
+            ],
+            [
+                0.3043
+            ],
+            [
+                0.3046
+            ],
+            [
+                0.3044
+            ],
+            [
+                0.3044
+            ],
+            [
+                0.3038
+            ],
+            [
+                0.3039
+            ],
+            [
+                0.3035
+            ],
+            [
+                0.3041
+            ],
+            [
+                0.3041
+            ],
+            [
+                0.3032
+            ],
+            [
+                0.3038
+            ],
+            [
+                0.3033
+            ],
+            [
+                0.3034
+            ],
+            [
+                0.3034
+            ],
+            [
+                0.3043
+            ],
+            [
+                0.3038
+            ],
+            [
+                0.3041
+            ],
+            [
+                0.3045
+            ],
+            [
+                0.3041
+            ],
+            [
+                0.3048
+            ],
+            [
+                0.3052
+            ],
+            [
+                0.3058
+            ],
+            [
+                0.3065
+            ],
+            [
+                0.3067
+            ],
+            [
+                0.3067
+            ],
+            [
+                0.3068
+            ],
+            [
+                0.3063
+            ],
+            [
+                0.3061
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), Fig. 3, p. 62 (PDF p. 4)",
+    "comments": "Readable plotted observations only; model and comparator curves excluded. Unsupported observable in native ESPEI.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "Dimensionless fraction of annihilation-line counts with |Eγ−511 keV| > 0.5 p_F c, as plotted.",
+        "reported_purity_percent": 99.999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-Au-fig-3-defect-populations",
+        "transcription": "source-data/Herlach1977-figures-1-4-pixels.csv",
+        "series": "au-quench-1010",
+        "digitization": "Separate linear T and ordinate calibrations using only ticks on that observable's axis segment.",
+        "same_material_sample_for_lifetime_and_W": false,
+        "same_Au_sample_across_fig_3_histories": true,
+        "Doppler_processing": "Digitally stabilized spectrum; no Au unfolding reported",
+        "thermal_history": "quench from 1010 K",
+        "quench_start_K": 1010
+    }
+}

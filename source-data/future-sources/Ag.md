@@ -1,5 +1,7 @@
 # Ag — source checklist
 
+- [ ] [McGervey–Triftshäuser (1973)](https://doi.org/10.1016/0375-9601%2873%2990957-2) — [Herlach ref. 4](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Ag/[Cu](Cu.md) positron comparator. Check overlap with the expanded 1975 Ag/Cu/Au study before treating the reductions as independent.
+
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 300–800 K FCC rate changes and inputs archived disabled. Table 3 is attributed to McKee for all three measured quantities; overlap with published spectra has not been verified.
 - [ ] [Jamieson–McKee–Stewart (1974)](https://doi.org/10.1007/BF00884157) — [Stott–West §4](../Stott1978-positron-temperature.md#citation-and-overlap-audit), primary Ag lifetime changes at 100–300 K. Check specimen linkage to McKee's Table 3 change at higher temperatures.
 - [ ] [Killean–Lisher (1975)](https://doi.org/10.1088/0305-4608/5/6/012) — [Stott–West Table 1k](../Stott1978-positron-temperature.md#table-1), secondary Ag/[Au](Au.md)/[Pb](Pb.md) displacement evaluation. Trace the Ag X-ray/neutron observations behind the temperature dependence.

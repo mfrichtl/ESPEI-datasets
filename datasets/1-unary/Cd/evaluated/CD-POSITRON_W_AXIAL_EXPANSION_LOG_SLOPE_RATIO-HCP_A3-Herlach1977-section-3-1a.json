@@ -1,0 +1,46 @@
+{
+    "disabled": true,
+    "components": [
+        "CD",
+        "VA"
+    ],
+    "phases": [
+        "HCP_A3"
+    ],
+    "output": "POSITRON_W_AXIAL_EXPANSION_LOG_SLOPE_RATIO",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_CD": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                4.5
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), Eq. (1) and §3.1a, p. 63 (PDF p. 5)",
+    "comments": "Approximate descriptive reduction of Cd Doppler data and borrowed axial expansion; no stock ESPEI likelihood.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "Dimensionless dln(W)/dT divided by dln(a/c)/dT, as printed in the equation.",
+        "reported_purity_percent": 99.9999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-CD-annealed",
+        "comparison_T_range_K": [
+            100,
+            200
+        ],
+        "model_sign_source": "Eq. (1) uses a/c, while the prose names the reciprocal c/a.",
+        "axial_expansion_external_ref_numbers": [
+            17,
+            18
+        ]
+    }
+}

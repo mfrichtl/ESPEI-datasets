@@ -1,5 +1,7 @@
 # Al — source checklist
 
+- [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Al linear expansion to roughly 400 °C per abstract. Verify specimen, units and reference length independently of the [Au](Au.md), [Ni](Ni.md), [Cu](Cu.md) and [Fe](Fe.md) measurements.
+
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K FCC rate changes and model inputs archived disabled. The McKee comparison may overlap Jamieson.
 - [ ] [Jamieson–McKee–Stewart (1974)](https://doi.org/10.1007/BF00884157) — [Stott–West §4](../Stott1978-positron-temperature.md#citation-and-overlap-audit), primary Al lifetime changes and expansion model. Check lineage of the 100–300 K Table 3 comparison and separately audit [Cu](Cu.md), [Ag](Ag.md) and [Au](Au.md).
 - [ ] [James–Brindley–Wood (1929)](https://doi.org/10.1098/rspa.1929.0176) — [Stott–West Table 1h](../Stott1978-positron-temperature.md#table-1), primary Al X-ray vibration evidence; recover the original temperatures and displacement reduction.

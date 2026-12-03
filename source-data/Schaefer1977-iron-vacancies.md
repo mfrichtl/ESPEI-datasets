@@ -27,11 +27,12 @@ Pt–Pt 10% Rh thermocouple; the authors estimate an axial gradient
 below 10 K near melting. The low-temperature cryostat pressure is
 unreported. The reversible signal \(W\) is a dimensionless Doppler
 wing parameter sensitive to positron annihilation with core electrons.
-The exact count-window, background, detector and source corrections
-must be recovered from the apparatus lineage, especially [12]; the
-paper does not supply absolute Fe spectra, counts or lifetimes. Neither
-Schulte's \(S/W\) windows nor Matter's angular-correlation counts define
-this \(W\).
+[Herlach et al., ref. 12](Herlach1977-positron-lifetimes-lineshape.md#what-transfers-to-schaefers-fe-experiment)
+defines it as both wings beyond \(\lvert E_\gamma-511\,\mathrm{keV}\rvert>
+0.5p_Fc\) divided by total line counts. The numerical Fe window,
+background and detector calibration remain unreported, as do Fe
+counts and absolute lifetimes. Neither Schulte's \(S/W\) windows nor
+Matter's angular-correlation counts define this \(W\).
 
 ## Figure 1 digitization
 
@@ -144,8 +145,10 @@ the printed equation is still the product
   divacancies neglected). Allowing \(\sigma\propto T^{\pm1/2}\)
   gives enthalpy shifts of \(\pm0.08\) eV with similar fit quality;
   allowing the relative slope \(4\times10^{-5}\,\mathrm{K^{-1}}\)
-  of \(W_{1V}\) can be absorbed by changing the fitted wing
-  parameters. The paper does not report the objective weights,
+  of \(W_{1V}\), borrowed from the fitted trapped Au wing
+  (Herlach Eq. (16)), can be absorbed by changing the fitted
+  wing parameters. This is a sensitivity trial, not a measured
+  Fe slope. The paper does not report the objective weights,
   covariances, or absolute Fe capture calibration; no new fit was
   performed. The ±0.15 eV is attributed to scatter, without a
   stated confidence convention.
@@ -216,7 +219,7 @@ vacancy formation entropy are available here.
   [paper in the Argonne proceedings issue](https://doi.org/10.1016/0022-3115%2878%2990284-2),
   *J. Nucl. Mater.* **69–70**, 589–592 (`Maier1978BccPositron`),
   is the likely publication; verify actual Fe series and specimen
-  reuse before counting it separately. [12] is [Herlach et al.](https://doi.org/10.1007/BF00900069),
+  reuse before counting it separately. [12] is [Herlach et al.](Herlach1977-positron-lifetimes-lineshape.md),
   Cd/Au lifetimes and wings (`Herlach1977CdAuPositron`); [13] is [MacKenzie–Lichtenberger](https://doi.org/10.1007/BF00900459),
   the earlier empirical threshold method and Cu comparator. [14]
   resolves to [Maier et al.](https://doi.org/10.1103/PhysRevLett.39.484),

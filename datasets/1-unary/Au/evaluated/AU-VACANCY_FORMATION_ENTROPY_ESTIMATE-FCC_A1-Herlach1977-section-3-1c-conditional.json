@@ -1,0 +1,40 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_ENTROPY_ESTIMATE",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.6
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), §3.1c, p. 65 (PDF p. 7)",
+    "comments": "Conditional on the 0.92 eV reduction, external quench/equilibrium evidence and an allowance for divacancies. Unsupported as a native ESPEI target.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "Dimensionless S_f/k_B per monovacancy formation event.",
+        "reported_purity_percent": 99.999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-AU-annealed",
+        "external_source_ref": 23,
+        "used_formation_enthalpy_eV": 0.92,
+        "entropy_reference_context": "Near-melting vacancy evidence; no independent absolute capture rate or entropy measurement."
+    }
+}

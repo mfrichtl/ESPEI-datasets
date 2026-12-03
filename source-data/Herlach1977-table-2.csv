@@ -1,0 +1,3 @@
+element,observable,capture_model,sigma_temperature_exponent,formation_enthalpy_eV,sigma_tau_f_exp_S_over_kB,prefactor_reference_T_K
+Au,W,fast diffusion,0,0.88,10e4,
+Au,W,fast capture,-0.5,0.92,7e4,1336

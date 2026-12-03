@@ -1,0 +1,46 @@
+{
+    "disabled": true,
+    "components": [
+        "AU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_SELF_TRAPPING_SIGNAL_RATIO",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_AU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.13
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), Table 1, p. 64 (PDF p. 6)",
+    "comments": "Fitted positron baseline parameters, not lattice vacancy energetics. T = -1 indexes a fit over a range.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "Dimensionless (F_st − F_f)/(F_t − F_f); F_f at 4.2 K, F_t at melting.",
+        "reported_purity_percent": 99.999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-AU-annealed",
+        "transcription": "source-data/Herlach1977-table-1.csv",
+        "observable": "mean lifetime",
+        "fitted_energy_eV_per_positron": 0.22,
+        "fitted_A_K_to_3_over_2": 3700000.0,
+        "intermediate_regime_K": [
+            270,
+            750
+        ],
+        "notes": "No resolved Au expansion signal below the intermediate regime."
+    }
+}

@@ -1,0 +1,269 @@
+{
+    "disabled": true,
+    "components": [
+        "CD",
+        "VA"
+    ],
+    "phases": [
+        "HCP_A3"
+    ],
+    "output": "POSITRON_MEAN_LIFETIME",
+    "conditions": {
+        "P": -1,
+        "T": [
+            7,
+            18,
+            30,
+            45,
+            58,
+            72,
+            82,
+            97,
+            107,
+            120,
+            132,
+            139,
+            144,
+            155,
+            161,
+            166,
+            183,
+            200,
+            218,
+            230,
+            231,
+            242,
+            260,
+            272,
+            272,
+            293,
+            298,
+            306,
+            322,
+            332,
+            350,
+            355,
+            364,
+            376,
+            382,
+            392,
+            396,
+            401,
+            412,
+            413,
+            417,
+            421,
+            426,
+            428,
+            433,
+            437,
+            446,
+            458,
+            468,
+            470,
+            483,
+            501,
+            523,
+            532,
+            543,
+            553,
+            573
+        ],
+        "X_CD": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                177.5
+            ],
+            [
+                176.0
+            ],
+            [
+                176.7
+            ],
+            [
+                173.9
+            ],
+            [
+                172.9
+            ],
+            [
+                172.0
+            ],
+            [
+                174.7
+            ],
+            [
+                172.7
+            ],
+            [
+                174.3
+            ],
+            [
+                174.4
+            ],
+            [
+                175.5
+            ],
+            [
+                175.3
+            ],
+            [
+                175.1
+            ],
+            [
+                173.7
+            ],
+            [
+                176.5
+            ],
+            [
+                176.0
+            ],
+            [
+                178.3
+            ],
+            [
+                179.6
+            ],
+            [
+                181.1
+            ],
+            [
+                182.2
+            ],
+            [
+                180.9
+            ],
+            [
+                184.4
+            ],
+            [
+                185.4
+            ],
+            [
+                186.3
+            ],
+            [
+                184.8
+            ],
+            [
+                189.2
+            ],
+            [
+                188.8
+            ],
+            [
+                189.4
+            ],
+            [
+                193.4
+            ],
+            [
+                192.1
+            ],
+            [
+                195.5
+            ],
+            [
+                196.6
+            ],
+            [
+                199.1
+            ],
+            [
+                201.7
+            ],
+            [
+                204.5
+            ],
+            [
+                206.8
+            ],
+            [
+                209.5
+            ],
+            [
+                211.6
+            ],
+            [
+                215.3
+            ],
+            [
+                215.5
+            ],
+            [
+                220.3
+            ],
+            [
+                225.4
+            ],
+            [
+                225.5
+            ],
+            [
+                227.9
+            ],
+            [
+                228.7
+            ],
+            [
+                231.0
+            ],
+            [
+                234.9
+            ],
+            [
+                237.3
+            ],
+            [
+                240.8
+            ],
+            [
+                240.5
+            ],
+            [
+                243.3
+            ],
+            [
+                246.9
+            ],
+            [
+                247.3
+            ],
+            [
+                248.4
+            ],
+            [
+                248.9
+            ],
+            [
+                247.9
+            ],
+            [
+                248.4
+            ]
+        ]
+    ],
+    "bibtex": "Herlach1977CdAuPositron",
+    "reference": "Herlach et al. (1977), Fig. 2, p. 61 (PDF p. 3)",
+    "comments": "Readable plotted observations only; model and comparator curves excluded. Unsupported observable in native ESPEI.",
+    "source": {
+        "doi": "10.1007/BF00900069",
+        "snapshot_sha256": "3b18f5c2e974855383d97379f180e86d467b603fb9fbaf21e923edbc3e33284a",
+        "audit": "source-data/Herlach1977-positron-lifetimes-lineshape.md",
+        "basis": "Mean positron lifetime on the plotted ps scale. Authors explicitly lack absolute time calibration; use relative changes.",
+        "reported_purity_percent": 99.9999,
+        "pressure_context": "Measurement pressure unreported (P = -1); nominal unary host.",
+        "evidence_group": "Herlach1977-CD-annealed",
+        "transcription": "source-data/Herlach1977-figures-1-4-pixels.csv",
+        "series": "cd-lifetime",
+        "digitization": "Separate linear T and ordinate calibrations using only ticks on that observable's axis segment.",
+        "same_material_sample_for_lifetime_and_W": true,
+        "same_Au_sample_across_fig_3_histories": false,
+        "thermal_history": "well-annealed sealed-source sample; thermal equilibrium"
+    }
+}
