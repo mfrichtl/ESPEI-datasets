@@ -1,0 +1,158 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "POSITRON_DOPPLER_W",
+    "conditions": {
+        "T": [
+            417,
+            452,
+            484,
+            512,
+            540,
+            562,
+            589,
+            624,
+            646,
+            669,
+            699,
+            721,
+            751,
+            775,
+            802,
+            821,
+            852,
+            875,
+            896,
+            920,
+            971,
+            993,
+            1015,
+            1061,
+            1087,
+            1107,
+            1131,
+            1152
+        ],
+        "P": 0.0001,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.2657
+            ],
+            [
+                0.2655
+            ],
+            [
+                0.2643
+            ],
+            [
+                0.2639
+            ],
+            [
+                0.2636
+            ],
+            [
+                0.2633
+            ],
+            [
+                0.2628
+            ],
+            [
+                0.2626
+            ],
+            [
+                0.2625
+            ],
+            [
+                0.2621
+            ],
+            [
+                0.2625
+            ],
+            [
+                0.262
+            ],
+            [
+                0.2612
+            ],
+            [
+                0.2605
+            ],
+            [
+                0.2607
+            ],
+            [
+                0.26
+            ],
+            [
+                0.2597
+            ],
+            [
+                0.2595
+            ],
+            [
+                0.2599
+            ],
+            [
+                0.2591
+            ],
+            [
+                0.2591
+            ],
+            [
+                0.2594
+            ],
+            [
+                0.2587
+            ],
+            [
+                0.2579
+            ],
+            [
+                0.2574
+            ],
+            [
+                0.2556
+            ],
+            [
+                0.2542
+            ],
+            [
+                0.2531
+            ]
+        ]
+    ],
+    "reference": "Schaefer et al. (1977), Fig. 1, p. 804 (PDF p. 2)",
+    "bibtex": "Schaefer1977IronVacancies",
+    "comments": "Readable triangle centers only. Stock ESPEI has no Doppler-lineshape likelihood. Nominal unary condition; P = -1 means unreported.",
+    "source": {
+        "doi": "10.1016/0036-9748(77)90079-5",
+        "snapshot_sha256": "b086732dcb588c4a68b6b1f260736676e6b94536ba52436d7e2e7cb3e8600a0d",
+        "audit": "source-data/Schaefer1977-iron-vacancies.md",
+        "basis": "Dimensionless detector-specific W as plotted, increasing downward; no count-window normalization inferred.",
+        "evidence_group": "Schaefer1977-Fe-Doppler-W",
+        "transcription": "source-data/Schaefer1977-fig-1-pixels.csv",
+        "series": "alpha-furnace",
+        "allotrope": "α",
+        "specimen": {
+            "material": "Nominally unary Johnson–Matthey high-purity iron; sealed 22NaCl on high-purity Fe foil",
+            "reported_metallic_impurities_approx_at_ppm": 10,
+            "post_H2_anneal_C_upper_limit_at_ppm_exclusive": 1,
+            "post_H2_anneal_N_upper_limit_at_ppm_exclusive": 1,
+            "post_measurement_assay": "Not reported; a separately heated dummy's resistivity ratio fell from 1270 to 640."
+        },
+        "pressure_context": "Reported furnace operating vacuum.",
+        "furnace_near_melting_sample_gradient_estimated_lt_K": 10,
+        "digitization": "Fit bottom T ticks linearly; interpolate left/right W tick calibrations at each marker's x."
+    }
+}

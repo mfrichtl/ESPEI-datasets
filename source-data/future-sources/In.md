@@ -1,6 +1,6 @@
 # In — source checklist
 
-- [ ] [Segers–Dorikens-Vanpraet–Dorikens (1977)](https://doi.org/10.1007/BF00890720) — [Matter ref. 20](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary In positron comparator. Separate low-temperature baseline features from vacancy trapping and check overlap with later In results.
+- [ ] [Segers–Dorikens-Vanpraet–Dorikens (1977)](https://doi.org/10.1007/BF00890720) — [Matter ref. 20](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit) and [Schaefer ref. 18](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), primary In positron comparator. Separate the low-temperature plateau used to motivate self-trapping from high-T vacancy trapping; check specimen and overlap.
 - [ ] [Rice-Evans–Chaglar–El Khangi (1978)](https://doi.org/10.1103/PhysRevLett.40.716) — [Matter ref. 18](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary low-T In spectra. Recover the annealed and deformed branches separately; compare [Zn](Zn.md), [Cd](Cd.md), and [Au](Au.md).
 
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K tetragonal rate changes and directional inputs archived disabled. The large vibrational contribution depends on a single displacement source.

@@ -1,5 +1,7 @@
 # Fe–N — source checklist
 
+- [ ] [Diehl–Merbold–Weller (1977)](https://doi.org/10.1016/0036-9748%2877%2990080-1) — [Schaefer ref. 6](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), irradiation recovery and N impurity trapping. Recover specimen and thermal histories; separate [C-bearing specimens](C-Fe.md#carbonvacancy-trapping).
+- [ ] [Mondino–Seeger (1977)](https://doi.org/10.1016/0036-9748%2877%2990081-3) — [Schaefer ref. 7](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), source guide to N–vacancy interactions and nitride precipitation after irradiation. Identify the primary N measurements and any reuse of [6].
 - [ ] [Domain–Becquart–Foct (2004)](https://doi.org/10.1103/PhysRevB.69.144112) — primary DFT for N interstitials and intrinsic defects in α-Fe; cross-system lead from the [C–Fe vacancy review](C-Fe.md#carbonvacancy-trapping). Extract N-specific geometries, signs and references independently of the C results.
 
 - [ ] [Ågren (1979)](https://doi.org/10.1007/BF02811728) — Okamoto [79Agr], calculated Fe–N and [Fe–C](C-Fe.md#secondary-guides-and-comparator-assessments) diagrams. Trace the Fe–N experiments, reference conventions and ordering model separately; the Okamoto review tabulates no Fe–N phase boundary.

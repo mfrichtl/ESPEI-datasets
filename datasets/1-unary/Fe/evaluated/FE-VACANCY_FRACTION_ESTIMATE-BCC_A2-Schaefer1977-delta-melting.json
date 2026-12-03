@@ -1,0 +1,38 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_FRACTION_ESTIMATE",
+    "conditions": {
+        "T": 1811,
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.00018
+            ]
+        ]
+    ],
+    "reference": "Schaefer et al. (1977), §5.2, p. 806 (PDF p. 4)",
+    "bibtex": "Schaefer1977IronVacancies",
+    "comments": "Reported conditional estimate using the joint BCC enthalpy and assumed entropy. The 20% divacancy contribution is an estimate, with no explicit counting convention.",
+    "source": {
+        "doi": "10.1016/0036-9748(77)90079-5",
+        "snapshot_sha256": "b086732dcb588c4a68b6b1f260736676e6b94536ba52436d7e2e7cb3e8600a0d",
+        "audit": "source-data/Schaefer1977-iron-vacancies.md",
+        "basis": "Total dilute vacancy concentration at the BCC-side melting limit (monovacancy plus estimated divacancy contribution).",
+        "evidence_group": "Schaefer1977-Fe-Doppler-W",
+        "used_formation_enthalpy_eV": 1.53,
+        "assumed_S_f_over_kB": 1.0,
+        "estimated_divacancy_contribution_percent_as_printed": 20
+    }
+}

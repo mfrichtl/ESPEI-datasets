@@ -1,0 +1,61 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_E",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                148587.41146989743
+            ]
+        ]
+    ],
+    "reference": "Schaefer et al. (1977), Table 1, p. 807 (PDF p. 5) and §§4.2, 5.3",
+    "bibtex": "Schaefer1977IronVacancies",
+    "comments": "γ reduction; neither endpoint of the FCC trapping sigmoid was measured. Correlated inference without a native likelihood; T = -1 for fitted ranges.",
+    "source": {
+        "doi": "10.1016/0036-9748(77)90079-5",
+        "snapshot_sha256": "b086732dcb588c4a68b6b1f260736676e6b94536ba52436d7e2e7cb3e8600a0d",
+        "audit": "source-data/Schaefer1977-iron-vacancies.md",
+        "basis": "J/mol of monovacancy events, from eV/event; not per mole of occupied Fe or a Gibbs energy.",
+        "evidence_group": "Schaefer1977-Fe-Doppler-W",
+        "transcription": "source-data/Schaefer1977-table-1.csv",
+        "reported_eV_per_event": 1.54,
+        "reported_plus_minus_eV_per_event": 0.15,
+        "reported_plus_minus_J_per_mol_events": 14472.799818496502,
+        "table_1_phase": "fcc",
+        "sigma_tau_f_exp_S_over_kB": 100000.0,
+        "W_f": null,
+        "W_st": 0.2441,
+        "W_1V": 0.22,
+        "shared_baseline_alternatives": "source-data/Schaefer1977-self-trapping.csv",
+        "BCC_self_trapping_case_parameters": null,
+        "reported_furnace_operating_pressure_Pa": 0.0001,
+        "correlated_capture_power_alternatives": {
+            "exponents": [
+                -0.5,
+                0.5
+            ],
+            "reported_abs_enthalpy_shift_eV": 0.08
+        },
+        "correlated_saturation_relative_slope_per_K": 4e-05,
+        "fit_temperature_context_K": {
+            "T_C": 1043,
+            "T_alpha_gamma": 1184,
+            "T_gamma_delta": 1665,
+            "furnace_upper": 1750
+        }
+    }
+}

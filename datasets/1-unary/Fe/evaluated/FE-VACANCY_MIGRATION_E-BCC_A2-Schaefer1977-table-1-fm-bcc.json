@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_MIGRATION_E",
+    "conditions": {
+        "T": 573,
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                123501.22511783682
+            ]
+        ]
+    ],
+    "reference": "Schaefer et al. (1977), Table 1 and §5.3–5.4, p. 807 (PDF p. 5)",
+    "bibtex": "Schaefer1977IronVacancies",
+    "comments": "Derived difference Q_SD − H_f using an external tracer input and the related formation estimate. No native likelihood or independent migration observation.",
+    "source": {
+        "doi": "10.1016/0036-9748(77)90079-5",
+        "snapshot_sha256": "b086732dcb588c4a68b6b1f260736676e6b94536ba52436d7e2e7cb3e8600a0d",
+        "audit": "source-data/Schaefer1977-iron-vacancies.md",
+        "basis": "J/mol of monovacancy events, from eV/event; not per mole of occupied Fe or a Gibbs energy.",
+        "evidence_group": "Schaefer1977-Fe-Doppler-W",
+        "transcription": "source-data/Schaefer1977-table-1.csv",
+        "reported_eV_per_event": 1.28,
+        "Q_SD_eV": 2.88,
+        "Q_SD_reference_number": 5,
+        "Q_SD_bibtex": "Hettich1977IronDiffusion",
+        "shared_formation_table_1_record": "table-1-fm-bcc",
+        "reported_plus_minus_eV_per_event": 0.25,
+        "D_1V_prefactor_cm2_per_s": 0.5,
+        "tracer_monovacancy_correlation_factor": 0.72,
+        "assumed_S_f_over_kB_for_eq_10": 1
+    }
+}

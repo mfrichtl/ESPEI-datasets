@@ -1,5 +1,6 @@
 # V — source checklist
 
+- [ ] [Mondino–Seeger (1977)](https://doi.org/10.1016/0036-9748%2877%2990081-3) — [Schaefer ref. 7](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), group-V interstitial–vacancy source guide. Verify whether V-specific data exist and separate them from the [Nb](Nb.md) and [Ta](Ta.md) scope and from pure-V positron evidence.
 - [x] [Schulte–Campbell–Jackman (1978)](../Schulte1978-positron-annihilation.md) — BCC Doppler \(D=S-W\), threshold and correlated formation/migration estimates archived disabled. Weak trapping and no demonstrated saturation; the [Fe](Fe.md#thermal-vacancies) experiment is a separate specimen.
 - [ ] [Pelleg (1974)](https://doi.org/10.1080/14786437408213279) — Schulte [18], primary single-crystal V tracer diffusion. Verify the temperature range, uncertainty and absence of the proposed discontinuity; Schulte's inferred migration energies reuse this evidence.
 - [x] [Schulte–Campbell–Gingerich (1976)](../Schulte1976-positron-apparatus.md#what-carries-over-to-the-fe-and-v-experiment) — Schulte [9], apparatus audit with [Cu](Cu.md#thermal-vacancies) tests only; no V data, absolute temperature calibration, or wing-window bounds for the [later Fe/V runs](../Schulte1978-positron-annihilation.md).

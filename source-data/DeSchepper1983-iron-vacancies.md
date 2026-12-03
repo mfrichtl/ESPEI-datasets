@@ -79,10 +79,11 @@ literature; the present work did not measure δ.
 
 ## Citation and overlap audit
 
-- Table I: Schaefer et al. [15], [Matter et al. [23]](Matter1979-positron-angular-correlation.md#tables-and-shared-comparisons), Kim–Buyers [24]
+- Table I: [Schaefer et al. [15]](Schaefer1977-iron-vacancies.md#reported-reductions-and-arithmetic), [Matter et al. [23]](Matter1979-positron-angular-correlation.md#tables-and-shared-comparisons), Kim–Buyers [24]
   and Maier et al. [25] are older evidence, copied in the source notes
   below. The entries with identical FM and PM values are assumed common
-  values, and Schaefer's FM value is a theoretical extrapolation.
+  values, and Schaefer's FM value is a theoretical extrapolation to
+  about 570 K; its PM result uses both α and δ BCC ranges.
   Different signal observables and impurity trapping make simple
   pooling inappropriate. In particular, Kim–Buyers' specimen contents
   quoted in §III E (110 O, 12 N, 10 C **weight** ppm) are not Table II.

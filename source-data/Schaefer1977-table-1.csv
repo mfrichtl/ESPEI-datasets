@@ -1,0 +1,4 @@
+phase,formation_eV,formation_plus_minus_eV,migration_eV,self_diffusion_eV,self_diffusion_ref,sigma_tau_f_exp_S_over_kB,W_f,W_st,W_1V
+bcc paramag.,1.53,0.15,0.92,2.45,5,1e6,,0.2453,0.226
+fcc,1.54,0.15,1.26,2.80,23,1e5,,0.2441,0.220
+bcc ferromag.,1.60,0.15,1.28,2.88,5,,0.266,,

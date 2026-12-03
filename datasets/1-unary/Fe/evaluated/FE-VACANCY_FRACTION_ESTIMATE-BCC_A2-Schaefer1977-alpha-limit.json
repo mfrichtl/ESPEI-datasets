@@ -1,0 +1,39 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_FRACTION_ESTIMATE",
+    "conditions": {
+        "T": 1184,
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                7.7e-07
+            ]
+        ]
+    ],
+    "reference": "Schaefer et al. (1977), §5.2, p. 806 (PDF p. 4)",
+    "bibtex": "Schaefer1977IronVacancies",
+    "comments": "Reported conditional estimate from the joint BCC reduction and assumed entropy. The reported central value differs from direct substitution of the rounded inputs.",
+    "source": {
+        "doi": "10.1016/0036-9748(77)90079-5",
+        "snapshot_sha256": "b086732dcb588c4a68b6b1f260736676e6b94536ba52436d7e2e7cb3e8600a0d",
+        "audit": "source-data/Schaefer1977-iron-vacancies.md",
+        "basis": "Dilute monovacancy fraction on Fe sites; source's α-side limit.",
+        "evidence_group": "Schaefer1977-Fe-Doppler-W",
+        "used_formation_enthalpy_eV": 1.53,
+        "assumed_S_f_over_kB": 1.0,
+        "assumed_entropy_plus_minus_over_kB": 0.5,
+        "reported_exponent_plus_minus": 0.9
+    }
+}

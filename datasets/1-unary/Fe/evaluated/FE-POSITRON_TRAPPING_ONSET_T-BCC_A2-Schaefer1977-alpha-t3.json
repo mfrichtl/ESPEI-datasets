@@ -1,0 +1,41 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "POSITRON_TRAPPING_ONSET_T",
+    "conditions": {
+        "T": -1,
+        "P": 0.0001,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                1070
+            ]
+        ]
+    ],
+    "reference": "Schaefer et al. (1977), Fig. 1 and §§3–4.1, pp. 804–805 (PDF pp. 2–3)",
+    "bibtex": "Schaefer1977IronVacancies",
+    "comments": "Derived fingerprint of the same W data; empirical correlation, not a phase transition or a calibrated concentration.",
+    "source": {
+        "doi": "10.1016/0036-9748(77)90079-5",
+        "snapshot_sha256": "b086732dcb588c4a68b6b1f260736676e6b94536ba52436d7e2e7cb3e8600a0d",
+        "audit": "source-data/Schaefer1977-iron-vacancies.md",
+        "basis": "K; MacKenzie temperature T3 from drawn straight-line intersections.",
+        "evidence_group": "Schaefer1977-Fe-Doppler-W",
+        "allotrope": "α",
+        "empirical_comparison_formation_range_eV": [
+            1.3,
+            1.6
+        ],
+        "T_C_K": 1043
+    }
+}

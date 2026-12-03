@@ -1,0 +1,78 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_FORMATION_E",
+    "conditions": {
+        "T": -1,
+        "P": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                147622.55814866434
+            ]
+        ]
+    ],
+    "reference": "Schaefer et al. (1977), Table 1, p. 807 (PDF p. 5) and §§4.2, 5.3",
+    "bibtex": "Schaefer1977IronVacancies",
+    "comments": "Joint PM α+δ reduction; middle of the BCC trapping sigmoid inaccessible. Correlated inference without a native likelihood; T = -1 for fitted ranges.",
+    "source": {
+        "doi": "10.1016/0036-9748(77)90079-5",
+        "snapshot_sha256": "b086732dcb588c4a68b6b1f260736676e6b94536ba52436d7e2e7cb3e8600a0d",
+        "audit": "source-data/Schaefer1977-iron-vacancies.md",
+        "basis": "J/mol of monovacancy events, from eV/event; not per mole of occupied Fe or a Gibbs energy.",
+        "evidence_group": "Schaefer1977-Fe-Doppler-W",
+        "transcription": "source-data/Schaefer1977-table-1.csv",
+        "reported_eV_per_event": 1.53,
+        "reported_plus_minus_eV_per_event": 0.15,
+        "reported_plus_minus_J_per_mol_events": 14472.799818496502,
+        "table_1_phase": "bcc paramag.",
+        "sigma_tau_f_exp_S_over_kB": 1000000.0,
+        "W_f": null,
+        "W_st": 0.2453,
+        "W_1V": 0.226,
+        "shared_baseline_alternatives": "source-data/Schaefer1977-self-trapping.csv",
+        "BCC_self_trapping_case_parameters": {
+            "alpha": {
+                "frequency_ratio_product": 10.0,
+                "A_K_to_3_over_2": 3500000.0,
+                "tau_f_over_tau_st": 0.9,
+                "W_f": 0.266,
+                "epsilon_0_eV": 0.32,
+                "W_st": 0.2516
+            },
+            "beta": {
+                "frequency_ratio_product": 30.0,
+                "A_K_to_3_over_2": 1170000.0,
+                "tau_f_over_tau_st": 0.9,
+                "W_f": 0.266,
+                "epsilon_0_eV": 0.29,
+                "W_st": 0.2453
+            }
+        },
+        "reported_furnace_operating_pressure_Pa": 0.0001,
+        "correlated_capture_power_alternatives": {
+            "exponents": [
+                -0.5,
+                0.5
+            ],
+            "reported_abs_enthalpy_shift_eV": 0.08
+        },
+        "correlated_saturation_relative_slope_per_K": 4e-05,
+        "fit_temperature_context_K": {
+            "T_C": 1043,
+            "T_alpha_gamma": 1184,
+            "T_gamma_delta": 1665,
+            "furnace_upper": 1750
+        }
+    }
+}
