@@ -1,0 +1,12 @@
+element,branch,locator,quantity,energy_eV,B,qualification
+Fe,bcc,§3.1 text,formation,1.5,1000000.0,preliminary; alpha and delta joint; no detrapping apparent
+Fe,gamma,§3.1 text,formation,1.5,100000.0,preliminary; no detrapping apparent
+Fe,bcc,Fig. 3 label,formation,1.52,,"dotted BCC curve; related to text, not an independent fit target"
+Fe,gamma,Fig. 3 label,formation,1.53,,"dotted FCC curve; related to text, not an independent fit target"
+Nb,bcc,§3.2 text,formation,2.0,100000.0,temperature-independent W_nt
+Ta,bcc,§3.3 text,formation,1.3,300.0,no detrapping; equally good signal fit but disfavored by authors
+Ta,bcc,§3.3 text,formation,2.2,200000.0,thermal detrapping; authors' preferred reduction
+Ta,bcc,§3.3 text,positron self-trapping,0.23,,relative to free positron ground state; below 1500 K baseline; caveat in proof
+W,bcc,§3.4 text,formation,3.5,800000.0,Fig. 6 solid fit; preferred by cross-metal prefactor comparison
+W,bcc,§3.4 text,formation,4.5,50000000.0,Fig. 6 dashed fit; alternative with unsaturated W
+W,bcc,§3.4 text,formation (external comparison),3.6,,diffusion and migration subtraction; refs. 10 and 11

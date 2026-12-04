@@ -1,0 +1,41 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_E",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                147622.55814866434
+            ]
+        ]
+    ],
+    "bibtex": "Maier1978BccPositron",
+    "reference": "Maier et al. (1978), Fig. 3 label, p. 591 (PDF p. 3)",
+    "comments": "Author-reported reduction or comparison, not a direct experimental target. No stock ESPEI likelihood.",
+    "source": {
+        "doi": "10.1016/0022-3115(78)90284-2",
+        "snapshot_sha256": "25acd706e861c77609cc18634eeb439dd10136d664cbf0a5cfb8a721e813f1f1",
+        "audit": "source-data/Maier1978-bcc-positron-annihilation.md",
+        "branch": "gamma",
+        "printed_energy_eV": 1.53,
+        "units": "J/mol vacancy formation events",
+        "basis": "Energy per vacancy formation event.",
+        "B": null,
+        "B_definition": null,
+        "qualification": "dotted FCC curve; related to text, not an independent fit target",
+        "transcription": "source-data/Maier1978-reported-values.csv"
+    }
+}

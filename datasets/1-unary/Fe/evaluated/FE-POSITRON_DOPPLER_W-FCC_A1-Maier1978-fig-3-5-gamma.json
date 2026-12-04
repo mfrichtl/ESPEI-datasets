@@ -1,0 +1,93 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "POSITRON_DOPPLER_W",
+    "conditions": {
+        "P": 5e-07,
+        "T": [
+            1415,
+            1439,
+            1458,
+            1479,
+            1502,
+            1522,
+            1544,
+            1564,
+            1585,
+            1608,
+            1626,
+            1648
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.2479
+            ],
+            [
+                0.2464
+            ],
+            [
+                0.2457
+            ],
+            [
+                0.2442
+            ],
+            [
+                0.2416
+            ],
+            [
+                0.2412
+            ],
+            [
+                0.2384
+            ],
+            [
+                0.238
+            ],
+            [
+                0.2379
+            ],
+            [
+                0.2358
+            ],
+            [
+                0.2337
+            ],
+            [
+                0.2328
+            ]
+        ]
+    ],
+    "bibtex": "Maier1978BccPositron",
+    "reference": "Maier et al. (1978), Fig. 3, p. 591 (PDF p. 3)",
+    "comments": "Digitized detector observable; numerical wing channels and absolute vacancy calibration are unreported. No stock ESPEI likelihood.",
+    "source": {
+        "doi": "10.1016/0022-3115(78)90284-2",
+        "snapshot_sha256": "25acd706e861c77609cc18634eeb439dd10136d664cbf0a5cfb8a721e813f1f1",
+        "audit": "source-data/Maier1978-bcc-positron-annihilation.md",
+        "branch": "gamma",
+        "basis": "dimensionless high-momentum wing counts relative to the annihilation line; numeric windows unreported",
+        "units": "dimensionless",
+        "transcription": "source-data/Maier1978-figures-3-6-pixels.csv",
+        "figure": 3,
+        "series": "5",
+        "reported_measurement_vacuum_Pa": 5e-07,
+        "marker": "open rings",
+        "scan_interval_as_printed_degC": [
+            1140,
+            1457
+        ],
+        "measurement_time_as_printed_s": 500,
+        "shared_evidence": "Separate plotted scans in one publication; tag across scans rather than assume independent specimens."
+    }
+}

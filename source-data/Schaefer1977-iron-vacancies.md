@@ -216,12 +216,12 @@ vacancy formation entropy are available here.
 - **Apparatus and comparison sources:** [8] is [Herlach–Maier](HerlachMaier1976-integrated-source.md#what-carries-over-to-schaefers-fe-experiment),
   pp. 197–199 (cited as p. 199). Its sealed-disc method differs from
   Schaefer's Fe tube and foil; the Au diffusion and Cd spectrum tests
-  do not calibrate Fe. [9] is an in-press Argonne conference
-  item by Maier, Metz, Herlach and Schaefer. The same authors' 1978
-  [paper in the Argonne proceedings issue](https://doi.org/10.1016/0022-3115%2878%2990284-2),
+  do not calibrate Fe. The in-press Argonne item [9] is
+  [Maier et al. (1978)](Maier1978-bcc-positron-annihilation.md#what-the-fe-comparison-establishes),
   *J. Nucl. Mater.* **69–70**, 589–592 (`Maier1978BccPositron`),
-  is the likely publication; verify actual Fe series and specimen
-  reuse before counting it separately. [12] is [Herlach et al.](Herlach1977-positron-lifetimes-lineshape.md),
+  with separate documented specimen and apparatus conditions.
+  The δ signals agree closely, but individual scan/specimen reuse
+  is not established. [12] is [Herlach et al.](Herlach1977-positron-lifetimes-lineshape.md),
   Cd/Au lifetimes and wings (`Herlach1977CdAuPositron`); [13] is [MacKenzie–Lichtenberger](https://doi.org/10.1007/BF00900459),
   the earlier empirical threshold method and Cu comparator. [14]
   resolves to [Maier et al.](https://doi.org/10.1103/PhysRevLett.39.484),

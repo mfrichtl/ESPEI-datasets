@@ -1,0 +1,125 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "POSITRON_DOPPLER_W",
+    "conditions": {
+        "P": 5e-07,
+        "T": [
+            419,
+            453,
+            482,
+            512,
+            538,
+            565,
+            595,
+            623,
+            647,
+            673,
+            699,
+            725,
+            751,
+            774,
+            803,
+            823,
+            852,
+            875,
+            924,
+            972
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.2656
+            ],
+            [
+                0.2657
+            ],
+            [
+                0.2642
+            ],
+            [
+                0.2639
+            ],
+            [
+                0.2634
+            ],
+            [
+                0.2632
+            ],
+            [
+                0.2628
+            ],
+            [
+                0.2625
+            ],
+            [
+                0.2624
+            ],
+            [
+                0.262
+            ],
+            [
+                0.2624
+            ],
+            [
+                0.2616
+            ],
+            [
+                0.2609
+            ],
+            [
+                0.2602
+            ],
+            [
+                0.2604
+            ],
+            [
+                0.2595
+            ],
+            [
+                0.2594
+            ],
+            [
+                0.2592
+            ],
+            [
+                0.2587
+            ],
+            [
+                0.2589
+            ]
+        ]
+    ],
+    "bibtex": "Maier1978BccPositron",
+    "reference": "Maier et al. (1978), Fig. 3, p. 591 (PDF p. 3)",
+    "comments": "Digitized detector observable; numerical wing channels and absolute vacancy calibration are unreported. No stock ESPEI likelihood.",
+    "source": {
+        "doi": "10.1016/0022-3115(78)90284-2",
+        "snapshot_sha256": "25acd706e861c77609cc18634eeb439dd10136d664cbf0a5cfb8a721e813f1f1",
+        "audit": "source-data/Maier1978-bcc-positron-annihilation.md",
+        "branch": "alpha",
+        "basis": "dimensionless high-momentum wing counts relative to the annihilation line; numeric windows unreported",
+        "units": "dimensionless",
+        "transcription": "source-data/Maier1978-figures-3-6-pixels.csv",
+        "figure": 3,
+        "series": "1",
+        "reported_measurement_vacuum_Pa": 5e-07,
+        "marker": "open triangles",
+        "scan_interval_as_printed_degC": [
+            147,
+            1142
+        ],
+        "measurement_time_as_printed_s": 2000,
+        "shared_evidence": "Separate plotted scans in one publication; tag across scans rather than assume independent specimens."
+    }
+}

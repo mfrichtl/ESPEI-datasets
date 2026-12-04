@@ -1,0 +1,265 @@
+{
+    "disabled": true,
+    "components": [
+        "W",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "POSITRON_DOPPLER_W",
+    "conditions": {
+        "P": 5e-07,
+        "T": [
+            285,
+            574,
+            682,
+            784,
+            882,
+            980,
+            1073,
+            1168,
+            1391,
+            1414,
+            1594,
+            1710,
+            1800,
+            1888,
+            1980,
+            2061,
+            2143,
+            2224,
+            2229,
+            2311,
+            2392,
+            2567,
+            2622,
+            2690,
+            2710,
+            3006,
+            3084,
+            3377
+        ],
+        "X_W": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.2433
+            ],
+            [
+                0.2425
+            ],
+            [
+                0.2423
+            ],
+            [
+                0.2411
+            ],
+            [
+                0.2407
+            ],
+            [
+                0.2403
+            ],
+            [
+                0.2399
+            ],
+            [
+                0.2386
+            ],
+            [
+                0.2383
+            ],
+            [
+                0.2366
+            ],
+            [
+                0.2365
+            ],
+            [
+                0.2355
+            ],
+            [
+                0.2369
+            ],
+            [
+                0.2342
+            ],
+            [
+                0.2337
+            ],
+            [
+                0.2329
+            ],
+            [
+                0.2323
+            ],
+            [
+                0.2321
+            ],
+            [
+                0.2331
+            ],
+            [
+                0.2316
+            ],
+            [
+                0.2311
+            ],
+            [
+                0.2298
+            ],
+            [
+                0.2293
+            ],
+            [
+                0.2265
+            ],
+            [
+                0.2255
+            ],
+            [
+                0.215
+            ],
+            [
+                0.2111
+            ],
+            [
+                0.2054
+            ]
+        ]
+    ],
+    "bibtex": "Maier1978BccPositron",
+    "reference": "Maier et al. (1978), Fig. 6, p. 592 (PDF p. 4)",
+    "comments": "Digitized detector observable; numerical wing channels and absolute vacancy calibration are unreported. No stock ESPEI likelihood.",
+    "source": {
+        "doi": "10.1016/0022-3115(78)90284-2",
+        "snapshot_sha256": "25acd706e861c77609cc18634eeb439dd10136d664cbf0a5cfb8a721e813f1f1",
+        "audit": "source-data/Maier1978-bcc-positron-annihilation.md",
+        "branch": "bcc",
+        "basis": "dimensionless high-momentum wing counts relative to the annihilation line; numeric windows unreported",
+        "units": "dimensionless",
+        "transcription": "source-data/Maier1978-figures-3-6-pixels.csv",
+        "figure": 6,
+        "series": "bars",
+        "reported_measurement_vacuum_Pa": 5e-07,
+        "drawn_cap_endpoints_W": [
+            [
+                0.2427,
+                0.244
+            ],
+            [
+                0.2421,
+                0.2429
+            ],
+            [
+                0.2419,
+                0.2427
+            ],
+            [
+                0.2407,
+                0.2415
+            ],
+            [
+                0.2403,
+                0.2411
+            ],
+            [
+                0.2397,
+                0.2408
+            ],
+            [
+                0.2395,
+                0.2403
+            ],
+            [
+                0.2382,
+                0.239
+            ],
+            [
+                0.2378,
+                0.2388
+            ],
+            [
+                0.2362,
+                0.237
+            ],
+            [
+                0.2361,
+                0.2368
+            ],
+            [
+                0.2351,
+                0.2359
+            ],
+            [
+                0.2364,
+                0.2373
+            ],
+            [
+                0.2338,
+                0.2346
+            ],
+            [
+                0.2333,
+                0.2341
+            ],
+            [
+                0.2325,
+                0.2334
+            ],
+            [
+                0.2317,
+                0.2328
+            ],
+            [
+                0.2317,
+                0.2326
+            ],
+            [
+                0.2327,
+                0.2335
+            ],
+            [
+                0.2312,
+                0.232
+            ],
+            [
+                0.2307,
+                0.2315
+            ],
+            [
+                0.2292,
+                0.2304
+            ],
+            [
+                0.2289,
+                0.2296
+            ],
+            [
+                0.226,
+                0.2269
+            ],
+            [
+                0.2249,
+                0.2261
+            ],
+            [
+                0.2146,
+                0.2155
+            ],
+            [
+                0.2106,
+                0.2115
+            ],
+            [
+                0.2048,
+                0.206
+            ]
+        ],
+        "cap_interpretation": "Numerically increasing downward; plotting bars of unreported statistical meaning."
+    }
+}

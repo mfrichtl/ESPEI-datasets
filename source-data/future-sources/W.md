@@ -4,6 +4,12 @@
 
 ## Thermal vacancies
 
+- [x] [Maier et al. (1978)](../Maier1978-bcc-positron-annihilation.md) — Fig. 6 wing observations and caps, correlated 3.5/4.5 eV alternatives and the 3.6 eV derived comparison archived disabled. No identified saturation or independent entropy. Crosswalk the later 1979 tungsten scan before pooling.
+- [ ] [Mundy et al. (1978)](https://doi.org/10.1016/0022-3115%2878%2990264-7) — [Maier ref. 10](../Maier1978-bcc-positron-annihilation.md#citation-and-overlap-audit), primary W tracer diffusion. Check temperature dependence, which activation slope underlies the 3.6 eV subtraction, and overlap with the [expanded study](https://doi.org/10.1103/PhysRevB.18.6566).
+- [ ] [Rasch–Siegel–Schultz (1978)](https://doi.org/10.1016/0022-3115%2878%2990295-7) — Maier [11], primary W quench and recovery. Verify the migration operand and compare the specimen and thermal history with the [expanded quench paper](https://doi.org/10.1080/01418618008241833).
+- [ ] [Schultz (1974)](https://doi.org/10.1016/0036-9748%2874%2990029-5) — Maier [2], BCC migration and recovery guide. Separate W recovery-derived constraints from the later Rasch quench response.
+- [ ] N. L. Peterson (1968), “Diffusion in Metals,” *Solid State Physics* **22**, 409–512 — Maier [1], secondary tracer-diffusion guide. Trace W primary data separately from the later Mundy regression.
+
 - [ ] [Suezawa–Kimura (1973)](https://doi.org/10.1080/14786437308220991) — follow-up to [apparatus ref. 7](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit), primary [Mo](Mo.md) quench correction with a secondary W comparison. Trace the W recovery and surface-loss references independently.
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — BCC W DFT formation enthalpy and fitted model, Tables S1–S2. Figs. 6 and 9 replot earlier assessments; trace the measured Cp and vacancy calibration.
 - [ ] [Franke (2014)](https://doi.org/10.1007/s11669-014-0348-0) — Obaied [20], BCC W CEF assessment and near-empty stability analysis. Verify its endmember convention and shared observations with Tang–Zhang.

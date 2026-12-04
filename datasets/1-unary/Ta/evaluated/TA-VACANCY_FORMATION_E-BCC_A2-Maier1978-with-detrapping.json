@@ -1,0 +1,41 @@
+{
+    "disabled": true,
+    "components": [
+        "TA",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_FORMATION_E",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_TA": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                212267.73067128204
+            ]
+        ]
+    ],
+    "bibtex": "Maier1978BccPositron",
+    "reference": "Maier et al. (1978), §3.3 text, p. 591 (PDF p. 3)",
+    "comments": "Author-reported reduction or comparison, not a direct experimental target. No stock ESPEI likelihood.",
+    "source": {
+        "doi": "10.1016/0022-3115(78)90284-2",
+        "snapshot_sha256": "25acd706e861c77609cc18634eeb439dd10136d664cbf0a5cfb8a721e813f1f1",
+        "audit": "source-data/Maier1978-bcc-positron-annihilation.md",
+        "branch": "bcc",
+        "printed_energy_eV": 2.2,
+        "units": "J/mol vacancy formation events",
+        "basis": "Energy per vacancy formation event.",
+        "B": 200000.0,
+        "B_definition": "tau_nt * sigma * exp(S_f/k_B)",
+        "qualification": "thermal detrapping; authors' preferred reduction",
+        "transcription": "source-data/Maier1978-reported-values.csv"
+    }
+}
