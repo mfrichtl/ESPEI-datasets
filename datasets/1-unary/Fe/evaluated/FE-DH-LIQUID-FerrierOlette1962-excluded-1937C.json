@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 2666.45, "T": [2210.15]},
+    "output": "DH",
+    "values": [[[90960.16]]],
+    "reference": "Ferrier and Olette (1962), liquid drop at 1937 °C, excluded from the printed regression",
+    "bibtex": "FerrierOlette1962Iron",
+    "comments": "Same acquisition as the other plotted drops. This isolated high-temperature point lies 101 °C beyond the end of the regression interval; the authors left it out of their fit. Retained as an out-of-range comparison. The temperature is printed; enthalpy is digitized.",
+    "source": {
+        "locator": "Unnumbered figure, p. 2323 (extract PDF p. 2), ID L16; exclusion and temperature on p. 2324",
+        "transcription": "source-data/FerrierOlette1962-figure.csv",
+        "snapshot_sha256": "e1cd3a687cc9a763417c06e17b41aab3ceddf3e9be7413b0ad69e8f1f23ab6ad",
+        "basis": "H(liquid Fe,T) − H(alpha-Fe,298.15 K), J/mol Fe",
+        "reference_temperature_K": 298.15,
+        "reference_phase": "BCC_A2",
+        "series_by_row": ["B"],
+        "pressure_note": "20 mm Hg Ar in the apparatus."
+    }
+}

@@ -86,8 +86,10 @@ Morris branch intervals as 95% confidence limits. The two regressions
 predict 14015.24 and 17312.74 cal/mol Fe at 1808 K before rounding.
 The three Morris reductions are disabled to avoid counting Table 2
 twice. The Ferrier–Olette and Hultgren columns are transcribed as quoted
-comparisons; they are not attributed to the Morris acquisition or marked
-as primary-source verified. On p. 14, quoted δ/liquid slopes are
+comparisons; they are not attributed to the Morris acquisition. The
+Ferrier–Olette source is now separately [verified from the primary
+paper](FerrierOlette1962-iron-drop-enthalpy.md); the Hultgren source
+remains access restricted. On p. 14, quoted δ/liquid slopes are
 9.998/11.226 for Ferrier–Olette and 9.94/10.52 for Hultgren,
 in cal/(mol Fe·K); only the Hultgren δ average is explicitly scoped to
 1725–1808 K in that discussion.
@@ -114,7 +116,7 @@ are preserved.
 | n. 8 | [Morris–Zellars (1956)](https://doi.org/10.1007/BF03377824), `MorrisZellars1956`: same furnace temperature-control design and separate primary [Cu](future-sources/Cu.md)/[Cu–Fe](future-sources/Cu-Fe.md) vapor-pressure and activity lead. RI 6723 gives no new alloy values. |
 | n. 10, 16, 18 | [Hultgren–Orr–Anderson–Kelley (1963)](https://archive.org/details/selectedvaluesof0000ralp), `HultgrenOrrAndersonKelley1963`. The report cites pp. 177 and 221 for the Mo/Pt calibration inputs and cites the same edition for the selected iron comparison. It cannot incorporate the later Morris report as a published source. The full tables are access restricted at the linked scan; do not substitute the 1973 edition or its Fe data. |
 | n. 11 | Ferrier–Olette (1962), corundum high-temperature enthalpy, *C. R. Acad. Sci.* **254**, 4293–4295. Primary [Al–O lead](future-sources/Al-O.md); separate article from the iron study. |
-| n. 15, 17 | [Ferrier–Olette (1962), iron](https://archive.org/stream/ComptesRendusAcademieDesSciences0254/ComptesRendusAcadmieDesSciences-Tome254-Janvier-juin1962Partie2_djvu.txt), *C. R. Acad. Sci.* **254**, 2322–2324, `FerrierOlette1962Iron`. The full volume scan is indexed; audit the original tables, state assignments and relationship to the 1959 series separately. |
+| n. 15, 17 | [Ferrier–Olette (1962), iron](FerrierOlette1962-iron-drop-enthalpy.md), *C. R. Acad. Sci.* **254**, 2322–2324, `FerrierOlette1962Iron`. The original tables, A/B states and assignable plotted markers are archived separately. The 1959 solid-series relationship remains unverified. |
 
 The later Fe evaluations in the [solid calorimetry crosswalk](Fe-solid-calorimetry-crosswalk.md#braun-anderson-and-evaluated-references)
 cite Morris or discuss related evidence. Check shared input data before

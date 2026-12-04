@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["FCC_A1", "BCC_A2"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 2666.45, "T": [1665.15]},
+    "output": "DH-FCC_A1-BCC_A2",
+    "values": [[[1100.392]]],
+    "reference": "Ferrier and Olette (1962), p. 2323, derived A4 transformation enthalpy",
+    "bibtex": "FerrierOlette1962Iron",
+    "comments": "Difference of the same paper's fitted gamma and delta enthalpy lines at Boulanger's adopted temperature, not an independent latent heat or transition-temperature measurement. The apparatus pressure is a placeholder for the calorimetry; the pressure of Boulanger's fixed point is not given here. The common reference cancels.",
+    "source": {
+        "locator": "Second unnumbered table, p. 2323 (extract PDF p. 2), first row",
+        "transcription": "source-data/FerrierOlette1962-transformations.csv",
+        "snapshot_sha256": "e1cd3a687cc9a763417c06e17b41aab3ceddf3e9be7413b0ad69e8f1f23ab6ad",
+        "basis": "H(delta-Fe,T) − H(gamma-Fe,T), J/mol Fe",
+        "adopted_temperature_half_width_K": 1,
+        "confidence_95_half_width_J_per_mol_Fe": 292.880
+    }
+}

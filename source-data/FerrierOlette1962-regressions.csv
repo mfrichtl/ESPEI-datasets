@@ -1,0 +1,4 @@
+phase,printed_interval,count_A,count_B,slope_cal_per_mol_Fe_per_C,intercept_cal_per_mol_Fe,max_residual_cal_per_mol_Fe,min_residual_cal_per_mol_Fe,rms_residual_cal_per_mol_Fe
+gamma,A3–A4,24,-,8.460,526,+101,-80,52
+delta,A4–Fusion,24,15,9.998,-1352,+162,-166,91
+liquid,Fusion–1836 °C,14,20,11.226,54,+190,-199,107

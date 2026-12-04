@@ -224,6 +224,8 @@ for the independent FCC assessment.
 
 ## Secondary guides and comparator assessments
 
+- [ ] [Ferrier (1962), *C. R. Acad. Sci.* **254**, 104–106](https://archive.org/details/ComptesRendusAcademieDesSciences0254/ComptesRendusAcadmieDesSciences-Tome254-Janvier-juin1962Partie1/page/n106/mode/1up) — Ferrier–Olette [7], secondary inference of [unary Fe](Fe.md) δ and γ fusion from C–Fe equilibria. Crosswalk reused Benz–Elliott, Buckley, Rist–Chipman and Smith inputs. The [Fe–P](Fe-P.md) and [Fe–S](Fe-S.md) branches are separate comparisons from the same paper.
+
 - [ ] [*Handbuch der Eisen- und Stahlgießerei*, vol. 1](http://delibra.bg.polsl.pl/Content/27290/bd1.pdf) — bibliography locates [Ruer–Klesper's](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit) γ/δ paper and several pure-Fe and [Cu–Fe](Cu-Fe.md) studies. Trace adopted diagram values to the primary papers; handbook compilations are not independent.
 - [ ] Gustav Tammann (1914), *Lehrbuch der Metallographie*, p. 259 — [Ruer–Goerens p. 174 n. 1](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); secondary thermal-analysis guide for interpreting single versus split arrests, with no new Fe–C boundary claimed in the citing paper.
 - [ ] Gustav Tammann (1905), *Z. anorg. Chem.* **47**, p. 231 — [Ruer–Goerens p. 172 n. 1](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); method lead for thermocouple bias near the end of solidification of alloys. Check the scope of the original examples before applying it to Fe–C.

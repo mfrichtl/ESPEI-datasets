@@ -130,6 +130,11 @@ the pure Fe specimen. See the [Ag](future-sources/Ag.md),
   drops and the branch-derived heat of fusion are held; the 1808 K melt
   temperature was an adopted fixed point. Preserve the two branches
   together when holding out the source.
+- [Ferrier–Olette (1962) primary audit](FerrierOlette1962-iron-drop-enthalpy.md):
+  A/B series, branch regressions, derived heats and the excluded 1937 °C
+  point are preserved. The two digitized δ and liquid datasets share
+  an α(298.15 K) zero. The 1959 γ/δ paper is now located in a
+  search-only scan; how the solid observations overlap is unverified.
 - [Orr–Chipman, 1966 preprint](https://escholarship.org/uc/item/54h8q7r6)
   and 1967 publication integrate their selected Cp with transition
   heats and Gibbs equality conditions. The BCC table includes
@@ -138,8 +143,7 @@ the pure Fe specimen. See the [Ag](future-sources/Ag.md),
   Dench–Kubaschewski and Olette–Ferrier, not Cezairliyan (1974).
   Treat as related reconstruction, not independent measurements.
 
-Priority remaining: verify the primary Ferrier–Olette (1962) tables against
-the Olette–Ferrier (1959) work, and separate Sale–Normanton and the 1975
-Cezairliyan–McClure transition runs from the existing temperature
-calibrations and Cp series. Braun's thesis is optional for the original
-traces and replicate map.
+Priority remaining: recover Olette–Ferrier (1959) for the solid drop crosswalk,
+and separate Sale–Normanton and the 1975 Cezairliyan–McClure transition runs
+from the existing temperature calibrations and Cp series. Braun's thesis is
+optional for the original traces and replicate map.

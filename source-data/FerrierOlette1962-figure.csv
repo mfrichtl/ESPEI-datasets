@@ -1,0 +1,24 @@
+id,branch,series,x_px,y_px,temperature_C,enthalpy_kcal_per_mol_Fe,temperature_source,status
+D01,delta,A,918,5336,1420,12.75,figure,digitized
+D02,delta,B,950,5298,1428,12.94,figure,digitized
+D03,delta,B,982,5299,1436,12.94,figure,digitized
+D04,delta,A,1147,5225,1477,13.31,figure,digitized
+D05,delta,B,1168,5169,1483,13.59,figure,digitized
+D06,delta,A,1200,5168,1491,13.59,figure,digitized
+D07,delta,B,1342,5102,1526,13.93,figure,digitized
+L01,liquid,B,1394,4427,1540,17.28,figure,digitized
+L02,liquid,B,1447,4397,1553,17.43,figure,digitized
+L03,liquid,B,1502,4343,1567,17.70,figure,digitized
+L04,liquid,B,1570,4323,1584,17.80,figure,digitized
+L05,liquid,B,1686,4215,1613,18.34,figure,digitized
+L06,liquid,B,1785,4202,1638,18.41,figure,digitized
+L07,liquid,A,1790,4164,1639,18.60,figure,digitized
+L08,liquid,B,1833,4184,1650,18.50,figure,digitized
+L09,liquid,B,1945,4069,1678,19.07,figure,digitized
+L10,liquid,B,2057,4070,1706,19.07,figure,digitized
+L11,liquid,B,2130,3987,1725,19.48,figure,digitized
+L12,liquid,B,2213,3990,1745,19.47,figure,digitized
+L13,liquid,B,2292,3932,1765,19.76,figure,digitized
+L14,liquid,B,2414,3812,1796,20.35,figure,digitized
+L15,liquid,B,2579,3734,1836,20.74,p2324 prose,digitized
+L16,liquid,B,2986,3534,1937,21.74,p2324 prose,excluded by authors

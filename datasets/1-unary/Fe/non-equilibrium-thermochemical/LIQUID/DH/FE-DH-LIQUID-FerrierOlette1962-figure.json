@@ -1,0 +1,21 @@
+{
+    "components": ["FE", "VA"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 2666.45, "T": [1813.15, 1826.15, 1840.15, 1857.15, 1886.15, 1911.15, 1912.15, 1923.15, 1951.15, 1979.15, 1998.15, 2018.15, 2038.15, 2069.15, 2109.15]},
+    "output": "DH",
+    "values": [[[72299.52], [72927.12], [74056.80], [74475.20], [76734.56], [77027.44], [77822.40], [77404.00], [79788.88], [79788.88], [81504.32], [81462.48], [82675.84], [85144.40], [86776.16]]],
+    "reference": "Ferrier and Olette (1962), p. 2323, digitized liquid iron drops",
+    "bibtex": "FerrierOlette1962Iron",
+    "comments": "Assignable plotted markers only. Use liquid enthalpy with a common solid alpha-Fe reference at 25 °C. Some specimens heated above 1650 °C had reported O/N pickup; no assay-to-marker map or correction is available. The 1937 °C point is archived separately.",
+    "source": {
+        "locator": "Unnumbered figure, p. 2323 (extract PDF p. 2), IDs L01–L15; p. 2324 gives the exact 1836 °C endpoint",
+        "transcription": "source-data/FerrierOlette1962-figure.csv",
+        "snapshot_sha256": "e1cd3a687cc9a763417c06e17b41aab3ceddf3e9be7413b0ad69e8f1f23ab6ad",
+        "basis": "H(liquid Fe,T) − H(alpha-Fe,298.15 K), J/mol Fe",
+        "reference_temperature_K": 298.15,
+        "reference_phase": "BCC_A2",
+        "series_by_row": ["B", "B", "B", "B", "B", "B", "A", "B", "B", "B", "B", "B", "B", "B", "B"],
+        "pressure_note": "20 mm Hg Ar in the apparatus; internal pressure in the sealed series A capsules was not reported."
+    }
+}

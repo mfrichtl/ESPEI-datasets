@@ -1,0 +1,21 @@
+{
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 2666.45, "T": [1693.15, 1701.15, 1709.15, 1750.15, 1756.15, 1764.15, 1799.15]},
+    "output": "DH",
+    "values": [[[53346.00], [54140.96], [54140.96], [55689.04], [56860.56], [56860.56], [58283.12]]],
+    "reference": "Ferrier and Olette (1962), p. 2323, digitized delta iron drops",
+    "bibtex": "FerrierOlette1962Iron",
+    "comments": "Assignable plotted markers only. Use the phase-constrained BCC branch and a common alpha-Fe reference at 25 °C. Series A and B are two methods within this acquisition. Do not pool the solid drops as independent of Olette and Ferrier (1959) without a run crosswalk.",
+    "source": {
+        "locator": "Unnumbered figure, p. 2323 (extract PDF p. 2), IDs D01–D07",
+        "transcription": "source-data/FerrierOlette1962-figure.csv",
+        "snapshot_sha256": "e1cd3a687cc9a763417c06e17b41aab3ceddf3e9be7413b0ad69e8f1f23ab6ad",
+        "basis": "H(delta-Fe,T) − H(alpha-Fe,298.15 K), J/mol Fe",
+        "reference_temperature_K": 298.15,
+        "reference_phase": "BCC_A2",
+        "series_by_row": ["A", "B", "B", "A", "B", "A", "B"],
+        "pressure_note": "20 mm Hg Ar in the apparatus; internal pressure in the sealed series A capsules was not reported."
+    }
+}
