@@ -1,0 +1,12 @@
+{
+    "components": ["FE"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 101325, "T": [1808, 1811, 1826, 1839, 1862, 1840, 1825, 1812, 1870, 1869, 1875, 1869, 1843, 1817]},
+    "output": "DH",
+    "values": [[[72579.848], [72793.232], [73215.816], [73747.184], [74182.320], [73425.016], [73182.344], [72320.440], [74696.952], [74910.336], [75500.280], [75265.976], [74119.560], [72722.104]]],
+    "reference": "Morris et al. (1966), RI 6723, Table 2, liquid branch",
+    "bibtex": "MorrisFoersterSchultzZellars1966",
+    "comments": "Direct drop enthalpies in printed order, including both 1869 K drops. The 17347 cal/mol Fe drop at 1808 K belongs to the liquid branch (Fig. 5 and reproduction of the printed fit). Compare constrained liquid to the common alpha-Fe enthalpy at 298 K, not liquid at 298 K. Pressure is nominal. Multiply reported cal/mol Fe by 4.184. The 63 cal/mol Fe regression standard error is not a row-specific uncertainty.",
+    "source": {"locator": "Table 2, p. 12 (PDF p. 15), rows 8–21", "transcription": "source-data/Morris1966-table-2.csv", "snapshot_sha256": "ea7b72fc122790e43f3147ec22859280f9df65f1d9e4963e3f013f4031a73480", "basis": "H(liquid Fe,T) − H(alpha-Fe,298 K), J/mol Fe", "reference_temperature_K": 298, "reference_phase": "BCC_A2"}
+}

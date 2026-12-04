@@ -1,0 +1,12 @@
+{
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1725, 1749, 1787, 1805, 1807]},
+    "output": "DH",
+    "values": [[[55283.192], [55931.712], [57739.200], [58488.136], [58693.152]]],
+    "reference": "Morris et al. (1966), RI 6723, Table 2, delta branch",
+    "bibtex": "MorrisFoersterSchultzZellars1966",
+    "comments": "Direct drop enthalpies from electrolytic Fe. Use the constrained BCC branch and the common alpha-Fe enthalpy at the printed reference 298 K; pressure is nominal. Multiply the reported cal/mol Fe by 4.184. There are no row-specific errors; the printed branch regression standard error is 39 cal/mol Fe, not an independent error for each drop.",
+    "source": {"locator": "Table 2, p. 12 (PDF p. 15), rows 1–5", "transcription": "source-data/Morris1966-table-2.csv", "snapshot_sha256": "ea7b72fc122790e43f3147ec22859280f9df65f1d9e4963e3f013f4031a73480", "basis": "H(delta-Fe,T) − H(alpha-Fe,298 K), J/mol Fe", "reference_temperature_K": 298, "reference_phase": "BCC_A2"}
+}

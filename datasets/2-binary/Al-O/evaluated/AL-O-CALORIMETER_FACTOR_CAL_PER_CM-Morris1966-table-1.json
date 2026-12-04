@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["AL", "O"],
+    "phases": ["CORUNDUM"],
+    "conditions": {"P": 101325, "T": [1790, 1807, 1807, 1807, 1724, 1724, 1720], "X_AL": [0.4]},
+    "output": "CALORIMETER_FACTOR_CAL_PER_CM",
+    "values": [[[22.64], [22.68], [22.71], [22.77], [22.81], [22.79], [22.74]]],
+    "reference": "Morris et al. (1966), RI 6723, Table 1, alumina specimens",
+    "bibtex": "MorrisFoersterSchultzZellars1966",
+    "comments": "Calibrates the Fe instrument against corundum heat contents from Ferrier and Olette (1962); does not measure new alumina heat contents. Recrystallized refractory grade, 99.7% Al2O3 in Mo crucibles; X_AL is nominal stoichiometry, not a bulk elemental assay. Pressure is nominal. Table 1 prints standard deviation 0.062; p. 10 prints 0.052.",
+    "source": {"locator": "Table 1, p. 9 (PDF p. 12), alumina block", "transcription": "source-data/Morris1966-table-1.csv", "snapshot_sha256": "ea7b72fc122790e43f3147ec22859280f9df65f1d9e4963e3f013f4031a73480", "units": "cal per cm of mercury meniscus displacement", "reported_mean": 22.734, "table_standard_deviation": 0.062, "text_standard_deviation": 0.052}
+}

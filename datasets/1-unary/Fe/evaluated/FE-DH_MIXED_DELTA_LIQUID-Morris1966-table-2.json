@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2", "LIQUID"],
+    "conditions": {"P": 101325, "T": [1808, 1808, 1809], "X_FE": [1.0]},
+    "output": "DH_MIXED_DELTA_LIQUID",
+    "values": [[[63580.064], [65337.344], [70232.624]]],
+    "reference": "Morris et al. (1966), RI 6723, Table 2, partly melted drops",
+    "bibtex": "MorrisFoersterSchultzZellars1966",
+    "comments": "The three intermediate enthalpies in Fig. 5 are partly solid and partly liquid on dropping. No measured phase fractions; not single-phase enthalpies, coexistence constraints or fusion heats. Values and temperatures are as printed (including 1809 K for the final row), converted by 4.184 J/cal. Pressure is nominal.",
+    "source": {"locator": "Table 2, p. 12 (PDF p. 15), rows 6, 7, 22", "transcription": "source-data/Morris1966-table-2.csv", "snapshot_sha256": "ea7b72fc122790e43f3147ec22859280f9df65f1d9e4963e3f013f4031a73480", "basis": "H(partly melted Fe,T) − H(alpha-Fe,298 K), J/mol Fe", "reference_temperature_K": 298, "reference_phase": "BCC_A2"}
+}

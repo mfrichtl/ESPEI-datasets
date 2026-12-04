@@ -1,0 +1,10 @@
+source_column,quantity,temperature_K,value_cal_per_mol_Fe,reported_plus_minus_cal_per_mol_Fe,confidence_level_as_labeled_by_Morris
+This investigation,H_delta_minus_H_298,1808,14015,79,95%
+This investigation,H_liquid_minus_H_298,1808,17313,62,95%
+This investigation,H_liquid_minus_H_delta,1808,3298,100,95%
+Ferrier and Olette,H_delta_minus_H_298,1808,14005,,
+Ferrier and Olette,H_liquid_minus_H_298,1808,17297,,
+Ferrier and Olette,H_liquid_minus_H_delta,1808,3292,80,95%
+Hultgren et al,H_delta_minus_H_298,1808,14020,,
+Hultgren et al,H_liquid_minus_H_298,1808,17650,,
+Hultgren et al,H_liquid_minus_H_delta,1808,3630,600,

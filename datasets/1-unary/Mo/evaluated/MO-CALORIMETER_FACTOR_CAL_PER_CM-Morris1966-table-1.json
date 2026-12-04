@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["MO", "VA"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 101325, "T": [1792, 1769, 1727, 1725, 1725, 1725, 1725, 1725, 1726, 1808, 1807, 1807, 1807, 1812, 1808, 1808], "X_MO": [1.0]},
+    "output": "CALORIMETER_FACTOR_CAL_PER_CM",
+    "values": [[[22.82], [22.76], [22.98], [22.85], [22.79], [22.72], [22.72], [22.66], [22.73], [22.77], [22.68], [22.80], [22.76], [22.78], [22.62], [22.72]]],
+    "reference": "Morris et al. (1966), RI 6723, Table 1, molybdenum specimens",
+    "bibtex": "MorrisFoersterSchultzZellars1966",
+    "comments": "Calibrates the Fe instrument against heat contents imported from Hultgren et al. (1963); does not measure new Mo heat contents. Reported sample and crucible purity ≥99.95% Mo. Pressure is nominal.",
+    "source": {"locator": "Table 1, p. 9 (PDF p. 12), molybdenum block", "transcription": "source-data/Morris1966-table-1.csv", "snapshot_sha256": "ea7b72fc122790e43f3147ec22859280f9df65f1d9e4963e3f013f4031a73480", "units": "cal per cm of mercury meniscus displacement", "reported_mean": 22.760, "reported_standard_deviation": 0.084}
+}

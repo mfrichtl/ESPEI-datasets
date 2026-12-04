@@ -113,7 +113,7 @@ the pure Fe specimen. See the [Ag](future-sources/Ag.md),
   latent heats. Its δ Cp is explicitly based on Cezairliyan–McClure
   [4]; it is neither independent δ Cp nor independent δ enthalpy.
   A rendered §2.3 checks the Braun transition attributions. The
-  independent enthalpy leads are Anderson–Hultgren [51], Olette–Ferrier
+  independent enthalpy sources include Anderson–Hultgren [51], Olette–Ferrier
   [52–53] and Morris et al. [54]. The Si evaluation is a separate
   open scope; no Desai tabulation is newly selected as a fit input here.
 - [Chen–Sundman (2001)](https://doi.org/10.1007/s11669-001-0027-9)
@@ -124,6 +124,12 @@ the pure Fe specimen. See the [Ag](future-sources/Ag.md),
   the FCC magnetic excitation model and modified BCC magnetism.
   Numerical fits and branch weights are unresolved because the full
   paper is access restricted; no values are read from its curves.
+- [Morris et al. (1966) primary audit](Morris1966-iron-drop-enthalpy.md):
+  five δ and fourteen liquid drop enthalpies on a common printed 298 K
+  α-Fe reference are available as measured rows. The three partly melted
+  drops and the branch-derived heat of fusion are held; the 1808 K melt
+  temperature was an adopted fixed point. Preserve the two branches
+  together when holding out the source.
 - [Orr–Chipman, 1966 preprint](https://escholarship.org/uc/item/54h8q7r6)
   and 1967 publication integrate their selected Cp with transition
   heats and Gibbs equality conditions. The BCC table includes
@@ -132,7 +138,8 @@ the pure Fe specimen. See the [Ag](future-sources/Ag.md),
   Dench–Kubaschewski and Olette–Ferrier, not Cezairliyan (1974).
   Treat as related reconstruction, not independent measurements.
 
-Priority remaining: locate Braun's thesis and the original scan/replicate map;
-recover primary δ enthalpy (Morris and Olette–Ferrier); separate
-Sale–Normanton and the 1975 Cezairliyan–McClure transition runs from
-the existing temperature calibrations and Cp series.
+Priority remaining: verify the primary Ferrier–Olette (1962) tables against
+the Olette–Ferrier (1959) work, and separate Sale–Normanton and the 1975
+Cezairliyan–McClure transition runs from the existing temperature
+calibrations and Cp series. Braun's thesis is optional for the original
+traces and replicate map.

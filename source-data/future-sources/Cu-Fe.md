@@ -1,5 +1,9 @@
 # Cu–Fe — source checklist
 
+## Liquid thermodynamics
+
+- [ ] [Morris–Zellars (1956)](https://doi.org/10.1007/BF03377824) — [Morris RI 6723 n. 8](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit), primary liquid activities and [unary Cu](Cu.md) vapor pressures. Recover original assay, temperature, measured species and activity standard state; the iron calorimetry report cites the furnace control and does not reproduce alloy results.
+
 ## Dilute diffusion and vacancies
 
 - [x] [Schneider–Fu–Soisson–Barreteau (2020), arXiv v2 main paper](../Schneider2020-bcc-iron-diffusion.md) — separate disabled dilute Cu-in-BCC-Fe binding, jump barriers, correlation and tracer predictions. Temperature and microscopic reference gaps are explicit; [unary Fe](Fe.md#thermal-vacancies) comparisons are separate.

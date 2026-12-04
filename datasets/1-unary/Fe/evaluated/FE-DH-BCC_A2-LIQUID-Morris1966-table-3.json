@@ -1,0 +1,13 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2", "LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1808]},
+    "output": "DH-BCC_A2-LIQUID",
+    "values": [[[13798.832]]],
+    "reference": "Morris et al. (1966), RI 6723, Table 3, heat of fusion",
+    "bibtex": "MorrisFoersterSchultzZellars1966",
+    "comments": "Difference of the two same-source fitted branch enthalpies at 1808 K, not independent of the Table 2 drops. Pressure is nominal. The common 298 K reference cancels in the balanced reaction delta-Fe(s) → Fe(l). Value and 95% confidence half-width converted by 4.184 J/cal. The temperature is the adopted pyrometer fixed point.",
+    "source": {"locator": "Table 3, p. 13 (PDF p. 16), this investigation, heat of fusion", "transcription": "source-data/Morris1966-table-3.csv", "snapshot_sha256": "ea7b72fc122790e43f3147ec22859280f9df65f1d9e4963e3f013f4031a73480", "basis": "H(liquid Fe,1808 K) − H(delta-Fe,1808 K), J/mol Fe", "confidence_95_half_width_J_per_mol_Fe": 418.400}
+}

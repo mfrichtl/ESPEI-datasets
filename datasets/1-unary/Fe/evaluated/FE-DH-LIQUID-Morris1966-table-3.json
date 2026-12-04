@@ -1,0 +1,13 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 101325, "T": [1808]},
+    "output": "DH",
+    "values": [[[72437.592]]],
+    "reference": "Morris et al. (1966), RI 6723, Table 3, liquid branch",
+    "bibtex": "MorrisFoersterSchultzZellars1966",
+    "comments": "Derived from the Table 2 liquid branch regression, so not a second observation. Values and 95% confidence half-width converted by 4.184 J/cal. Pressure is nominal; 1808 K was the authors' adopted pyrometer fixed point.",
+    "source": {"locator": "Table 3, p. 13 (PDF p. 16), this investigation, liquid iron", "transcription": "source-data/Morris1966-table-3.csv", "snapshot_sha256": "ea7b72fc122790e43f3147ec22859280f9df65f1d9e4963e3f013f4031a73480", "basis": "H(liquid Fe,1808 K) − H(alpha-Fe,298 K), J/mol Fe", "reference_temperature_K": 298, "reference_phase": "BCC_A2", "confidence_95_half_width_J_per_mol_Fe": 259.408}
+}

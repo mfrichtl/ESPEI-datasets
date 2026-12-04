@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["PT"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": [1755, 1814, 1726, 1869, 1870, 1842, 1818, 1809], "X_PT": [1.0]},
+    "output": "CALORIMETER_FACTOR_CAL_PER_CM",
+    "values": [[[22.73], [22.64], [22.73], [22.84], [22.71], [22.68], [22.88], [22.94]]],
+    "reference": "Morris et al. (1966), RI 6723, Table 1, platinum specimens",
+    "bibtex": "MorrisFoersterSchultzZellars1966",
+    "comments": "Calibrates the Fe instrument against heat contents imported from Hultgren et al. (1963); does not measure new Pt heat contents. Reported purity ≥99.95% Pt; alumina crucible. Pressure is nominal.",
+    "source": {"locator": "Table 1, p. 9 (PDF p. 12), platinum block", "transcription": "source-data/Morris1966-table-1.csv", "snapshot_sha256": "ea7b72fc122790e43f3147ec22859280f9df65f1d9e4963e3f013f4031a73480", "units": "cal per cm of mercury meniscus displacement", "reported_mean": 22.769, "reported_standard_deviation": 0.105}
+}

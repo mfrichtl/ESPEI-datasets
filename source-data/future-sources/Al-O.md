@@ -1,0 +1,4 @@
+# Al–O — source checklist
+
+- [x] [Morris et al. (1966), Table 1](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit) — seven alumina instrument calibration drops archived disabled; the listed enthalpies were adopted from Ferrier–Olette rather than measured independently. The tabular and prose standard deviations disagree.
+- [ ] Ferrier–Olette (1962), high-temperature enthalpy of corundum, *C. R. Acad. Sci.* **254**, 4293–4295 — [Morris n. 11](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit), primary data lead in the [volume scan](https://archive.org/details/ComptesRendusAcademieDesSciences0254) (part 3). Recover the original enthalpy rows, sample assay and reference before using the alumina calibration as a comparison. The [iron paper](Fe.md#thermal-vacancies) at pp. 2322–2324 is separate.

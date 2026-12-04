@@ -1,5 +1,8 @@
 # Pt — source checklist
 
+- [x] [Morris et al. (1966), Table 1](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit) — eight Pt instrument calibration drops archived disabled. The listed Pt enthalpies were adopted, so they do not independently constrain Pt.
+- [ ] [Hultgren–Orr–Anderson–Kelley (1963)](https://archive.org/details/selectedvaluesof0000ralp), pp. 177 and 221 as cited by Morris n. 10 — secondary guide to the Pt and [Mo](Mo.md) heat contents used in the calibration. The scanned tables are access restricted. Trace their primary data and compare with the Pt standards used by Hultgren–Newcombe–Orr–Warner (Morris n. 5, 13); the 18.95 cal/g factor is an apparatus result.
+
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated entropy bound and calorimetric vacancy model archived disabled.
 - [ ] Kraftmakher–Lanina (1965), *Sov. Phys. Solid State* **7**, 92–95 — Kraftmakher [84], primary modulation calorimetry and resistance comparison. Check if the same high-temperature runs enter Tables 4 and 8.
 - [ ] [Kraftmakher (1990)](https://doi.org/10.1016/0375-9601(90)90430-V) — [123], primary normalized frequency response, Fig. 38 alongside [W](W.md#thermal-vacancies). Resolve low-frequency reference and distinguish the observable from absolute Cp.

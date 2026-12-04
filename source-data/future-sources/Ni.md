@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] [Morris et al. (1966), optical calibration discussion](../Morris1966-iron-drop-enthalpy.md#specimens-calibration-and-reference) — 1725 K was the adopted Ni freezing point for the instrument, with no raw Ni freezing traces or reference scale specified. Trace the fixed-point standard if needed for a historical temperature-scale comparison; this is not an independent Ni melting observation.
+
 - [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Ni linear expansion and Curie-region comparator. Separate the [Au](Au.md), [Al](Al.md), [Cu](Cu.md) and [Fe](Fe.md) measurements, and distinguish reference length from a fitted thermal coefficient.
 
 - [ ] Rudolf Ruer (1906), *Z. anorg. Chem.* **51**, p. 225 — [Ruer–Goerens pp. 163–164](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary reference for the adopted 1451 °C Ni point. Verify source purity, actual measurement and scale.

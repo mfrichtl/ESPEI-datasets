@@ -1,5 +1,8 @@
 # Mo — source checklist
 
+- [x] [Morris et al. (1966), Table 1](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit) — 16 Mo instrument calibration drops archived disabled. The listed Mo enthalpies were adopted, so they do not independently constrain Mo. The separate [Pt](Pt.md) and [Al–O](Al-O.md) blocks calibrate the same instrument.
+- [ ] [Hultgren–Orr–Anderson–Kelley (1963)](https://archive.org/details/selectedvaluesof0000ralp), pp. 177 and 221 as cited by Morris n. 10 — secondary guide to the Mo/Pt heat contents used in the calibration. Verify the exact Mo table, temperature zero and earlier experimental lineage; the scanned tables are access restricted.
+
 - [ ] [Petersen–Thrane–Cotterill (1974)](https://doi.org/10.1080/14786437408213550) — [Campbell](../Campbell1977-positron-lineshapes.md#citation-and-overlap-audit) [6], primary post-irradiation annealing and void formation. Recover defect histories and \(S/W\) windows; this is not equilibrium monovacancy evidence.
 - [ ] [Chekhovskoy–Petrov, Jülich preprint (1968)](https://juser.fz-juelich.de/record/877565/files/J%C3%BCl_Conf_0002_Vol%20I.pdf) — [apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [6], calorimetric vacancy inference and source guide, printed as “1948.” Recover the original baseline and compare the primary Kirillin et al. series before treating them as independent.
 - [ ] [Chekhovskoy–Petrov (1971)](https://www.osti.gov/biblio/4093929) — related enthalpy reduction; trace original calorimetry and compare with the Jülich preprint before assigning independent weight.
