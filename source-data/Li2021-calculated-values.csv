@@ -1,0 +1,72 @@
+locator,system,model,state,T_K,quantity,value_as_printed,units,qualification
+Table I,FCC Fe,DFT,AFD,0,bulk energy difference,0,meV/atom,AFD reference
+Table I,FCC Fe,DFT,AFS,0,bulk energy difference,19,meV/atom,AFD reference
+Table I,FCC Fe,DFT,FM,0,bulk energy difference,22,meV/atom,AFD reference
+Table I,FCC Fe,DFT,NM,0,bulk energy difference,82,meV/atom,AFD reference
+Table I,FCC Fe,EIM,Noncol-AF,0,bulk energy difference,-0.5,meV/atom,AFD reference
+Table I,FCC Fe,EIM,AFD,0,bulk energy difference,0,meV/atom,AFD reference
+Table I,FCC Fe,EIM,AFS,0,bulk energy difference,17,meV/atom,AFD reference
+Table I,FCC Fe,EIM,FM,0,bulk energy difference,29,meV/atom,AFD reference
+Table I,FCC Fe,EIM,NM,0,bulk energy difference,105,meV/atom,AFD reference
+Table II,BCC Fe,GH,Curie,,transition temperature,1050,K,
+Table II,BCC Fe,CH,Curie,,transition temperature,1080,K,
+Table II,FCC Fe,GH,Neel,,transition temperature,220,K,
+Table II,FCC Fe,CH,Neel,,transition temperature,240,K,
+Table II,FCC Ni,GH,Curie,,transition temperature,620,K,
+Table II,FCC Ni,CH,Curie,,transition temperature,880,K,
+Table III,FCC Fe,DFT,NM,0,vacancy formation energy,2.37,eV/event,
+Table III,FCC Fe,DFT,FM,0,vacancy formation energy,1.85,eV/event,
+Table III,FCC Fe,DFT,AFS,0,vacancy formation energy,2.00,eV/event,
+Table III,FCC Fe,DFT,AFD,0,vacancy formation energy,1.83,eV/event,collinear ground state
+Table III,FCC Fe,DFT,mSQS,0,vacancy formation energy,2.04,eV/event,static magnetic disorder approximant
+Table III,FCC Ni,DFT,NM,0,vacancy formation energy,1.38,eV/event,
+Table III,FCC Ni,DFT,FM,0,vacancy formation energy,1.43,eV/event,collinear ground state
+Table III,FCC Ni,DFT,AFS,0,vacancy formation energy,1.47,eV/event,
+Table III,FCC Ni,DFT,AFD,0,vacancy formation energy,1.53,eV/event,
+Table III,FCC Ni,DFT,mSQS,0,vacancy formation energy,1.52,eV/event,static magnetic disorder approximant
+Table III,BCC Fe,DFT,NM,0,vacancy formation energy,0.57,eV/event,prior BCC model lineage [24]; exact DFT row origins unresolved
+Table III,BCC Fe,DFT,FM,0,vacancy formation energy,2.20,eV/event,prior BCC model lineage [24]; collinear ground state
+Table III,BCC Fe,DFT,AFS,0,vacancy formation energy,0.94,eV/event,prior BCC model lineage [24]; exact DFT row origins unresolved
+Table III,BCC Fe,DFT,AFD,0,vacancy formation energy,1.86,eV/event,prior BCC model lineage [24]; exact DFT row origins unresolved
+Table III,BCC Fe,DFT,mSQS,0,vacancy formation energy,1.59,eV/event,static magnetic disorder approximant; prior BCC model lineage [24]
+Table IV,BCC Fe,GH,FM,0,vacancy magnetic-model energy,2.20,eV/event,model ground-state limit
+Table IV,BCC Fe,GH,PM,1500,vacancy magnetic-model energy,2.00,eV/event,
+Table IV,BCC Fe,GH,PM,1500,vacancy magnetic-model free energy,2.03,eV/event,
+Table IV,FCC Fe,GH,AFD label,0,vacancy magnetic-model energy,1.84,eV/event,table labels AFD; text distinguishes spin spiral by 0.01 eV
+Table IV,FCC Fe,GH,PM,1500,vacancy magnetic-model energy,1.85,eV/event,
+Table IV,FCC Fe,GH,PM,1500,vacancy magnetic-model free energy,1.78,eV/event,
+Table IV,FCC Ni,GH,FM,0,vacancy magnetic-model energy,1.43,eV/event,model ground-state limit
+Table IV,FCC Ni,GH,PM,1500,vacancy magnetic-model energy,1.48,eV/event,
+Table IV,FCC Ni,GH,PM,1500,vacancy magnetic-model free energy,1.50,eV/event,
+Table V,BCC Fe,GH,GS,0,vacancy EIM nonmagnetic term,2.00,eV/event,epsilon_i term; not static NM DFT
+Table V,BCC Fe,GH,PM,1500,vacancy EIM nonmagnetic term,2.00,eV/event,
+Table V,FCC Fe,GH,GS,0,vacancy EIM nonmagnetic term,2.37,eV/event,
+Table V,FCC Fe,GH,PM,1500,vacancy EIM nonmagnetic term,2.37,eV/event,
+Table V,FCC Ni,GH,GS,0,vacancy EIM nonmagnetic term,1.43,eV/event,
+Table V,FCC Ni,GH,PM,1500,vacancy EIM nonmagnetic term,1.43,eV/event,
+Table V,BCC Fe,GH,GS,0,vacancy EIM onsite term,-0.07,eV/event,
+Table V,BCC Fe,GH,PM,1500,vacancy EIM onsite term,0.00,eV/event,
+Table V,FCC Fe,GH,GS,0,vacancy EIM onsite term,-0.47,eV/event,
+Table V,FCC Fe,GH,PM,1500,vacancy EIM onsite term,-0.53,eV/event,
+Table V,FCC Ni,GH,GS,0,vacancy EIM onsite term,0.14,eV/event,
+Table V,FCC Ni,GH,PM,1500,vacancy EIM onsite term,0.06,eV/event,
+Table V,BCC Fe,GH,GS,0,vacancy EIM exchange term,0.27,eV/event,
+Table V,BCC Fe,GH,PM,1500,vacancy EIM exchange term,≈0,eV/event,approximate zero as printed
+Table V,FCC Fe,GH,GS,0,vacancy EIM exchange term,-0.07,eV/event,
+Table V,FCC Fe,GH,PM,1500,vacancy EIM exchange term,≈0,eV/event,approximate zero as printed
+Table V,FCC Ni,GH,GS,0,vacancy EIM exchange term,-0.13,eV/event,
+Table V,FCC Ni,GH,PM,1500,vacancy EIM exchange term,≈0,eV/event,approximate zero as printed
+Table V,BCC Fe,GH,GS,0,vacancy magnetic-model energy,2.20,eV/event,repeats Table IV
+Table V,BCC Fe,GH,PM,1500,vacancy magnetic-model energy,2.00,eV/event,repeats Table IV
+Table V,FCC Fe,GH,GS,0,vacancy magnetic-model energy,1.84,eV/event,repeats Table IV
+Table V,FCC Fe,GH,PM,1500,vacancy magnetic-model energy,1.85,eV/event,repeats Table IV
+Table V,FCC Ni,GH,GS,0,vacancy magnetic-model energy,1.43,eV/event,repeats Table IV
+Table V,FCC Ni,GH,PM,1500,vacancy magnetic-model energy,1.48,eV/event,repeats Table IV
+Sec IV C 1,FCC Ni,GGA-PBE,FM,,harmonic vibrational formation entropy,2.15,k_B/event,constant model input; no individual phonon evaluation T
+Sec IV C 1,FCC Ni,LDA at LDA a0,FM,,harmonic vibrational formation entropy,0.43,k_B/event,constant model input; no individual phonon evaluation T
+Sec IV C 1,FCC Ni,LDA at GGA a0,FM,,harmonic vibrational formation entropy,0.44,k_B/event,constant model input; no individual phonon evaluation T
+Sec IV C 1,FCC Ni,LDA at LDA a0,FM,0,vacancy formation energy,1.65,eV/event,
+Sec IV C 1,FCC Ni,LDA at GGA a0,FM,0,vacancy formation energy,2.02,eV/event,
+Sec IV B,FCC Ni,GGA-PBE,FM,0,lattice parameter,3.514,angstrom,
+Sec IV B,FCC Ni,LDA,FM,0,lattice parameter,3.416,angstrom,
+Sec IV C 2,FCC Fe,EIM,spin spiral minus AFD,0,vacancy formation energy difference,0.01,eV/event,spin spiral vacancy formation cost higher

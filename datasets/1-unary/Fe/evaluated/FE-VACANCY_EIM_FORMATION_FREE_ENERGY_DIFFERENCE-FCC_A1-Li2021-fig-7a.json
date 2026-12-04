@@ -1,0 +1,145 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_EIM_FORMATION_FREE_ENERGY_DIFFERENCE",
+    "conditions": {
+        "P": -1,
+        "T": [
+            199,
+            301,
+            398,
+            500,
+            597,
+            699,
+            801,
+            898,
+            1000,
+            1097,
+            1199,
+            1301,
+            1398,
+            1500,
+            1598,
+            1700
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.036
+            ],
+            [
+                0.027
+            ],
+            [
+                0.018
+            ],
+            [
+                0.009
+            ],
+            [
+                0.0
+            ],
+            [
+                -0.009
+            ],
+            [
+                -0.016
+            ],
+            [
+                -0.024
+            ],
+            [
+                -0.031
+            ],
+            [
+                -0.038
+            ],
+            [
+                -0.043
+            ],
+            [
+                -0.048
+            ],
+            [
+                -0.054
+            ],
+            [
+                -0.059
+            ],
+            [
+                -0.064
+            ],
+            [
+                -0.068
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Fig. 7a, p. 104406-8 (PDF p. 8)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "eV/event",
+        "system": "Pure FCC Fe; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-FCC-Fe-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-figure-pixels.csv",
+        "axis_calibration": "source-data/Li2021-axis-calibration.csv",
+        "csv_lines": [
+            860,
+            861,
+            862,
+            863,
+            864,
+            865,
+            866,
+            867,
+            868,
+            869,
+            870,
+            871,
+            872,
+            873,
+            874,
+            875
+        ],
+        "series_slices": {
+            "onsite-only PM model": [
+                0,
+                16
+            ]
+        },
+        "abscissa": "T in K",
+        "abscissa_values": [
+            199.0,
+            301.0,
+            398.0,
+            500.0,
+            597.0,
+            699.0,
+            801.0,
+            898.0,
+            1000.0,
+            1097.0,
+            1199.0,
+            1301.0,
+            1398.0,
+            1500.0,
+            1598.0,
+            1700.0
+        ],
+        "reference_convention": "Change relative to ground-state reference, simplified onsite-only EIM",
+        "digitization_note": "Sampled calculated figure; neither interpolation nor an independent observation set."
+    }
+}

@@ -1,0 +1,307 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "MOMENT_STD_OVER_GROUND_STATE_MOMENT",
+    "conditions": {
+        "P": -1,
+        "T": [
+            45,
+            81,
+            118,
+            154,
+            190,
+            262,
+            298,
+            334,
+            371,
+            407,
+            443,
+            479,
+            515,
+            551,
+            588,
+            660,
+            696,
+            732,
+            768,
+            805,
+            841,
+            877,
+            913,
+            949,
+            985,
+            1021,
+            1094,
+            1130,
+            1166,
+            1202,
+            1238,
+            1275,
+            1311,
+            1347,
+            1383,
+            1419,
+            1455,
+            1492,
+            1528,
+            1564,
+            1600,
+            1636,
+            1672
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.008
+            ],
+            [
+                0.008
+            ],
+            [
+                0.006
+            ],
+            [
+                0.006
+            ],
+            [
+                0.009
+            ],
+            [
+                0.012
+            ],
+            [
+                0.016
+            ],
+            [
+                0.021
+            ],
+            [
+                0.023
+            ],
+            [
+                0.027
+            ],
+            [
+                0.033
+            ],
+            [
+                0.035
+            ],
+            [
+                0.039
+            ],
+            [
+                0.044
+            ],
+            [
+                0.051
+            ],
+            [
+                0.058
+            ],
+            [
+                0.064
+            ],
+            [
+                0.071
+            ],
+            [
+                0.073
+            ],
+            [
+                0.079
+            ],
+            [
+                0.087
+            ],
+            [
+                0.09
+            ],
+            [
+                0.096
+            ],
+            [
+                0.105
+            ],
+            [
+                0.113
+            ],
+            [
+                0.116
+            ],
+            [
+                0.126
+            ],
+            [
+                0.13
+            ],
+            [
+                0.13
+            ],
+            [
+                0.133
+            ],
+            [
+                0.13
+            ],
+            [
+                0.133
+            ],
+            [
+                0.136
+            ],
+            [
+                0.139
+            ],
+            [
+                0.138
+            ],
+            [
+                0.14
+            ],
+            [
+                0.145
+            ],
+            [
+                0.146
+            ],
+            [
+                0.148
+            ],
+            [
+                0.148
+            ],
+            [
+                0.15
+            ],
+            [
+                0.149
+            ],
+            [
+                0.151
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Fig. 2b, p. 104406-4 (PDF p. 4)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "dimensionless",
+        "system": "Pure BCC Fe; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-BCC-Fe-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-figure-pixels.csv",
+        "axis_calibration": "source-data/Li2021-axis-calibration.csv",
+        "csv_lines": [
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512
+        ],
+        "series_slices": {
+            "GH": [
+                0,
+                43
+            ]
+        },
+        "abscissa": "T in K",
+        "abscissa_values": [
+            45.0,
+            81.0,
+            118.0,
+            154.0,
+            190.0,
+            262.0,
+            298.0,
+            334.0,
+            371.0,
+            407.0,
+            443.0,
+            479.0,
+            515.0,
+            551.0,
+            588.0,
+            660.0,
+            696.0,
+            732.0,
+            768.0,
+            805.0,
+            841.0,
+            877.0,
+            913.0,
+            949.0,
+            985.0,
+            1021.0,
+            1094.0,
+            1130.0,
+            1166.0,
+            1202.0,
+            1238.0,
+            1275.0,
+            1311.0,
+            1347.0,
+            1383.0,
+            1419.0,
+            1455.0,
+            1492.0,
+            1528.0,
+            1564.0,
+            1600.0,
+            1636.0,
+            1672.0
+        ],
+        "reference_convention": "Moment-magnitude standard deviation divided by the ground-state moment",
+        "digitization_note": "Sampled calculated figure; neither interpolation nor an independent observation set."
+    }
+}

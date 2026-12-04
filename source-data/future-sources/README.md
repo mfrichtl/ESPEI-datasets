@@ -73,6 +73,7 @@ cross-link the queues and track only the relevant scope in each.
 - [Co–Fe](Co-Fe.md)
 - [Co–Ga](Co-Ga.md)
 - [Cr (unary chromium)](Cr.md)
+- [Cr–Ni](Cr-Ni.md)
 - [Cs (unary caesium)](Cs.md)
 - [Cu (unary copper)](Cu.md)
 - [Cu–Fe](Cu-Fe.md)

@@ -1,0 +1,64 @@
+{
+    "disabled": true,
+    "components": [
+        "NI",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_VIBRATIONAL_FORMATION_S_OVER_KB",
+    "conditions": {
+        "P": -1,
+        "T": [
+            -1,
+            -1,
+            -1
+        ],
+        "X_NI": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                2.15
+            ],
+            [
+                0.43
+            ],
+            [
+                0.44
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Sec IV C 1 (p. 104406-7, PDF p. 7)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "k_B/event",
+        "system": "Pure FCC Ni; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-FCC-Ni-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-calculated-values.csv",
+        "csv_lines": [
+            65,
+            66,
+            67
+        ],
+        "states": [
+            "FM",
+            "FM",
+            "FM"
+        ],
+        "models": [
+            "GGA-PBE",
+            "LDA at LDA a0",
+            "LDA at GGA a0"
+        ],
+        "reference_convention": "See the per-row quantity, method and phase in the transcription. Defect energy and free-energy terms transfer the removed atom to bulk at the same state, excluding site mixing. A -1 condition is an index placeholder only.",
+        "approximate_zero_rows": []
+    }
+}

@@ -1,0 +1,1123 @@
+panel,system,series,kind,x_px,y_px,x,y
+1,FCC Fe,AFD DFT,calculated marker,189,249,0.198,0.08
+1,FCC Fe,AFD DFT,calculated marker,226,254,0.393,0.078
+1,FCC Fe,AFD DFT,calculated marker,264,263,0.593,0.073
+1,FCC Fe,AFD DFT,calculated marker,301,277,0.788,0.066
+1,FCC Fe,AFD DFT,calculated marker,338,296,0.983,0.056
+1,FCC Fe,AFD DFT,calculated marker,375,318,1.178,0.045
+1,FCC Fe,AFD DFT,calculated marker,413,341,1.379,0.033
+1,FCC Fe,AFD DFT,calculated marker,450,368,1.574,0.019
+1,FCC Fe,AFD DFT,calculated marker,487,389,1.769,0.008
+1,FCC Fe,AFD DFT,calculated marker,525,403,1.969,0.001
+1,FCC Fe,AFD DFT,calculated marker,562,401,2.164,0.002
+1,FCC Fe,AFD DFT,calculated marker,599,378,2.359,0.014
+1,FCC Fe,AFD DFT,calculated marker,636,321,2.554,0.043
+1,FCC Fe,AFD DFT,calculated marker,674,217,2.755,0.097
+1,FCC Fe,AFD DFT,calculated marker,711,44,2.95,0.186
+1,FCC Fe,AFD EIM,calculated curve,170,203.0,0.098,0.104
+1,FCC Fe,AFD EIM,calculated curve,200,209.0,0.256,0.101
+1,FCC Fe,AFD EIM,calculated curve,230,218.5,0.414,0.096
+1,FCC Fe,AFD EIM,calculated curve,260,233.0,0.572,0.089
+1,FCC Fe,AFD EIM,calculated curve,290,251.0,0.73,0.079
+1,FCC Fe,AFD EIM,calculated curve,320,272.5,0.888,0.068
+1,FCC Fe,AFD EIM,calculated curve,350,295.5,1.047,0.056
+1,FCC Fe,AFD EIM,calculated curve,380,320.0,1.205,0.044
+1,FCC Fe,AFD EIM,calculated curve,410,343.5,1.363,0.032
+1,FCC Fe,AFD EIM,calculated curve,440,365.5,1.521,0.02
+1,FCC Fe,AFD EIM,calculated curve,470,384.5,1.679,0.011
+1,FCC Fe,AFD EIM,calculated curve,500,398.0,1.837,0.004
+1,FCC Fe,AFD EIM,calculated curve,530,402.0,1.996,0.002
+1,FCC Fe,AFD EIM,calculated curve,560,400.5,2.154,0.002
+1,FCC Fe,AFD EIM,calculated curve,590,388.0,2.312,0.009
+1,FCC Fe,AFD EIM,calculated curve,620,359.5,2.47,0.023
+3a,FCC Ni,FM,calculated marker,241,254,0.299,-0.017
+3a,FCC Ni,FM,calculated marker,371,249,0.649,-0.003
+3a,FCC Ni,FM,calculated marker,465,251,0.903,-0.008
+3a,FCC Ni,AFS,calculated marker,349,233,0.59,0.042
+3a,FCC Ni,AFS,calculated marker,462,254,0.895,-0.017
+3a,FCC Ni,AFD,calculated marker,478,201,0.938,0.132
+3a,FCC Ni,mSQS,calculated marker,350,210,0.593,0.107
+3a,FCC Ni,mSQS,calculated marker,470,211,0.916,0.104
+3a,FCC Ni,Z1,calculated marker,347,265,0.585,-0.048
+3a,FCC Ni,Z1,calculated marker,476,318,0.932,-0.197
+3b,FCC Fe,FM,calculated marker,868,326,1.966,-0.22
+3b,FCC Fe,FM,calculated marker,927,227,2.474,0.059
+3b,FCC Fe,FM,calculated marker,983,311,2.957,-0.177
+3b,FCC Fe,AFS,calculated marker,814,154,1.5,0.265
+3b,FCC Fe,AFS,calculated marker,868,231,1.966,0.048
+3b,FCC Fe,AFS,calculated marker,926,242,2.466,0.017
+3b,FCC Fe,AFS,calculated marker,982,266,2.948,-0.051
+3b,FCC Fe,AFD,calculated marker,872,248,2.0,0.0
+3b,FCC Fe,AFD,calculated marker,914,282,2.362,-0.096
+3b,FCC Fe,AFD,calculated marker,957,272,2.733,-0.068
+3b,FCC Fe,AFD,calculated marker,1006,334,3.155,-0.242
+3b,FCC Fe,mSQS,calculated marker,777,139,1.181,0.307
+3b,FCC Fe,mSQS,calculated marker,912,300,2.345,-0.146
+3b,FCC Fe,Z1,calculated marker,811,177,1.474,0.2
+3b,FCC Fe,Z1,calculated marker,868,263,1.966,-0.042
+3b,FCC Fe,Z1,calculated marker,926,234,2.466,0.039
+3b,FCC Fe,Z1,calculated marker,980,313,2.931,-0.183
+3c,BCC Fe,FM,calculated marker,1274,62,2.0,-0.023
+3c,BCC Fe,FM,calculated marker,1356,57,2.198,0.0
+3c,BCC Fe,FM,calculated marker,1398,67,2.3,-0.045
+3c,BCC Fe,AFS,calculated marker,1274,354,2.0,-1.338
+3c,BCC Fe,AFS,calculated marker,1356,371,2.198,-1.414
+3c,BCC Fe,AFS,calculated marker,1398,371,2.3,-1.414
+3c,BCC Fe,AFD,calculated marker,1357,215,2.201,-0.712
+3c,BCC Fe,AFD,calculated marker,1398,207,2.3,-0.676
+3c,BCC Fe,mSQS,calculated marker,1274,228,2.0,-0.77
+3c,BCC Fe,mSQS,calculated marker,1356,204,2.198,-0.662
+3c,BCC Fe,mSQS,calculated marker,1398,195,2.3,-0.622
+3c,BCC Fe,Z1,calculated marker,1274,239,2.0,-0.82
+3c,BCC Fe,Z1,calculated marker,1357,221,2.201,-0.739
+3c,BCC Fe,Z1,calculated marker,1398,210,2.3,-0.689
+2a,FCC Fe,GH,calculated curve,125,146.5,90.0,0.988
+2a,FCC Fe,GH,calculated curve,141,155.0,163.0,0.98
+2a,FCC Fe,GH,calculated curve,165,200.0,271.0,0.938
+2a,FCC Fe,GH,calculated curve,173,200.5,307.0,0.937
+2a,FCC Fe,GH,calculated curve,181,201.0,344.0,0.937
+2a,FCC Fe,GH,calculated curve,189,197.5,380.0,0.94
+2a,FCC Fe,GH,calculated curve,197,196.0,416.0,0.942
+2a,FCC Fe,GH,calculated curve,205,191.5,452.0,0.946
+2a,FCC Fe,GH,calculated curve,213,184.5,488.0,0.952
+2a,FCC Fe,GH,calculated curve,221,183.0,524.0,0.954
+2a,FCC Fe,GH,calculated curve,229,182.5,560.0,0.954
+2a,FCC Fe,GH,calculated curve,237,169.0,597.0,0.967
+2a,FCC Fe,GH,calculated curve,245,167.0,633.0,0.969
+2a,FCC Fe,GH,calculated curve,253,166.0,669.0,0.97
+2a,FCC Fe,GH,calculated curve,261,161.5,705.0,0.974
+2a,FCC Fe,GH,calculated curve,269,155.0,741.0,0.98
+2a,FCC Fe,GH,calculated curve,277,149.5,777.0,0.985
+2a,FCC Fe,GH,calculated curve,285,150.0,814.0,0.985
+2a,FCC Fe,GH,calculated curve,293,138.5,850.0,0.995
+2a,FCC Fe,GH,calculated curve,301,136.5,886.0,0.997
+2a,FCC Fe,GH,calculated curve,309,133.5,922.0,1.0
+2a,FCC Fe,GH,calculated curve,317,131.0,958.0,1.003
+2a,FCC Fe,GH,calculated curve,325,125.0,994.0,1.008
+2a,FCC Fe,GH,calculated curve,333,119.5,1031.0,1.013
+2a,FCC Fe,GH,calculated curve,341,118.0,1067.0,1.015
+2a,FCC Fe,GH,calculated curve,349,111.5,1103.0,1.021
+2a,FCC Fe,GH,calculated curve,357,108.0,1139.0,1.024
+2a,FCC Fe,GH,calculated curve,365,104.0,1175.0,1.028
+2a,FCC Fe,GH,calculated curve,373,101.0,1211.0,1.031
+2a,FCC Fe,GH,calculated curve,381,96.5,1247.0,1.035
+2a,FCC Fe,GH,calculated curve,389,90.0,1284.0,1.041
+2a,FCC Fe,GH,calculated curve,397,88.5,1320.0,1.042
+2a,FCC Fe,GH,calculated curve,405,85.5,1356.0,1.045
+2a,FCC Fe,GH,calculated curve,413,79.0,1392.0,1.051
+2a,FCC Fe,GH,calculated curve,421,76.0,1428.0,1.054
+2a,FCC Fe,GH,calculated curve,429,75.0,1464.0,1.055
+2a,FCC Fe,GH,calculated curve,437,69.0,1501.0,1.061
+2a,FCC Fe,GH,calculated curve,445,65.0,1537.0,1.064
+2a,FCC Fe,GH,calculated curve,453,61.5,1573.0,1.068
+2a,FCC Fe,GH,calculated curve,461,59.5,1609.0,1.07
+2a,FCC Fe,GH,calculated curve,469,53.5,1645.0,1.075
+2b,FCC Fe,GH,calculated curve,659,259.5,154.0,0.109
+2b,FCC Fe,GH,calculated curve,683,212.0,262.0,0.169
+2b,FCC Fe,GH,calculated curve,691,201.5,298.0,0.182
+2b,FCC Fe,GH,calculated curve,699,193.5,334.0,0.192
+2b,FCC Fe,GH,calculated curve,707,189.5,371.0,0.197
+2b,FCC Fe,GH,calculated curve,715,185.0,407.0,0.202
+2b,FCC Fe,GH,calculated curve,723,178.5,443.0,0.211
+2b,FCC Fe,GH,calculated curve,731,174.5,479.0,0.216
+2b,FCC Fe,GH,calculated curve,739,172.5,515.0,0.218
+2b,FCC Fe,GH,calculated curve,747,167.5,551.0,0.224
+2b,FCC Fe,GH,calculated curve,755,162.0,588.0,0.231
+2b,FCC Fe,GH,calculated curve,771,158.0,660.0,0.236
+2b,FCC Fe,GH,calculated curve,779,154.5,696.0,0.241
+2b,FCC Fe,GH,calculated curve,787,150.5,732.0,0.246
+2b,FCC Fe,GH,calculated curve,795,149.0,768.0,0.247
+2b,FCC Fe,GH,calculated curve,803,146.0,805.0,0.251
+2b,FCC Fe,GH,calculated curve,811,144.0,841.0,0.254
+2b,FCC Fe,GH,calculated curve,819,141.0,877.0,0.258
+2b,FCC Fe,GH,calculated curve,827,140.0,913.0,0.259
+2b,FCC Fe,GH,calculated curve,835,137.5,949.0,0.262
+2b,FCC Fe,GH,calculated curve,843,133.5,985.0,0.267
+2b,FCC Fe,GH,calculated curve,851,132.5,1021.0,0.268
+2b,FCC Fe,GH,calculated curve,867,129.0,1094.0,0.273
+2b,FCC Fe,GH,calculated curve,875,126.0,1130.0,0.276
+2b,FCC Fe,GH,calculated curve,883,126.0,1166.0,0.276
+2b,FCC Fe,GH,calculated curve,891,123.5,1202.0,0.279
+2b,FCC Fe,GH,calculated curve,899,120.0,1238.0,0.284
+2b,FCC Fe,GH,calculated curve,907,119.0,1275.0,0.285
+2b,FCC Fe,GH,calculated curve,915,118.5,1311.0,0.286
+2b,FCC Fe,GH,calculated curve,923,116.5,1347.0,0.288
+2b,FCC Fe,GH,calculated curve,931,114.5,1383.0,0.291
+2b,FCC Fe,GH,calculated curve,939,114.5,1419.0,0.291
+2b,FCC Fe,GH,calculated curve,947,113.0,1455.0,0.293
+2b,FCC Fe,GH,calculated curve,955,111.5,1492.0,0.294
+2b,FCC Fe,GH,calculated curve,963,108.5,1528.0,0.298
+2b,FCC Fe,GH,calculated curve,971,108.0,1564.0,0.299
+2b,FCC Fe,GH,calculated curve,979,106.5,1600.0,0.301
+2b,FCC Fe,GH,calculated curve,987,105.5,1636.0,0.302
+4a,FCC Fe,GH complete,calculated curve,147,155.5,175.0,-0.004
+4a,FCC Fe,GH complete,calculated curve,149,155.5,184.0,-0.004
+4a,FCC Fe,GH complete,calculated curve,163,146.0,245.0,0.006
+4a,FCC Fe,GH complete,calculated curve,167,145.5,263.0,0.007
+4a,FCC Fe,GH complete,calculated curve,177,145.0,307.0,0.008
+4a,FCC Fe,GH complete,calculated curve,217,152.5,482.0,-0.001
+4a,FCC Fe,GH complete,calculated curve,227,155.5,526.0,-0.004
+4a,FCC Fe,GH complete,calculated curve,237,158.0,570.0,-0.006
+4a,FCC Fe,GH complete,calculated curve,253,161.5,640.0,-0.01
+4a,FCC Fe,GH complete,calculated curve,257,162.5,658.0,-0.011
+4a,FCC Fe,GH complete,calculated curve,258,163.0,662.0,-0.012
+4a,FCC Fe,GH complete,calculated curve,267,165.5,701.0,-0.015
+4a,FCC Fe,GH complete,calculated curve,277,168.5,745.0,-0.018
+4a,FCC Fe,GH complete,calculated curve,287,171.0,789.0,-0.021
+4a,FCC Fe,GH complete,calculated curve,297,173.5,833.0,-0.023
+4a,FCC Fe,GH complete,calculated curve,307,176.5,877.0,-0.026
+4a,FCC Fe,GH complete,calculated curve,317,178.5,921.0,-0.029
+4a,FCC Fe,GH complete,calculated curve,327,181.0,964.0,-0.031
+4a,FCC Fe,GH complete,calculated curve,333,182.5,991.0,-0.033
+4a,FCC Fe,GH complete,calculated curve,337,183.5,1008.0,-0.034
+4a,FCC Fe,GH complete,calculated curve,338,183.5,1013.0,-0.034
+4a,FCC Fe,GH complete,calculated curve,352,187.5,1074.0,-0.038
+4a,FCC Fe,GH complete,calculated curve,357,188.5,1096.0,-0.039
+4a,FCC Fe,GH complete,calculated curve,367,190.5,1140.0,-0.042
+4a,FCC Fe,GH complete,calculated curve,377,192.5,1184.0,-0.044
+4a,FCC Fe,GH complete,calculated curve,387,195.0,1227.0,-0.046
+4a,FCC Fe,GH complete,calculated curve,397,196.5,1271.0,-0.048
+4a,FCC Fe,GH complete,calculated curve,407,199.0,1315.0,-0.051
+4a,FCC Fe,GH complete,calculated curve,417,201.5,1359.0,-0.054
+4a,FCC Fe,GH complete,calculated curve,427,203.5,1403.0,-0.056
+4a,FCC Fe,GH complete,calculated curve,437,204.5,1447.0,-0.057
+4a,FCC Fe,GH complete,calculated curve,447,206.5,1490.0,-0.059
+4a,FCC Fe,GH complete,calculated curve,457,208.5,1534.0,-0.061
+4a,FCC Fe,GH complete,calculated curve,467,210.5,1578.0,-0.063
+4a,FCC Fe,GH complete,calculated curve,477,212.5,1622.0,-0.065
+4b,FCC Fe,GH complete,calculated curve,669,157.5,175.0,-0.006
+4b,FCC Fe,GH complete,calculated curve,671,159.0,184.0,-0.008
+4b,FCC Fe,GH complete,calculated curve,685,166.5,245.0,-0.016
+4b,FCC Fe,GH complete,calculated curve,689,160.0,263.0,-0.009
+4b,FCC Fe,GH complete,calculated curve,699,144.0,307.0,0.009
+4b,FCC Fe,GH complete,calculated curve,709,137.0,351.0,0.016
+4b,FCC Fe,GH complete,calculated curve,729,128.5,438.0,0.025
+4b,FCC Fe,GH complete,calculated curve,739,127.0,482.0,0.027
+4b,FCC Fe,GH complete,calculated curve,749,125.5,526.0,0.029
+4b,FCC Fe,GH complete,calculated curve,759,124.5,570.0,0.03
+4b,FCC Fe,GH complete,calculated curve,764,123.5,592.0,0.031
+4b,FCC Fe,GH complete,calculated curve,775,123.0,640.0,0.031
+4b,FCC Fe,GH complete,calculated curve,779,122.5,658.0,0.032
+4b,FCC Fe,GH complete,calculated curve,780,122.5,662.0,0.032
+4b,FCC Fe,GH complete,calculated curve,789,122.5,701.0,0.032
+4b,FCC Fe,GH complete,calculated curve,799,122.5,745.0,0.032
+4b,FCC Fe,GH complete,calculated curve,819,124.5,833.0,0.03
+4b,FCC Fe,GH complete,calculated curve,829,126.0,877.0,0.028
+4b,FCC Fe,GH complete,calculated curve,849,125.5,964.0,0.029
+4b,FCC Fe,GH complete,calculated curve,855,127.0,991.0,0.027
+4b,FCC Fe,GH complete,calculated curve,859,127.5,1008.0,0.026
+4b,FCC Fe,GH complete,calculated curve,860,128.0,1013.0,0.026
+4b,FCC Fe,GH complete,calculated curve,874,130.5,1074.0,0.023
+4b,FCC Fe,GH complete,calculated curve,879,129.5,1096.0,0.024
+4b,FCC Fe,GH complete,calculated curve,889,131.0,1140.0,0.023
+4b,FCC Fe,GH complete,calculated curve,899,133.5,1184.0,0.02
+4b,FCC Fe,GH complete,calculated curve,909,136.5,1227.0,0.017
+4b,FCC Fe,GH complete,calculated curve,919,137.0,1271.0,0.016
+4b,FCC Fe,GH complete,calculated curve,929,137.5,1315.0,0.016
+4b,FCC Fe,GH complete,calculated curve,939,138.5,1359.0,0.015
+4b,FCC Fe,GH complete,calculated curve,959,144.5,1447.0,0.008
+4b,FCC Fe,GH complete,calculated curve,969,143.5,1490.0,0.009
+4b,FCC Fe,GH complete,calculated curve,979,143.5,1534.0,0.009
+4b,FCC Fe,GH complete,calculated curve,989,147.0,1578.0,0.005
+4b,FCC Fe,GH complete,calculated curve,999,151.5,1622.0,0.001
+4c,FCC Fe,GH complete,calculated curve,1194,260.5,184.0,-0.277
+4c,FCC Fe,GH complete,calculated curve,1208,299.5,245.0,-0.952
+4c,FCC Fe,GH complete,calculated curve,1222,238.0,307.0,0.113
+4c,FCC Fe,GH complete,calculated curve,1232,224.0,351.0,0.355
+4c,FCC Fe,GH complete,calculated curve,1252,209.0,438.0,0.615
+4c,FCC Fe,GH complete,calculated curve,1262,205.5,482.0,0.675
+4c,FCC Fe,GH complete,calculated curve,1272,203.5,526.0,0.71
+4c,FCC Fe,GH complete,calculated curve,1282,201.5,570.0,0.745
+4c,FCC Fe,GH complete,calculated curve,1287,201.0,592.0,0.753
+4c,FCC Fe,GH complete,calculated curve,1298,200.5,640.0,0.762
+4c,FCC Fe,GH complete,calculated curve,1302,200.0,658.0,0.771
+4c,FCC Fe,GH complete,calculated curve,1303,200.0,662.0,0.771
+4c,FCC Fe,GH complete,calculated curve,1312,200.0,701.0,0.771
+4c,FCC Fe,GH complete,calculated curve,1322,200.0,745.0,0.771
+4c,FCC Fe,GH complete,calculated curve,1342,201.5,833.0,0.745
+4c,FCC Fe,GH complete,calculated curve,1352,202.5,877.0,0.727
+4c,FCC Fe,GH complete,calculated curve,1362,202.5,921.0,0.727
+4c,FCC Fe,GH complete,calculated curve,1372,202.5,964.0,0.727
+4c,FCC Fe,GH complete,calculated curve,1378,203.5,991.0,0.71
+4c,FCC Fe,GH complete,calculated curve,1382,204.5,1008.0,0.693
+4c,FCC Fe,GH complete,calculated curve,1383,204.5,1013.0,0.693
+4c,FCC Fe,GH complete,calculated curve,1397,205.5,1074.0,0.675
+4c,FCC Fe,GH complete,calculated curve,1402,205.5,1096.0,0.675
+4c,FCC Fe,GH complete,calculated curve,1412,206.5,1140.0,0.658
+4c,FCC Fe,GH complete,calculated curve,1432,209.5,1227.0,0.606
+4c,FCC Fe,GH complete,calculated curve,1442,210.0,1271.0,0.597
+4c,FCC Fe,GH complete,calculated curve,1452,210.5,1315.0,0.589
+4c,FCC Fe,GH complete,calculated curve,1462,211.5,1359.0,0.571
+4c,FCC Fe,GH complete,calculated curve,1472,212.5,1403.0,0.554
+4c,FCC Fe,GH complete,calculated curve,1482,214.0,1447.0,0.528
+4c,FCC Fe,GH complete,calculated curve,1492,213.5,1490.0,0.537
+4c,FCC Fe,GH complete,calculated curve,1502,213.0,1534.0,0.545
+4c,FCC Fe,GH complete,calculated curve,1512,215.0,1578.0,0.511
+4c,FCC Fe,GH complete,calculated curve,1522,217.5,1622.0,0.468
+2a,FCC Ni,GH,calculated curve,189,137.5,380.0,0.996
+2a,FCC Ni,GH,calculated curve,205,142.0,452.0,0.992
+2a,FCC Ni,GH,calculated curve,213,145.5,488.0,0.989
+2a,FCC Ni,GH,calculated curve,221,152.0,524.0,0.983
+2a,FCC Ni,GH,calculated curve,229,176.5,560.0,0.96
+2a,FCC Ni,GH,calculated curve,261,323.0,705.0,0.823
+2a,FCC Ni,GH,calculated curve,269,314.5,741.0,0.83
+2a,FCC Ni,GH,calculated curve,285,298.0,814.0,0.846
+2a,FCC Ni,GH,calculated curve,293,286.0,850.0,0.857
+2a,FCC Ni,GH,calculated curve,301,274.0,886.0,0.868
+2a,FCC Ni,GH,calculated curve,309,266.0,922.0,0.876
+2a,FCC Ni,GH,calculated curve,317,263.0,958.0,0.879
+2a,FCC Ni,GH,calculated curve,325,250.0,994.0,0.891
+2a,FCC Ni,GH,calculated curve,333,240.0,1031.0,0.9
+2a,FCC Ni,GH,calculated curve,341,233.5,1067.0,0.906
+2a,FCC Ni,GH,calculated curve,349,230.5,1103.0,0.909
+2a,FCC Ni,GH,calculated curve,357,220.0,1139.0,0.919
+2a,FCC Ni,GH,calculated curve,373,202.5,1211.0,0.935
+2a,FCC Ni,GH,calculated curve,381,198.5,1247.0,0.939
+2a,FCC Ni,GH,calculated curve,389,187.5,1284.0,0.95
+2a,FCC Ni,GH,calculated curve,405,176.5,1356.0,0.96
+2a,FCC Ni,GH,calculated curve,421,157.0,1428.0,0.978
+2a,FCC Ni,GH,calculated curve,429,153.5,1464.0,0.981
+2a,FCC Ni,GH,calculated curve,437,150.5,1501.0,0.984
+2a,FCC Ni,GH,calculated curve,445,139.0,1537.0,0.995
+2a,FCC Ni,GH,calculated curve,453,132.5,1573.0,1.001
+2a,FCC Ni,GH,calculated curve,461,130.5,1609.0,1.003
+2a,FCC Ni,GH,calculated curve,469,121.0,1645.0,1.012
+2b,FCC Ni,GH,calculated curve,651,340.5,118.0,0.008
+2b,FCC Ni,GH,calculated curve,659,337.5,154.0,0.012
+2b,FCC Ni,GH,calculated curve,683,331.0,262.0,0.02
+2b,FCC Ni,GH,calculated curve,691,326.5,298.0,0.026
+2b,FCC Ni,GH,calculated curve,699,321.5,334.0,0.032
+2b,FCC Ni,GH,calculated curve,707,316.0,371.0,0.039
+2b,FCC Ni,GH,calculated curve,715,312.5,407.0,0.043
+2b,FCC Ni,GH,calculated curve,723,299.5,443.0,0.059
+2b,FCC Ni,GH,calculated curve,731,285.5,479.0,0.077
+2b,FCC Ni,GH,calculated curve,739,254.5,515.0,0.116
+2b,FCC Ni,GH,calculated curve,755,184.5,588.0,0.203
+2b,FCC Ni,GH,calculated curve,771,128.0,660.0,0.274
+2b,FCC Ni,GH,calculated curve,779,125.0,696.0,0.278
+2b,FCC Ni,GH,calculated curve,787,119.5,732.0,0.284
+2b,FCC Ni,GH,calculated curve,795,118.5,768.0,0.286
+2b,FCC Ni,GH,calculated curve,803,119.5,805.0,0.284
+2b,FCC Ni,GH,calculated curve,811,114.5,841.0,0.291
+2b,FCC Ni,GH,calculated curve,819,112.0,877.0,0.294
+2b,FCC Ni,GH,calculated curve,827,112.0,913.0,0.294
+2b,FCC Ni,GH,calculated curve,835,105.5,949.0,0.302
+2b,FCC Ni,GH,calculated curve,843,103.5,985.0,0.304
+2b,FCC Ni,GH,calculated curve,851,103.5,1021.0,0.304
+2b,FCC Ni,GH,calculated curve,867,97.0,1094.0,0.312
+2b,FCC Ni,GH,calculated curve,875,94.0,1130.0,0.316
+2b,FCC Ni,GH,calculated curve,883,94.0,1166.0,0.316
+2b,FCC Ni,GH,calculated curve,891,93.0,1202.0,0.318
+2b,FCC Ni,GH,calculated curve,899,88.5,1238.0,0.323
+2b,FCC Ni,GH,calculated curve,907,88.5,1275.0,0.323
+2b,FCC Ni,GH,calculated curve,915,88.0,1311.0,0.324
+2b,FCC Ni,GH,calculated curve,923,85.0,1347.0,0.328
+2b,FCC Ni,GH,calculated curve,931,81.5,1383.0,0.332
+2b,FCC Ni,GH,calculated curve,939,80.5,1419.0,0.333
+2b,FCC Ni,GH,calculated curve,947,79.5,1455.0,0.334
+2b,FCC Ni,GH,calculated curve,955,76.5,1492.0,0.338
+2b,FCC Ni,GH,calculated curve,963,75.0,1528.0,0.34
+2b,FCC Ni,GH,calculated curve,971,75.5,1564.0,0.339
+2b,FCC Ni,GH,calculated curve,979,75.5,1600.0,0.339
+2b,FCC Ni,GH,calculated curve,987,70.0,1636.0,0.346
+2b,FCC Ni,GH,calculated curve,995,69.5,1672.0,0.347
+4a,FCC Ni,GH complete,calculated curve,207,147.5,438.0,0.005
+4a,FCC Ni,GH complete,calculated curve,217,147.5,482.0,0.005
+4a,FCC Ni,GH complete,calculated curve,227,146.5,526.0,0.006
+4a,FCC Ni,GH complete,calculated curve,237,144.0,570.0,0.009
+4a,FCC Ni,GH complete,calculated curve,242,138.5,592.0,0.015
+4a,FCC Ni,GH complete,calculated curve,253,104.5,640.0,0.051
+4a,FCC Ni,GH complete,calculated curve,257,103.0,658.0,0.053
+4a,FCC Ni,GH complete,calculated curve,258,102.5,662.0,0.054
+4a,FCC Ni,GH complete,calculated curve,267,100.5,701.0,0.056
+4a,FCC Ni,GH complete,calculated curve,277,98.5,745.0,0.058
+4a,FCC Ni,GH complete,calculated curve,287,97.5,789.0,0.059
+4a,FCC Ni,GH complete,calculated curve,297,96.0,833.0,0.061
+4a,FCC Ni,GH complete,calculated curve,307,95.0,877.0,0.062
+4a,FCC Ni,GH complete,calculated curve,317,93.5,921.0,0.063
+4a,FCC Ni,GH complete,calculated curve,327,92.5,964.0,0.064
+4a,FCC Ni,GH complete,calculated curve,333,92.5,991.0,0.064
+4a,FCC Ni,GH complete,calculated curve,337,91.5,1008.0,0.065
+4a,FCC Ni,GH complete,calculated curve,338,91.5,1013.0,0.065
+4a,FCC Ni,GH complete,calculated curve,352,90.5,1074.0,0.066
+4a,FCC Ni,GH complete,calculated curve,357,90.0,1096.0,0.067
+4a,FCC Ni,GH complete,calculated curve,367,89.5,1140.0,0.068
+4a,FCC Ni,GH complete,calculated curve,377,88.5,1184.0,0.069
+4a,FCC Ni,GH complete,calculated curve,387,87.5,1227.0,0.07
+4a,FCC Ni,GH complete,calculated curve,397,87.0,1271.0,0.07
+4a,FCC Ni,GH complete,calculated curve,407,86.5,1315.0,0.071
+4a,FCC Ni,GH complete,calculated curve,417,86.0,1359.0,0.071
+4a,FCC Ni,GH complete,calculated curve,427,85.5,1403.0,0.072
+4a,FCC Ni,GH complete,calculated curve,437,84.5,1447.0,0.073
+4a,FCC Ni,GH complete,calculated curve,447,84.5,1490.0,0.073
+4a,FCC Ni,GH complete,calculated curve,457,83.5,1534.0,0.074
+4a,FCC Ni,GH complete,calculated curve,467,83.5,1578.0,0.074
+4a,FCC Ni,GH complete,calculated curve,477,82.5,1622.0,0.075
+4a,FCC Ni,GH complete,calculated curve,487,82.0,1666.0,0.076
+4a,FCC Ni,GH complete,calculated curve,493,82.0,1692.0,0.076
+4b,FCC Ni,GH complete,calculated curve,729,149.5,438.0,0.003
+4b,FCC Ni,GH complete,calculated curve,759,153.5,570.0,-0.002
+4b,FCC Ni,GH complete,calculated curve,764,154.5,592.0,-0.003
+4b,FCC Ni,GH complete,calculated curve,775,162.0,640.0,-0.011
+4b,FCC Ni,GH complete,calculated curve,779,156.0,658.0,-0.004
+4b,FCC Ni,GH complete,calculated curve,780,155.0,662.0,-0.003
+4b,FCC Ni,GH complete,calculated curve,789,134.0,701.0,0.019
+4b,FCC Ni,GH complete,calculated curve,799,127.0,745.0,0.027
+4b,FCC Ni,GH complete,calculated curve,809,123.0,789.0,0.031
+4b,FCC Ni,GH complete,calculated curve,819,120.0,833.0,0.035
+4b,FCC Ni,GH complete,calculated curve,829,117.5,877.0,0.037
+4b,FCC Ni,GH complete,calculated curve,839,115.5,921.0,0.039
+4b,FCC Ni,GH complete,calculated curve,849,116.0,964.0,0.039
+4b,FCC Ni,GH complete,calculated curve,855,113.5,991.0,0.042
+4b,FCC Ni,GH complete,calculated curve,859,113.0,1008.0,0.042
+4b,FCC Ni,GH complete,calculated curve,860,113.0,1013.0,0.042
+4b,FCC Ni,GH complete,calculated curve,874,111.5,1074.0,0.044
+4b,FCC Ni,GH complete,calculated curve,879,111.5,1096.0,0.044
+4b,FCC Ni,GH complete,calculated curve,889,110.0,1140.0,0.045
+4b,FCC Ni,GH complete,calculated curve,899,108.5,1184.0,0.047
+4b,FCC Ni,GH complete,calculated curve,909,108.0,1227.0,0.048
+4b,FCC Ni,GH complete,calculated curve,919,106.0,1271.0,0.05
+4b,FCC Ni,GH complete,calculated curve,929,102.5,1315.0,0.054
+4b,FCC Ni,GH complete,calculated curve,939,102.5,1359.0,0.054
+4b,FCC Ni,GH complete,calculated curve,949,104.5,1403.0,0.051
+4b,FCC Ni,GH complete,calculated curve,959,103.5,1447.0,0.052
+4b,FCC Ni,GH complete,calculated curve,969,102.5,1490.0,0.054
+4b,FCC Ni,GH complete,calculated curve,979,102.5,1534.0,0.054
+4b,FCC Ni,GH complete,calculated curve,989,100.0,1578.0,0.056
+4b,FCC Ni,GH complete,calculated curve,999,98.5,1622.0,0.058
+4b,FCC Ni,GH complete,calculated curve,1009,99.0,1666.0,0.057
+4b,FCC Ni,GH complete,calculated curve,1015,99.0,1692.0,0.057
+4c,FCC Ni,GH complete,calculated curve,1182,247.5,132.0,-0.052
+4c,FCC Ni,GH complete,calculated curve,1192,248.5,175.0,-0.069
+4c,FCC Ni,GH complete,calculated curve,1222,248.0,307.0,-0.061
+4c,FCC Ni,GH complete,calculated curve,1232,245.5,351.0,-0.017
+4c,FCC Ni,GH complete,calculated curve,1242,245.5,395.0,-0.017
+4c,FCC Ni,GH complete,calculated curve,1252,245.5,438.0,-0.017
+4c,FCC Ni,GH complete,calculated curve,1262,245.5,482.0,-0.017
+4c,FCC Ni,GH complete,calculated curve,1272,247.5,526.0,-0.052
+4c,FCC Ni,GH complete,calculated curve,1282,254.0,570.0,-0.165
+4c,FCC Ni,GH complete,calculated curve,1287,263.0,592.0,-0.32
+4c,FCC Ni,GH complete,calculated curve,1298,309.0,640.0,-1.117
+4c,FCC Ni,GH complete,calculated curve,1302,300.0,658.0,-0.961
+4c,FCC Ni,GH complete,calculated curve,1303,297.0,662.0,-0.909
+4c,FCC Ni,GH complete,calculated curve,1312,277.5,701.0,-0.571
+4c,FCC Ni,GH complete,calculated curve,1322,271.0,745.0,-0.459
+4c,FCC Ni,GH complete,calculated curve,1332,267.5,789.0,-0.398
+4c,FCC Ni,GH complete,calculated curve,1342,264.5,833.0,-0.346
+4c,FCC Ni,GH complete,calculated curve,1352,263.0,877.0,-0.32
+4c,FCC Ni,GH complete,calculated curve,1362,261.5,921.0,-0.294
+4c,FCC Ni,GH complete,calculated curve,1372,261.0,964.0,-0.286
+4c,FCC Ni,GH complete,calculated curve,1378,260.0,991.0,-0.268
+4c,FCC Ni,GH complete,calculated curve,1382,259.5,1008.0,-0.26
+4c,FCC Ni,GH complete,calculated curve,1383,259.5,1013.0,-0.26
+4c,FCC Ni,GH complete,calculated curve,1397,258.5,1074.0,-0.242
+4c,FCC Ni,GH complete,calculated curve,1402,258.5,1096.0,-0.242
+4c,FCC Ni,GH complete,calculated curve,1412,257.5,1140.0,-0.225
+4c,FCC Ni,GH complete,calculated curve,1422,256.5,1184.0,-0.208
+4c,FCC Ni,GH complete,calculated curve,1432,256.5,1227.0,-0.208
+4c,FCC Ni,GH complete,calculated curve,1442,255.0,1271.0,-0.182
+4c,FCC Ni,GH complete,calculated curve,1452,253.5,1315.0,-0.156
+4c,FCC Ni,GH complete,calculated curve,1462,252.5,1359.0,-0.139
+4c,FCC Ni,GH complete,calculated curve,1472,254.0,1403.0,-0.165
+4c,FCC Ni,GH complete,calculated curve,1512,252.5,1578.0,-0.139
+4c,FCC Ni,GH complete,calculated curve,1522,251.0,1622.0,-0.113
+4c,FCC Ni,GH complete,calculated curve,1532,251.0,1666.0,-0.113
+4c,FCC Ni,GH complete,calculated curve,1538,251.0,1692.0,-0.113
+2a,BCC Fe,GH,calculated curve,125,134.0,90.0,1.0
+2a,BCC Fe,GH,calculated curve,133,133.5,127.0,1.0
+2a,BCC Fe,GH,calculated curve,141,133.5,163.0,1.0
+2a,BCC Fe,GH,calculated curve,149,133.5,199.0,1.0
+2a,BCC Fe,GH,calculated curve,157,134.0,235.0,1.0
+2a,BCC Fe,GH,calculated curve,165,133.5,271.0,1.0
+2a,BCC Fe,GH,calculated curve,173,134.0,307.0,1.0
+2a,BCC Fe,GH,calculated curve,181,134.0,344.0,1.0
+2a,BCC Fe,GH,calculated curve,189,134.5,380.0,0.999
+2a,BCC Fe,GH,calculated curve,197,134.5,416.0,0.999
+2a,BCC Fe,GH,calculated curve,205,135.0,452.0,0.999
+2a,BCC Fe,GH,calculated curve,213,136.0,488.0,0.998
+2a,BCC Fe,GH,calculated curve,221,136.5,524.0,0.997
+2a,BCC Fe,GH,calculated curve,229,136.5,560.0,0.997
+2a,BCC Fe,GH,calculated curve,237,138.5,597.0,0.995
+2a,BCC Fe,GH,calculated curve,245,139.0,633.0,0.995
+2a,BCC Fe,GH,calculated curve,253,140.0,669.0,0.994
+2a,BCC Fe,GH,calculated curve,261,142.0,705.0,0.992
+2a,BCC Fe,GH,calculated curve,269,142.0,741.0,0.992
+2a,BCC Fe,GH,calculated curve,277,143.5,777.0,0.991
+2a,BCC Fe,GH,calculated curve,285,144.5,814.0,0.99
+2a,BCC Fe,GH,calculated curve,293,146.5,850.0,0.988
+2a,BCC Fe,GH,calculated curve,301,149.0,886.0,0.986
+2a,BCC Fe,GH,calculated curve,309,151.0,922.0,0.984
+2a,BCC Fe,GH,calculated curve,317,156.5,958.0,0.979
+2a,BCC Fe,GH,calculated curve,325,161.0,994.0,0.974
+2a,BCC Fe,GH,calculated curve,333,169.0,1031.0,0.967
+2a,BCC Fe,GH,calculated curve,341,169.0,1067.0,0.967
+2a,BCC Fe,GH,calculated curve,349,171.0,1103.0,0.965
+2a,BCC Fe,GH,calculated curve,357,169.0,1139.0,0.967
+2a,BCC Fe,GH,calculated curve,365,169.5,1175.0,0.966
+2a,BCC Fe,GH,calculated curve,373,169.5,1211.0,0.966
+2a,BCC Fe,GH,calculated curve,381,166.5,1247.0,0.969
+2a,BCC Fe,GH,calculated curve,389,165.5,1284.0,0.97
+2a,BCC Fe,GH,calculated curve,397,167.5,1320.0,0.968
+2a,BCC Fe,GH,calculated curve,405,170.0,1356.0,0.966
+2a,BCC Fe,GH,calculated curve,413,164.0,1392.0,0.972
+2a,BCC Fe,GH,calculated curve,421,167.5,1428.0,0.968
+2a,BCC Fe,GH,calculated curve,429,167.5,1464.0,0.968
+2a,BCC Fe,GH,calculated curve,437,169.0,1501.0,0.967
+2a,BCC Fe,GH,calculated curve,445,172.5,1537.0,0.964
+2a,BCC Fe,GH,calculated curve,453,171.0,1573.0,0.965
+2a,BCC Fe,GH,calculated curve,461,169.0,1609.0,0.967
+2a,BCC Fe,GH,calculated curve,469,164.5,1645.0,0.971
+2b,BCC Fe,GH,calculated curve,635,341.0,45.0,0.008
+2b,BCC Fe,GH,calculated curve,643,340.5,81.0,0.008
+2b,BCC Fe,GH,calculated curve,651,342.5,118.0,0.006
+2b,BCC Fe,GH,calculated curve,659,342.0,154.0,0.006
+2b,BCC Fe,GH,calculated curve,667,339.5,190.0,0.009
+2b,BCC Fe,GH,calculated curve,683,337.5,262.0,0.012
+2b,BCC Fe,GH,calculated curve,691,334.0,298.0,0.016
+2b,BCC Fe,GH,calculated curve,699,330.0,334.0,0.021
+2b,BCC Fe,GH,calculated curve,707,328.5,371.0,0.023
+2b,BCC Fe,GH,calculated curve,715,325.5,407.0,0.027
+2b,BCC Fe,GH,calculated curve,723,321.0,443.0,0.033
+2b,BCC Fe,GH,calculated curve,731,319.0,479.0,0.035
+2b,BCC Fe,GH,calculated curve,739,315.5,515.0,0.039
+2b,BCC Fe,GH,calculated curve,747,311.5,551.0,0.044
+2b,BCC Fe,GH,calculated curve,755,306.5,588.0,0.051
+2b,BCC Fe,GH,calculated curve,771,301.0,660.0,0.058
+2b,BCC Fe,GH,calculated curve,779,295.5,696.0,0.064
+2b,BCC Fe,GH,calculated curve,787,290.0,732.0,0.071
+2b,BCC Fe,GH,calculated curve,795,288.5,768.0,0.073
+2b,BCC Fe,GH,calculated curve,803,283.5,805.0,0.079
+2b,BCC Fe,GH,calculated curve,811,277.0,841.0,0.087
+2b,BCC Fe,GH,calculated curve,819,275.0,877.0,0.09
+2b,BCC Fe,GH,calculated curve,827,270.0,913.0,0.096
+2b,BCC Fe,GH,calculated curve,835,263.0,949.0,0.105
+2b,BCC Fe,GH,calculated curve,843,257.0,985.0,0.113
+2b,BCC Fe,GH,calculated curve,851,254.0,1021.0,0.116
+2b,BCC Fe,GH,calculated curve,867,246.5,1094.0,0.126
+2b,BCC Fe,GH,calculated curve,875,243.0,1130.0,0.13
+2b,BCC Fe,GH,calculated curve,883,243.0,1166.0,0.13
+2b,BCC Fe,GH,calculated curve,891,240.5,1202.0,0.133
+2b,BCC Fe,GH,calculated curve,899,243.0,1238.0,0.13
+2b,BCC Fe,GH,calculated curve,907,241.0,1275.0,0.133
+2b,BCC Fe,GH,calculated curve,915,238.5,1311.0,0.136
+2b,BCC Fe,GH,calculated curve,923,236.0,1347.0,0.139
+2b,BCC Fe,GH,calculated curve,931,237.0,1383.0,0.138
+2b,BCC Fe,GH,calculated curve,939,235.0,1419.0,0.14
+2b,BCC Fe,GH,calculated curve,947,231.0,1455.0,0.145
+2b,BCC Fe,GH,calculated curve,955,230.0,1492.0,0.146
+2b,BCC Fe,GH,calculated curve,963,229.0,1528.0,0.148
+2b,BCC Fe,GH,calculated curve,971,229.0,1564.0,0.148
+2b,BCC Fe,GH,calculated curve,979,227.0,1600.0,0.15
+2b,BCC Fe,GH,calculated curve,987,227.5,1636.0,0.149
+2b,BCC Fe,GH,calculated curve,995,226.0,1672.0,0.151
+4a,BCC Fe,GH complete,calculated curve,127,151.5,88.0,0.001
+4a,BCC Fe,GH complete,calculated curve,137,151.5,132.0,0.001
+4a,BCC Fe,GH complete,calculated curve,147,151.5,175.0,0.001
+4a,BCC Fe,GH complete,calculated curve,149,151.5,184.0,0.001
+4a,BCC Fe,GH complete,calculated curve,163,150.5,245.0,0.002
+4a,BCC Fe,GH complete,calculated curve,167,150.5,263.0,0.002
+4a,BCC Fe,GH complete,calculated curve,177,149.5,307.0,0.003
+4a,BCC Fe,GH complete,calculated curve,187,148.5,351.0,0.004
+4a,BCC Fe,GH complete,calculated curve,197,150.0,395.0,0.002
+4a,BCC Fe,GH complete,calculated curve,207,155.0,438.0,-0.003
+4a,BCC Fe,GH complete,calculated curve,217,159.0,482.0,-0.008
+4a,BCC Fe,GH complete,calculated curve,227,163.0,526.0,-0.012
+4a,BCC Fe,GH complete,calculated curve,237,166.5,570.0,-0.016
+4a,BCC Fe,GH complete,calculated curve,242,168.5,592.0,-0.018
+4a,BCC Fe,GH complete,calculated curve,253,174.0,640.0,-0.024
+4a,BCC Fe,GH complete,calculated curve,257,176.0,658.0,-0.026
+4a,BCC Fe,GH complete,calculated curve,258,176.0,662.0,-0.026
+4a,BCC Fe,GH complete,calculated curve,267,181.0,701.0,-0.031
+4a,BCC Fe,GH complete,calculated curve,277,187.5,745.0,-0.038
+4a,BCC Fe,GH complete,calculated curve,287,194.5,789.0,-0.046
+4a,BCC Fe,GH complete,calculated curve,297,203.0,833.0,-0.055
+4a,BCC Fe,GH complete,calculated curve,307,213.0,877.0,-0.066
+4a,BCC Fe,GH complete,calculated curve,317,225.5,921.0,-0.079
+4a,BCC Fe,GH complete,calculated curve,327,242.0,964.0,-0.097
+4a,BCC Fe,GH complete,calculated curve,333,252.0,991.0,-0.108
+4a,BCC Fe,GH complete,calculated curve,337,262.5,1008.0,-0.119
+4a,BCC Fe,GH complete,calculated curve,338,265.0,1013.0,-0.122
+4a,BCC Fe,GH complete,calculated curve,352,295.0,1074.0,-0.155
+4a,BCC Fe,GH complete,calculated curve,357,300.5,1096.0,-0.161
+4a,BCC Fe,GH complete,calculated curve,367,306.0,1140.0,-0.166
+4a,BCC Fe,GH complete,calculated curve,377,308.5,1184.0,-0.169
+4a,BCC Fe,GH complete,calculated curve,387,310.0,1227.0,-0.171
+4a,BCC Fe,GH complete,calculated curve,397,310.5,1271.0,-0.171
+4a,BCC Fe,GH complete,calculated curve,407,310.5,1315.0,-0.171
+4a,BCC Fe,GH complete,calculated curve,417,310.5,1359.0,-0.171
+4a,BCC Fe,GH complete,calculated curve,427,310.0,1403.0,-0.171
+4a,BCC Fe,GH complete,calculated curve,437,310.0,1447.0,-0.171
+4a,BCC Fe,GH complete,calculated curve,447,309.5,1490.0,-0.17
+4a,BCC Fe,GH complete,calculated curve,457,309.0,1534.0,-0.17
+4a,BCC Fe,GH complete,calculated curve,467,308.5,1578.0,-0.169
+4a,BCC Fe,GH complete,calculated curve,477,307.5,1622.0,-0.168
+4a,BCC Fe,GH complete,calculated curve,487,306.5,1666.0,-0.167
+4a,BCC Fe,GH complete,calculated curve,493,307.0,1692.0,-0.168
+4b,BCC Fe,GH complete,calculated curve,649,151.5,88.0,0.001
+4b,BCC Fe,GH complete,calculated curve,659,151.5,132.0,0.001
+4b,BCC Fe,GH complete,calculated curve,669,151.5,175.0,0.001
+4b,BCC Fe,GH complete,calculated curve,671,151.5,184.0,0.001
+4b,BCC Fe,GH complete,calculated curve,685,151.5,245.0,0.001
+4b,BCC Fe,GH complete,calculated curve,689,151.5,263.0,0.001
+4b,BCC Fe,GH complete,calculated curve,699,149.5,307.0,0.003
+4b,BCC Fe,GH complete,calculated curve,709,148.5,351.0,0.004
+4b,BCC Fe,GH complete,calculated curve,719,147.5,395.0,0.005
+4b,BCC Fe,GH complete,calculated curve,729,146.0,438.0,0.006
+4b,BCC Fe,GH complete,calculated curve,739,146.0,482.0,0.006
+4b,BCC Fe,GH complete,calculated curve,749,148.5,526.0,0.004
+4b,BCC Fe,GH complete,calculated curve,759,150.0,570.0,0.002
+4b,BCC Fe,GH complete,calculated curve,764,150.5,592.0,0.002
+4b,BCC Fe,GH complete,calculated curve,775,150.5,640.0,0.002
+4b,BCC Fe,GH complete,calculated curve,779,150.0,658.0,0.002
+4b,BCC Fe,GH complete,calculated curve,780,150.0,662.0,0.002
+4b,BCC Fe,GH complete,calculated curve,789,150.0,701.0,0.002
+4b,BCC Fe,GH complete,calculated curve,799,150.0,745.0,0.002
+4b,BCC Fe,GH complete,calculated curve,809,147.5,789.0,0.005
+4b,BCC Fe,GH complete,calculated curve,819,144.5,833.0,0.008
+4b,BCC Fe,GH complete,calculated curve,829,138.5,877.0,0.015
+4b,BCC Fe,GH complete,calculated curve,839,127.5,921.0,0.026
+4b,BCC Fe,GH complete,calculated curve,849,104.0,964.0,0.052
+4b,BCC Fe,GH complete,calculated curve,909,281.5,1227.0,-0.14
+4b,BCC Fe,GH complete,calculated curve,919,298.0,1271.0,-0.158
+4b,BCC Fe,GH complete,calculated curve,929,307.0,1315.0,-0.168
+4b,BCC Fe,GH complete,calculated curve,939,313.0,1359.0,-0.174
+4b,BCC Fe,GH complete,calculated curve,949,319.5,1403.0,-0.181
+4b,BCC Fe,GH complete,calculated curve,959,327.0,1447.0,-0.189
+4b,BCC Fe,GH complete,calculated curve,969,327.0,1490.0,-0.189
+4b,BCC Fe,GH complete,calculated curve,979,331.0,1534.0,-0.194
+4b,BCC Fe,GH complete,calculated curve,989,337.0,1578.0,-0.2
+4b,BCC Fe,GH complete,calculated curve,999,337.5,1622.0,-0.201
+4b,BCC Fe,GH complete,calculated curve,1009,339.0,1666.0,-0.202
+4b,BCC Fe,GH complete,calculated curve,1015,345.0,1692.0,-0.209
+4c,BCC Fe,GH complete,calculated curve,1172,244.5,88.0,0.0
+4c,BCC Fe,GH complete,calculated curve,1182,244.5,132.0,0.0
+4c,BCC Fe,GH complete,calculated curve,1192,245.5,175.0,-0.017
+4c,BCC Fe,GH complete,calculated curve,1194,246.0,184.0,-0.026
+4c,BCC Fe,GH complete,calculated curve,1208,247.5,245.0,-0.052
+4c,BCC Fe,GH complete,calculated curve,1212,247.5,263.0,-0.052
+4c,BCC Fe,GH complete,calculated curve,1222,243.5,307.0,0.017
+4c,BCC Fe,GH complete,calculated curve,1232,239.0,351.0,0.095
+4c,BCC Fe,GH complete,calculated curve,1242,234.0,395.0,0.182
+4c,BCC Fe,GH complete,calculated curve,1252,229.0,438.0,0.268
+4c,BCC Fe,GH complete,calculated curve,1262,225.5,482.0,0.329
+4c,BCC Fe,GH complete,calculated curve,1272,223.5,526.0,0.364
+4c,BCC Fe,GH complete,calculated curve,1282,223.0,570.0,0.372
+4c,BCC Fe,GH complete,calculated curve,1287,222.5,592.0,0.381
+4c,BCC Fe,GH complete,calculated curve,1298,218.5,640.0,0.45
+4c,BCC Fe,GH complete,calculated curve,1302,216.5,658.0,0.485
+4c,BCC Fe,GH complete,calculated curve,1303,216.5,662.0,0.485
+4c,BCC Fe,GH complete,calculated curve,1312,213.0,701.0,0.545
+4c,BCC Fe,GH complete,calculated curve,1322,208.0,745.0,0.632
+4c,BCC Fe,GH complete,calculated curve,1332,201.5,789.0,0.745
+4c,BCC Fe,GH complete,calculated curve,1342,193.5,833.0,0.883
+4c,BCC Fe,GH complete,calculated curve,1352,183.0,877.0,1.065
+4c,BCC Fe,GH complete,calculated curve,1362,167.5,921.0,1.333
+4c,BCC Fe,GH complete,calculated curve,1372,140.5,964.0,1.801
+4c,BCC Fe,GH complete,calculated curve,1378,116.5,991.0,2.216
+4c,BCC Fe,GH complete,calculated curve,1382,98.5,1008.0,2.528
+4c,BCC Fe,GH complete,calculated curve,1397,80.0,1074.0,2.848
+4c,BCC Fe,GH complete,calculated curve,1422,210.0,1184.0,0.597
+4c,BCC Fe,GH complete,calculated curve,1432,227.5,1227.0,0.294
+4c,BCC Fe,GH complete,calculated curve,1442,237.0,1271.0,0.13
+4c,BCC Fe,GH complete,calculated curve,1452,242.5,1315.0,0.035
+4c,BCC Fe,GH complete,calculated curve,1462,246.0,1359.0,-0.026
+4c,BCC Fe,GH complete,calculated curve,1472,248.5,1403.0,-0.069
+4c,BCC Fe,GH complete,calculated curve,1482,252.5,1447.0,-0.139
+4c,BCC Fe,GH complete,calculated curve,1492,252.5,1490.0,-0.139
+4c,BCC Fe,GH complete,calculated curve,1502,255.0,1534.0,-0.182
+4c,BCC Fe,GH complete,calculated curve,1512,257.5,1578.0,-0.225
+4c,BCC Fe,GH complete,calculated curve,1522,257.5,1622.0,-0.225
+4c,BCC Fe,GH complete,calculated curve,1532,258.0,1666.0,-0.234
+4c,BCC Fe,GH complete,calculated curve,1538,261.0,1692.0,-0.286
+4b,BCC Fe,GH complete,calculated curve,868.5,18,1050.0,0.145
+4c,BCC Fe,GH complete,calculated curve,1391.5,57.5,1050.0,3.238
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,166,151,0.586,-3.127
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,187,166,0.62,-3.406
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,198,179,0.638,-3.648
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,270,214,0.755,-4.3
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,260,242,0.739,-4.821
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,272,244,0.759,-4.858
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,285,251,0.78,-4.989
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,304,238,0.811,-4.747
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,309,227,0.819,-4.542
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,320,256,0.837,-5.082
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,354,251,0.892,-4.989
+5,FCC Ni,pooled refs 98 and 100–102,secondary marker,379,260,0.933,-5.156
+5,FCC Ni,GGA vibration only,calculated curve,195,178.0,0.633,-3.629
+5,FCC Ni,GGA vibration only,calculated curve,345,273.0,0.878,-5.399
+5,FCC Ni,GGA vibration only,calculated curve,450,339.0,1.048,-6.628
+5,FCC Ni,GGA vibration only,calculated curve,495,367.0,1.122,-7.149
+5,FCC Ni,GGA vibration only,calculated curve,510,376.5,1.146,-7.326
+5,FCC Ni,GGA vibration only,calculated curve,540,396.0,1.195,-7.689
+5,FCC Ni,GGA vibration only,calculated curve,555,405.5,1.219,-7.866
+5,FCC Ni,GGA vibration only,calculated curve,570,415.0,1.244,-8.043
+5,FCC Ni,GGA vibration only,calculated curve,585,424.0,1.268,-8.21
+5,FCC Ni,GGA vibration only,calculated curve,600,433.0,1.293,-8.378
+5,FCC Ni,GGA vibration only,calculated curve,615,443.0,1.317,-8.564
+5,FCC Ni,GGA vibration only,calculated curve,630,452.0,1.341,-8.732
+5,FCC Ni,GGA vibration only,calculated curve,645,462.0,1.366,-8.918
+5,FCC Ni,GGA vibration only,calculated curve,660,471.0,1.39,-9.086
+5,FCC Ni,GGA vibration only,calculated curve,675,480.5,1.415,-9.263
+5,FCC Ni,GGA vibration only,calculated curve,690,490.0,1.439,-9.439
+5,FCC Ni,GGA vibration only,calculated curve,705,499.0,1.463,-9.607
+5,FCC Ni,GGA magnetic only,calculated curve,150,210.5,0.56,-4.235
+5,FCC Ni,GGA magnetic only,calculated curve,165,220.5,0.585,-4.421
+5,FCC Ni,GGA magnetic only,calculated curve,180,230.0,0.609,-4.598
+5,FCC Ni,GGA magnetic only,calculated curve,195,240.0,0.633,-4.784
+5,FCC Ni,GGA magnetic only,calculated curve,210,249.0,0.658,-4.952
+5,FCC Ni,GGA magnetic only,calculated curve,225,259.0,0.682,-5.138
+5,FCC Ni,GGA magnetic only,calculated curve,240,269.0,0.707,-5.324
+5,FCC Ni,GGA magnetic only,calculated curve,255,279.0,0.731,-5.51
+5,FCC Ni,GGA magnetic only,calculated curve,270,288.0,0.755,-5.678
+5,FCC Ni,GGA magnetic only,calculated curve,285,298.0,0.78,-5.864
+5,FCC Ni,GGA magnetic only,calculated curve,300,307.0,0.804,-6.032
+5,FCC Ni,GGA magnetic only,calculated curve,315,317.0,0.829,-6.218
+5,FCC Ni,GGA magnetic only,calculated curve,330,327.0,0.853,-6.404
+5,FCC Ni,GGA magnetic only,calculated curve,345,337.0,0.878,-6.59
+5,FCC Ni,GGA magnetic only,calculated curve,360,346.5,0.902,-6.767
+5,FCC Ni,GGA magnetic only,calculated curve,375,356.0,0.926,-6.944
+5,FCC Ni,GGA magnetic only,calculated curve,390,365.5,0.951,-7.121
+5,FCC Ni,GGA magnetic only,calculated curve,405,375.0,0.975,-7.298
+5,FCC Ni,GGA magnetic only,calculated curve,420,384.5,1.0,-7.475
+5,FCC Ni,GGA magnetic only,calculated curve,435,394.5,1.024,-7.661
+5,FCC Ni,GGA magnetic only,calculated curve,450,404.0,1.048,-7.838
+5,FCC Ni,GGA magnetic only,calculated curve,465,414.0,1.073,-8.024
+5,FCC Ni,GGA magnetic only,calculated curve,480,423.0,1.097,-8.192
+5,FCC Ni,GGA magnetic only,calculated curve,495,433.0,1.122,-8.378
+5,FCC Ni,GGA magnetic only,calculated curve,510,443.0,1.146,-8.564
+5,FCC Ni,GGA magnetic only,calculated curve,525,453.0,1.17,-8.75
+5,FCC Ni,GGA magnetic only,calculated curve,540,462.0,1.195,-8.918
+5,FCC Ni,GGA magnetic only,calculated curve,555,471.5,1.219,-9.095
+5,FCC Ni,GGA magnetic only,calculated curve,570,481.0,1.244,-9.272
+5,FCC Ni,GGA magnetic only,calculated curve,585,491.0,1.268,-9.458
+5,FCC Ni,GGA magnetic only,calculated curve,600,500.5,1.293,-9.635
+5,FCC Ni,GGA magnetic only,calculated curve,615,510.0,1.317,-9.812
+5,FCC Ni,GGA magnetic only,calculated curve,630,520.0,1.341,-9.998
+5,FCC Ni,GGA magnetic only,calculated curve,645,529.5,1.366,-10.175
+5,FCC Ni,GGA magnetic only,calculated curve,660,539.0,1.39,-10.352
+5,FCC Ni,GGA magnetic only,calculated curve,675,549.0,1.415,-10.538
+5,FCC Ni,GGA magnetic only,calculated curve,690,559.0,1.439,-10.724
+5,FCC Ni,GGA magnetic only,calculated curve,705,568.0,1.463,-10.892
+5,FCC Ni,GGA magnetic only,calculated curve,720,577.0,1.488,-11.06
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,150,161.0,0.56,-3.313
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,165,170.0,0.585,-3.48
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,180,179.5,0.609,-3.657
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,195,190.0,0.633,-3.853
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,210,200.0,0.658,-4.039
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,225,209.0,0.682,-4.207
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,240,218.5,0.707,-4.384
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,255,229.0,0.731,-4.579
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,270,238.0,0.755,-4.747
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,285,247.5,0.78,-4.924
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,300,257.5,0.804,-5.11
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,315,267.5,0.829,-5.296
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,330,277.0,0.853,-5.473
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,345,286.5,0.878,-5.65
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,360,296.0,0.902,-5.827
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,375,306.0,0.926,-6.013
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,390,316.0,0.951,-6.199
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,405,325.5,0.975,-6.376
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,420,335.0,1.0,-6.553
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,435,345.0,1.024,-6.739
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,450,354.0,1.048,-6.907
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,465,364.0,1.073,-7.093
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,480,373.5,1.097,-7.27
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,495,383.0,1.122,-7.447
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,510,393.0,1.146,-7.633
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,525,403.0,1.17,-7.819
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,540,412.5,1.195,-7.996
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,555,422.0,1.219,-8.173
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,570,431.5,1.244,-8.35
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,585,441.0,1.268,-8.527
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,600,450.5,1.293,-8.704
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,615,460.0,1.317,-8.881
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,630,469.5,1.341,-9.058
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,645,479.0,1.366,-9.235
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,660,489.0,1.39,-9.421
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,675,498.0,1.415,-9.588
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,690,508.0,1.439,-9.775
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,705,517.5,1.463,-9.952
+5,FCC Ni,GGA magnetic and vibrational,calculated curve,720,527.0,1.488,-10.128
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,148,232,0.557,-4.635
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,182,257,0.612,-5.101
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,216,282,0.668,-5.566
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,252,309,0.726,-6.069
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,288,336,0.785,-6.572
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,324,363,0.843,-7.074
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,360,389,0.902,-7.559
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,396,415,0.961,-8.043
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,431,440,1.017,-8.508
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,467,467,1.076,-9.011
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,503,493,1.135,-9.495
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,538,520,1.192,-9.998
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,574,546,1.25,-10.482
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,610,573,1.309,-10.985
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,646,600,1.367,-11.488
+5,FCC Ni,LDA magnetic and vibrational at LDA a0,calculated curve,673,620,1.411,-11.86
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,148,286,0.557,-5.641
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,182,316,0.612,-6.199
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,216,345,0.668,-6.739
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,250,376,0.723,-7.317
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,284,406,0.778,-7.875
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,316,435,0.83,-8.415
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,351,466,0.887,-8.993
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,385,496,0.943,-9.551
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,418,526,0.996,-10.11
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,453,557,1.053,-10.687
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,489,588,1.112,-11.264
+5,FCC Ni,LDA magnetic and vibrational at GGA a0,calculated curve,523,618,1.167,-11.823
+6,FCC Fe,CH temperature rescaled,calculated marker,178,176,122.0,-0.007
+6,FCC Fe,CH temperature rescaled,calculated marker,185,181,144.0,-0.01
+6,FCC Fe,CH temperature rescaled,calculated marker,193,188,169.0,-0.015
+6,FCC Fe,CH temperature rescaled,calculated marker,200,195,191.0,-0.02
+6,FCC Fe,CH temperature rescaled,calculated marker,207,203,213.0,-0.025
+6,FCC Fe,CH temperature rescaled,calculated marker,215,217,239.0,-0.035
+6,FCC Fe,CH temperature rescaled,calculated marker,230,218,286.0,-0.035
+6,FCC Fe,CH temperature rescaled,calculated marker,245,220,334.0,-0.037
+6,FCC Fe,CH temperature rescaled,calculated marker,261,221,384.0,-0.037
+6,FCC Fe,CH temperature rescaled,calculated marker,276,221,432.0,-0.037
+6,FCC Fe,CH temperature rescaled,calculated marker,291,223,479.0,-0.039
+6,FCC Fe,CH temperature rescaled,calculated marker,306,224,526.0,-0.039
+6,FCC Fe,CH temperature rescaled,calculated marker,321,224,574.0,-0.039
+6,FCC Fe,CH temperature rescaled,calculated marker,337,225,625.0,-0.04
+6,FCC Fe,CH temperature rescaled,calculated marker,352,225,672.0,-0.04
+6,FCC Fe,CH temperature rescaled,calculated marker,366,225,716.0,-0.04
+6,FCC Fe,CH temperature rescaled,calculated marker,382,225,767.0,-0.04
+6,FCC Fe,CH temperature rescaled,calculated marker,397,226,814.0,-0.041
+6,FCC Fe,CH temperature rescaled,calculated marker,412,226,862.0,-0.041
+6,FCC Fe,CH temperature rescaled,calculated marker,427,227,909.0,-0.041
+6,FCC Fe,CH temperature rescaled,calculated marker,443,227,960.0,-0.041
+6,FCC Fe,CH temperature rescaled,calculated marker,458,227,1007.0,-0.041
+6,FCC Fe,CH temperature rescaled,calculated marker,473,228,1055.0,-0.042
+6,FCC Fe,CH temperature rescaled,calculated marker,488,228,1102.0,-0.042
+6,FCC Fe,CH temperature rescaled,calculated marker,503,228,1149.0,-0.042
+6,FCC Fe,CH temperature rescaled,calculated marker,518,228,1197.0,-0.042
+6,FCC Fe,CH temperature rescaled,calculated marker,534,229,1247.0,-0.043
+6,FCC Fe,CH temperature rescaled,calculated marker,548,229,1292.0,-0.043
+6,FCC Fe,CH temperature rescaled,calculated marker,564,229,1342.0,-0.043
+6,FCC Fe,CH temperature rescaled,calculated marker,579,229,1390.0,-0.043
+6,FCC Fe,CH temperature rescaled,calculated marker,594,229,1437.0,-0.043
+6,FCC Fe,CH temperature rescaled,calculated marker,609,229,1485.0,-0.043
+6,FCC Fe,CH temperature rescaled,calculated marker,624,229,1532.0,-0.043
+6,FCC Fe,CH temperature rescaled,calculated marker,639,229,1579.0,-0.043
+6,FCC Ni,CH temperature rescaled,calculated marker,262,163,387.0,0.002
+6,FCC Ni,CH temperature rescaled,calculated marker,284,161,457.0,0.003
+6,FCC Ni,CH temperature rescaled,calculated marker,295,158,492.0,0.005
+6,FCC Ni,CH temperature rescaled,calculated marker,307,154,530.0,0.008
+6,FCC Ni,CH temperature rescaled,calculated marker,317,148,561.0,0.012
+6,FCC Ni,CH temperature rescaled,calculated marker,328,137,596.0,0.019
+6,FCC Ni,CH temperature rescaled,calculated marker,340,66,634.0,0.067
+6,FCC Ni,CH temperature rescaled,calculated marker,351,61,669.0,0.07
+6,FCC Ni,CH temperature rescaled,calculated marker,362,58,704.0,0.072
+6,FCC Ni,CH temperature rescaled,calculated marker,373,56,738.0,0.073
+6,FCC Ni,CH temperature rescaled,calculated marker,384,55,773.0,0.074
+6,FCC Ni,CH temperature rescaled,calculated marker,395,54,808.0,0.075
+6,FCC Ni,CH temperature rescaled,calculated marker,406,53,843.0,0.076
+6,FCC Ni,CH temperature rescaled,calculated marker,417,53,877.0,0.076
+6,FCC Ni,CH temperature rescaled,calculated marker,429,52,915.0,0.076
+6,FCC Ni,CH temperature rescaled,calculated marker,440,52,950.0,0.076
+6,FCC Ni,CH temperature rescaled,calculated marker,451,51,985.0,0.077
+6,FCC Ni,CH temperature rescaled,calculated marker,462,51,1020.0,0.077
+6,FCC Ni,CH temperature rescaled,calculated marker,473,50,1055.0,0.078
+6,FCC Ni,CH temperature rescaled,calculated marker,485,50,1092.0,0.078
+6,FCC Ni,CH temperature rescaled,calculated marker,496,49,1127.0,0.078
+6,FCC Ni,CH temperature rescaled,calculated marker,507,49,1162.0,0.078
+6,FCC Ni,CH temperature rescaled,calculated marker,518,49,1197.0,0.078
+6,FCC Ni,CH temperature rescaled,calculated marker,540,49,1266.0,0.078
+6,FCC Ni,CH temperature rescaled,calculated marker,562,48,1336.0,0.079
+6,FCC Ni,CH temperature rescaled,calculated marker,585,48,1409.0,0.079
+6,FCC Ni,CH temperature rescaled,calculated marker,607,47,1478.0,0.08
+6,FCC Ni,CH temperature rescaled,calculated marker,629,47,1548.0,0.08
+6,BCC Fe,CH temperature rescaled,calculated marker,216,166,242.0,-0.0
+6,BCC Fe,CH temperature rescaled,calculated marker,232,168,292.0,-0.002
+6,BCC Fe,CH temperature rescaled,calculated marker,247,170,340.0,-0.003
+6,BCC Fe,CH temperature rescaled,calculated marker,262,174,387.0,-0.006
+6,BCC Fe,CH temperature rescaled,calculated marker,278,177,438.0,-0.008
+6,BCC Fe,CH temperature rescaled,calculated marker,293,182,485.0,-0.011
+6,BCC Fe,CH temperature rescaled,calculated marker,309,189,536.0,-0.016
+6,BCC Fe,CH temperature rescaled,calculated marker,324,194,583.0,-0.019
+6,BCC Fe,CH temperature rescaled,calculated marker,339,204,631.0,-0.026
+6,BCC Fe,CH temperature rescaled,calculated marker,354,214,678.0,-0.033
+6,BCC Fe,CH temperature rescaled,calculated marker,371,225,732.0,-0.04
+6,BCC Fe,CH temperature rescaled,calculated marker,386,240,779.0,-0.05
+6,BCC Fe,CH temperature rescaled,calculated marker,401,258,827.0,-0.062
+6,BCC Fe,CH temperature rescaled,calculated marker,416,277,874.0,-0.075
+6,BCC Fe,CH temperature rescaled,calculated marker,432,301,925.0,-0.091
+6,BCC Fe,CH temperature rescaled,calculated marker,441,315,953.0,-0.1
+6,BCC Fe,CH temperature rescaled,calculated marker,454,329,994.0,-0.11
+6,BCC Fe,CH temperature rescaled,calculated marker,462,362,1020.0,-0.132
+6,BCC Fe,CH temperature rescaled,calculated marker,475,376,1061.0,-0.141
+6,BCC Fe,CH temperature rescaled,calculated marker,493,390,1118.0,-0.151
+6,BCC Fe,CH temperature rescaled,calculated marker,509,398,1168.0,-0.156
+6,BCC Fe,CH temperature rescaled,calculated marker,524,403,1216.0,-0.159
+6,BCC Fe,CH temperature rescaled,calculated marker,539,408,1263.0,-0.163
+6,BCC Fe,CH temperature rescaled,calculated marker,554,412,1311.0,-0.165
+6,BCC Fe,CH temperature rescaled,calculated marker,570,416,1361.0,-0.168
+6,BCC Fe,CH temperature rescaled,calculated marker,585,418,1409.0,-0.169
+6,BCC Fe,CH temperature rescaled,calculated marker,601,423,1459.0,-0.173
+6,BCC Fe,CH temperature rescaled,calculated marker,615,425,1504.0,-0.174
+6,BCC Fe,CH temperature rescaled,calculated marker,630,426,1551.0,-0.175
+7a,FCC Fe,onsite-only PM model,calculated marker,175,116,199.0,0.036
+7a,FCC Fe,onsite-only PM model,calculated marker,196,130,301.0,0.027
+7a,FCC Fe,onsite-only PM model,calculated marker,216,145,398.0,0.018
+7a,FCC Fe,onsite-only PM model,calculated marker,237,159,500.0,0.009
+7a,FCC Fe,onsite-only PM model,calculated marker,257,173,597.0,0.0
+7a,FCC Fe,onsite-only PM model,calculated marker,278,187,699.0,-0.009
+7a,FCC Fe,onsite-only PM model,calculated marker,299,199,801.0,-0.016
+7a,FCC Fe,onsite-only PM model,calculated marker,319,211,898.0,-0.024
+7a,FCC Fe,onsite-only PM model,calculated marker,340,222,1000.0,-0.031
+7a,FCC Fe,onsite-only PM model,calculated marker,360,233,1097.0,-0.038
+7a,FCC Fe,onsite-only PM model,calculated marker,381,242,1199.0,-0.043
+7a,FCC Fe,onsite-only PM model,calculated marker,402,250,1301.0,-0.048
+7a,FCC Fe,onsite-only PM model,calculated marker,422,259,1398.0,-0.054
+7a,FCC Fe,onsite-only PM model,calculated marker,443,267,1500.0,-0.059
+7a,FCC Fe,onsite-only PM model,calculated marker,463,275,1598.0,-0.064
+7a,FCC Fe,onsite-only PM model,calculated marker,484,282,1700.0,-0.068
+7a,FCC Ni,onsite-only PM model,calculated marker,237,94,500.0,0.05
+7a,FCC Ni,onsite-only PM model,calculated marker,258,87,602.0,0.054
+7a,FCC Ni,onsite-only PM model,calculated marker,278,82,699.0,0.057
+7a,FCC Ni,onsite-only PM model,calculated marker,299,78,801.0,0.06
+7a,FCC Ni,onsite-only PM model,calculated marker,319,74,898.0,0.062
+7a,FCC Ni,onsite-only PM model,calculated marker,340,70,1000.0,0.065
+7a,FCC Ni,onsite-only PM model,calculated marker,361,66,1102.0,0.067
+7a,FCC Ni,onsite-only PM model,calculated marker,381,63,1199.0,0.069
+7a,FCC Ni,onsite-only PM model,calculated marker,402,61,1301.0,0.07
+7a,FCC Ni,onsite-only PM model,calculated marker,422,59,1398.0,0.071
+7a,FCC Ni,onsite-only PM model,calculated marker,443,57,1500.0,0.073
+7a,FCC Ni,onsite-only PM model,calculated marker,464,55,1602.0,0.074
+7b,FCC Fe,onsite-only PM model,calculated marker,691,98,199.0,0.94
+7b,FCC Fe,onsite-only PM model,calculated marker,712,90,301.0,1.041
+7b,FCC Fe,onsite-only PM model,calculated marker,732,88,398.0,1.066
+7b,FCC Fe,onsite-only PM model,calculated marker,753,90,500.0,1.041
+7b,FCC Fe,onsite-only PM model,calculated marker,773,94,597.0,0.991
+7b,FCC Fe,onsite-only PM model,calculated marker,794,97,699.0,0.953
+7b,FCC Fe,onsite-only PM model,calculated marker,815,102,801.0,0.89
+7b,FCC Fe,onsite-only PM model,calculated marker,835,107,898.0,0.828
+7b,FCC Fe,onsite-only PM model,calculated marker,856,111,1000.0,0.777
+7b,FCC Fe,onsite-only PM model,calculated marker,876,115,1097.0,0.727
+7b,FCC Fe,onsite-only PM model,calculated marker,897,119,1199.0,0.677
+7b,FCC Fe,onsite-only PM model,calculated marker,918,122,1301.0,0.639
+7b,FCC Fe,onsite-only PM model,calculated marker,938,125,1398.0,0.602
+7b,FCC Fe,onsite-only PM model,calculated marker,959,128,1500.0,0.564
+7b,FCC Fe,onsite-only PM model,calculated marker,979,131,1598.0,0.527
+7b,FCC Fe,onsite-only PM model,calculated marker,1000,134,1700.0,0.489
+7b,FCC Ni,onsite-only PM model,calculated marker,753,211,500.0,-0.476
+7b,FCC Ni,onsite-only PM model,calculated marker,774,204,602.0,-0.389
+7b,FCC Ni,onsite-only PM model,calculated marker,794,201,699.0,-0.351
+7b,FCC Ni,onsite-only PM model,calculated marker,815,198,801.0,-0.313
+7b,FCC Ni,onsite-only PM model,calculated marker,835,194,898.0,-0.263
+7b,FCC Ni,onsite-only PM model,calculated marker,856,193,1000.0,-0.251
+7b,FCC Ni,onsite-only PM model,calculated marker,877,190,1102.0,-0.213
+7b,FCC Ni,onsite-only PM model,calculated marker,897,189,1199.0,-0.201
+7b,FCC Ni,onsite-only PM model,calculated marker,918,187,1301.0,-0.176
+7b,FCC Ni,onsite-only PM model,calculated marker,938,186,1398.0,-0.163
+7b,FCC Ni,onsite-only PM model,calculated marker,959,185,1500.0,-0.15
+7b,FCC Ni,onsite-only PM model,calculated marker,980,184,1602.0,-0.138
+8,FCC Ni,bulk,calculated curve,240,217.5,0.424,24.4
+8,FCC Ni,bulk,calculated curve,246,210.5,0.45,28.8
+8,FCC Ni,bulk,calculated curve,252,203.5,0.476,33.1
+8,FCC Ni,bulk,calculated curve,264,184.0,0.529,45.3
+8,FCC Ni,bulk,calculated curve,270,173.5,0.556,51.9
+8,FCC Ni,bulk,calculated curve,276,162.5,0.582,58.8
+8,FCC Ni,bulk,calculated curve,282,147.5,0.609,68.1
+8,FCC Ni,bulk,calculated curve,288,131.5,0.635,78.1
+8,FCC Ni,bulk,calculated curve,294,113.0,0.662,89.7
+8,FCC Ni,bulk,calculated curve,300,98.5,0.688,98.8
+8,FCC Ni,bulk,calculated curve,306,76.0,0.715,112.8
+8,FCC Fe,bulk,calculated curve,286,137.0,0.626,74.7
+8,FCC Fe,bulk,calculated curve,292,123.5,0.653,83.1
+8,FCC Fe,bulk,calculated curve,310,60.0,0.732,122.8
+8,FCC Fe,bulk,calculated curve,316,34.5,0.759,138.8
+8,FCC Fe,bulk,calculated curve,322,290.0,0.785,-20.9
+8,FCC Fe,bulk,calculated curve,328,291.5,0.812,-21.9
+8,FCC Fe,bulk,calculated curve,340,296.0,0.865,-24.7
+8,FCC Fe,bulk,calculated curve,346,298.0,0.891,-25.9
+8,FCC Fe,bulk,calculated curve,358,303.5,0.944,-29.4
+8,FCC Fe,bulk,calculated curve,364,305.0,0.971,-30.3
+8,FCC Fe,bulk,calculated curve,382,311.0,1.05,-34.1
+8,FCC Fe,bulk,calculated curve,388,313.0,1.076,-35.3
+8,FCC Fe,bulk,calculated curve,406,320.0,1.156,-39.7
+8,FCC Fe,bulk,calculated curve,424,326.0,1.235,-43.4
+8,FCC Fe,bulk,calculated curve,430,328.0,1.262,-44.7
+8,FCC Fe,bulk,calculated curve,448,333.0,1.341,-47.8
+8,FCC Fe,bulk,calculated curve,454,335.0,1.368,-49.1
+8,FCC Fe,bulk,calculated curve,466,339.0,1.421,-51.6
+8,FCC Fe,bulk,calculated curve,472,341.0,1.447,-52.8
+8,FCC Fe,bulk,calculated curve,490,345.0,1.526,-55.3
+8,FCC Fe,bulk,calculated curve,496,345.5,1.553,-55.6
+8,FCC Fe,bulk,calculated curve,514,348.0,1.632,-57.2
+8,FCC Fe,bulk,calculated curve,520,349.0,1.659,-57.8
+8,FCC Fe,bulk,calculated curve,532,350.0,1.712,-58.4
+8,FCC Fe,bulk,calculated curve,538,350.0,1.738,-58.4
+8,FCC Fe,bulk,calculated curve,556,350.0,1.818,-58.4
+8,FCC Fe,bulk,calculated curve,562,349.0,1.844,-57.8
+8,FCC Fe,bulk,calculated curve,580,346.0,1.924,-55.9
+8,FCC Fe,bulk,calculated curve,586,345.5,1.95,-55.6
+8,FCC Fe,bulk,calculated curve,604,339.0,2.029,-51.6
+8,FCC Fe,bulk,calculated curve,622,332.0,2.109,-47.2
+8,FCC Fe,bulk,calculated curve,640,322.0,2.188,-40.9
+8,FCC Fe,bulk,calculated curve,646,319.5,2.215,-39.4
+8,FCC Fe,bulk,calculated curve,658,309.0,2.268,-32.8
+8,FCC Fe,bulk,calculated curve,664,305.5,2.294,-30.6
+8,FCC Fe,bulk,calculated curve,676,292.5,2.347,-22.5
+8,FCC Fe,bulk,calculated curve,688,280.0,2.4,-14.7
+8,FCC Fe,bulk,calculated curve,694,274.0,2.426,-10.9
+8,FCC Fe,bulk,calculated curve,706,259.0,2.479,-1.6
+8,FCC Fe,bulk,calculated curve,718,242.0,2.532,9.1
+8,FCC Fe,bulk,calculated curve,730,224.0,2.585,20.3
+8,FCC Fe,bulk,calculated curve,742,204.0,2.638,32.8
+8,FCC Fe,bulk,calculated curve,754,181.5,2.691,46.9
+8,FCC Fe,bulk,calculated curve,760,167.0,2.718,55.9
+8,FCC Fe,bulk,calculated curve,772,144.0,2.771,70.3
+8,FCC Fe,bulk,calculated curve,778,126.5,2.797,81.2
+8,FCC Fe,bulk,calculated curve,784,122.5,2.824,83.8
+8,FCC Fe,bulk,calculated curve,790,102.5,2.85,96.2
+8,FCC Fe,bulk,calculated curve,796,84.0,2.876,107.8
+8,FCC Fe,bulk,calculated curve,808,58.5,2.929,123.8
+8,FCC Ni,first vacancy shell,calculated curve,204,245.0,0.265,7.2
+8,FCC Ni,first vacancy shell,calculated curve,210,243.0,0.291,8.4
+8,FCC Ni,first vacancy shell,calculated curve,216,239.5,0.318,10.6
+8,FCC Ni,first vacancy shell,calculated curve,222,235.5,0.344,13.1
+8,FCC Ni,first vacancy shell,calculated curve,228,231.5,0.371,15.6
+8,FCC Ni,first vacancy shell,calculated curve,234,227.5,0.397,18.1
+8,FCC Ni,first vacancy shell,calculated curve,240,220.5,0.424,22.5
+8,FCC Ni,first vacancy shell,calculated curve,246,213.5,0.45,26.9
+8,FCC Ni,first vacancy shell,calculated curve,252,207.5,0.476,30.6
+8,FCC Ni,first vacancy shell,calculated curve,258,199.5,0.503,35.6
+8,FCC Ni,first vacancy shell,calculated curve,264,189.0,0.529,42.2
+8,FCC Ni,first vacancy shell,calculated curve,270,179.0,0.556,48.4
+8,FCC Ni,first vacancy shell,calculated curve,276,168.5,0.582,55.0
+8,FCC Ni,first vacancy shell,calculated curve,282,156.0,0.609,62.8
+8,FCC Ni,first vacancy shell,calculated curve,288,140.0,0.635,72.8
+8,FCC Ni,first vacancy shell,calculated curve,294,125.0,0.662,82.2
+8,FCC Ni,first vacancy shell,calculated curve,300,109.0,0.688,92.2
+8,FCC Ni,first vacancy shell,calculated curve,306,89.0,0.715,104.7
+8,FCC Ni,first vacancy shell,calculated curve,312,65.0,0.741,119.7
+8,FCC Fe,first vacancy shell,calculated curve,280,160.5,0.6,60.0
+8,FCC Fe,first vacancy shell,calculated curve,286,145.0,0.626,69.7
+8,FCC Fe,first vacancy shell,calculated curve,292,130.0,0.653,79.1
+8,FCC Fe,first vacancy shell,calculated curve,298,113.0,0.679,89.7
+8,FCC Fe,first vacancy shell,calculated curve,310,74.0,0.732,114.1
+8,FCC Fe,first vacancy shell,calculated curve,334,305.5,0.838,-30.6
+8,FCC Fe,first vacancy shell,calculated curve,340,309.0,0.865,-32.8
+8,FCC Fe,first vacancy shell,calculated curve,358,317.5,0.944,-38.1
+8,FCC Fe,first vacancy shell,calculated curve,364,319.5,0.971,-39.4
+8,FCC Fe,first vacancy shell,calculated curve,376,325.5,1.024,-43.1
+8,FCC Fe,first vacancy shell,calculated curve,382,328.5,1.05,-45.0
+8,FCC Fe,first vacancy shell,calculated curve,400,337.0,1.129,-50.3
+8,FCC Fe,first vacancy shell,calculated curve,418,346.0,1.209,-55.9
+8,FCC Fe,first vacancy shell,calculated curve,424,348.5,1.235,-57.5
+8,FCC Fe,first vacancy shell,calculated curve,436,356.0,1.288,-62.2
+8,FCC Fe,first vacancy shell,calculated curve,442,358.0,1.315,-63.4
+8,FCC Fe,first vacancy shell,calculated curve,460,366.0,1.394,-68.4
+8,FCC Fe,first vacancy shell,calculated curve,466,367.5,1.421,-69.4
+8,FCC Fe,first vacancy shell,calculated curve,478,373.5,1.474,-73.1
+8,FCC Fe,first vacancy shell,calculated curve,484,376.0,1.5,-74.7
+8,FCC Fe,first vacancy shell,calculated curve,496,381.5,1.553,-78.1
+8,FCC Fe,first vacancy shell,calculated curve,502,383.0,1.579,-79.1
+8,FCC Fe,first vacancy shell,calculated curve,508,383.5,1.606,-79.4
+8,FCC Fe,first vacancy shell,calculated curve,520,388.0,1.659,-82.2
+8,FCC Fe,first vacancy shell,calculated curve,526,389.0,1.685,-82.8
+8,FCC Fe,first vacancy shell,calculated curve,544,393.0,1.765,-85.3
+8,FCC Fe,first vacancy shell,calculated curve,550,394.5,1.791,-86.2
+8,FCC Fe,first vacancy shell,calculated curve,562,395.5,1.844,-86.9
+8,FCC Fe,first vacancy shell,calculated curve,568,396.0,1.871,-87.2
+8,FCC Fe,first vacancy shell,calculated curve,586,396.0,1.95,-87.2
+8,FCC Fe,first vacancy shell,calculated curve,592,396.0,1.976,-87.2
+8,FCC Fe,first vacancy shell,calculated curve,610,393.0,2.056,-85.3
+8,FCC Fe,first vacancy shell,calculated curve,616,391.5,2.082,-84.4
+8,FCC Fe,first vacancy shell,calculated curve,628,387.5,2.135,-81.9
+8,FCC Fe,first vacancy shell,calculated curve,634,386.0,2.162,-80.9
+8,FCC Fe,first vacancy shell,calculated curve,652,377.0,2.241,-75.3
+8,FCC Fe,first vacancy shell,calculated curve,670,365.0,2.321,-67.8
+8,FCC Fe,first vacancy shell,calculated curve,688,350.5,2.4,-58.8
+8,FCC Fe,first vacancy shell,calculated curve,700,337.5,2.453,-50.6
+8,FCC Fe,first vacancy shell,calculated curve,706,332.0,2.479,-47.2
+8,FCC Fe,first vacancy shell,calculated curve,718,316.5,2.532,-37.5
+8,FCC Fe,first vacancy shell,calculated curve,730,300.5,2.585,-27.5
+8,FCC Fe,first vacancy shell,calculated curve,742,281.0,2.638,-15.3
+8,FCC Fe,first vacancy shell,calculated curve,754,261.5,2.691,-3.1
+8,FCC Fe,first vacancy shell,calculated curve,766,239.0,2.744,10.9
+8,FCC Fe,first vacancy shell,calculated curve,772,224.5,2.771,20.0
+8,FCC Fe,first vacancy shell,calculated curve,778,217.5,2.797,24.4
+8,FCC Fe,first vacancy shell,calculated curve,784,200.5,2.824,35.0
+8,FCC Fe,first vacancy shell,calculated curve,790,183.5,2.85,45.6
+8,FCC Fe,first vacancy shell,calculated curve,796,176.5,2.876,50.0
+8,FCC Fe,first vacancy shell,calculated curve,802,158.5,2.903,61.2
+8,FCC Fe,first vacancy shell,calculated curve,808,140.5,2.929,72.5
+8,FCC Fe,first vacancy shell,calculated curve,814,122.5,2.956,83.8
+8,FCC Ni,second vacancy shell,calculated curve,204,239.5,0.265,10.6
+8,FCC Ni,second vacancy shell,calculated curve,210,236.0,0.291,12.8
+8,FCC Ni,second vacancy shell,calculated curve,216,230.5,0.318,16.2
+8,FCC Ni,second vacancy shell,calculated curve,222,225.5,0.344,19.4
+8,FCC Ni,second vacancy shell,calculated curve,228,219.5,0.371,23.1
+8,FCC Ni,second vacancy shell,calculated curve,234,214.0,0.397,26.6
+8,FCC Ni,second vacancy shell,calculated curve,240,205.0,0.424,32.2
+8,FCC Ni,second vacancy shell,calculated curve,246,195.5,0.45,38.1
+8,FCC Ni,second vacancy shell,calculated curve,252,185.5,0.476,44.4
+8,FCC Ni,second vacancy shell,calculated curve,258,175.5,0.503,50.6
+8,FCC Ni,second vacancy shell,calculated curve,264,161.5,0.529,59.4
+8,FCC Ni,second vacancy shell,calculated curve,270,147.0,0.556,68.4
+8,FCC Ni,second vacancy shell,calculated curve,276,132.5,0.582,77.5
+8,FCC Ni,second vacancy shell,calculated curve,282,113.5,0.609,89.4
+8,FCC Ni,second vacancy shell,calculated curve,288,95.0,0.635,100.9
+8,FCC Ni,second vacancy shell,calculated curve,294,74.0,0.662,114.1
+8,FCC Ni,second vacancy shell,calculated curve,300,53.5,0.688,126.9
+8,FCC Ni,second vacancy shell,calculated curve,306,26.0,0.715,144.1
+8,FCC Fe,second vacancy shell,calculated curve,286,101.5,0.626,96.9
+8,FCC Fe,second vacancy shell,calculated curve,292,80.5,0.653,110.0
+8,FCC Fe,second vacancy shell,calculated curve,316,295.0,0.759,-24.1
+8,FCC Fe,second vacancy shell,calculated curve,322,297.0,0.785,-25.3
+8,FCC Fe,second vacancy shell,calculated curve,340,305.0,0.865,-30.3
+8,FCC Fe,second vacancy shell,calculated curve,346,306.5,0.891,-31.2
+8,FCC Fe,second vacancy shell,calculated curve,358,313.0,0.944,-35.3
+8,FCC Fe,second vacancy shell,calculated curve,364,315.0,0.971,-36.6
+8,FCC Fe,second vacancy shell,calculated curve,376,321.0,1.024,-40.3
+8,FCC Fe,second vacancy shell,calculated curve,382,324.0,1.05,-42.2
+8,FCC Fe,second vacancy shell,calculated curve,400,331.5,1.129,-46.9
+8,FCC Fe,second vacancy shell,calculated curve,406,334.5,1.156,-48.8
+8,FCC Fe,second vacancy shell,calculated curve,418,339.5,1.209,-51.9
+8,FCC Fe,second vacancy shell,calculated curve,424,342.5,1.235,-53.8
+8,FCC Fe,second vacancy shell,calculated curve,442,350.0,1.315,-58.4
+8,FCC Fe,second vacancy shell,calculated curve,448,352.0,1.341,-59.7
+8,FCC Fe,second vacancy shell,calculated curve,460,358.0,1.394,-63.4
+8,FCC Fe,second vacancy shell,calculated curve,466,359.0,1.421,-64.1
+8,FCC Fe,second vacancy shell,calculated curve,484,366.0,1.5,-68.4
+8,FCC Fe,second vacancy shell,calculated curve,490,367.0,1.526,-69.1
+8,FCC Fe,second vacancy shell,calculated curve,502,371.0,1.579,-71.6
+8,FCC Fe,second vacancy shell,calculated curve,508,373.0,1.606,-72.8
+8,FCC Fe,second vacancy shell,calculated curve,526,377.0,1.685,-75.3
+8,FCC Fe,second vacancy shell,calculated curve,532,377.5,1.712,-75.6
+8,FCC Fe,second vacancy shell,calculated curve,544,379.5,1.765,-76.9
+8,FCC Fe,second vacancy shell,calculated curve,550,380.0,1.791,-77.2
+8,FCC Fe,second vacancy shell,calculated curve,556,380.0,1.818,-77.2
+8,FCC Fe,second vacancy shell,calculated curve,568,380.0,1.871,-77.2
+8,FCC Fe,second vacancy shell,calculated curve,574,380.0,1.897,-77.2
+8,FCC Fe,second vacancy shell,calculated curve,592,377.0,1.976,-75.3
+8,FCC Fe,second vacancy shell,calculated curve,598,376.0,2.003,-74.7
+8,FCC Fe,second vacancy shell,calculated curve,610,372.5,2.056,-72.5
+8,FCC Fe,second vacancy shell,calculated curve,616,371.0,2.082,-71.6
+8,FCC Fe,second vacancy shell,calculated curve,634,362.5,2.162,-66.2
+8,FCC Fe,second vacancy shell,calculated curve,640,360.0,2.188,-64.7
+8,FCC Fe,second vacancy shell,calculated curve,652,352.0,2.241,-59.7
+8,FCC Fe,second vacancy shell,calculated curve,658,348.0,2.268,-57.2
+8,FCC Fe,second vacancy shell,calculated curve,670,337.5,2.321,-50.6
+8,FCC Fe,second vacancy shell,calculated curve,676,333.5,2.347,-48.1
+8,FCC Fe,second vacancy shell,calculated curve,688,320.5,2.4,-40.0
+8,FCC Fe,second vacancy shell,calculated curve,700,306.5,2.453,-31.2
+8,FCC Fe,second vacancy shell,calculated curve,706,301.0,2.479,-27.8
+8,FCC Fe,second vacancy shell,calculated curve,712,288.5,2.506,-20.0
+8,FCC Fe,second vacancy shell,calculated curve,718,283.5,2.532,-16.9
+8,FCC Fe,second vacancy shell,calculated curve,730,265.0,2.585,-5.3
+8,FCC Fe,second vacancy shell,calculated curve,736,251.5,2.612,3.1
+8,FCC Fe,second vacancy shell,calculated curve,742,245.0,2.638,7.2
+8,FCC Fe,second vacancy shell,calculated curve,748,232.0,2.665,15.3
+8,FCC Fe,second vacancy shell,calculated curve,754,224.5,2.691,20.0
+8,FCC Fe,second vacancy shell,calculated curve,760,210.0,2.718,29.1
+8,FCC Fe,second vacancy shell,calculated curve,772,185.5,2.771,44.4
+8,FCC Fe,second vacancy shell,calculated curve,778,169.0,2.797,54.7
+8,FCC Fe,second vacancy shell,calculated curve,790,144.5,2.85,70.0
+8,FCC Fe,second vacancy shell,calculated curve,796,126.5,2.876,81.2
+8,FCC Fe,second vacancy shell,calculated curve,802,107.0,2.903,93.4
+8,FCC Fe,second vacancy shell,calculated curve,808,86.5,2.929,106.2
+8,FCC Fe,second vacancy shell,calculated curve,814,80.5,2.956,110.0

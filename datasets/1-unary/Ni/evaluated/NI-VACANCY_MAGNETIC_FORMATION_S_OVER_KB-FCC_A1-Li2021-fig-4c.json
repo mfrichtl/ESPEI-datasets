@@ -1,0 +1,265 @@
+{
+    "disabled": true,
+    "components": [
+        "NI",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_MAGNETIC_FORMATION_S_OVER_KB",
+    "conditions": {
+        "P": -1,
+        "T": [
+            132,
+            175,
+            307,
+            351,
+            395,
+            438,
+            482,
+            526,
+            570,
+            592,
+            640,
+            658,
+            662,
+            701,
+            745,
+            789,
+            833,
+            877,
+            921,
+            964,
+            991,
+            1008,
+            1013,
+            1074,
+            1096,
+            1140,
+            1184,
+            1227,
+            1271,
+            1315,
+            1359,
+            1403,
+            1578,
+            1622,
+            1666,
+            1692
+        ],
+        "X_NI": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                -0.052
+            ],
+            [
+                -0.069
+            ],
+            [
+                -0.061
+            ],
+            [
+                -0.017
+            ],
+            [
+                -0.017
+            ],
+            [
+                -0.017
+            ],
+            [
+                -0.017
+            ],
+            [
+                -0.052
+            ],
+            [
+                -0.165
+            ],
+            [
+                -0.32
+            ],
+            [
+                -1.117
+            ],
+            [
+                -0.961
+            ],
+            [
+                -0.909
+            ],
+            [
+                -0.571
+            ],
+            [
+                -0.459
+            ],
+            [
+                -0.398
+            ],
+            [
+                -0.346
+            ],
+            [
+                -0.32
+            ],
+            [
+                -0.294
+            ],
+            [
+                -0.286
+            ],
+            [
+                -0.268
+            ],
+            [
+                -0.26
+            ],
+            [
+                -0.26
+            ],
+            [
+                -0.242
+            ],
+            [
+                -0.242
+            ],
+            [
+                -0.225
+            ],
+            [
+                -0.208
+            ],
+            [
+                -0.208
+            ],
+            [
+                -0.182
+            ],
+            [
+                -0.156
+            ],
+            [
+                -0.139
+            ],
+            [
+                -0.165
+            ],
+            [
+                -0.139
+            ],
+            [
+                -0.113
+            ],
+            [
+                -0.113
+            ],
+            [
+                -0.113
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Fig. 4c, p. 104406-6 (PDF p. 6)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "k_B/event",
+        "system": "Pure FCC Ni; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-FCC-Ni-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-figure-pixels.csv",
+        "axis_calibration": "source-data/Li2021-axis-calibration.csv",
+        "csv_lines": [
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425
+        ],
+        "series_slices": {
+            "GH complete": [
+                0,
+                36
+            ]
+        },
+        "abscissa": "T in K",
+        "abscissa_values": [
+            132.0,
+            175.0,
+            307.0,
+            351.0,
+            395.0,
+            438.0,
+            482.0,
+            526.0,
+            570.0,
+            592.0,
+            640.0,
+            658.0,
+            662.0,
+            701.0,
+            745.0,
+            789.0,
+            833.0,
+            877.0,
+            921.0,
+            964.0,
+            991.0,
+            1008.0,
+            1013.0,
+            1074.0,
+            1096.0,
+            1140.0,
+            1184.0,
+            1227.0,
+            1271.0,
+            1315.0,
+            1359.0,
+            1403.0,
+            1578.0,
+            1622.0,
+            1666.0,
+            1692.0
+        ],
+        "reference_convention": "Magnetic entropy difference on the bulk-atom reservoir basis",
+        "digitization_note": "Sampled calculated figure; neither interpolation nor an independent observation set."
+    }
+}

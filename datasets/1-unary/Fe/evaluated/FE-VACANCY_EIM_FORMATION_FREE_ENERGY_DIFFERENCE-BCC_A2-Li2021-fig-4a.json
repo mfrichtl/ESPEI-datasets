@@ -1,0 +1,307 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_EIM_FORMATION_FREE_ENERGY_DIFFERENCE",
+    "conditions": {
+        "P": -1,
+        "T": [
+            88,
+            132,
+            175,
+            184,
+            245,
+            263,
+            307,
+            351,
+            395,
+            438,
+            482,
+            526,
+            570,
+            592,
+            640,
+            658,
+            662,
+            701,
+            745,
+            789,
+            833,
+            877,
+            921,
+            964,
+            991,
+            1008,
+            1013,
+            1074,
+            1096,
+            1140,
+            1184,
+            1227,
+            1271,
+            1315,
+            1359,
+            1403,
+            1447,
+            1490,
+            1534,
+            1578,
+            1622,
+            1666,
+            1692
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.001
+            ],
+            [
+                0.001
+            ],
+            [
+                0.001
+            ],
+            [
+                0.001
+            ],
+            [
+                0.002
+            ],
+            [
+                0.002
+            ],
+            [
+                0.003
+            ],
+            [
+                0.004
+            ],
+            [
+                0.002
+            ],
+            [
+                -0.003
+            ],
+            [
+                -0.008
+            ],
+            [
+                -0.012
+            ],
+            [
+                -0.016
+            ],
+            [
+                -0.018
+            ],
+            [
+                -0.024
+            ],
+            [
+                -0.026
+            ],
+            [
+                -0.026
+            ],
+            [
+                -0.031
+            ],
+            [
+                -0.038
+            ],
+            [
+                -0.046
+            ],
+            [
+                -0.055
+            ],
+            [
+                -0.066
+            ],
+            [
+                -0.079
+            ],
+            [
+                -0.097
+            ],
+            [
+                -0.108
+            ],
+            [
+                -0.119
+            ],
+            [
+                -0.122
+            ],
+            [
+                -0.155
+            ],
+            [
+                -0.161
+            ],
+            [
+                -0.166
+            ],
+            [
+                -0.169
+            ],
+            [
+                -0.171
+            ],
+            [
+                -0.171
+            ],
+            [
+                -0.171
+            ],
+            [
+                -0.171
+            ],
+            [
+                -0.171
+            ],
+            [
+                -0.171
+            ],
+            [
+                -0.17
+            ],
+            [
+                -0.17
+            ],
+            [
+                -0.169
+            ],
+            [
+                -0.168
+            ],
+            [
+                -0.167
+            ],
+            [
+                -0.168
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Fig. 4a, p. 104406-6 (PDF p. 6)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "eV/event",
+        "system": "Pure BCC Fe; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-BCC-Fe-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-figure-pixels.csv",
+        "axis_calibration": "source-data/Li2021-axis-calibration.csv",
+        "csv_lines": [
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            548,
+            549,
+            550,
+            551,
+            552,
+            553,
+            554,
+            555
+        ],
+        "series_slices": {
+            "GH complete": [
+                0,
+                43
+            ]
+        },
+        "abscissa": "T in K",
+        "abscissa_values": [
+            88.0,
+            132.0,
+            175.0,
+            184.0,
+            245.0,
+            263.0,
+            307.0,
+            351.0,
+            395.0,
+            438.0,
+            482.0,
+            526.0,
+            570.0,
+            592.0,
+            640.0,
+            658.0,
+            662.0,
+            701.0,
+            745.0,
+            789.0,
+            833.0,
+            877.0,
+            921.0,
+            964.0,
+            991.0,
+            1008.0,
+            1013.0,
+            1074.0,
+            1096.0,
+            1140.0,
+            1184.0,
+            1227.0,
+            1271.0,
+            1315.0,
+            1359.0,
+            1403.0,
+            1447.0,
+            1490.0,
+            1534.0,
+            1578.0,
+            1622.0,
+            1666.0,
+            1692.0
+        ],
+        "reference_convention": "Relative to the collinear ground-state values stated in Fig. 4 caption",
+        "digitization_note": "Sampled calculated figure; neither interpolation nor an independent observation set."
+    }
+}

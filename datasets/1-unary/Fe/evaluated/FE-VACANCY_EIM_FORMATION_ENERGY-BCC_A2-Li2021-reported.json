@@ -1,0 +1,57 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_EIM_FORMATION_ENERGY",
+    "conditions": {
+        "P": -1,
+        "T": [
+            0,
+            1500
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                2.2
+            ],
+            [
+                2.0
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Table IV (p. 104406-6, PDF p. 6)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "eV/event",
+        "system": "Pure BCC Fe; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-BCC-Fe-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-calculated-values.csv",
+        "csv_lines": [
+            32,
+            33
+        ],
+        "states": [
+            "FM",
+            "PM"
+        ],
+        "models": [
+            "GH",
+            "GH"
+        ],
+        "reference_convention": "See the per-row quantity, method and phase in the transcription. Defect energy and free-energy terms transfer the removed atom to bulk at the same state, excluding site mixing. A -1 condition is an index placeholder only.",
+        "approximate_zero_rows": []
+    }
+}

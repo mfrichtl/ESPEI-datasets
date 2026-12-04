@@ -1,0 +1,125 @@
+{
+    "disabled": true,
+    "components": [
+        "NI",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_ENERGY_DIFFERENCE",
+    "conditions": {
+        "P": -1,
+        "T": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "X_NI": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                -0.017
+            ],
+            [
+                -0.003
+            ],
+            [
+                -0.008
+            ],
+            [
+                0.042
+            ],
+            [
+                -0.017
+            ],
+            [
+                0.132
+            ],
+            [
+                0.107
+            ],
+            [
+                0.104
+            ],
+            [
+                -0.048
+            ],
+            [
+                -0.197
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Fig. 3a, p. 104406-5 (PDF p. 5)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "eV/event",
+        "system": "Pure FCC Ni; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-FCC-Ni-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-figure-pixels.csv",
+        "axis_calibration": "source-data/Li2021-axis-calibration.csv",
+        "csv_lines": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+        ],
+        "series_slices": {
+            "FM": [
+                0,
+                3
+            ],
+            "AFS": [
+                3,
+                5
+            ],
+            "AFD": [
+                5,
+                6
+            ],
+            "mSQS": [
+                6,
+                8
+            ],
+            "Z1": [
+                8,
+                10
+            ]
+        },
+        "abscissa": "constrained local moment in mu_B",
+        "abscissa_values": [
+            0.299,
+            0.649,
+            0.903,
+            0.59,
+            0.895,
+            0.938,
+            0.593,
+            0.916,
+            0.585,
+            0.932
+        ],
+        "reference_convention": "Collinear ground state FM FCC Ni, 1.43 eV/event",
+        "digitization_note": "Sampled calculated figure; neither interpolation nor an independent observation set."
+    }
+}

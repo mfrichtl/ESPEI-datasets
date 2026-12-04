@@ -1,0 +1,239 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "BULK_MAGNETIC_STATE_ENERGY_DIFFERENCE",
+    "conditions": {
+        "P": -1,
+        "T": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.08
+            ],
+            [
+                0.078
+            ],
+            [
+                0.073
+            ],
+            [
+                0.066
+            ],
+            [
+                0.056
+            ],
+            [
+                0.045
+            ],
+            [
+                0.033
+            ],
+            [
+                0.019
+            ],
+            [
+                0.008
+            ],
+            [
+                0.001
+            ],
+            [
+                0.002
+            ],
+            [
+                0.014
+            ],
+            [
+                0.043
+            ],
+            [
+                0.097
+            ],
+            [
+                0.186
+            ],
+            [
+                0.104
+            ],
+            [
+                0.101
+            ],
+            [
+                0.096
+            ],
+            [
+                0.089
+            ],
+            [
+                0.079
+            ],
+            [
+                0.068
+            ],
+            [
+                0.056
+            ],
+            [
+                0.044
+            ],
+            [
+                0.032
+            ],
+            [
+                0.02
+            ],
+            [
+                0.011
+            ],
+            [
+                0.004
+            ],
+            [
+                0.002
+            ],
+            [
+                0.002
+            ],
+            [
+                0.009
+            ],
+            [
+                0.023
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Fig. 1, p. 104406-4 (PDF p. 4)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "eV/atom",
+        "system": "Pure FCC Fe; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-FCC-Fe-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-figure-pixels.csv",
+        "axis_calibration": "source-data/Li2021-axis-calibration.csv",
+        "csv_lines": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+        ],
+        "series_slices": {
+            "AFD DFT": [
+                0,
+                15
+            ],
+            "AFD EIM": [
+                15,
+                31
+            ]
+        },
+        "abscissa": "constrained local moment in mu_B/atom",
+        "abscissa_values": [
+            0.198,
+            0.393,
+            0.593,
+            0.788,
+            0.983,
+            1.178,
+            1.379,
+            1.574,
+            1.769,
+            1.969,
+            2.164,
+            2.359,
+            2.554,
+            2.755,
+            2.95,
+            0.098,
+            0.256,
+            0.414,
+            0.572,
+            0.73,
+            0.888,
+            1.047,
+            1.205,
+            1.363,
+            1.521,
+            1.679,
+            1.837,
+            1.996,
+            2.154,
+            2.312,
+            2.47
+        ],
+        "reference_convention": "AFD FCC Fe with the equilibrium moment",
+        "digitization_note": "Sampled calculated figure; neither interpolation nor an independent observation set."
+    }
+}

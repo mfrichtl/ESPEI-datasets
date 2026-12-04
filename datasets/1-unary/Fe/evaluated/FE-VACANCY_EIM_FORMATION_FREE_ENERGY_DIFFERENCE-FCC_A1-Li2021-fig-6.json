@@ -1,0 +1,253 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_EIM_FORMATION_FREE_ENERGY_DIFFERENCE",
+    "conditions": {
+        "P": -1,
+        "T": [
+            122,
+            144,
+            169,
+            191,
+            213,
+            239,
+            286,
+            334,
+            384,
+            432,
+            479,
+            526,
+            574,
+            625,
+            672,
+            716,
+            767,
+            814,
+            862,
+            909,
+            960,
+            1007,
+            1055,
+            1102,
+            1149,
+            1197,
+            1247,
+            1292,
+            1342,
+            1390,
+            1437,
+            1485,
+            1532,
+            1579
+        ],
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                -0.007
+            ],
+            [
+                -0.01
+            ],
+            [
+                -0.015
+            ],
+            [
+                -0.02
+            ],
+            [
+                -0.025
+            ],
+            [
+                -0.035
+            ],
+            [
+                -0.035
+            ],
+            [
+                -0.037
+            ],
+            [
+                -0.037
+            ],
+            [
+                -0.037
+            ],
+            [
+                -0.039
+            ],
+            [
+                -0.039
+            ],
+            [
+                -0.039
+            ],
+            [
+                -0.04
+            ],
+            [
+                -0.04
+            ],
+            [
+                -0.04
+            ],
+            [
+                -0.04
+            ],
+            [
+                -0.041
+            ],
+            [
+                -0.041
+            ],
+            [
+                -0.041
+            ],
+            [
+                -0.041
+            ],
+            [
+                -0.041
+            ],
+            [
+                -0.042
+            ],
+            [
+                -0.042
+            ],
+            [
+                -0.042
+            ],
+            [
+                -0.042
+            ],
+            [
+                -0.043
+            ],
+            [
+                -0.043
+            ],
+            [
+                -0.043
+            ],
+            [
+                -0.043
+            ],
+            [
+                -0.043
+            ],
+            [
+                -0.043
+            ],
+            [
+                -0.043
+            ],
+            [
+                -0.043
+            ]
+        ]
+    ],
+    "bibtex": "LiFuSchneider2021VacancyMagnetism",
+    "reference": "Li et al. (2021), Fig. 6, p. 104406-7 (PDF p. 7)",
+    "comments": "Calculated comparison; no supported stock ESPEI likelihood for this observable and configuration.",
+    "source": {
+        "doi": "10.1103/PhysRevB.104.104406",
+        "snapshot_sha256": "602b27a045ccb5e46e5bf4005a135dcfb87e369b530f595687c4c31941faf2ed",
+        "audit": "source-data/Li2021-magnetic-vacancies.md",
+        "units": "eV/event",
+        "system": "Pure FCC Fe; no numerical equilibrium pressure in the source.",
+        "evidence_group": "Li2021-FCC-Fe-DFT-and-EIM-shared",
+        "transcription": "source-data/Li2021-figure-pixels.csv",
+        "axis_calibration": "source-data/Li2021-axis-calibration.csv",
+        "csv_lines": [
+            769,
+            770,
+            771,
+            772,
+            773,
+            774,
+            775,
+            776,
+            777,
+            778,
+            779,
+            780,
+            781,
+            782,
+            783,
+            784,
+            785,
+            786,
+            787,
+            788,
+            789,
+            790,
+            791,
+            792,
+            793,
+            794,
+            795,
+            796,
+            797,
+            798,
+            799,
+            800,
+            801,
+            802
+        ],
+        "series_slices": {
+            "CH temperature rescaled": [
+                0,
+                34
+            ]
+        },
+        "abscissa": "rescaled T in K",
+        "abscissa_values": [
+            122.0,
+            144.0,
+            169.0,
+            191.0,
+            213.0,
+            239.0,
+            286.0,
+            334.0,
+            384.0,
+            432.0,
+            479.0,
+            526.0,
+            574.0,
+            625.0,
+            672.0,
+            716.0,
+            767.0,
+            814.0,
+            862.0,
+            909.0,
+            960.0,
+            1007.0,
+            1055.0,
+            1102.0,
+            1149.0,
+            1197.0,
+            1247.0,
+            1292.0,
+            1342.0,
+            1390.0,
+            1437.0,
+            1485.0,
+            1532.0,
+            1579.0
+        ],
+        "reference_convention": "Relative to EIM ground state; CH axis scaled to corresponding GH transition",
+        "digitization_note": "Sampled calculated figure; neither interpolation nor an independent observation set. The reported CH temperatures are plot coordinates after rescaling, not simulation temperatures."
+    }
+}

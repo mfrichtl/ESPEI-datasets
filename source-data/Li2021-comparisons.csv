@@ -1,0 +1,30 @@
+locator,system,state,quantity,references,value_as_printed,plus_minus,units,qualification
+Table I,FCC Fe,Noncol-AF,bulk energy difference,55,-2,,meV/atom,previous model; AFD reference
+Table I,FCC Fe,AFD,bulk energy difference,55,0,,meV/atom,previous model; AFD reference
+Table I,FCC Fe,AFS,bulk energy difference,55,0,,meV/atom,previous model; AFD reference
+Table I,FCC Fe,FM,bulk energy difference,55,32,,meV/atom,previous model; AFD reference
+Table I,FCC Fe,NM,bulk energy difference,55,51,,meV/atom,previous model; AFD reference
+Table II,BCC Fe,Curie,transition temperature,38,1044,,K,
+Table II,FCC Fe,Neel,transition temperature,37,67,,K,50–60 nm Fe precipitates in Cu at ambient pressure per primary abstract; not bulk Fe
+Table II,FCC Ni,Curie,transition temperature,38,627,,K,
+Table IV,BCC Fe,FM,vacancy formation energy,18–23 and 92,1.95–2.24,,eV/event,range across other calculations
+Table IV,BCC Fe,PM,vacancy formation energy,19–23,1.54–1.98,,eV/event,range across other calculations
+Table IV,FCC Fe,AFD,vacancy formation energy,93,1.82,,eV/event,other calculation
+Table IV,FCC Fe,PM,vacancy formation energy,62,1.86,,eV/event,other calculation
+Table IV,FCC Ni,FM,vacancy formation energy,39,1.43,,eV/event,other calculation
+Table IV,BCC Fe,FM,vacancy formation energy,96,2.0,0.2,eV/event,De Schepper fully ordered extrapolated limit
+Table IV,BCC Fe,PM,vacancy formation energy,96,1.79,0.1,eV/event,De Schepper paramagnetic alpha
+Table IV,BCC Fe,FM,vacancy formation energy,97,1.81,0.1,eV/event,review; recover original
+Table IV,BCC Fe,PM,vacancy formation energy,97,1.74,0.1,eV/event,review; recover original
+Table IV,BCC Fe,FM,vacancy formation energy,29,1.60,0.15,eV/event,Schaefer magnetic extrapolation
+Table IV,BCC Fe,PM,vacancy formation energy,29,1.53,0.15,eV/event,Schaefer joint alpha plus delta
+Table IV,FCC Fe,PM,vacancy formation energy,33,1.40,0.15,eV/event,Matter angular correlation reduction
+Table IV,FCC Fe,PM,vacancy formation energy,32,1.7,0.2,eV/event,Kim–Buyers
+Table IV,FCC Fe,PM,vacancy formation energy,30,1.83,0.14,eV/event,Schulte Doppler reduction
+Table IV,FCC Ni,PM,vacancy formation energy,36,1.73,0.07,eV/event,Wolff et al.
+Table IV,FCC Ni,PM,vacancy formation energy,35,1.7,0.1,eV/event,Troev et al.; same citation as row below
+Table IV,FCC Ni,PM,vacancy formation energy,35,1.6,0.1,eV/event,Troev et al.; independence unresolved
+Table IV,FCC Ni,PM,vacancy formation energy,98,1.56,0.04,eV/event,Scholz reduction; overlaps Fig. 5
+Sec IV B,FCC Ni,,lattice parameter,95,3.52,,angstrom,experimental compilation
+Sec IV C 1,FCC Ni,PM,vacancy formation energy,6,1.79,,eV/event,Landolt-Bornstein evaluation
+Sec IV C 1,FCC Ni,PM,vacancy formation entropy,98,3.3,0.5,k_B/event,Scholz total inferred entropy; overlaps Fig. 5

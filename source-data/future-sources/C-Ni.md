@@ -2,6 +2,7 @@
 
 ## Open
 
+- [ ] [Wolff et al. (1997)](https://doi.org/10.1016/S1359-6454%2897%2900112-2) — [Li ref. 36](../Li2021-magnetic-vacancies.md#citation-and-overlap-audit), primary vacancy formation in α-Ni–C. Separate measured carbon content, trap model and annealing conditions from the [unary Ni](Ni.md#thermal-vacancies) series reused by Li.
 - [ ] Smith (1960), *Trans. Metall. Soc. AIME* **218**, 62 — Bradley Ch. VI and Table 6.4; obtain original Ni and [Fe–Ni–C](C-Fe-Ni.md) rows and iron-standard assays. Do not treat Bradley's revised activities as new observations.
 - [ ] Wada–Wada–Elliott–Chipman (1971), *Metall. Trans.* **2**, 2199 — Bradley Tables 6.2–6.3 and Ch. X; separate primary gas-based and graphite solubility measurements, verify the gas-reference discrepancy, and cross-link the [Fe–Ni–C](C-Fe-Ni.md) rows.
 - [ ] [Dunn–McLellan–Oates (1968)](https://ntrs.nasa.gov/citations/19690032071) — Bradley Table 6.5 and Ohtani Table 1/Fig. 12; verify the original vapor-transport graphite-solubility series and distinguish measured saturation from Bradley's inferred activity coefficients. Also covers [Co](C-Co.md#open).
