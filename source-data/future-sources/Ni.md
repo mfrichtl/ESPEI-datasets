@@ -1,5 +1,10 @@
 # Ni — source checklist
 
+- [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — five Table 3 Ni drops verified; Fig. 3 open circles replot Barth. See [Fe](Fe.md), [V](V.md) and [Nb](Nb.md) for distinct samples.
+- [ ] [Barth et al. (1993)](https://doi.org/10.1016/0022-3093(93)90205-C) — Schaefers [15]; primary [Fe](Fe.md)/Ni drops with a separate calorimeter. Audit the Fig. 3 markers and Table 1 reductions against legacy records. Do not reuse Schaefers’s replot as new evidence.
+- [ ] Barin (1989), *Thermochemical Data of Pure Substances* — Schaefers [35], Fig. 3 and Eq. 41, evaluated Ni/[Fe](Fe.md) comparator. Audit the melting anchor and primary-data overlap.
+- [ ] Schaefers (1993), TU Berlin dissertation — Schaefers [36], locate calibration runs behind ±5% and check duplicate Ni drops; see [Fe](Fe.md).
+
 - [ ] [Morris et al. (1966), optical calibration discussion](../Morris1966-iron-drop-enthalpy.md#specimens-calibration-and-reference) — 1725 K was the adopted Ni freezing point for the instrument, with no raw Ni freezing traces or reference scale specified. Trace the fixed-point standard if needed for a historical temperature-scale comparison; this is not an independent Ni melting observation.
 
 - [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Ni linear expansion and Curie-region comparator. Separate the [Au](Au.md), [Al](Al.md), [Cu](Cu.md) and [Fe](Fe.md) measurements, and distinguish reference length from a fitted thermal coefficient.

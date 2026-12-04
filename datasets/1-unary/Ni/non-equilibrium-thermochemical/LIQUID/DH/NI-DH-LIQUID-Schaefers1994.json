@@ -12,5 +12,15 @@
 	},
   "output": "DH",
   "values":   [[[52610.8], [54386.7], [57749.4], [62388.1], [71509.1]]],
-  "reference": "Schafers1994"
+  "reference": "Schaefers et al. (1995), Table 3, measured Ni liquid drops",
+  "bibtex": "Schaefers_1995_Enthalp-measure-underco",
+  "comments": "Four undercooled liquid drops and one above the adopted 1726 K fixed point. Fig. 3 separately replots Barth et al. and Barin. Pressure nominal.",
+  "source": {
+    "locator": "Table 3 and Fig. 3, p. 88 (PDF p. 6); Eq. 39 and §2.6",
+    "transcription": "source-data/Schaefers1995-table-3.csv",
+    "basis": "H(liquid Ni,T) − H(FCC Ni,298 K), J/mol Ni",
+    "reference_phase": "FCC_A1",
+    "reference_temperature_K": 298,
+    "reported_relative_accuracy": 0.05
+  }
 }

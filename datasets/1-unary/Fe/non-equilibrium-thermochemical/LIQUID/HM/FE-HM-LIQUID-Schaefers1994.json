@@ -22,5 +22,17 @@
  [76969.2],
  [81876.5]]
 	],
-  "reference": "Schafers1994"
+  "reference": "Schaefers et al. (1995), Table 3, measured Fe liquid drops",
+  "bibtex": "Schaefers_1995_Enthalp-measure-underco",
+  "comments": "First six drops are undercooled liquid. The last three are above the paper's adopted 1809 K fixed point. Figure 4 also replots Barth et al. and a Barin curve; neither is included. The paper reports ±5% accuracy overall, not pointwise uncertainties. Pressure is nominal; levitation uses circulating inert gas.",
+  "source": {
+    "locator": "Table 3 and Fig. 4, p. 88 (PDF p. 6); Eq. 39 and §2.6",
+    "transcription": "source-data/Schaefers1995-table-3.csv",
+    "snapshot_sha256": "60ea7e2e6c5889b2fa1b406fff95ea488cde8e933c0957afb6246c50953f1d0a",
+    "basis": "H(liquid Fe,T) − H(alpha-Fe,298 K), J/mol Fe",
+    "reference_phase": "BCC_A2",
+    "reference_temperature_K": 298,
+    "reference_note": "Eq. 39 and Fig. 4 label 298 K; Eq. 13 uses 298.15 K for the small calorimeter correction.",
+    "reported_relative_accuracy": 0.05
+  }
 }

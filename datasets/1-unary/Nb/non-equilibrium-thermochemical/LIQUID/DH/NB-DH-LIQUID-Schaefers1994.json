@@ -18,8 +18,18 @@
  [105065.2],
  [105277.9],
  [104267.5],
- [106293.4],
+  [106593.4],
  [112907.9]]
 	],
-  "reference": "Schafers1994"
+  "reference": "Schaefers et al. (1995), Table 3, measured Nb liquid drops",
+  "bibtex": "Schaefers_1995_Enthalp-measure-underco",
+  "comments": "Seven undercooled liquid drops and one above the adopted 2740 K fixed point. The Betz–Frohberg curve is a comparator. Pressure nominal.",
+  "source": {
+    "locator": "Table 3, p. 88 (PDF p. 6), and Fig. 6, p. 89; Eq. 39 and §2.6",
+    "transcription": "source-data/Schaefers1995-table-3.csv",
+    "basis": "H(liquid Nb,T) − H(BCC Nb,298 K), J/mol Nb",
+    "reference_phase": "BCC_A2",
+    "reference_temperature_K": 298,
+    "reported_relative_accuracy": 0.05
+  }
 }

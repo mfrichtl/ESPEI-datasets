@@ -25,5 +25,15 @@
  [90411.8],
  [93254.3]]
 	],
-  "reference": "Schafers1994"
+  "reference": "Schaefers et al. (1995), Table 3, measured V liquid drops",
+  "bibtex": "Schaefers_1995_Enthalp-measure-underco",
+  "comments": "Nine undercooled liquid drops and three above the adopted 2183 K fixed point. The Lin–Frohberg curve is a comparator. Pressure nominal.",
+  "source": {
+    "locator": "Table 3, p. 88 (PDF p. 6), and Fig. 5, p. 89; Eq. 39 and §2.6",
+    "transcription": "source-data/Schaefers1995-table-3.csv",
+    "basis": "H(liquid V,T) − H(BCC V,298 K), J/mol V",
+    "reference_phase": "BCC_A2",
+    "reference_temperature_K": 298,
+    "reported_relative_accuracy": 0.05
+  }
 }

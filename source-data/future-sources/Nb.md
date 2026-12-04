@@ -1,5 +1,10 @@
 # Nb — source checklist
 
+- [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — eight primary Nb liquid drops verified and the 2739 K transcription corrected; Fig. 6 line is from Betz–Frohberg. See [Fe](Fe.md), [Ni](Ni.md) and [V](V.md).
+- [ ] Betz–Frohberg (1980), *Z. Metallkd.* **71**, 451–455 — Schaefers [17] / Arblaster [54], primary solid/liquid Nb levitation data behind Fig. 6 and Eq. 44. Check the original reference temperature, calibration and line extrapolation.
+- [ ] [Arblaster (2017)](https://doi.org/10.1007/s11669-017-0557-4) — evaluated Nb source guide citing the Schaefers [65] and Betz–Frohberg [54] drops; trace shared primary values before scoring.
+- [ ] Schaefers (1993), TU Berlin dissertation — Schaefers [36], recover Nb calibration/replicate information and avoid double counting; see [Fe](Fe.md).
+
 - [x] [Maier et al. (1978)](../Maier1978-bcc-positron-annihilation.md) — Fig. 4 wing observations and drawn caps plus the conditional 2.0 eV estimate archived disabled. Compare with the 1979 scan before treating it as independent. Companion [Fe](Fe.md#thermal-vacancies), [Ta](Ta.md), and [W](W.md) measurements use separate hosts.
 - [ ] [Schultz (1974)](https://doi.org/10.1016/0036-9748%2874%2990029-5) — [Maier ref. 2](../Maier1978-bcc-positron-annihilation.md#citation-and-overlap-audit), BCC vacancy-migration/recovery guide. Trace the primary Nb recovery and irradiation studies and separate them from equilibrium formation.
 - [ ] N. L. Peterson (1968), “Diffusion in Metals,” *Solid State Physics* **22**, 409–512 — Maier [1], secondary tracer-diffusion guide. Check the original Nb temperature ranges and diffusivity slopes before using the vacancy-mechanism comparison.

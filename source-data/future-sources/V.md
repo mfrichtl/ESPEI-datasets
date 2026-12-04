@@ -1,5 +1,9 @@
 # V — source checklist
 
+- [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — twelve primary V liquid drops verified; the line in Fig. 5 is a separate literature comparator. See [Fe](Fe.md), [Ni](Ni.md) and [Nb](Nb.md).
+- [ ] Lin–Frohberg (1991), *Z. Metallkd.* **82**, 46 — Schaefers [20], Fig. 5 and Eq. 43; primary stable-liquid V comparator. Check the measured points, common apparatus and overlap with the later V drops.
+- [ ] Schaefers (1993), TU Berlin dissertation — Schaefers [36], look for V-specific convective-loss validation and Table 3 duplicate drops; see [Fe](Fe.md).
+
 - [ ] [Mondino–Seeger (1977)](https://doi.org/10.1016/0036-9748%2877%2990081-3) — [Schaefer ref. 7](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), group-V interstitial–vacancy source guide. Verify whether V-specific data exist and separate them from the [Nb](Nb.md) and [Ta](Ta.md) scope and from pure-V positron evidence.
 - [x] [Schulte–Campbell–Jackman (1978)](../Schulte1978-positron-annihilation.md) — BCC Doppler \(D=S-W\), threshold and correlated formation/migration estimates archived disabled. Weak trapping and no demonstrated saturation; the [Fe](Fe.md#thermal-vacancies) experiment is a separate specimen.
 - [ ] [Pelleg (1974)](https://doi.org/10.1080/14786437408213279) — Schulte [18], primary single-crystal V tracer diffusion. Verify the temperature range, uncertainty and absence of the proposed discontinuity; Schulte's inferred migration energies reuse this evidence.
