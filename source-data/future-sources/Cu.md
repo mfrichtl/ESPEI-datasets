@@ -1,5 +1,6 @@
 # Cu — source checklist
 
+- [ ] [Braun–Kohlhaas (1965) Fig. 1](../BraunKohlhaas1965-calorimetry.md#fe-heat-capacity-and-transformations) — the Cu curve is a comparison with no assigned source or acquisition. Locate the original series before quantitative use. [Shimizu et al. (1963)](https://doi.org/10.1143/jpsj.18.801), Braun [44], is a separate source guide for low-T Cu Cp used in the [Cu–Ni](Cu-Ni.md) band model.
 - [ ] [McGervey–Triftshäuser (1973)](https://doi.org/10.1016/0375-9601%2873%2990957-2) — [Herlach ref. 4](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Cu/[Ag](Ag.md) positron comparator. Check the precursor baseline and reuse in the expanded 1975 paper.
 - [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Cu linear expansion. Recover the reference length and temperature interval separately from its [Au](Au.md), [Ni](Ni.md), [Al](Al.md) and [Fe](Fe.md) runs.
 

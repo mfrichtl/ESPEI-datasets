@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["CO", "VA"],
+    "phases": ["HCP_A3", "FCC_A1"],
+    "conditions": {"P": 101325, "T": [300, 350, 400, 450, 500, 550, 600, 650, 700], "X_CO": [1.0]},
+    "output": "CPM_PHASE_UNRESOLVED",
+    "values": [[[24.9], [25.9], [26.8], [27.6], [28.3], [28.9], [29.6], [30.1], [30.7]]],
+    "reference": "Braun and Kohlhaas (1964), Table 1, low-temperature interpolated Cp",
+    "bibtex": "BraunKohlhaas1964Co",
+    "comments": "Retained FCC depends on the thermal history and grain size. No verified pure HCP phase assignment for these tabulated values. 300 K is also below the stated measurement range. Pressure is nominal.",
+    "source": {"locator": "Table 1, p. 664 (PDF p. 2) and phase discussion, pp. 663–664", "transcription": "source-data/BraunKohlhaas1964-Co-table-1.csv", "snapshot_sha256": "8231003fa737ae5d0f5e69c90e5440b67d4642e820a5956cdd1675803cc606d3", "units": "J/(mol Co K)"}
+}

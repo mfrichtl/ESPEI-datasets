@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2", "LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1808]},
+    "output": "DH-BCC_A2-LIQUID",
+    "values": [[[14400]]],
+    "reference": "Braun and Kohlhaas (1965), §1.1, preliminary heat of fusion",
+    "bibtex": "braun_1965_spezifi-warme-von",
+    "comments": "Preliminary result. Held to avoid duplicating the active Braun record at 1811 K; see also Vollmer et al. (1966). Pressure is nominal; no temperature-scale conversion.",
+    "source": {
+        "doi": "10.1002/pssb.19650120142",
+        "snapshot_sha256": "164dc776dfd1ef017a32b63f8d5c6b4c0128da7cbf5be4a2edbb99aff7e33be2",
+        "locator": "p. 432 (PDF p. 4), §1.1",
+        "audit": "source-data/BraunKohlhaas1965-calorimetry.md",
+        "basis": "H(liquid, 1808 K) − H(BCC, 1808 K), J/mol Fe (as printed, J/g-atom)",
+        "reported_uncertainty_J_mol": 300
+    }
+}

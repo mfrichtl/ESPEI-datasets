@@ -83,19 +83,19 @@ the pure Fe specimen. See the [Ag](future-sources/Ag.md),
 
 ## Braun, Anderson, and evaluated references
 
-- [Braun–Kohlhaas (1965)](https://doi.org/10.1002/pssb.19650120142)
-  used a quasi-adiabatic shield-gas calorimeter for Fe, Co, and Ni.
-  The Wiley and De Gruyter copies did not yield the primary pages.
+- [Braun–Kohlhaas (1965), primary-page audit](BraunKohlhaas1965-calorimetry.md#fe-heat-capacity-and-transformations):
+  the supplied paper confirms its own Fe Cp curves and gives
+  910 ± 20 J/mol at 1184 K for α→γ and 850 ± 30 J/mol at 1664 K for
+  γ→δ; the preliminary heat of fusion is 14400 ± 300 J/mol at 1808 K.
+  The separately recovered 1966 Table 2 gives numerical means for
+  the solid work, including γ and δ Cp on either side of 1664 K.
   Legacy Fe JSON assigns 32 α points (799–1165 K), four δ points
-  (1703–1805 K) and seven γ points (1183–1665 K). These are archived
-  digitizations with no source-pixel map. They are suitable only for
-  qualified comparison in this trial. Desai §2.3 explicitly attributes
-  the high-temperature δ Cp comparison to Braun's 1964 thesis [39],
-  and the 910/850 J/mol α→γ/γ→δ heats to the 1965 paper [38].
-  The latter match the legacy values; the temperatures in the JSON
-  follow Desai's windows and are not verified as observed event temperatures.
-  Figures and raw Fe, Co, and Ni transcriptions remain open. The source
-  lineage of the near-Curie peak digitization needs particular attention.
+  (1703–1805 K) and seven γ points (1183–1665 K), with no source-pixel
+  map. The historical run still uses those qualified digitizations.
+  The new primary-temperature heats and solid Cp tabulations are
+  held to avoid overlapping evidence. Desai §2.3 cites the 1964
+  thesis [39] for the δ comparison and the 1965 excerpt [38] for
+  both solid transition heats.
 - Anderson–Hultgren (1962), *Trans. AIME* **224**, 842–845, combines
   measured drop enthalpies (up to ~1433 K) with selected higher-T
   functions. The AIME [index](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol224.html)
@@ -132,7 +132,7 @@ the pure Fe specimen. See the [Ag](future-sources/Ag.md),
   Dench–Kubaschewski and Olette–Ferrier, not Cezairliyan (1974).
   Treat as related reconstruction, not independent measurements.
 
-Priority remaining: verify Braun–Kohlhaas primary pages and thesis;
+Priority remaining: locate Braun's thesis and the original scan/replicate map;
 recover primary δ enthalpy (Morris and Olette–Ferrier); separate
 Sale–Normanton and the 1975 Cezairliyan–McClure transition runs from
 the existing temperature calibrations and Cp series.

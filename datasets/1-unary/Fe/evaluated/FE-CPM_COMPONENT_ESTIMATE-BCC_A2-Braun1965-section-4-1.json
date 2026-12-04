@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 101325, "T": [1800, 1800], "X_FE": [1.0]},
+    "output": "CPM_COMPONENT_ESTIMATE",
+    "values": [[[0.7], [10.1]]],
+    "reference": "Braun and Kohlhaas (1965), §4.1, delta-Fe Cp decomposition",
+    "bibtex": "braun_1965_spezifi-warme-von",
+    "comments": "The first value is an approximate assumed magnetic Cp; the second is the resulting electronic plus constant-volume anharmonic remainder. Neither is independently measured or a vacancy-specific contribution. Pressure is nominal.",
+    "source": {"locator": "p. 439 (PDF p. 11), §4.1, Eqs. (11)–(12)", "snapshot_sha256": "164dc776dfd1ef017a32b63f8d5c6b4c0128da7cbf5be4a2edbb99aff7e33be2", "units": "J/(mol Fe K)", "row_components": ["magnetic (assumed)", "electronic plus constant-volume anharmonic (inferred)"]}
+}

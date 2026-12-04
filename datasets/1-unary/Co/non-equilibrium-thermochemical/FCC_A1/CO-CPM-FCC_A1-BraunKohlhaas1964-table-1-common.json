@@ -1,0 +1,12 @@
+{
+    "components": ["CO", "VA"],
+    "phases": ["FCC_A1"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["CO", "VA"]]},
+    "conditions": {"P": 101325, "T": [750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1250, 1300, 1320, 1340, 1360, 1370, 1377, 1380, 1390]},
+    "output": "CPM",
+    "values": [[[31.4], [32.4], [33.5], [34.5], [35.5], [36.6], [37.8], [39.1], [40.6], [42.3], [44.3], [47.0], [48.3], [50.0], [52.8], [55.0], [57.0], [48.0], [45.0]]],
+    "reference": "Braun and Kohlhaas (1964), Table 1, single-column entries above the HCP–FCC transition",
+    "bibtex": "BraunKohlhaas1964Co",
+    "comments": "Published interpolated values; no specimen assignment when only one value is shown. The 1377 K entry is the tabulated peak. Pressure is nominal.",
+    "source": {"locator": "Table 1, p. 664 (PDF p. 2)", "transcription": "source-data/BraunKohlhaas1964-Co-table-1.csv", "snapshot_sha256": "8231003fa737ae5d0f5e69c90e5440b67d4642e820a5956cdd1675803cc606d3", "units": "J/(mol Co K)", "reported_relative_error": 0.02}
+}

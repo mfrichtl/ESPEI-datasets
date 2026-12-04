@@ -1,0 +1,12 @@
+{
+    "components": ["CO", "VA"],
+    "phases": ["FCC_A1"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["CO", "VA"]]},
+    "conditions": {"P": 101325, "T": [1400, 1420, 1440, 1460, 1480, 1500, 1550, 1600]},
+    "output": "CPM",
+    "values": [[[43.6], [41.9], [40.9], [40.4], [40.0], [39.7], [39.3], [39.2]]],
+    "reference": "Braun and Kohlhaas (1964), Table 1, specimen 1",
+    "bibtex": "BraunKohlhaas1964Co",
+    "comments": "First value in each double entry, per the table caption. Nominal unary Co specimen (99.5 wt% Co, 0.36 wt% Ni); no impurity correction. Pressure is nominal.",
+    "source": {"locator": "Table 1, p. 664 (PDF p. 2)", "transcription": "source-data/BraunKohlhaas1964-Co-table-1.csv", "snapshot_sha256": "8231003fa737ae5d0f5e69c90e5440b67d4642e820a5956cdd1675803cc606d3", "units": "J/(mol Co K)", "reported_relative_error": 0.02}
+}

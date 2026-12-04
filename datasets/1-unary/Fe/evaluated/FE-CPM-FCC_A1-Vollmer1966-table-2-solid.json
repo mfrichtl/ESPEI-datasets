@@ -1,0 +1,13 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["FCC_A1"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1184, 1200, 1300, 1400, 1500, 1600, 1664]},
+    "output": "CPM",
+    "values": [[[33.3], [33.4], [34.1], [34.8], [35.5], [36.3], [36.7]]],
+    "reference": "Vollmer et al. (1966), Table 2; Braun and Kohlhaas solid Fe measurements",
+    "bibtex": "VollmerKohlhaasBraun1966",
+    "comments": "Comparison held because the active Braun FCC curve contains the same evidence. 1184 and 1664 K are gamma-side limits. Pressure is nominal.",
+    "source": {"locator": "Table 2, p. 182 (PDF p. 2)", "transcription": "source-data/Vollmer1966-table-2.csv", "snapshot_sha256": "ce82dc2a1c7f10d77791489c10f1f423187c12d35fce0b01c3799229bf62d3b0", "units": "J/(mol Fe K)", "reported_relative_error": 0.02, "evidence_group": "Braun1965-Fe-solid"}
+}

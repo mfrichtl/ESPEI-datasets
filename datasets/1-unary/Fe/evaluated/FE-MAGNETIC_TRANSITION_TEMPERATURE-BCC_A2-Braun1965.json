@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 101325, "T": [-1], "X_FE": [1.0]},
+    "output": "MAGNETIC_TRANSITION_TEMPERATURE",
+    "values": [[[1039]]],
+    "reference": "Braun and Kohlhaas (1965), Fe Curie temperature",
+    "bibtex": "braun_1965_spezifi-warme-von",
+    "comments": "Calorimetric marker; unsupported as a stock ESPEI target. T = −1 is an index placeholder; pressure is nominal.",
+    "source": {"locator": "p. 432 (PDF p. 4), §1.1; Table 2, p. 438 (PDF p. 10), row 11", "transcription": "source-data/BraunKohlhaas1965-transitions.csv", "snapshot_sha256": "164dc776dfd1ef017a32b63f8d5c6b4c0128da7cbf5be4a2edbb99aff7e33be2", "units": "K"}
+}

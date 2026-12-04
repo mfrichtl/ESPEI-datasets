@@ -1,0 +1,13 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [300, 400, 500, 600, 700, 800, 900, 1000, 1039, 1100, 1184, 1664, 1700, 1800, 1809]},
+    "output": "CPM",
+    "values": [[[24.8], [27.4], [29.7], [31.9], [34.3], [37.8], [42.8], [54.0], [76.0], [43.9], [39.9], [39.8], [40.2], [41.3], [41.4]]],
+    "reference": "Vollmer et al. (1966), Table 2; Braun and Kohlhaas solid Fe measurements",
+    "bibtex": "VollmerKohlhaasBraun1966",
+    "comments": "Comparison held because legacy Braun alpha/delta curves are already active. The first 11 rows are alpha; the last four are delta. 1809 K is the printed solid-side value at fusion; measured support at that endpoint is unresolved. Pressure is nominal.",
+    "source": {"locator": "Table 2, p. 182 (PDF p. 2)", "transcription": "source-data/Vollmer1966-table-2.csv", "snapshot_sha256": "ce82dc2a1c7f10d77791489c10f1f423187c12d35fce0b01c3799229bf62d3b0", "units": "J/(mol Fe K)", "reported_relative_error": 0.02, "evidence_group": "Braun1965-Fe-solid"}
+}

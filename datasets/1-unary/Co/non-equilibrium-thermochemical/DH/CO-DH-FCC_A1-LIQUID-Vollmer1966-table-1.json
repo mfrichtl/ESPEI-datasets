@@ -1,0 +1,12 @@
+{
+    "components": ["CO", "VA"],
+    "phases": ["FCC_A1", "LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["CO", "VA"]]},
+    "conditions": {"P": 101325, "T": [1767]},
+    "output": "DH-FCC_A1-LIQUID",
+    "values": [[[16200]]],
+    "reference": "Vollmer et al. (1966), Table 1, own heat of fusion of Co",
+    "bibtex": "VollmerKohlhaasBraun1966",
+    "comments": "Reported heat with error limits applicable to the specimens; numeric value is not split by specimen. Shielding Ar slightly above ambient pressure; 101325 Pa is nominal.",
+    "source": {"locator": "Table 1, p. 181 (PDF p. 1)", "transcription": "source-data/Vollmer1966-table-1.csv", "snapshot_sha256": "ce82dc2a1c7f10d77791489c10f1f423187c12d35fce0b01c3799229bf62d3b0", "basis": "H(liquid, 1767 K) − H(FCC, 1767 K), J/mol Co", "reported_uncertainty_J_mol": 250}
+}

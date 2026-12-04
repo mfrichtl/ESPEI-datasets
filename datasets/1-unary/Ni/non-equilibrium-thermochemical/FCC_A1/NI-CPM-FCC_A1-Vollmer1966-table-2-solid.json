@@ -1,0 +1,12 @@
+{
+    "components": ["NI", "VA"],
+    "phases": ["FCC_A1"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["NI", "VA"]]},
+    "conditions": {"P": 101325, "T": [300, 400, 500, 600, 631, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700]},
+    "output": "CPM",
+    "values": [[[26.3], [28.9], [31.5], [34.9], [39.4], [30.8], [31.0], [31.6], [32.2], [32.9], [33.7], [34.5], [35.4], [36.3], [37.3], [38.3]]],
+    "reference": "Vollmer et al. (1966), Table 2; Braun and Kohlhaas solid Ni measurements",
+    "bibtex": "VollmerKohlhaasBraun1966",
+    "comments": "Numerical means from the earlier solid Ni work, not digitized points or additional specimens. The 1725 K solid-side limit remains in the raw table; its measured support at the endpoint is unresolved. Pressure is nominal.",
+    "source": {"locator": "Table 2, p. 182 (PDF p. 2); earlier solid measurements in Braun and Kohlhaas (1965), Fig. 3, p. 433", "transcription": "source-data/Vollmer1966-table-2.csv", "snapshot_sha256": "ce82dc2a1c7f10d77791489c10f1f423187c12d35fce0b01c3799229bf62d3b0", "units": "J/(mol Ni K)", "reported_relative_error": 0.02, "evidence_group": "Braun1965-Ni-solid"}
+}

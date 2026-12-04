@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["CO", "VA"],
+    "phases": ["HCP_A3", "FCC_A1"],
+    "conditions": {"P": 101325, "T": [703.15], "X_CO": [1.0]},
+    "output": "DH-HCP_A3-FCC_A1",
+    "values": [[[450]]],
+    "reference": "Braun and Kohlhaas (1964), text, reheated and slowly cooled specimens",
+    "bibtex": "BraunKohlhaas1964Co",
+    "comments": "The forward heat after thermal cycling depends on prior phase conversion; no quantitative pure-phase fraction is reported for the calorimetric specimen. As-cast values are described only as comparable to a literature range. Pressure is nominal.",
+    "source": {"locator": "p. 664 (PDF p. 2), left column", "snapshot_sha256": "8231003fa737ae5d0f5e69c90e5440b67d4642e820a5956cdd1675803cc606d3", "temperature_as_printed_deg_C": 430, "basis": "Heat absorbed on HCP to FCC conversion, J/mol Co", "reported_relative_error": 0.04}
+}

@@ -1,0 +1,12 @@
+column,entry,T_as_printed_deg_K,heat_J_per_g_atom,uncertainty_J_per_g_atom
+Fe,own,1809,14400,200
+Co,own,1767,16200,250
+Ni,own,1725,16900,250
+Fe,Ferrier and Ferrier–Olette,1809,13800,400
+Ni,Geoffray–Ferrier–Olette,1726,17500,250
+Fe,Hultgren et al.,1809,15200,2500
+Co,Hultgren et al.,1768,17200,
+Ni,Hultgren et al.,1725,17600,
+Fe,Kubaschewski,1812,15200,400
+Co,Kubaschewski,1768,15700,1250
+Ni,Kubaschewski,1728,17700,300

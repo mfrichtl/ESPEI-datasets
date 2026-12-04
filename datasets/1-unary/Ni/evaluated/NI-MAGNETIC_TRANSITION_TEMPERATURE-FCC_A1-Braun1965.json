@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["NI", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": [-1], "X_NI": [1.0]},
+    "output": "MAGNETIC_TRANSITION_TEMPERATURE",
+    "values": [[[631]]],
+    "reference": "Braun and Kohlhaas (1965), Ni Curie temperature",
+    "bibtex": "braun_1965_spezifi-warme-von",
+    "comments": "Calorimetric marker; unsupported as a stock ESPEI target. T = −1 is an index placeholder; pressure is nominal.",
+    "source": {"locator": "p. 433 (PDF p. 5), §1.2; Table 2, p. 438 (PDF p. 10), row 11", "transcription": "source-data/BraunKohlhaas1965-transitions.csv", "snapshot_sha256": "164dc776dfd1ef017a32b63f8d5c6b4c0128da7cbf5be4a2edbb99aff7e33be2", "units": "K"}
+}

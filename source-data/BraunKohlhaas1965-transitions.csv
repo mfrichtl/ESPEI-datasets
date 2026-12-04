@@ -1,0 +1,7 @@
+element,printed_page,pdf_page,locator,event,T_as_printed_deg_K,enthalpy_as_printed_J_per_g_atom,uncertainty_as_printed_J_per_g_atom,qualifier
+Fe,432,4,section 1.1,A3 alpha to gamma,1184,910,20,measured
+Fe,432,4,section 1.1,A4 gamma to delta,1664,850,30,measured
+Fe,432,4,section 1.1,delta to liquid,1808,14400,300,preliminary measurement
+Fe,432,4,section 1.1,Curie,1039,,,reported
+Co,438,10,table 2 row 11,Curie,1377,,,reported; earlier Co work
+Ni,433,5,section 1.2,Curie,631,,,measured; repeated in table 2

@@ -1,0 +1,12 @@
+{
+    "components": ["FE"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 101325, "T": [1809, 1820, 1860]},
+    "output": "CPM",
+    "values": [[[42.0], [42.0], [42.0]]],
+    "reference": "Vollmer et al. (1966), Table 2, Fe liquid Cp (curve II)",
+    "bibtex": "VollmerKohlhaasBraun1966",
+    "comments": "One measured liquid plateau, three tabulated values including the liquid-side limit. Shielding Ar slightly above ambient pressure; 101325 Pa is nominal.",
+    "source": {"locator": "Table 2 and Fig. 1, p. 182 (PDF p. 2)", "transcription": "source-data/Vollmer1966-table-2.csv", "snapshot_sha256": "ce82dc2a1c7f10d77791489c10f1f423187c12d35fce0b01c3799229bf62d3b0", "units": "J/(mol Fe K)", "reported_relative_error": 0.03}
+}

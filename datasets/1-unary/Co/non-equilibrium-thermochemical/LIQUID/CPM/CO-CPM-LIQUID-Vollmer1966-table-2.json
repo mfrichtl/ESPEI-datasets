@@ -1,0 +1,12 @@
+{
+    "components": ["CO"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["CO"]]},
+    "conditions": {"P": 101325, "T": [1767, 1800, 1820, 1860]},
+    "output": "CPM",
+    "values": [[[40.5], [40.5], [40.5], [40.5]]],
+    "reference": "Vollmer et al. (1966), Table 2, Co liquid Cp (curve III)",
+    "bibtex": "VollmerKohlhaasBraun1966",
+    "comments": "One measured liquid plateau, four tabulated values including the liquid-side limit. Shielding Ar slightly above ambient pressure; 101325 Pa is nominal.",
+    "source": {"locator": "Table 2 and Fig. 1, p. 182 (PDF p. 2)", "transcription": "source-data/Vollmer1966-table-2.csv", "snapshot_sha256": "ce82dc2a1c7f10d77791489c10f1f423187c12d35fce0b01c3799229bf62d3b0", "units": "J/(mol Co K)", "reported_relative_error": 0.03}
+}

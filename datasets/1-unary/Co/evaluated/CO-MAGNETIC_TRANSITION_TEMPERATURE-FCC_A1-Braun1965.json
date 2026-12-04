@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["CO", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 101325, "T": [-1], "X_CO": [1.0]},
+    "output": "MAGNETIC_TRANSITION_TEMPERATURE",
+    "values": [[[1377]]],
+    "reference": "Braun and Kohlhaas (1965), Co Curie temperature on the tabulated scale",
+    "bibtex": "braun_1965_spezifi-warme-von",
+    "comments": "Unsupported as a stock ESPEI target. The original 1964 text also states 1105 ± 4 °C (1378.15 ± 4 K); the 1377 K in its table recurs in 1965. Same acquisition, not two Curie measurements. T = −1 is an index placeholder; pressure is nominal.",
+    "source": {"locator": "Table 2, p. 438 (PDF p. 10), row 11", "transcription": "source-data/BraunKohlhaas1965-transitions.csv", "snapshot_sha256": "164dc776dfd1ef017a32b63f8d5c6b4c0128da7cbf5be4a2edbb99aff7e33be2", "units": "K"}
+}
