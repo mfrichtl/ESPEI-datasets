@@ -1,0 +1,173 @@
+{
+    "disabled": true,
+    "components": [
+        "CU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_S_OVER_KB",
+    "conditions": {
+        "P": -1,
+        "T": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "X_CU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                1.6
+            ],
+            [
+                2.3
+            ],
+            [
+                2.0
+            ],
+            [
+                4.0
+            ],
+            [
+                2.08
+            ],
+            [
+                2.35
+            ],
+            [
+                2.28
+            ],
+            [
+                1.32
+            ],
+            [
+                2.52
+            ]
+        ]
+    ],
+    "bibtex": "Hatcher1979VacancyEntropy",
+    "reference": "Hatcher et al. (1979), Table I and Secs. III\u2013IV, pp. 5088\u20135091 (PDF pp. 6\u20139)",
+    "comments": "Classical pair-potential calculation; no stock ESPEI likelihood for this defect quantity.",
+    "source": {
+        "doi": "10.1103/PhysRevB.19.5083",
+        "snapshot_sha256": "62d21b5b67628c721687b8447e79ee723386e669d285358c53ef4d589cacf768",
+        "audit": "source-data/Hatcher1979-vacancy-entropy.md",
+        "units": "k_B/event",
+        "state": "Pure parent lattice. No individual evaluation temperature or pressure reported.",
+        "reference_convention": "Defect relative to perfect parent, removed atom(s) returned to bulk reservoir. Entropy excludes site mixing.",
+        "transcription": "source-data/Hatcher1979-calculated-values.csv",
+        "rows": [
+            {
+                "element": "Cu",
+                "defect": "1V",
+                "property": "formation entropy",
+                "model": "Born-Mayer",
+                "method": "determinant",
+                "locator": "Table I p. 5089",
+                "value_as_printed": "1.6",
+                "units": "k_B/event",
+                "qualification": "corrected determinant result"
+            },
+            {
+                "element": "Cu",
+                "defect": "1V",
+                "property": "formation entropy",
+                "model": "Morse",
+                "method": "determinant",
+                "locator": "Table I p. 5089",
+                "value_as_printed": "2.3",
+                "units": "k_B/event",
+                "qualification": "corrected determinant result"
+            },
+            {
+                "element": "Cu",
+                "defect": "1V",
+                "property": "formation entropy",
+                "model": "nearest-neighbor Morse",
+                "method": "determinant",
+                "locator": "Table I p. 5089",
+                "value_as_printed": "2.0",
+                "units": "k_B/event",
+                "qualification": "no relaxation in this model"
+            },
+            {
+                "element": "Cu",
+                "defect": "2V",
+                "property": "formation entropy",
+                "model": "Morse",
+                "method": "determinant",
+                "locator": "Table I p. 5089",
+                "value_as_printed": "4.0",
+                "units": "k_B/event",
+                "qualification": "per pair event"
+            },
+            {
+                "element": "Cu",
+                "defect": "1V",
+                "property": "formation entropy",
+                "model": "nearest-neighbor Morse",
+                "method": "Green function",
+                "locator": "Table I p. 5089 and Eq. 45",
+                "value_as_printed": "2.08",
+                "units": "k_B/event",
+                "qualification": "same result repeated"
+            },
+            {
+                "element": "Cu",
+                "defect": "1V",
+                "property": "formation entropy",
+                "model": "Morse",
+                "method": "Green function",
+                "locator": "Table I p. 5089 and Eq. 46",
+                "value_as_printed": "2.35",
+                "units": "k_B/event",
+                "qualification": "relaxed through fourth shell calculation region"
+            },
+            {
+                "element": "Cu",
+                "defect": "1V",
+                "property": "formation entropy",
+                "model": "Morse",
+                "method": "Green function",
+                "locator": "Sec. IV p. 5091",
+                "value_as_printed": "2.28",
+                "units": "k_B/event",
+                "qualification": "unrelaxed"
+            },
+            {
+                "element": "Cu",
+                "defect": "1V",
+                "property": "formation entropy",
+                "model": "Born-Mayer",
+                "method": "Green function",
+                "locator": "Sec. IV p. 5091",
+                "value_as_printed": "1.32",
+                "units": "k_B/event",
+                "qualification": "relaxed and truncated at sixth shell; inadequate convergence"
+            },
+            {
+                "element": "Cu",
+                "defect": "1V",
+                "property": "formation entropy",
+                "model": "Born-Mayer",
+                "method": "Green function",
+                "locator": "Sec. IV p. 5091",
+                "value_as_printed": "2.52",
+                "units": "k_B/event",
+                "qualification": "unrelaxed"
+            }
+        ],
+        "evidence_group": "Hatcher1979-Cu-pair-potential-calculations"
+    }
+}

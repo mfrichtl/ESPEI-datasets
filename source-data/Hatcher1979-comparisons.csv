@@ -1,0 +1,15 @@
+element,property,reference_number,value_as_printed,plus_minus,units,qualification
+Fe,formation entropy,11,3.14,,k_B/event,Burton solid calculation
+Fe,formation entropy,11,2.17,,k_B/event,Burton elastic functional comparator as attributed
+Fe,tracer diffusion prefactor,28,1.0,,cm^2/s,Hettich-Mehrer-Maier unpublished; regression scope unverified
+Cu,formation entropy,23,1.5,0.5,k_B/event,Simmons-Balluffi indirect estimate
+Cu,formation entropy,3,2.4,0.5,k_B/event,Hehenkamp-Ludecke reevaluation of shared data
+Cu,formation entropy,4,3.5,1.5,k_B/event,Hehenkamp-Sander unpublished resistivity
+Cu,formation entropy,1,2.20,0.15,k_B/event,Bourassa-Lengeler conditional on melting fraction 150-200 ppm
+Cu,formation entropy,2,2.6,0.5,k_B/event,Mantl-Triftshauser positron plus resistivity
+Cu,formation entropy,26,2.9–3.5,,k_B/event,Brudnoy range collates resistivity including refs. 24–25
+Cu,formation entropy,27,3.7,,k_B/event,Kraftmakher-Strelkov calorimetric reduction
+Cu,1V tracer diffusion prefactor,5,0.114,,cm^2/s,own tracer result as attributed
+Cu,1V tracer diffusion prefactor,5,0.160,,cm^2/s,combined analysis; overlaps own tracer
+Cu,2V tracer diffusion prefactor,5,3.4,,cm^2/s,own tracer result as attributed
+Cu,2V tracer diffusion prefactor,5,6.4,,cm^2/s,combined analysis; overlaps own tracer

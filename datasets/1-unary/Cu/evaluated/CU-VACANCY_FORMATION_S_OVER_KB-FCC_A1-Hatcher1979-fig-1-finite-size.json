@@ -1,0 +1,124 @@
+{
+    "disabled": true,
+    "components": [
+        "CU",
+        "VA"
+    ],
+    "phases": [
+        "FCC_A1"
+    ],
+    "output": "VACANCY_FORMATION_S_OVER_KB",
+    "conditions": {
+        "P": -1,
+        "T": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "X_CU": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.911
+            ],
+            [
+                1.386
+            ],
+            [
+                1.083
+            ],
+            [
+                1.102
+            ],
+            [
+                1.366
+            ],
+            [
+                1.402
+            ],
+            [
+                1.422
+            ],
+            [
+                1.35
+            ],
+            [
+                1.409
+            ],
+            [
+                1.466
+            ],
+            [
+                1.616
+            ],
+            [
+                1.54
+            ],
+            [
+                1.609
+            ],
+            [
+                1.654
+            ]
+        ]
+    ],
+    "bibtex": "Hatcher1979VacancyEntropy",
+    "reference": "Hatcher et al. (1979), Fig. 1, p. 5088 (PDF p. 6)",
+    "comments": "Classical pair-potential calculation; no stock ESPEI likelihood for this defect quantity.",
+    "source": {
+        "doi": "10.1103/PhysRevB.19.5083",
+        "snapshot_sha256": "62d21b5b67628c721687b8447e79ee723386e669d285358c53ef4d589cacf768",
+        "audit": "source-data/Hatcher1979-vacancy-entropy.md",
+        "units": "k_B/event",
+        "state": "Pure parent lattice. No individual evaluation temperature or pressure reported.",
+        "reference_convention": "Defect relative to perfect parent, removed atom(s) returned to bulk reservoir. Entropy excludes site mixing.",
+        "transcription": "source-data/Hatcher1979-fig-1-pixels.csv",
+        "vibrational_shell_counts": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            19
+        ],
+        "inverse_dynamic_atom_counts": [
+            0.02402,
+            0.0186,
+            0.01284,
+            0.01172,
+            0.00718,
+            0.00756,
+            0.0059,
+            0.00521,
+            0.00457,
+            0.00417,
+            0.00321,
+            0.00286,
+            0.00267,
+            0.00233
+        ],
+        "basis": "Born-Mayer determinant finite-size series before image correction, not independent of Table I."
+    }
+}

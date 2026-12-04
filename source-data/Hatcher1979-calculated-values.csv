@@ -1,0 +1,33 @@
+element,defect,property,model,method,locator,value_as_printed,units,qualification
+Fe,1V,formation entropy,modified Chang-Graham,determinant,Sec. III p. 5089,2.1,k_B/event,classical harmonic alpha-Fe
+Fe,1V,attempt frequency,modified Chang-Graham,determinant,Sec. III p. 5089,34e12,s^-1,omega*/2pi
+Fe,1V,tracer diffusion prefactor,modified Chang-Graham,determinant,Sec. III p. 5089,0.16,cm^2/s,temperature-independent factor
+Fe,1V,isotope factor,modified Chang-Graham,determinant,Sec. III p. 5089,0.89,dimensionless,Delta K
+Fe,1V,saddle position,modified Chang-Graham,static relaxation,Sec. III p. 5089,0.39,nearest-neighbor jump length,fraction from one endpoint
+Fe,1V,saddle-center energy difference,modified Chang-Graham,static relaxation,Sec. III p. 5089,0.03,eV,positive gap between maximum and midpoint
+Cu,1V,formation entropy,Born-Mayer,determinant,Table I p. 5089,1.6,k_B/event,corrected determinant result
+Cu,1V,attempt frequency,Born-Mayer,determinant,Table I p. 5089,9.5e12,s^-1,omega*/2pi
+Cu,1V,attempt frequency ratio,Born-Mayer,determinant,Table I p. 5089,1.5,dimensionless,omega*/omega_max
+Cu,1V,saddle decay frequency,Born-Mayer,determinant,Table I p. 5089,1.8e12,s^-1,absolute angular frequency / 2pi
+Cu,1V,tracer diffusion prefactor,Born-Mayer,determinant,Table I p. 5089,0.045,cm^2/s,temperature-independent factor
+Cu,1V,isotope factor,Born-Mayer,determinant,Table I p. 5089,0.96,dimensionless,Delta K
+Cu,1V,formation entropy,Morse,determinant,Table I p. 5089,2.3,k_B/event,corrected determinant result
+Cu,1V,attempt frequency,Morse,determinant,Table I p. 5089,17e12,s^-1,omega*/2pi
+Cu,1V,attempt frequency ratio,Morse,determinant,Table I p. 5089,2.0,dimensionless,omega*/omega_max
+Cu,1V,saddle decay frequency,Morse,determinant,Table I p. 5089,2.7e12,s^-1,absolute angular frequency / 2pi
+Cu,1V,tracer diffusion prefactor,Morse,determinant,Table I p. 5089,0.12,cm^2/s,temperature-independent factor
+Cu,1V,isotope factor,Morse,determinant,Table I p. 5089,0.96,dimensionless,Delta K
+Cu,1V,formation entropy,nearest-neighbor Morse,determinant,Table I p. 5089,2.0,k_B/event,no relaxation in this model
+Cu,2V,formation entropy,Morse,determinant,Table I p. 5089,4.0,k_B/event,per pair event
+Cu,2V,attempt frequency,Morse,determinant,Table I p. 5089,27e12,s^-1,omega*/2pi
+Cu,2V,attempt frequency ratio,Morse,determinant,Table I p. 5089,3.2,dimensionless,omega*/omega_max
+Cu,2V,saddle decay frequency,Morse,determinant,Table I p. 5089,3.1e12,s^-1,absolute angular frequency / 2pi
+Cu,2V,tracer diffusion prefactor,Morse,determinant,Table I p. 5089,3.7,cm^2/s,temperature-independent factor
+Cu,2V,isotope factor,Morse,determinant,Table I p. 5089,0.90,dimensionless,Delta K
+Cu,2V,binding entropy,Morse,determinant,Sec. III p. 5089,0.6,k_B/event,two monovacancies minus one divacancy
+Cu,2V,saddle-reference energy difference,Morse,static relaxation,Sec. III p. 5089,0.0021,eV,difference between E and P in Fig. 2 convention
+Cu,1V,formation entropy,nearest-neighbor Morse,Green function,Table I p. 5089 and Eq. 45,2.08,k_B/event,same result repeated
+Cu,1V,formation entropy,Morse,Green function,Table I p. 5089 and Eq. 46,2.35,k_B/event,relaxed through fourth shell calculation region
+Cu,1V,formation entropy,Morse,Green function,Sec. IV p. 5091,2.28,k_B/event,unrelaxed
+Cu,1V,formation entropy,Born-Mayer,Green function,Sec. IV p. 5091,1.32,k_B/event,relaxed and truncated at sixth shell; inadequate convergence
+Cu,1V,formation entropy,Born-Mayer,Green function,Sec. IV p. 5091,2.52,k_B/event,unrelaxed

@@ -169,8 +169,9 @@ was performed.
   CCR discontinuity; this does not establish equal vacancy
   energetics below and above it.
 
-The authors import \(S_f/k_\mathrm B=2.1\) from a calculation
-for α-Fe [13], and \(\tau_f=1.10\times10^{-10}\) s from an
+The authors import \(S_f/k_\mathrm B=2.1\) from the
+[Hatcher–Zeller–Dederichs harmonic calculation for α-Fe](Hatcher1979-vacancy-entropy.md#fe-interpretation-and-overlap)
+[13], and \(\tau_f=1.10\times10^{-10}\) s from an
 irradiated α-Fe study [14]. They report
 \(\mu=(2.2\pm1.1)\times10^{15}\ \mathrm{s^{-1}}\), obtained from
 the same BCC prefactor, and \(c_v=2.8\times10^{-4}\) at melting
@@ -238,7 +239,7 @@ evidence.
 | [6–7] | Touloukian, Kirby, Taylor and Desai, *Thermophysical Properties of Matter*, vol. 12 (1975), secondary expansion curves. [Weisberg–Berko (1967)](https://doi.org/10.1103/PhysRev.154.249) supplies free-lifetime inputs for Ni/Co. Verify original expansion curve assignments and lifetime specimens before reuse. |
 | [8–10] | [Wycisk–Feller-Kniepmeier (1976)](https://doi.org/10.1002/pssa.2210370124) and [1978](https://doi.org/10.1016/0022-3115%2878%2990293-3) primary Ni quench comparisons; check overlap. [Campbell–Schulte–Jackman](https://doi.org/10.1088/0305-4608/7/10/002) needs primary plots and selection of related analyses; some DOI metadata misprints Schulte's initials. [Söffge–Steichele–Stierstadt](https://doi.org/10.1002/pssa.2210420226) is the Ni Curie-region expansion source (Matter spells Steichele “Streichele”); verify the 0.495%/0.537% reference and the 5 K interval from that publication. |
 | [11–12] | Edwards–Lipson, *J. Inst. Met.* **69**, 177 (1943); [Owen–Madoc Jones](https://doi.org/10.1088/0370-1301/67/6/302): Co polymorph and grain-size dependence. These do not establish phase purity in the cycled CCR scan. |
-| [13–15] | Hatcher–Zeller–Dederichs is listed only as “In press”; its published identity and entropy convention remain unresolved. [Hautojärvi et al.](https://doi.org/10.1016/0038-1098%2879%2990507-6) supplies the borrowed α-Fe free lifetime. [Schaefer et al.](Schaefer1977-iron-vacancies.md#citation-and-overlap-audit) is the independent Fe Doppler experiment behind the two copied Table 2 enthalpies; both BCC fits combine α and δ, and both BCC migration reductions reuse Hettich. |
+| [13–15] | The “In press” Hatcher–Zeller–Dederichs entry is [Phys. Rev. B **19**, 5083–5093](Hatcher1979-vacancy-entropy.md), a classical harmonic α-Fe calculation. [Hautojärvi et al.](https://doi.org/10.1016/0038-1098%2879%2990507-6) supplies the borrowed α-Fe free lifetime. [Schaefer et al.](Schaefer1977-iron-vacancies.md#citation-and-overlap-audit) is the independent Fe Doppler experiment behind the two copied Table 2 enthalpies; both BCC fits combine α and δ, and both BCC migration reductions reuse Hettich. |
 | [18–20] | [Rice-Evans–Chaglar–El Khangi](https://doi.org/10.1103/PhysRevLett.40.716) for low-temperature In/Zn/Cd/Au and grain boundaries; [Lichtenberger–Schulte–MacKenzie](https://doi.org/10.1007/BF00883646) for Cd; [Segers–Dorikens-Vanpraet–Dorikens](https://doi.org/10.1007/BF00890720) for In. These are comparative signals under different conditions and detector responses. |
 | [21–22] | [Triftshäuser–McGervey](https://doi.org/10.1007/BF00883748) for Cu/Ag/Au and [Hood–Schultz–Carpenter](https://doi.org/10.1103/PhysRevB.14.1503) for Zr/Ti/Ti–Zr. The approximate \(\beta\) analogy is not a common calibration. |
 | [23–24] | [23] is “To be published,” with Fe–Ti and Fe–V specimens unspecified beyond a prose slope trend. No phase-resolved alloy CCR or fully specified composition is recoverable here. [24] is the separate [uranium article](https://doi.org/10.1016/0022-3115%2880%2990283-4); the 941/1048 K temperatures in §2.4 are cross-references. |

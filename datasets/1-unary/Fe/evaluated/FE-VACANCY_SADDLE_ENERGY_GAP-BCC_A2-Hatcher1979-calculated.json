@@ -1,0 +1,51 @@
+{
+    "disabled": true,
+    "components": [
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "BCC_A2"
+    ],
+    "output": "VACANCY_SADDLE_ENERGY_GAP",
+    "conditions": {
+        "P": -1,
+        "T": -1,
+        "X_FE": [
+            1.0
+        ]
+    },
+    "values": [
+        [
+            [
+                0.03
+            ]
+        ]
+    ],
+    "bibtex": "Hatcher1979VacancyEntropy",
+    "reference": "Hatcher et al. (1979), Sec. III, p. 5089 (PDF p. 7)",
+    "comments": "Classical pair-potential calculation; no stock ESPEI likelihood for this defect quantity.",
+    "source": {
+        "doi": "10.1103/PhysRevB.19.5083",
+        "snapshot_sha256": "62d21b5b67628c721687b8447e79ee723386e669d285358c53ef4d589cacf768",
+        "audit": "source-data/Hatcher1979-vacancy-entropy.md",
+        "units": "eV/event",
+        "state": "Pure parent lattice. No individual evaluation temperature or pressure reported.",
+        "reference_convention": "Defect relative to perfect parent, removed atom(s) returned to bulk reservoir. Entropy excludes site mixing.",
+        "transcription": "source-data/Hatcher1979-calculated-values.csv",
+        "rows": [
+            {
+                "element": "Fe",
+                "defect": "1V",
+                "property": "saddle-center energy difference",
+                "model": "modified Chang-Graham",
+                "method": "static relaxation",
+                "locator": "Sec. III p. 5089",
+                "value_as_printed": "0.03",
+                "units": "eV",
+                "qualification": "positive gap between maximum and midpoint"
+            }
+        ],
+        "evidence_group": "Hatcher1979-Fe-pair-potential-calculations"
+    }
+}
