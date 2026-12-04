@@ -1,5 +1,7 @@
 # Co–Fe — source checklist
 
+- [ ] Castanet–Ferrier (1971), *C. R. Acad. Sci.* **272**, 15, and (1972), *Colloque CNRS* **201**, 345 — [Rogez–Le Coze ref. 4](../Fe-solid-calorimetry-crosswalk.md#rogez-and-le-coze-1980), calorimetry application to Fe–Co. Recover alloys, temperatures, property and overlap of the two publications.
+
 - [ ] [James–Leak (1966)](https://doi.org/10.1080/14786436608211966) — [Schneider ref. 5](../Schneider2020-bcc-iron-diffusion.md#citation-and-overlap-audit), primary Co tracer diffusion in α and δ Fe. Separate the Co uptake and transport from the [unary Fe](Fe.md#thermal-vacancies) controls.
 - [ ] [Walter–Peterson (1969)](https://doi.org/10.1103/PhysRev.178.922) — Schneider [3], primary effect of Co additions on Fe tracer diffusion. Verify compositions, phase, and isotope convention separately from the unary experiments.
 - [ ] [Pierron-Bohnes–Cadeville–Gautier (1983)](https://doi.org/10.1088/0305-4608/13/8/014) — likely Schneider [29], with malformed authors/locator. Primary quenched Fe–Co NMR short-range order; check equilibration and magnetic contributions before using the inferred chemical interactions.

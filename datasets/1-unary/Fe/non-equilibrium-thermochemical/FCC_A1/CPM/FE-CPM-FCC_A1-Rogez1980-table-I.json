@@ -1,0 +1,19 @@
+{
+    "components": ["FE", "VA"],
+    "phases": ["FCC_A1"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1200, 1300, 1400, 1500, 1600]},
+    "output": "CPM",
+    "values": [[[32.725170], [33.618690], [34.791435], [35.964180], [37.136925]]],
+    "reference": "Rogez and Le Coze (1980), Table I, corrected specimen C_E",
+    "bibtex": "Rogez_1980",
+    "comments": "Stable gamma branch; not the gross C/M calibration column used in the disabled legacy record. Pressure is nominal.",
+    "source": {
+        "doi": "10.1051/rphysap:01980001502034100",
+        "snapshot_sha256": "826d09ace3601acd24250d7422d72c016edad86104dffb09c6166404c02a9d21",
+        "locator": "Table I, p. 349 (HAL PDF p. 10), last column",
+        "audit": "source-data/Fe-solid-calorimetry-crosswalk.md#rogez-and-le-coze-1980",
+        "basis": "J/(mol Fe K); multiply the printed J/(g K) by 55.845 g/mol",
+        "reported_global_error_percent": 3
+    }
+}

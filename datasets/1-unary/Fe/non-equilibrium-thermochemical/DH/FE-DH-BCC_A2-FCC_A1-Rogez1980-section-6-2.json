@@ -1,0 +1,19 @@
+{
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1184, 1184, 1184]},
+    "output": "DH-BCC_A2-FCC_A1",
+    "values": [[[881.9872], [899.5600], [922.1536]]],
+    "reference": "Rogez and Le Coze (1980), §6.2, measured alpha → gamma latent heats",
+    "bibtex": "Rogez_1980",
+    "comments": "Repeated determinations. The stated 1184 K is the temperature calibration point, not three independently measured equilibrium temperatures. Pressure is nominal.",
+    "source": {
+        "doi": "10.1051/rphysap:01980001502034100",
+        "snapshot_sha256": "826d09ace3601acd24250d7422d72c016edad86104dffb09c6166404c02a9d21",
+        "locator": "§6.2, p. 349 (HAL PDF p. 10), right column",
+        "audit": "source-data/Fe-solid-calorimetry-crosswalk.md#rogez-and-le-coze-1980",
+        "basis": "H(FCC,1184 K) − H(BCC,1184 K), J/mol Fe, using 4.184 J/cal",
+        "cal_per_gram_atom_as_printed": [210.8, 215.0, 220.4]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["BCC_A2", "LIQUID"],
+    "output": "MELTING_ARREST_T",
+    "conditions": {"P": 0.0013332237, "T": [1807.5, 1808.6], "X_FE": [1.0]},
+    "values": [[[1807.5], [1808.6]]],
+    "reference": "Cezairliyan and McClure (1974), §3 and Figure 2",
+    "bibtex": "Cezairliyan1974",
+    "comments": "Pulse-heating plateaus, comparison only. The rounded 1808 K result reuses these two specimens. Total estimated temperature inaccuracy is 5 K. Pressure is approximate (10^-5 torr).",
+    "source": {
+        "doi": "10.6028/jres.078A.001",
+        "snapshot_sha256": "a4faf7308dd883f429d377dce3943483248a665a31f3fd31082e4d12f6a25d44",
+        "locator": "§3, Melting Point, and Fig. 2, p. 2 (PDF p. 2)",
+        "audit": "source-data/Fe-solid-calorimetry-crosswalk.md#cezairliyan-and-mcclure-1974",
+        "specimens": [1, 2],
+        "basis": "Pulse-heating plateau temperatures in K, IPTS-68",
+        "within_plateau_standard_deviations_K": [0.2, 0.4],
+        "estimated_total_inaccuracy_K": 5
+    }
+}
