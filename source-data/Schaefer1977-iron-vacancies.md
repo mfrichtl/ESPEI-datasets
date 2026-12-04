@@ -219,9 +219,10 @@ vacancy formation entropy are available here.
   do not calibrate Fe. The in-press Argonne item [9] is
   [Maier et al. (1978)](Maier1978-bcc-positron-annihilation.md#what-the-fe-comparison-establishes),
   *J. Nucl. Mater.* **69–70**, 589–592 (`Maier1978BccPositron`),
-  with separate documented specimen and apparatus conditions.
-  The δ signals agree closely, but individual scan/specimen reuse
-  is not established. [12] is [Herlach et al.](Herlach1977-positron-lifetimes-lineshape.md),
+  with different documented specimen and apparatus conditions.
+  Treat its scan as a separate acquisition whose δ signal agrees
+  closely with Schaefer's; the related trapping reductions can share
+  systematic errors. [12] is [Herlach et al.](Herlach1977-positron-lifetimes-lineshape.md),
   Cd/Au lifetimes and wings (`Herlach1977CdAuPositron`); [13] is [MacKenzie–Lichtenberger](https://doi.org/10.1007/BF00900459),
   the earlier empirical threshold method and Cu comparator. [14]
   resolves to [Maier et al.](https://doi.org/10.1103/PhysRevLett.39.484),

@@ -19,11 +19,13 @@ Johnson–Matthey Fe, hydrogen annealing, a 6 µCi source, a furnace and
 Pt–Pt 10% Rh thermometry. The reported measurement vacua also differ
 (\(5\times10^{-7}\) vs \(10^{-4}\) Pa). Maier's Fig. 3 explicitly labels
 six measurement series and uses a Celsius scale. Schaefer's Fig. 1
-uses one marker style and a Kelvin scale. These are separately
-documented scans; neither paper supplies a specimen or raw-spectrum
-key that establishes exact reuse or fully independent acquisitions.
-The similar high-temperature signals and neighboring fit estimates
-should not be pooled as independent constraints without that key.
+uses one marker style and a Kelvin scale. The reported specimen,
+source loading, heating, thermometry and vacuum support treating
+these as separate acquisitions. Their similar high-temperature
+signals are therefore corroborating observations. The two studies
+share a measurement method and related trapping-model assumptions;
+separate acquisitions do not establish independent calibration or
+eliminate shared systematic errors in the fitted enthalpies.
 
 Four readable Maier δ markers give \(T=1671,1691,1712,1732\) K and
 \(W=0.2274,0.2274,0.2275,0.2267\); Schaefer gives three at
