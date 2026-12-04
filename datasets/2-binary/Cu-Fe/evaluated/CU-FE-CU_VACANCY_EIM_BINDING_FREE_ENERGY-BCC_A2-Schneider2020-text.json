@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "CU",
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "CU_VACANCY_EIM_BINDING_FREE_ENERGY",
+  "conditions": {
+    "P": -1,
+    "T": [0, 0, -1],
+    "X_CU": [
+      0.0
+    ]
+  },
+  "values": [[
+    [0.24], [0.17], [0.09]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Discussion",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      3,
+      4
+    ],
+    "pdf_pages": [
+      3,
+      4
+    ],
+    "locator": "Discussion",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-reported-values.csv",
+    "csv_lines": [5, 6, 25],
+    "evidence_type": "reported model result",
+    "series": "Cu-vacancy binding",
+    "units": "eV/pair",
+    "basis": "First/second-neighbor pair attraction in eV per pair (positive binding). FM 1nn is repeated in prose; PM 1nn temperature not stated.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder. T=-1 means no single numeric temperature is stated for the result. X_CU=0 indexes solute infinite dilution.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Single substitutional Cu tracer and a vacancy in a BCC Fe host, at the dilute-solute limit. X_CU=0 indexes the limit, not the composition of a defect supercell. Numerical Cu fraction and cell size are not given in the main paper.",
+    "states": [
+      "FM 1nn",
+      "FM 2nn",
+      "PM 1nn"
+    ],
+    "uncertainty_as_printed": [
+      null,
+      null,
+      null
+    ],
+    "qualifications": [
+      "Attraction positive; repeated on p. 4",
+      "Attraction positive",
+      "Attraction positive; exact temperature not printed for this result"
+    ]
+  }
+}

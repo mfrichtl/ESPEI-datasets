@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "TRACER_DIFFUSION_PREFACTOR",
+  "conditions": {
+    "P": -1,
+    "T": [-1],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [[
+    [0.00018]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Table I caption",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      4
+    ],
+    "pdf_pages": [
+      4
+    ],
+    "locator": "Table I caption",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-reported-values.csv",
+    "csv_lines": [23],
+    "evidence_type": "reported model result",
+    "series": "Diffusion prefactor D0",
+    "units": "m^2/s",
+    "basis": "Model diffusion prefactor in SI units; no single state temperature, with the printed absolute uncertainty.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder. T=-1 means no single numeric temperature is stated for the result.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Pure BCC Fe with a dilute single vacancy; the magnetic formation reference is the frozen FM host and its known formation energy. The lattice is constrained BCC, including points outside stable alpha Fe.",
+    "states": [
+      "model"
+    ],
+    "uncertainty_as_printed": [
+      "±9 × 10^-5 m^2/s"
+    ],
+    "qualifications": [
+      "No single evaluation temperature"
+    ]
+  }
+}

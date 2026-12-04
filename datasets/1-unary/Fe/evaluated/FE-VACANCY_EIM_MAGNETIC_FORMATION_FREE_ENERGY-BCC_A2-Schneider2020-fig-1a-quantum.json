@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VACANCY_EIM_MAGNETIC_FORMATION_FREE_ENERGY",
+  "conditions": {
+    "P": -1,
+    "T": [0, 100, 200, 300, 500, 700, 800, 900, 1000, 1050, 1100, 1200, 1300, 1500, 1800, 2000],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [[
+    [2.2], [2.2], [2.2], [2.199], [2.198], [2.188],
+    [2.176], [2.146], [2.102], [2.041], [2.019], [2.0],
+    [1.998], [1.999], [1.996], [1.999]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Fig. 1a",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      3
+    ],
+    "pdf_pages": [
+      3
+    ],
+    "locator": "Fig. 1a",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-figure-pixels.csv",
+    "csv_lines": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    "evidence_type": "digitized model result",
+    "series": "Quantum",
+    "units": "eV/vacancy",
+    "basis": "Formation magnetic-model free energy; includes its FM formation energy reference and excludes vibrational entropy.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Pure BCC Fe with a dilute single vacancy; the magnetic formation reference is the frozen FM host and its known formation energy. The lattice is constrained BCC, including points outside stable alpha Fe.",
+    "axis_calibration": "source-data/Schneider2020-axis-calibration.csv"
+  }
+}

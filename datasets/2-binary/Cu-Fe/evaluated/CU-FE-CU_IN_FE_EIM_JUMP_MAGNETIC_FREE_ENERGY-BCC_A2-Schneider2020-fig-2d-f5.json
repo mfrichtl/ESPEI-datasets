@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": [
+    "CU",
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "CU_IN_FE_EIM_JUMP_MAGNETIC_FREE_ENERGY",
+  "conditions": {
+    "P": -1,
+    "T": [240, 515, 730, 940, 1015, 1090, 1260, 1990],
+    "X_CU": [
+      0.0
+    ]
+  },
+  "values": [[
+    [0.72], [0.696], [0.654], [0.555], [0.488], [0.43],
+    [0.429], [0.429]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Fig. 2d",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      4
+    ],
+    "pdf_pages": [
+      4
+    ],
+    "locator": "Fig. 2d",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-figure-pixels.csv",
+    "csv_lines": [272, 273, 274, 275, 276, 277, 278, 279],
+    "evidence_type": "digitized model result",
+    "series": "F5",
+    "units": "eV/jump",
+    "basis": "Magnetic migration free energy per jump in the Cu-in-Fe comparison. The plotted F labels are retained; the main paper does not map all labels to microscopic paths.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder. X_CU=0 indexes solute infinite dilution.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Single substitutional Cu tracer and a vacancy in a BCC Fe host, at the dilute-solute limit. X_CU=0 indexes the limit, not the composition of a defect supercell. Numerical Cu fraction and cell size are not given in the main paper.",
+    "axis_calibration": "source-data/Schneider2020-axis-calibration.csv"
+  }
+}

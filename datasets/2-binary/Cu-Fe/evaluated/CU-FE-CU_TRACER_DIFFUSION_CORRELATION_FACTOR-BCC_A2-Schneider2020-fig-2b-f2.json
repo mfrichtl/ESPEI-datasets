@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "CU",
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "CU_TRACER_DIFFUSION_CORRELATION_FACTOR",
+  "conditions": {
+    "P": -1,
+    "T": [100, 285, 400, 515, 625, 740, 855, 945, 1040, 1130, 1245, 1430, 1520, 1705, 1840, 1985],
+    "X_CU": [
+      0.0
+    ]
+  },
+  "values": [[
+    [0.007], [0.032], [0.07], [0.154], [0.255], [0.364],
+    [0.494], [0.582], [0.664], [0.695], [0.711], [0.723],
+    [0.727], [0.719], [0.717], [0.725]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Fig. 2b",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      4
+    ],
+    "pdf_pages": [
+      4
+    ],
+    "locator": "Fig. 2b",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-figure-pixels.csv",
+    "csv_lines": [163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178],
+    "evidence_type": "digitized model result",
+    "series": "f2",
+    "units": "dimensionless",
+    "basis": "Cu tracer kinetic correlation factor; f2 uses evolving magnetism and f2 (FM) holds the spin state at FM at all atomic temperatures.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder. X_CU=0 indexes solute infinite dilution.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Single substitutional Cu tracer and a vacancy in a BCC Fe host, at the dilute-solute limit. X_CU=0 indexes the limit, not the composition of a defect supercell. Numerical Cu fraction and cell size are not given in the main paper.",
+    "axis_calibration": "source-data/Schneider2020-axis-calibration.csv"
+  }
+}

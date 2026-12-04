@@ -32,8 +32,9 @@ calculations used 108/128 sites for relaxed spins or 54/72 for constrained
 spins. Static magnetic special quasirandom structures (`mSQS`) represent
 disorder with optimized moments at 0 K; they are different from thermal PM
 averaging. The FCC effective interaction models (EIMs) are new; the BCC
-EIM is explicitly reused from Schneider et al. [24]. Check that primary
-source before treating a BCC number or curve as independent of [24].
+EIM is explicitly reused from [Schneider et al. [24]](Schneider2020-bcc-iron-diffusion.md).
+Treat the BCC model outputs as shared lineage, retaining differences
+between the reported values and spin treatments.
 
 Eq. (3) combines onsite \(\varepsilon_i+A_iM_i^2+B_iM_i^4\) and
 exchange \(J_{ij}\mathbf M_i\cdot\mathbf M_j\), weighted by the site

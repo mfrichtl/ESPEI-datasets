@@ -1,0 +1,58 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "DIFFUSION_EIM_ACTIVATION_LIMIT",
+  "conditions": {
+    "P": -1,
+    "T": [0, 2000],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [[
+    [2.92], [2.46]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Table I",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      4
+    ],
+    "pdf_pages": [
+      4
+    ],
+    "locator": "Table I",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-reported-values.csv",
+    "csv_lines": [15, 16],
+    "evidence_type": "reported model result",
+    "series": "Activation limit Q",
+    "units": "eV",
+    "basis": "As-printed Table I FM (ground-state limit) and PM (2000 K) calculated values. Preserve the separate Hf, Hm and Q columns as printed. Q is reported for diffusion; the printed Hf+Hm does not reproduce it.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Pure BCC Fe with a dilute single vacancy; the magnetic formation reference is the frozen FM host and its known formation energy. The lattice is constrained BCC, including points outside stable alpha Fe.",
+    "states": [
+      "FM",
+      "PM"
+    ],
+    "uncertainty_as_printed": [
+      "0.05 eV estimated fit error",
+      "0.05 eV estimated fit error"
+    ],
+    "qualifications": [
+      "As printed; differs from printed Hf plus Hm",
+      "As printed; differs from printed Hf plus Hm"
+    ]
+  }
+}

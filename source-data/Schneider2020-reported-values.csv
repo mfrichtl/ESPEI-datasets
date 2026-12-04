@@ -1,0 +1,26 @@
+page,locator,system,quantity,state,T_K,value_as_printed,value,units,uncertainty_as_printed,references,qualification
+2,Methods,Fe,Curie temperature,EIM,,1050,1050,K,,,Predicted from bulk BCC Fe EIM
+2,Methods,Fe,Curie temperature,experimental comparator,,1044,1044,K,,53,Secondary handbook comparator
+2,Eq. (4),Fe,Self-diffusion correlation factor,BCC,,0.727,0.727,dimensionless,,60,External theoretical input; Fig. 2b is the same reference to plot precision
+3,Discussion,Cu-Fe,Cu-vacancy binding,FM 1nn,0,0.24,0.24,eV/pair,,,Attraction positive; repeated on p. 4
+3,Discussion,Cu-Fe,Cu-vacancy binding,FM 2nn,0,0.17,0.17,eV/pair,,,Attraction positive
+4,Table I,Fe,Formation limit Hf,FM,0,2.20,2.20,eV/vacancy,0.05 eV estimated fit error,,FM ground-state limit
+4,Table I,Fe,Formation limit Hf,PM,2000,1.99,1.99,eV/vacancy,0.05 eV estimated fit error,,2000 K BCC model limit
+4,Table I,Cu-Fe,Formation limit Hf,FM,0,2.04,2.04,eV/vacancy,0.05 eV estimated fit error,,Cu diffusion column; vacancy shell/reference unspecified in Table I
+4,Table I,Cu-Fe,Formation limit Hf,PM,2000,1.99,1.99,eV/vacancy,0.05 eV estimated fit error,,Cu diffusion column; vacancy shell/reference unspecified in Table I
+4,Table I,Fe,Migration limit Hm,FM,0,0.69,0.69,eV/jump,0.05 eV estimated fit error,,FM ground-state limit
+4,Table I,Fe,Migration limit Hm,PM,2000,0.43,0.43,eV/jump,0.05 eV estimated fit error,,2000 K BCC model limit
+4,Table I,Cu-Fe,Migration limit Hm,FM,0,0.55,0.55,eV/jump,0.05 eV estimated fit error,,Cu diffusion column
+4,Table I,Cu-Fe,Migration limit Hm,PM,2000,0.39,0.39,eV/jump,0.05 eV estimated fit error,,Cu diffusion column
+4,Table I,Fe,Activation limit Q,FM,0,2.92,2.92,eV,0.05 eV estimated fit error,,As printed; differs from printed Hf plus Hm
+4,Table I,Fe,Activation limit Q,PM,2000,2.46,2.46,eV,0.05 eV estimated fit error,,As printed; differs from printed Hf plus Hm
+4,Table I,Cu-Fe,Activation limit Q,FM,0,2.66,2.66,eV,0.05 eV estimated fit error,,As printed; differs from printed Hf plus Hm
+4,Table I,Cu-Fe,Activation limit Q,PM,2000,2.44,2.44,eV,0.05 eV estimated fit error,,As printed; differs from printed Hf plus Hm
+4,Table I,Fe,Experimental activation Q,FM,,2.63–3.10,,eV,,1–5;7;8;10;66,Range quoted from other sources; no single evaluation temperature
+4,Table I,Fe,Experimental activation Q,PM,,2.48–2.92,,eV,,1–5;7;8;10;66,Range quoted from other sources; no single evaluation temperature
+4,Table I,Cu-Fe,Experimental activation Q,FM,,2.53,2.53,eV,,67,Authors' Arrhenius reduction of Toyama et al.; original rows and fit range unverified
+4,Table I,Cu-Fe,Experimental activation Q,PM,,2.43,2.43,eV,,67,Authors' Arrhenius reduction of Toyama et al.; PM source assignment unresolved
+4,Table I caption,Fe,Diffusion prefactor D0,model,,1.8 × 10^-4,0.00018,m^2/s,±9 × 10^-5 m^2/s,,No single evaluation temperature
+4,Table I caption,Cu-Fe,Diffusion prefactor D0,model,,6.7 × 10^-5,0.000067,m^2/s,±3 × 10^-6 m^2/s,,No single evaluation temperature
+4,Discussion,Cu-Fe,Cu-vacancy binding,PM 1nn,,0.09,0.09,eV/pair,,,Attraction positive; exact temperature not printed for this result
+4,Discussion,Cu-Fe,Cu diffusion correlation factor,high-T asymptote,,0.73,0.73,dimensionless,,,Rounded endpoint of Fig. 2b f2; shared model result

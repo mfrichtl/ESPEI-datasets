@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "FE_TRACER_DIFFUSION_COEFFICIENT",
+  "conditions": {
+    "P": -1,
+    "T": [1391, 1264, 1229, 1198, 1040, 959, 925, 882, 857, 802],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [[
+    [1.288e-13], [1.803e-14], [8.69e-15], [5.242e-15], [9.192e-17], [1.362e-17],
+    [5.097e-18], [1.151e-18], [4.187e-19], [4.685e-20]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Fig. 2a",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      4
+    ],
+    "pdf_pages": [
+      4
+    ],
+    "locator": "Fig. 2a",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-figure-pixels.csv",
+    "csv_lines": [153, 154, 155, 156, 157, 158, 159, 160, 161, 162],
+    "evidence_type": "digitized model result",
+    "series": "Asymptote",
+    "units": "m^2/s",
+    "basis": "Fe self tracer diffusion coefficient in BCC Fe; the ordinate is log10(D / (m^2/s)); anti-logarithm in the stored values.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Pure BCC Fe with a dilute single vacancy; the magnetic formation reference is the frozen FM host and its known formation energy. The lattice is constrained BCC, including points outside stable alpha Fe.",
+    "axis_calibration": "source-data/Schneider2020-axis-calibration.csv"
+  }
+}

@@ -63,6 +63,7 @@ for the independent FCC assessment.
 
 ## Carbon–vacancy trapping
 
+- [ ] [Tapasa et al. (2007)](https://doi.org/10.1016/j.actamat.2006.05.029) — [Schneider ref. 19](../Schneider2020-bcc-iron-diffusion.md#citation-and-overlap-audit), primary atomistic C-diffusion and C–vacancy model in α Fe. Check configurations and reference cases against Domain–Becquart–Foct before comparing binding or migration.
 - [ ] [Diehl–Merbold–Weller (1977)](https://doi.org/10.1016/0036-9748%2877%2990080-1) — [Schaefer ref. 6](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), recovery and impurity criterion. Separate actual C assays, annealing signals and inferred trapping from the [Fe–N](Fe-N.md) cases.
 - [ ] [Mondino–Seeger (1977)](https://doi.org/10.1016/0036-9748%2877%2990081-3) — [Schaefer ref. 7](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), interstitial–vacancy interaction and Snoek–Köster interpretation; distinguish primary measurements from model and previous recovery inputs. Check carbon separately from [nitrogen](Fe-N.md) and group-V host metals.
 - [x] [De Schepper et al. (1983)](../DeSchepper1983-iron-vacancies.md) — archived the Table III binding assumptions and the 750 at. ppm heating signal bracket disabled. The latter is not a tie line; the pure Fe enthalpy is tracked in [Fe](Fe.md#thermal-vacancies).

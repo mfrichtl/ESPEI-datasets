@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VACANCY_EIM_MAGNETIC_FORMATION_ENTROPY",
+  "conditions": {
+    "P": -1,
+    "T": [0, 100, 200, 300, 500, 700, 800, 900, 1000, 1050, 1100, 1200, 1300, 1500, 1800, 2000],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [[
+    [0.0], [0.0], [0.017], [0.067], [0.318], [0.82],
+    [2.394], [4.269], [8.186], [9.492], [3.097], [1.272],
+    [0.033], [0.017], [-0.017], [-0.017]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Fig. 1e",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      3
+    ],
+    "pdf_pages": [
+      3
+    ],
+    "locator": "Fig. 1e",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-figure-pixels.csv",
+    "csv_lines": [90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105],
+    "evidence_type": "digitized model result",
+    "series": "Quantum",
+    "units": "k_B/vacancy",
+    "basis": "Formation entropy from the magnetic model only, in k_B per vacancy; points close to zero are limited by raster resolution.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Pure BCC Fe with a dilute single vacancy; the magnetic formation reference is the frozen FM host and its known formation energy. The lattice is constrained BCC, including points outside stable alpha Fe.",
+    "axis_calibration": "source-data/Schneider2020-axis-calibration.csv"
+  }
+}

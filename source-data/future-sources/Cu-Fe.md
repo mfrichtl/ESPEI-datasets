@@ -1,5 +1,22 @@
 # Cu–Fe — source checklist
 
+## Dilute diffusion and vacancies
+
+- [x] [Schneider–Fu–Soisson–Barreteau (2020), arXiv v2 main paper](../Schneider2020-bcc-iron-diffusion.md) — separate disabled dilute Cu-in-BCC-Fe binding, jump barriers, correlation and tracer predictions. Temperature and microscopic reference gaps are explicit; [unary Fe](Fe.md#thermal-vacancies) comparisons are separate.
+- [ ] [Schneider et al. (2020), supplement](https://link.aps.org/supplemental/10.1103/PhysRevLett.124.215901) — [main ref. 52](../Schneider2020-bcc-iron-diffusion.md#model-and-basis), access restricted. Resolve jump labels, Cu-local formation reference, binding temperature and the tracer reduction.
+- [ ] [Toyama et al. (2014)](https://doi.org/10.1016/j.scriptamat.2014.03.009) — Schneider [67], primary Cu in FM Fe atom-probe diffusion-couple profiles and solubility. The abstract gives 550–750 °C and 3.22 eV; Schneider's 2.53/2.43 eV FM/PM attribution is unresolved. Recover primary rows before using the pooled replot.
+- [ ] [Salje–Feller-Kniepmeier (1977)](https://doi.org/10.1063/1.323934) — Schneider [14], primary chemical diffusion and solubility in BCC/FCC Fe. Separate α and γ, magnetic intervals and thermodynamic factors before treating these as tracer comparisons.
+- [ ] [Rothman–Peterson–Walter–Nowicki (1968)](https://doi.org/10.1063/1.1655922) — Schneider [12], primary Cu tracer in Fe. Verify bulk and intergranular arms and whether either is used in Fig. 2.
+- [ ] V. A. Lazarev and V. M. Golikov (1970), *Fiz. Met. Metalloved.* **29**, 598 — Schneider [13], primary Cu-in-Fe diffusion lead. Recover original and translation, phase and marker assignments; Fig. 2 caption does not list it.
+- [ ] G. R. Speich, J. A. Gula and R. M. Fisher (1966), *The Electron Microprobe* — Schneider [11], Cu diffusion lead. Locate the contribution and verify whether it supplied primary Cu profiles or a reused plot.
+- [ ] [Soisson–Fu (2007)](https://doi.org/10.1103/PhysRevB.76.214102) — Schneider [35], calculated Cu precipitation and vacancy trapping lineage. Compare saddle topology, binding sign and common DFT data before calling it independent.
+- [ ] [Gorbatov et al. (2013)](https://doi.org/10.1103/PhysRevB.88.174113) — Schneider [31], model of magnetism and Cu precipitation. Separate chemical solute interaction from vacancy binding and check reused DFT references.
+- [ ] [Gorbatov et al. (2011)](https://doi.org/10.1016/j.jnucmat.2011.09.002) — Schneider [24], model comparator for solute–vacancy binding in FM and PM BCC Fe. Check the Cu shell geometry, binding sign and disordered reference.
+- [ ] [Mehrer (2007), *Diffusion in Solids*](https://doi.org/10.1007/978-3-540-71488-0) — Schneider [59], secondary dilute-solute jump/correlation guide. Trace the first-neighbor occupancy convention before comparing Cu chemical and tracer diffusivities.
+- [ ] [Kulitckii–Kulitckaya (2026)](https://doi.org/10.1515/rams-2025-0282) — secondary map for Cu volume diffusion and fast paths in α Fe, found while resolving Schneider [67]. Recover original runs before scoring its comparisons.
+
+## Phase boundaries and magnetic probes
+
 - [ ] [Onodera et al. (1994)](https://doi.org/10.1103/PhysRevB.50.3532) — [Li ref. 37](../Li2021-magnetic-vacancies.md#citation-and-overlap-audit), primary neutron diffraction on 50–60 nm FCC Fe precipitates in Cu. The ambient 67 K is a constrained precipitate result. Recover composition, coherency, strain and the pressure series before comparing with [pure FCC Fe](Fe.md#thermal-vacancies).
 
 - [ ] [Ruer–Goerens (1916 as cited), “Das System Eisen-Kupfer,” *Ferrum* **14**, starting p. 49](https://books.google.com/books?id=jnATAQAAMAAJ&pg=PA49) — [Ruer–Goerens (1917) p. 174 n. 2](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary heat/cool bracketing lead for the Fe–Cu transformation. The Fe–C paper reuses the method without adding Cu measurements.

@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VACANCY_RUCH_MAGNETIC_MIGRATION_FREE_ENERGY",
+  "conditions": {
+    "P": -1,
+    "T": [30, 125, 220, 310, 405, 500, 595, 690, 780, 875, 970, 1160, 1255, 1345, 1440, 1535, 1630, 1725, 1820, 1910],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [[
+    [0.69], [0.688], [0.684], [0.68], [0.674], [0.666],
+    [0.651], [0.634], [0.616], [0.59], [0.548], [0.46],
+    [0.449], [0.445], [0.445], [0.445], [0.445], [0.445],
+    [0.445], [0.445]
+  ]],
+  "bibtex": "SchneiderFuSoissonBarreteau2020IronDiffusion",
+  "reference": "Schneider, Fu, Soisson and Barreteau (2020), Fig. 3c",
+  "comment": "Disabled: comparison-only source output; stock ESPEI has no likelihood for this defect, spin-model or kinetic observable.",
+  "source": {
+    "doi": "10.1103/PhysRevLett.124.215901",
+    "edition": "arXiv:2002.03126v2 (2020-08-05), author manuscript",
+    "snapshot_url": "https://arxiv.org/pdf/2002.03126v2",
+    "snapshot_sha256": "327f934799be801df9e59776060f3fd122264ccbcef3274359c8574ca9ce780e",
+    "printed_pages": [
+      4
+    ],
+    "pdf_pages": [
+      4
+    ],
+    "locator": "Fig. 3c",
+    "audit": "source-data/Schneider2020-bcc-iron-diffusion.md",
+    "transcription": "source-data/Schneider2020-figure-pixels.csv",
+    "csv_lines": [350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369],
+    "evidence_type": "digitized model result",
+    "series": "Ruch",
+    "units": "eV/jump",
+    "basis": "Ruch interpolation of BCC Fe vacancy migration magnetic free energy from the EIM limits and magnetization; shared with Fig. 1b.",
+    "conditions_note": "Pressure not stated; P=-1 is an archival placeholder.",
+    "model_scope": "BCC lattice model; vacancy and saddle results use separate effective interaction models fitted to DFT. Pure BCC Fe with a dilute single vacancy; the magnetic formation reference is the frozen FM host and its known formation energy. The lattice is constrained BCC, including points outside stable alpha Fe.",
+    "axis_calibration": "source-data/Schneider2020-axis-calibration.csv"
+  }
+}

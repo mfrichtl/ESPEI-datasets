@@ -1,5 +1,9 @@
 # Co–Fe — source checklist
 
+- [ ] [James–Leak (1966)](https://doi.org/10.1080/14786436608211966) — [Schneider ref. 5](../Schneider2020-bcc-iron-diffusion.md#citation-and-overlap-audit), primary Co tracer diffusion in α and δ Fe. Separate the Co uptake and transport from the [unary Fe](Fe.md#thermal-vacancies) controls.
+- [ ] [Walter–Peterson (1969)](https://doi.org/10.1103/PhysRev.178.922) — Schneider [3], primary effect of Co additions on Fe tracer diffusion. Verify compositions, phase, and isotope convention separately from the unary experiments.
+- [ ] [Pierron-Bohnes–Cadeville–Gautier (1983)](https://doi.org/10.1088/0305-4608/13/8/014) — likely Schneider [29], with malformed authors/locator. Primary quenched Fe–Co NMR short-range order; check equilibration and magnetic contributions before using the inferred chemical interactions.
+
 - [ ] Ruer–Klesper (1914), *Ferrum* **11**, 257–261 — [Ruer–Goerens citation audit](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit) and the title indexed in the *Handbuch der Eisen- und Stahlgießerei*; primary γ/δ lead for Co additions. Verify the Co and C assays and distinguish any binary series from the shared [Fe](Fe.md) and [Fe–C](C-Fe.md#high-temperature-and-invariant-checks) controls.
 
 - [ ] [Belton–Fruehan (1967)](https://doi.org/10.1021/j100864a034) — Ueda [10], mass-spectrometry method. Verify Co–Fe melt activity measurements and normalization, separately from the [Fe–Ni](Fe-Ni.md) runs and the nominal-binary [C–Fe](C-Fe.md) application.
