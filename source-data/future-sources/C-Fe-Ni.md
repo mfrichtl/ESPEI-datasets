@@ -2,6 +2,7 @@
 
 ## Open
 
+- [ ] [Goto–Ban-ya–Matoba (1963)](C-Fe-Ni-O.md) — Suzuki [6], primary CO/CO₂ assays with Ni; verify whether any high-Ni measurements support a separate C–Ni reference or oxygen-free projection.
 - [ ] Kraume (1969), TU Clausthal thesis — Okamoto [69Kra], Ni effect on liquidus. Recover actual Ni/C assays and distinguish single additions from mixed alloy runs and the shared [binary baseline](C-Fe.md#high-temperature-and-invariant-checks).
 - [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Okamoto [31Soh]; verify Ni assays and distinguish liquid graphite saturation from solid solvi, and from the earlier Schichtel–Piwowarsky runs below.
 - [ ] [Mori–Fujimura–Noda (1967), Kyoto Table 2](https://hdl.handle.net/2433/280696) — Mori (1968) [1], primary 1550 °C gas-equilibrated Ni heats. Heats 7/8/36 are already [encoded binary controls](../Mori1968-liquid-carbon-activities.md#disposition-and-overlap). Check the 1966 edition and the Ni-rich extent before assigning composition coverage.

@@ -1,0 +1,113 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MO", "O"],
+    "phases": ["LIQUID"],
+    "output": "HENRY_C_EPSILON",
+    "conditions": {
+        "P": 101325,
+        "T": [1833.15],
+        "X_C": [0.0],
+        "X_MO": [0.0],
+        "X_O": [0.0]
+    },
+    "values": [
+        [
+            [-6.15]
+        ]
+    ],
+    "reference": "Suzuki, Ban-ya and Fuwa (1970), Table 7 and Table 8, p. 1817 (PDF p. 9), Mo row; §4.1.2, p. 1813, §4.2.2, p. 1816, §4.3, p. 1818",
+    "bibtex": "SuzukiBanyaFuwa1970LiquidCarbonOxygen",
+    "comments": "Value is the Table 7 mole-fraction slope as printed. Related mass-percent coefficients and separate text reductions are preserved under source, including disagreements. Held: these coefficients do not supply composition/absolute activity pairs and reuse underlying heats or literature; X conditions are archive indices.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.56.14_1809",
+        "snapshot_sha256": "042f43628e09af7e1c0a97dbc09874d0449deef6ff8e9d5ffb5564fda39b5446",
+        "locator": "Table 7 and Table 8, p. 1817 (PDF p. 9), Mo row; §4.1.2, p. 1813, §4.2.2, p. 1816, §4.3, p. 1818",
+        "audit": "source-data/Suzuki1970-liquid-carbon-oxygen.md",
+        "temperature_as_printed_degC": 1560,
+        "pressure_basis": "P is nominal 1 atm for archive indexing; no heat-specific pressure reported.",
+        "composition_conditions_are_archive_indices": true,
+        "kind": "author-reduced comparison and literature summary",
+        "raw_tables": ["source-data/Suzuki1970-tables-7-8.csv", "source-data/Suzuki1970-section-coefficients.csv"],
+        "solute": "Mo",
+        "values_basis": "d ln(gamma_C)/d N_j, dimensionless, Henrian mole-fraction scale",
+        "coefficient_basis": {
+            "epsilon_C_mole_fraction": "d ln(gamma_C)/d N_j, dimensionless, Henrian mole-fraction scale",
+            "log10_C_wt_linear": "coefficient of [mass% j] in log10(f_C), inverse mass-percent points",
+            "log10_C_wt_quadratic": "coefficient of [mass% j]^2 in log10(f_C), inverse squared mass-percent points",
+            "log10_O_wt_linear": "coefficient of [mass% j] in log10(f_O), inverse mass-percent points",
+            "log10_O_wt_C_cross": "coefficient of [mass% j][mass% C] in log10(f_O), inverse squared mass-percent points",
+            "log10_CO_wt_product_slope": "coefficient of [mass% j] in log10(m'') − log10(m'), inverse mass-percent points; m = [mass% C][mass% O]"
+        },
+        "table_7_as_printed": {
+            "table": "7",
+            "element": "Mo",
+            "epsilon_C_mole_fraction": "-6.15",
+            "strict_upper_x_element": "0.12",
+            "log10_C_wt_linear": "-0.0137",
+            "log10_C_wt_quadratic": "-0.000061",
+            "log10_O_wt_linear": "",
+            "log10_O_wt_C_cross": "",
+            "strict_upper_element_wt_pct": "",
+            "lineage": "this work"
+        },
+        "table_8_as_printed": {
+            "table": "8",
+            "element": "Mo",
+            "epsilon_C_mole_fraction": "",
+            "strict_upper_x_element": "",
+            "log10_C_wt_linear": "",
+            "log10_C_wt_quadratic": "",
+            "log10_O_wt_linear": "0.0015",
+            "log10_O_wt_C_cross": "0.013",
+            "strict_upper_element_wt_pct": "15",
+            "lineage": "this work and Matoba–Kuwana baseline"
+        },
+        "section_equations_as_printed": [
+            {
+                "section": "4.1.2",
+                "printed_page": "1813",
+                "element": "Mo",
+                "epsilon_C_mole_fraction": "-6.15",
+                "strict_upper_x_element": "0.12",
+                "log10_C_wt_linear": "-0.0137",
+                "log10_C_wt_quadratic": "-0.000061",
+                "log10_O_wt_linear": "",
+                "log10_O_wt_C_cross": "",
+                "log10_CO_wt_product_slope": "",
+                "strict_upper_element_wt_pct": "20"
+            },
+            {
+                "section": "4.2.2",
+                "printed_page": "1816",
+                "element": "Mo",
+                "epsilon_C_mole_fraction": "",
+                "strict_upper_x_element": "",
+                "log10_C_wt_linear": "",
+                "log10_C_wt_quadratic": "",
+                "log10_O_wt_linear": "0.005",
+                "log10_O_wt_C_cross": "0.013",
+                "log10_CO_wt_product_slope": "",
+                "strict_upper_element_wt_pct": "15"
+            },
+            {
+                "section": "4.3",
+                "printed_page": "1818",
+                "element": "Mo",
+                "epsilon_C_mole_fraction": "",
+                "strict_upper_x_element": "",
+                "log10_C_wt_linear": "",
+                "log10_C_wt_quadratic": "",
+                "log10_O_wt_linear": "",
+                "log10_O_wt_C_cross": "",
+                "log10_CO_wt_product_slope": "0.002",
+                "strict_upper_element_wt_pct": "20"
+            }
+        ],
+        "carbon_basis_bibtex": ["SuzukiBanyaFuwa1970LiquidCarbonOxygen", "BanyaMatoba1962LiquidFeCO"],
+        "oxygen_basis_bibtex": [
+            "SuzukiBanyaFuwa1970LiquidCarbonOxygen",
+            "BanyaMatoba1962LiquidFeCO",
+            "MatobaKuwana1965LiquidOxygenAlloys"
+        ]
+    }
+}

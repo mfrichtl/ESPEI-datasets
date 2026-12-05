@@ -1,5 +1,6 @@
 # C–Fe–P — source checklist
 
+- [ ] [Ban-ya–Matoba (1963), P dephosphorization study II](C-Fe-O-P.md) — Suzuki [7], gas-equilibrated P-bearing alloys; check the oxygen assays and the carbon reference before any oxygen-free projection.
 - [x] [Krielaart–Brakman–van der Zwaag (1996), Fig. 2(d), Fig. 4, Eq. (10) and Table II](../Krielaart1996-Fe-C-DSC.md#disposition) — four disabled records for the 0.80 mass % C, 0.038 mass % P specimen: apparent Cp, derived pearlite fraction, heat estimate and Cp ratio with the completed-product equation. No P dependence or phase compositions can be isolated. The companion alloys are tracked under [C–Fe](C-Fe.md#solid-state-transformation-calorimetry).
 - [ ] [Krielaart (1995), TU Delft thesis](https://resolver.tudelft.nl/uuid:d1745687-d7b5-415f-83bc-d6d9852176d8) — check the DSC chapter for the same P-bearing slice, any post-treatment assay and the underlying heat-flow data. Map overlap with the journal scans before using anything as new evidence; see [C–Fe](C-Fe.md#solid-state-transformation-calorimetry).
 

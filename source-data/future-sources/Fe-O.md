@@ -1,0 +1,6 @@
+# Fe–O — source checklist
+
+- [ ] [Floridis–Chipman (1958)](https://www.osti.gov/biblio/4305517) — Suzuki [10], primary H₂/H₂O oxygen self-interaction and gas calibration. Separate the reproduced early results from new Fe–O assays and alloy series in [Co](Co-Fe-O.md), [Mo](Fe-Mo-O.md), [W](Fe-O-W.md), [Cu](Cu-Fe-O.md), [Au](Au-Fe-O.md) and [Pt](Fe-O-Pt.md). Check the AIME volume against OneMine's later catalog date.
+- [ ] [Matoba–Kuwana (1965), Japanese](https://doi.org/10.2355/tetsutohagane1955.51.2_163) — Suzuki [11], gas comparison for dilute O, especially Co, Mo and W. Resolve Fe controls and the common gas convention across [Co](Co-Fe-O.md), [Cr](Cr-Fe-O.md), [Mo](Fe-Mo-O.md), [Ni](Fe-Ni-O.md), [Sn](Fe-O-Sn.md) and [W](Fe-O-W.md).
+- [ ] [Matoba–Kuwana (1965), *Tetsu-to-Hagané Overseas*](https://doi.org/10.2355/isijintoverseas.5.3_187) — related publication to Suzuki [11]; compare contents and same-temperature gas/assay rows before counting both.
+- [ ] [Sakao–Sano (1962)](https://doi.org/10.2320/jinstmet1952.26.1_30) — Suzuki [12], verify Fe controls and calibration reused across the three alloy systems. Keep these oxygen standards distinct from the [C/CO/CO₂ baseline](C-Fe-O.md).

@@ -1,0 +1,16 @@
+table,element,epsilon_C_mole_fraction,strict_upper_x_element,log10_C_wt_linear,log10_C_wt_quadratic,log10_O_wt_linear,log10_O_wt_C_cross,strict_upper_element_wt_pct,lineage
+7,C,14.7,0.09,0.28,-0.011,,,,Ban-ya–Matoba baseline
+7,Ni,2.61,0.25,0.011,,,,,earlier measurements
+7,Co,1.40,0.25,0.0060,,,,,this work
+7,Cr,-7.01,0.3,-0.033,,,,,earlier measurements
+7,Mo,-6.15,0.12,-0.0137,-0.000061,,,,this work
+7,W,-6.54,0.08,-0.0056,-0.000050,,,,this work
+7,V,-16.1,0.1,-0.077,,,,,this work
+7,Nb,-23.3,0.035,-0.059,-0.00024,,,,this work
+7,Ta,-17.7,0.003,-0.23,,,,,this work
+7,P,5.71,0.09,0.041,-0.00034,,,,earlier measurements
+8,Co,,,,,0.012,,15,this work
+8,Mo,,,,,0.0015,0.013,15,this work and Matoba–Kuwana baseline
+8,W,,,,,0.0075,,20,this work
+8,V,,,,,-0.27,0.29,5,this work and Dastur–Chipman baseline
+8,Nb,,,,,-0.14,0.18,5,this work and Elle–Chipman baseline

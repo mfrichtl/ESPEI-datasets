@@ -1,0 +1,80 @@
+{
+    "disabled": true,
+    "components": ["C", "FE", "MO", "O"],
+    "phases": ["LIQUID"],
+    "output": "EQUILIBRIUM_C_WT_PCT_CO_CO2",
+    "conditions": {
+        "P": 101325,
+        "T": [1833.15],
+        "X_C": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+        "X_MO": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+        "X_O": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+    },
+    "values": [
+        [
+            [0.506, 0.576, 0.55, 0.601, 0.562, 0.634, 0.683, 0.692, 0.486, 0.505, 0.528, 0.613, 0.576, 0.649]
+        ]
+    ],
+    "reference": "Suzuki, Ban-ya and Fuwa (1970), Table 2, p. 1811 (PDF p. 3), rows 1–14",
+    "bibtex": "SuzukiBanyaFuwa1970LiquidCarbonOxygen",
+    "comments": "Final quenched C assay, mass percent. Paired raw columns in source follow the same row order. Held: ESPEI has no gas-imposed composition likelihood for these records, and no compatible activity conversion has been verified. Missing O is unknown. X conditions are archive indices.",
+    "source": {
+        "doi": "10.2355/tetsutohagane1955.56.14_1809",
+        "snapshot_sha256": "042f43628e09af7e1c0a97dbc09874d0449deef6ff8e9d5ffb5564fda39b5446",
+        "locator": "Table 2, p. 1811 (PDF p. 3), rows 1–14",
+        "audit": "source-data/Suzuki1970-liquid-carbon-oxygen.md",
+        "temperature_as_printed_degC": 1560,
+        "pressure_basis": "P is nominal 1 atm for archive indexing; no heat-specific pressure reported.",
+        "composition_conditions_are_archive_indices": true,
+        "kind": "gas–liquid equilibrations and author-derived apparent constants",
+        "raw_table": "source-data/Suzuki1970-tables-1-6.csv",
+        "table": 2,
+        "solute": "Mo",
+        "values_basis": "mass percent C of the quenched Fe-rich liquid charge",
+        "gas_basis": {
+            "q_C_atm": "p_CO^2/p_CO2 in atm",
+            "q_O": "p_CO2/p_CO, dimensionless"
+        },
+        "reaction_equations": [
+            "C(in liquid Fe) + CO2(g) = 2CO(g)",
+            "O(in liquid Fe) + CO(g) = CO2(g)",
+            "C(in liquid Fe) + O(in liquid Fe) = CO(g)"
+        ],
+        "apparent_log10_constants": [
+            "log10(q_C/[mass% C])",
+            "log10(q_O/[mass% O])",
+            "log10(p_CO/([mass% C][mass% O]))"
+        ],
+        "assay_basis": "measured final mass percent in the quenched alloy; no mole fractions imputed",
+        "oxygen_assay_reproducibility_mass_pct_points": "±(0.06*[mass% O] + 0.0002), §2.3",
+        "table_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+        "heat_ids_as_printed": [
+            "ST 41",
+            "ST 6",
+            "ST 43",
+            "ST 46",
+            "ST 47",
+            "ST 48",
+            "ST 50",
+            "ST 62",
+            "ST 59",
+            "ST 87",
+            "ST 44",
+            "ST 60",
+            "ST 45",
+            "ST 61"
+        ],
+        "paired_columns_as_printed": {
+            "q_C_atm": [254.0, 267.0, 254.0, 254.0, 254.0, 254.0, 254.0, 267.0, 267.0, 258.0, 254.0, 267.0, 254.0, 267.0],
+            "q_O": [
+                0.00393, 0.00373, 0.00393, 0.00393, 0.00393, 0.00393, 0.00393, 0.00373, 0.00373, 0.00387,
+                0.00393, 0.00373, 0.00393, 0.00373
+            ],
+            "O_wt_pct": [0.0058, 0.0053, 0.0059, 0.0045, 0.0044, 0.0045, 0.0043, 0.0043, null, null, null, null, null, null],
+            "solute_wt_pct": [3.82, 7.57, 7.71, 12.0, 15.0, 15.3, 19.6, 19.9, 3.9, 4.17, 8.0, 11.9, 12.0, 15.8],
+            "log10_K1_apparent_wt": [2.701, 2.666, 2.664, 2.626, 2.655, 2.603, 2.57, 2.586, 2.74, 2.708, 2.682, 2.639, 2.644, 2.614],
+            "log10_K2_apparent_wt": [-0.166, -0.154, -0.174, -0.054, -0.05, -0.06, -0.039, -0.062, null, null, null, null, null, null],
+            "log10_K3_apparent_wt": [2.534, 2.512, 2.489, 2.571, 2.604, 2.542, 2.53, 2.525, null, null, null, null, null, null]
+        }
+    }
+}
