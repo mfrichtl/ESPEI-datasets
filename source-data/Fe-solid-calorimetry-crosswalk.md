@@ -153,3 +153,45 @@ Priority remaining: recover Olette–Ferrier (1959) for the solid drop crosswalk
 and separate Sale–Normanton and the 1975 Cezairliyan–McClure transition runs
 from the existing temperature calibrations and Cp series. Braun's thesis is
 optional for the original traces and replicate map.
+
+## Desai's evaluated gamma-to-delta transition
+
+Verified in the [NIST facsimile](https://srd.nist.gov/jpcrdreprint/1.555761.pdf)
+of Desai (1986) cited above. Printed p. 968 (PDF p. 3), §2.1, attributes
+the allotropic temperatures to Sale–Normanton [2]; p. 970 (PDF p. 5),
+§2.3, distinguishes the quoted heat from Desai's recommendation.
+The archive contains three disabled comparison records:
+
+| Quantity | As printed | Provenance |
+| --- | --- | --- |
+| γ→δ temperature | 1667 K (IPTS-68) | Desai's adopted value based on Sale–Normanton; no temperature uncertainty given |
+| γ→δ heat | 765 ± 22 J/mol Fe | Sale–Normanton as quoted in §2.3; primary reduction and uncertainty definition unverified |
+| γ→δ heat | 850 ± 80 J/mol Fe | Desai's evaluation (§2.3 and Table 2 footer), which includes both Sale–Normanton and Braun–Kohlhaas |
+
+Positive heat denotes \(H_{\delta}-H_{\gamma}\) on heating from FCC_A1
+to BCC_A2. The pressure of 101325 Pa is nominal. The Sale–Normanton
+heat record uses 1667 K as Desai's comparison temperature, not as
+verified calorimeter metadata. Both ± values are kept as printed;
+neither is assigned a confidence level or used as a fit weight.
+
+Table 2 (printed p. 973/PDF p. 8) uses the recommended heat once:
+the condensed enthalpy jumps from 51,832 to 52,682 J/mol Fe at 1667 K,
+both relative to α-Fe at 298.15 K. The 850 J/mol difference is the
+same evaluated heat; the tabulated 0.510 ± 0.048 J/(mol K) entropy
+change is its quotient by 1667 K. Neither is additional evidence.
+Use 850 J/mol as an evaluated comparison, or 765 J/mol as a
+separately labeled sensitivity case. The evaluated value is not
+independent of Braun and should not be scored as a separate holdout
+against a fit that uses Braun.
+
+Desai's reference [2] (printed p. 975/PDF p. 10) is F. R. Sale and
+A. S. Normanton, “A Spherical Adiabatic Calorimeter,”
+[*Metallurgical Chemistry* (HMSO, 1972)](https://www.osti.gov/biblio/4588760),
+pp. 19–28 (`SaleNormanton1972`). The proceedings chapter is not
+available for verification here. [Dench–Kubaschewski and Pattison–Willows](future-sources/Fe.md#thermal-vacancies)
+remain primary Fe calorimetry leads. Desai also cites the later
+[Normanton et al. (1975) Fe–Co calorimetry](future-sources/Co-Fe.md)
+[34] in the Cp discussion; check its pure-Fe reference for reuse
+of the 1972 acquisition. This archive is scoped to the Fe γ→δ
+fallback; the rest of the Fe tabulation and the separate
+[Si evaluation](future-sources/Si.md) remain open.

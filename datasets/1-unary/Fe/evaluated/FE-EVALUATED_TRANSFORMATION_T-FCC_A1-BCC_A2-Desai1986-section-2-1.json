@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["FCC_A1", "BCC_A2"],
+    "output": "EVALUATED_TRANSFORMATION_T",
+    "conditions": {"P": 101325, "T": [1667], "X_FE": [1.0]},
+    "values": [[[1667]]],
+    "reference": "Desai (1986), §2.1 and Table 2, adopted gamma-to-delta temperature",
+    "bibtex": "Desai1986",
+    "comments": "Evaluated transition temperature based on Sale and Normanton; primary run conditions and a temperature uncertainty are not given. Comparison only; not a separate equilibrium measurement or ZPF datum.",
+    "source": {
+        "doi": "10.1063/1.555761",
+        "snapshot_sha256": "5ecbe5ac01bf0b3e10cb10aff22c92066274e300451de178185b3f591b4977e9",
+        "locator": "§2.1, p. 968 (NIST PDF p. 3); Table 2 footer, p. 973 (NIST PDF p. 8)",
+        "audit": "source-data/Fe-solid-calorimetry-crosswalk.md#desais-evaluated-gamma-to-delta-transition",
+        "basis": "Adopted gamma-to-delta temperature in K on IPTS-68",
+        "pressure_convention": "Nominal 101325 Pa; no original run pressure assigned",
+        "underlying_reference": "Desai ref. 2: Sale and Normanton (1972), chapter not inspected",
+        "underlying_bibtex": "SaleNormanton1972"
+    }
+}

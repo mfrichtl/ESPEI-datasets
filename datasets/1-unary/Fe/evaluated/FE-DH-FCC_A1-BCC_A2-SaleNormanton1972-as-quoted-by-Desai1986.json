@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1667]},
+    "output": "DH-FCC_A1-BCC_A2",
+    "values": [[[765]]],
+    "reference": "Sale and Normanton (1972), gamma-to-delta heat as quoted in Desai (1986), §2.3",
+    "bibtex": "Desai1986",
+    "comments": "Verified in the review only. The primary calorimetric reduction, reported error definition and the original temperature and pressure are unverified. The record uses Desai's adopted 1667 K for comparisons. This is an input to Desai's recommendation, not a second vote alongside it.",
+    "source": {
+        "doi": "10.1063/1.555761",
+        "snapshot_sha256": "5ecbe5ac01bf0b3e10cb10aff22c92066274e300451de178185b3f591b4977e9",
+        "locator": "§2.3, p. 970 (NIST PDF p. 5), Sale and Normanton row in the transition-heat comparison; ref. 2, p. 975 (PDF p. 10)",
+        "audit": "source-data/Fe-solid-calorimetry-crosswalk.md#desais-evaluated-gamma-to-delta-transition",
+        "basis": "H(delta BCC) − H(gamma FCC), J/mol Fe, as quoted for the transition",
+        "temperature_convention": "1667 K on IPTS-68, as adopted by Desai in §2.1; not independently verified as the primary enthalpy measurement temperature",
+        "pressure_convention": "Nominal 101325 Pa; no original run pressure assigned",
+        "underlying_bibtex": "SaleNormanton1972",
+        "reported_uncertainty_J_mol": 22
+    }
+}
