@@ -1,0 +1,365 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Finite-rate bulk DSC signal includes reaction heat and magnetic/sensible terms. No equilibrium phase fractions or tie-line compositions are assigned. The non-overlapping high-temperature FCC subset is recorded separately.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      910,
+      915,
+      920,
+      925,
+      930,
+      932,
+      934,
+      935,
+      936,
+      938,
+      940,
+      942,
+      944,
+      946,
+      948,
+      950,
+      952,
+      956,
+      958,
+      960,
+      962,
+      964,
+      965,
+      966,
+      968,
+      970,
+      975,
+      980,
+      985,
+      990,
+      995,
+      1000,
+      1005,
+      1010,
+      1015,
+      1020,
+      1025,
+      1030,
+      1035,
+      1040,
+      1045,
+      1050,
+      1055,
+      1060,
+      1065,
+      1070,
+      1075,
+      1080,
+      1085,
+      1090,
+      1095,
+      1100,
+      1105,
+      1110,
+      1115,
+      1120,
+      1125,
+      1130,
+      1135
+    ],
+    "X_C": [
+      0.016521099891
+    ]
+  },
+  "disabled": true,
+  "output": "DSC_APPARENT_CP",
+  "phases": [
+    "BCC_A2",
+    "FCC_A1",
+    "CEMENTITE_D011"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Fig. 2(b), p. 1505 (PDF p. 5)",
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "austenitizing_hold": {
+      "T_K": 1270,
+      "duration_min": 5
+    },
+    "basis": "J/(g specimen K); sapphire/empty-pan reduction, Eq. (9)",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.36",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.015",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0003",
+        "Ni_mass_pct": "0.003",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.36 C"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.016521099891,
+        "FE": 0.983478900109
+      }
+    ],
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "doi": "10.1007/BF00357859",
+    "locator": "Fig. 2(b), p. 1505 (PDF p. 5)",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "printed_figure_order": "Temperature increases left to right; scan direction is recorded separately.",
+    "raw_data_row_indices": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182
+    ],
+    "raw_rows": "source-data/Krielaart1996-figures.csv",
+    "reported_uncertainty": null,
+    "scan_rate_K_min": -20,
+    "upper_plot_border_obscures_peak": false
+  },
+  "values": [
+    [
+      [
+        0.767
+      ],
+      [
+        0.767
+      ],
+      [
+        0.798
+      ],
+      [
+        0.798
+      ],
+      [
+        0.829
+      ],
+      [
+        0.849
+      ],
+      [
+        0.859
+      ],
+      [
+        0.89
+      ],
+      [
+        0.91
+      ],
+      [
+        0.971
+      ],
+      [
+        1.145
+      ],
+      [
+        1.267
+      ],
+      [
+        1.502
+      ],
+      [
+        2.033
+      ],
+      [
+        2.41
+      ],
+      [
+        2.92
+      ],
+      [
+        2.982
+      ],
+      [
+        2.257
+      ],
+      [
+        1.767
+      ],
+      [
+        1.216
+      ],
+      [
+        1.104
+      ],
+      [
+        1.053
+      ],
+      [
+        1.033
+      ],
+      [
+        1.033
+      ],
+      [
+        1.033
+      ],
+      [
+        1.033
+      ],
+      [
+        1.053
+      ],
+      [
+        1.053
+      ],
+      [
+        1.084
+      ],
+      [
+        1.114
+      ],
+      [
+        1.135
+      ],
+      [
+        1.176
+      ],
+      [
+        1.206
+      ],
+      [
+        1.247
+      ],
+      [
+        1.329
+      ],
+      [
+        1.4
+      ],
+      [
+        1.471
+      ],
+      [
+        1.461
+      ],
+      [
+        1.267
+      ],
+      [
+        1.063
+      ],
+      [
+        0.808
+      ],
+      [
+        0.665
+      ],
+      [
+        0.635
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.594
+      ],
+      [
+        0.604
+      ],
+      [
+        0.604
+      ],
+      [
+        0.604
+      ],
+      [
+        0.614
+      ],
+      [
+        0.614
+      ],
+      [
+        0.604
+      ]
+    ]
+  ]
+}

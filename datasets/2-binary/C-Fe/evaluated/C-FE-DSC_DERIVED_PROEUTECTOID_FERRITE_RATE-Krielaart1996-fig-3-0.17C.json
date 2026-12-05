@@ -1,0 +1,154 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Author reduction of the same Fig. 2 trace with Eq. (4); published positive ordinate retained as plotted on cooling, no sign reversal or equilibrium interpretation.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      945,
+      955,
+      975,
+      990,
+      1005,
+      1020,
+      1031,
+      1037,
+      1043,
+      1055,
+      1064,
+      1073,
+      1079,
+      1083,
+      1086,
+      1091,
+      1102,
+      1115
+    ],
+    "X_C": [
+      0.007855393668
+    ]
+  },
+  "disabled": true,
+  "output": "DSC_DERIVED_PROEUTECTOID_FERRITE_RATE",
+  "phases": [
+    "BCC_A2",
+    "FCC_A1"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Fig. 3, p. 1506 (PDF p. 6)",
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "basis": "plotted ferrite mass-fraction change per kelvin",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.17",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.007",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0007",
+        "Ni_mass_pct": "0.004",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.17 C"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.007855393668,
+        "FE": 0.992144606332
+      }
+    ],
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "doi": "10.1007/BF00357859",
+    "locator": "Fig. 3, p. 1506 (PDF p. 6)",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "printed_figure_order": "Temperature increases left to right; scan direction is recorded separately.",
+    "raw_data_row_indices": [
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328
+    ],
+    "raw_rows": "source-data/Krielaart1996-figures.csv",
+    "reported_uncertainty": null,
+    "scan_rate_K_min": -20
+  },
+  "values": [
+    [
+      [
+        0.00076
+      ],
+      [
+        0.00096
+      ],
+      [
+        0.002
+      ],
+      [
+        0.00285
+      ],
+      [
+        0.00345
+      ],
+      [
+        0.00445
+      ],
+      [
+        0.0039
+      ],
+      [
+        0.00435
+      ],
+      [
+        0.0045
+      ],
+      [
+        0.00684
+      ],
+      [
+        0.00904
+      ],
+      [
+        0.01228
+      ],
+      [
+        0.01452
+      ],
+      [
+        0.01432
+      ],
+      [
+        0.01228
+      ],
+      [
+        0.00944
+      ],
+      [
+        0.00186
+      ],
+      [
+        0.00021
+      ]
+    ]
+  ]
+}

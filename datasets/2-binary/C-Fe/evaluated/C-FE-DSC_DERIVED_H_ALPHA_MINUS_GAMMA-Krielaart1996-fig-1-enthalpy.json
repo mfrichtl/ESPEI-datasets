@@ -1,0 +1,155 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Derived, not independent: the authors integrate their ferrite and austenite heat-capacity difference using Orr–Chipman [5] at 630 K. This is not an interphase measurement or a transformation heat.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      910,
+      925,
+      940,
+      955,
+      969,
+      985,
+      1000,
+      1014,
+      1028,
+      1043,
+      1049,
+      1058,
+      1075,
+      1090,
+      1105,
+      1120,
+      1135,
+      1145
+    ],
+    "X_C": [
+      0.000464779176
+    ]
+  },
+  "disabled": true,
+  "output": "DSC_DERIVED_H_ALPHA_MINUS_GAMMA",
+  "phases": [
+    "BCC_A2",
+    "FCC_A1"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Fig. 1, p. 1503 (PDF p. 3)",
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "basis": "J/g on the paper's Fe specific-enthalpy scale; signed H(alpha) − H(gamma) at common T",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.01",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.001",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0002",
+        "Ni_mass_pct": "0.003",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.002",
+        "specimen": "Fe"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.000464779176,
+        "FE": 0.999535220824
+      }
+    ],
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "doi": "10.1007/BF00357859",
+    "enthalpy_reference_temperature_K": 630,
+    "locator": "Fig. 1, p. 1503 (PDF p. 3)",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "printed_figure_order": "Temperature increases left to right; scan direction is recorded separately.",
+    "raw_data_row_indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "raw_rows": "source-data/Krielaart1996-figures.csv",
+    "reference_bibtex": "Orr_1967_thermody_functio_iron",
+    "reported_uncertainty": null
+  },
+  "values": [
+    [
+      [
+        -92.4
+      ],
+      [
+        -89.2
+      ],
+      [
+        -85.9
+      ],
+      [
+        -82.3
+      ],
+      [
+        -78.4
+      ],
+      [
+        -72.8
+      ],
+      [
+        -67.4
+      ],
+      [
+        -60.8
+      ],
+      [
+        -53.2
+      ],
+      [
+        -45.9
+      ],
+      [
+        -44.0
+      ],
+      [
+        -43.8
+      ],
+      [
+        -37.1
+      ],
+      [
+        -33.0
+      ],
+      [
+        -29.8
+      ],
+      [
+        -27.4
+      ],
+      [
+        -24.6
+      ],
+      [
+        -22.9
+      ]
+    ]
+  ]
+}

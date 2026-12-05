@@ -1,0 +1,110 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Author-calculated from Fig. 2 DSC using Eqs. (4)/(7), not independent observations. Pro-eutectoid ferrite excludes the ferrite in pearlite.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      915,
+      940,
+      963,
+      988,
+      1014,
+      1039,
+      1063,
+      1087,
+      1112
+    ],
+    "X_C": [
+      0.007855393668
+    ]
+  },
+  "disabled": true,
+  "output": "DSC_DERIVED_PROEUTECTOID_FERRITE_MASS_FRACTION",
+  "phases": [
+    "BCC_A2",
+    "FCC_A1",
+    "CEMENTITE_D011"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Fig. 4, p. 1506 (PDF p. 6)",
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "basis": "mass fraction of the specimen",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.17",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.007",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0007",
+        "Ni_mass_pct": "0.004",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.17 C"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.007855393668,
+        "FE": 0.992144606332
+      }
+    ],
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "doi": "10.1007/BF00357859",
+    "locator": "Fig. 4, p. 1506 (PDF p. 6)",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "printed_figure_order": "Temperature increases left to right; scan direction is recorded separately.",
+    "raw_data_row_indices": [
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354
+    ],
+    "raw_rows": "source-data/Krielaart1996-figures.csv",
+    "reported_uncertainty": null,
+    "scan_rate_K_min": -20
+  },
+  "values": [
+    [
+      [
+        0.833
+      ],
+      [
+        0.829
+      ],
+      [
+        0.807
+      ],
+      [
+        0.755
+      ],
+      [
+        0.673
+      ],
+      [
+        0.569
+      ],
+      [
+        0.417
+      ],
+      [
+        0.117
+      ],
+      [
+        0.004
+      ]
+    ]
+  ]
+}

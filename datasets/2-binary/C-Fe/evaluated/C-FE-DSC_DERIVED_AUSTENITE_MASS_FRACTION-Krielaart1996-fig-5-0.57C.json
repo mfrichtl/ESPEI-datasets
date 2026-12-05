@@ -1,0 +1,211 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Author calculated from Fig. 2(c) using a single effective transformation, Eq. (4), and pure ferrite/austenite inputs; no separation of ferrite and pearlite.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      905,
+      910,
+      915,
+      920,
+      925,
+      930,
+      935,
+      940,
+      945,
+      950,
+      955,
+      960,
+      965,
+      970,
+      975,
+      980,
+      985,
+      990,
+      995,
+      1000,
+      1005,
+      1010,
+      1015,
+      1020,
+      1025,
+      1030,
+      1035,
+      1040,
+      1045
+    ],
+    "X_C": [
+      0.025962017425
+    ]
+  },
+  "disabled": true,
+  "output": "DSC_DERIVED_AUSTENITE_MASS_FRACTION",
+  "phases": [
+    "BCC_A2",
+    "FCC_A1",
+    "CEMENTITE_D011"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Fig. 5, p. 1506 (PDF p. 6)",
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "basis": "mass fraction of the specimen",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.57",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.002",
+        "Mn_mass_pct": "0.0009",
+        "Mo_mass_pct": "0.0018",
+        "Ni_mass_pct": "0.001",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.57 C"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.025962017425,
+        "FE": 0.974037982575
+      }
+    ],
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "doi": "10.1007/BF00357859",
+    "endpoint_closure_as_reported": "The calculated fraction drops from 1 to 0 within 2% accuracy. This describes endpoint closure, not pointwise uncertainty.",
+    "locator": "Fig. 5, p. 1506 (PDF p. 6)",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "printed_figure_order": "Temperature increases left to right; scan direction is recorded separately.",
+    "raw_data_row_indices": [
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400
+    ],
+    "raw_rows": "source-data/Krielaart1996-figures.csv",
+    "reported_uncertainty": null,
+    "scan_rate_K_min": -20
+  },
+  "values": [
+    [
+      [
+        -0.002
+      ],
+      [
+        -0.002
+      ],
+      [
+        -0.002
+      ],
+      [
+        -0.002
+      ],
+      [
+        0.004
+      ],
+      [
+        0.016
+      ],
+      [
+        0.072
+      ],
+      [
+        0.211
+      ],
+      [
+        0.45
+      ],
+      [
+        0.66
+      ],
+      [
+        0.792
+      ],
+      [
+        0.85
+      ],
+      [
+        0.888
+      ],
+      [
+        0.916
+      ],
+      [
+        0.942
+      ],
+      [
+        0.959
+      ],
+      [
+        0.97
+      ],
+      [
+        0.977
+      ],
+      [
+        0.982
+      ],
+      [
+        0.98
+      ],
+      [
+        0.987
+      ],
+      [
+        0.987
+      ],
+      [
+        0.987
+      ],
+      [
+        0.987
+      ],
+      [
+        0.987
+      ],
+      [
+        0.992
+      ],
+      [
+        0.992
+      ],
+      [
+        0.997
+      ],
+      [
+        0.997
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Author estimate from the cooling traces and completion constraints; no single reported temperature. T=298.15 K is an archive index only. Fe–0.57% C was reduced as one effective process, so its printed heat is not uniquely isolated pearlite heat.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      298.15
+    ],
+    "X_C": [
+      0.007855393668,
+      0.016521099891,
+      0.025962017425
+    ]
+  },
+  "disabled": true,
+  "output": "DSC_ESTIMATED_PEARLITE_CP_RATIO",
+  "phases": [
+    "BCC_A2",
+    "FCC_A1",
+    "CEMENTITE_D011"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Table II, p. 1506 (PDF p. 6)",
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "basis": "dimensionless ratio to the same campaign's Fe–0.80 mass % C pearlite",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.17",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.007",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0007",
+        "Ni_mass_pct": "0.004",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.17 C"
+      },
+      {
+        "C_mass_pct": "0.36",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.015",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0003",
+        "Ni_mass_pct": "0.003",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.36 C"
+      },
+      {
+        "C_mass_pct": "0.57",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.002",
+        "Mn_mass_pct": "0.0009",
+        "Mo_mass_pct": "0.0018",
+        "Ni_mass_pct": "0.001",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.57 C"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.007855393668,
+        "FE": 0.992144606332
+      },
+      {
+        "C": 0.016521099891,
+        "FE": 0.983478900109
+      },
+      {
+        "C": 0.025962017425,
+        "FE": 0.974037982575
+      }
+    ],
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "doi": "10.1007/BF00357859",
+    "locator": "Table II, p. 1506 (PDF p. 6)",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "raw_rows": "source-data/Krielaart1996-table-II.csv",
+    "reported_uncertainty": null,
+    "scan_rate_K_min": -20,
+    "temperature_is_archive_index": true
+  },
+  "values": [
+    [
+      [
+        0.32,
+        0.55,
+        0.94
+      ]
+    ]
+  ]
+}

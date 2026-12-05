@@ -1,0 +1,163 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Directional Fe-specimen magnetic DSC trace with measured 0.01 mass % C and unresolved hysteresis; comparison only, not unary equilibrium CPM or a Curie-temperature anchor.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      992,
+      1000,
+      1008,
+      1015,
+      1018,
+      1022,
+      1026,
+      1030,
+      1034,
+      1038,
+      1043,
+      1050,
+      1058,
+      1066,
+      1079,
+      1095,
+      1110,
+      1125,
+      1140
+    ],
+    "X_C": [
+      0.000464779176
+    ]
+  },
+  "disabled": true,
+  "output": "DSC_APPARENT_CP",
+  "phases": [
+    "BCC_A2"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Fig. 1, p. 1503 (PDF p. 3)",
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "basis": "J/(g specimen K)",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.01",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.001",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0002",
+        "Ni_mass_pct": "0.003",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.002",
+        "specimen": "Fe"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.000464779176,
+        "FE": 0.999535220824
+      }
+    ],
+    "calibration_point_reproducibility_K": 0.3,
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "doi": "10.1007/BF00357859",
+    "literature_Tc_approximately_K": 1043,
+    "locator": "Fig. 1, p. 1503 (PDF p. 3)",
+    "peak_temperature_as_reported": "printed value",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "printed_figure_order": "Temperature increases left to right; scan direction is recorded separately.",
+    "raw_data_row_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "raw_rows": "source-data/Krielaart1996-figures.csv",
+    "reported_magnetic_peak_K": 1023,
+    "reported_uncertainty": null,
+    "reported_upper_estimate_of_instrumental_lag_K": 4,
+    "scan_rate_K_min": -20
+  },
+  "values": [
+    [
+      [
+        0.943
+      ],
+      [
+        0.934
+      ],
+      [
+        0.966
+      ],
+      [
+        1.082
+      ],
+      [
+        1.108
+      ],
+      [
+        1.166
+      ],
+      [
+        1.182
+      ],
+      [
+        1.166
+      ],
+      [
+        1.011
+      ],
+      [
+        0.947
+      ],
+      [
+        0.924
+      ],
+      [
+        0.866
+      ],
+      [
+        0.86
+      ],
+      [
+        0.821
+      ],
+      [
+        0.827
+      ],
+      [
+        0.779
+      ],
+      [
+        0.769
+      ],
+      [
+        0.753
+      ],
+      [
+        0.773
+      ]
+    ]
+  ]
+}

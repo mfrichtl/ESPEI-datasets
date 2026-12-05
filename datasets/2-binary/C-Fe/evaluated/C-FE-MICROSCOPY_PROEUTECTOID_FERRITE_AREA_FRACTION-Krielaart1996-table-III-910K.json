@@ -1,0 +1,103 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Separate quenched dilatometry specimens, transformation treated as complete before quench. Pro-eutectoid ferrite excludes ferrite inside pearlite; not an equilibrium total BCC phase amount.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      910
+    ],
+    "X_C": [
+      0.007855393668,
+      0.016521099891,
+      0.025962017425
+    ]
+  },
+  "disabled": true,
+  "output": "MICROSCOPY_PROEUTECTOID_FERRITE_AREA_FRACTION",
+  "phases": [
+    "BCC_A2",
+    "FCC_A1",
+    "CEMENTITE_D011"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Table III, p. 1507 (PDF p. 7)",
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "basis": "image area fraction",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.17",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.007",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0007",
+        "Ni_mass_pct": "0.004",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.17 C"
+      },
+      {
+        "C_mass_pct": "0.36",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.015",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0003",
+        "Ni_mass_pct": "0.003",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.36 C"
+      },
+      {
+        "C_mass_pct": "0.57",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.002",
+        "Mn_mass_pct": "0.0009",
+        "Mo_mass_pct": "0.0018",
+        "Ni_mass_pct": "0.001",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.57 C"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.007855393668,
+        "FE": 0.992144606332
+      },
+      {
+        "C": 0.016521099891,
+        "FE": 0.983478900109
+      },
+      {
+        "C": 0.025962017425,
+        "FE": 0.974037982575
+      }
+    ],
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "cooling_rate_before_quench_or_end_of_scan_K_min": -20,
+    "doi": "10.1007/BF00357859",
+    "locator": "Table III, p. 1507 (PDF p. 7)",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "raw_column": "image_area_fraction_910K",
+    "raw_rows": "source-data/Krielaart1996-table-III.csv",
+    "reported_uncertainty": null
+  },
+  "values": [
+    [
+      [
+        0.86,
+        0.72,
+        0.1
+      ]
+    ]
+  ]
+}

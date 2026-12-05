@@ -1,0 +1,121 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Single-austenite high-temperature baseline before the cooling transformation. One digitized trace per composition, not independent replicates; nominal binary projection. No extrapolated Cp or latent-heat peaks included.",
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1140,
+      1150,
+      1160,
+      1170,
+      1180,
+      1190
+    ]
+  },
+  "output": "CPM",
+  "phases": [
+    "FCC_A1"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Fig. 2(a), p. 1505 (PDF p. 5)",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE",
+        [
+          "C",
+          "VA"
+        ]
+      ]
+    ],
+    "sublattice_occupancies": [
+      [
+        1,
+        [
+          0.00791758945,
+          0.99208241055
+        ]
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1,
+      1
+    ]
+  },
+  "source": {
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "austenitizing_hold": {
+      "T_K": 1270,
+      "duration_min": 5
+    },
+    "basis": "J/(mol atoms K); absolute phase Cp, not Cp of mixing",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.17",
+        "Cr_mass_pct": "0.001",
+        "Cu_mass_pct": "0.007",
+        "Mn_mass_pct": "0.0007",
+        "Mo_mass_pct": "0.0007",
+        "Ni_mass_pct": "0.004",
+        "P_mass_pct": "<0.001",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.001",
+        "specimen": "Fe-0.17 C"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.007855393668,
+        "FE": 0.992144606332
+      }
+    ],
+    "composition_convention": "Nominal C–Fe projection of measured post-rolling bulk C with Fe by difference; other trace assays preserved, no post-DSC chemistry.",
+    "conversion": "Cp_mass * [(1 - x_C) * 55.845 + x_C * 12.011]; CEF y_C = x_C/(1 - x_C).",
+    "doi": "10.1007/BF00357859",
+    "locator": "Fig. 2(a), p. 1505 (PDF p. 5)",
+    "molar_mass_g_per_mol_atoms": 55.50066667395914,
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "printed_figure_order": "Temperature increases left to right; scan direction is recorded separately.",
+    "raw_basis": "J/(g specimen K)",
+    "raw_data_row_indices": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123
+    ],
+    "raw_rows": "source-data/Krielaart1996-figures.csv",
+    "reported_uncertainty": null,
+    "scan_rate_K_min": -20
+  },
+  "values": [
+    [
+      [
+        34.08
+      ],
+      [
+        32.97
+      ],
+      [
+        32.97
+      ],
+      [
+        33.52
+      ],
+      [
+        32.36
+      ],
+      [
+        32.36
+      ]
+    ]
+  ]
+}

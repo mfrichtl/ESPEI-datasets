@@ -1,0 +1,78 @@
+{
+  "bibtex": "KrielaartBrakmanVanDerZwaag1996",
+  "comments": "Author estimate from the cooling traces and completion constraints; no single reported temperature. T=298.15 K is an archive index only. Fe–0.57% C was reduced as one effective process, so its printed heat is not uniquely isolated pearlite heat.",
+  "components": [
+    "C",
+    "FE",
+    "P",
+    "VA"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      298.15
+    ],
+    "X_C": [
+      0.036130030638
+    ],
+    "X_P": [
+      0.000665493491
+    ]
+  },
+  "disabled": true,
+  "output": "DSC_ESTIMATED_PEARLITE_CP_RATIO",
+  "phases": [
+    "BCC_A2",
+    "FCC_A1",
+    "CEMENTITE_D011"
+  ],
+  "reference": "Krielaart, Brakman and van der Zwaag (1996), Table II, p. 1506 (PDF p. 6)",
+  "source": {
+    "Eq_10": {
+      "independent_variable": "T in kelvin",
+      "intercept_J_per_g_K": -0.948,
+      "range": "After completed Fe–0.80 mass % C transformation; no numerical valid range reported.",
+      "slope_J_per_g_K2": 0.001923
+    },
+    "article_snapshot_sha256": "290a11db548aa81c168db6e67d7cbefc367f63db838437dedc38801a75a391ec",
+    "assay_rows": "source-data/Krielaart1996-table-I.csv",
+    "audit": "source-data/Krielaart1996-Fe-C-DSC.md",
+    "basis": "dimensionless ratio to the same campaign's Fe–0.80 mass % C pearlite",
+    "bulk_assays_mass_percent_as_printed": [
+      {
+        "C_mass_pct": "0.80",
+        "Cr_mass_pct": "0.0002",
+        "Cu_mass_pct": "0.006",
+        "Mn_mass_pct": "0.0005",
+        "Mo_mass_pct": "0.0005",
+        "Ni_mass_pct": "0.003",
+        "P_mass_pct": "0.038",
+        "S_mass_pct": "<0.005",
+        "Sn_mass_pct": "0.003",
+        "specimen": "Fe-0.8 C"
+      }
+    ],
+    "bulk_mole_fractions": [
+      {
+        "C": 0.036130030638,
+        "FE": 0.963204475871,
+        "P": 0.000665493491
+      }
+    ],
+    "composition_convention": "Nominal C–Fe–P projection of post-rolling C and P assays; Fe by difference; other reported trace elements not included in projection.",
+    "doi": "10.1007/BF00357859",
+    "locator": "Table II, p. 1506 (PDF p. 6)",
+    "pressure_convention": "101325 Pa nominal (unreported pressure); no pressure correction.",
+    "raw_rows": "source-data/Krielaart1996-table-II.csv",
+    "reported_uncertainty": null,
+    "scan_rate_K_min": -20,
+    "temperature_is_archive_index": true
+  },
+  "values": [
+    [
+      [
+        1.0
+      ]
+    ]
+  ]
+}
