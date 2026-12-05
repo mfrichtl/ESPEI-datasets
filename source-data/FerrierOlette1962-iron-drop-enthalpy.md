@@ -138,5 +138,7 @@ combine the literature series and state that their liquid values were read
 from the 1962 figure. The discussion prints “1968” for the Olette-first
 citation; its own bibliography names the 1958 symposium, paper 4H.
 These secondary uses do not identify shared solid-run IDs or supply a
-second liquid acquisition. The separate [corundum paper](future-sources/Al-O.md)
+second liquid acquisition. The 1959 paper is deferred for a possible
+library scan request; the [Fe checklist](future-sources/Fe.md)
+records the request details. The separate [corundum paper](future-sources/Al-O.md)
 at pp. 4293–4295 is the next source for the 1962 alumina validation work.
