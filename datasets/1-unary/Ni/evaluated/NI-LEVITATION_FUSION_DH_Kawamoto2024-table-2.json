@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["NI"],
+    "phases": ["LIQUID", "FCC_A1"],
+    "conditions": {"P": 101325, "T": [298.15], "X_NI": [1.0]},
+    "output": "LEVITATION_FUSION_DH",
+    "values": [[[16900.0]]],
+    "reference": "Kawamoto, Goto and Kobatake (2024), Table 2 Ni fusion",
+    "bibtex": "KawamotoGotoKobatake2024",
+    "comments": "Indirect fusion comparison using borrowed liquid Cp and an unprinted melting calibration. T is an index, not the condition of fusion. Pressure nominal.",
+    "source": {"locator": "Table 2, p. 1159; §5.1, p. 1160 (PDF pp. 5–6)", "basis": "H(liquid) minus H(FCC Ni) in J/mol Ni", "raw_kJ_per_mol": 16.9, "expanded_uncertainty_J_per_mol": 5600.0, "coverage_factor": 2, "borrowed_Cp_J_per_mol_K": 40.8, "borrowed_Cp_uncertainty_J_per_mol_K": 5.0, "Cp_reference_doi": "10.1007/s10853-017-1122-6", "snapshot_sha256": "0f80e50e00fb1a27bf3328355e66ec0c2db9d113fd11c698998d76ddd74af564"}
+}

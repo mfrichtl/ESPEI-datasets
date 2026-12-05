@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["CO"],
+    "phases": ["LIQUID", "FCC_A1"],
+    "conditions": {"P": 101325, "T": [298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15], "X_CO": [1.0]},
+    "output": "SOLIDIFICATION_PLATEAU_TIME_S",
+    "values": [[[1.1], [1.0], [1.0], [0.9], [0.9], [0.8], [0.7], [0.7]]],
+    "reference": "Kawamoto, Goto and Kobatake (2024), Fig. 5 readable Co triangles",
+    "bibtex": "KawamotoGotoKobatake2024",
+    "comments": "Kinetic solidification plateaus, readable triangles only. T is a schema index; delta_T_K is nucleation undercooling relative to the adopted melting plateau. Nominal atmospheric pressure.",
+    "source": {"locator": "Fig. 5, p. 1158 (PDF p. 4), Co triangles", "basis": "Post-recalescence plateau duration in s", "delta_T_K": [60.8, 91.7, 117.3, 124.0, 134.7, 138.1, 150.9, 161.6], "digitization": "source-data/Kawamoto2024-fig-5.csv", "duration_sampling_interval_s": 0.1, "snapshot_sha256": "0f80e50e00fb1a27bf3328355e66ec0c2db9d113fd11c698998d76ddd74af564"}
+}

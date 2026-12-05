@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID", "BCC_A2"],
+    "conditions": {"P": 101325, "T": [1811.0], "X_FE": [1.0]},
+    "output": "HYPERCOOLING_LIMIT_K",
+    "values": [[[280.0]]],
+    "reference": "Kawamoto, Goto and Kobatake (2024), Table 2 Fe hypercooling",
+    "bibtex": "KawamotoGotoKobatake2024",
+    "comments": "Derived from Fig. 5 plateau durations relative to the adopted 1811 K melt plateau, not a new melting temperature or fitted thermodynamic point. Pressure nominal.",
+    "source": {"locator": "Table 2, p. 1159 (PDF p. 5); standard uncertainty Table 3, p. 1160", "basis": "Positive difference T_m minus T at fitted zero plateau duration, K", "standard_uncertainty_K": 16.0, "snapshot_sha256": "0f80e50e00fb1a27bf3328355e66ec0c2db9d113fd11c698998d76ddd74af564"}
+}

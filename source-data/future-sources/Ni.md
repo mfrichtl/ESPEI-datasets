@@ -2,6 +2,10 @@
 
 ## Undercooled liquid
 
+- [x] [Kawamoto–Goto–Kobatake (2024)](../Kawamoto2024-levitation-fusion.md) — six readable plateau markers, fitted hypercooling and indirect fusion archived disabled. No exact adopted Ni melting temperature; see [Fe](Fe.md) and [Co](Co.md) for the other runs.
+- [ ] [Watanabe–Adachi–Fukuyama (2017)](https://doi.org/10.1007/s10853-017-1122-6) — Kawamoto [35], primary Ni liquid Cp. Recover the measured and undercooled range, uncertainty and magnetic-field/heat-loss corrections before using the hypercooling fusion estimate.
+- [ ] [Kang et al. (2014)](https://doi.org/10.1021/cg401597p) — Kawamoto [33], primary electrostatic levitation. Verify the 444 K extrapolation and how partially shared thermal traces enter heat capacity and latent heat; separate the [Fe](Fe.md) comparator.
+
 - [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — five Table 3 Ni drops verified; Fig. 3 open circles replot Barth. See [Fe](Fe.md), [V](V.md) and [Nb](Nb.md) for distinct samples.
 - [x] [Barth et al. (1993)](../Barth1993-undercooled-Fe-Ni.md) — Schaefers [15]; 13 Ni liquid drops on the printed relative scale, nine melt-flux arrest durations and four related reductions archived disabled. All drops match legacy markers; the legacy Ni `DH` label for the drop-fit \(C_p\) is documented. See [Fe](Fe.md) for the other specimens.
 - [ ] [Barth et al. (1993), Ni temperature origin and merged Fig. 4 feature](https://doi.org/10.1016/0022-3093%2893%2990205-C) — recover the Fig. 3 absolute \(T_m\), the raw melt-flux traces or a clearer Fig. 4, and the membership of the original regressions. Neither the legacy conversion nor Schaefers's replot identifies the calibration. The [1992 conference precursor](https://elib.dlr.de/40903/) has no full text online and may share the drops.

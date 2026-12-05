@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["CO"],
+    "phases": ["LIQUID", "FCC_A1"],
+    "conditions": {"P": 101325, "T": [298.15], "X_CO": [1.0]},
+    "output": "HYPERCOOLING_LIMIT_K",
+    "values": [[[360.0]]],
+    "reference": "Kawamoto, Goto and Kobatake (2024), Table 2 Co hypercooling",
+    "bibtex": "KawamotoGotoKobatake2024",
+    "comments": "Derived from Fig. 5 plateau durations, not an equilibrium observation. T is an index; the adopted pure Co melting anchor is not printed. Pressure nominal.",
+    "source": {"locator": "Table 2, p. 1159 (PDF p. 5)", "basis": "Positive difference T_m minus T at fitted zero plateau duration, K", "snapshot_sha256": "0f80e50e00fb1a27bf3328355e66ec0c2db9d113fd11c698998d76ddd74af564"}
+}

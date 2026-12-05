@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID", "BCC_A2"],
+    "conditions": {"P": 101325, "T": [298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15], "X_FE": [1.0]},
+    "output": "SOLIDIFICATION_PLATEAU_TIME_S",
+    "values": [[[0.8], [0.7], [0.7], [0.6], [0.5], [0.3], [0.2], [0.2], [0.0]]],
+    "reference": "Kawamoto, Goto and Kobatake (2024), Fig. 5 Fe circles",
+    "bibtex": "KawamotoGotoKobatake2024",
+    "comments": "Kinetic solidification plateaus. T is a schema index; use source.delta_T_K for nucleation undercooling relative to adopted 1811 K. Nominal atmospheric pressure; reported oxygen partial pressure below 1e-22 Pa.",
+    "source": {"locator": "Fig. 5, p. 1158 (PDF p. 4), Fe circles", "basis": "Post-recalescence plateau duration in s", "delta_T_K": [69.6, 76.9, 96.4, 118.6, 156.9, 171.0, 216.1, 235.6, 279.9], "digitization": "source-data/Kawamoto2024-fig-5.csv", "duration_sampling_interval_s": 0.1, "snapshot_sha256": "0f80e50e00fb1a27bf3328355e66ec0c2db9d113fd11c698998d76ddd74af564"}
+}

@@ -1,5 +1,8 @@
 # Co — source checklist
 
+- [x] [Kawamoto–Goto–Kobatake (2024)](../Kawamoto2024-levitation-fusion.md) — eight readable plateau markers, fitted hypercooling and indirect fusion archived disabled. Co's exact melting calibration is unprinted; see [Fe](Fe.md) and [Ni](Ni.md).
+- [ ] [Watanabe et al. (2018)](https://doi.org/10.1016/j.jct.2018.02.004) — Kawamoto [36], primary liquid Co Cp used in the hypercooling reduction. Recover the fit range, uncertainty and static-field transport corrections; trace separate density and emissivity data where reported.
+
 - [x] [Matter–Winter–Triftshäuser (1979)](../Matter1979-positron-angular-correlation.md) — primary angular correlation; archived cycled markers, separate annealed HCP/FCC heating scan and bars, and derived energies, disabled. The main fit extrapolates FCC expansion and its saturation signal is poorly defined; separate [Fe](Fe.md#thermal-vacancies) and [Ni](Ni.md#thermal-vacancies) experiments.
 - [ ] Touloukian–Kirby–Taylor–Desai (1975), *Thermophysical Properties of Matter*, vol. 12 — [Matter ref. 6](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), secondary expansion guide. Verify which HCP directions and FCC curves are used and their normalization, especially the extrapolation below the transformation.
 - [ ] Triftshäuser (1975), “Positron Studies of Metals,” *Advances in Solid State Physics* **XV**, p. 381 — [Matter ref. 1](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), secondary guide to angular-correlation and trapping methods. Check use of free and trapped endpoints before applying these methods to the unsaturated Co scan.
