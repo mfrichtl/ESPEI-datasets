@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["AL", "C", "FE"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": [298.15, 298.15], "X_AL": [0.0186672175], "X_C": [0.0127625464]},
+    "output": "CRUCIBLE_ASSAY_WT_PCT",
+    "values": [[[0.92], [0.28]]],
+    "reference": "Adcock (1937), preliminary alumina-crucible contamination assay",
+    "bibtex": "Adcock1937",
+    "comments": "Paired post-melt Al and C assays for a single trial with approximately 1 wt% initial C in an alumina crucible. It was not part of the thoria-crucible Table II campaign. No absolute pressure, temperature, contact time or equilibrium is documented. T and P are placeholders; X values are reported post-melt assays converted with nominal Fe balance, not a phase tie-line.",
+    "source": {"locator": "Experimental Technique, printed p. 283P (PDF p. 321), opening paragraph", "basis": "Post-run wt% Al and C respectively; Fe assumed by difference only for the archived axis", "nominal_initial_wt_pct_C_approximate": 1.0, "elements_by_value": ["AL", "C"], "snapshot_sha256": "07ed2016c6d6ec34ccd9f870fbe3e4e5973ef6fee42ef4fdbfd90c6f927e3abf"}
+}

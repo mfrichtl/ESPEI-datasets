@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "conditions": {"P": 101325, "T": [1806.15, 1661.15], "X_FE": [1.0]},
+    "output": "THERMAL_ARREST_T",
+    "values": [[[1806.15], [1661.15]]],
+    "reference": "Adcock (1937), discussion, approximate high-purity Fe temperatures",
+    "bibtex": "Adcock1937",
+    "comments": "Author's discussion values for melt/freeze and delta–gamma, respectively, after additional work. Add 273.15 only; historical calibration is not modern ITS-90. The furnace was evacuated; P is a schema placeholder. The author expressly declines to present the melt value as a fresh determination. No exact row/specimen crosswalk to Table II is printed.",
+    "source": {"locator": "Discussion, printed p. 288P (PDF p. 326), opening statement", "basis": "Historical Pt/Pt–Rh estimates with a Pd reference, K", "temperature_degC": [1533, 1388], "reported_plus_minus_K": [5, 5], "snapshot_sha256": "07ed2016c6d6ec34ccd9f870fbe3e4e5973ef6fee42ef4fdbfd90c6f927e3abf"}
+}

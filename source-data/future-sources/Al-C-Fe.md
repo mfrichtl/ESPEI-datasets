@@ -19,5 +19,7 @@
 
 ## Ingested (scoped)
 
+- [x] [Adcock (1937), p. 283P](../Adcock1937-delta-ferrite.md#other-systems-and-cited-leads) — paired 0.92 wt% Al and 0.28 wt% C after one alumina-crucible trial, archived disabled. No time, T, pressure or equilibrium basis; the subsequent Fe–C measurements used thoria.
+
 - [x] [Mori–Fujimura–Kanoshima (1963), Table 2](../Mori1963-graphite-saturation.md#alloy-saturation-assays) — 14 enabled 1550 °C states and three mass/mole conflicts held. Fig. 3 time controls and the [binary intercept](C-Fe.md#high-temperature-and-invariant-checks) are not repeated as ternary measurements.
 - [x] [Richardson–Dennis (1953), p. 176 control](../Richardson1953-liquid-activities.md#other-systems-and-citation-audit) — disabled Al pickup observation. The paper does not report its bead carbon assay or establish equilibrium.

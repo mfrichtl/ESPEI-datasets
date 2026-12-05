@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "conditions": {"P": 101325, "T": [298.15, 298.15], "X_C": [0.0]},
+    "output": "TRANSFORMATION_INTERVAL_K",
+    "values": [[[45], [150]]],
+    "reference": "Adcock (1937), Table III, approximate temperature intervals",
+    "bibtex": "Adcock1937",
+    "comments": "The intervals have positive sign T_Fe_melt minus T_peritectic and T_Fe_melt minus T_Fe_delta_gamma, respectively. They derive from the same thermal arrests, using the local thermocouple slope near 1500°C. T, P and X_C are placeholders and do not make these absolute or same-composition measurements.",
+    "source": {"locator": "Table III, printed p. 286P (PDF p. 324), Present Author column", "basis": "Approximate temperature intervals in K; source prints °C differences", "local_sensitivity_uV_per_degC": 14.3, "snapshot_sha256": "07ed2016c6d6ec34ccd9f870fbe3e4e5973ef6fee42ef4fdbfd90c6f927e3abf"}
+}

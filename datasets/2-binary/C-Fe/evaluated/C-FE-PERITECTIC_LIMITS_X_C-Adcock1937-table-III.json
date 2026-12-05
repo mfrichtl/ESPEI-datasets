@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "conditions": {"P": 101325, "T": [298.15], "X_C": [0.0046325814, 0.0073959942, 0.0232791088]},
+    "output": "PERITECTIC_LIMITS_X_C",
+    "values": [[[0.0046325814, 0.0073959942, 0.0232791088]]],
+    "reference": "Adcock (1937), Table III, approximate phase-field limits",
+    "bibtex": "Adcock1937",
+    "comments": "Diagram-derived δ, γ and liquid limits on the original EMF ordinate. Disabled because absolute peritectic temperature and phase-assignment uncertainty are unresolved; T and P are placeholders, not observation conditions. Convert 0.10, 0.16 and 0.51 wt% C as Fe–C using 12.011 and 55.845 g/mol.",
+    "source": {"locator": "Table III, printed p. 286P (PDF p. 324), Present Author column", "basis": "Approximate x_C, derived from same-source arrest data, not directly measured tie-line compositions", "raw_wt_pct_C": [0.10, 0.16, 0.51], "snapshot_sha256": "07ed2016c6d6ec34ccd9f870fbe3e4e5973ef6fee42ef4fdbfd90c6f927e3abf"}
+}

@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "conditions": {"P": 101325, "T": [298.15, 298.15, 298.15, 298.15, 298.15, 298.15], "X_FE": [1.0]},
+    "output": "THERMAL_ARREST_EMF_UV",
+    "values": [[[17860], [15750], [15750], [17750], [17860], [15800]]],
+    "reference": "Adcock (1937), Table II, marks 1 and 2 with unknown C",
+    "bibtex": "Adcock1937",
+    "comments": "High-purity iron samples with visible oxide and no measured carbon. The only measured property here is raw EMF; T, P and X_FE are indexing placeholders, not reported physical conditions. Do not use as absolute temperature or unary fixed-point observations. Specimens 3 and 4 have measured carbon and are in the C–Fe file.",
+    "source": {"locator": "Table II, printed p. 284P (PDF p. 322)", "transcription": "source-data/Adcock1937-table-II.csv", "basis": "Raw EMF in µV; schema X_FE is nominal only", "row_column_codes": ["11", "12", "13", "14", "21", "22"], "snapshot_sha256": "07ed2016c6d6ec34ccd9f870fbe3e4e5973ef6fee42ef4fdbfd90c6f927e3abf"}
+}
