@@ -1,5 +1,7 @@
 # V — source checklist
 
+- [ ] [Treverton–Margrave (1971), levitation calorimetry III](https://doi.org/10.1016/S0021-9614%2871%2980029-0) — Desai [3,62], primary liquid V enthalpy and fusion data; full tables not recovered. Verify measurement and uncertainty against the later Schaefers experiments; see [Fe](Fe.md) and [Ti](Ti.md).
+
 - [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — twelve primary V liquid drops verified; the line in Fig. 5 is a separate literature comparator. See [Fe](Fe.md), [Ni](Ni.md) and [Nb](Nb.md).
 - [ ] Lin–Frohberg (1991), *Z. Metallkd.* **82**, 46 — Schaefers [20], Fig. 5 and Eq. 43; primary stable-liquid V comparator. Check the measured points, common apparatus and overlap with the later V drops.
 - [ ] Schaefers (1993), TU Berlin dissertation — Schaefers [36], look for V-specific convective-loss validation and Table 3 duplicate drops; see [Fe](Fe.md).

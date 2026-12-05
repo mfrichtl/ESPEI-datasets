@@ -1,0 +1,53 @@
+table,row,material,temperature_degC,enthalpy_cal_per_g
+II,1,empty alumina crucible,1007.6,277.92
+II,2,empty alumina crucible,1026.9,284.09
+II,3,empty alumina crucible,1106.9,309.52
+II,4,empty alumina crucible,1152.1,322.84
+II,5,empty alumina crucible,1208.4,340.12
+II,6,empty alumina crucible,1243.2,350.67
+II,7,empty alumina crucible,1291.6,364.99
+II,8,empty alumina crucible,1343.3,381.72
+II,9,empty alumina crucible,1399.2,398.71
+II,10,empty alumina crucible,1431.7,407.22
+II,11,empty alumina crucible,1448.5,413.01
+II,12,empty alumina crucible,1457.0,416.92
+II,13,empty alumina crucible,1465.2,418.58
+II,14,empty alumina crucible,1495.5,427.86
+II,15,empty alumina crucible,1504.1,430.21
+II,16,empty alumina crucible,1508.2,432.43
+II,17,empty alumina crucible,1528.1,437.05
+II,18,empty alumina crucible,1584.3,454.90
+III,1,gamma iron,1007.4,159.53
+III,2,gamma iron,1053.0,166.51
+III,3,gamma iron,1087.4,172.57
+III,4,gamma iron,1147.1,181.23
+III,5,gamma iron,1205.2,192.31
+III,6,gamma iron,1240.5,196.94
+III,7,gamma iron,1291.2,205.06
+III,8,gamma iron,1327.9,210.42
+III,9,gamma iron,1362.4,217.24
+III,10,gamma iron,1384.6,220.02
+III,11,delta iron solid phase,1417.5,229.05
+III,12,delta iron solid phase,1447.1,235.26
+III,13,delta iron solid phase,1464.9,235.42
+III,14,delta iron solid phase,1478.1,238.96
+III,15,delta iron solid phase,1482.6,239.02
+III,16,delta iron solid phase,1502.1,242.44
+III,17,delta iron solid phase,1507.7,243.26
+III,18,delta iron solid phase,1518.8,245.90
+III,19,delta iron solid phase,1519.8,245.58
+III,20,delta iron liquid phase,1540.1,313.55
+III,21,delta iron liquid phase,1551.1,315.76
+III,22,delta iron liquid phase,1553.9,315.70
+III,23,delta iron liquid phase,1555.4,315.49
+III,24,delta iron liquid phase,1567.3,318.24
+III,25,delta iron liquid phase,1568.4,318.64
+III,26,delta iron liquid phase,1575.4,319.93
+III,27,delta iron liquid phase,1578.5,319.26
+III,28,delta iron liquid phase,1590.2,321.88
+III,29,delta iron liquid phase,1595.3,322.08
+III,30,delta iron liquid phase,1605.5,323.88
+III,31,delta iron liquid phase,1609.9,323.61
+III,32,delta iron liquid phase,1620.6,326.52
+III,33,delta iron liquid phase,1628.3,326.15
+III,34,delta iron liquid phase,1646.0,328.78

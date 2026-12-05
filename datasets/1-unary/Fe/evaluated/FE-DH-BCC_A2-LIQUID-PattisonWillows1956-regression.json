@@ -1,0 +1,13 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2", "LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1806.15]},
+    "output": "DH-BCC_A2-LIQUID",
+    "values": [[[15301.873]]],
+    "reference": "Pattison and Willows (1956), Table III regression, fusion",
+    "bibtex": "PattisonWillows1956Iron",
+    "comments": "Difference of the same-source fitted branches at the adopted 1533°C ITS-48, not independent of the drops. Pressure is nominal. The published sigma is not identified as a confidence interval. Conversion uses 4.1833 J/cal and 55.845 g/mol Fe.",
+    "source": {"locator": "Experiments with Pure Iron, printed p. 396 (PDF p. 120)", "basis": "H(liquid Fe,T) − H(delta-Fe,T), J/mol Fe", "raw_cal_per_g": 65.50, "reported_sigma_cal_per_g": 0.57, "reported_sigma_J_per_mol_Fe": 133.161}
+}

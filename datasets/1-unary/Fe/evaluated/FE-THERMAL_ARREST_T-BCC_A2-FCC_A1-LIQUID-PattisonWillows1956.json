@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2", "FCC_A1", "LIQUID"],
+    "conditions": {"P": 101325, "T": [1183.65, 1183.05, 1673.15, 1672.95, 1805.95, 1806.15], "X_FE": [1.0]},
+    "output": "THERMAL_ARREST_T",
+    "values": [[[1183.65], [1183.05], [1673.15], [1672.95], [1805.95], [1806.15]]],
+    "reference": "Pattison and Willows (1956), primary furnace arrests",
+    "bibtex": "PattisonWillows1956Iron",
+    "comments": "Separate thermal analysis on the material used for Table III, not universal fixed points. Printed scale ITS-48; no conversion except °C to K. Pressure is nominal. No individual temperature uncertainty is given. The rounded values adopted for the drop reductions and their Appendix III literature selections are not additional measurements.",
+    "source": {"locator": "Furnace Technique, printed p. 393 (PDF p. 117)", "basis": "Thermocouple arrest temperature, K; ITS-48", "temperature_degC": [910.5, 909.9, 1400.0, 1399.8, 1532.8, 1533.0], "arrests": ["Ac3", "Ar3", "Ac4", "Ar4", "melting", "freezing"], "absolute_rate_degC_per_min": 0.5}
+}

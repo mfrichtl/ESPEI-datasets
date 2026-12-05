@@ -1,0 +1,12 @@
+{
+    "components": ["FE", "VA"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 101325, "T": [1813.25, 1824.25, 1827.05, 1828.55, 1840.45, 1841.55, 1848.55, 1851.65, 1863.35, 1868.45, 1878.65, 1883.05, 1893.75, 1901.45, 1919.15]},
+    "output": "DH",
+    "values": [[[73250.419], [73766.711], [73752.694], [73703.634], [74346.079], [74439.526], [74740.891], [74584.368], [75196.443], [75243.166], [75663.676], [75600.599], [76280.423], [76193.985], [76808.396]]],
+    "reference": "Pattison and Willows (1956), Table III, liquid Fe drops",
+    "bibtex": "PattisonWillows1956Iron",
+    "comments": "The authors label the branch 'delta-iron, liquid phase'; it is liquid Fe. Pressure is nominal. Read T on the ITS-48 basis with a 273.15 K offset only. Convert by 4.1833 J/cal (p. 395) and 55.845 g/mol Fe. Compare phase-constrained enthalpy against alpha-Fe at 273.15 K; the published 0.57 cal/g is residual scatter about the liquid line, not independent point uncertainty.",
+    "source": {"locator": "Table III, printed p. 396 (PDF p. 120), rows 20–34", "transcription": "source-data/PattisonWillows1956-drops.csv", "snapshot_sha256": "fadd90add85c732458364749e716bd244f829f657062101f2062cdddce3345c2", "basis": "H(liquid Fe,T) − H(alpha-Fe,273.15 K), J/mol Fe", "reference_temperature_K": 273.15, "reference_phase": "BCC_A2"}
+}

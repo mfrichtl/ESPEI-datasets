@@ -1,7 +1,7 @@
 # Co–Fe — source checklist
 
 - [ ] Castanet–Ferrier (1971), *C. R. Acad. Sci.* **272**, 15, and (1972), *Colloque CNRS* **201**, 345 — [Rogez–Le Coze ref. 4](../Fe-solid-calorimetry-crosswalk.md#rogez-and-le-coze-1980), calorimetry application to Fe–Co. Recover alloys, temperatures, property and overlap of the two publications.
-- [ ] [Normanton–Bloomfield–Sale–Argent (1975)](https://doi.org/10.1179/030634575790444658) — Desai [34], primary Fe–Co calorimetry. Recover alloy compositions, Cp series and transition-enthalpy reductions. Check whether the pure-Fe comparison reuses the [1972 Sale–Normanton acquisition](Fe.md#thermal-vacancies).
+- [ ] [Normanton–Bloomfield–Sale–Argent (1975)](https://doi.org/10.1179/030634575790444658) — Desai [34], primary Fe–Co calorimetry. Abstract reports adiabatic Cp and transformation heats at 700–1500 K; full text restricted. Recover alloy compositions and reductions, and check whether the pure-Fe comparison reuses the cited [1972 Sale–Normanton acquisition](Fe.md#thermal-vacancies).
 
 - [ ] [James–Leak (1966)](https://doi.org/10.1080/14786436608211966) — [Schneider ref. 5](../Schneider2020-bcc-iron-diffusion.md#citation-and-overlap-audit), primary Co tracer diffusion in α and δ Fe. Separate the Co uptake and transport from the [unary Fe](Fe.md#thermal-vacancies) controls.
 - [ ] [Walter–Peterson (1969)](https://doi.org/10.1103/PhysRev.178.922) — Schneider [3], primary effect of Co additions on Fe tracer diffusion. Verify compositions, phase, and isotope convention separately from the unary experiments.

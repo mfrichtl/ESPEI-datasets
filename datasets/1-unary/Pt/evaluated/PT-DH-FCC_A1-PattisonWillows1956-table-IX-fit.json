@@ -1,0 +1,13 @@
+{
+    "disabled": true,
+    "components": ["PT", "VA"],
+    "phases": ["FCC_A1"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["PT", "VA"]]},
+    "conditions": {"P": 101325, "T": [273.15, 373.15, 473.15, 573.15, 673.15, 773.15, 873.15, 973.15, 1073.15, 1173.15, 1273.15, 1373.15, 1473.15, 1573.15, 1673.15, 1773.15]},
+    "output": "DH",
+    "values": [[[0.0], [2587.021], [5231.168], [7924.281], [10674.521], [13490.049], [16354.542], [19268.001], [22246.747], [25282.620], [28367.459], [31509.424], [34708.516], [37964.735], [41278.080], [44648.552]]],
+    "reference": "Pattison and Willows (1956), Table IX fitted platinum suspension correction",
+    "bibtex": "PattisonWillows1956Iron",
+    "comments": "Fourth column of Table IX. Evaluation of a regression to averaged smoothed Wüst et al. and Jaeger–Rosenbohm values, not a new Pt experiment. Wüst's scale is uncorrected; the Jaeger column was corrected to the ITS-48 Pd point and re-referenced. Pressure is nominal. Convert with 4.1833 J/cal (Pattison convention) and 195.084 g/mol Pt.",
+    "source": {"locator": "Table IX, printed p. 400 (PDF p. 124), fourth enthalpy column; Appendix IV, pp. 400–401", "transcription": "source-data/PattisonWillows1956-platinum-table-IX.csv", "basis": "H(FCC Pt,T) − H(FCC Pt,273.15 K), J/mol Pt", "reference_temperature_K": 273.15, "reference_phase": "FCC_A1", "snapshot_sha256": "fadd90add85c732458364749e716bd244f829f657062101f2062cdddce3345c2"}
+}

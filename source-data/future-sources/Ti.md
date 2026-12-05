@@ -1,5 +1,7 @@
 # Ti — source checklist
 
+- [ ] [Treverton–Margrave (1971), levitation calorimetry III](https://doi.org/10.1016/S0021-9614%2871%2980029-0) — Desai [3,62], primary liquid Ti enthalpy and fusion data; full tables not recovered. Verify phase range, sample mass/basis and reduction; the [Fe](Fe.md) and [V](V.md) series are separate.
+
 - [ ] [Hood–Schultz–Carpenter (1976)](https://doi.org/10.1103/PhysRevB.14.1503) — [Matter ref. 22](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary positron comparator. Verify Ti phase, normalization and baseline range separately from [Zr](Zr.md) and the [Ti–Zr](Ti-Zr.md) alloy.
 
 - [ ] [Hood–Schultz–Carpenter (1976)](https://doi.org/10.1103/PhysRevB.14.1503) — [1978 Schulte](../Schulte1978-positron-annihilation.md#primary-and-secondary-leads) [11] and in-press [1976 apparatus](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) [9], primary positron measurements in Ti, [Zr](Zr.md) and [Ti–Zr](Ti-Zr.md). Check phase ranges and sensitivity before using the weak BCC signal as a comparison.

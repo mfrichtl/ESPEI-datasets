@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["AL", "O"],
+    "phases": ["CORUNDUM"],
+    "conditions": {"P": 101325, "T": [1280.75, 1300.05, 1380.05, 1425.25, 1481.55, 1516.35, 1564.75, 1616.45, 1672.35, 1704.85, 1721.65, 1730.15, 1738.35, 1768.65, 1777.25, 1781.35, 1801.25, 1857.45], "X_AL": [0.4]},
+    "output": "CRUCIBLE_APPARENT_DH",
+    "values": [[[118541.104], [121172.791], [132019.439], [137700.813], [145071.244], [149571.131], [155679.035], [162814.875], [170061.613], [173691.380], [176160.986], [177828.717], [178536.756], [182494.950], [183497.295], [184444.191], [186414.757], [194028.311]]],
+    "reference": "Pattison and Willows (1956), Table II, empty alumina crucibles",
+    "bibtex": "PattisonWillows1956Iron",
+    "comments": "Blank heat content minus uncorrected transit loss, systematic error estimated at 0.1–0.3%; not intrinsic corundum enthalpy. Material nominally 99.7% alumina; composition and pressure nominal. Uses the reference at 0°C and a related platinum correction. Convert ITS-48 °C to K by offset only and cal/g by 4.1833 J/cal and 101.960077 g/mol Al2O3. Divide by five to compare to per-mol-atom values. The Table X author column is the same regression, not new observations.",
+    "source": {"locator": "Table II, printed p. 395 (PDF p. 119)", "transcription": "source-data/PattisonWillows1956-drops.csv", "snapshot_sha256": "fadd90add85c732458364749e716bd244f829f657062101f2062cdddce3345c2", "basis": "Apparent H(crucible,T) − H(crucible,273.15 K), J/mol Al2O3 formula", "reference_temperature_K": 273.15, "regression_sigma_cal_per_g": 0.54}
+}

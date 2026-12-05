@@ -1,0 +1,12 @@
+{
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1, 3], "sublattice_configurations": [["FE", "VA"]]},
+    "conditions": {"P": 101325, "T": [1690.65, 1720.25, 1738.05, 1751.25, 1755.75, 1775.25, 1780.85, 1791.95, 1792.95]},
+    "output": "DH",
+    "values": [[[53509.834], [54960.592], [54997.970], [55824.972], [55838.989], [56637.957], [56829.523], [57446.270], [57371.513]]],
+    "reference": "Pattison and Willows (1956), Table III, solid delta-Fe drops",
+    "bibtex": "PattisonWillows1956Iron",
+    "comments": "The pressure is nominal. Read T on the ITS-48 basis with a 273.15 K offset only. Convert by 4.1833 J/cal (p. 395) and 55.845 g/mol Fe. Compare phase-constrained enthalpy against alpha-Fe at 273.15 K; the published 0.78 cal/g is residual scatter about the delta line, not independent point uncertainty.",
+    "source": {"locator": "Table III, printed p. 396 (PDF p. 120), rows 11–19", "transcription": "source-data/PattisonWillows1956-drops.csv", "snapshot_sha256": "fadd90add85c732458364749e716bd244f829f657062101f2062cdddce3345c2", "basis": "H(delta-Fe,T) − H(alpha-Fe,273.15 K), J/mol Fe", "reference_temperature_K": 273.15, "reference_phase": "BCC_A2"}
+}
