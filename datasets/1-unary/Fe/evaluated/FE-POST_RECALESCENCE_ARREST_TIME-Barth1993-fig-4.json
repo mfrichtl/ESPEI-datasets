@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID", "BCC_A2"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {
+        "P": 101325,
+        "T": [298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15],
+        "undercooling_K": [184, 187, 196, 199, 201, 209, 219, 235, 242, 245, 262, 276, 277, 281, 285, 287, 299, 304, 313]
+    },
+    "output": "POST_RECALESCENCE_ARREST_TIME",
+    "values": [[[1.143], [1.092], [1.029], [1.001], [0.934], [0.949], [0.898], [0.669], [0.783], [0.605], [0.514], [0.514], [0.569], [0.577], [0.541], [0.431], [0.466], [0.427], [0.407]]],
+    "reference": "Barth et al. (1993), Fig. 4, Fe melt-flux arrest durations",
+    "bibtex": "Barth_1993_Measure-enthalp-specifi",
+    "comments": "Kinetic measurements; not a thermal equilibrium or calorimetric Cp dataset. Use undercooling_K, not placeholder T. Listed phases describe Fe solidification and the solver is only an archive shape.",
+    "source": {
+        "locator": "p. 400 (PDF p. 3), Fig. 4, open squares",
+        "snapshot_sha256": "e3079342496674f1225dad4d0dc4089f0fad2aa8d12044f8fd797a35e1ef1067",
+        "transcription": "source-data/Barth1993-fig-4.csv",
+        "basis": "Post-recalescence solidification time in s vs positive Tm − T_nucleation in K",
+        "pressure_note": "UHV chamber with Duran flux; pressure not quantified. P is a placeholder."
+    }
+}

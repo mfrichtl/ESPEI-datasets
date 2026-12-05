@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["NI"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["NI"]]},
+    "conditions": {
+        "P": 101325,
+        "T": [298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15, 298.15],
+        "T_minus_Tm": [-233, -227, -219, -181, -175, -162, -105, -85, -78, -71, -69, -4, 55]
+    },
+    "output": "LIQUID_DROP_ENTHALPY_RELATIVE_T",
+    "values": [[[56500], [55860], [57830], [59370], [58170], [58390], [59900], [62890], [61690], [62400], [61840], [67060], [68170]]],
+    "reference": "Barth et al. (1993), Fig. 3, primary Ni liquid drops",
+    "bibtex": "Barth_1993_Measure-enthalp-specifi",
+    "comments": "Absolute Tm is not given. Use plotted T_minus_Tm only; T is a shape placeholder. These drops also occur in the legacy record; the Schaefers replot is shared evidence.",
+    "source": {
+        "locator": "p. 400 (PDF p. 3), Fig. 3, filled squares",
+        "snapshot_sha256": "e3079342496674f1225dad4d0dc4089f0fad2aa8d12044f8fd797a35e1ef1067",
+        "transcription": "source-data/Barth1993-fig-3.csv",
+        "basis": "H(liquid Ni,T) − H(FCC Ni,298 K), J/mol Ni",
+        "reference_phase": "FCC_A1",
+        "reference_temperature_K": 298,
+        "pressure_note": "UHV chamber; operating pressure during each drop is not quantified. P is nominal, not measured.",
+        "reported_enthalpy_accuracy_percent": 1,
+        "reported_pyrometer_accuracy_K": 5
+    }
+}

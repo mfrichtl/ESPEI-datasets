@@ -1,0 +1,3 @@
+element,H_liquid_at_Tm_minus_H_solid_298_kJ_per_mol,H_reported_plus_minus_kJ_per_mol,drop_slope_J_per_mol_K,drop_slope_reported_plus_minus_J_per_mol_K,hypercooling_K,hypercooling_reported_plus_minus_K,integral_Cp_J_per_mol_K,integral_Cp_reported_plus_minus_J_per_mol_K,borrowed_fusion_heat_kJ_per_mol,fusion_reference
+Ni,65.8,0.2,41,2,410,20,43,2,17.7,13
+Fe,72.3,0.1,47,1,370,20,44,2,16.1,14

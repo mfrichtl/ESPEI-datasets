@@ -1,0 +1,14 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 101325, "T": 298.15},
+    "output": "LIQUID_DROP_FIT_H_AT_TM",
+    "values": [[[72300]]],
+    "uncertainty": [[[100]]],
+    "reference": "Barth et al. (1993), Table 1, Fe drop-fit intercept",
+    "bibtex": "Barth_1993_Measure-enthalp-specifi",
+    "comments": "H(liquid at Tm) − H(alpha-Fe at 298 K), J/mol Fe. Fit to Fig. 3 calorimetry; not fusion enthalpy or a separate observation. T and P are placeholders; neither absolute Tm nor drop pressure is specified.",
+    "source": {"locator": "p. 400 (PDF p. 3), Table 1 row 1, Fe", "transcription": "source-data/Barth1993-table-1.csv", "snapshot_sha256": "e3079342496674f1225dad4d0dc4089f0fad2aa8d12044f8fd797a35e1ef1067", "reference_phase": "BCC_A2", "reference_temperature_K": 298}
+}

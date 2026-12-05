@@ -1,11 +1,23 @@
 # Ni — source checklist
 
+## Undercooled liquid
+
 - [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — five Table 3 Ni drops verified; Fig. 3 open circles replot Barth. See [Fe](Fe.md), [V](V.md) and [Nb](Nb.md) for distinct samples.
-- [ ] [Barth et al. (1993)](https://doi.org/10.1016/0022-3093(93)90205-C) — Schaefers [15]; primary [Fe](Fe.md)/Ni drops with a separate calorimeter. Audit the Fig. 3 markers and Table 1 reductions against legacy records. Do not reuse Schaefers’s replot as new evidence.
+- [x] [Barth et al. (1993)](../Barth1993-undercooled-Fe-Ni.md) — Schaefers [15]; 13 Ni liquid drops on the printed relative scale, nine melt-flux arrest durations and four related reductions archived disabled. All drops match legacy markers; the legacy Ni `DH` label for the drop-fit \(C_p\) is documented. See [Fe](Fe.md) for the other specimens.
+- [ ] [Barth et al. (1993), Ni temperature origin and merged Fig. 4 feature](https://doi.org/10.1016/0022-3093%2893%2990205-C) — recover the Fig. 3 absolute \(T_m\), the raw melt-flux traces or a clearer Fig. 4, and the membership of the original regressions. Neither the legacy conversion nor Schaefers's replot identifies the calibration. The [1992 conference precursor](https://elib.dlr.de/40903/) has no full text online and may share the drops.
+- [ ] [Ohsaka–Gatewood–Trinh (1991)](https://doi.org/10.1016/0956-716X%2891%2990433-2) — [Barth](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [7], calorimeter design precedent for Ni and [Fe](Fe.md); check which corrections carried over.
+- [ ] G. Betz (1979), TU Berlin thesis — Barth [8], apparatus lead shared with [Fe](Fe.md). The title, original calibration and any links to the Ni apparatus are unresolved.
+- [ ] [*Containerless undercooling of Ni*, ESA SP-222, pp. 399–402](https://www.gbv.de/dms/tib-ub-hannover/017900689.pdf) — Barth [9], primary Ni undercooling and chamber-method lead for both elements. The proceedings contents confirm the page/title; DLR indexes Willnecker first while Barth puts Herlach first. Recover the paper to check the pyrometer, the absolute temperature convention and specimen overlap.
+- [ ] [Schleip–Herlach–Feuerbacher (1990)](https://doi.org/10.1209/0295-5075/11/8/010) — Barth [10], melt-flux/temperature-trace precedent. Check the plateau and temperature calibration and any Ni control runs; see [Fe–Ni](Fe-Ni.md) for alloy seeding.
+- [ ] [Hultgren et al. (1973), *Selected Values of the Thermodynamic Properties of the Elements*](https://lccn.loc.gov/73076587) — Barth [12], evaluated Fig. 3 line. Resolve the Ni heat-content zero, adopted \(T_m\) and primary enthalpy lineage; the 1963 compilation is separate.
+- [ ] H. Schumann, *Metallographie*, 10th ed., 1982 as cited — Barth [13], secondary source for the adopted 17.7 kJ/mol Ni fusion heat used in the hypercooling \(C_p\) estimate. Verify the printing, source page and underlying measurements rather than treating the value as Barth calorimetry.
+- [ ] [Herlach (1994) review](https://doi.org/10.1016/0927-796X%2894%2990011-6) — cited-by lead from Barth, secondary guide to undercooled Ni and [Fe](Fe.md). Trace liquid heat capacity and pyrometry back to primary runs; a replot may reuse Barth.
 - [ ] Barin (1989), *Thermochemical Data of Pure Substances* — Schaefers [35], Fig. 3 and Eq. 41, evaluated Ni/[Fe](Fe.md) comparator. Audit the melting anchor and primary-data overlap.
 - [ ] Schaefers (1993), TU Berlin dissertation — Schaefers [36], locate calibration runs behind ±5% and check duplicate Ni drops; see [Fe](Fe.md).
 
 - [ ] [Morris et al. (1966), optical calibration discussion](../Morris1966-iron-drop-enthalpy.md#specimens-calibration-and-reference) — 1725 K was the adopted Ni freezing point for the instrument, with no raw Ni freezing traces or reference scale specified. Trace the fixed-point standard if needed for a historical temperature-scale comparison; this is not an independent Ni melting observation.
+
+## Solid expansion and melting points
 
 - [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Ni linear expansion and Curie-region comparator. Separate the [Au](Au.md), [Al](Al.md), [Cu](Cu.md) and [Fe](Fe.md) measurements, and distinguish reference length from a fitted thermal coefficient.
 

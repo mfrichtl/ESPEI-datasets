@@ -1,5 +1,9 @@
 # Fe–Ni — source checklist
 
+- [ ] [Barth–Eckler–Herlach–Alexander (1991)](https://doi.org/10.1016/0921-5093%2891%2990187-R) — [Barth et al. (1993)](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [11], primary recalescence and growth lead. Separate alloy growth data and any unary controls from the later Fe/Ni drop calorimetry and post-recalescence durations.
+- [ ] [Schleip–Herlach–Feuerbacher (1990)](https://doi.org/10.1209/0295-5075/11/8/010) — Barth [10], seeding and melt-flux method. Verify Fe–Ni compositions, seeded phase and thermal trace conventions; do not read kinetic thresholds as equilibrium boundaries. See [Fe](Fe.md) and [Ni](Ni.md) for the apparatus link.
+- [ ] [Wei–Dong (1996)](https://www.ams.org.cn/CN/abstract/abstract9915.shtml) — related Fe–Ni hypercooling source located from the Barth audit. Distinguish measured plateau durations from inferred heat capacities and fusion enthalpies; trace the pure Fe/Ni anchors and check any reuse of Barth before counting an independent result.
+
 - [ ] [Shimizu–Takahashi–Katsuki (1963)](https://doi.org/10.1143/jpsj.18.801) — [Braun–Kohlhaas (1965)](../BraunKohlhaas1965-calorimetry.md) [44], secondary guide to low-temperature Ni–Fe heat capacities used for rigid-band inference. Recover the parent measurements and distinguish the Ni–Fe inputs from the article's [Ni–Cu](Cu-Ni.md) predictions.
 
 - [ ] [Belton–Fruehan (1967)](https://doi.org/10.1021/j100864a034) — Ueda [10], mass-spectrometry method. Verify Fe–Ni melt activity measurements and normalization, separately from the [Co–Fe](Co-Fe.md) runs and the nominal-binary [C–Fe](C-Fe.md) application.

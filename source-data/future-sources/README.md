@@ -98,6 +98,7 @@ cross-link the queues and track only the relevant scope in each.
 - [Fe–V](Fe-V.md)
 - [Ga–Ni](Ga-Ni.md)
 - [Ga–V](Ga-V.md)
+- [Hg (unary mercury)](Hg.md)
 - [In (unary indium)](In.md)
 - [Ir (unary iridium)](Ir.md)
 - [Ir–Ru](Ir-Ru.md)

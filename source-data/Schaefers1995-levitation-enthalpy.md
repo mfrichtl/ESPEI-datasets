@@ -39,13 +39,14 @@ and V at 2228 K). Use the measured column only.
 ## Citations and overlap
 
 - Figs. 3–4: filled circles are this acquisition. Open circles replot
-  [Barth–Joo–Wei–Herlach (1993)](https://doi.org/10.1016/0022-3093(93)90205-C)
-  [15], a separate Al-block levitation calorimeter; do not digitize the
-  replots as new evidence. Barth's Fig. 3 and Table 1 should be audited
-  separately against the legacy Ni/Fe enthalpy and Cp records, including
-  the T−Tm coordinate, approximately 1% H accuracy, and the derived
-  table quantities. Schaefers has no solid Fe drops and is separate from
-  the Morris et al. (1966) alumina-crucible experiment.
+  [Barth–Joo–Wei–Herlach (1993)](Barth1993-undercooled-Fe-Ni.md)
+  [15], a separate Al-block levitation calorimeter. The primary Fig. 3
+  audit matches 18 legacy Fe/Ni enthalpy markers on the printed
+  \(T-T_m\) axis. The replot gives no conversion key for that axis and
+  adds no observations. Barth's drop regression and melt-flux
+  hypercooling reductions are archived separately. Schaefers has no
+  solid Fe drops and is separate from the Morris et al. (1966)
+  alumina-crucible experiment.
 - Eqs. 41–44 and the calculated column are comparison curves sourced from
   Barin's 1989 compilation [35] (`Barin1989`, Fe/Ni), Lin–Frohberg [20]
   (V) and Betz–Frohberg [17] (Nb). Do not score them as new data or derive

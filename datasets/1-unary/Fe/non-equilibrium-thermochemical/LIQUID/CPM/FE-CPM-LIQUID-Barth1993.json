@@ -13,5 +13,8 @@
   "output": "CPM",
   "values":   [[[47]]],
   "uncertainty": [[[1]]],
-  "reference": "Barth1993"
+  "reference": "Barth1993",
+  "bibtex": "Barth_1993_Measure-enthalp-specifi",
+  "comments": "Table 1 Fig. 3 regression slope in J/(mol Fe K); 1811 K is the legacy index, not a measured point temperature. This slope shares the drop data and is distinct from the hypercooling estimate. The primary reduction is in the separately held LIQUID_DROP_FIT_CPM record.",
+  "source": {"locator": "p. 400 (PDF p. 3), Table 1 row 2", "audit": "source-data/Barth1993-undercooled-Fe-Ni.md"}
 }

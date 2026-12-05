@@ -1,0 +1,14 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID", "BCC_A2"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 101325, "T": 298.15},
+    "output": "HYPERCOOLING_LIMIT",
+    "values": [[[370]]],
+    "uncertainty": [[[20]]],
+    "reference": "Barth et al. (1993), Table 1, Fe hypercooling limit",
+    "bibtex": "Barth_1993_Measure-enthalp-specifi",
+    "comments": "Undercooling in K from extrapolating the post-recalescence plateau duration to zero in Fig. 4. Kinetic reduction, not an equilibrium point. T and P are indexing placeholders.",
+    "source": {"locator": "p. 400 (PDF p. 3), Table 1 row 3, Fe", "transcription": "source-data/Barth1993-table-1.csv", "snapshot_sha256": "e3079342496674f1225dad4d0dc4089f0fad2aa8d12044f8fd797a35e1ef1067"}
+}

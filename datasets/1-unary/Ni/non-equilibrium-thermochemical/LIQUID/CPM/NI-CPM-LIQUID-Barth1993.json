@@ -13,5 +13,8 @@
   "output": "DH",
   "values":   [[[41]]],
   "uncertainty": [[[2]]],
-  "reference": "Barth1993"
+  "reference": "Barth1993",
+  "bibtex": "Barth_1993_Measure-enthalp-specifi",
+  "comments": "The legacy DH output label is incorrect; 41 ± 2 is the Table 1 Fig. 3 regression slope in J/(mol Ni K), not enthalpy or point Cp at 1728.15 K. The original label is retained for selection compatibility. Use the correctly labelled, separately held LIQUID_DROP_FIT_CPM archive for this reduction.",
+  "source": {"locator": "p. 400 (PDF p. 3), Table 1 row 2", "audit": "source-data/Barth1993-undercooled-Fe-Ni.md"}
 }

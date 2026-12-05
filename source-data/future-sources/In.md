@@ -1,5 +1,6 @@
 # In — source checklist
 
+- [ ] [Perepezko–Paik (1984)](https://doi.org/10.1016/0022-3093%2884%2990538-6) — [Barth](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [15], primary droplet-emulsion DSC lead. Recover In liquid–crystal \(C_p\) differences and the crystalline reference; Barth reports no individual In data. See [Bi](Bi.md), [Hg](Hg.md) and [Sn](Sn.md).
 - [ ] [Segers–Dorikens-Vanpraet–Dorikens (1977)](https://doi.org/10.1007/BF00890720) — [Matter ref. 20](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit) and [Schaefer ref. 18](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), primary In positron comparator. Separate the low-temperature plateau used to motivate self-trapping from high-T vacancy trapping; check specimen and overlap.
 - [ ] [Rice-Evans–Chaglar–El Khangi (1978)](https://doi.org/10.1103/PhysRevLett.40.716) — [Matter ref. 18](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary low-T In spectra. Recover the annealed and deformed branches separately; compare [Zn](Zn.md), [Cd](Cd.md), and [Au](Au.md).
 

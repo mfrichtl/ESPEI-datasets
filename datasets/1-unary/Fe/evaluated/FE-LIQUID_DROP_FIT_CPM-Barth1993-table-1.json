@@ -1,0 +1,14 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID"],
+    "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["FE"]]},
+    "conditions": {"P": 101325, "T": 298.15},
+    "output": "LIQUID_DROP_FIT_CPM",
+    "values": [[[47]]],
+    "uncertainty": [[[1]]],
+    "reference": "Barth et al. (1993), Table 1, Fe drop-fit slope",
+    "bibtex": "Barth_1993_Measure-enthalp-specifi",
+    "comments": "Linear drop-series slope, J/(mol Fe K), not a point observation. Shared with Fig. 3 and the legacy Cp record. T and P are indexing placeholders.",
+    "source": {"locator": "p. 400 (PDF p. 3), Table 1 row 2, Fe", "transcription": "source-data/Barth1993-table-1.csv", "snapshot_sha256": "e3079342496674f1225dad4d0dc4089f0fad2aa8d12044f8fd797a35e1ef1067"}
+}

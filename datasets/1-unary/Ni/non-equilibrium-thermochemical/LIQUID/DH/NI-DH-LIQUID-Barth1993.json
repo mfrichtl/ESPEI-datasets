@@ -38,5 +38,15 @@
  [55844.0],
  [56462.2]]
 	],
-  "reference": "Barth1993"
+  "reference": "Barth1993",
+  "bibtex": "Barth_1993_Measure-enthalp-specifi",
+  "comments": "Legacy absolute-temperature transcription of Fig. 3 filled squares. The primary paper gives T−Tm but no absolute Tm. The legacy conversion is consistent with an origin near 1728 K; this is not verified as Barth's adopted temperature. Use the explicit solid reference and resolve the temperature convention before scoring. Shares the same drops with the relative-T archive and Schaefers's replot.",
+  "source": {
+    "locator": "p. 400 (PDF p. 3), Fig. 3",
+    "audit": "source-data/Barth1993-undercooled-Fe-Ni.md",
+    "reference_phase": "FCC_A1",
+    "reference_temperature_K": 298,
+    "basis": "H(liquid Ni,T) − H(FCC Ni,298 K), J/mol Ni",
+    "pressure_note": "101325 Pa is nominal; operating pressure was not quantified."
+  }
 }
