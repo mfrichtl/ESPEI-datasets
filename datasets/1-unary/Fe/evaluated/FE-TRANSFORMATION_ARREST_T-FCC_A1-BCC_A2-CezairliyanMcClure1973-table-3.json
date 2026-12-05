@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["FCC_A1", "BCC_A2"],
+    "output": "TRANSFORMATION_ARREST_T",
+    "conditions": {"P": 0.0013332237, "T": [1673.4, 1672.1, 1681.5, 1681.6, 1683.1, 1683.8], "X_FE": [1.0]},
+    "values": [[[1673.4], [1672.1], [1681.5], [1681.6], [1683.1], [1683.8]]],
+    "reference": "Cezairliyan and McClure (1973), Table 3",
+    "bibtex": "CezairliyanMcClure1973Iron",
+    "comments": "Rapid-heating plateau averages for gamma to delta, with nonidentical trace impurities. No zero-rate extrapolation or equilibrium assignment. T-5 low/high repeat one specimen.",
+    "source": {
+        "locator": "Table 3, printed p. 51 (report PDF p. 65, chapter PDF p. 15)",
+        "snapshot_sha256": "db2d8e9627653224d655e7da67c973954975fbe7cb4efbca6be623d25c503949",
+        "audit": "source-data/CezairliyanMcClure1973-iron-pulse-transformation.md",
+        "transcription": "source-data/CezairliyanMcClure1973-tables-3-5.csv",
+        "basis": "Tube sighting-hole temperature, K on IPTS-68, at nominal vacuum (~1e-5 torr); X_FE=1 indexes the nominal unary composition",
+        "runs": ["T-1", "T-2", "T-3", "T-4", "T-5 (low)", "T-5 (high)"],
+        "materials": ["Ferrovac E", "Ferrovac E", "SRM 734", "SRM 734", "SRM 734", "SRM 734"],
+        "maximum_within_plateau_deviations_K": [0.5, 1.2, 1.2, 1.1, 0.5, 0.5],
+        "pretransition_heating_rates_K_per_s": [3200, 3350, 3000, 2220, 2630, 2810],
+        "estimated_error_K": 10
+    }
+}

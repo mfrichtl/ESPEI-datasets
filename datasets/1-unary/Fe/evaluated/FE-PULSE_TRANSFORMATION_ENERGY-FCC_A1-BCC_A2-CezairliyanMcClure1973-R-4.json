@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["FCC_A1", "BCC_A2"],
+    "output": "PULSE_TRANSFORMATION_ENERGY",
+    "conditions": {"P": 0.0013332237, "T": [298.15], "X_FE": [1.0]},
+    "values": [[[890]]],
+    "reference": "Cezairliyan and McClure (1973), p. 53, specimen R-4",
+    "bibtex": "CezairliyanMcClure1973Iron",
+    "comments": "Single-run estimate from absorbed power integrated over the gamma-to-delta plateau. Power history, loss correction and actual rod temperature are unreported. T is only an archive index; the radiance reading is not a thermodynamic temperature.",
+    "source": {
+        "locator": "Printed p. 53 (report PDF p. 67, chapter PDF p. 17); Fig. 3 and Table 4 identify the run",
+        "snapshot_sha256": "db2d8e9627653224d655e7da67c973954975fbe7cb4efbca6be623d25c503949",
+        "audit": "source-data/CezairliyanMcClure1973-iron-pulse-transformation.md",
+        "basis": "J per mol Fe, for heating gamma-Fe (FCC_A1) to delta-Fe (BCC_A2); nominal vacuum (~1e-5 torr) and nominal unary Fe composition",
+        "specimen": "R-4",
+        "material": "SRM 734",
+        "transition_radiance_temperature_K": 1561.0,
+        "pretransition_heating_rate_K_per_s": 1200,
+        "estimated_relative_error": 0.10
+    }
+}

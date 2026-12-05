@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["BCC_A2", "LIQUID"],
+    "output": "MELTING_NORMAL_SPECTRAL_EMITTANCE",
+    "conditions": {"P": 0.0013332237, "T": [1808, 1808, 1808, 1808, 1808], "X_FE": [1.0]},
+    "values": [[[0.356], [0.355], [0.356], [0.356], [0.354]]],
+    "reference": "Cezairliyan and McClure (1973), Table 5, melting column",
+    "bibtex": "CezairliyanMcClure1973Iron",
+    "comments": "Derived radiometric values sharing Table 4 and the adopted 1974 source's 1808 K reduction. They are not separate melting temperatures or a supported ESPEI property.",
+    "source": {
+        "locator": "Table 5, printed p. 54 (report PDF p. 68, chapter PDF p. 18)",
+        "snapshot_sha256": "db2d8e9627653224d655e7da67c973954975fbe7cb4efbca6be623d25c503949",
+        "audit": "source-data/CezairliyanMcClure1973-iron-pulse-transformation.md",
+        "transcription": "source-data/CezairliyanMcClure1973-tables-3-5.csv",
+        "basis": "Dimensionless normal spectral emittance at melting; nominal vacuum (~1e-5 torr) and nominal unary Fe composition",
+        "wavelength_nm": 650,
+        "bandwidth_nm": 10,
+        "specimens": ["R-1", "R-2", "R-3", "R-4", "R-5"],
+        "materials": ["Ferrovac E", "Ferrovac E", "Ferrovac E", "SRM 734", "SRM 734"],
+        "adopted_melting_temperature_K": 1808,
+        "melting_temperature_bibtex": "Cezairliyan1974",
+        "estimated_relative_error": 0.03
+    }
+}

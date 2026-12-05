@@ -1,0 +1,17 @@
+table,specimen,material,transition_temperature_K,transition_radiance_temperature_K,maximum_transition_plateau_deviation_K,pretransition_heating_rate_K_per_s,melting_radiance_temperature_K,transition_normal_spectral_emittance,melting_normal_spectral_emittance
+3,T-1,Ferrovac E,1673.4,,0.5,3200,,,
+3,T-2,Ferrovac E,1672.1,,1.2,3350,,,
+3,T-3,SRM 734,1681.5,,1.2,3000,,,
+3,T-4,SRM 734,1681.6,,1.1,2220,,,
+3,T-5 (low),SRM 734,1683.1,,0.5,2630,,,
+3,T-5 (high),SRM 734,1683.8,,0.5,2810,,,
+4,R-1,Ferrovac E,,1555.0,0.5,2800,1667.2,,
+4,R-2,Ferrovac E,,1557.1,1.1,3190,1666.9,,
+4,R-3,Ferrovac E,,1553.6,1.0,1270,1667.3,,
+4,R-4,SRM 734,,1561.0,1.4,1200,1667.4,,
+4,R-5,SRM 734,,1562.3,1.6,1180,1666.6,,
+5,R-1,Ferrovac E,,,,,,0.367,0.356
+5,R-2,Ferrovac E,,,,,,0.374,0.355
+5,R-3,Ferrovac E,,,,,,0.362,0.356
+5,R-4,SRM 734,,,,,,0.359,0.356
+5,R-5,SRM 734,,,,,,0.363,0.354

@@ -29,6 +29,12 @@ emittance are electrical/radiometric readouts, not thermochemical
 points. The two melt arrests are a separate observable and share the
 acquisition with the reported 1808 K reduction (§3, pp. 2–3).
 
+The [1973 pulse-transformation chapter](CezairliyanMcClure1973-iron-pulse-transformation.md#figures-and-1974-overlap)
+labels its T-5 (high) melt plateau 1808.6 K, matching specimen 2 here.
+Treat the plateau as shared: it is already in the 1974 melt record.
+The chapter also borrows the rounded 1808 K for its emittance calculation.
+The other run-to-specimen links to Table A-1 remain unresolved.
+
 ## Rogez and Le Coze (1980)
 
 [HAL facsimile](https://hal.science/jpa-00244734/document), DOI

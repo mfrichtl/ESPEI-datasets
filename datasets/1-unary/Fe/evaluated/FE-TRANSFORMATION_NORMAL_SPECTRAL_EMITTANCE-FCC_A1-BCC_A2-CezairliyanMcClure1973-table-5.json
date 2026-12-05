@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["FCC_A1", "BCC_A2"],
+    "output": "TRANSFORMATION_NORMAL_SPECTRAL_EMITTANCE",
+    "conditions": {"P": 0.0013332237, "T": [298.15, 298.15, 298.15, 298.15, 298.15], "X_FE": [1.0]},
+    "values": [[[0.367], [0.374], [0.362], [0.359], [0.363]]],
+    "reference": "Cezairliyan and McClure (1973), Table 5, gamma-to-delta column",
+    "bibtex": "CezairliyanMcClure1973Iron",
+    "comments": "Derived radiometric values sharing Tables 3 and 4; not a supported ESPEI property. Table 5 material assignments retained; p. 53 gives reversed material means. T is only an archive index.",
+    "source": {
+        "locator": "Table 5, printed p. 54 (report PDF p. 68, chapter PDF p. 18)",
+        "snapshot_sha256": "db2d8e9627653224d655e7da67c973954975fbe7cb4efbca6be623d25c503949",
+        "audit": "source-data/CezairliyanMcClure1973-iron-pulse-transformation.md",
+        "transcription": "source-data/CezairliyanMcClure1973-tables-3-5.csv",
+        "basis": "Dimensionless normal spectral emittance at the pulse-heating transformation; nominal vacuum (~1e-5 torr) and nominal unary Fe composition",
+        "wavelength_nm": 650,
+        "bandwidth_nm": 10,
+        "specimens": ["R-1", "R-2", "R-3", "R-4", "R-5"],
+        "materials": ["Ferrovac E", "Ferrovac E", "Ferrovac E", "SRM 734", "SRM 734"],
+        "estimated_relative_error": 0.05
+    }
+}
