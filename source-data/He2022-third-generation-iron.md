@@ -157,6 +157,15 @@ independent observation.
   `10.1039/TF9635901279`; it is distinct from the unresolved
   Dench–Kubaschewski *JISI* article. Follow the
   [solid calorimetry crosswalk](Fe-solid-calorimetry-crosswalk.md).
+- **Lattice stability, [47–49, 68–69].** Kaufman–Clougherty–Weiss [47]
+  combines high-pressure resistance measurements and evaluated
+  thermodynamic functions; audit the existing `Kaufman1963` records
+  before treating them as observations. Grimvall [48] also evaluates the
+  FCC/BCC vibrational and electronic contributions. Pepperhoff–Acet [49]
+  is a secondary magnetovolume guide, Herper et al. [68] is a first-principles
+  comparator, and Bendick–Pepperhoff [69] is already tracked for its
+  calorimetry and extrapolation. The
+  [Fe checklist](future-sources/Fe.md#other-sources) distinguishes those roles.
 - **Liquid thermochemistry, [54–59, 73].** Fig. 4 shows published
   Ferrier–Olette, Morris, Treverton–Margrave and Pattison points with
   several models; it supplies no individual new drops. [54] names the
@@ -174,11 +183,17 @@ independent observation.
   (DFT and magnetic modeling, covering unary Fe, Co and Ni).
   The parent lattice, magnetic state and assumptions need checking in
   that primary source before tabulating independent targets. The
-  [Cu–Fe](future-sources/Cu-Fe.md), [Co–Fe](future-sources/Co-Fe.md)
+  earlier bulk FCC calculations by Marsman–Hafner [12],
+  Sjöstedt–Nordström [13] and Uhl et al. [51] and the tetragonal
+  calculations by Reith et al. [15] are listed separately in the Fe
+  checklist. The [Cu–Fe](future-sources/Cu-Fe.md),
+  [Co–Fe](future-sources/Co-Fe.md)
   and [Fe–Ni](future-sources/Fe-Ni.md) film, precipitate and alloy
-  studies probe strain or composition as well as magnetism. The
-  [Ohno](https://doi.org/10.1143/JPSJ.31.92) lattice/AFM lineage is
-  tracked under [Fe–Ru](future-sources/Fe-Ru.md),
+  studies probe strain or composition as well as magnetism. For HCP Fe,
+  Bigdeli et al. [38] combined first-principles calculations with the
+  Fernández Guillermet–Gustafson [37] transition anchors and the
+  [Ohno [53]](https://doi.org/10.1143/JPSJ.31.92) magnetic extrapolation.
+  The latter is tracked under [Fe–Ru](future-sources/Fe-Ru.md),
   [Fe–Os](future-sources/Fe-Os.md) and [Fe–Mn](future-sources/Fe-Mn.md).
   The ≤0.2 \(\mu_B\) detection limit in the Fe–Ru experiment does not
   establish a measured 0.1 \(\mu_B\) in pure HCP Fe.

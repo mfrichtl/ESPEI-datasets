@@ -21,8 +21,10 @@
 
 ## Phase boundaries and magnetic probes
 
-- [ ] [Tsunoda et al. (1987)](https://doi.org/10.1088/0305-4608/17/2/010) and [Tsunoda et al. (1988)](https://doi.org/10.1088/0305-4608/18/7/013) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [3–4], FCC Fe precipitate magnetism in Cu. Verify sizes, coherent strain, spin structure and overlap before interpreting the transition or moment as a bulk Fe proxy.
-- [ ] [Macedo–Keune (1988)](https://doi.org/10.1103/PhysRevLett.61.475), [Li et al. (1994)](https://doi.org/10.1038/370583a0), and [Keavney et al. (1995)](https://doi.org/10.1103/PhysRevLett.74.4535) — He [6–8], primary Fe/Cu film magnetism; recover thickness, growth temperature, strain and magnetic state before comparing the assignments.
+- [ ] [Tsunoda–Kunitomi–Nicklow (1987)](https://doi.org/10.1088/0305-4608/17/12/018) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [3], primary magnetic structure of FCC Fe precipitates in Cu. Verify sizes, coherent strain and spin structure before comparison with bulk Fe.
+- [ ] [Tsunoda–Kunitomi (1988)](https://doi.org/10.1088/0305-4608/18/7/010) — He [4], primary structural transition study on FCC Fe precipitates in Cu. Check sizes, lattice modulation and sample overlap with the 1987 magnetic study.
+- [ ] [Tsunoda (1989)](https://doi.org/10.1088/0953-8984/1/51/015) — He [50], primary spin-density-wave study. Separate the Fe-only precipitates from the [Fe–Co](Co-Fe.md) series and check size and strain effects before using either as a proxy for bulk FCC Fe.
+- [ ] [Macedo–Keune (1988)](https://doi.org/10.1103/PhysRevLett.61.475), [Li et al. (1994)](https://doi.org/10.1103/PhysRevLett.72.3112), and [Keavney et al. (1995)](https://doi.org/10.1103/PhysRevLett.74.4535) — He [6–8], primary Fe/Cu film magnetism; recover thickness, growth temperature, strain and magnetic state before comparing the assignments.
 
 - [ ] [Onodera et al. (1994)](https://doi.org/10.1103/PhysRevB.50.3532) — [Li ref. 37](../Li2021-magnetic-vacancies.md#citation-and-overlap-audit), primary neutron diffraction on 50–60 nm FCC Fe precipitates in Cu. The ambient 67 K is a constrained precipitate result. Recover composition, coherency, strain and the pressure series before comparing with [pure FCC Fe](Fe.md#thermal-vacancies).
 
