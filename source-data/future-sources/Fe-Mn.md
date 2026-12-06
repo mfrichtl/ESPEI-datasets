@@ -1,5 +1,8 @@
 # Fe–Mn — source checklist
 
+- [ ] [Ohno (1970)](https://doi.org/10.1143/JPSJ.31.92) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [53], guide to the inherited HCP Fe–Mn extrapolation. Locate the underlying alloy measurements and compare with [Fe–Ru](Fe-Ru.md) and [Fe–Os](Fe-Os.md); the pure-Fe transition projected from Fe–Mn differed from those other projections.
+- [ ] [Bigdeli–Selleby (2019)](https://doi.org/10.1016/j.calphad.2018.11.004) — He [31], secondary third-generation Fe–Mn assessment. Trace the Fe and Mn HCP references and audit shared evidence with the [2016 metastable-unary model](https://doi.org/10.1002/pssb.201600096).
+
 - [ ] [Kohlhaas–Braun (1962), report 1104](https://doi.org/10.1007/978-3-663-07010-8) and [1963 article](https://doi.org/10.1002/srin.196303459) — [Braun–Kohlhaas (1965)](../BraunKohlhaas1965-calorimetry.md) [2,24], primary delayed-mixing calorimetry of three Fe–Mn alloys at roughly 20–40% Mn. Recover compositions and heat contents from the report's Table 1; check overlap between editions and distinguish the extrapolated [pure Fe](Fe.md) reference.
 - [ ] [Schneider (2019), dissertation](https://theses.fr/2019SACLS367) — related to the [2020 BCC Fe paper](../Schneider2020-bcc-iron-diffusion.md#citation-and-overlap-audit). Primary calculation lead for dilute Mn vacancy-mediated diffusion and magnetic/chemical ordering; check which calculations are independent of the later article's Fe reference.
 - [ ] [Schneider et al. (2021)](https://doi.org/10.1103/PhysRevB.103.024421) — related Fe–Mn magnetic/chemical model. Crosswalk thesis configurations and identify independent alloy data and the chemical short-range-order checks.

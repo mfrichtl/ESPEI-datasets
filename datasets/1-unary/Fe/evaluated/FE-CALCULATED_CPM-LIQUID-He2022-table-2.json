@@ -1,0 +1,12 @@
+{
+    "disabled": true,
+    "components": ["FE"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 100000, "T": [1811], "X_FE": [1.0]},
+    "output": "CALCULATED_CPM",
+    "values": [[[46.61]]],
+    "reference": "He et al. (2022), Table 2, This work, Calphad",
+    "bibtex": "HeHaglofChenBlomqvistSelleby2022",
+    "comments": "Model comparison only. Liquid heat capacity in J/(mol Fe K) at the reported model melting temperature and 1 bar. The optimized assessment used the Desai evaluation.",
+    "source": {"locator": "Table 2, p. 291 (PDF p. 5), This work", "audit": "source-data/He2022-third-generation-iron.md", "snapshot_sha256": "2b1eec08adb03c54c4b54e523c8b88be292f1d5eb2e1583539a47ffaab104f38"}
+}

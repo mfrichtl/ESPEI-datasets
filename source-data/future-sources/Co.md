@@ -1,5 +1,8 @@
 # Co — source checklist
 
+- [ ] [Haglöf et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102320) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [52], primary magnetic calculations for Co allotropes, separate from [Fe](Fe.md) and [Ni](Ni.md). Verify magnetic states, temperatures and lattice constraints; the He paper does not tabulate the Co results.
+- [ ] [Li et al. (2017)](https://doi.org/10.1007/s11669-017-1001-6) — He [28], secondary pure-Co assessment; trace its magnetic parameters and calorimetric inputs before comparing with Haglöf or the later FCC two-state assessment.
+
 - [x] [Kawamoto–Goto–Kobatake (2024)](../Kawamoto2024-levitation-fusion.md) — eight readable plateau markers, fitted hypercooling and indirect fusion archived disabled. Co's exact melting calibration is unprinted; see [Fe](Fe.md) and [Ni](Ni.md).
 - [ ] [Watanabe et al. (2018)](https://doi.org/10.1016/j.jct.2018.02.004) — Kawamoto [36], primary liquid Co Cp used in the hypercooling reduction. Recover the fit range, uncertainty and static-field transport corrections; trace separate density and emissivity data where reported.
 

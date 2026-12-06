@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] [Haglöf et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102320) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [52], primary magnetic calculations for Ni allotropes. Verify phase, volume and finite-temperature treatment; He only adopts the separate Fe values. See [Co](Co.md).
+
 ## Undercooled liquid
 
 - [x] [Kawamoto–Goto–Kobatake (2024)](../Kawamoto2024-levitation-fusion.md) — six readable plateau markers, fitted hypercooling and indirect fusion archived disabled. No exact adopted Ni melting temperature; see [Fe](Fe.md) and [Co](Co.md) for the other runs.

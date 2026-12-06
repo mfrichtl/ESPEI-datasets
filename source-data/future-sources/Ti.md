@@ -1,6 +1,6 @@
 # Ti — source checklist
 
-- [ ] [Treverton–Margrave (1971), levitation calorimetry III](https://doi.org/10.1016/S0021-9614%2871%2980029-0) — Desai [3,62], primary liquid Ti enthalpy and fusion data; full tables not recovered. Verify phase range, sample mass/basis and reduction; the [Fe](Fe.md) and [V](V.md) series are separate.
+- [ ] [Treverton–Margrave (1971), levitation calorimetry III](https://doi.org/10.1016/S0021-9614%2871%2980029-0) — Desai [3,62] and [He [57]](../He2022-third-generation-iron.md#overlap-and-primary-source-leads), primary liquid Ti enthalpy and fusion data; full tables not recovered. Verify phase range, sample mass/basis and reduction; He only replots [Fe](Fe.md), and [V](V.md) is a separate series.
 
 - [ ] [Hood–Schultz–Carpenter (1976)](https://doi.org/10.1103/PhysRevB.14.1503) — [Matter ref. 22](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary positron comparator. Verify Ti phase, normalization and baseline range separately from [Zr](Zr.md) and the [Ti–Zr](Ti-Zr.md) alloy.
 

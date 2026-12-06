@@ -1,5 +1,7 @@
 # Al — source checklist
 
+- [ ] [Forsblom–Sandberg–Grimvall (2004)](https://doi.org/10.1103/PhysRevB.69.165106) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [73], primary calculations of Al anharmonic heat capacity and a method source for the electronic expression used for Fe. Verify which Al branches are calculated and how electronic and anharmonic terms are separated.
+
 - [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Al linear expansion to roughly 400 °C per abstract. Verify specimen, units and reference length independently of the [Au](Au.md), [Ni](Ni.md), [Cu](Cu.md) and [Fe](Fe.md) measurements.
 
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K FCC rate changes and model inputs archived disabled. The McKee comparison may overlap Jamieson.

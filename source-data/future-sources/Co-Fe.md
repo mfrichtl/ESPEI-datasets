@@ -1,5 +1,7 @@
 # Co–Fe — source checklist
 
+- [ ] [Tsunoda (1990)](https://doi.org/10.1088/0953-8984/2/14/007) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [50], primary spin-density-wave measurements on FCC Fe–Co precipitates in Cu. Track actual Fe/Co compositions and precipitate sizes; see [Cu–Fe](Cu-Fe.md#phase-boundaries-and-magnetic-probes) for strain and pure-Fe controls.
+
 - [ ] Castanet–Ferrier (1971), *C. R. Acad. Sci.* **272**, 15, and (1972), *Colloque CNRS* **201**, 345 — [Rogez–Le Coze ref. 4](../Fe-solid-calorimetry-crosswalk.md#rogez-and-le-coze-1980), calorimetry application to Fe–Co. Recover alloys, temperatures, property and overlap of the two publications.
 - [ ] [Normanton–Bloomfield–Sale–Argent (1975)](https://doi.org/10.1179/030634575790444658) — Desai [34], primary Fe–Co calorimetry. Abstract reports adiabatic Cp and transformation heats at 700–1500 K; full text restricted. Recover alloy compositions and reductions, and check whether the pure-Fe comparison reuses the cited [1972 Sale–Normanton acquisition](Fe.md#thermal-vacancies).
 

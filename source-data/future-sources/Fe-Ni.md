@@ -1,5 +1,7 @@
 # Fe–Ni — source checklist
 
+- [ ] [Ruban et al. (2007)](https://doi.org/10.1103/PhysRevB.76.014420) and [Crişan et al. (2002)](https://doi.org/10.1103/PhysRevB.66.014416) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [18,16], magnetic/Invar model leads. Recover volume, order and composition dependence before comparing alloy results with unary FCC Fe. The He paper supplies no Fe–Ni fit.
+
 - [ ] [Barth–Eckler–Herlach–Alexander (1991)](https://doi.org/10.1016/0921-5093%2891%2990187-R) — [Barth et al. (1993)](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [11], primary recalescence and growth lead. Separate alloy growth data and any unary controls from the later Fe/Ni drop calorimetry and post-recalescence durations.
 - [ ] [Schleip–Herlach–Feuerbacher (1990)](https://doi.org/10.1209/0295-5075/11/8/010) — Barth [10], seeding and melt-flux method. Verify Fe–Ni compositions, seeded phase and thermal trace conventions; do not read kinetic thresholds as equilibrium boundaries. See [Fe](Fe.md) and [Ni](Ni.md) for the apparatus link.
 - [ ] [Wei–Dong (1996)](https://www.ams.org.cn/CN/abstract/abstract9915.shtml) — related Fe–Ni hypercooling source located from the Barth audit. Distinguish measured plateau durations from inferred heat capacities and fusion enthalpies; trace the pure Fe/Ni anchors and check any reuse of Barth before counting an independent result.
