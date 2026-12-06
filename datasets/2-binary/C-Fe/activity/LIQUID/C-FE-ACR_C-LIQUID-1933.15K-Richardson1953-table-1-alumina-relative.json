@@ -1,0 +1,59 @@
+{
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "LIQUID"
+    ],
+    "output": "ACR_C",
+    "conditions": {
+        "P": 101325,
+        "T": 1933.15,
+        "X_C": [
+            0.029521375421979374
+        ]
+    },
+    "reference_state": {
+        "phases": [
+            "LIQUID"
+        ],
+        "conditions": {
+            "P": 101325,
+            "T": 1933.15,
+            "X_C": 0.013797403533472757
+        }
+    },
+    "values": [
+        [
+            [
+                2.77027027027027
+            ]
+        ]
+    ],
+    "reference": "Richardson and Dennis (1953), Table 1, p. 174 (PDF p. 4), alumina boats, relative to group 15",
+    "bibtex": "Richardson1953",
+    "comments": "Relative to the measured-series liquid at the same temperature and nominal pressure. Use a LIQUID-only ESPEI activity calculation. Shared reference and gas preparation correlate the ratios. Alternative reduction of the same source as Figs. 3–4 and Table 2; select one Richardson representation for fitting.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Table 1, p. 174 (PDF p. 4)",
+        "raw_table": "source-data/Richardson1953-table-1.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md",
+        "equation": "a_C(i)/a_C(ref) = q_i/q_ref, with q = p_CO^2/p_CO2 in atm",
+        "composition_basis": "Nominal binary mole fraction from the authors' equilibrium wt% C, Fe by difference.",
+        "molar_masses_g_per_mol": {
+            "C": 12.011,
+            "FE": 55.845
+        },
+        "pressure_basis": "Nominal 101325 Pa; Table 1 quotients are not total pressures.",
+        "boat": "alumina",
+        "reference_group_first_run": 15,
+        "group_first_run_in_array_order": [
+            17
+        ],
+        "asterisked_group_first_runs": [],
+        "uncertainty": "Reported carbon assay reproducibility ±0.01 wt%-points; no groupwise activity uncertainty."
+    }
+}

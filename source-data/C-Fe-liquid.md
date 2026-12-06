@@ -10,7 +10,9 @@ unary liquid references and higher-order alloys are separate scopes. After
 the Richardson–Dennis and Buckley–Hume-Rothery corrections and the
 Ruer–Biren, Benz–Elliott, Okamoto et al., Ueda et al., Mori et al.,
 Chicco–Thorpe, and Ruer–Goerens ingestions below, the binary inventory
-contains **69 records (22 enabled, 47 disabled)**.
+had 69 records (22 enabled, 47 disabled). With subsequent additions,
+including the Table 1 relative activities, the inventory contains
+**93 records (32 enabled, 61 disabled)**.
 
 **Do not select all enabled files for a new liquid assessment.** The
 enabled records still include shared boundaries, secondary evaluations,
@@ -31,9 +33,13 @@ The two mixing files previously used \(X_C=0.975\)–0.990 and the
 wrong quantities. Their disabled replacements archive Table 2's
 partial dissolved-carbon H/S relative to graphite at 1.0, 2.0, and
 2.5 at.% C, on a per-mole-C basis. The source audit links the 68
-Table 1 runs, 37 group estimates, and held Fig. 3/4 and Table 2
-comparisons. The original gas calibration is still needed for an
-independent Table 1 activity reduction.
+Table 1 runs, 37 group estimates, and held Fig. 3, Fig. 4 magnesia and
+Table 2 comparisons. The [relative Table 1 reduction](Richardson1953-liquid-activities.md#direct-fit-relative-activities)
+adds 17 `ACR_C` ratios in six boat/isotherm records. The shared graphite
+calibration cancels against a liquid reference group from the same series. Select
+these records or the overlapping Fig. 4 records for fitting. The
+original gas calibration remains unresolved for an absolute Table 1
+reduction.
 
 ### Ueda–Fujimura–Mori (1975)
 
@@ -108,7 +114,7 @@ See the [Richardson–Dennis](Richardson1953-liquid-activities.md#validation),
 [Ruer–Goerens](RuerGoerens1917-iron-carbon.md#validation) checks for the source updates.
 
 Next recover the [historical graphite gas reference](future-sources/C-O.md#open)
-for the Table 1 reduction; see the [C–Fe checklist](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
+for an absolute Table 1 reduction; see the [C–Fe checklist](future-sources/C-Fe.md#high-temperature-and-invariant-checks)
 for Ruth–Turpin's eutectic composition assays, the open Adcock and 1962
 Buckley–Hume-Rothery δ-region sources, and Cahill et al.'s high-temperature saturation data.
 The checklist also tracks the independent liquid activity leads from

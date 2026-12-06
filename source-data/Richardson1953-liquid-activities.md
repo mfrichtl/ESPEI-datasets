@@ -53,8 +53,8 @@ traps and lowered/raised gas flow, remain with their runs.
 The disabled [final-assay record](../datasets/2-binary/C-Fe/evaluated/C-FE-FINAL_C_WT_PCT-LIQUID-Richardson1953-table-1.json)
 and [grouped equilibrium record](../datasets/2-binary/C-Fe/evaluated/C-FE-EQUILIBRIUM_C_WT_PCT_CO_CO2-LIQUID-Richardson1953-table-1.json)
 preserve these two different observables. ESPEI has no native
-finite-hold assay or gas-imposed composition residual. For any future
-activity reduction use \(Q=q/p^\circ\), \(p^\circ=1\) atm, and
+finite-hold assay or gas-imposed composition residual. An absolute
+activity reduction would use \(Q=q/p^\circ\), \(p^\circ=1\) atm, and
 \(a_C=Q/K^\circ(T)\) for \(\mathrm{C(\beta\!-\!graphite)+CO_2(g)
 \rightleftharpoons 2\,CO(g)}\). Convert each accepted equilibrium
 wt% by \(w=C_e/100\) and
@@ -63,9 +63,73 @@ approximation (molar masses in g/mol). The exact K values of ref. 17
 are not printed in the article and the cited sheets have not been
 verified. Do not estimate K by matching Fig. 4 to individual Table 1
 runs or silently extrapolate the archived Wagman 1945 nodes; they
-stop below this temperature range. Any independently calibrated
-Table 1 reduction would replace, not augment, the overlapping Fig. 4
-evidence when selecting inputs for an assessment.
+stop below this temperature range.
+
+### Direct-fit relative activities
+
+Within each boat material and isotherm, let \(r\) be the reference
+group and \(i\) a different group, both at the nominal archive pressure
+of 101325 Pa. With the same gas reaction and standard,
+\[
+A_i=\frac{a_{C,i}}{a_{C,r}}=\frac{q_i}{q_r},\qquad
+\mu_{C,i}-\mu_{C,r}=RT\ln A_i.
+\]
+Both printed quotients are in atm; \(A_i\) is dimensionless and the
+chemical-potential difference is in J/mol C, using
+`float(pycalphad.variables.R)`. The unknown graphite \(K^\circ(T)\)
+cancels. The ratios constrain composition dependence at each
+temperature; they supply no absolute graphite-relative activity.
+
+Each enabled `ACR_C` record uses the authors' \(C_e\) for both sample
+and liquid `reference_state` compositions on the binary mole-fraction
+basis above. The group number is the first run in the published brace;
+the order within each record is the printed order. Each group contributes
+at most one ratio and the reference's self-ratio is omitted. No group
+quotient was averaged. Repeat setpoints, including alumina groups 6 and 8,
+are separate determinations. Asterisks are retained for author reductions
+with observed carbon gain and loss on opposite sides of the estimate.
+
+| Boat | T (K) | Reference group | Sample groups (asterisks as printed) |
+|---|---:|---:|---|
+| [Alumina](../datasets/2-binary/C-Fe/activity/LIQUID/C-FE-ACR_C-LIQUID-1833.15K-Richardson1953-table-1-alumina-relative.json) | 1833.15 | 1 | 4\*, 6\*, 8, 10, 12\*, 14 |
+| [Alumina](../datasets/2-binary/C-Fe/activity/LIQUID/C-FE-ACR_C-LIQUID-1933.15K-Richardson1953-table-1-alumina-relative.json) | 1933.15 | 15 | 17 |
+| [Lime](../datasets/2-binary/C-Fe/activity/LIQUID/C-FE-ACR_C-LIQUID-1833.15K-Richardson1953-table-1-lime-relative.json) | 1833.15 | 21 | 22, 23, 24 |
+| [Lime](../datasets/2-binary/C-Fe/activity/LIQUID/C-FE-ACR_C-LIQUID-1933.15K-Richardson1953-table-1-lime-relative.json) | 1933.15 | 25 | 28 |
+| [Lime](../datasets/2-binary/C-Fe/activity/LIQUID/C-FE-ACR_C-LIQUID-2033.15K-Richardson1953-table-1-lime-relative.json) | 2033.15 | 36 | 37, 39, 41 |
+| [Magnesia](../datasets/2-binary/C-Fe/activity/LIQUID/C-FE-ACR_C-LIQUID-1833.15K-Richardson1953-table-1-magnesia-relative.json) | 1833.15 | 45 | 47, 49, 51\* |
+
+The 14 remaining groups stay in the disabled Table 1 archive:
+
+- **18:** the only alumina group at 1760 °C, with no same-boat reference
+  and near the conditions of the separate Al pickup control.
+- **26:** the runs under one brace have different printed quotients.
+- **30 and 32:** the asterisked \(C_e\) estimates use runs that all lost
+  carbon; the experiments do not bracket equilibrium.
+- **34 and 42:** \(C_e<0.2\) wt% C, where the authors identify possible
+  quench loss of a material fraction of the measured carbon. No loss
+  correction was inferred.
+- **53, 55, 57, 59, 62, 64, 66 and 68:** magnesia at 1660 or 1760 °C,
+  where the authors identify appreciable gas bias. Groups 55 and 59
+  also have mixed quotients; 57 is an unbracketed starred estimate, and
+  62 and 68 are below 0.2 wt% C. The 1560 °C magnesia groups agree with
+  the other boat materials at Fig. 2 resolution.
+
+For fitting, select these six records **in place of** the overlapping
+Richardson Fig. 4 `ACR_C` records. Fig. 3 and the Table 2 partial properties
+also share the evidence. A source holdout must exclude all Richardson
+representations from training. Shared gas preparation and the per-series
+denominators correlate the ratios; the assay reproducibility does not
+specify an activity uncertainty. No fitting weights are assigned here.
+In ESPEI 0.9.1 restrict the activity likelihood's candidate phases to
+`LIQUID`; the record's phase list alone does not restrict samples. `VA`
+permits the detached MQM spectator and is excluded from the composition
+basis.
+
+Replay the six JSONs into a new directory from the dataset root:
+
+```sh
+python source-data/generate_richardson1953_relative_activities.py /path/to/new-directory
+```
 
 ## Figs. 3–4: published activity reductions
 
@@ -228,11 +292,16 @@ kcal” is not 34 kcal.
 
 ## Validation
 
-All 13 Richardson records passed ESPEI's `check_dataset` and their
-explicit BibTeX keys resolve. ESPEI loads three with default settings
-and 13 with disabled records included. The updated binary `LIQUID`
-inventory loads nine or 37, respectively. Cross-checks reproduced the
-JSON values from the four CSVs, verified the Table 1 grouping, flags
-and per-run quotients, and checked the source hashes and local links.
-`espei --check-datasets datasets` passed. No model optimization or
-assessment comparison was performed.
+The original 13 Richardson records passed ESPEI's `check_dataset`.
+Cross-checks reproduced those JSON values from the four CSVs and
+verified the Table 1 grouping, flags and per-run quotients.
+
+After the relative reduction, ESPEI loads nine Richardson records by
+default and 19 with disabled records included. The six new files replay
+byte-for-byte from Table 1; the 17 sample groups, six reference groups
+and 14 held groups account for all 37 equilibrium estimates. Explicit
+BibTeX keys resolve. Stock ESPEI 0.9.1 gives 17 finite liquid-only
+residuals on both the installed `LC-steels-thermo.xml` and the detached
+zero-curvature MQM model, agreeing with separately calculated
+\(\mu_{C,i}-\mu_{C,r}-RT\ln A_i\) to within \(10^{-11}\) J/mol C.
+`espei --check-datasets datasets` passed. No optimization was performed.

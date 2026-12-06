@@ -1,0 +1,78 @@
+{
+    "components": [
+        "C",
+        "FE",
+        "VA"
+    ],
+    "phases": [
+        "LIQUID"
+    ],
+    "output": "ACR_C",
+    "conditions": {
+        "P": 101325,
+        "T": 1833.15,
+        "X_C": [
+            0.02148408566874877,
+            0.022382240828577853,
+            0.022382240828577853,
+            0.022157822818555613,
+            0.021933324317456444,
+            0.048310343481907575
+        ]
+    },
+    "reference_state": {
+        "phases": [
+            "LIQUID"
+        ],
+        "conditions": {
+            "P": 101325,
+            "T": 1833.15,
+            "X_C": 0.01606796839207857
+        }
+    },
+    "values": [
+        [
+            [
+                1.4752475247524752,
+                1.4653465346534653,
+                1.4653465346534653,
+                1.4504950495049505,
+                1.5,
+                4.0594059405940595
+            ]
+        ]
+    ],
+    "reference": "Richardson and Dennis (1953), Table 1, p. 174 (PDF p. 4), alumina boats, relative to group 1",
+    "bibtex": "Richardson1953",
+    "comments": "Relative to the measured-series liquid at the same temperature and nominal pressure. Use a LIQUID-only ESPEI activity calculation. Shared reference and gas preparation correlate the ratios. Alternative reduction of the same source as Figs. 3–4 and Table 2; select one Richardson representation for fitting.",
+    "source": {
+        "doi": "10.1039/TF9534900171",
+        "snapshot_sha256": "c95c31d31b730a632a190cf14c5afa9020ba513236fea6c578b2a15fbf32cb7d",
+        "locator": "Table 1, p. 174 (PDF p. 4)",
+        "raw_table": "source-data/Richardson1953-table-1.csv",
+        "audit": "source-data/Richardson1953-liquid-activities.md",
+        "equation": "a_C(i)/a_C(ref) = q_i/q_ref, with q = p_CO^2/p_CO2 in atm",
+        "composition_basis": "Nominal binary mole fraction from the authors' equilibrium wt% C, Fe by difference.",
+        "molar_masses_g_per_mol": {
+            "C": 12.011,
+            "FE": 55.845
+        },
+        "pressure_basis": "Nominal 101325 Pa; Table 1 quotients are not total pressures.",
+        "boat": "alumina",
+        "reference_group_first_run": 1,
+        "group_first_run_in_array_order": [
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+        ],
+        "asterisked_group_first_runs": [
+            4,
+            6,
+            12
+        ],
+        "uncertainty": "Reported carbon assay reproducibility ±0.01 wt%-points; no groupwise activity uncertainty."
+    }
+}
