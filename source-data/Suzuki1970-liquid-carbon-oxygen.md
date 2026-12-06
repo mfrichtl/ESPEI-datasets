@@ -177,6 +177,69 @@ The highest-priority open checks are the 1962/1963 baseline crosswalk,
 the 1963 Ni/Cr heats, and the V/Nb deoxidation baselines used in the
 higher-order oxygen reduction.
 
+## Conversion after liquid model coverage
+
+The installed LC-steels thermodynamic XML has a Fe–C liquid; it does not
+represent dissolved O or any of the six alloy additions below. Defer
+`ACR_*` records until the intended liquid supports each full quaternary.
+Review the Fe–C–O baseline and the relevant alloy subsystems at the
+measured compositions before selecting what to fit.
+
+| System checklist | Paired C/O/alloy assays | First reference heat to check | Conversion notes |
+|---|---:|---|---|
+| [C–Co–Fe–O](future-sources/C-Co-Fe-O.md) | 11 | Table 1 row 1, `ST 8` | Start here: paired assays and usable gas columns for both activities. |
+| [C–Fe–Mo–O](future-sources/C-Fe-Mo-O.md) | 8 | Table 2 row 1, `ST 41` | Use printed gas quotients. The conflicting Table 8 and §4.2 slopes are separate comparisons. |
+| [C–Fe–O–W](future-sources/C-Fe-O-W.md) | 6 | Table 3 row 1, `ST 51` | Retain distinct assays at repeated gas setpoints. |
+| [C–Fe–O–V](future-sources/C-Fe-O-V.md) | 19 | Table 4 row 1, `SV 7` | Identify heats by table row. The four \(q_C=167\) runs have no O assay. |
+| [C–Fe–Nb–O](future-sources/C-Fe-Nb-O.md) | 13 printed | None cleared | Resolve the gas-ratio column, disputed assays, and liquid/oxide status before choosing a reference or activating either activity series. |
+| [C–Fe–O–Ta](future-sources/C-Fe-O-Ta.md) | 5 | Table 6 row 1, `SY 17` | The gas-derived O ratio is available even though the authors did not fit an oxygen coefficient. Keep the disputed Ta carbon slope separate. |
+
+The [Fe–C–O](future-sources/C-Fe-O.md), [Ni](future-sources/C-Fe-Ni-O.md),
+[Cr](future-sources/C-Cr-Fe-O.md), and [P](future-sources/C-Fe-O-P.md)
+summaries provide no new paired heats in Suzuki. Use their own primary gas
+and assay rows if assessing those systems.
+
+### Relative activity recipe
+
+For each eligible heat \(i\) and a verified reference heat \(r\) in the
+same liquid series at 1833.15 K, use the gas columns from Tables 1–6:
+
+\[
+A_C = \frac{a_{C,i}}{a_{C,r}}=\frac{q_{C,i}}{q_{C,r}},\qquad
+A_O = \frac{a_{O,i}}{a_{O,r}}=\frac{q_{O,i}}{q_{O,r}}.
+\]
+
+The equilibrium constants cancel at the shared temperature. \(A_k\) is
+dimensionless and ESPEI's target difference is
+\(\mu_{k,i}-\mu_{k,r}=RT\ln A_k\) in J/mol of component \(k\), using
+`float(pycalphad.variables.R)`. This measures changes across the sampled
+compositions at one temperature. It provides neither an absolute activity
+standard nor an independent temperature dependence.
+
+1. For both the sample and the reference, take the final paired C, O and
+   alloy assays. State the quaternary Fe-by-difference approximation
+   \(w_{\rm Fe}=100-w_C-w_O-w_j\) with minor stock impurities omitted, and
+   compute \(x_k=(w_k/M_k)/\sum_\ell w_\ell/M_\ell\) using documented molar
+   masses \(M_k\). Leave the 23 missing O assays unresolved. Review
+   [arithmetic discrepancies](#arithmetic-and-unresolved-cells) in the
+   input columns separately from discrepancies in the derived constants.
+2. Encode the ratios as `ACR_C` and `ACR_O` with paired mole-fraction
+   conditions, the nominal archive pressure of 101325 Pa, and a
+   `reference_state` of `LIQUID` at the selected measured composition
+   and the same \(T,P\). Cite the raw table rows and the reference heat;
+   the reference's ratio to itself contributes no residual. Preserve
+   repeated setpoints and the shared reference and gas-measurement
+   dependence. Oxygen assay reproducibility concerns composition, not
+   the uncertainty of the gas-derived activity.
+3. Preflight the intended ESPEI likelihood on the target database. Check
+   that both sample and reference use the measured liquid and give finite
+   C and O chemical potentials. In ESPEI 0.9.1 the activity likelihood
+   uses its candidate phase list for samples; `"phases": ["LIQUID"]` in a
+   record does not restrict that calculation by itself. Check row counts
+   and compare \(RT\ln A_k\) with the target chemical-potential differences
+   ESPEI constructs. Do not count the published coefficients,
+   \(\log K_i''\), or the C–O product as extra observations.
+
 ## Disposition
 
 Six disabled `EQUILIBRIUM_C_WT_PCT_CO_CO2` records carry the printed carbon
@@ -191,9 +254,9 @@ Section data retain their strict upper bounds and conflicts; the reused Ni,
 Cr and P product curves have no additional printed numerical rows to archive.
 
 The composition axes in these disabled JSONs are schema indices. The assays
-stay on their measured mass-percent basis; there is no zero assignment for
-missing O or conversion to absolute `ACR_C` or `ACR_O`. Stock ESPEI does not
-fit the gas-imposed assay or these author-reduced coefficients in their
-reported form. The reductions also share the raw heats and inherited
+stay on their measured mass-percent basis, and missing O remains unknown.
+Activity conversion awaits the liquid coverage described above. Stock ESPEI
+does not fit the gas-imposed assay or the author-reduced coefficients in
+their reported form. The reductions share the raw heats and inherited
 baselines. The study supplies no new unalloyed Fe–C–O heats, binary Fe–C
 phase boundary, liquid mixing calorimetry or heat capacity.

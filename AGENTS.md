@@ -117,6 +117,20 @@ existing records, or revise an approved assessment's input selection.
 - Validate ingestion within `ESPEI-datasets` using the checks below. This
   repository is independent of the LibreCalphad repositories; do not run
   their test suites for dataset-only changes.
+- When verified source values can be reduced to a quantity ESPEI fits
+  directly, create a record for the supported observable as part of
+  ingestion. Preserve the raw data and record the conversion equation,
+  units, assumptions, reference state, uncertainty or its absence, and
+  shared evidence. Validate that the intended ESPEI likelihood actually
+  evaluates the converted records with the intended system, phases and
+  reference. A successful JSON load alone is not enough. Keep alternate
+  reductions of the same measurement from contributing twice.
+- When conversion is blocked or deferred, identify the affected systems,
+  required model coverage or source inputs, and the conversion to use
+  once they are available. Preserve unresolved assays and reference
+  conventions; do not fill missing composition values to make a fit work.
+  See the [Suzuki liquid-alloy handoff](source-data/Suzuki1970-liquid-carbon-oxygen.md#conversion-after-liquid-model-coverage)
+  for a measured-liquid reference that cancels the gas standard.
 - Enable new, source-verified data by default when the observation has a
   defensible reference, state and phase assignment, and a supported
   fitting workflow can use it. Disagreement with a model or with other
