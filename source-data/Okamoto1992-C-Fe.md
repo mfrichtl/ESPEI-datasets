@@ -150,13 +150,28 @@ data. Their reply gives 1494–1498 °C as an open bracket. The separate 1962
 | [29Sch], [31Soh], [52Chi], [55Tur], [69Kra] | Distinct alloy series are tracked under [Al](future-sources/Al-C-Fe.md), [Mn](future-sources/C-Fe-Mn.md), [Ni](future-sources/C-Fe-Ni.md), [P](future-sources/C-Fe-P.md), and [Si](future-sources/C-Fe-Si.md). Their own assays and phase assignments are needed; the Fe–C diagrams contain no separate alloy-composition rows. |
 | [31Dun], [42Mar], [52Kit], [55Mat], [61Sch2], [63Loe], [64Bun], [66Nak], [71Wad] | The cited experiments include separate [C–Fe–O](future-sources/C-Fe-O.md), [C–Fe–S](future-sources/C-Fe-S.md), [C–Fe–Mn–S](future-sources/C-Fe-Mn-S.md), [C–Cr–Fe](future-sources/C-Cr-Fe.md), [C–Cu–Fe](future-sources/C-Cu-Fe.md), [C–Fe–Sn](future-sources/C-Fe-Sn.md), [C–Fe–Sb](future-sources/C-Fe-Sb.md), [C–Fe–Ni](future-sources/C-Fe-Ni.md), and [C–Ni](future-sources/C-Ni.md) scopes. Verify the primary assays and shared zero-addition references. |
 | [46Jac], [49Dij], [50Jac], [55Lag], [81Tan] | Structure and precipitation leads for [Fe–N](future-sources/Fe-N.md), [C–Fe–N](future-sources/C-Fe-N.md), and [C–Fe–Mn](future-sources/C-Fe-Mn.md). Verify original specimen treatment and assignments. |
+| [14Sal], [17Tsc], [23Kon], [29Sat], [30Har], [37Meh] | Primary solid-boundary leads in the [C–Fe checklist](future-sources/C-Fe.md#fcc-activities-and-solid-boundaries). Check heating/cooling and local versus bulk composition before using an arrest or solvus. [37Meh] is `Mehl1937`; audit the two legacy JSONs and the reuse of those observations before adding points. |
+| [1897Rob], [1899Rob] | `RobertsAusten1897` and `RobertsAusten1899`. Both are in the [high-temperature checklist](future-sources/C-Fe.md#high-temperature-and-invariant-checks); check overlap in the original arrests before treating the reports as independent. |
+| [27Hon1–3], [29And], [35Umi], [64Fis], [68Fis] | The [high-temperature checklist](future-sources/C-Fe.md#high-temperature-and-invariant-checks) distinguishes the three Honda–Endo citations; common specimens are plausible but unverified. Check Andrew–Binnie's alloy assays and thermocouple extrapolation, and use Umino's original heat intervals to distinguish measured calorimetry from inferred phase lines. Fisher's 1964 liquidus thesis and 1968 calorimetry thesis are separate leads. |
+| [34Häg1], [37Tra], [40Lip], [42Hum], [61Stu], [63Sen], [66Hof], [66Jac] | The [cementite](future-sources/C-Fe.md#cementite-calorimetry-and-formation) and [transition-carbide](future-sources/C-Fe.md#transition-carbides-and-tempering-separate-from-the-solution-fits) leads distinguish the primary diffraction and magnetic studies from Okamoto's Table 5 and p. 558 summaries. Verify the carbide identity, composition, and sample treatment in the originals, including `Haegg1934` and `JackWild1966`. |
+| [85Gus], [71Har], [74Bas] | The [comparison checklist](future-sources/C-Fe.md#secondary-guides-and-comparator-assessments) includes Gustafson's 1984 report TRITA-MAC-0237, identified in the SGTE documentation, and Bechter's later assessment (`Bechter2022`) as a source guide. The original Gustafson report and 1985 paper still need checking against Okamoto's Table 2 eutectic compositions. |
+
+For [23Ber] (`Berliner1923`), the [NBS scan](https://nvlpubs.nist.gov/nistpubs/ScientificPapers/nbsscientificpaper484vol19p347_A2b.pdf)
+(SHA-256 `92fdb937e25b68f06d55a1d09d60b138b97e4d5afab5fd93b6bde382679bc9e6`)
+separates the [Mn-bearing alloys](future-sources/C-Fe-Mn.md#open)
+in Table 1 (p. 348, PDF p. 2) from the [nominal iron control](future-sources/Fe.md#other-sources)
+(p. 352, PDF p. 6), which reused wire stock from Burgess–Scott.
+The eight alloy assays also report Si and S, and specimen 8 has no stated
+Mn value. Berliner reports substantial decarburization when the same wire
+was used for heating and cooling. The run-to-assay crosswalk and the
+separation of finite-rate traces from equilibrium estimates remain open.
 
 The review supplies no atom-resolved liquid structure, direct liquid mixing
 enthalpy, or independently measured alloy-liquid heat capacity.
 
 ## Validation
 
-All 27 new JSON files are comparison-only: ten equilibrium-point
+All 27 archived JSON files are comparison-only: ten equilibrium-point
 archives (eight Table 1 selections and two Table 2 model series)
 and 17 lattice archives, including the separate Ir–Ru excerpt. Structural `conditions` use −1
 for an unspecified temperature (K) or pressure (Pa) because ESPEI
@@ -164,5 +179,7 @@ casts these fields to float when loading. This is an archive index
 only; the CSV uses blanks and the record comments carry this convention.
 The transcriptions and file contents can be checked with
 `python source-data/generate_okamoto1992.py datasets --check`.
-`check_dataset`, both ESPEI loading modes, and
+The resupplied scan matches the archived SHA-256 above. All 27 files
+replayed byte-identically, passed `check_dataset`, and were excluded by
+default and loaded with `include_disabled=True` in a scoped ESPEI load.
 `espei --check-datasets datasets` passed. No source selection changed.

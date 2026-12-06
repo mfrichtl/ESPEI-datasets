@@ -6,6 +6,7 @@
 
 ## Open
 
+- [ ] [Berliner (1923–24), NBS Scientific Paper 484](https://doi.org/10.6028/nbsscipaper.166) — Okamoto [23Ber]. Table 1 specimens 1 and 2 contain 0.54 and 0.05 mass% Mn, respectively, at 0.07 and 0.31 mass% C; both also contain Si and S. Match the assays to the thermoelectric heating/cooling traces and account for decarburization before assigning a transition. They are not an isolated Mn addition series; see [C–Fe](C-Fe.md#fcc-activities-and-solid-boundaries).
 - [ ] Kraume (1969), TU Clausthal thesis — Okamoto [69Kra], Mn effect on liquidus. Recover the assayed Mn range and distinguish measured liquidus onsets from proposed ternary/higher-order surfaces; check [Fe–C](C-Fe.md#high-temperature-and-invariant-checks) controls.
 - [ ] Loentaritis (1963), D. Eng. thesis, Aachen — Okamoto [63Loe]; identify any independent sulfur-free liquid/graphite series distinct from the [Mn and S additions](C-Fe-Mn-S.md).
 - [ ] Tanaka–Shimizu (1981), *Trans. Jpn. Inst. Met.* **22**, 779–788 — Okamoto [81Tan], low-temperature tempering in Fe–Mn–C. Verify alloy assays, times and η-carbide structure; compare Table 5's reported cell without inferring a thermodynamic phase boundary.
