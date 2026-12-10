@@ -15,6 +15,13 @@
 - [ ] King1/King2 structure and lattice tables — Okamoto Tables 3–4 attribute the graphite structure and basal lattice parameter to King1. Recover the exact edition from the issue's general references and verify the original lattice temperature and pressure.
 - [ ] Grigorovich (1969), *Russ. Metall.*, no. 1, 17–29 — Okamoto [69Gri], source for the adopted carbon pressure–temperature topology. Check underlying graphite/diamond equilibria and pressure scale independently of the [Fe–C diagrams](C-Fe.md#secondary-guides-and-comparator-assessments).
 
+### Molar volume and thermal expansion
+
+- [ ] [Nelson–Riley (1945), Part I](https://doi.org/10.1088/0959-5309/57/6/303) — Day Table A4 and Fig. A8; primary graphite basal and axial diffraction. Preserve temperature and verify the kX-to-Å conversion.
+- [ ] [Hanfland–Beister–Syassen (1989)](https://doi.org/10.1103/PhysRevB.39.12598) — Day Table A4; primary graphite compression. Keep the lattice axes, hydrostatic range and pressure calibration.
+- [ ] [Stoupin–Shvyd'ko (2011)](https://doi.org/10.1103/PhysRevB.83.104102) — primary low-temperature diamond expansivity; keep the crystal-type assignments and verify linear versus volumetric expansion.
+- [ ] [Day (2012), Tables A4–A5 and Figs. A6–A11](http://www.minsocam.org/msa/ammin/toc/2012/Jan12_Data/Day_p52_12_Figs.pdf) — evaluated graphite/diamond volume, thermal expansion and compression; trace original sources before using the estimates.
+
 ## Ingested (scoped)
 
 - [x] [Okamoto (1992), unary carbon](../Okamoto1992-C-Fe.md#structure-lattice-parameters-and-magnetism) — graphite and diamond lattice values, and the Table 1 graphite sublimation comparator, archived disabled. No vapor-speciation data.
@@ -25,3 +32,4 @@
 - [x] [Dresselhaus–Steinbeck (1988)](../Dresselhaus1988-carbon.md) — disabled model comparisons, not ambient-pressure liquid-carbon measurements.
 - [x] [Chase et al. (1982)](../Chase1982-carbon-liquid-proxy.md) — graphite Cp rows archived as a disabled liquid proxy, not independent liquid data.
 - [x] [Korobenko et al. (1999)](../Korobenko1999-carbon.md) — confined high-temperature carbon calorimetry audit; preserve its pressure caveats.
+- [x] [Ivanov et al. (2026)](../Ivanov2026-carbon.md) — hot graphite and liquid-carbon volume comparisons already archived, with no pointwise temperatures in the volume plot. Preserve the elevated pressures and phase assignments.

@@ -333,7 +333,7 @@ for the independent FCC assessment.
 - [ ] Zhukov et al. (1973), *Dokl. Akad. Nauk SSSR* **211**, starting p. 145 as cited — Okamoto [73Zhu1] and Fig. 13. Check pagination and how the ambient metastable Fe–diamond diagram was derived; a comparison with Fe₃C does not establish stability against graphite.
 - [ ] Zhukov et al. (1973), *Acta Metall.* **21**, 195–197 — Okamoto [73Zhu2], high-pressure Fe₇C₃ and Fe₃C–Fe₇C₃ eutectic. Recover phase identities, pressure calibration and measured or constructed endpoints supporting the 80 kbar diagram.
 - [ ] Zhukov et al. (1973), *Izv. Akad. Nauk SSSR, Met.*, no. 1, 181–184 — Okamoto [73Zhu3], related Fe₇C₃/eutectic study. Compare specimens and figures with [73Zhu2] before counting independent high-pressure observations.
-- [ ] Ridley–Stuart (1970), *Met. Sci. J.* **4**, 219–222 — Okamoto [70Rid], primary high-temperature FCC lattice parameters and derived partial molar volumes. Audit Fig. 15 markers and separate Table 4's graph-derived values from direct in-situ readings; check pure [Fe](Fe.md).
+- [ ] [Ridley–Stuart (1970), *Met. Sci. J.* **4**, 219–222](https://doi.org/10.1179/msc.1970.4.1.219) — Okamoto [70Rid], primary high-temperature FCC lattice parameters and derived partial molar volumes. Audit Fig. 15 markers and separate Table 4's graph-derived values from direct in-situ readings; check pure [Fe](Fe.md).
 - [ ] King1/King2 structure and lattice tables — Okamoto Tables 3–4 cite shared issue codes without complete entries. Identify the exact compilations, experimental temperatures and original diffraction series, especially retained versus high-temperature austenite.
 - [ ] Westgren–Phragmén–Negresco (1928), *J. Iron Steel Inst.* **117**, 383–400 — Okamoto [28Wes], original cementite structure cited for Table 3. Distinguish pure Fe₃C from the [Cr-bearing carbides](C-Cr-Fe.md).
 - [ ] [Hallstedt–Djurovic (2009)](https://doi.org/10.1016/j.calphad.2008.09.013) — Jacob [98] and Naraghi; guide for BCC extrapolation and solution stability, not another constraint on the dilute activity fit.
@@ -391,6 +391,17 @@ for the independent FCC assessment.
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [ ] [Lu et al. atmospheric assessment](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 10–11, alloy-to-unary extrapolations: secondary guide. Any unary estimates already archived do not supply the parent alloy data.
+
+### Carbide and Fe–C solution volumes
+
+- [ ] [Schneider–Inden (2007)](https://doi.org/10.1016/j.calphad.2006.07.008) — legacy `mf-volume.tdb` reference `07SCH` for the cementite `*:VA` and Hägg `FE:C` constants. Full text still needed to verify the original numerical source, basis and conditions; distinct from Schneider–Inden (2001).
+- [ ] [Wood et al. (2004)](https://discovery.ucl.ac.uk/id/eprint/8923/1/8923.pdf) — primary cementite neutron diffraction across its magnetic transition; retain the axes and separate the volume fit from the observations.
+- [ ] [du Plessis et al. (2011)](https://doi.org/10.1107/S0909049510048958) — primary synchrotron diffraction of Hägg carbide; check the cell setting, formula count and phase purity.
+- [ ] [Onink et al. (1993)](https://repository.tudelft.nl/record/uuid:2c2306e8-8159-40a3-aeac-077b283f6510) — primary ferrite/austenite neutron diffraction; distinguish phase composition from bulk assay in two-phase samples.
+- [ ] [Seki–Nagata (2005)](https://doi.org/10.2355/isijinternational.45.1789) — primary high-temperature Fe and Fe–C diffraction; separate pure Fe, austenite and supersaturated specimens. The unary branch also informs [Fe](Fe.md).
+- [ ] [Jimbo–Cramb (1993)](https://doi.org/10.1007/BF02657866) — primary liquid Fe–C density; recover direct observations separately from the published fit.
+- [ ] [Lacaze–Sertucha–de la Torre (2023)](https://hal.science/hal-03810669/document) — secondary guide to the binary liquid density sources, including Lucas (1964) [3], Jimbo–Cramb [6] and Olsson (1981) [7]. Keep the measured primary series apart from interpolations and from ternary cast-iron data.
+- [ ] [Fei–Brosh (2014)](https://doi.org/10.1016/j.epsl.2014.09.044) — primary high-pressure Fe–C phase equilibria and a pressure-dependent model. Separate measured phase boundaries from assessed volumes, modeled boundaries and ambient-pressure evidence.
 - [ ] M. Onink, C.M. Brakman, F.D. Tichelaar, E.J. Mittemeijer, S. von der Zwaag, J.H. Root, N.B. Konyer, Scr. Metall. 29 (1993) 1011. — Lu atmospheric [121], Fig. 10–11, alloy-to-unary extrapolations. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] S.V. Radcliffe, M. Schatz, Acta Metal. 10 (1962) 201. — Lu atmospheric [122], Fig. 10–11, alloy-to-unary extrapolations. Source guide or evaluated comparison; trace reused inputs.
 - [ ] N. Ridley, H. Stuart, L. Zwell, Trans. Met. Soc. AIME 245 (1969) 1834. — Lu atmospheric [123], Fig. 10–11, alloy-to-unary extrapolations. Source guide or evaluated comparison; trace reused inputs.

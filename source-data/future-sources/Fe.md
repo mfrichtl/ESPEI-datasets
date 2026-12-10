@@ -248,6 +248,7 @@
 
 - [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 10–11: archived the verified parameter and/or selected comparison scope.
 - [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 10–11: Prioritize Basinski–Hume-Rothery–Sutton [112], Ridley–Stuart [116], Watanabe et al. [120], and the pressure Fig. 4 Boehler citation. The dense Curie and low-pressure clusters remain open.
+- [ ] [Seki–Nagata (2005)](https://doi.org/10.2355/isijinternational.45.1789) — primary α/γ-Fe lattice parameters from high-temperature diffraction. Keep the pure-Fe series separate from the [carburized austenite](C-Fe.md#carbide-and-fe-c-solution-volumes) and from the Lu assessment.
 - [ ] X.-G. Lu, M. Selleby, B. Sundman, Acta Mater. 53 (2005) 2259. — Lu atmospheric [1], Fig. 10–11. Source guide or evaluated comparison; trace reused inputs.
 - [ ] E.A. Owen, G.I. Williams, J. Sci. Instrum. 31 (1954) 49. — Lu atmospheric [17], Fig. 10–11. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] H. Stuart, N. Ridley, J. Iron St. Inst. 204 (1966) 711. — Lu atmospheric [23], Fig. 10–11. Potential primary evidence; check specimen, units and overlap before use.
