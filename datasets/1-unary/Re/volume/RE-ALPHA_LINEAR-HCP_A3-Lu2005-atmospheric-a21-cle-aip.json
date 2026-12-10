@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "RE"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      287.4,
+      402.3,
+      482.8,
+      620.7,
+      988.5,
+      1195.4,
+      1402.3,
+      1609.2,
+      1804.6,
+      2000.0
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "RE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        5.91e-06
+      ],
+      [
+        6.07e-06
+      ],
+      [
+        6.31e-06
+      ],
+      [
+        6.35e-06
+      ],
+      [
+        7.1e-06
+      ],
+      [
+        7.47e-06
+      ],
+      [
+        7.77e-06
+      ],
+      [
+        8.19e-06
+      ],
+      [
+        8.47e-06
+      ],
+      [
+        8.77e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 21 upper, AIP",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear thermal expansivity (K^-1). Open inverted triangles. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 82,
+    "pdf_page": 15,
+    "locator": "Fig. 21 upper, AIP",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "K^-1",
+    "kind": "handbook comparison",
+    "cited_reference_number": 11,
+    "panel": "a21-cle",
+    "series": "aip",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

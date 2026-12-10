@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "components": [
+    "ZR"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1138.0,
+      1210.3,
+      1405.3,
+      1600.4,
+      1802.7
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "ZR"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        9.03e-06
+      ],
+      [
+        9.2e-06
+      ],
+      [
+        9.55e-06
+      ],
+      [
+        1.035e-05
+      ],
+      [
+        1.133e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 30 upper, TPRC bcc branch",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear thermal expansivity (K^-1). Open upright triangles on the BCC side. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 86,
+    "pdf_page": 19,
+    "locator": "Fig. 30 upper, TPRC bcc branch",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "K^-1",
+    "kind": "handbook comparison",
+    "cited_reference_number": 10,
+    "panel": "a30-cle",
+    "series": "tprc-bcc",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "disabled": true,
+  "components": [
+    "MG",
+    "O"
+  ],
+  "phases": [
+    "MGO_SOLID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": [
+      23490000000.0,
+      54220000000.0,
+      75000000000.0,
+      85840000000.0,
+      94880000000.0
+    ],
+    "T": 298
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MG",
+        "O"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.0057e-05
+      ]
+    ],
+    [
+      [
+        9.172e-06
+      ]
+    ],
+    [
+      [
+        8.755e-06
+      ]
+    ],
+    [
+      [
+        8.638e-06
+      ]
+    ],
+    [
+      [
+        8.387e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 6, Mao and Bell",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized molar volume (m^3/mol). Open circles; overlapping symbols omitted. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 54,
+    "pdf_page": 6,
+    "locator": "Fig. 6, Mao and Bell",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol MgO formula units where molar",
+    "units": "m^3/mol",
+    "kind": "replotted observations",
+    "cited_reference_number": 37,
+    "panel": "p6",
+    "series": "mao1979",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

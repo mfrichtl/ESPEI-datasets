@@ -1,0 +1,77 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      271.8,
+      374.8,
+      472.1,
+      569.4,
+      666.7,
+      769.7,
+      872.7
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CO"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.227e-05
+      ],
+      [
+        1.271e-05
+      ],
+      [
+        1.307e-05
+      ],
+      [
+        1.343e-05
+      ],
+      [
+        1.386e-05
+      ],
+      [
+        1.43e-05
+      ],
+      [
+        1.458e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 6 upper, Owen and Jones",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear thermal expansivity (K^-1). Open circles at low temperatures. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 72,
+    "pdf_page": 5,
+    "locator": "Fig. 6 upper, Owen and Jones",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "K^-1",
+    "kind": "replotted expansion comparison",
+    "cited_reference_number": 70,
+    "panel": "a6-cle",
+    "series": "owen1940",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

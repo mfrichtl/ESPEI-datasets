@@ -1,0 +1,61 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      451.2,
+      541.5,
+      690.9
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "NI"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        6.67064e-06
+      ],
+      [
+        6.72471e-06
+      ],
+      [
+        6.75843e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 17(d), Newkirk and Sisler",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open triangles in the higher-resolution panel; other points repeat Fig. 17(c). Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 80,
+    "pdf_page": 13,
+    "locator": "Fig. 17(d), Newkirk and Sisler",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 162,
+    "panel": "a17d",
+    "series": "newkirk1958",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

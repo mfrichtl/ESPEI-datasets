@@ -1,0 +1,110 @@
+{
+  "disabled": true,
+  "components": [
+    "MG",
+    "O"
+  ],
+  "phases": [
+    "MGO_SOLID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": [
+      20780000000.0,
+      27110000000.0,
+      31630000000.0,
+      46990000000.0,
+      51510000000.0,
+      65960000000.0,
+      83130000000.0,
+      89460000000.0,
+      110240000000.0,
+      121990000000.0
+    ],
+    "T": 298
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MG",
+        "O"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.0224e-05
+      ]
+    ],
+    [
+      [
+        9.856e-06
+      ]
+    ],
+    [
+      [
+        9.773e-06
+      ]
+    ],
+    [
+      [
+        9.389e-06
+      ]
+    ],
+    [
+      [
+        9.306e-06
+      ]
+    ],
+    [
+      [
+        8.855e-06
+      ]
+    ],
+    [
+      [
+        8.538e-06
+      ]
+    ],
+    [
+      [
+        8.504e-06
+      ]
+    ],
+    [
+      [
+        8.12e-06
+      ]
+    ],
+    [
+      [
+        7.97e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 6, Carter et al.",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized molar volume (m^3/mol). Open squares; overlapping symbols omitted. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 54,
+    "pdf_page": 6,
+    "locator": "Fig. 6, Carter et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol MgO formula units where molar",
+    "units": "m^3/mol",
+    "kind": "replotted observations",
+    "cited_reference_number": 35,
+    "panel": "p6",
+    "series": "carter1971",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

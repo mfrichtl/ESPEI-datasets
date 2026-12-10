@@ -1,0 +1,80 @@
+panel,paper,pdf_page,figure,system,output,x_quantity,x0_px,x1_px,x0,x1,y0_px,y1_px,y0,y1,y_decimal_places
+p1,pressure,4,1,Fe,VM,P_GPa,682,1014,0,350,467,135,4,7.2,3
+p2,pressure,4,2,Fe,VM,P_GPa,684,1013,0,20,987,657.5,6.4,7.1,3
+p4-top,pressure,5,4 upper,Fe,ZPF,P_GPa,667,1005.5,0,100,454,135.5,500,4000,0
+p4-bottom,pressure,5,4 lower,Fe,ZPF,P_GPa,667,1005.5,0,45,874.5,538.5,300,1800,0
+p5,pressure,6,5,Mg-O,BULK_MODULUS,T_K,181,510,0,2000,466.5,135.5,100,170,1
+p6,pressure,6,6,Mg-O,VM,P_GPa,182,514,0,300,957,657.5,6,11,3
+p7,pressure,6,7,Mg-O,ALPHA_VOLUME,P_GPa,682,1013,0,200,463.5,133.5,5,55,2
+a9-top,atmospheric,8,9 upper,Cu,ALPHA_LINEAR,T_K,160,504.5,0,1500,474,130.5,14,28,2
+a9-vm,atmospheric,8,9 lower,Cu,VM,T_K,160,505,200,1400,858.5,515.5,7,7.7,4
+a10a,atmospheric,8,10(a),Fe,ALPHA_LINEAR,T_K,662,1010.5,0,1800,474.5,130,10,25,2
+a10b,atmospheric,8,10(b),Fe,VM,T_K,661,1010,0,2000,858.5,514,6.8,7.7,4
+a10c,atmospheric,8,10(c),Fe,DENSITY,T_K,661,1010,0,2000,1244,898.5,7200,8100,0
+a11a,atmospheric,9,11(a),Fe,VM,T_K,201.5,499.5,1100,1700,521.5,176.5,7.25,7.6,4
+a11b,atmospheric,9,11(b),Fe,VM,T_K,653.5,999.5,250,400,521.5,176.5,7.075,7.12,5
+a11c,atmospheric,9,11(c),Fe,VM,T_K,201.5,548,1650,1850,904.5,560,7.55,7.7,4
+a11d,atmospheric,9,11(d),Fe,VM,T_K,653.5,999.5,300,1200,904.5,560,7.05,7.4,4
+a11e,atmospheric,9,11(e),Fe,VM,T_K,201.5,548,300,1200,1285,940.5,7.05,7.4,4
+a11f,atmospheric,9,11(f),Fe,VM,T_K,648.5,994.5,300,1200,1285,940,7.05,7.4,4
+a2-cle,atmospheric,3,2 upper,Ag,ALPHA_LINEAR,T_K,682,1027.5,0,1400,488.5,145.5,10,35,2
+a2-vm,atmospheric,3,2 center,Ag,VM,T_K,682,1028,200,1400,874,530,10.1,11,4
+a2-zoom,atmospheric,3,2 lower,Ag,VM,T_K,684,1030,280,350,1262.5,919.5,10.255,10.3,5
+a3a,atmospheric,4,3(a),Al,ALPHA_LINEAR,T_K,161.5,507.5,0,1000,511.5,167,15,40,2
+a3b,atmospheric,4,3(b),Al,VM,T_K,163,509,200,1000,894.5,550,9.9,10.6,4
+a3c,atmospheric,4,3(c),Al,LINEAR_EXPANSION_PRINTED_PCT,T_K,164,509.5,200,1000,1278,933.5,0,20,2
+a4-cle,atmospheric,4,4 upper,Au,ALPHA_LINEAR,T_K,662,1009.5,0,1500,507.5,163.5,10,24,2
+a4-vm,atmospheric,4,4 center,Au,VM,T_K,663,1010,200,1400,888.5,543.5,10.1,10.8,4
+a4-zoom,atmospheric,4,4 lower,Au,VM,T_K,663,1010,280,400,1272.5,928.5,10.2,10.26,5
+a5-cle,atmospheric,5,5 upper,Cd,ALPHA_LINEAR,T_K,175.5,521,0,600,480.5,135.5,10,50,2
+a5-vm,atmospheric,5,5 lower,Cd,VM,T_K,177.5,523.5,250,600,870.5,525,12.9,13.6,4
+a6-cle,atmospheric,5,6 upper,Co,ALPHA_LINEAR,T_K,672.5,1022,0,2000,412.5,135.5,10,30,2
+a6-vm,atmospheric,5,6 lower,Co,VM,T_K,672.5,1022,0,2000,870.5,524.5,6.6,7.3,4
+a7-cle,atmospheric,6,7 upper,Co,ALPHA_LINEAR,T_K,662.5,1009,0,800,480.5,134.5,6,18,2
+a7-vm,atmospheric,6,7 lower,Co,VM,T_K,662.5,1009,200,700,870.5,524.5,6.64,6.8,4
+a8a,atmospheric,7,8(a),Cr,ALPHA_LINEAR,T_K,202,548,0,2200,485.5,140,0,40,2
+a8b,atmospheric,7,8(b),Cr,DENSITY,T_K,647,992,0,2500,485.5,140.5,6500,7300,0
+a8c,atmospheric,7,8(c),Cr,VM,T_K,201.5,547,0,2500,873.5,528,7.2,8,4
+a8d,atmospheric,7,8(d),Cr,VM,T_K,647.5,992.5,250,500,874.5,530,7.21,7.26,5
+a12-cle,atmospheric,10,12 upper,Hf,ALPHA_LINEAR,T_K,161,507.5,0,2000,489.5,145,2,12,2
+a12-vm,atmospheric,10,12 lower,Hf-Zr,VM,T_K,160,506.5,0,2500,873.5,528.5,13.4,14.4,4
+a13-cle,atmospheric,10,13 upper,Ir,ALPHA_LINEAR,T_K,661,1007,0,3000,489.5,145.5,4,16,2
+a13-vm,atmospheric,10,13 lower,Ir,VM,T_K,661.5,1007,0,2000,871.5,527.5,8.5,8.9,4
+a14-cle,atmospheric,11,14 upper,Mg,ALPHA_LINEAR,T_K,176.5,522,0,1000,480.5,134.5,10,45,2
+a14-vm,atmospheric,11,14 lower,Mg,VM,T_K,177,522.5,200,1000,866,520.5,13.8,15,4
+a15-cle,atmospheric,11,15 upper,Mo,ALPHA_LINEAR,T_K,678,1023.5,0,3000,480.5,135.5,4,18,2
+a15-vm,atmospheric,11,15 lower,Mo,VM,T_K,677,1023,0,3000,861.5,518.5,9.3,10.1,4
+a16-cle,atmospheric,12,16 upper,Nb,ALPHA_LINEAR,T_K,659.5,974,0,2500,480.5,135.5,4,12,2
+a16-inset,atmospheric,12,16 lower inset,Nb,VM,T_K,694.5,846.5,250,400,677.5,526,10.815,10.85,5
+a17a,atmospheric,13,17(a),Ni,ALPHA_LINEAR,T_K,209,554.5,0,1800,494,150,5,30,2
+a17b,atmospheric,13,17(b),Ni,LINEAR_EXPANSION,T_K,640,985,300,1800,494,150,0,2.8,3
+a17c,atmospheric,13,17(c),Ni,VM,T_K,209,555,300,1800,878.5,534.5,6.5,7.4,4
+a17d,atmospheric,13,17(d),Ni,VM,T_K,638.5,984,400,1000,878.5,534.5,6.6,6.8,5
+a18-vm,atmospheric,14,18,Os,VM,T_K,163.5,502.5,0,1500,474.5,134.5,8.4,8.65,4
+a19-cle,atmospheric,14,19 upper,Pd,ALPHA_LINEAR,T_K,163,502,0,2000,935,597.5,10,20,2
+a19-vm,atmospheric,14,19 lower,Pd,VM,T_K,163,502,0,2000,1311.5,973.5,8.8,9.6,4
+a20-cle,atmospheric,14,20 upper,Pt,ALPHA_LINEAR,T_K,660,988,0,2000,476.5,135.5,6,16,2
+a20-vm,atmospheric,14,20 lower,Pt,VM,T_K,661,1005,300,2100,854.5,514.5,9,9.9,4
+a21-cle,atmospheric,15,21 upper,Re,ALPHA_LINEAR,T_K,174,522,0,4000,479,135.5,4,12,2
+a21-vm,atmospheric,15,21 lower,Re,VM,T_K,174.5,522.5,0,2000,861.5,517.5,8.84,9.12,4
+a22-cle,atmospheric,15,22 upper,Rh,ALPHA_LINEAR,T_K,673.5,1019.5,0,2500,479.5,136.5,5,20,2
+a22-vm,atmospheric,15,22 lower,Rh,VM,T_K,674.5,1020.5,0,2500,861.5,518,8.2,9.2,4
+a23-cle,atmospheric,16,23 upper,Ru,ALPHA_LINEAR,T_K,159,478.5,0,2500,480.5,136.5,2,20,2
+a23-vm,atmospheric,16,23 lower,Ru,VM,T_K,159.5,505,0,3000,862.5,518.5,8.1,9.1,4
+a24-cle,atmospheric,16,24 upper,Sc,ALPHA_LINEAR,T_K,662,976.5,0,1500,479,135,8,24,2
+a24-vm,atmospheric,16,24 lower,Sc,VM,T_K,662,977,0,1500,863.5,519.5,15,16.5,4
+a25-cle,atmospheric,17,25 upper,Ta,ALPHA_LINEAR,T_K,179,493,0,3000,470.5,126,4,14,2
+a25-vm,atmospheric,17,25 lower,Ta,VM,T_K,179,493,0,3000,855,509.5,10.8,12,4
+a26-cle,atmospheric,17,26 upper,Ti,ALPHA_LINEAR,T_K,680,1026.5,0,2000,471.5,126.5,4,18,2
+a26-hcp,atmospheric,17,26 center,Ti,VM,T_K,679,969.5,200,1000,851.5,508,10.6,10.95,4
+a26-bcc,atmospheric,17,26 lower,Ti,VM,T_K,680,1026.5,0,2000,1240.5,895.5,10.6,11.4,4
+a27-cle,atmospheric,18,27 upper,V,ALPHA_LINEAR,T_K,162,480.5,0,2000,469.5,125.5,5,20,2
+a27-vm,atmospheric,18,27 center,V,VM,T_K,162,508.5,0,2500,850,506.5,8.3,9,4
+a27-zoom,atmospheric,18,27 lower,V,VM,T_K,162.5,508.5,200,1000,1237.5,893.5,8.3,8.5,5
+a28-cle,atmospheric,18,28 upper,W,ALPHA_LINEAR,T_K,660,1005.5,0,4000,470.5,126.5,3,12,2
+a28-vm,atmospheric,18,28 lower,W,VM,T_K,659.5,1005.5,0,4000,854.5,510.5,9.5,10.3,4
+a29-cle,atmospheric,19,29 upper,Zn,ALPHA_LINEAR,T_K,178.5,523.5,0,800,477,134.5,15,40,2
+a29-vm,atmospheric,19,29 lower,Zn,VM,T_K,178,523.5,200,700,859.5,514.5,9.12,9.52,4
+a30-cle,atmospheric,19,30 upper,Zr,ALPHA_LINEAR,T_K,677.5,1023.5,0,2500,478.5,134.5,2,14,2
+a30-hcp,atmospheric,19,30 center,Zr,VM,T_K,677.5,967,200,1000,858.5,514.5,13.95,14.30,4
+a30-bcc,atmospheric,19,30 lower,Zr,VM,T_K,676.5,1023.5,0,2500,1239.5,895.5,13.8,14.7,4

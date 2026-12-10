@@ -1,0 +1,141 @@
+{
+  "disabled": true,
+  "components": [
+    "V"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      100.5,
+      150.7,
+      200.9,
+      251.2,
+      301.4,
+      351.6,
+      401.9,
+      496.1,
+      596.5,
+      697.0,
+      797.5,
+      898.0,
+      998.4,
+      1098.9,
+      1199.4,
+      1299.8,
+      1394.0,
+      1494.5,
+      1595.0,
+      1695.4,
+      1795.9,
+      1896.4,
+      1996.9
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "V"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        5.28e-06
+      ],
+      [
+        6.94e-06
+      ],
+      [
+        7.81e-06
+      ],
+      [
+        8.38e-06
+      ],
+      [
+        8.86e-06
+      ],
+      [
+        9.34e-06
+      ],
+      [
+        9.6e-06
+      ],
+      [
+        9.91e-06
+      ],
+      [
+        1.021e-05
+      ],
+      [
+        1.052e-05
+      ],
+      [
+        1.082e-05
+      ],
+      [
+        1.113e-05
+      ],
+      [
+        1.152e-05
+      ],
+      [
+        1.191e-05
+      ],
+      [
+        1.243e-05
+      ],
+      [
+        1.291e-05
+      ],
+      [
+        1.331e-05
+      ],
+      [
+        1.392e-05
+      ],
+      [
+        1.444e-05
+      ],
+      [
+        1.501e-05
+      ],
+      [
+        1.557e-05
+      ],
+      [
+        1.632e-05
+      ],
+      [
+        1.697e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 27 upper, Ho",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear thermal expansivity (K^-1). Open circles. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 85,
+    "pdf_page": 18,
+    "locator": "Fig. 27 upper, Ho",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "K^-1",
+    "kind": "handbook comparison",
+    "cited_reference_number": 12,
+    "panel": "a27-cle",
+    "series": "ho",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "components": [
+    "ZN"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      272.4,
+      331.7,
+      392.5,
+      453.3,
+      512.6,
+      573.4,
+      632.7,
+      689.1
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "ZN"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        9.138e-06
+      ],
+      [
+        9.1867e-06
+      ],
+      [
+        9.2377e-06
+      ],
+      [
+        9.2887e-06
+      ],
+      [
+        9.342e-06
+      ],
+      [
+        9.3988e-06
+      ],
+      [
+        9.4557e-06
+      ],
+      [
+        9.5148e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 29 lower, Pathak and Desai",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open circles outside inset. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 86,
+    "pdf_page": 19,
+    "locator": "Fig. 29 lower, Pathak and Desai",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 67,
+    "panel": "a29-vm",
+    "series": "pathak1980",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

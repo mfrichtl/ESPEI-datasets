@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      353.3,
+      428.8,
+      493.8,
+      647.3,
+      821.5,
+      871.0,
+      917.8,
+      1123.3
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        7.1078e-06
+      ],
+      [
+        7.1281e-06
+      ],
+      [
+        7.1464e-06
+      ],
+      [
+        7.1951e-06
+      ],
+      [
+        7.2509e-06
+      ],
+      [
+        7.2701e-06
+      ],
+      [
+        7.2894e-06
+      ],
+      [
+        7.3564e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 11(f), Ridley and Stuart",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open triangles outside the crowded Curie region. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 76,
+    "pdf_page": 9,
+    "locator": "Fig. 11(f), Ridley and Stuart",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 116,
+    "panel": "a11f",
+    "series": "ridley1968",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

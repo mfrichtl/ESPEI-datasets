@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      298.0
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        6.8718e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 10(b), Liu et al.",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Plotted room-temperature comparison; the text value is the preferred record for lattice length. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 75,
+    "pdf_page": 8,
+    "locator": "Fig. 10(b), Liu et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "alloy extrapolation",
+    "cited_reference_number": 124,
+    "panel": "a10b",
+    "series": "liu1990",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

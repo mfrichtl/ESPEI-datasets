@@ -1,0 +1,68 @@
+{
+  "disabled": true,
+  "components": [
+    "MG",
+    "O"
+  ],
+  "phases": [
+    "MGO_SOLID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": [
+      159040000000.0,
+      180720000000.0,
+      198800000000.0
+    ],
+    "T": 298
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MG",
+        "O"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        7.603e-06
+      ]
+    ],
+    [
+      [
+        7.519e-06
+      ]
+    ],
+    [
+      [
+        7.336e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 6, Vassilou and Ahrens",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized molar volume (m^3/mol). Diagonal crosses. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 54,
+    "pdf_page": 6,
+    "locator": "Fig. 6, Vassilou and Ahrens",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol MgO formula units where molar",
+    "units": "m^3/mol",
+    "kind": "replotted observations",
+    "cited_reference_number": 38,
+    "panel": "p6",
+    "series": "vassilou1981",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

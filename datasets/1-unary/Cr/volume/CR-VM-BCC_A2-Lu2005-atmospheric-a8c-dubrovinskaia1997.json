@@ -1,0 +1,73 @@
+{
+  "disabled": true,
+  "components": [
+    "CR"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1841.5,
+      1935.6,
+      1979.0,
+      2022.4,
+      2087.6,
+      2123.7
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CR"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        7.7013e-06
+      ],
+      [
+        7.7245e-06
+      ],
+      [
+        7.7592e-06
+      ],
+      [
+        7.8101e-06
+      ],
+      [
+        7.8703e-06
+      ],
+      [
+        7.9236e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 8(c), Dubrovinskaia et al.",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Isolated diagonal crosses at high temperatures. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 74,
+    "pdf_page": 7,
+    "locator": "Fig. 8(c), Dubrovinskaia et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 93,
+    "panel": "a8c",
+    "series": "dubrovinskaia1997",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

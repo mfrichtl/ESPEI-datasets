@@ -6,3 +6,20 @@
 
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — β-Zr vacancy model archived disabled; its \(H_0\) is an extrapolation, not an HCP measurement.
 - [ ] Kanel–Kraftmakher (1966), *Sov. Phys. Solid State* **8**, 232–233 — Kraftmakher [139], primary β-Zr modulation calorimetry. Recover the high-temperature baseline and verify calibration and range before using Table 4.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 30: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 30: Trace the quenched [Nb–Zr](Nb-Zr.md) extrapolation and [O–Zr](O-Zr.md) impurity studies separately.
+- [ ] J.D. Fast, J. Appl. Phys. 23 (1952) 350. — Lu atmospheric [127], Fig. 30. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.B. Grad, J.J. Pieres, A.F. Guillermet, G.J. Cuello, R.E. Mayer, J.R. Granada, Z. Metallkd. 86 (1995) 395. — Lu atmospheric [157], Fig. 30. Source guide or evaluated comparison; trace reused inputs.
+- [ ] G.B. Skinner, H.L. Johnston, J. Chem. Phys. 21 (1953) 1383. — Lu atmospheric [230], Fig. 30. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R.B. Russell, Trans. AIME 200 (1954) 1045. — Lu atmospheric [231], Fig. 30. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] B.D. Lichter, Trans. AIME 218 (1960) 1015. — Lu atmospheric [232], Fig. 30. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] J.C. Couterne, G. Cizeron, J. Nucl. Mater. 20 (1966) 75. — Lu atmospheric [233], Fig. 30. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] J. Goldak, L.T. Lloyd, C.S. Barrett, Phys. Rev. 144 (1966) 478. — Lu atmospheric [234], Fig. 30. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] A. Heiming, W. Petry, J. Trampenau, W. Miekeley, J. Cockcroft, J. Phys.: Condens. Matter 4 (1992) 727. — Lu atmospheric [235], Fig. 30. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G. Aurelio, A.F. Guillermet, G.J. Cuello, J. Campo, Metall. Mater. Trans. A 34A (2003) 2771. — Lu atmospheric [236], Fig. 30. Source guide or evaluated comparison; trace reused inputs.
+- [ ] P.-F. Paradis, W.-K. Rhim, J. Mater. Res. 14 (1999) 3713. — Lu atmospheric [237], Fig. 30. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 30. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 30. Source guide or evaluated comparison; trace reused inputs.

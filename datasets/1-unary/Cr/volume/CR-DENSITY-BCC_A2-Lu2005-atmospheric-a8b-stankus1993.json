@@ -1,0 +1,125 @@
+{
+  "disabled": true,
+  "components": [
+    "CR"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      391.3,
+      492.8,
+      594.2,
+      695.7,
+      797.1,
+      898.6,
+      1000.0,
+      1101.4,
+      1195.7,
+      1297.1,
+      1398.6,
+      1500.0,
+      1594.2,
+      1695.7,
+      1797.1,
+      1898.6,
+      2000.0,
+      2101.4,
+      2130.4
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CR"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        7185.0
+      ],
+      [
+        7171.0
+      ],
+      [
+        7153.0
+      ],
+      [
+        7132.0
+      ],
+      [
+        7109.0
+      ],
+      [
+        7088.0
+      ],
+      [
+        7062.0
+      ],
+      [
+        7041.0
+      ],
+      [
+        7014.0
+      ],
+      [
+        6988.0
+      ],
+      [
+        6960.0
+      ],
+      [
+        6926.0
+      ],
+      [
+        6891.0
+      ],
+      [
+        6847.0
+      ],
+      [
+        6800.0
+      ],
+      [
+        6742.0
+      ],
+      [
+        6682.0
+      ],
+      [
+        6603.0
+      ],
+      [
+        6575.0
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 8(b), Stankus",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized mass density (kg/m^3). Open triangles; density was a comparison in the paper. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 74,
+    "pdf_page": 7,
+    "locator": "Fig. 8(b), Stankus",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "kg/m^3",
+    "kind": "replotted density observations",
+    "cited_reference_number": 97,
+    "panel": "a8b",
+    "series": "stankus1993",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

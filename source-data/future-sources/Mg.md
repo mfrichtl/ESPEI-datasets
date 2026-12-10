@@ -14,3 +14,16 @@
 
 - [ ] [Janot–Malléjac–George (1970)](https://doi.org/10.1103/PhysRevB.2.3088) — [Kraftmakher](../Kraftmakher1998-vacancies.md#secondary-tables-and-shared-evidence) [214], primary Mg differential dilatometry. Check HCP direction averaging, vacancy fraction basis and sample conditions before use.
 - [ ] [Schaefer (1987)](https://doi.org/10.1002/pssa.2211020104) — Kraftmakher [32], secondary guide to the positron mean-lifetime enthalpy. Recover the original data and separate trapping assumptions from thermal expansion.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 14: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 14: Recover unassigned, overlapping and remaining plotted series from the original lattice/expansion data. Keep evaluations and repeat panels separate.
+- [ ] A. Ieviš, M. Straumanis, K. Karlsons, Z. Phys. Chem. B40 (1938) 347. — Lu atmospheric [135], Fig. 14. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.V. Raynor, W. Hume-Rothery, J. Inst. Met. 65 (1939) 379. — Lu atmospheric [136], Fig. 14. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.V. Raynor, Proc. Roy. Soc. A 174A (1940) 457. — Lu atmospheric [137], Fig. 14. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R.S. Busk, J. Metals 2 (1950) 1460. — Lu atmospheric [138], Fig. 14. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R.S. Busk, J. Metals 4 (1952) 207. — Lu atmospheric [139], Fig. 14. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] C.B. Walker, M. Marezio, Acta Mettal. 7 (1959) 769. — Lu atmospheric [140], Fig. 14. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 14. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 14. Source guide or evaluated comparison; trace reused inputs.

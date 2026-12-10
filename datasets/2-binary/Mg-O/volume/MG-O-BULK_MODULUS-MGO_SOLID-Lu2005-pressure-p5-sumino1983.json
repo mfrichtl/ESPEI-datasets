@@ -1,0 +1,104 @@
+{
+  "disabled": true,
+  "components": [
+    "MG",
+    "O"
+  ],
+  "phases": [
+    "MGO_SOLID"
+  ],
+  "output": "BULK_MODULUS",
+  "conditions": {
+    "P": 100000,
+    "T": [
+      97.3,
+      200.6,
+      297.9,
+      395.1,
+      504.6,
+      607.9,
+      705.2,
+      802.4,
+      905.8,
+      1003.0,
+      1106.4,
+      1203.6,
+      1300.9
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MG",
+        "O"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        165500000000.0
+      ],
+      [
+        163500000000.0
+      ],
+      [
+        160600000000.0
+      ],
+      [
+        157800000000.0
+      ],
+      [
+        155300000000.0
+      ],
+      [
+        151700000000.0
+      ],
+      [
+        149200000000.0
+      ],
+      [
+        146600000000.0
+      ],
+      [
+        143500000000.0
+      ],
+      [
+        140300000000.0
+      ],
+      [
+        137300000000.0
+      ],
+      [
+        134200000000.0
+      ],
+      [
+        131400000000.0
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 5, Sumino et al.",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized bulk modulus (Pa). Open triangles. The source curve is excluded. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 54,
+    "pdf_page": 6,
+    "locator": "Fig. 5, Sumino et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol MgO formula units where molar",
+    "units": "Pa",
+    "kind": "secondary plotted comparison",
+    "cited_reference_number": 32,
+    "panel": "p5",
+    "series": "sumino1983",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

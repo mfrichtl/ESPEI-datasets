@@ -387,3 +387,10 @@ for the independent FCC assessment.
 - [x] [Naraghi et al. (2014)](../Naraghi2014-Fe-C.md) — model and five disabled model temperatures, not measurements.
 - [x] [Jacob et al. (2023), binary Fe–C](../Jacob2023-Fe-C.md) — verified model expressions and refs, no new measurement records.
 - [x] [Bhadeshia–Chintha–Lenka (2019)](../Bhadeshia2019-transition-carbides.md) — two primary tempering observations archived disabled; literature tables retained as secondary evidence.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [ ] [Lu et al. atmospheric assessment](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 10–11, alloy-to-unary extrapolations: secondary guide. Any unary estimates already archived do not supply the parent alloy data.
+- [ ] M. Onink, C.M. Brakman, F.D. Tichelaar, E.J. Mittemeijer, S. von der Zwaag, J.H. Root, N.B. Konyer, Scr. Metall. 29 (1993) 1011. — Lu atmospheric [121], Fig. 10–11, alloy-to-unary extrapolations. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] S.V. Radcliffe, M. Schatz, Acta Metal. 10 (1962) 201. — Lu atmospheric [122], Fig. 10–11, alloy-to-unary extrapolations. Source guide or evaluated comparison; trace reused inputs.
+- [ ] N. Ridley, H. Stuart, L. Zwell, Trans. Met. Soc. AIME 245 (1969) 1834. — Lu atmospheric [123], Fig. 10–11, alloy-to-unary extrapolations. Source guide or evaluated comparison; trace reused inputs.

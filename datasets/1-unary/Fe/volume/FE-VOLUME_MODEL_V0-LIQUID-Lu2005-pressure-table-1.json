@@ -1,0 +1,59 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VOLUME_MODEL_V0",
+  "conditions": {
+    "P": 100000,
+    "T": -1
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        6.857e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Table 1, liquid",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Published equation-of-state parameters, with the exact temperature expressions in source.parameters_si. P=1 bar is the model reference pressure; T=-1 is an archive index, not the temperature of an observation. Disabled because these are fitted parameters and the current pycalphad pressure model is incomplete.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 52,
+    "pdf_page": 4,
+    "locator": "Table 1, liquid",
+    "raw_file": "source-data/Lu2005-pressure-tables-1-2.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "kind": "published model parameters",
+    "equations": "Section 4; Eqs. (2), (9)–(12), (19)–(20)",
+    "parameters_si": {
+      "V0": 6.857e-06,
+      "VA": "7.3272e-5*T + 5.3155e-9*T^2",
+      "VC": "5.9283e-7 + 2.7132e-10*T",
+      "VK": "5.40e-12 + 4.82e-15*T"
+    },
+    "parameter_units": {
+      "V0": "m^3/mol",
+      "VA": "1",
+      "VC": "m^3/mol",
+      "VK": "Pa^-1"
+    }
+  }
+}

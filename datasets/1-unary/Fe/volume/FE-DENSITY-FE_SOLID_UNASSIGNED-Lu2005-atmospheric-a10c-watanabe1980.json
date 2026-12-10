@@ -1,0 +1,153 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FE_SOLID_UNASSIGNED"
+  ],
+  "output": "DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      676.2,
+      727.8,
+      813.8,
+      876.8,
+      882.5,
+      916.9,
+      974.2,
+      1031.5,
+      1060.2,
+      1106.0,
+      1140.4,
+      1169.1,
+      1255.0,
+      1289.4,
+      1318.1,
+      1358.2,
+      1398.3,
+      1455.6,
+      1490.0,
+      1530.1,
+      1593.1,
+      1639.0,
+      1690.5,
+      1730.7,
+      1793.7,
+      1805.2
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        7737.0
+      ],
+      [
+        7750.0
+      ],
+      [
+        7705.0
+      ],
+      [
+        7695.0
+      ],
+      [
+        7656.0
+      ],
+      [
+        7661.0
+      ],
+      [
+        7645.0
+      ],
+      [
+        7630.0
+      ],
+      [
+        7604.0
+      ],
+      [
+        7601.0
+      ],
+      [
+        7565.0
+      ],
+      [
+        7580.0
+      ],
+      [
+        7625.0
+      ],
+      [
+        7601.0
+      ],
+      [
+        7580.0
+      ],
+      [
+        7554.0
+      ],
+      [
+        7533.0
+      ],
+      [
+        7520.0
+      ],
+      [
+        7494.0
+      ],
+      [
+        7487.0
+      ],
+      [
+        7458.0
+      ],
+      [
+        7411.0
+      ],
+      [
+        7359.0
+      ],
+      [
+        7335.0
+      ],
+      [
+        7294.0
+      ],
+      [
+        7276.0
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 10(c), Watanabe et al.",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized mass density (kg/m^3). Same plus marker spans multiple branches; no phase assignment inferred from calculated lines. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 75,
+    "pdf_page": 8,
+    "locator": "Fig. 10(c), Watanabe et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "kg/m^3",
+    "kind": "replotted density observations",
+    "cited_reference_number": 120,
+    "panel": "a10c",
+    "series": "watanabe1980",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

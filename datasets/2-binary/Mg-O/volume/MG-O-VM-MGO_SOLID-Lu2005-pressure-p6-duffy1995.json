@@ -1,0 +1,152 @@
+{
+  "disabled": true,
+  "components": [
+    "MG",
+    "O"
+  ],
+  "phases": [
+    "MGO_SOLID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": [
+      15360000000.0,
+      39760000000.0,
+      58730000000.0,
+      81330000000.0,
+      103920000000.0,
+      116570000000.0,
+      132830000000.0,
+      143670000000.0,
+      147290000000.0,
+      173490000000.0,
+      183430000000.0,
+      193370000000.0,
+      201510000000.0,
+      207830000000.0,
+      216870000000.0,
+      224100000000.0,
+      228610000000.0
+    ],
+    "T": 298
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MG",
+        "O"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.0407e-05
+      ]
+    ],
+    [
+      [
+        9.606e-06
+      ]
+    ],
+    [
+      [
+        9.105e-06
+      ]
+    ],
+    [
+      [
+        8.571e-06
+      ]
+    ],
+    [
+      [
+        8.254e-06
+      ]
+    ],
+    [
+      [
+        7.97e-06
+      ]
+    ],
+    [
+      [
+        7.77e-06
+      ]
+    ],
+    [
+      [
+        7.786e-06
+      ]
+    ],
+    [
+      [
+        7.619e-06
+      ]
+    ],
+    [
+      [
+        7.369e-06
+      ]
+    ],
+    [
+      [
+        7.235e-06
+      ]
+    ],
+    [
+      [
+        7.202e-06
+      ]
+    ],
+    [
+      [
+        7.102e-06
+      ]
+    ],
+    [
+      [
+        6.968e-06
+      ]
+    ],
+    [
+      [
+        6.985e-06
+      ]
+    ],
+    [
+      [
+        6.885e-06
+      ]
+    ],
+    [
+      [
+        6.851e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 6, Duffy et al.",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized molar volume (m^3/mol). Open triangles; overlapping symbols omitted. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 54,
+    "pdf_page": 6,
+    "locator": "Fig. 6, Duffy et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol MgO formula units where molar",
+    "units": "m^3/mol",
+    "kind": "replotted observations",
+    "cited_reference_number": 34,
+    "panel": "p6",
+    "series": "duffy1995",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

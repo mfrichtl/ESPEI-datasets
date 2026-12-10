@@ -1,0 +1,73 @@
+{
+  "disabled": true,
+  "components": [
+    "TI"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1229.4,
+      1408.4,
+      1506.5,
+      1598.8,
+      1668.1,
+      1720.1
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "TI"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.09467e-05
+      ],
+      [
+        1.10232e-05
+      ],
+      [
+        1.10742e-05
+      ],
+      [
+        1.11183e-05
+      ],
+      [
+        1.1153e-05
+      ],
+      [
+        1.11762e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 26 lower, Schmitz-Pranghe and Dunner",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open inverted triangles; low-temperature alloy-extrapolated point is archived separately as a text value. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 84,
+    "pdf_page": 17,
+    "locator": "Fig. 26 lower, Schmitz-Pranghe and Dunner",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 198,
+    "panel": "a26-bcc",
+    "series": "schmitz1971",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

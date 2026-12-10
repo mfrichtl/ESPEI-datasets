@@ -1,0 +1,165 @@
+{
+  "disabled": true,
+  "components": [
+    "TA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      382.2,
+      487.3,
+      582.8,
+      697.5,
+      793.0,
+      888.5,
+      993.6,
+      1089.2,
+      1194.3,
+      1289.8,
+      1394.9,
+      1500.0,
+      1595.5,
+      1691.1,
+      1796.2,
+      1891.7,
+      1987.3,
+      2092.4,
+      2197.5,
+      2293.0,
+      2398.1,
+      2493.6,
+      2589.2,
+      2694.3,
+      2789.8,
+      2894.9,
+      2990.4,
+      3095.5,
+      3191.1
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "TA"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.08729e-05
+      ],
+      [
+        1.08973e-05
+      ],
+      [
+        1.0925e-05
+      ],
+      [
+        1.09459e-05
+      ],
+      [
+        1.09737e-05
+      ],
+      [
+        1.0991e-05
+      ],
+      [
+        1.10223e-05
+      ],
+      [
+        1.10431e-05
+      ],
+      [
+        1.10674e-05
+      ],
+      [
+        1.10987e-05
+      ],
+      [
+        1.1123e-05
+      ],
+      [
+        1.11473e-05
+      ],
+      [
+        1.11751e-05
+      ],
+      [
+        1.12098e-05
+      ],
+      [
+        1.12446e-05
+      ],
+      [
+        1.12828e-05
+      ],
+      [
+        1.13106e-05
+      ],
+      [
+        1.13488e-05
+      ],
+      [
+        1.138e-05
+      ],
+      [
+        1.14148e-05
+      ],
+      [
+        1.1453e-05
+      ],
+      [
+        1.14877e-05
+      ],
+      [
+        1.1519e-05
+      ],
+      [
+        1.15572e-05
+      ],
+      [
+        1.15919e-05
+      ],
+      [
+        1.16301e-05
+      ],
+      [
+        1.16683e-05
+      ],
+      [
+        1.17065e-05
+      ],
+      [
+        1.17447e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 25 lower, Amonenko et al.",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open bowties. Disagreed with the other high-temperature data used in the assessment. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 84,
+    "pdf_page": 17,
+    "locator": "Fig. 25 lower, Amonenko et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 202,
+    "panel": "a25-vm",
+    "series": "amonenko1963",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

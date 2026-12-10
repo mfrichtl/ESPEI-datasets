@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      459.9,
+      520.7,
+      546.7,
+      578.0,
+      692.6,
+      732.6,
+      774.2,
+      829.8,
+      876.7,
+      880.2
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "NI"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        6.63866e-06
+      ],
+      [
+        6.65494e-06
+      ],
+      [
+        6.66192e-06
+      ],
+      [
+        6.67238e-06
+      ],
+      [
+        6.71192e-06
+      ],
+      [
+        6.73169e-06
+      ],
+      [
+        6.7468e-06
+      ],
+      [
+        6.76483e-06
+      ],
+      [
+        6.78052e-06
+      ],
+      [
+        6.78517e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 17(d), Owen and Yates",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open diamonds outside the densest overlap. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 80,
+    "pdf_page": 13,
+    "locator": "Fig. 17(d), Owen and Yates",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 160,
+    "panel": "a17d",
+    "series": "owen1936",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

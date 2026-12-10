@@ -65,3 +65,24 @@
 - [ ] [Hehenkamp (1994)](https://doi.org/10.1016/0022-3697(94)90110-4) — Obaied [36], Kraftmakher [83], survey and data guide. Verify overlap with the original 1992 Cu measurements (Kraftmakher [80]), especially the melting-point fraction.
 - [ ] [Glensk et al. (2014)](https://doi.org/10.1103/PhysRevX.4.011018) — Obaied [38], primary Al/Cu atomistic calculations and secondary conversion of experimental vacancy fractions to Gibbs energies; recover the experimental lineage separately from calculated values.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated FCC Cu reference for the Cp comparisons. Trace the original calorimetry before reusing points.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 9: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 9: Recover unassigned, overlapping and remaining plotted series from the original lattice/expansion data. Keep evaluations and repeat panels separate.
+- [ ] E.A. Owen, E.W. Roberts, Phil. Mag. 27 (1939) 294. — Lu atmospheric [15], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] F. Foote, E.R. Jette, Phys. Rev. 58 (1940) 81. — Lu atmospheric [16], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] I.-K. Suh, H. Ohta, Y. Waseda, J. Mater. Sci. 23 (1988) 757. — Lu atmospheric [26], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] S.K. Seshadri, D.B. Downie, Met. Sci. 13 (1979) 696. — Lu atmospheric [43], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] D.N. Batchelder, R.O. Simmons, J. Appl. Phys. 36 (1965) 2864. — Lu atmospheric [54], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] S.S. Lu, Y.L. Chang, Proc. Phys. Soc. 53 (1941) 517. — Lu atmospheric [63], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] W. Hume-Rothery, K.W. Andrews, J. Inst. Metals 68 (1942) 19. — Lu atmospheric [101], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] D.S. Eppelsheimer, R.R. Penman, Physica 16 (1950) 792. — Lu atmospheric [102], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.B. Mitra, S.K. Mitra, Indian J. Phys. 37 (1963) 462. — Lu atmospheric [103], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R.O. Simmons, R.W. Balluffi, Phys. Rev. 129 (1963) 1533. — Lu atmospheric [104], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M. Kantola, E. Tokola, Ann. Acad. Sci. Fenn. Ser. A6: Physica 223A (1967) 1. — Lu atmospheric [105], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] P.C. Gehlen, Rev. Sci. Instr. 40 (1969) 715. — Lu atmospheric [106], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M.E. Straumanis, L.S. Yu, Acta Cryst. A 25 (1969) 676. — Lu atmospheric [107], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.K. White, M.L. Minges, Int. J. Thermophys. 18 (1997) 1269. — Lu atmospheric [108], Fig. 9. Source guide or evaluated comparison; trace reused inputs.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 9. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 9. Source guide or evaluated comparison; trace reused inputs.

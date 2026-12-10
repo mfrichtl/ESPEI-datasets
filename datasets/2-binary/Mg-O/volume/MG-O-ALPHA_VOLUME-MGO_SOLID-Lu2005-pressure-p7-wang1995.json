@@ -1,0 +1,74 @@
+{
+  "disabled": true,
+  "components": [
+    "MG",
+    "O"
+  ],
+  "phases": [
+    "MGO_SOLID"
+  ],
+  "output": "ALPHA_VOLUME",
+  "conditions": {
+    "P": [
+      10270000000.0,
+      20540000000.0,
+      100300000000.0,
+      135350000000.0
+    ],
+    "T": 2000
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MG",
+        "O"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        3.977e-05
+      ]
+    ],
+    [
+      [
+        3.098e-05
+      ]
+    ],
+    [
+      [
+        1.159e-05
+      ]
+    ],
+    [
+      [
+        9.17e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 7, Wang and Reeber",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized volumetric thermal expansivity (K^-1). Open diamonds. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 54,
+    "pdf_page": 6,
+    "locator": "Fig. 7, Wang and Reeber",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol MgO formula units where molar",
+    "units": "K^-1",
+    "kind": "secondary plotted comparison",
+    "cited_reference_number": 40,
+    "panel": "p7",
+    "series": "wang1995",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

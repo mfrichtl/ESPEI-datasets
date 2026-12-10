@@ -43,7 +43,7 @@
 - [ ] Bandyopadhyay–Gupta (1977), *Cryogenics* **17**, 345 — Li [95], secondary Ni lattice-parameter comparator. Trace 3.52 Å to the primary temperature and specimen.
 - [ ] [Leger–Loriers-Susse–Vodar (1972)](https://doi.org/10.1103/PhysRevB.6.4250) — Li [38], primary Ni Curie-point comparison. Separate 627 K and pressure dependence from the [BCC Fe](Fe.md#thermal-vacancies) series.
 - [x] [Jackman–Schulte–Campbell (1978)](../Jackman1978-low-temperature-positron.md) — 15 Ni temperature points and 14 readable 103 K monitor pairs archived disabled. Window bounds and specimen overlap with the high-temperature Ag/Ni paper are unresolved.
-- [ ] Gray (ed., 1972), *American Institute of Physics Handbook*, 3rd ed. — [Jackman Fig. 3](../Jackman1978-low-temperature-positron.md#baseline-and-limits-of-transfer), secondary expansion source; identify the Ni primary measurements behind the 293 K normalization.
+- [ ] Gray (ed., 1972), *American Institute of Physics Handbook*, 3rd ed. — [Jackman Fig. 3](../Jackman1978-low-temperature-positron.md#baseline-and-limits-of-transfer), secondary expansion source; identify the Ni primary measurements behind the 293 K normalization. Also Lu atmospheric ref. [11], Fig. 17: Source guide: check the tabulation, underlying sources, expansion basis and reference length.
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md#implications-for-iron) — free-positron expansion and vibration model audited. It does not calculate Ni or predict its detector-specific \(S\) baseline.
 - [ ] [Smedskjaer (1982)](https://inis.iaea.org/records/xyqbe-2nk70) — secondary guide; trace Jackman [15] and the distinct Ni formation study [18] rather than reusing the low-temperature series as formation evidence.
 - [x] [Matter–Winter–Triftshäuser (1979)](../Matter1979-positron-angular-correlation.md) — primary FCC angular correlation; digitized and archived disabled with the formation fit and secondary migration estimate. The same paper has separate [Fe](Fe.md#thermal-vacancies) and [Co](Co.md) runs.
@@ -79,3 +79,26 @@
 - [ ] [H. P. Scholz, Göttingen dissertation](https://cuvillier.de/en/shop/publications/3412-messungen-der-absoluten-leerstellenkonzentration-in-nickel-und-geordneten-intermetallischen-nickel-legierungen-mit-einem-differentialdilatometer) — Obaied [57] (2002) and Li [98] (2001), original differential dilatometry of Ni and ordered Ni alloys. Verify year, pure-Ni subset and original fraction scale; enthalpy and entropy from the same data should not be counted again.
 - [ ] [Metsue et al. (2014)](https://doi.org/10.1063/1.4867543) — Obaied [55] and Li Fig. 5 [102], calculations and secondary experimental comparison for Ni vacancy entropy. Trace Gibbs-energy reductions and separate experiment and model values.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated FCC Ni Cp baseline. Trace high-temperature observations separately from the magnetic reference.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 17: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 17: Separate overlapping Curie-region points and repeated magnifications in Fig. 17. Check experimental purity and strain against the cited originals.
+- [ ] F. Foote, E.R. Jette, Phys. Rev. 58 (1940) 81. — Lu atmospheric [16], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] I.-K. Suh, H. Ohta, Y. Waseda, J. Mater. Sci. 23 (1988) 757. — Lu atmospheric [26], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.R. Jette, F. Foote, J. Chem. Phys. 3 (1935) 605. — Lu atmospheric [59], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R. Kohlhaas, P. Dunner, N. Schmitz-Pranghe, Z. Ang. Phys. 23 (1967) 245. — Lu atmospheric [73], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] V.V. Makeev, P.S. Popel, High Temp. 28 (1990) 525. — Lu atmospheric [96], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M. Kantola, E. Tokola, Ann. Acad. Sci. Fenn. Ser. A6: Physica 223A (1967) 1. — Lu atmospheric [105], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] F.W. Batchelder, R.F. Raeuchle, Acta Cryst. 7 (1954) 464. — Lu atmospheric [111], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.A. Owen, E.L. Yates, Phil. Mag. 21 (1936) 809. — Lu atmospheric [160], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] W.B. Pearson, W. Hume-Rothery, J. Inst. Met. 80 (1952) 641. — Lu atmospheric [161], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] H.W. Newkirk Jr., H.H. Sisler, J. Am. Ceram. Soc. 41 (1958) 93. — Lu atmospheric [162], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.I. Petrov, Sov. Phys.-Sol. Stat. 6 (1965) 1697. — Lu atmospheric [163], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] J. Bandyopadhyay, K.P. Gupta, Cryogenics 17 (1977) 345. — Lu atmospheric [164], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M. Yousuf, P.C. Sahu, H.K. Jajoo, S. Rajagopalan, K.G. Rajan, J. Phys. F: Met. Phys. 16F (1986) 373. — Lu atmospheric [165], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] T.G. Kollie, Phys. Rev. B 16 (1977) 4872. — Lu atmospheric [166], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] T.A. Faisst, J. Phys.: Condens. Mater 1 (1989) 5805. — Lu atmospheric [167], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] S.K. Chung, D.B. Thiessen, W.-K. Rhim, Rev. Sci. Instrum. 67 (1996) 3175. — Lu atmospheric [168], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 17. Source guide or evaluated comparison; trace reused inputs.
+- [ ] C.Y. Ho, Properties of Selected Ferrous Alloying Elements, Hemisphere Publishing Corporation, New York, Washington, Philadelphia, London, 1989. — Lu atmospheric [12], Fig. 17. Source guide or evaluated comparison; trace reused inputs.

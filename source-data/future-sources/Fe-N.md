@@ -8,3 +8,8 @@
 - [ ] Lagerberg–Josefsson (1955), *Acta Metall.* **3**, 236–244 — Okamoto [55Lag], potential independent ferrite N observations. Verify grain size, interstitial assay and phase assignment, distinguishing the [binary Fe–C](C-Fe.md#ferrite-and-gas-reference-checks) and any codoped specimens.
 - [ ] [Jack (1950)](https://doi.org/10.1107/S0365110X50001075) — Okamoto [50Jac], separate Fe–N structural evidence. Verify preparation, ordered phases and cell indexing before comparison with the Fe–C transient-carbide discussion.
 - [ ] Dijkstra (1949), *Trans. AIME* **185**, 252–260 — Okamoto [49Dij], precipitation in Fe with N and C. Separate binary-N, [binary-C](C-Fe.md#ferrite-and-gas-reference-checks), and any codoped runs; verify which quantities are derived solubilities and which are finite-time kinetics.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [ ] [Lu et al. atmospheric assessment](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 10, fcc Fe extrapolation: secondary guide. Any unary estimates already archived do not supply the parent alloy data.
+- [ ] S.V. Radcliffe, M. Schatz, Acta Metal. 10 (1962) 201. — Lu atmospheric [122], Fig. 10, fcc Fe extrapolation. Source guide or evaluated comparison; trace reused inputs.

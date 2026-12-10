@@ -1,0 +1,113 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": [
+      3100000000.0,
+      2670000000.0,
+      4190000000.0,
+      6080000000.0,
+      6500000000.0,
+      7110000000.0,
+      9730000000.0,
+      10460000000.0,
+      12830000000.0,
+      15080000000.0,
+      16350000000.0
+    ],
+    "T": 298
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        6.988e-06
+      ]
+    ],
+    [
+      [
+        6.959e-06
+      ]
+    ],
+    [
+      [
+        6.927e-06
+      ]
+    ],
+    [
+      [
+        6.848e-06
+      ]
+    ],
+    [
+      [
+        6.836e-06
+      ]
+    ],
+    [
+      [
+        6.819e-06
+      ]
+    ],
+    [
+      [
+        6.742e-06
+      ]
+    ],
+    [
+      [
+        6.723e-06
+      ]
+    ],
+    [
+      [
+        6.646e-06
+      ]
+    ],
+    [
+      [
+        6.589e-06
+      ]
+    ],
+    [
+      [
+        6.561e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 2, Giles et al.",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized molar volume (m^3/mol). Open bowties; cropped points omitted. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 52,
+    "pdf_page": 4,
+    "locator": "Fig. 2, Giles et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted observations",
+    "cited_reference_number": 20,
+    "panel": "p2",
+    "series": "giles1971",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

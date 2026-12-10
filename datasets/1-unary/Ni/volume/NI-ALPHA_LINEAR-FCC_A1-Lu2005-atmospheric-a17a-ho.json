@@ -1,0 +1,125 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      93.8,
+      151.1,
+      203.2,
+      250.1,
+      302.2,
+      349.1,
+      395.9,
+      453.3,
+      505.4,
+      625.2,
+      797.1,
+      901.3,
+      1000.3,
+      1099.3,
+      1203.5,
+      1401.4,
+      1500.4,
+      1599.4,
+      1729.7
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "NI"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        5.87e-06
+      ],
+      [
+        9.58e-06
+      ],
+      [
+        1.125e-05
+      ],
+      [
+        1.234e-05
+      ],
+      [
+        1.314e-05
+      ],
+      [
+        1.365e-05
+      ],
+      [
+        1.401e-05
+      ],
+      [
+        1.467e-05
+      ],
+      [
+        1.547e-05
+      ],
+      [
+        1.888e-05
+      ],
+      [
+        1.685e-05
+      ],
+      [
+        1.772e-05
+      ],
+      [
+        1.852e-05
+      ],
+      [
+        1.939e-05
+      ],
+      [
+        2.041e-05
+      ],
+      [
+        2.244e-05
+      ],
+      [
+        2.346e-05
+      ],
+      [
+        2.455e-05
+      ],
+      [
+        2.571e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 17(a), Ho",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear thermal expansivity (K^-1). Open circles where distinguishable; magnetic region includes overlapping series. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 80,
+    "pdf_page": 13,
+    "locator": "Fig. 17(a), Ho",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "K^-1",
+    "kind": "handbook comparison",
+    "cited_reference_number": 12,
+    "panel": "a17a",
+    "series": "ho",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

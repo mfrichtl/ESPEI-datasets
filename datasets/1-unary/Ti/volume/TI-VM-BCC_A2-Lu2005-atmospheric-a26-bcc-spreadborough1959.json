@@ -1,0 +1,61 @@
+{
+  "disabled": true,
+  "components": [
+    "TI"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1183.3,
+      1241.0,
+      1333.3
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "TI"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.09304e-05
+      ],
+      [
+        1.0949e-05
+      ],
+      [
+        1.09954e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 26 lower, Spreadborough and Christian",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open squares. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 84,
+    "pdf_page": 17,
+    "locator": "Fig. 26 lower, Spreadborough and Christian",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 205,
+    "panel": "a26-bcc",
+    "series": "spreadborough1959",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

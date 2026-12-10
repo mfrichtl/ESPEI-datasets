@@ -1,0 +1,139 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2",
+    "HCP_A3"
+  ],
+  "output": "ZPF",
+  "conditions": {
+    "P": [
+      11170000000.0,
+      11300000000.0,
+      11430000000.0,
+      12360000000.0,
+      12500000000.0,
+      12100000000.0,
+      12230000000.0
+    ],
+    "T": [
+      726.3,
+      659.4,
+      601.3,
+      529.9,
+      480.8,
+      422.8,
+      355.8
+    ]
+  },
+  "broadcast_conditions": false,
+  "values": [
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 4 lower, Johnson et al. bcc/hcp",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Paired P/T markers for the labelled pure-Fe boundary. Secondary comparison only: the required pressure-dependent Gibbs-energy model is unavailable.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 53,
+    "pdf_page": 5,
+    "locator": "Fig. 4 lower, Johnson et al. bcc/hcp",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "units": {
+      "P": "Pa",
+      "T": "K"
+    },
+    "kind": "replotted phase-boundary observations",
+    "cited_reference_number": 31,
+    "panel": "p4-bottom",
+    "series": "johnson1962",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

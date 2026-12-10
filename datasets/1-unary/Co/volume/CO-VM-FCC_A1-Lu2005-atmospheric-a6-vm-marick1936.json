@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300.4,
+      569.4,
+      695.3,
+      901.3,
+      1118.7,
+      1376.3,
+      1393.4,
+      1422.0
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CO"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        6.7871e-06
+      ],
+      [
+        6.8681e-06
+      ],
+      [
+        6.9025e-06
+      ],
+      [
+        6.9611e-06
+      ],
+      [
+        7.034e-06
+      ],
+      [
+        7.123e-06
+      ],
+      [
+        7.1877e-06
+      ],
+      [
+        7.2828e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 6 lower, Marick",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open bowties; high lattice parameters discussed separately by Lu et al. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 72,
+    "pdf_page": 5,
+    "locator": "Fig. 6 lower, Marick",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 68,
+    "panel": "a6-vm",
+    "series": "marick1936",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

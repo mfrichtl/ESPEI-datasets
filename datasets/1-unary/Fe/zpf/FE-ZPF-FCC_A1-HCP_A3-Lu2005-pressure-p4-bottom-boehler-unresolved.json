@@ -1,0 +1,153 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1",
+    "HCP_A3"
+  ],
+  "output": "ZPF",
+  "conditions": {
+    "P": [
+      20070000000.0,
+      26850000000.0,
+      26450000000.0,
+      30840000000.0,
+      34170000000.0,
+      38950000000.0,
+      41880000000.0,
+      42940000000.0
+    ],
+    "T": [
+      1047.8,
+      1226.3,
+      1279.9,
+      1427.2,
+      1462.9,
+      1605.8,
+      1663.8,
+      1704.0
+    ]
+  },
+  "broadcast_conditions": false,
+  "values": [
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "HCP_A3",
+        [],
+        []
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 4 lower, Boehler hcp/fcc",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Paired P/T markers for the labelled pure-Fe boundary. Secondary comparison only: the required pressure-dependent Gibbs-energy model is unavailable.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 53,
+    "pdf_page": 5,
+    "locator": "Fig. 4 lower, Boehler hcp/fcc",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "units": {
+      "P": "Pa",
+      "T": "K"
+    },
+    "kind": "replotted phase-boundary comparison",
+    "cited_reference_number": 11,
+    "panel": "p4-bottom",
+    "series": "boehler-unresolved",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

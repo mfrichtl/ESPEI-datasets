@@ -1,0 +1,101 @@
+{
+  "disabled": true,
+  "components": [
+    "MO"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1040.5,
+      1283.2,
+      1482.7,
+      1569.4,
+      1777.5,
+      1872.8,
+      1976.9,
+      2072.3,
+      2176.3,
+      2280.3,
+      2375.7,
+      2479.8,
+      2609.8
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MO"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        9.4994e-06
+      ],
+      [
+        9.5461e-06
+      ],
+      [
+        9.5904e-06
+      ],
+      [
+        9.616e-06
+      ],
+      [
+        9.665e-06
+      ],
+      [
+        9.693e-06
+      ],
+      [
+        9.714e-06
+      ],
+      [
+        9.7466e-06
+      ],
+      [
+        9.7816e-06
+      ],
+      [
+        9.8143e-06
+      ],
+      [
+        9.8469e-06
+      ],
+      [
+        9.8796e-06
+      ],
+      [
+        9.9286e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 15 lower, Waseda et al.",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open squares. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 78,
+    "pdf_page": 11,
+    "locator": "Fig. 15 lower, Waseda et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 144,
+    "panel": "a15-vm",
+    "series": "waseda1975",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

@@ -26,3 +26,25 @@
 - [ ] [Neumann–Tölle (1986)](https://doi.org/10.1080/01418618608244022) — Kraftmakher [421], secondary self-diffusion reanalysis for Ag, [Au](Au.md), [Cu](Cu.md#thermal-vacancies), [Ni](Ni.md#thermal-vacancies) and [Pt](Pt.md). Recover original tracer measurements and distinguish one-/two-defect fits from formation data.
 - [ ] [Glensk et al. (2015)](https://doi.org/10.1103/PhysRevLett.114.195901) — Obaied [30], primary anharmonic calculation and model comparator. Verify the vacancy-free Ag Cp terms behind Fig. 1.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated SGTE baseline. Trace shared Cp measurements in Fig. 6c.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 2: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 2: Recover unassigned, overlapping and remaining plotted series from the original lattice/expansion data. Keep evaluations and repeat panels separate.
+- [ ] E.A. Owen, E.L. Yates, Phil. Mag. 17 (1934) 113. — Lu atmospheric [13], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] W. Hume-Rothery, P.W. Reynolds, Proc. Roy. Soc. A 167 (1938) 25. — Lu atmospheric [14], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.A. Owen, E.W. Roberts, Phil. Mag. 27 (1939) 294. — Lu atmospheric [15], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] F. Foote, E.R. Jette, Phys. Rev. 58 (1940) 81. — Lu atmospheric [16], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.A. Owen, G.I. Williams, J. Sci. Instrum. 31 (1954) 49. — Lu atmospheric [17], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] A. Smakula, J. Kalnajs, Phys. Rev. 99 (1955) 1737. — Lu atmospheric [18], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] J. Spreadborough, J.W. Christian, J. Sci. Instrum. 36 (1959) 116. — Lu atmospheric [19], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] H.W. King, L.F. Vassamillet, Adv. X-ray Anal. 5 (1961) 78. — Lu atmospheric [20], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.H. Cockett, C.D. Davis, J. Iron St. Inst. 201 (1963) 110. — Lu atmospheric [21], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M.E.Straumanis, S.M.Riad, Trans.Met. Soc. AIME233 (1965) 964. — Lu atmospheric [22], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] H. Stuart, N. Ridley, J. Iron St. Inst. 204 (1966) 711. — Lu atmospheric [23], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] S.V.N. Naidu, C.R. Houska, J. Appl. Phys. 42 (1971) 4971. — Lu atmospheric [24], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M.E. Straumanis, Monatsh. Chem. 102 (1971) 1377. — Lu atmospheric [25], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] I.-K. Suh, H. Ohta, Y. Waseda, J. Mater. Sci. 23 (1988) 757. — Lu atmospheric [26], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R.O. Simmons, R.W. Balluffi, Phys. Rev. 119 (1960) 600. — Lu atmospheric [27], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 2. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 2. Source guide or evaluated comparison; trace reused inputs.

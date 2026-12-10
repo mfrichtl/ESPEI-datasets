@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      423.6,
+      543.2,
+      597.8,
+      670.7,
+      740.9,
+      805.9,
+      876.2,
+      954.2,
+      1021.8,
+      1092.1
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        7.1226e-06
+      ],
+      [
+        7.1663e-06
+      ],
+      [
+        7.1856e-06
+      ],
+      [
+        7.21e-06
+      ],
+      [
+        7.2344e-06
+      ],
+      [
+        7.2567e-06
+      ],
+      [
+        7.2771e-06
+      ],
+      [
+        7.2984e-06
+      ],
+      [
+        7.3248e-06
+      ],
+      [
+        7.3472e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 11(d), Straumanis and Kim",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open squares; do not combine with the low-temperature close-up for increased weight. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 76,
+    "pdf_page": 9,
+    "locator": "Fig. 11(d), Straumanis and Kim",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 117,
+    "panel": "a11d",
+    "series": "straumanis1969",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

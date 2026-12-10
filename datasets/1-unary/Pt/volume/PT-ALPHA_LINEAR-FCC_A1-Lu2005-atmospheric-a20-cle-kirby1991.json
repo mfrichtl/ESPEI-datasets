@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "PT"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      408.5,
+      500.0,
+      701.2,
+      804.9,
+      896.3,
+      1000.0,
+      1103.7,
+      1304.9,
+      1506.1,
+      1701.2
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "PT"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        9.18e-06
+      ],
+      [
+        9.62e-06
+      ],
+      [
+        1.009e-05
+      ],
+      [
+        1.03e-05
+      ],
+      [
+        1.059e-05
+      ],
+      [
+        1.082e-05
+      ],
+      [
+        1.118e-05
+      ],
+      [
+        1.197e-05
+      ],
+      [
+        1.279e-05
+      ],
+      [
+        1.379e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 20 upper, Kirby",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear thermal expansivity (K^-1). Plus markers. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 81,
+    "pdf_page": 14,
+    "locator": "Fig. 20 upper, Kirby",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "K^-1",
+    "kind": "evaluated expansion comparison",
+    "cited_reference_number": 182,
+    "panel": "a20-cle",
+    "series": "kirby1991",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

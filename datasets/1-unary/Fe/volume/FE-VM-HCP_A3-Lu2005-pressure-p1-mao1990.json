@@ -1,0 +1,119 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": [
+      80120000000.0,
+      101200000000.0,
+      124400000000.0,
+      157080000000.0,
+      171840000000.0,
+      192920000000.0,
+      211900000000.0,
+      239310000000.0,
+      258280000000.0,
+      277260000000.0,
+      294130000000.0,
+      303610000000.0
+    ],
+    "T": 298
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        5.292e-06
+      ]
+    ],
+    [
+      [
+        5.089e-06
+      ]
+    ],
+    [
+      [
+        4.906e-06
+      ]
+    ],
+    [
+      [
+        4.694e-06
+      ]
+    ],
+    [
+      [
+        4.627e-06
+      ]
+    ],
+    [
+      [
+        4.52e-06
+      ]
+    ],
+    [
+      [
+        4.424e-06
+      ]
+    ],
+    [
+      [
+        4.328e-06
+      ]
+    ],
+    [
+      [
+        4.251e-06
+      ]
+    ],
+    [
+      [
+        4.193e-06
+      ]
+    ],
+    [
+      [
+        4.145e-06
+      ]
+    ],
+    [
+      [
+        4.116e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 1, Mao et al. at 298 K",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized molar volume (m^3/mol). Open upright triangles; heavily overlapping low-pressure symbols omitted. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 52,
+    "pdf_page": 4,
+    "locator": "Fig. 1, Mao et al. at 298 K",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted observations",
+    "cited_reference_number": 14,
+    "panel": "p1",
+    "series": "mao1990",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

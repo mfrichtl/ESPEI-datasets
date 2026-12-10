@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "components": [
+    "MG",
+    "O"
+  ],
+  "phases": [
+    "MGO_SOLID"
+  ],
+  "output": "VOLUME_MODEL_V0",
+  "conditions": {
+    "P": 100000,
+    "T": -1
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MG",
+        "O"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.125e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Table 2, solid MgO",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Published equation-of-state parameters, with the exact temperature expressions in source.parameters_si. P=1 bar is the model reference pressure; T=-1 is an archive index, not the temperature of an observation. Disabled because these are fitted parameters and the current pycalphad pressure model is incomplete.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 53,
+    "pdf_page": 5,
+    "locator": "Table 2, solid MgO",
+    "raw_file": "source-data/Lu2005-pressure-tables-1-2.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol MgO formula units where molar",
+    "kind": "published model parameters",
+    "equations": "Section 4; Eqs. (2), (9)–(12), (19)–(20)",
+    "parameters_si": {
+      "V0": 1.125e-05,
+      "VA": "1.0356e-2 + 4.5248e-5*T + 4.23555e-10*T^2 - 4.1959e-3*ln(T) + 8.328e-13*T^3",
+      "VC": "2.5310e-6",
+      "VK": "5.9385e-12 + 7.0879e-16*T + 4.1872e-19*T^2"
+    },
+    "parameter_units": {
+      "V0": "m^3/mol",
+      "VA": "1",
+      "VC": "m^3/mol",
+      "VK": "Pa^-1"
+    }
+  }
+}

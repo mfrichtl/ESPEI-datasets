@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "components": [
+    "TI"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VOLUME_MODEL_V0",
+  "conditions": {
+    "P": 101325,
+    "T": -1
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "TI"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.05919e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Table 1, row 26",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Published fitted volume prefactor in m^3/mol, with expansivity coefficients in source.parameters_si. Atmospheric pressure indexed nominally as 1 atm. T=-1 is an archive index: no numerical reference T0 is specified for the row. Comparison only; the solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 69,
+    "pdf_page": 2,
+    "locator": "Table 1, row 26",
+    "raw_file": "source-data/Lu2005-atmospheric-table-1.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "kind": "published model parameters",
+    "equations": "Eqs. (1)–(2); Eqs. (3)–(5) for magnetic contribution where used",
+    "parameters_si": {
+      "V0": 1.05919e-05,
+      "a": 1.53848e-05,
+      "b": 1.86567e-08,
+      "c": null,
+      "d": null
+    },
+    "parameter_units": {
+      "V0": "m^3/mol",
+      "a": "K^-1",
+      "b": "K^-2",
+      "c": "K^-3",
+      "d": "K",
+      "omega": "K/Pa"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "disabled": true,
+  "components": [
+    "RU"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1767.0,
+      2279.3
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "RU"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        8.5201e-06
+      ],
+      [
+        8.7265e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 23 lower, Ross and Hume-Rothery",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Plus markers outside legend. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 83,
+    "pdf_page": 16,
+    "locator": "Fig. 23 lower, Ross and Hume-Rothery",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 86,
+    "panel": "a23-vm",
+    "series": "ross1963",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

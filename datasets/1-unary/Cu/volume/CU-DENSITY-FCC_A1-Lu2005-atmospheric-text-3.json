@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": [
+    "CU"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": 298
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CU"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        8935.5
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), §4, text row 3",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Lu et al. assessed density in the same 298 K comparison. Secondary source record for comparison. Pressure is nominal atmospheric pressure. T=-1 indicates no numeric temperature. The solver describes the archive layout only.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 75,
+    "pdf_page": 8,
+    "locator": "§4, text row 3",
+    "raw_file": "source-data/Lu2005-atmospheric-text.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "kind": "assessment evaluation",
+    "cited_reference_number": null,
+    "units": "kg/m^3",
+    "reported_uncertainty": null
+  }
+}

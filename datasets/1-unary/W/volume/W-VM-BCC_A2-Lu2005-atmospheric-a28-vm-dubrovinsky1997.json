@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "W"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1543.4,
+      2260.1,
+      2583.8,
+      2791.9,
+      2919.1,
+      3219.7,
+      3312.1,
+      3427.7,
+      3474.0,
+      3543.4
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "W"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        9.7081e-06
+      ],
+      [
+        9.8523e-06
+      ],
+      [
+        9.943e-06
+      ],
+      [
+        9.9895e-06
+      ],
+      [
+        1.00198e-05
+      ],
+      [
+        1.00988e-05
+      ],
+      [
+        1.01267e-05
+      ],
+      [
+        1.015e-05
+      ],
+      [
+        1.01779e-05
+      ],
+      [
+        1.02058e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 28 lower, Dubrovinsky and Saxena",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Isolated open triangles. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 85,
+    "pdf_page": 18,
+    "locator": "Fig. 28 lower, Dubrovinsky and Saxena",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 224,
+    "panel": "a28-vm",
+    "series": "dubrovinsky1997",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

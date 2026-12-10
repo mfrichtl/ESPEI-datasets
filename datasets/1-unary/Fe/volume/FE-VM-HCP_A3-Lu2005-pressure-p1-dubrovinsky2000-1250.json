@@ -1,0 +1,71 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": [
+      108580000000.0,
+      123340000000.0,
+      140210000000.0,
+      193980000000.0
+    ],
+    "T": 1250
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        5.128e-06
+      ]
+    ],
+    [
+      [
+        5.002e-06
+      ]
+    ],
+    [
+      [
+        4.877e-06
+      ]
+    ],
+    [
+      [
+        4.607e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 1, Dubrovinsky et al. at 1250 K",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized molar volume (m^3/mol). Open inverted triangles; ambiguous marker intersections omitted. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 52,
+    "pdf_page": 4,
+    "locator": "Fig. 1, Dubrovinsky et al. at 1250 K",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted observations",
+    "cited_reference_number": 17,
+    "panel": "p1",
+    "series": "dubrovinsky2000-1250",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

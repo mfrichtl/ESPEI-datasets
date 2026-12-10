@@ -1,0 +1,97 @@
+{
+  "disabled": true,
+  "components": [
+    "ZR"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      367.2,
+      416.9,
+      458.4,
+      527.5,
+      596.5,
+      649.1,
+      696.0,
+      743.0,
+      776.2,
+      798.3,
+      837.0,
+      850.8
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "ZR"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.40289e-05
+      ],
+      [
+        1.40523e-05
+      ],
+      [
+        1.40584e-05
+      ],
+      [
+        1.40736e-05
+      ],
+      [
+        1.4096e-05
+      ],
+      [
+        1.41174e-05
+      ],
+      [
+        1.41347e-05
+      ],
+      [
+        1.41509e-05
+      ],
+      [
+        1.41642e-05
+      ],
+      [
+        1.4155e-05
+      ],
+      [
+        1.4212e-05
+      ],
+      [
+        1.42039e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 30 center, Russell",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open triangles. The source discusses sample Hf contamination; verify batch assignments before quantitative use. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 86,
+    "pdf_page": 19,
+    "locator": "Fig. 30 center, Russell",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 231,
+    "panel": "a30-hcp",
+    "series": "russell1954",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

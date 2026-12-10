@@ -1,0 +1,121 @@
+{
+  "disabled": true,
+  "components": [
+    "V"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      396.8,
+      497.8,
+      598.8,
+      699.9,
+      800.9,
+      901.9,
+      1002.9,
+      1103.9,
+      1204.9,
+      1305.9,
+      1399.7,
+      1500.7,
+      1601.7,
+      1702.7,
+      1803.8,
+      1904.8,
+      2005.8,
+      2099.6
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "V"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        8.4162e-06
+      ],
+      [
+        8.4386e-06
+      ],
+      [
+        8.4651e-06
+      ],
+      [
+        8.4895e-06
+      ],
+      [
+        8.516e-06
+      ],
+      [
+        8.5445e-06
+      ],
+      [
+        8.571e-06
+      ],
+      [
+        8.6016e-06
+      ],
+      [
+        8.6322e-06
+      ],
+      [
+        8.6648e-06
+      ],
+      [
+        8.6974e-06
+      ],
+      [
+        8.732e-06
+      ],
+      [
+        8.7667e-06
+      ],
+      [
+        8.8033e-06
+      ],
+      [
+        8.8421e-06
+      ],
+      [
+        8.8849e-06
+      ],
+      [
+        8.9277e-06
+      ],
+      [
+        8.9745e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 27 center, Stankus",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open squares; paper reports 99.3% purity. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 85,
+    "pdf_page": 18,
+    "locator": "Fig. 27 center, Stankus",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted density-derived volume",
+    "cited_reference_number": 97,
+    "panel": "a27-vm",
+    "series": "stankus1993",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

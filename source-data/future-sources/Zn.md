@@ -19,3 +19,17 @@
 
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — DFT for metastable FCC Zn (Figs. 3b and 5b) and borrowed temperature coefficients (Table S2). Separate calculated 0 K evidence from the averaged model; no FCC vacancy-fraction measurements are identified. See [Cu–Zn](Cu-Zn.md) for the binary extrapolation.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated Zn reference. Check equilibrium HCP and metastable FCC lattice stability separately; HCP observations do not calibrate FCC vacancies.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 29: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 29: Recover unassigned, overlapping and remaining plotted series from the original lattice/expansion data. Keep evaluations and repeat panels separate.
+- [ ] E.A. Owen, E.L. Yates, Phil. Mag. 17 (1934) 113. — Lu atmospheric [13], Fig. 29. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.R. Jette, F. Foote, J. Chem. Phys. 3 (1935) 605. — Lu atmospheric [59], Fig. 29. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] P.D. Pathak, R.J. Desai, Phys. Status Solidi a 62 (1980) 625. — Lu atmospheric [67], Fig. 29. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.A. Owen, L. Pickup, I.O. Roberts, Z. Krist. A91 (1935) 70. — Lu atmospheric [169], Fig. 29. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] B. Ancker, Ann. Phys. Lpz. 12 (1953) 121. — Lu atmospheric [227], Fig. 29. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] J.R. Brown, J. Inst. Met. 83 (1955) 49. — Lu atmospheric [228], Fig. 29. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M. Current, H.M. Gilder, Phys. Rev. B 16 (1977) 2386. — Lu atmospheric [229], Fig. 29. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 29. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 29. Source guide or evaluated comparison; trace reused inputs.

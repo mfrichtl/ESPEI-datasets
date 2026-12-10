@@ -1,0 +1,73 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LINEAR_EXPANSION_PRINTED_PCT",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      399.1,
+      501.0,
+      600.6,
+      700.1,
+      797.4,
+      899.3
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        2.61
+      ],
+      [
+        5.11
+      ],
+      [
+        7.95
+      ],
+      [
+        10.8
+      ],
+      [
+        14.11
+      ],
+      [
+        17.36
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 3(c), TPRC",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear expansion (printed % scale). Open squares. Printed ordinate retained without rescaling; see audit. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 71,
+    "pdf_page": 4,
+    "locator": "Fig. 3(c), TPRC",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "printed % scale",
+    "kind": "handbook comparison",
+    "cited_reference_number": 10,
+    "panel": "a3c",
+    "series": "tprc",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

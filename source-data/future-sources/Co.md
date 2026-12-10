@@ -28,3 +28,26 @@
 - [ ] [Ding–Razumovskiy–Asta (2014)](https://doi.org/10.1016/j.actamat.2014.01.025) — [Li ref. 19](../Li2021-magnetic-vacancies.md#citation-and-overlap-audit), primary calculated magnetic effects on diffusion in Co and [Fe](Fe.md#thermal-vacancies). Trace structure, ordering and formation versus migration contributions separately for Co.
 
 - [ ] Karasev–Tsemekhman–Vaisburd (1971), *Russ. J. Phys. Chem.* **45**, 1172 (Russian original pp. 2068–2070) — [Svyazhin et al.](https://doi.org/10.1007/s11015-016-0250-6) [10], experimental vapor pressures above melting. Recover the cobalt observations and calibration; distinguish the companion [copper](Cu.md) and [iron](Fe.md#vapor-pressure) series.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 6–7: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 6–7: Recover unassigned, overlapping and remaining plotted series from the original lattice/expansion data. Keep evaluations and repeat panels separate.
+- [ ] A.F. Guillermet, Intern. J. Thermophys. 8 (1987) 481. — Lu atmospheric [4], Fig. 6–7. Source guide or evaluated comparison; trace reused inputs.
+- [ ] A.F. Guillermet, Trita-Mac-0325, Royal Institute of Technology, Sweden, 1987. — Lu atmospheric [5], Fig. 6–7. Source guide or evaluated comparison; trace reused inputs.
+- [ ] L. Marick, Phys. Rev. 49 (1936) 831. — Lu atmospheric [68], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] A. Taylor, J. Inst. Met. 77 (1950) 585. — Lu atmospheric [69], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.A. Owen, D.M. Jones, Proc. Phys. Soc. (London) 67B (1954) 456. — Lu atmospheric [70], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] I.S. Bolgov, Y.N. Smirnov, V.A. Finkel, Phys. Metals Metallogr. (translated from Fiz. Metal. Metalloved) 17 (1964) 76. — Lu atmospheric [71], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] S. Müller, P. Scholten, Z. Ang. Phys. 20 (1966) 498. — Lu atmospheric [72], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R. Kohlhaas, P. Dunner, N. Schmitz-Pranghe, Z. Ang. Phys. 23 (1967) 245. — Lu atmospheric [73], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] F. Vincent, M. Figlarz, Comptes Rendus Hebdomadaires des Seances de l’Academie des Sciences, Serie C: Sciences Chimiques 264C (1967) 1270. — Lu atmospheric [74], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.I. Kulesko, A.L. Seryugin, Phys. Metals Metallogr. (translated from Fiz. Metal. Metalloved) 26 (1968) 140. — Lu atmospheric [75], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M.P. Arbuzov, I.A. Zelenko, Phys. Metals. Metallogr. 18 (1964) 149. — Lu atmospheric [76], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] F. Richter, U. Lotter, Phys. Status Solidi 34 (1969) K149. — Lu atmospheric [77], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] T. Honma, C.M. Wayman, J. Appl. Phys. 36 (1965) 2791. — Lu atmospheric [78], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] S. Müller, Ph. Dunner, Z. Ang. Phys. 22 (1967) 403. — Lu atmospheric [79], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] F. Ono, H. Maeta, Physica B 161 (1989) 134. — Lu atmospheric [80], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 6–7. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 6–7. Source guide or evaluated comparison; trace reused inputs.
+- [ ] C.Y. Ho, Properties of Selected Ferrous Alloying Elements, Hemisphere Publishing Corporation, New York, Washington, Philadelphia, London, 1989. — Lu atmospheric [12], Fig. 6–7. Source guide or evaluated comparison; trace reused inputs.

@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      391.0,
+      451.7,
+      542.8,
+      690.2,
+      846.2,
+      924.3,
+      993.6,
+      1149.7,
+      1253.8,
+      1362.1
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "NI"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        6.6531e-06
+      ],
+      [
+        6.6714e-06
+      ],
+      [
+        6.7315e-06
+      ],
+      [
+        6.7577e-06
+      ],
+      [
+        6.81e-06
+      ],
+      [
+        6.8336e-06
+      ],
+      [
+        6.8519e-06
+      ],
+      [
+        6.9147e-06
+      ],
+      [
+        6.9565e-06
+      ],
+      [
+        7.001e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 17(c), Newkirk and Sisler",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open triangles; Lu et al. excluded this series due to recrystallization and sample purity. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 80,
+    "pdf_page": 13,
+    "locator": "Fig. 17(c), Newkirk and Sisler",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 162,
+    "panel": "a17c",
+    "series": "newkirk1958",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

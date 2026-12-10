@@ -10,3 +10,22 @@
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — Obaied [6], β-Ti vacancy model archived disabled. Table 4's fraction comes from calorimetry with an assumed vacancy-free baseline.
 - [ ] Shestopal (1965), *Sov. Phys. Solid State* **7**, 2798–2799 — Kraftmakher [168], primary modulation calorimetry. Check the β-Ti range and extrapolation in Table 4 before resolving the distinct anchor used by Obaied.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated Ti baseline in Fig. S5. Check phase range and high-temperature extrapolation before making a vacancy correction.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 26: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 26: Recover the Ti–V extrapolation separately under [Ti–V](Ti-V.md); do not substitute it for a direct pure Ti measurement.
+- [ ] N. Schmitz-Pranghe, P. Dunner, Z. Metallkd. 59 (1968) 377. — Lu atmospheric [198], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] J. Spreadborough, J.W. Christian, Proc. Phys. Soc. (London) 74 (1959) 609. — Lu atmospheric [205], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] W.T. Roberts, J. Less-Common Metals 4 (1962) 345. — Lu atmospheric [206], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R.H. Willens, Rev. Sci. Instrum. 33 (1962) 1069. — Lu atmospheric [207], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R.M. Wood, Proc. Phys. Soc. (London) 80 (1962) 783. — Lu atmospheric [208], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] H. Margolin, H. Portisch, Trans. Metall Soc. AIME 242 (1968) 1901. — Lu atmospheric [209], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R.R. Pawar, V.T. Deshpande, Acta Cryst. A24 (1968) 316. — Lu atmospheric [210], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M. Dechamps, A. Quivy, G. Baur, P. Lehr, Scr. Metall. 11 (1977) 941. — Lu atmospheric [211], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] D.S. Eppelsheimer, R.R. Penman, Nature 166 (1950) 960. — Lu atmospheric [212], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] O.N. Senkov, B.C. Chakoumakos, J.J. Jonas, F.H. Froes, Mater. Res. Bull. 36 (2001) 1431. — Lu atmospheric [213], Fig. 26. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G. Aurelio, A.F. Guillermet, G.J. Cuello, J. Campo, Metall Mater Trans. A 33A (2002) 1307. — Lu atmospheric [214], Fig. 26. Source guide or evaluated comparison; trace reused inputs.
+- [ ] L. Murray, Phase Diagrams of Binary Titanium Alloys, ASM International, Metals Park, OH, 1987. — Lu atmospheric [215], Fig. 26. Source guide or evaluated comparison; trace reused inputs.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 26. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 26. Source guide or evaluated comparison; trace reused inputs.

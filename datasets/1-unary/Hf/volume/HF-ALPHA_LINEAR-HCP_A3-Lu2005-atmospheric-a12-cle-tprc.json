@@ -1,0 +1,97 @@
+{
+  "disabled": true,
+  "components": [
+    "HF"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      98.1,
+      196.2,
+      294.4,
+      398.3,
+      496.4,
+      594.5,
+      692.6,
+      796.5,
+      894.7,
+      992.8,
+      1189.0,
+      1292.9
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "HF"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        5.32e-06
+      ],
+      [
+        5.73e-06
+      ],
+      [
+        5.96e-06
+      ],
+      [
+        6.25e-06
+      ],
+      [
+        6.43e-06
+      ],
+      [
+        6.63e-06
+      ],
+      [
+        6.83e-06
+      ],
+      [
+        7.04e-06
+      ],
+      [
+        7.21e-06
+      ],
+      [
+        7.53e-06
+      ],
+      [
+        8.14e-06
+      ],
+      [
+        8.43e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 12 upper, TPRC",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear thermal expansivity (K^-1). Open triangles; coincident markers retained once. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 77,
+    "pdf_page": 10,
+    "locator": "Fig. 12 upper, TPRC",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "K^-1",
+    "kind": "handbook comparison",
+    "cited_reference_number": 10,
+    "panel": "a12-cle",
+    "series": "tprc",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

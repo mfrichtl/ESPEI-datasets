@@ -1,0 +1,97 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LINEAR_EXPANSION",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      400.0,
+      500.0,
+      595.7,
+      695.7,
+      804.3,
+      900.0,
+      1000.0,
+      1100.0,
+      1200.0,
+      1300.0,
+      1395.7,
+      1500.0
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "NI"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        0.00147
+      ],
+      [
+        0.00293
+      ],
+      [
+        0.00448
+      ],
+      [
+        0.00602
+      ],
+      [
+        0.00781
+      ],
+      [
+        0.00944
+      ],
+      [
+        0.01115
+      ],
+      [
+        0.01302
+      ],
+      [
+        0.01481
+      ],
+      [
+        0.01669
+      ],
+      [
+        0.01856
+      ],
+      [
+        0.02067
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 17(b), TPRC",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized relative linear expansion (1). Open squares; recorded in fractional units by dividing the printed percent by 100. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 80,
+    "pdf_page": 13,
+    "locator": "Fig. 17(b), TPRC",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "1",
+    "kind": "handbook comparison",
+    "cited_reference_number": 10,
+    "panel": "a17b",
+    "series": "tprc",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

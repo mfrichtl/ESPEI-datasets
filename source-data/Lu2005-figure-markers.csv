@@ -1,0 +1,173 @@
+panel,id,structure,label,ref,kind,fixed_condition,pixels,note,X_ZR_at_pct
+p1,mao1990,hcp,Mao et al. at 298 K,14,replotted observations,298,758:333 778:354 800:373 831:395 845:402 865:413 883:423 909:433 927:441 945:447 961:452 970:455,Open upright triangles; heavily overlapping low-pressure symbols omitted.
+p1,mao1967,hcp,Mao et al. at 298 K,15,replotted observations,298,700:246 707:257 713:271,Open squares; densely overlapping markers omitted.
+p1,huang1987,hcp,Huang et al. at 298 K,16,replotted observations,298,735:304 896:427,Open diamonds; only distinct symbols.
+p1,dubrovinsky2000-298,hcp,Dubrovinsky et al. at 298 K,17,replotted observations,298,812:387 826:391 880:421 936:440,Open bowties; densely overlapping markers omitted.
+p1,funamori1996-298,hcp,Funamori et al. at 298 K,18,replotted observations,298,715:277,Plus marker distinct from the crowded cluster.
+p1,jephcoat1986,hcp,Jephcoat et al. at 298 K,19,replotted observations,298,722:292 750:325 770:348 799:371 822:384,Three-armed markers; crowded symbols omitted.
+p1,dubrovinsky2000-1250,hcp,Dubrovinsky et al. at 1250 K,17,replotted observations,1250,785:350 799:363 815:376 866:404,Open inverted triangles; ambiguous marker intersections omitted.
+p1,funamori1996-1250,hcp,Funamori et al. at 1250 K,18,replotted observations,1250,712:248,Open circle isolated from the lower-temperature series.
+p2,mao1967,bcc,Mao et al.,15,replotted observations,298,705:682 820:804 843:829 855:844 887:868 901:882 920:900,Open triangles; overlapping points omitted.
+p2,huang1987,bcc,Huang et al.,16,replotted observations,298,727:708 742:723 757:742 777:752 795:794 820:803 835:817 870:855 884:860,Open squares; intersecting symbols omitted.
+p2,dubrovinsky2000,bcc,Dubrovinsky et al.,17,replotted observations,298,746:736 764:755 856:842 908:882,Open circles; intersecting symbols omitted.
+p2,giles1971,bcc,Giles et al.,20,replotted observations,298,735:710 728:724 753:739 784:776 791:782 801:790 844:826 856:835 895:871 932:898 953:911,Open bowties; cropped points omitted.
+p2,jephcoat1986,bcc,Jephcoat et al.,19,replotted observations,298,714:709 762:766 805:818 850:870 940:900 955:932,Plus markers; any point inside the legend excluded.
+p4-top,boehler1986,liquid/fcc,Boehler liquid/fcc,21,replotted phase-boundary observations,,758:285 766:280 792:267 794:276 808:268 832:263 890:253 900:253 934:259 947:248 990:241,Open triangles; overlapping symbols omitted.
+p4-top,liu1975,liquid/fcc,Liu and Bassett liquid/fcc,22,replotted phase-boundary observations,,700:303 713:303 721:296 733:288,Open squares.
+p4-top,shen1998,liquid/hcp,Shen et al. liquid/hcp,24,replotted phase-boundary observations,,870:245 952:226,Open circles.
+p4-top,saxena1998,liquid/hcp/fcc,Saxena and Dubrovinsky liquid/hcp/fcc,25,replotted phase-boundary comparison,,861:261,Star marker at the labelled three-phase comparison.
+p4-top,yoo1995,liquid/hcp/fcc,Yoo et al. liquid/hcp/fcc,26,replotted phase-boundary comparison,,836:270,Diamond marker at the labelled three-phase comparison.
+p4-bottom,boehler-unresolved,hcp/fcc,Boehler hcp/fcc,11,replotted phase-boundary comparison,,818:707 869:667 866:655 899:622 924:614 960:582 982:569 990:560,Open bowties. The legend gives Boehler [11] but [11] is Inden; primary source unresolved.
+p4-bottom,mao1987,hcp/fcc,Mao et al. hcp/fcc,28,replotted phase-boundary observations,,825:675 902:610 937:579,Plus markers.
+p4-bottom,bundy1965-hcp-fcc,hcp/fcc,Bundy hcp/fcc,27,replotted phase-boundary observations,,773:755 795:735 803:729,Star markers.
+p4-bottom,kaufman1963,fcc/bcc,Kaufman et al. fcc/bcc,29,replotted phase-boundary comparison,,719:749 739:777,Open diamonds; source methodology to verify.
+p4-bottom,strong1973,fcc/bcc,Strong et al. fcc/bcc,23,replotted phase-boundary observations,,681:543,Inverted triangle near the top of the plot; overlapping points omitted.
+p4-bottom,bundy1965-bcc-hcp,bcc/hcp,Bundy bcc/hcp,27,replotted phase-boundary observations,,755:812 761:853,Visible diagonal crosses.
+p4-bottom,johnson1962,bcc/hcp,Johnson et al. bcc/hcp,31,replotted phase-boundary observations,,751:779 752:794 753:807 760:823 761:834 758:847 759:862,Open circles on the bcc/hcp branch; symbols at frame omitted.
+p5,sumino1983,solid MgO,Sumino et al.,32,secondary plotted comparison,100000,197:157 214:166 230:180 246:193 264:205 281:222 297:234 313:246 330:261 346:276 363:290 379:305 395:318,Open triangles. The source curve is excluded.
+p5,isaak1989,solid MgO,Isaak et al.,33,secondary plotted comparison,100000,230:176 247:188 264:201 281:215 296:228 313:243 329:256 346:271 362:285 379:300 396:315 412:330 429:344 445:360 461:374 477:388,Open circles. The source curve is excluded.
+p6,duffy1995,solid MgO,Duffy et al.,34,replotted observations,298,199:693 226:741 247:771 272:803 297:822 311:839 329:851 341:850 345:860 374:875 385:883 396:885 405:891 412:899 422:898 430:904 435:906,Open triangles; overlapping symbols omitted.
+p6,carter1971,solid MgO,Carter et al.,35,replotted observations,298,205:704 212:726 217:731 234:754 239:759 255:786 274:805 281:807 304:830 317:839,Open squares; overlapping symbols omitted.
+p6,perez-albuerne1965,solid MgO,Perez-Albuerne and Drickamer,36,replotted observations,298,188:654 190:663 193:674,Open diamonds; points at frame omitted.
+p6,mao1979,solid MgO,Mao and Bell,37,replotted observations,298,208:714 242:767 265:792 277:799 287:814,Open circles; overlapping symbols omitted.
+p6,vassilou1981,solid MgO,Vassilou and Ahrens,38,replotted observations,298,358:861 382:866 402:877,Diagonal crosses.
+p7,isaak1989,solid MgO,Isaak et al.,33,secondary plotted comparison,2000,766:373,Open triangle inside the plot; the near-zero pressure marker is clipped.
+p7,isaak1990,solid MgO,Isaak et al.,39,secondary plotted comparison,2000,698:265 716:310 766:374 848:414,Open squares; the near-zero pressure marker is clipped.
+p7,wang1995,solid MgO,Wang and Reeber,40,secondary plotted comparison,2000,699:234 716:292 848:420 906:436,Open diamonds.
+p7,chopelas1992,solid MgO,Chopelas and Boehler,41,secondary plotted comparison,2000,749:359 782:385 815:404 881:423,Plus markers.
+p7,duffy1993,solid MgO,Duffy and Ahrens,42,secondary plotted comparison,2000,962:428 972:421 983:424 1007:425,Open circles.
+a9-top,tprc,fcc,TPRC,10,handbook comparison,101325,206:445 228:409 253:386 275:368 299:354 321:337 344:317 367:294 390:268 436:206 459:184,Open upright triangles; where the two handbook markers cannot be independently resolved only the combined location is recorded here.
+a9-top,aip,fcc,AIP,11,handbook comparison,101325,218:423 241:394 436:210,Open inverted triangles; unresolved overlap with TPRC not recopied.
+a9-vm,suh1988,fcc,Suh et al.,26,replotted lattice-derived volume,101325,277:739 297:743 325:721 354:700 383:682 412:653 441:637 469:599 488:580,Open inverted triangles outside the inset.
+a9-vm,seshadri1979,fcc,Seshadri and Downie,43,replotted lattice-derived volume,101325,317:723 339:707 356:685 370:677 394:654,Star markers distinguishable from overlapping lattice series.
+a10a,tprc,bcc,TPRC,10,handbook comparison,101325,701:472 718:429 739:396 758:373 778:356 798:342 816:330 854:321 874:320 890:318,Open upright triangles; some Ho values coincide and are not independently counted.
+a10a,ho-bcc,bcc,Ho bcc,12,handbook comparison,101325,710:455 719:438 730:416 835:325,Open circles where distinguishable from triangles.
+a10a,ho-fcc,fcc,Ho fcc,12,handbook comparison,101325,890:169 894:169 932:169 970:169 980:169,Open circles on the FCC plateau.
+a10b,liu1990,fcc,Liu et al.,124,alloy extrapolation,101325,713:831,Plotted room-temperature comparison; the text value is the preferred record for lattice length.
+a10b,radcliffe1962,fcc,Radcliffe and Schatz,122,alloy extrapolation,101325,712:842,Plotted room-temperature comparison; the text value is the preferred record for lattice length.
+a10c,tprc,bcc,TPRC,10,handbook comparison,101325,712:985,Open triangle on the low-temperature BCC branch.
+a10c,watanabe1980,solid Fe unspecified,Watanabe et al.,120,replotted density observations,101325,779:1038 788:1033 803:1050 814:1054 815:1069 821:1067 831:1073 841:1079 846:1089 854:1090 860:1104 865:1098 880:1081 886:1090 891:1098 898:1108 905:1116 915:1121 921:1131 928:1134 939:1145 947:1163 956:1183 963:1192 974:1208 976:1215,Same plus marker spans multiple branches; no phase assignment inferred from calculated lines.
+a11a,basinski1955,fcc,Basinski et al.,112,replotted lattice-derived volume,101325,379:335 432:277 466:245 477:231 480:230,Open diamonds.
+a11a,goldschmidt1962,fcc,Goldschmidt,113,replotted lattice-derived volume,101325,414:309,Isolated plus.
+a11a,gorton1965,fcc,Gorton et al.,114,replotted lattice-derived volume,101325,311:408 322:402,Starbursts; BCC data from this source were excluded by Lu et al.
+a11a,kohlhaas1967,fcc,Kohlhaas et al.,73,replotted lattice-derived volume,101325,325:394 371:355 466:265,Open stars outside congested region.
+a11a,straumanis1969,fcc,Straumanis and Kim,117,replotted lattice-derived volume,101325,288:425 339:383 345:377 354:360,Open squares outside congested region.
+a11a,onink1993,fcc,Onink et al.,121,replotted lattice-derived volume,101325,250:453 255:447 268:434 277:425,Open circles visible through partial overlap; verify the pure-Fe reduction in the primary Fe–C study.
+a11b,straumanis1969,bcc,Straumanis and Kim,117,replotted lattice-derived volume,101325,720:395 726:412,Open squares.
+a11b,stuart1966,bcc,Stuart and Ridley,23,replotted lattice-derived volume,101325,754:420 883:296 909:269,Diagonal crosses distinguishable from other markers.
+a11b,ridley1968,bcc,Ridley and Stuart,116,replotted lattice-derived volume,101325,885:284,Open triangle.
+a11b,austin1934,bcc,Austin and Pierce,109,replotted lattice-derived volume,101325,937:248,Open inverted triangle.
+a11b,batchelder1954,bcc,Batchelder and Raeuchle,111,replotted lattice-derived volume,101325,778:383 880:304,Open bowties.
+a11b,owen1937,bcc,Owen and Yates,110,replotted lattice-derived volume,101325,791:368,Three-armed marker.
+a11c,basinski1955,bcc,Basinski et al.,112,replotted lattice-derived volume,101325,231:810 296:766 417:684 473:650,Open diamonds on the high-temperature BCC branch.
+a11c,kohlhaas1967,bcc,Kohlhaas et al.,73,replotted lattice-derived volume,101325,223:821 310:766 380:709 429:676,Open stars on the high-temperature BCC branch.
+a11d,gorton1965,bcc,Gorton et al.,114,replotted lattice-derived volume,101325,721:810 773:767 833:710 892:657 917:635 950:606 960:597,Starbursts; excluded from Lu et al.'s BCC assessment due to sample purity.
+a11d,kohlhaas1967,bcc,Kohlhaas et al.,73,replotted lattice-derived volume,101325,765:780 869:695,Open stars.
+a11d,straumanis1969,bcc,Straumanis and Kim,117,replotted lattice-derived volume,101325,701:833 747:790 768:771 796:747 823:723 848:701 875:681 905:660 931:634 958:612,Open squares; do not combine with the low-temperature close-up for increased weight.
+a11d,onink1993,bcc,Onink et al.,121,replotted lattice-derived volume,101325,845:716 883:678 922:643 949:619 961:605 998:565,Open circles; confirm the pure-Fe reduction in the primary Fe–C source.
+a11e,goldschmidt1962,bcc,Goldschmidt,113,replotted lattice-derived volume,101325,352:1126 375:1107 422:1067 457:1038 493:1006 519:982 538:965,Plus markers clear of the dense cluster.
+a11e,stuart1966,bcc,Stuart and Ridley,23,replotted lattice-derived volume,101325,277:1194 335:1149 401:1094 445:1049 480:1015 527:970,Diagonal crosses outside the lowest-temperature cluster.
+a11e,owen1937,bcc,Owen and Yates,110,replotted lattice-derived volume,101325,412:1055 437:1041,Isolated three-armed markers; additional values in close-up.
+a11f,basinski1955,bcc,Basinski et al.,112,replotted lattice-derived volume,101325,730:1180 772:1145 810:1115 849:1081 896:1047 937:1006 985:966 990:961,Open diamonds outside the dense cluster.
+a11f,ridley1968,bcc,Ridley and Stuart,116,replotted lattice-derived volume,101325,669:1228 698:1208 723:1190 782:1142 849:1087 868:1068 886:1049 965:983,Open triangles outside the crowded Curie region.
+a11f,fasiska1967,bcc,Fasiska and Zwell,115,replotted lattice-derived volume,101325,798:1126,Isolated double cross below Curie.
+a2-cle,tprc,fcc,TPRC,10,handbook comparison,101325,706:430 731:381 755:365 781:354 806:342 830:330 854:314 879:300 904:284 929:270 978:235,Open triangles; unresolved coincident markers only digitized once.
+a2-cle,aip,fcc,AIP,11,handbook comparison,101325,700:457 718:397 743:371 769:358 855:320 879:305 978:220,Open inverted triangles distinct from TPRC.
+a2-vm,stuart1966,fcc,Stuart and Ridley,23,replotted lattice-derived volume,101325,719:804 750:779 771:766 884:659 916:629 938:607 964:580,Open squares.
+a2-vm,hume-rothery1938,fcc,Hume-Rothery and Reynolds,14,replotted lattice-derived volume,101325,865:673 882:654 909:623 945:583 976:547,Open upright triangles distinguishable from close neighbours.
+a2-zoom,king1961,fcc,King and Vassamillet,20,replotted lattice-derived volume,101325,784:1132 792:1124,Open circles in the low-temperature panel.
+a2-zoom,stuart1966,fcc,Stuart and Ridley,23,replotted lattice-derived volume,101325,795:1163 914:1048,Open squares in the low-temperature panel; check for replot before combining with overall view.
+a3a,tprc,fcc,TPRC,10,handbook comparison,101325,230:439 262:400 299:372 334:353 369:326 404:290 438:249 473:201,Open triangles; unresolved coincident markers stored once.
+a3a,aip,fcc,AIP,11,handbook comparison,101325,212:483 247:415 282:386 404:300 438:258,Open inverted triangles apart from TPRC points.
+a3b,cornish1965,fcc,Cornish et al.,39,replotted lattice-derived volume,101325,380:682 398:661 422:645 454:601 469:584,Isolated diagonal crosses outside the room-temperature inset.
+a3c,tprc,fcc,TPRC,10,handbook comparison,101325,250:1233 294:1190 337:1141 380:1092 422:1035 466:979,Open squares. Printed ordinate retained without rescaling; see audit.
+a3c,guerard1974,fcc,von Guerard et al.,45,replotted linear expansion,101325,213:1270 240:1244 287:1195 334:1144 364:1108 386:1082 444:1005,Open inverted triangles. Printed ordinate retained without rescaling; see audit.
+a4-cle,tprc,fcc,TPRC,10,handbook comparison,101325,686:462 708:417 753:390 778:374 802:362 824:348 848:334 871:317 894:294 940:241 963:209,Open upright triangles; unresolved coincident markers stored once.
+a4-cle,aip,fcc,AIP,11,handbook comparison,101325,679:496 695:435 719:412 742:397 755:394 778:380 940:235,Open inverted triangles distinct from TPRC.
+a4-vm,suh1988,fcc,Suh et al.,26,replotted lattice-derived volume,101325,691:853 771:786 803:767 829:740 857:717 916:661 946:625 976:595 989:581,Plus markers.
+a4-vm,vermaak1968,fcc,Vermaak and Kuhlmann-Wilsdorf,57,replotted lattice-derived volume,101325,691:848 845:715 895:666 956:609,Open squares; not fitted by Lu et al. because of extrapolation from nanoscale nuclei and uncertain specimen temperature.
+a4-zoom,simmons1962,fcc,Simmons and Balluffi,51,replotted lattice-derived volume,101325,786:1128 860:1065 995:943,Open bowties. Low-temperature panel.
+a5-cle,tprc,hcp,TPRC,10,handbook comparison,101325,190:464 205:384 233:334 290:308 345:299 406:283 463:255 515:221,Open upright triangles; coincident symbols stored once.
+a5-cle,aip,hcp,AIP,11,handbook comparison,101325,218:350 262:317 320:305 376:291 463:236,Open inverted triangles.
+a5-vm,pathak1980,hcp,Pathak and Desai,67,replotted lattice-derived volume,101325,200:835 228:818 260:799 288:785 317:770 350:743 378:724 408:703 438:683 467:662 507:633,Open circles.
+a5-vm,schneider1955,hcp,Schneider and Goebel,65,replotted lattice-derived volume,101325,217:831 300:764 398:688 477:616,Open inverted triangles.
+a6-cle,owen1940,fcc,Owen and Jones,70,replotted expansion comparison,101325,720:381 738:375 755:370 772:365 789:359 807:353 825:349,Open circles at low temperatures.
+a6-cle,richter1969,fcc,Richter and Lotter,77,replotted expansion comparison,101325,829:338 849:331 867:316 886:285 899:282 915:236 929:245,Plus markers.
+a6-vm,marick1936,fcc,Marick,68,replotted lattice-derived volume,101325,725:778 772:738 794:721 830:692 868:656 913:612 916:580 921:533,Open bowties; high lattice parameters discussed separately by Lu et al.
+a6-vm,kohlhaas1967,fcc,Kohlhaas et al.,73,replotted lattice-derived volume,101325,845:728 870:710 896:690 918:657 939:632 950:619 964:598,Plus markers at high temperature.
+a7-cle,ho,hcp,Ho,12,handbook comparison,101325,706:455 727:382 749:333 770:298 790:279 814:267 835:258 879:241 922:226 965:212 973:210,Open circles.
+a7-cle,tprc,hcp,TPRC,10,handbook comparison,101325,750:320 836:237 879:220 922:211 961:202,Open triangles away from heavily overlapping symbols.
+a7-cle,aip,hcp,AIP,11,handbook comparison,101325,790:259 814:256 836:257 879:245 922:227,Open inverted triangles.
+a7-vm,kulesko1968,hcp,Kulesko and Seryugin,75,replotted lattice-derived volume,101325,727:818 782:768 851:695 990:548,Open upright triangles.
+a7-vm,ono1989,hcp,Ono and Maeta,80,replotted lattice-derived volume,101325,667:842 688:828 706:814,Open bowties at low temperatures.
+a8a,white1996,bcc,White and Andrikidis,99,replotted expansion comparison,101325,343:380 359:373 375:369 391:367 406:352 422:342 438:331 454:312 469:296 485:271 498:252,Plus markers along high-temperature portion; exclude symbols hidden by the fitted line.
+a8a,tprc,bcc,TPRC,10,handbook comparison,101325,233:439 265:417 297:402 312:396 328:391 344:386 359:382 391:374 422:364 454:346 485:329 501:320,Open upright triangles.
+a8b,stankus1993,bcc,Stankus,97,replotted density observations,101325,701:190 715:196 729:204 743:213 757:223 771:232 785:243 799:252 812:264 826:275 840:287 854:302 867:317 881:336 895:356 909:381 923:407 937:441 941:453,Open triangles; density was a comparison in the paper.
+a8b,makeev1990,bcc,Makeev and Popel,96,replotted density observations,101325,785:360 799:367 812:373 826:379 840:388 854:401 867:413 881:429 895:446 909:462 923:480,Plus markers below assessed Cr density.
+a8c,dubrovinskaia1997,bcc,Dubrovinskaia et al.,93,replotted lattice-derived volume,101325,456:657 469:647 475:632 481:610 490:584 495:561,Isolated diagonal crosses at high temperatures.
+a8d,straumanis1955,bcc,Straumanis and Weng,82,replotted lattice-derived volume,101325,694:735 707:731 720:723 735:712 748:701 762:689,Plus markers.
+a8d,gordienko1971,bcc,Gordienko and Nikolaev,91,replotted lattice-derived volume,101325,716:809 731:797 746:776 760:765 797:740 859:696 958:620,Open upright triangles; selected isolated symbols.
+a12-cle,tprc,hcp,TPRC,10,handbook comparison,101325,178:375 195:361 212:353 230:343 247:337 264:330 281:323 299:316 316:310 333:299 367:278 385:268,Open triangles; coincident markers retained once.
+a12-cle,aip,hcp,AIP,11,handbook comparison,101325,178:394 187:373 220:348,Open inverted triangles.
+a12-vm,ross1963,hcp,Ross and Hume-Rothery,86,replotted lattice-derived volume,101325,201:842 395:647 419:623 439:576 459:563 470:547,Open triangles; §4 states 3.1 at.% Zr.,3.1
+a12-vm,romans1965,hcp,Romans et al.,130,replotted lattice-derived volume,101325,268:786 336:733,Plus markers; §4 states 1.5 at.% Zr.,1.5
+a13-cle,tprc,fcc,TPRC,10,handbook comparison,101325,673:478 685:435 695:418 719:397 731:384 742:375 753:373 765:368 776:361 799:355 823:343 846:323 869:290 891:256 915:224 938:196 949:182,Open triangles digitized from identifiable points.
+a13-cle,aip,fcc,AIP,11,handbook comparison,101325,678:454 689:428 702:413 731:395 742:385 753:381 846:330 869:315,Open inverted triangles.
+a13-vm,singh1968,fcc,Singh,133,replotted lattice-derived volume,101325,732:842 750:826 767:812 785:792 805:774 822:757 843:738 860:717,Open upright triangles.
+a14-cle,tprc,hcp,TPRC,10,handbook comparison,101325,211:433 246:368 277:332 314:309 349:291 383:272 418:252 453:228 487:206,Open triangles; coincident markers retained once.
+a14-cle,aip,hcp,AIP,11,handbook comparison,101325,202:466 211:425 228:376 245:349 263:332 278:324 297:314,Open inverted triangles.
+a14-vm,raynor1939,hcp,Raynor and Hume-Rothery,136,replotted lattice-derived volume,101325,278:765 343:714 405:659 427:634 466:589,Open inverted triangles outside the inset.
+a14-vm,busk1952,hcp,Busk,139,replotted lattice-derived volume,101325,229:805 251:790 296:760,Plus markers outside the inset.
+a15-cle,tprc,bcc,TPRC,10,handbook comparison,101325,701:464 712:457 724:455 735:452 747:447 758:442 770:438 782:430 793:425 816:413 839:401 862:386 885:370 909:341 932:315 955:273 978:227 1001:171,Open triangles; coincident markers retained once.
+a15-vm,pawar1967,bcc,Pawar,142,replotted lattice-derived volume,101325,743:805 778:782,Isolated open upright triangles.
+a15-vm,waseda1975,bcc,Waseda et al.,144,replotted lattice-derived volume,101325,797:776 825:756 848:737 858:726 882:705 893:693 905:684 916:670 928:655 940:641 951:627 963:613 978:592,Open squares.
+a16-cle,tprc,bcc,TPRC,10,handbook comparison,101325,671:428 684:359 697:338 709:331 722:316 735:306 747:302 760:297 772:289 785:280 810:270 835:255 860:247 885:237 911:229 936:220 949:216,Open triangles; coincident markers retained once.
+a16-cle,aip,bcc,AIP,11,handbook comparison,101325,671:452 678:403 684:377 691:361 696:348 721:321 785:288 910:222,Open inverted triangles.
+a16-inset,smirnov1966,bcc,Smirnov and Finkel,152,replotted lattice-derived volume,101325,775:604 783:600 791:597 801:594 810:589 818:586 826:580 835:576 843:571,Open triangles. Excluded by Lu et al.; inset shows the correctly scaled ordinate.
+a17a,ho,fcc,Ho,12,handbook comparison,101325,227:482 238:431 248:408 257:393 267:382 276:375 285:370 296:361 306:350 329:303 362:331 382:319 401:308 420:296 440:282 478:254 497:240 516:225 541:209,Open circles where distinguishable; magnetic region includes overlapping series.
+a17b,tprc,fcc,TPRC,10,handbook comparison,101325,663:476 686:458 708:439 731:420 756:398 778:378 801:357 824:334 847:312 870:289 892:266 916:240,Open squares; recorded in fractional units by dividing the printed percent by 100.
+a17c,newkirk1958,fcc,Newkirk and Sisler,162,replotted lattice-derived volume,101325,230:820 244:813 265:790 299:780 335:760 353:751 369:744 405:720 429:704 454:687,Open triangles; Lu et al. excluded this series due to recrystallization and sample purity.
+a17d,newkirk1958,fcc,Newkirk and Sisler,162,replotted lattice-derived volume,101325,668:757 720:664 806:606,Open triangles in the higher-resolution panel; other points repeat Fig. 17(c).
+a17d,owen1936,fcc,Owen and Yates,160,replotted lattice-derived volume,101325,673:812 708:784 723:772 741:754 807:686 830:652 854:626 886:595 913:568 915:560,Open diamonds outside the densest overlap.
+a18-vm,schroder1972,hcp,Schröder et al.,134,replotted lattice-derived volume,101325,384:308 410:286 433:265 455:244,Plus markers outside the inset and the low-temperature cluster.
+a18-vm,owen1937,hcp,Owen and Roberts,170,replotted lattice-derived volume,101325,250:425 260:417 271:408 283:399 293:390 304:381 316:370 327:360 339:350 350:339 361:325,Open squares. The paper discusses divergent low-temperature measurements.
+a19-cle,tprc,fcc,TPRC,10,handbook comparison,101325,196:909 214:872 231:846 248:826 265:812 282:796 299:782 316:766 333:745 367:700,Open upright triangles.
+a19-cle,aip,fcc,AIP,11,handbook comparison,101325,205:893 223:872 230:866 248:849 265:830 282:817 299:801 333:774 367:744,Open inverted triangles.
+a19-vm,schroder1972,fcc,Schröder et al.,134,replotted lattice-derived volume,101325,231:1272 260:1248 284:1229 308:1210 324:1197 338:1183 355:1164 368:1155 385:1137 402:1119 418:1105 432:1092 446:1082 458:1070 470:1054,Plus markers.
+a20-cle,kirby1991,fcc,Kirby,182,evaluated expansion comparison,101325,727:368 742:353 775:337 792:330 807:320 824:312 841:300 874:273 907:245 939:211,Plus markers.
+a20-vm,waseda1975,fcc,Waseda et al.,144,replotted lattice-derived volume,101325,806:752 829:735 848:725 866:707 886:694 904:679 925:661 945:644 964:625 987:604 992:598,Open diamonds; distinguishable higher-temperature symbols.
+a21-cle,tprc,hcp,TPRC,10,handbook comparison,101325,202:382 210:380 218:373 227:374 235:368 244:359 252:358 261:353 279:346 296:331 313:319 331:306 348:293 365:276 383:258 400:245 419:230,Open triangles.
+a21-cle,aip,hcp,AIP,11,handbook comparison,101325,199:397 209:390 216:380 228:378 260:346 278:330 296:317 314:299 331:287 348:274,Open inverted triangles.
+a21-vm,wasilewski1961,hcp,Wasilewski,185,replotted lattice-derived volume,101325,226:841 257:793 279:770 310:736 362:674 400:626 431:591 446:576,Open bowties. Values above 1000 K were not fitted by Lu et al.
+a22-cle,tprc,fcc,TPRC,10,handbook comparison,101325,700:428 714:407 728:392 742:382 756:369 770:358 784:346 798:335 812:320 839:296 867:269 895:243,Open triangles; coincident markers stored once.
+a22-vm,singh1968,fcc,Singh,133,replotted lattice-derived volume,101325,731:826 745:817 759:809 773:802 787:792 805:780 819:768 833:759,Open triangles.
+a22-vm,schroder1972,fcc,Schröder et al.,134,replotted lattice-derived volume,101325,716:834 739:821 850:745 934:658,Open squares outside the inset.
+a23-cle,tprc,hcp,TPRC,10,handbook comparison,101325,172:418 184:405 198:396 210:392 223:386 236:380 249:371 261:365 274:355 287:345 313:327 338:305 364:281 390:255 415:229 440:200 465:174 473:166,Open triangles.
+a23-cle,aip,hcp,AIP,11,handbook comparison,101325,197:392 210:384 222:376 236:367 248:358 261:351,Open inverted triangles.
+a23-vm,ross1963,hcp,Ross and Hume-Rothery,86,replotted lattice-derived volume,101325,363:718 422:647,Plus markers outside legend.
+a23-vm,hall1957,hcp,Hall and Crangle,192,replotted lattice-derived volume,101325,287:785 300:774 318:761 336:749,Open inverted triangles.
+a24-cle,tprc,hcp,TPRC,10,handbook comparison,101325,724:435 746:425 767:418 788:413 809:406 830:397 850:392 872:379 912:356,Open triangles; coincident markers retained once.
+a24-cle,aip,hcp,AIP,11,handbook comparison,101325,736:429 746:429 767:424 788:417 809:407 830:400,Open inverted triangles.
+a24-vm,hajek1977,hcp,Hájek et al.,199,replotted lattice-derived volume,101325,824:753 929:701,Open squares outside inset; excluded by Lu et al.
+a24-vm,schmitz1971,hcp,Schmitz-Pranghe and Dunner,198,replotted lattice-derived volume,101325,775:817 813:793 858:774,Plus markers outside inset.
+a25-cle,tprc,bcc,TPRC,10,handbook comparison,101325,190:441 201:392 210:388 221:383 231:373 242:369 252:365 263:359 273:359 283:355 305:351 326:342 346:331 367:310 389:282 410:239 430:183,Open triangles; coincident markers retained once.
+a25-cle,aip,bcc,AIP,11,handbook comparison,101325,189:430 195:405 204:389 221:382 250:366 283:359 346:336 367:325 389:321,Open inverted triangles.
+a25-vm,amonenko1963,bcc,Amonenko et al.,202,replotted lattice-derived volume,101325,219:834 230:827 240:819 252:813 262:805 272:800 283:791 293:785 304:778 314:769 325:762 336:755 346:747 356:737 367:727 377:716 387:708 398:697 409:688 419:678 430:667 440:657 450:648 461:637 471:627 482:616 492:605 503:594 513:583,Open bowties. Disagreed with the other high-temperature data used in the assessment.
+a26-cle,tprc-hcp,hcp,TPRC hcp branch,10,handbook comparison,101325,697:458 714:387 731:357 749:337 766:325 784:312 801:303 818:296 836:291 853:285,Open triangles; shared markers digitized once.
+a26-cle,senkov2001,bcc,Senkov et al.,213,replotted expansion comparison,101325,883:230 910:230,Plus markers on the BCC side of the diagram.
+a26-hcp,willens1962,hcp,Willens et al.,207,replotted lattice-derived volume,101325,797:757 845:717 889:666 941:594,Open upright triangles.
+a26-hcp,pawar1968,hcp,Pawar and Deshpande,210,replotted lattice-derived volume,101325,730:798 745:793 762:780,Open bowties outside the inset.
+a26-bcc,schmitz1971,bcc,Schmitz-Pranghe and Dunner,198,replotted lattice-derived volume,101325,893:1091 924:1058 941:1036 957:1017 969:1002 978:992,Open inverted triangles; low-temperature alloy-extrapolated point is archived separately as a text value.
+a26-bcc,spreadborough1959,bcc,Spreadborough and Christian,205,replotted lattice-derived volume,101325,885:1098 895:1090 911:1070,Open squares.
+a27-cle,ho,bcc,Ho,12,handbook comparison,101325,178:463 186:425 194:405 202:392 210:381 218:370 226:364 241:357 257:350 273:343 289:336 305:329 321:320 337:311 353:299 369:288 384:279 400:265 416:253 432:240 448:227 464:210 480:195,Open circles.
+a27-vm,stankus1993,bcc,Stankus,97,replotted density-derived volume,101325,217:793 231:782 245:769 259:757 273:744 287:730 301:717 315:702 329:687 343:671 356:655 370:638 384:621 398:603 412:584 426:563 440:542 453:519,Open squares; paper reports 99.3% purity.
+a27-zoom,schmitz1971,bcc,Schmitz-Pranghe and Dunner,198,replotted lattice-derived volume,101325,167:1189 174:1181 181:1174 188:1164 194:1158 202:1151 211:1143 223:1131 229:1126 242:1117 257:1095 278:1072 300:1053 327:1018 360:991 386:946 422:929,Open diamonds from low-temperature panel.
+a28-cle,tprc,bcc,TPRC,10,handbook comparison,101325,677:428 689:410 703:409 712:406 730:394 746:386 764:384 781:377 798:369 816:362 833:352 850:332 868:313 885:285 902:266 920:231 937:202 954:170 971:141,Open upright triangles.
+a28-vm,dubrovinsky1997,bcc,Dubrovinsky and Saxena,224,replotted lattice-derived volume,101325,793:765 855:703 883:664 901:644 912:631 938:597 946:585 956:575 960:563 966:551,Isolated open triangles.
+a29-cle,tprc,hcp,TPRC,10,handbook comparison,101325,200:467 221:347 264:288 305:269 351:248 394:232 437:220 475:216,Marker series belongs to Zn as indicated by plot title and §4; the caption mistakenly reads Zr.
+a29-cle,aip,hcp,AIP,11,handbook comparison,101325,209:386 242:309 286:278 329:264 352:258 394:245 437:215,Open inverted triangles.
+a29-vm,pathak1980,hcp,Pathak and Desai,67,replotted lattice-derived volume,101325,228:844 269:802 311:758 353:714 394:668 436:619 477:570 516:519,Open circles outside inset.
+a30-cle,aip-hcp,hcp,AIP hcp branch,11,handbook comparison,101325,688:442 698:397 721:372 733:359 747:350 761:341 775:336 789:327 816:316,Open inverted triangles; restricted to the HCP side.
+a30-cle,tprc-bcc,bcc,TPRC bcc branch,10,handbook comparison,101325,835:277 845:272 872:262 899:239 927:211,Open upright triangles on the BCC side.
+a30-hcp,russell1954,hcp,Russell,231,replotted lattice-derived volume,101325,738:781 756:758 771:752 796:737 821:715 840:694 857:677 874:661 886:648 894:657 908:601 913:609,Open triangles. The source discusses sample Hf contamination; verify batch assignments before quantitative use.
+a30-bcc,heiming1991,bcc,Heiming et al.,235,replotted lattice-derived volume,101325,840:1080 847:1067 855:1050 866:1027 880:1014 894:1019 900:999 906:1014 927:985,Open upright triangles.

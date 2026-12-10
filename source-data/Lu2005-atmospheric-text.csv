@@ -1,0 +1,12 @@
+row,printed_page,system,structure,property,value,uncertainty,units,T_K,source_reference,kind,context
+1,75,Cu,fcc,density,8.9314,0.0002,g/cm^3,298,107,reported measurement,Straumanis and Yu; measured density
+2,75,Cu,fcc,density,8.9316,,g/cm^3,298,107,derived from measurement,Same source as row 1; calculated from X-ray lattice parameters
+3,75,Cu,fcc,density,8.9355,,g/cm^3,298,,assessment evaluation,Lu et al. assessed density in the same 298 K comparison
+4,77,Fe,fcc,cubic lattice parameter,3.569,,angstrom,293,122,alloy extrapolation,Fe–C and Fe–N lattice parameters extrapolated to pure Fe
+5,77,Fe,fcc,cubic lattice parameter,3.573,,angstrom,,123,alloy extrapolation,From equilibrium austenite in Fe–C alloys; numerical temperature not stated here
+6,77,Fe,fcc,cubic lattice parameter,3.555,,angstrom,,123,alloy extrapolation,From retained austenite in Fe–C alloys; affected by transformation strain; numerical temperature not stated here
+7,78,Fe,fcc,cubic lattice parameter,3.573,,angstrom,,124,alloy extrapolation,Fe–Mn extrapolation; room temperature not specified numerically here
+8,78,Fe,fcc,cubic lattice parameter,3.5729,,angstrom,298,125,alloy extrapolation,Fe–Mn extrapolation
+9,79,Nb,bcc,cubic lattice parameter,3.3000,0.0003,angstrom,,157,selected evaluation,Room temperature not specified numerically here; Grad et al. selected a low value to limit interstitial bias
+10,83,Ti,hcp,density,4500,,kg/m^3,,10,handbook comparison,TPRC density in the room-temperature discussion; numerical temperature not stated here
+11,83,Ti,bcc,cubic lattice parameter,3.282,0.002,angstrom,,214,alloy extrapolation,Neutron diffraction of quenched Ti–V alloys extrapolated to pure Ti; room temperature not specified numerically here

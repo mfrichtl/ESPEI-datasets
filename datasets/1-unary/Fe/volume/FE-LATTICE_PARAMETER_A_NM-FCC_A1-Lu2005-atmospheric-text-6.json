@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LATTICE_PARAMETER_A_NM",
+  "conditions": {
+    "P": 101325,
+    "T": -1
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        0.3555
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), §4, text row 6",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "From retained austenite in Fe–C alloys; affected by transformation strain; numerical temperature not stated here. Secondary source record for comparison. Pressure is nominal atmospheric pressure. T=-1 indicates no numeric temperature. The solver describes the archive layout only.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 77,
+    "pdf_page": 10,
+    "locator": "§4, text row 6",
+    "raw_file": "source-data/Lu2005-atmospheric-text.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "kind": "alloy extrapolation",
+    "cited_reference_number": 123,
+    "units": "nm",
+    "reported_uncertainty": null
+  }
+}

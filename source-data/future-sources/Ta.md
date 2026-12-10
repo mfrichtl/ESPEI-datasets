@@ -15,3 +15,19 @@
 - [ ] [MacDonald–Shukla (1985)](https://doi.org/10.1103/PhysRevB.32.4961) — Kraftmakher [402], BCC Ta baseline comparator. See the related [W](W.md#thermal-vacancies) curve lineage.
 
 - [ ] [Maier–Peo–Saile–Schaefer–Seeger (1979), *Philos. Mag. A* **40**, 701–728](https://doi.org/10.1080/01418617908234869) — primary high-temperature positron study cited by [De Schepper, Appendix A, ref. 45](../DeSchepper1983-iron-vacancies.md#citation-and-overlap-audit). Recover Ta signal and reduction; the repeated trapping prefactor does not independently measure formation entropy.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 25: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 25: Recover unassigned, overlapping and remaining plotted series from the original lattice/expansion data. Keep evaluations and repeat panels separate.
+- [ ] J.W. Edwards, R. Speiser, H.L. Johnston, J. Appl. Phys. 22 (1951) 424. — Lu atmospheric [141], Fig. 25. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y. Waseda, K. Hirata, M. Ohtani, High Temp.- High Press. 7 (1975) 221. — Lu atmospheric [144], Fig. 25. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] A.P. Miiller, A. Cezairliyan, Int. J. Thermophys. 12 (1991) 643. — Lu atmospheric [148], Fig. 25. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] P. Reiter, E. Kaschnitz, Int. J. Thermophys. 23 (2002) 1327. — Lu atmospheric [149], Fig. 25. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] K. Wang, R.R. Reeber, Mater. Sci. Eng. R23 (1998) 101. — Lu atmospheric [150], Fig. 25. Source guide or evaluated comparison; trace reused inputs.
+- [ ] Y.M. Smirnov, V.A. Finkel’, Sov. Phys. JETP 22 (1966) 750. — Lu atmospheric [152], Fig. 25. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] V.M. Vasyutinski, B.M. Vasyutinskij, G.N. Kartmazov, J.N. Smirnov, V.A. Finkel’, Phys. Metals Metallogr. 15 (1963) 102. — Lu atmospheric [202], Fig. 25. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M.H. Mueller, Scr. Metall. 11 (1977) 693. — Lu atmospheric [203], Fig. 25. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] A.P. Miiller, A. Cezairliyan, Int. J. Thermophys. 13 (1982) 259. — Lu atmospheric [204], Fig. 25. Potential primary evidence; check specimen, units and overlap before use. Lu reports the same data in [148].
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 25. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 25. Source guide or evaluated comparison; trace reused inputs.

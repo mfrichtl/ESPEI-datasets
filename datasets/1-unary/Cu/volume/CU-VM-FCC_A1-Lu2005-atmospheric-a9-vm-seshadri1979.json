@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "components": [
+    "CU"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      746.1,
+      822.6,
+      881.7,
+      930.4,
+      1013.9
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CU"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        7.2765e-06
+      ],
+      [
+        7.3092e-06
+      ],
+      [
+        7.3541e-06
+      ],
+      [
+        7.3704e-06
+      ],
+      [
+        7.4173e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 9 lower, Seshadri and Downie",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Star markers distinguishable from overlapping lattice series. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 75,
+    "pdf_page": 8,
+    "locator": "Fig. 9 lower, Seshadri and Downie",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 43,
+    "panel": "a9-vm",
+    "series": "seshadri1979",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

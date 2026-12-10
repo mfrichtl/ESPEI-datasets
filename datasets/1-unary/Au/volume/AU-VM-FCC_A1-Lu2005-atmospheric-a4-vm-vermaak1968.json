@@ -1,0 +1,65 @@
+{
+  "disabled": true,
+  "components": [
+    "AU"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      296.8,
+      829.4,
+      1002.3,
+      1213.3
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AU"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.01822e-05
+      ],
+      [
+        1.0452e-05
+      ],
+      [
+        1.05514e-05
+      ],
+      [
+        1.06671e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 4 center, Vermaak and Kuhlmann-Wilsdorf",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open squares; not fitted by Lu et al. because of extrapolation from nanoscale nuclei and uncertain specimen temperature. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 71,
+    "pdf_page": 4,
+    "locator": "Fig. 4 center, Vermaak and Kuhlmann-Wilsdorf",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 57,
+    "panel": "a4-vm",
+    "series": "vermaak1968",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

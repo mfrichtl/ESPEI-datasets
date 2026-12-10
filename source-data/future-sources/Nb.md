@@ -16,3 +16,22 @@
 - [ ] [MacDonald–Shukla (1985)](https://doi.org/10.1103/PhysRevB.32.4961) — Kraftmakher [402], BCC Nb baseline comparator. See the related [W](W.md#thermal-vacancies) curve lineage.
 
 - [ ] [Maier–Peo–Saile–Schaefer–Seeger (1979), *Philos. Mag. A* **40**, 701–728](https://doi.org/10.1080/01418617908234869) — primary high-temperature positron study cited by [De Schepper, Appendix A, ref. 45](../DeSchepper1983-iron-vacancies.md#citation-and-overlap-audit). Recover Nb signal and reduction; the repeated trapping prefactor does not independently measure formation entropy.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 16: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 16: Check the decimal scale of the Fig. 16 overview against the inset and the underlying lattice tables.
+- [ ] J.W. Edwards, R. Speiser, H.L. Johnston, J. Appl. Phys. 22 (1951) 424. — Lu atmospheric [141], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] A.P. Miiller, A. Cezairliyan, Int. J. Thermophys. 12 (1991) 643. — Lu atmospheric [148], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] K. Wang, R.R. Reeber, Mater. Sci. Eng. R23 (1998) 101. — Lu atmospheric [150], Fig. 16. Source guide or evaluated comparison; trace reused inputs.
+- [ ] H.J. Goldschmidt, J. Iron St. Inst. 194 (1960) 169. — Lu atmospheric [151], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.M. Smirnov, V.A. Finkel’, Sov. Phys. JETP 22 (1966) 750. — Lu atmospheric [152], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] B.M. Vasyutinski, G.N. Vasyutinski, Y.M. Smirnov, V.A. Finkel’, Phys. Metals Metallogr. 21 (1966) 134. — Lu atmospheric [153], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] M.E. Straumanis, S. Zyszczynski, J. Appl. Cryst. 3 (1970) 1. — Lu atmospheric [154], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R. Roberge, J. Less-Common Metals 40 (1975) 161. — Lu atmospheric [155], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] A. Pialoux, M.L. Joyeux, G. Cizeron, J. Less-Common Metals 87 (1982) 1. — Lu atmospheric [156], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.B. Grad, J.J. Pieres, A.F. Guillermet, G.J. Cuello, R.E. Mayer, J.R. Granada, Z. Metallkd. 86 (1995) 395. — Lu atmospheric [157], Fig. 16. Source guide or evaluated comparison; trace reused inputs.
+- [ ] F. Righini, R.B. Roberts, A. Rosso, High Temp. - High Press. 18 (1986) 573. — Lu atmospheric [158], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] P.-F. Paradis, T. Ishikawa, S. Yoda, J. Mater. Sci. 36 (2001) 5125. — Lu atmospheric [159], Fig. 16. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 16. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 16. Source guide or evaluated comparison; trace reused inputs.

@@ -1,0 +1,117 @@
+{
+  "disabled": true,
+  "components": [
+    "TA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      105.1,
+      210.2,
+      296.2,
+      401.3,
+      496.8,
+      601.9,
+      697.5,
+      802.5,
+      898.1,
+      993.6,
+      1203.8,
+      1404.5,
+      1595.5,
+      1796.2,
+      2006.4,
+      2207.0,
+      2398.1
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "TA"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        4.86e-06
+      ],
+      [
+        6.28e-06
+      ],
+      [
+        6.39e-06
+      ],
+      [
+        6.54e-06
+      ],
+      [
+        6.83e-06
+      ],
+      [
+        6.95e-06
+      ],
+      [
+        7.06e-06
+      ],
+      [
+        7.24e-06
+      ],
+      [
+        7.24e-06
+      ],
+      [
+        7.35e-06
+      ],
+      [
+        7.47e-06
+      ],
+      [
+        7.73e-06
+      ],
+      [
+        8.05e-06
+      ],
+      [
+        8.66e-06
+      ],
+      [
+        9.47e-06
+      ],
+      [
+        1.072e-05
+      ],
+      [
+        1.235e-05
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 25 upper, TPRC",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized linear thermal expansivity (K^-1). Open triangles; coincident markers retained once. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 84,
+    "pdf_page": 17,
+    "locator": "Fig. 25 upper, TPRC",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "K^-1",
+    "kind": "handbook comparison",
+    "cited_reference_number": 10,
+    "panel": "a25-cle",
+    "series": "tprc",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

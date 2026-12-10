@@ -1,0 +1,71 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": [
+      3770000000.0,
+      4860000000.0,
+      10460000000.0,
+      13620000000.0
+    ],
+    "T": 298
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        6.933e-06
+      ]
+    ],
+    [
+      [
+        6.893e-06
+      ]
+    ],
+    [
+      [
+        6.708e-06
+      ]
+    ],
+    [
+      [
+        6.623e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 2, Dubrovinsky et al.",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized molar volume (m^3/mol). Open circles; intersecting symbols omitted. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 52,
+    "pdf_page": 4,
+    "locator": "Fig. 2, Dubrovinsky et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted observations",
+    "cited_reference_number": 17,
+    "panel": "p2",
+    "series": "dubrovinsky2000",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

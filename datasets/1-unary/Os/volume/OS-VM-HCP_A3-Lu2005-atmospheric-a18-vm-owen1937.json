@@ -1,0 +1,93 @@
+{
+  "disabled": true,
+  "components": [
+    "OS"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      382.7,
+      427.0,
+      475.7,
+      528.8,
+      573.0,
+      621.7,
+      674.8,
+      723.5,
+      776.5,
+      825.2,
+      873.9
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "OS"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        8.4364e-06
+      ],
+      [
+        8.4423e-06
+      ],
+      [
+        8.4489e-06
+      ],
+      [
+        8.4555e-06
+      ],
+      [
+        8.4621e-06
+      ],
+      [
+        8.4688e-06
+      ],
+      [
+        8.4768e-06
+      ],
+      [
+        8.4842e-06
+      ],
+      [
+        8.4915e-06
+      ],
+      [
+        8.4996e-06
+      ],
+      [
+        8.5099e-06
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 18, Owen and Roberts",
+  "bibtex": "LuSellebySundman2005Volume",
+  "comments": "Digitized molar volume (m^3/mol). Open squares. The paper discusses divergent low-temperature measurements. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.05.001",
+    "snapshot_sha256": "d02a81320c6d63c539879ea5760d1d4872fb09883920c71fa88f6092e01c0572",
+    "printed_page": 81,
+    "pdf_page": 14,
+    "locator": "Fig. 18, Owen and Roberts",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol atoms where molar",
+    "units": "m^3/mol",
+    "kind": "replotted lattice-derived volume",
+    "cited_reference_number": 170,
+    "panel": "a18-vm",
+    "series": "owen1937",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}

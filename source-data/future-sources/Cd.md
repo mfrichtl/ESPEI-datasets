@@ -31,3 +31,19 @@
 - [ ] [Feder–Nowick (1972)](https://doi.org/10.1103/PhysRevB.5.1244) — Kraftmakher [207] and [Herlach ref. 18](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary \(a,c\) differential dilatometry and X-ray expansion. Trace sample pairing, axial-ratio use, and absolute vacancy extrapolation separately from Janot–George.
 - [ ] [Nowick–Feder (1972), Part I](https://doi.org/10.1103/PhysRevB.5.1238) — Kraftmakher [198], model companion to the primary Cd expansion data in Part II. Verify directional and dislocation-climb assumptions before reducing defect concentration.
 - [ ] [Seeger (1991)](https://doi.org/10.1080/01418619108213945) — Kraftmakher [367], secondary review of HCP vacancy evidence in Cd and [Zn](Zn.md). Crosswalk the two Table 6 dilation series and distinguish the quenched-density result from equilibrium data.
+
+## Lu–Selleby–Sundman volume and pressure sources
+
+- [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 5: archived the verified parameter and/or selected comparison scope.
+- [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 5: Recover unassigned, overlapping and remaining plotted series from the original lattice/expansion data. Keep evaluations and repeat panels separate.
+- [ ] E.R. Jette, F. Foote, J. Chem. Phys. 3 (1935) 605. — Lu atmospheric [59], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] G.F. Kossolapov, A.K. Trapesnikov, Z. Krist. A 91 (1935) 410. — Lu atmospheric [60], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.A. Owen, E.W. Roberts, Phil. Mag. 22 (1936) 290. — Lu atmospheric [61], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] E.A. Owen, J. Rogers, J.C. Guthrie, J. Inst. Met. 65 (1939) 457. — Lu atmospheric [62], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] S.S. Lu, Y.L. Chang, Proc. Phys. Soc. 53 (1941) 517. — Lu atmospheric [63], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] D.A. Edwards, W.E. Wallace, R.S. Craig, J. Amer. Chem. Soc. 74 (1952) 5256. — Lu atmospheric [64], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] A. Schneider, G. Heymer, Z. Anorg. Chem. 286 (1956) 118. — Lu atmospheric [65], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] R. Feder, A.S. Nowick, Phys. Rev. B 5 (1972) 1244. — Lu atmospheric [66], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] P.D. Pathak, R.J. Desai, Phys. Status Solidi a 62 (1980) 625. — Lu atmospheric [67], Fig. 5. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 5. Source guide or evaluated comparison; trace reused inputs.
+- [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 5. Source guide or evaluated comparison; trace reused inputs.

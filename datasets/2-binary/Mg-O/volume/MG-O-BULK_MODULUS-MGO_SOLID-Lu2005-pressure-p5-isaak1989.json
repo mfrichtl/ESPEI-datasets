@@ -1,0 +1,116 @@
+{
+  "disabled": true,
+  "components": [
+    "MG",
+    "O"
+  ],
+  "phases": [
+    "MGO_SOLID"
+  ],
+  "output": "BULK_MODULUS",
+  "conditions": {
+    "P": 100000,
+    "T": [
+      297.9,
+      401.2,
+      504.6,
+      607.9,
+      699.1,
+      802.4,
+      899.7,
+      1003.0,
+      1100.3,
+      1203.6,
+      1307.0,
+      1404.3,
+      1507.6,
+      1604.9,
+      1702.1,
+      1799.4
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "MG",
+        "O"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        161400000000.0
+      ],
+      [
+        158900000000.0
+      ],
+      [
+        156100000000.0
+      ],
+      [
+        153200000000.0
+      ],
+      [
+        150400000000.0
+      ],
+      [
+        147300000000.0
+      ],
+      [
+        144500000000.0
+      ],
+      [
+        141300000000.0
+      ],
+      [
+        138400000000.0
+      ],
+      [
+        135200000000.0
+      ],
+      [
+        132000000000.0
+      ],
+      [
+        128900000000.0
+      ],
+      [
+        125900000000.0
+      ],
+      [
+        122500000000.0
+      ],
+      [
+        119600000000.0
+      ],
+      [
+        116600000000.0
+      ]
+    ]
+  ],
+  "reference": "Lu, Selleby and Sundman (2005), Fig. 5, Isaak et al.",
+  "bibtex": "LuSellebySundman2005Pressure",
+  "comments": "Digitized bulk modulus (Pa). Open circles. The source curve is excluded. Disabled secondary comparison; ESPEI cannot use this property in the present fitting workflow. The solver supplies only the archive array layout.",
+  "source": {
+    "doi": "10.1016/j.calphad.2005.04.001",
+    "snapshot_sha256": "29cce0dab307ad68f6f3262f39247c8677b930c83154f3451f11f55dbf5f6d8b",
+    "printed_page": 54,
+    "pdf_page": 6,
+    "locator": "Fig. 5, Isaak et al.",
+    "raw_file": "source-data/Lu2005-figure-markers.csv",
+    "audit": "source-data/Lu2005-volume.md",
+    "basis": "per mol MgO formula units where molar",
+    "units": "Pa",
+    "kind": "secondary plotted comparison",
+    "cited_reference_number": 33,
+    "panel": "p5",
+    "series": "isaak1989",
+    "calibration": "source-data/Lu2005-figure-axes.csv"
+  }
+}
