@@ -1,0 +1,63 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "CEMENTITE_D011"
+  ],
+  "output": "CARBON_SELF_DIFFUSIVITY",
+  "conditions": {
+    "P": -1,
+    "T": [
+      1138.15,
+      723.15
+    ]
+  },
+  "reference": "Schneider and Inden (2007), Introduction, refs. [7–10]; reused in Fig. 11",
+  "bibtex": "SchneiderInden2007",
+  "comments": "The first value is Schneider and Inden's conversion of Hillert and Sharp's activity diffusion coefficient; the second is the approximate range quoted for the Simkovich group. Disabled shared literature data. P=-1 indexes unreported pressure.",
+  "source": {
+    "doi": "10.1016/j.calphad.2006.07.008",
+    "snapshot_sha256": "cf8335e32ca9d5678ae9e108de407882345332e202a0a835d168081e45882ba9",
+    "printed_page": 141,
+    "pdf_page": 1,
+    "locator": "Introduction, refs. [7–10]; reused in Fig. 11",
+    "kind": "secondary literature comparison",
+    "units": "m^2/s",
+    "audit": "source-data/Schneider2007-carbides.md",
+    "as_printed": {
+      "Hillert_Sharp": {
+        "D_C_star_cm2_s": 1.27e-10,
+        "activity_coefficient_g_cm_s": 5e-11
+      },
+      "Simkovich_group": {
+        "approximate_D_C_star_cm2_s": 2e-15
+      }
+    }
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      3,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "C"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        1.27e-14
+      ],
+      [
+        2e-19
+      ]
+    ]
+  ]
+}

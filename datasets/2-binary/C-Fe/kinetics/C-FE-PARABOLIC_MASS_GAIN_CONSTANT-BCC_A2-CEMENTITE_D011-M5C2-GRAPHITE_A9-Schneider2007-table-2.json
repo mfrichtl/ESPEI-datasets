@@ -1,0 +1,213 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2",
+    "CEMENTITE_D011",
+    "M5C2",
+    "GRAPHITE_A9"
+  ],
+  "output": "PARABOLIC_MASS_GAIN_CONSTANT",
+  "conditions": {
+    "P": -1,
+    "T": [
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15
+    ],
+    "X_C": [
+      -1
+    ]
+  },
+  "reference": "Schneider and Inden (2007), Table 2",
+  "bibtex": "SchneiderInden2007",
+  "comments": "Different runs may share the same gas activity. See row-level XRD and conditions; phase names list the study scope, not an assemblage per run. Disabled kinetics. P=-1 indexes unreported pressure. X_C=-1 is a shape index; no homogeneous phase composition is assigned.",
+  "source": {
+    "doi": "10.1016/j.calphad.2006.07.008",
+    "snapshot_sha256": "cf8335e32ca9d5678ae9e108de407882345332e202a0a835d168081e45882ba9",
+    "printed_page": 142,
+    "pdf_page": 2,
+    "locator": "Table 2",
+    "kind": "derived growth constant from thermogravimetric observations",
+    "units": "kg^2/(m^4 s)",
+    "audit": "source-data/Schneider2007-carbides.md",
+    "values_axis": "sample order, not a temperature series",
+    "activity_reference": "graphite",
+    "raw_file": "source-data/Schneider2007-table-2.csv",
+    "sample_assays": "source-data/Schneider2007-table-1.csv",
+    "runs": [
+      {
+        "sample": "1",
+        "material": "VI 2",
+        "a_C": "7",
+        "ln_a_C": "1.95",
+        "H2S_ppm": "0.03",
+        "elapsed_h": "120",
+        "k_p_g2_cm-4_s-1": "3.65e-15",
+        "XRD_as_printed": "No XRD performed"
+      },
+      {
+        "sample": "2",
+        "material": "VI 2",
+        "a_C": "12",
+        "ln_a_C": "2.48",
+        "H2S_ppm": "0",
+        "elapsed_h": "90",
+        "k_p_g2_cm-4_s-1": "2.64e-14",
+        "XRD_as_printed": "No XRD performed"
+      },
+      {
+        "sample": "3",
+        "material": "VI 2",
+        "a_C": "12",
+        "ln_a_C": "2.48",
+        "H2S_ppm": "0",
+        "elapsed_h": "48",
+        "k_p_g2_cm-4_s-1": "4.68e-14",
+        "XRD_as_printed": "No XRD performed"
+      },
+      {
+        "sample": "4",
+        "material": "VI 2",
+        "a_C": "20",
+        "ln_a_C": "3.00",
+        "H2S_ppm": "0.03",
+        "elapsed_h": "48",
+        "k_p_g2_cm-4_s-1": "5.25e-14",
+        "XRD_as_printed": "No XRD performed"
+      },
+      {
+        "sample": "5",
+        "material": "VI 2",
+        "a_C": "31",
+        "ln_a_C": "3.43",
+        "H2S_ppm": "0",
+        "elapsed_h": "20",
+        "k_p_g2_cm-4_s-1": "8.13e-14",
+        "XRD_as_printed": "α-Fe + Fe3C + graphite"
+      },
+      {
+        "sample": "6",
+        "material": "VI 1",
+        "a_C": "100",
+        "ln_a_C": "4.61",
+        "H2S_ppm": "0",
+        "elapsed_h": "48",
+        "k_p_g2_cm-4_s-1": "9.91e-14",
+        "XRD_as_printed": "α-Fe + Fe3C + graphite"
+      },
+      {
+        "sample": "7",
+        "material": "VI 1",
+        "a_C": "100",
+        "ln_a_C": "4.61",
+        "H2S_ppm": "0.03",
+        "elapsed_h": "98",
+        "k_p_g2_cm-4_s-1": "8.82e-14",
+        "XRD_as_printed": "α-Fe + Fe3C + (graphite)"
+      },
+      {
+        "sample": "8",
+        "material": "ZR-Fe",
+        "a_C": "300",
+        "ln_a_C": "5.70",
+        "H2S_ppm": "0.2",
+        "elapsed_h": "90",
+        "k_p_g2_cm-4_s-1": "3.84e-14",
+        "XRD_as_printed": "α-Fe + Fe3C + Fe5C2"
+      },
+      {
+        "sample": "9",
+        "material": "VI 1",
+        "a_C": "1000",
+        "ln_a_C": "6.91",
+        "H2S_ppm": "0.3",
+        "elapsed_h": "70",
+        "k_p_g2_cm-4_s-1": "1.19e-13",
+        "XRD_as_printed": "α-Fe + Fe3C + Fe5C2 + (graphite)"
+      },
+      {
+        "sample": "10",
+        "material": "VI 1",
+        "a_C": "1000",
+        "ln_a_C": "6.91",
+        "H2S_ppm": "0.5",
+        "elapsed_h": "140",
+        "k_p_g2_cm-4_s-1": "1.37e-13",
+        "XRD_as_printed": "α-Fe + Fe3C + Fe5C2 + graphite"
+      },
+      {
+        "sample": "11",
+        "material": "VI 1",
+        "a_C": "3600",
+        "ln_a_C": "8.19",
+        "H2S_ppm": "3",
+        "elapsed_h": "45",
+        "k_p_g2_cm-4_s-1": "2.01e-13",
+        "XRD_as_printed": "α-Fe + Fe3C + Fe5C2"
+      },
+      {
+        "sample": "12",
+        "material": "VI 1",
+        "a_C": "4580",
+        "ln_a_C": "8.43",
+        "H2S_ppm": "6",
+        "elapsed_h": "150",
+        "k_p_g2_cm-4_s-1": "2.08e-13",
+        "XRD_as_printed": "α-Fe + Fe3C + Fe5C2"
+      }
+    ]
+  },
+  "values": [
+    [
+      [
+        3.65e-13
+      ],
+      [
+        2.64e-12
+      ],
+      [
+        4.68e-12
+      ],
+      [
+        5.25e-12
+      ],
+      [
+        8.13e-12
+      ],
+      [
+        9.91e-12
+      ],
+      [
+        8.82e-12
+      ],
+      [
+        3.84e-12
+      ],
+      [
+        1.19e-11
+      ],
+      [
+        1.37e-11
+      ],
+      [
+        2.01e-11
+      ],
+      [
+        2.08e-11
+      ]
+    ]
+  ]
+}

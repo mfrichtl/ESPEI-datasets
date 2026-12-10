@@ -12,3 +12,4 @@
 - [x] [Okamoto et al. (1982/1983), Table 1](Al-C-Fe-Mn-P-S-Si.md) — 0.003–0.005 wt% bulk S in the nominally binary EPMA specimens. No phase-specific S assay or isolated sulfur additions.
 
 - [ ] [Kitchener–Bockris–Spratt (1952), *Trans. Faraday Soc.* **48**, 608–617](https://doi.org/10.1039/TF9524800608) — Benz–Elliott [26], Chipman [31], and Mori (1963) [16]. Recover primary sulfur-bearing liquid assays and distinguish them from Mori's Fig. 13/Table 8 equation reduction. Verify the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) independently.
+- [ ] Schneider et al. (1998), *Mater. Corros.* **49**, 336–339, and Schneider et al. (2000), *Steel Res.* **71**, 179–184 — [Schneider–Inden (2007)](../Schneider2007-carbides.md#source-and-overlap-follow-up) [21,23], sources for sulfur effects in carburizing gases and carbide-growth kinetics. Trace shared Fe–C runs; gas H₂S levels do not give solid sulfur contents or ternary equilibrium boundaries.

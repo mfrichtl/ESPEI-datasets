@@ -1,0 +1,13 @@
+sample,material,a_C,ln_a_C,H2S_ppm,elapsed_h,k_p_g2_cm-4_s-1,XRD_as_printed
+1,VI 2,7,1.95,0.03,120,3.65e-15,No XRD performed
+2,VI 2,12,2.48,0,90,2.64e-14,No XRD performed
+3,VI 2,12,2.48,0,48,4.68e-14,No XRD performed
+4,VI 2,20,3.00,0.03,48,5.25e-14,No XRD performed
+5,VI 2,31,3.43,0,20,8.13e-14,α-Fe + Fe3C + graphite
+6,VI 1,100,4.61,0,48,9.91e-14,α-Fe + Fe3C + graphite
+7,VI 1,100,4.61,0.03,98,8.82e-14,α-Fe + Fe3C + (graphite)
+8,ZR-Fe,300,5.70,0.2,90,3.84e-14,α-Fe + Fe3C + Fe5C2
+9,VI 1,1000,6.91,0.3,70,1.19e-13,α-Fe + Fe3C + Fe5C2 + (graphite)
+10,VI 1,1000,6.91,0.5,140,1.37e-13,α-Fe + Fe3C + Fe5C2 + graphite
+11,VI 1,3600,8.19,3,45,2.01e-13,α-Fe + Fe3C + Fe5C2
+12,VI 1,4580,8.43,6,150,2.08e-13,α-Fe + Fe3C + Fe5C2

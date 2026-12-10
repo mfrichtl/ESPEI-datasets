@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "CEMENTITE_D011"
+  ],
+  "output": "CARBON_DIFFUSION_ARRHENIUS_Q",
+  "conditions": {
+    "P": -1,
+    "T": -1
+  },
+  "reference": "Schneider and Inden (2007), Eq. (8), discussion pp. 146–147",
+  "bibtex": "SchneiderInden2007",
+  "comments": "T=-1 indexes a model coefficient, not an evaluation condition. Fit through related Table 3 and literature evidence. Disabled model comparison. P=-1 indexes unreported pressure.",
+  "source": {
+    "doi": "10.1016/j.calphad.2006.07.008",
+    "snapshot_sha256": "cf8335e32ca9d5678ae9e108de407882345332e202a0a835d168081e45882ba9",
+    "printed_page": 147,
+    "pdf_page": 7,
+    "locator": "Eq. (8), discussion pp. 146–147",
+    "kind": "published Arrhenius reduction",
+    "units": "J/mol",
+    "audit": "source-data/Schneider2007-carbides.md",
+    "prefactor_m2_s": 1.8e-06,
+    "alternate_two_point_Q_J_mol": 146600,
+    "two_point_prefactor": null
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      3,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "C"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        172800
+      ]
+    ]
+  ]
+}

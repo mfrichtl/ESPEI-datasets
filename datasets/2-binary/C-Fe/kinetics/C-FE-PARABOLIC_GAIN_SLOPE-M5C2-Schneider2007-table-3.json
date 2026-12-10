@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "M5C2"
+  ],
+  "output": "PARABOLIC_GAIN_SLOPE",
+  "conditions": {
+    "P": -1,
+    "T": 773.15,
+    "X_C": [
+      0.2857142857142857
+    ]
+  },
+  "reference": "Schneider and Inden (2007), Table 3, Fe5C2",
+  "bibtex": "SchneiderInden2007",
+  "comments": "Slope with respect to ln of graphite-referenced gas activity. Derived from the Table 2 growth series, not an independent experiment. Disabled. P=-1 indexes unreported pressure.",
+  "source": {
+    "doi": "10.1016/j.calphad.2006.07.008",
+    "snapshot_sha256": "cf8335e32ca9d5678ae9e108de407882345332e202a0a835d168081e45882ba9",
+    "printed_page": 146,
+    "pdf_page": 6,
+    "locator": "Table 3, Fe5C2",
+    "kind": "author regression of kinetic observations",
+    "units": "kg^2/(m^4 s)",
+    "audit": "source-data/Schneider2007-carbides.md",
+    "raw_file": "source-data/Schneider2007-table-3.csv",
+    "as_printed": {
+      "formula": "Fe5C2",
+      "phase": "M5C2",
+      "VM_cm3_mol_atoms": "5.70",
+      "x_C": "0.2857",
+      "dk_p_dln_a_C_g2_cm-4_s-1": "6.142e-14",
+      "D_C_star_cm2_s": "8.50e-14"
+    },
+    "composition_basis": "nominal stoichiometry"
+  },
+  "values": [
+    [
+      [
+        6.142e-12
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2",
+    "CEMENTITE_D011",
+    "M5C2",
+    "GRAPHITE_A9"
+  ],
+  "output": "MASS_GAIN_PER_AREA",
+  "conditions": {
+    "P": -1,
+    "T": [
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15,
+      773.15
+    ],
+    "X_C": [
+      -1
+    ]
+  },
+  "reference": "Schneider and Inden (2007), Fig. 3, a_C=1000, H2S=0.1 ppm",
+  "bibtex": "SchneiderInden2007",
+  "comments": "Samples along the displayed trace, not raw time-series acquisition points. Detected phases and deposit contributions are not resolved pointwise. Disabled. P=-1 indexes unreported pressure. X_C=-1 is a shape index; no homogeneous phase composition is assigned.",
+  "source": {
+    "doi": "10.1016/j.calphad.2006.07.008",
+    "snapshot_sha256": "cf8335e32ca9d5678ae9e108de407882345332e202a0a835d168081e45882ba9",
+    "printed_page": 143,
+    "pdf_page": 3,
+    "locator": "Fig. 3, a_C=1000, H2S=0.1 ppm",
+    "kind": "digitized kinetic trace replotted from ref. [21]",
+    "units": "kg/m^2",
+    "audit": "source-data/Schneider2007-carbides.md",
+    "values_axis": "elapsed time in source.elapsed_s, not temperature",
+    "elapsed_s": [
+      15738,
+      19672,
+      21639,
+      23607,
+      25574,
+      27541,
+      29508,
+      31475,
+      33443
+    ],
+    "activity_reference": "graphite",
+    "a_C": 1000.0,
+    "H2S_ppm": 0.1,
+    "possible_table_2_sample": null,
+    "raw_file": "source-data/Schneider2007-traces.csv",
+    "image_index": 5
+  },
+  "values": [
+    [
+      [
+        0.000733696
+      ],
+      [
+        0.00154891
+      ],
+      [
+        0.00236413
+      ],
+      [
+        0.00380435
+      ],
+      [
+        0.00480978
+      ],
+      [
+        0.00605978
+      ],
+      [
+        0.00725543
+      ],
+      [
+        0.00826087
+      ],
+      [
+        0.00942935
+      ]
+    ]
+  ]
+}

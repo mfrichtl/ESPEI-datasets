@@ -243,7 +243,7 @@ for the independent FCC assessment.
 
 ## Transition carbides and tempering (separate from the solution fits)
 
-- [ ] [Schneider–Inden (2001)](https://doi.org/10.1002/srin.200100158) — Naraghi [97]; audit the separate 773 K χ carburization constraint without reusing Browning as new evidence.
+- [ ] [Schneider–Inden (2001)](https://doi.org/10.1002/srin.200100158) — Naraghi [97] and [Schneider–Inden (2007)](../Schneider2007-carbides.md#source-and-overlap-follow-up) [25]; check whether the 773 K χ threshold and Fig. 4(b) specimen were reused. Audit separate constraints without reusing Browning as new evidence.
 - [ ] [Nagakura et al. (1983)](https://doi.org/10.1007/BF02670441) — Naraghi's adopted kinetic constraints; recover original phases, times and compositions before use; check links to the same group's later TEM.
 - [ ] [Ma et al. (1983)](https://doi.org/10.1007/BF02659852) — Bhadeshia Table 3 [18]; audit χ versus χ+θ assignments at finite tempering times, distinguishing TEM and Mössbauer results.
 - [ ] [Nakamura–Mikami–Nagakura (1985)](https://doi.org/10.2320/matertrans1960.26.876) — Bhadeshia Table 3 [19]; trace χ-to-θ evidence and overlap with Nagakura (1983).
@@ -258,7 +258,7 @@ for the independent FCC assessment.
 - [ ] [Fang–van Huis–Zandbergen (2011)](https://doi.org/10.1016/j.scriptamat.2010.08.048) — Bhadeshia Table 2 [12]; audit χ, η and θ static energies, structure, reference and basis; check shared calculations with Fang et al. (2010).
 - [ ] [Fang et al. (2010)](https://doi.org/10.1103/PhysRevLett.105.055503) — Bhadeshia [17]; check finite-T magnetic/vibrational contributions and the comparison basis behind the quoted crossing, not a measured invariant.
 - [ ] [Hofer–Cohn–Peebles (1949)](../Browning1950-cementite.md#citation-audit) — Browning [18]; distinguish the historical carbide forms before identifying the archived “Fe₂C.”
-- [ ] [Hägg (1934), powder diffraction of a new iron carbide](https://doi.org/10.1524/zkri.1934.89.1.92) — Okamoto [34Häg1]; compare with Browning [2b] and verify the specimen/indexing before reassigning the historical “Fe₂C” to χ-Fe₅C₂.
+- [ ] [Hägg (1934), powder diffraction of a new iron carbide](https://doi.org/10.1524/zkri.1934.89.1.92) — Okamoto [34Häg1] and Schneider–Inden [26]; compare with Browning [2b] and verify the specimen/indexing before reassigning the historical “Fe₂C” to χ-Fe₅C₂.
 - [ ] Senateur–Fruchart (1963), *Comptes rendus* **256**, 3114–3117 — Okamoto [63Sen], monoclinic χ lattice parameters and cementite comparison. Check the specimen and setting against the 1962 and 1967 reports and [66Jac].
 - [ ] [Jack–Wild (1966), *Nature* **212**, 248–250](https://doi.org/10.1038/212248b0) — Okamoto [66Jac], χ-carbide lattice and identification. Check for corrections or common evidence with Duggin–Hofer's companion discussion on p. 248 before comparing to Senateur.
 - [ ] Hofer (1966), U.S. Bureau of Mines Bulletin 631, *Nature of the Carbides of Iron* — Okamoto [66Hof], carbide structure and magnetic transition source. Separate original runs from the Cohn–Hofer and Hofer–Cohn–Peebles studies and resolve phase identity before reusing Curie temperatures.
@@ -394,7 +394,14 @@ for the independent FCC assessment.
 
 ### Carbide and Fe–C solution volumes
 
-- [ ] [Schneider–Inden (2007)](https://doi.org/10.1016/j.calphad.2006.07.008) — legacy `mf-volume.tdb` reference `07SCH` for the cementite `*:VA` and Hägg `FE:C` constants. Full text still needed to verify the original numerical source, basis and conditions; distinct from Schneider–Inden (2001).
+- [x] [Schneider–Inden (2007)](../Schneider2007-carbides.md) — legacy `mf-volume.tdb` source `07SCH`. Table 3 confirms both carbide volumes per mole of atoms, derived from Pearson crystal data without stated volume conditions. Disabled volume and kinetic records archived.
+- [ ] *Pearson's Handbook of Lattice Spacings* (2004) — Schneider–Inden [32], secondary crystal data behind Table 3. Identify the exact edition and entries, indexed cells, formula counts, underlying diffraction studies and measurement temperatures.
+- [ ] Hillert–Sharp (1953), *Jernkont. Ann.* **137**, 785–790 — Schneider–Inden [7], primary cementite diffusion study. Recover the activity convention and validate the activity-to-self-diffusivity conversion.
+- [ ] Ozturk–Fearing–Ruth–Simkovich (1982), *Metall. Trans. A* **13**, 1871–1873; (1984), *Solid State Ionics* **12**, 145–151; and Simkovich (1989), *Selected Topics in High Temperature Chemistry*, pp. 331–351 — Schneider–Inden [8–10]. Establish the overlap among cementite growth runs, the microstructure and any graphite interference before accepting a diffusivity or activation energy.
+- [ ] Schneider–Inden–Grabke (2000), *Interface Controlled Materials (EUROMAT 99)*, pp. 30–37 — Schneider–Inden [11], earlier publication of part of their diffusion study. Check run overlap before ingesting.
+- [ ] Schneider et al. (1998), *Mater. Corros.* **49**, 336–339 — Schneider–Inden [21], source of the Fig. 1 and 3 replots. Recover original thermogravimetry and distinguish reused runs; see [C–Fe–S](C-Fe-S.md).
+- [ ] Schneider et al. (2000), *Steel Res.* **71**, 179–184 — Schneider–Inden [23], related carbide-growth and sulfur study; check the specimen, times, graphite and shared curves. See [C–Fe–S](C-Fe-S.md).
+- [ ] Hillert–Höglund–Ågren (2005), *J. Appl. Phys.* **98**, 053511 — Schneider–Inden [27], secondary diffusion reanalysis. Reconcile the concentration/activity definitions and distinguish reused data from new measurements.
 - [ ] [Wood et al. (2004)](https://discovery.ucl.ac.uk/id/eprint/8923/1/8923.pdf) — primary cementite neutron diffraction across its magnetic transition; retain the axes and separate the volume fit from the observations.
 - [ ] [du Plessis et al. (2011)](https://doi.org/10.1107/S0909049510048958) — primary synchrotron diffraction of Hägg carbide; check the cell setting, formula count and phase purity.
 - [ ] [Onink et al. (1993)](https://repository.tudelft.nl/record/uuid:2c2306e8-8159-40a3-aeac-077b283f6510) — primary ferrite/austenite neutron diffraction; distinguish phase composition from bulk assay in two-phase samples.
