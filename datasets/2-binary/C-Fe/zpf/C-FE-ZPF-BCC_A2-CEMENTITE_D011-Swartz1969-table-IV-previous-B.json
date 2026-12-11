@@ -1,0 +1,34 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "reference": "Swartz (1969), Table IV, p. 1090 (PDF p. 8)",
+    "bibtex": "Swartz1969",
+    "comments": "Smoothed Swartz (1967) B-specimen reanalysis using k=1.07 wt% and the same anchor. Comparison only; no additional measured tie lines.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "Table IV, p. 1090 (PDF p. 8)",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "units": "K, mol C/mol atoms",
+        "raw_file": "source-data/Swartz1969-table-IV.csv",
+        "conversion": "w_C = wt ppm C / 1e6; X_C = (w_C/12.011)/((w_C/12.011)+(1-w_C)/55.845).",
+        "pressure": "Nominal indexing pressure; this is a curve comparison."
+    },
+    "disabled": true,
+    "conditions": {"P": 101325, "T": [1000.0, 952.38, 909.09, 869.57, 833.33, 800.0, 769.23, 740.74, 714.29, 689.66, 666.67]},
+    "broadcast_conditions": false,
+    "values": [
+        [["BCC_A2", ["C"], [0.0010127826192401694]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0006459511503988847]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0004276093221141994]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0002882030429010644]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00019757259454856787]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0001348208823230275]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [9.530737299813055e-05]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [6.648420830541569e-05]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [4.649318293049655e-05]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [3.2545584362499824e-05]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [2.3711947307764442e-05]], ["CEMENTITE_D011", ["C"], [null]]]
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "ACR_C",
+    "reference": "Swartz (1969), Table II, p. 1086 (PDF p. 4), treatment 10; Table II combustion assay, nominal single-phase alpha ferrite",
+    "bibtex": "Swartz1969",
+    "comments": "Graphite-referenced activity in nominal binary ferrite. Graphite-supersaturated ferrite; use a single-phase BCC calculation.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "Table II, p. 1086 (PDF p. 4), treatment 10; Table II combustion assay, nominal single-phase alpha ferrite",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "raw_treatments": "source-data/Swartz1969-table-II.csv",
+        "raw_peaks": null,
+        "treatment": {
+            "treatment": "10",
+            "T_C": "589",
+            "time_h": "21.7",
+            "inlet_gases": "CO2/H2/Ar",
+            "flow_1_1e_minus2_ml_s": "13.0",
+            "flow_2_1e_minus2_ml_s": "57.8",
+            "flow_3_1e_minus2_ml_s": "73.4",
+            "activity_times_1000": "1676",
+            "combustion_wt_ppm": "44",
+            "phase": "alpha",
+            "note": "Fig. 9 ascending branch"
+        },
+        "observations": [
+            {
+                "carbon_wt_ppm": 44.0
+            }
+        ],
+        "pressure": "Furnace gas at atmospheric pressure. No run-resolved barometry; use nominal 101325 Pa.",
+        "composition_conversion": "w_C = wt ppm C / 1e6; X_C = (w_C/12.011)/((w_C/12.011)+(1-w_C)/55.845).",
+        "activity_conversion": "Use the printed 10^3 a_C divided by 1000; no new gas calculation.",
+        "gas_reference": "Wagman1945",
+        "common_snoek_calibration": null
+    },
+    "conditions": {"P": 101325, "T": 862.15, "X_C": [0.00020454462539332136]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 862.15, "X_C": 1.0}},
+    "values": [
+        [[1.676]]
+    ]
+}

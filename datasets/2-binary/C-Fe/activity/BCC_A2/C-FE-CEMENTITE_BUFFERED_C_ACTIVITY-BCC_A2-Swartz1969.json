@@ -1,0 +1,31 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "CEMENTITE_BUFFERED_C_ACTIVITY",
+    "reference": "Swartz (1969), Figs. 9–10 and text, pp. 1088–1089 (PDF pp. 6–7)",
+    "bibtex": "Swartz1969",
+    "comments": "Authors' estimates at the metastable alpha/cementite boundary. No separate homogeneous composition for these gas estimates; overlaps the Table II/III observations and Fig. 11 squares. X_C=-1 indexes an unassigned homogeneous composition.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "Figs. 9–10 and text, pp. 1088–1089 (PDF pp. 6–7)",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "units": "dimensionless, graphite-relative",
+        "reported_plus_minus": [
+            0.1,
+            0.1,
+            0.4
+        ],
+        "method_order": [
+            "Fig. 9 combustion",
+            "Fig. 9 Snoek/combustion",
+            "Fig. 10 Snoek plateau extrapolation"
+        ],
+        "pressure": "Furnace gas at atmospheric pressure. No run-resolved barometry; use nominal 101325 Pa."
+    },
+    "disabled": true,
+    "conditions": {"P": 101325, "T": [862.15, 862.15, 754.15], "X_C": [-1]},
+    "values": [
+        [[1.8], [1.9], [4.9]]
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "COMBUSTION_C_TOTAL",
+    "reference": "Swartz (1969), Table II, p. 1086 (PDF p. 4); treatments 34–35 discussed on p. 1088 (PDF p. 6)",
+    "bibtex": "Swartz1969",
+    "comments": "Bulk carbon including traps or precipitates where present. At 802 °C the 68 wt ppm rod was previously treated in delta, and the 46 wt ppm rod was fresh. X_C=-1 indexes an unassigned homogeneous composition.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "Table II, p. 1086 (PDF p. 4); treatments 34–35 discussed on p. 1088 (PDF p. 6)",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "raw_table": "source-data/Swartz1969-table-II.csv",
+        "units": "wt ppm C",
+        "treatment_order": [
+            10,
+            12,
+            13,
+            14,
+            17,
+            18,
+            19,
+            21,
+            23,
+            24,
+            27,
+            30,
+            32,
+            34,
+            35,
+            35,
+            41
+        ],
+        "pressure": "Furnace gas at atmospheric pressure. No run-resolved barometry; use nominal 101325 Pa."
+    },
+    "disabled": true,
+    "conditions": {"P": 101325, "T": [862.15, 862.15, 862.15, 862.15, 916.15, 862.15, 1701.15, 900.15, 1708.15, 1706.15, 1688.15, 965.15, 989.65, 1695.15, 1075.15, 1075.15, 998.15], "X_C": [-1]},
+    "values": [
+        [[44.0], [55.0], [96.0], [36.0], [66.0], [66.0], [40.5], [17.0], [78.0], [18.5], [52.0], [101.0], [108.5], [57.0], [68.0], [46.0], [127.0]]
+    ]
+}

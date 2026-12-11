@@ -1,0 +1,24 @@
+constituent,iron_I,iron_II,iron_III,units
+Fe,99.9,99.999,99.7,pct
+C,,,2900,atom ppm
+N,,,40,atom ppm
+O,260,,,atom ppm
+Al,,<70,<40,atom ppm
+Si,120,<60,62,atom ppm
+P,,1.5,40,atom ppm
+S,,3,40,atom ppm
+Na,,4,,atom ppm
+K,,0.6,,atom ppm
+Mg,,10,,atom ppm
+Ca,,3,,atom ppm
+Ti,,0.25,<60,atom ppm
+V,40,0.25,<60,atom ppm
+Cr,20,4,60,atom ppm
+Mn,10,6,60,atom ppm
+Co,100,2,,atom ppm
+Ni,230,10,240,atom ppm
+Cu,,0.6,<50,atom ppm
+Zn,,0.2,,atom ppm
+Nb,,<0.15,<30,atom ppm
+Mo,60,<1.2,<30,atom ppm
+W,60,<1.5,<30,atom ppm

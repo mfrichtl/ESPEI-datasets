@@ -9,7 +9,8 @@
 - [ ] [Rist–Chipman (1956)](https://doi.org/10.1051/metal/195653100796) — Mori (1968) [8], \(p_{\rm CO}^2/p_{\rm CO_2}=1.6\times10^4\) atm over graphite at 1550 °C. Trace the thermodynamic source and temperature range before using beyond this one documented calibration; [the Fe–C measurements](C-Fe.md#high-temperature-and-invariant-checks) are separate.
 - [ ] Richardson (1953), *JISI* **175**, 33–51 — Mori (1968) [18], secondary graphite gas reference for the Marshall–Chipman replot. Trace the underlying calibration before comparing with NBS and Rist–Chipman; Mori did not use it for their own gas series.
 - [ ] JSPS Committee 19 (1960), recommended equilibrium values for C–CO₂–CO and C–O–CO — Mori (1968) [2]. Recover report and reference conventions; used for starting estimates in Mori, not their Table 3 graphite denominator. See [C–Fe–O](C-Fe-O.md#open).
-- [ ] [Wagman et al. (1945), Table 11](../Wagman1945-smith-graphite-calibration.md) — evaluated equilibrium nodes are archived; separate the underlying primary experiments before assigning any independent calibration weights.
+- [ ] [Wagman et al. (1945), Table 11](../Wagman1945-smith-graphite-calibration.md) — evaluated equilibrium nodes are archived; separate the underlying primary experiments before assigning any independent calibration weights. [Swartz (1969), ref. 6](../Swartz1969-carbon-solubility.md#activity-reduction) uses this lineage but prints his own reduced activities through 1435 °C; trace his above-table extension separately from Ban-ya's calibration gap.
+- [ ] [Darken–Gurry (1945)](https://doi.org/10.1021/ja01224a050) — Swartz (1969) [7], water-gas reaction and gas bookkeeping, not a second Swartz gas calibration. Verify the expression used with inlet CO₂/H₂ and transfer only appropriate reference or primary evidence.
 
 ## Ingested (scoped)
 

@@ -1,0 +1,42 @@
+treatment,T_C,time_h,inlet_gases,flow_1_1e_minus2_ml_s,flow_2_1e_minus2_ml_s,flow_3_1e_minus2_ml_s,activity_times_1000,combustion_wt_ppm,phase,note
+1,892,7,CO2/H2/Ar,18.65,45.6,115.6,6.25,,alpha,
+2,891,4,CO2/H2/Ar,11.69,58.08,325,4.37,,alpha,
+3,526,23,CO2/H2/Ar,5.372,41.33,327,2217,,alpha,Uncatalyzed; author excludes
+4,727,9,CO2/H2/Ar,12.81,41.33,202.6,45.7,,alpha,
+5,627,44,CO2/H2/Ar,11.19,53.02,328,257,,alpha,
+6,527,28,CO2/H2/Ar,5.441,31.7,327,1800,,alpha,Cobalt strips installed before this treatment (footnote a)
+7,574.5,22.5,CO2/H2/Ar,5.40,31.33,328,527,,alpha,
+8,795,27,CO2/H2/Ar,12.95,57.65,206.2,21.8^5,,alpha,
+9,672,21.7,CO2/H2/Ar,12.86,57.38,319,116,,alpha,
+10,589,21.7,CO2/H2/Ar,13.0,57.8,73.4,1676,44,alpha,Fig. 9 ascending branch
+11,525.4,24.3,CO2/H2/Ar,1.738,15.63,329,1200,,alpha,
+12,589,33,CO2/H2/Ar,13.01,57.83,65.5,1782,55,alpha,Near cementite break in Fig. 9
+13,589,43,CO2/H2/Ar,13.02,57.84,57.5,1892,96,alpha,Over cited cementite boundary (footnote b)
+14,589,24,CO2/H2/Ar,13.00,57.78,131.2,1201,36,alpha,
+15,879,5.5,CO2/H2/Ar,12.96,57.68,170,8.05,,alpha,Possible low battery; no author correction for treatments 15–21
+16,699,24,CO2/H2/Ar,2.134,21.26,132,78.8,,alpha,
+17,643,23.5,CO2/H2/Ar,12.94,50.49,0,1064,66,alpha,Fig. 9 lower panel
+18,589,31.5,CO2/H2/Ar,13.00,57.92,57.3,1877,66,alpha,Over cited cementite boundary (footnote b)
+19,1428,4.3,CO/CO2/Ar,142.7,24.15,0,0.634,40.5,delta,Total carbon only
+20,883,5,CO/CO2/Ar,29.3,9.15,0,16.2,,alpha,
+21,627,31.2,CO/CO2/Ar,8.75,3.96,330,281,17,alpha,
+22,626,23.8,CO2/H2/Ar,10.22,44.91,294,243,,alpha,Batteries replaced before this treatment
+23,1435,4.2,CO/CO2/Ar,158,16.7,0,1.017,78,delta,Total carbon only
+24,1433,,CO/CO2/Ar,81.3,14.23,56.0,0.369,18.5,delta,
+25,839,,CO/CO2/Ar,28.2,5.73,214.5,35.35,,alpha,
+26,784.5,,CO/CO2/Ar,13.5,3.67,328.5,23.9,,alpha,
+27,1415,,CO/CO2/Ar,206.7,25.75,0,0.969,52,delta,
+28,796,1.8,CO/CO2/Ar,15.37,3.267,328,27.8,,alpha,
+29,746,,CO/CO2/Ar,16.44,3.30,219.5,124,,alpha,
+30,692,15,CO2/H2,46.35,327,,521,101,alpha,
+31,619,31.5,CH4/H2,4.46,59.7,,239,,alpha,No solid assay tabulated
+32,716.5,44.6,CH4/H2,4.49,59.9,,690,108.5,alpha,
+33,481,309,CH4/H2,41.9,21.8,,1850,,alpha,Below the source's metastable cementite threshold
+34,1422,3,CO/CO2/Ar,204.7,23.6,0,1.01,57,delta,Separate quenched rod; p. 1088
+35,802,15,CO/CO2/Ar,29.55,5.83,140,,68;46,alpha,Previously delta-treated rod then fresh rod; no tabulated activity
+36,727,23.7,CO/CO2/Ar,29.6,5.83,78.0,696,,alpha,
+37,729,10.8,CO/CO2/Ar,29.2,5.65,310,213,,alpha,Prose assigns ~130 wt ppm preparation to this run; unresolved
+38,709,16,CO/CO2/Ar,29.5,5.56,312,330,,alpha,
+39,625,28.7,CO/CO2/Ar,9.8,4.3,314,351,,alpha,
+40,626.5,21.7,CO/CO2/Ar,10.1,4.315,319,356,,alpha,
+41,725,16,CO/CO2/Ar,29.0,5.85,78.0,670,127,alpha,

@@ -1,0 +1,59 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "reference": "Swartz (1969), Fig. 11, p. 1090 (PDF p. 8), with methods on p. 1084 (PDF p. 2)",
+    "bibtex": "Swartz1969",
+    "comments": "Graphite suppressed. Ferrite endpoint from a digitized plotted average; cementite endpoint unmeasured. Held: internal self-stressed precipitates do not define a stress-free solvus.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "Fig. 11, p. 1090 (PDF p. 8), with methods on p. 1084 (PDF p. 2)",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "units": "K, mol C/mol atoms",
+        "raw_file": "source-data/Swartz1969-fig-11.csv",
+        "pixel_points": [
+            {
+                "series": "internal",
+                "x_px": "328",
+                "y_px": "333",
+                "reported_T_C": ""
+            },
+            {
+                "series": "internal",
+                "x_px": "456",
+                "y_px": "422",
+                "reported_T_C": ""
+            },
+            {
+                "series": "internal",
+                "x_px": "706",
+                "y_px": "594",
+                "reported_T_C": ""
+            },
+            {
+                "series": "internal",
+                "x_px": "883",
+                "y_px": "708",
+                "reported_T_C": ""
+            }
+        ],
+        "digitized_wt_ppm_C": [
+            98.0,
+            56.0,
+            19.0,
+            9.5
+        ],
+        "conversion": "w_C = wt ppm C / 1e6; X_C = (w_C/12.011)/((w_C/12.011)+(1-w_C)/55.845).",
+        "pressure": "Internal aging in evacuated capsules, pressure at T not reported; 101325 Pa is nominal."
+    },
+    "disabled": true,
+    "conditions": {"P": 101325, "T": [907.0, 847.0, 751.0, 695.0]},
+    "broadcast_conditions": false,
+    "values": [
+        [["BCC_A2", ["C"], [0.0004554869161833794]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00026031812472383374]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [8.833414630418675e-05]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [4.416860437742564e-05]], ["CEMENTITE_D011", ["C"], [null]]]
+    ]
+}

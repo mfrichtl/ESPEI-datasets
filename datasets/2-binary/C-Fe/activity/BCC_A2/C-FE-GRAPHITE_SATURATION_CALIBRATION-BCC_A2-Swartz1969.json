@@ -1,0 +1,26 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "GRAPHITE_SATURATION_CALIBRATION",
+    "reference": "Swartz (1969), p. 1087 (PDF p. 5), Eq. (12) and calibration text",
+    "bibtex": "Swartz1969",
+    "comments": "Author's shared Snoek calibration, based on present and earlier combustion evidence. X_C=-1 indexes an unassigned homogeneous composition.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "p. 1087 (PDF p. 5), Eq. (12) and calibration text",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "units": "wt ppm C at unit graphite activity",
+        "pressure": "Furnace gas at atmospheric pressure. No run-resolved barometry; use nominal 101325 Pa.",
+        "activity_equation": "ln(a_C at 0.01 wt% C) = 24000/(R*T) - 12.72, R in cal/(mol K).",
+        "equation_reference_wt_pct_C": 0.01,
+        "equation_enthalpy_cal_per_mol_C": 24000,
+        "equation_log_activity_intercept": -12.72,
+        "heat_of_solution_reported_spread_cal_per_mol_C": 500
+    },
+    "disabled": true,
+    "conditions": {"P": 101325, "T": [1000], "X_C": [-1]},
+    "values": [
+        [[190]]
+    ]
+}

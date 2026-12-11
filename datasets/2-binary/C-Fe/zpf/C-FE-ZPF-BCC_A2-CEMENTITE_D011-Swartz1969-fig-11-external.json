@@ -1,0 +1,43 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "reference": "Swartz (1969), Fig. 11, p. 1090 (PDF p. 8), with methods on p. 1084 (PDF p. 2)",
+    "bibtex": "Swartz1969",
+    "comments": "Graphite suppressed. Ferrite endpoint from a digitized plotted average; cementite endpoint unmeasured. External cementite buffered by iron III milling chips.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "Fig. 11, p. 1090 (PDF p. 8), with methods on p. 1084 (PDF p. 2)",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "units": "K, mol C/mol atoms",
+        "raw_file": "source-data/Swartz1969-fig-11.csv",
+        "pixel_points": [
+            {
+                "series": "external",
+                "x_px": "515",
+                "y_px": "481",
+                "reported_T_C": "550"
+            },
+            {
+                "series": "external",
+                "x_px": "637",
+                "y_px": "564",
+                "reported_T_C": "500"
+            }
+        ],
+        "digitized_wt_ppm_C": [
+            39.0,
+            23.0
+        ],
+        "conversion": "w_C = wt ppm C / 1e6; X_C = (w_C/12.011)/((w_C/12.011)+(1-w_C)/55.845).",
+        "pressure": "Capsule sealed with 250 torr H2; pressure at equilibration T not reported. 101325 Pa is nominal."
+    },
+    "disabled": false,
+    "conditions": {"P": 101325, "T": [823.15, 773.15]},
+    "broadcast_conditions": false,
+    "values": [
+        [["BCC_A2", ["C"], [0.00018130422576905652]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00010692924784423029]], ["CEMENTITE_D011", ["C"], [null]]]
+    ]
+}

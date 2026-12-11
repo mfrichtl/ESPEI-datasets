@@ -8,6 +8,7 @@
 - [ ] Lagerberg–Josefsson (1955), *Acta Metall.* **3**, 236–244 — Okamoto [55Lag], potential independent ferrite N observations. Verify grain size, interstitial assay and phase assignment, distinguishing the [binary Fe–C](C-Fe.md#ferrite-and-gas-reference-checks) and any codoped specimens.
 - [ ] [Jack (1950)](https://doi.org/10.1107/S0365110X50001075) — Okamoto [50Jac], separate Fe–N structural evidence. Verify preparation, ordered phases and cell indexing before comparison with the Fe–C transient-carbide discussion.
 - [ ] Dijkstra (1949), *Trans. AIME* **185**, 252–260 — Okamoto [49Dij], precipitation in Fe with N and C. Separate binary-N, [binary-C](C-Fe.md#ferrite-and-gas-reference-checks), and any codoped runs; verify which quantities are derived solubilities and which are finite-time kinetics.
+- [ ] Darken–Gurry (1953), *Physical Chemistry of Metals*, p. 376 — Swartz (1969) [14], evaluated partial molar heat capacity of interstitial N cited as a comparison with dissolved C. Trace the primary N equilibrium/thermochemistry and its reference; Swartz did not measure N heat capacity.
 
 ## Lu–Selleby–Sundman volume and pressure sources
 

@@ -1,0 +1,26 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2", "CEMENTITE_D011"],
+    "output": "ZPF",
+    "reference": "Swartz (1969), Summary, p. 1091 (PDF p. 9)",
+    "bibtex": "Swartz1969",
+    "comments": "Self-stressed comparison values from the same evidence; 400 and 700 °C lie outside the stated 415–625 °C interval.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "Summary, p. 1091 (PDF p. 9)",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "units": "K, mol C/mol atoms",
+        "conversion": "w_C = wt ppm C / 1e6; X_C = (w_C/12.011)/((w_C/12.011)+(1-w_C)/55.845).",
+        "pressure": "Nominal indexing pressure; no new runs."
+    },
+    "disabled": true,
+    "conditions": {"P": 101325, "T": [673.15, 773.15, 873.15, 973.15]},
+    "broadcast_conditions": false,
+    "values": [
+        [["BCC_A2", ["C"], [2.929110075260216e-05]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.00010785898867129309]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.000316086740193195]], ["CEMENTITE_D011", ["C"], [null]]],
+        [["BCC_A2", ["C"], [0.0007806353604008697]], ["CEMENTITE_D011", ["C"], [null]]]
+    ]
+}

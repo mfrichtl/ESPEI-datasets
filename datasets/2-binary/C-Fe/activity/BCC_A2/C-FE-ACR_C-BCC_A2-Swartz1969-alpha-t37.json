@@ -1,0 +1,56 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "ACR_C",
+    "reference": "Swartz (1969), Table II, p. 1086 (PDF p. 4), treatment 37; Table III, p. 1087 (PDF p. 5), Snoek peaks reduced with the printed specimen k",
+    "bibtex": "Swartz1969",
+    "comments": "Graphite-referenced activity in nominal binary ferrite. Table II/III imply a dilute run, but p. 1088 attributes about 130 wt ppm to this treatment.",
+    "source": {
+        "url": "https://www.onemine.org/documents/part-v-may-1969-papers-the-solubility-of-graphite-and-cementite-in-alpha-delta-iron",
+        "snapshot_sha256": "0ac38d80847ba9f7eb16d9625ff23d535f89bcf2909864e14aa5829183f15ace",
+        "locator": "Table II, p. 1086 (PDF p. 4), treatment 37; Table III, p. 1087 (PDF p. 5), Snoek peaks reduced with the printed specimen k",
+        "audit": "source-data/Swartz1969-carbon-solubility.md",
+        "raw_treatments": "source-data/Swartz1969-table-II.csv",
+        "raw_peaks": "source-data/Swartz1969-table-III.csv",
+        "treatment": {
+            "treatment": "37",
+            "T_C": "729",
+            "time_h": "10.8",
+            "inlet_gases": "CO/CO2/Ar",
+            "flow_1_1e_minus2_ml_s": "29.2",
+            "flow_2_1e_minus2_ml_s": "5.65",
+            "flow_3_1e_minus2_ml_s": "310",
+            "activity_times_1000": "213",
+            "combustion_wt_ppm": "",
+            "phase": "alpha",
+            "note": "Prose assigns ~130 wt ppm preparation to this run; unresolved"
+        },
+        "observations": [
+            {
+                "specimen": 12,
+                "iron_grade": "II",
+                "peak_times_1e4_as_printed": "40.9",
+                "k_wt_pct": 1.02,
+                "carbon_wt_ppm": 41.718
+            },
+            {
+                "specimen": 13,
+                "iron_grade": "II",
+                "peak_times_1e4_as_printed": "38.6",
+                "k_wt_pct": 1.073,
+                "carbon_wt_ppm": 41.4178
+            }
+        ],
+        "pressure": "Furnace gas at atmospheric pressure. No run-resolved barometry; use nominal 101325 Pa.",
+        "composition_conversion": "Eq. (1): wt ppm dissolved C = k times the displayed 10^4 Q^-1. w_C = wt ppm C / 1e6; X_C = (w_C/12.011)/((w_C/12.011)+(1-w_C)/55.845).",
+        "activity_conversion": "Use the printed 10^3 a_C divided by 1000; no new gas calculation.",
+        "gas_reference": "Wagman1945",
+        "common_snoek_calibration": "0.019 wt% graphite saturation at 1000 K, from Swartz and prior combustion data, and the common slope in Figs. 6–7."
+    },
+    "conditions": {"P": 101325, "T": 1002.15, "X_C": [0.0001939378122020843, 0.00019254245930019198]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 1002.15, "X_C": 1.0}},
+    "values": [
+        [[0.213, 0.213]]
+    ],
+    "disabled": true
+}
