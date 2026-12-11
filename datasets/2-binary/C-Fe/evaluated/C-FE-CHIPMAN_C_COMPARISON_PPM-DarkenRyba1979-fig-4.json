@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "T": 973.15, "AC_C_PLOT": [0.996], "X_FE_HOST": [1.0]},
+    "output": "CHIPMAN_C_COMPARISON_PPM",
+    "values": [[[169.9]]],
+    "reference": "Darken and Ryba (1979), Fig. 4, p. 3-2 (PDF p. 23)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held literature comparator: exact derivation was not cross-identified. The symbol is not a Darken–Ryba measurement.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 4, p. 3-2 (PDF p. 23)",
+        "raw_table": "source-data/DarkenRyba1979-figures-4-5.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "secondary comparison marker",
+        "stored_units": "Plotted ppm on the gain scale; the source label is Chipman (alpha-Fe).",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_ids": ["4-ref"],
+        "nominal_cr_wt_percent": [0],
+        "chromium_basis": "Host fractions use nominal Fe/Cr feed proportions with carbon excluded; no local chromium assays were reported.",
+        "activity_basis": "Dimensionless as plotted; graphite is suggested by the unit-activity comparator, but the experimental gas settings, reference pressure and equilibrium constant are not given.",
+        "uncertainty": "Graphical reading precision about 0.005 in activity and 1–2 ppm in ordinate; no pointwise measurement errors stated.",
+        "underlying_reference": "Chipman1972"
+    }
+}

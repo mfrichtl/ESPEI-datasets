@@ -1,5 +1,7 @@
 # C–Fe–V — source checklist
 
+- [ ] [Small (1980), EPRI-AP-1478](https://doi.org/10.2172/5312577), §3 — mentions separate V-bearing alloys carburized at 600–700 °C in the Darken project. Locate primary RP838-1 runs and assay/reference conditions; the Darken–Ryba 1979 interim report contains no V observations.
+
 - [ ] [Mori–Fujimura–Noda (1967), Kyoto Table 4](https://hdl.handle.net/2433/280696) — Mori (1968) [1], eight numbered 1550 °C gas-equilibration V heats. The shared binary gas controls already appear in [Mori (1968)](../Mori1968-liquid-carbon-activities.md#disposition-and-overlap); check the 1966 journal version and keep graphite saturation separate.
 - [x] [Mori–Fujimura–Kanoshima (1963), Tables 4–6](../Mori1963-graphite-saturation.md#alloy-saturation-assays) — 36 enabled saturation assays at 1350/1450/1550 °C. The time controls, borrowed curves and repeated [binary references](C-Fe.md#high-temperature-and-invariant-checks) are separate.
 - [ ] [Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716](https://onetunnel.org/documents/iron-and-steel-division-activity-of-carbon-in-liquid-iron-alloys) — Mori (1960) [15] and Mori (1963) [19], Fig. 15/Table 9. Trace the original 1560 °C dilute and graphite-saturated evidence; the derivatives are at different carbon concentrations.

@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "T": 873.15, "AC_C_PLOT": [0.078, 0.106, 0.13, 0.175, 0.208, 0.226, 0.247, 0.28, 0.31], "X_FE_HOST": [0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772], "X_CR_HOST": [0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228]},
+    "output": "WEIGHT_GAIN_PPM",
+    "values": [[[10.7, 13.0, 18.2, 22.1, 36.1, 29.5, 33.1, 36.7, 39.2]]],
+    "reference": "Darken and Ryba (1979), Fig. 5, p. 3-3 (PDF p. 24)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: net weight gain relative to the H2 plateau is not a quantitative dissolved-carbon assay; the gas-to-activity calibration is unreported.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 5, p. 3-3 (PDF p. 24)",
+        "raw_table": "source-data/DarkenRyba1979-figures-4-5.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "digitized thermogravimetric markers",
+        "stored_units": "Micrograms of mass gained per gram of starting alloy (ppm), relative to the hydrogen-treatment plateau.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_ids": ["5-Cr1-01", "5-Cr1-02", "5-Cr1-03", "5-Cr1-04", "5-Cr1-05", "5-Cr1-06", "5-Cr1-07", "5-Cr1-08", "5-Cr1-09"],
+        "nominal_cr_wt_percent": [1, 1, 1, 1, 1, 1, 1, 1, 1],
+        "chromium_basis": "Host fractions use nominal Fe/Cr feed proportions with carbon excluded; no local chromium assays were reported.",
+        "activity_basis": "Dimensionless as plotted; graphite is suggested by the unit-activity comparator, but the experimental gas settings, reference pressure and equilibrium constant are not given.",
+        "uncertainty": "Graphical reading precision about 0.005 in activity and 1–2 ppm in ordinate; no pointwise measurement errors stated.",
+        "direction": "Carburization only."
+    }
+}

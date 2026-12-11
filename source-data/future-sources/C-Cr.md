@@ -1,0 +1,4 @@
+# C–Cr — source checklist
+
+- [ ] [Stull–Prophet (1971), JANAF second edition](https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds37.pdf), `JANAF1971` — [Darken–Ryba](../DarkenRyba1979-carbon-uptake.md#citation-and-overlap-audit) [5], evaluated Cr₇C₃ formation Gibbs energy. Verify the exact edition, formula-vs-atom normalization, BCC Cr/graphite standard states, stated uncertainties and underlying experiments. Keep the later [NIST C-140 revision](https://janaf.nist.gov/tables/C-140.html) separate.
+- [ ] Woodhead–Quarrell (1965), *The Role of Carbides in Low-Alloy Creep-Resisting Steels* — [Darken–Ryba Fig. 6](../DarkenRyba1979-carbon-uptake.md#fig-6-and-tables-12-inherited-data-and-reductions) labels the M₇C₃, M₂₃C₆ and Cr₃C₂ intersections with the C–Cr edge. Recover the [original section and its sources](C-Cr-Fe.md#ferrite-and-solid-carbides); the redrawn intersections are not binary assays.

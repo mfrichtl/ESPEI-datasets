@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE"],
+    "phases": ["M7C3_D101"],
+    "conditions": {"P": -1, "T": 973.15, "X_C": [0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3], "X_CR": [0.0, 0.3612415, 0.4301062, 0.4675949, 0.4711925, 0.5002052, 0.5219974, 0.5304017, 0.5388945, 0.5558505, 0.5582349, 0.7]},
+    "output": "PLOTTED_CHROMIUM_CARBIDE_ACTIVITY_OVER_K",
+    "values": [[[0.0, 0.0415, 0.0494, 0.0552, 0.0545, 0.0585, 0.0629, 0.0617, 0.0641, 0.0678, 0.0667, 0.0825]]],
+    "reference": "Darken and Ryba (1979), Fig. 10, p. 4-14 (PDF p. 39)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: calculated markers and extrapolated ideal line. Conditions are projections onto fixed carbide stoichiometry, not assayed carbide compositions.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 10, p. 4-14 (PDF p. 39)",
+        "raw_table": "source-data/DarkenRyba1979-figures-7-12.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "dependent ideal-carbide diagnostic from the Gibbs–Duhem calculation",
+        "stored_units": "Dimensionless a_CrC_x/K = a_Cr times a_C**x; x is carbon per metal atom. K is the formation constant, not Table 2 K_ex.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_kind": ["ideal_line_endpoint", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "ideal_line_endpoint"],
+        "cr_metal_site_fraction": [0.0, 0.5161, 0.6144, 0.668, 0.6731, 0.7146, 0.7457, 0.7577, 0.7698, 0.7941, 0.7975, 1.0],
+        "carbon_per_metal_atom": "3/7"
+    }
+}

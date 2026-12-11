@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE", "H"],
+    "phases": ["BCC_A2", "GAS"],
+    "conditions": {"P": -1, "T": 973.15, "X_FE_HOST": [1.0, 0.99881114, 0.997672, 0.99579034, 0.99395866, 0.9908904, 0.98500495, 0.98006289, 0.9789267, 0.97477862, 0.96875826, 0.96565135, 0.95880112, 0.95348312, 0.95185896, 0.94885767, 0.94512011], "X_CR_HOST": [0.0, 0.00118886, 0.002328, 0.00420966, 0.00604134, 0.0091096, 0.01499505, 0.01993711, 0.0210733, 0.02522138, 0.03124174, 0.03434865, 0.04119888, 0.04651688, 0.04814104, 0.05114233, 0.05487989], "P_H2_ATM": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]},
+    "output": "CALCULATED_METHANE_PRESSURE_ATM",
+    "values": [[[0.1706, 0.1544, 0.1394, 0.1196, 0.1007, 0.0803, 0.0443, 0.0331, 0.027, 0.0202, 0.0181, 0.0119, 0.01, 0.0077, 0.0068, 0.0048, 0.0044]]],
+    "reference": "Darken and Ryba (1979), Fig. 8, p. 4-12 (PDF p. 37)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held calculated comparison, with no correction for methane nonideality. The 1 wt% Cr in the Fig. 9 caption is in ferrite according to p. 4-7.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 8, p. 4-12 (PDF p. 37)",
+        "raw_table": "source-data/DarkenRyba1979-figures-7-12.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "ideal-gas pressure calculation from the ferrite activity evaluation",
+        "stored_units": "Hydrogen and methane pressures in atm (1 atm = 101325 Pa); no physical system total pressure assigned.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_kind": ["curve_endpoint", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "curve_endpoint"],
+        "ferrite_cr_wt_percent": [0.0, 0.11, 0.22, 0.39, 0.56, 0.85, 1.4, 1.86, 1.96, 2.35, 2.92, 3.21, 3.85, 4.35, 4.5, 4.78, 5.13]
+    }
+}

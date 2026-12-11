@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "T": 973.15, "AC_C_PLOT": [0.149, 0.169, 0.332, 0.358, 0.485, 0.527, 0.585, 0.604, 0.705, 0.746, 0.902, 0.941], "X_FE_HOST": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]},
+    "output": "WEIGHT_GAIN_PPM",
+    "values": [[[21.2, 25.6, 47.5, 51.2, 69.3, 70.6, 84.2, 76.3, 94.5, 105.7, 116.7, 152.3]]],
+    "reference": "Darken and Ryba (1979), Fig. 4, p. 3-2 (PDF p. 23)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: net weight gain relative to the H2 plateau is not a quantitative dissolved-carbon assay; the gas-to-activity calibration is unreported.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 4, p. 3-2 (PDF p. 23)",
+        "raw_table": "source-data/DarkenRyba1979-figures-4-5.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "digitized thermogravimetric markers",
+        "stored_units": "Micrograms of mass gained per gram of starting alloy (ppm), relative to the hydrogen-treatment plateau.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_ids": ["4-Fe-01", "4-Fe-02", "4-Fe-03", "4-Fe-04", "4-Fe-05", "4-Fe-06", "4-Fe-07", "4-Fe-08", "4-Fe-09", "4-Fe-10", "4-Fe-11", "4-Fe-12"],
+        "nominal_cr_wt_percent": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "chromium_basis": "Host fractions use nominal Fe/Cr feed proportions with carbon excluded; no local chromium assays were reported.",
+        "activity_basis": "Dimensionless as plotted; graphite is suggested by the unit-activity comparator, but the experimental gas settings, reference pressure and equilibrium constant are not given.",
+        "uncertainty": "Graphical reading precision about 0.005 in activity and 1–2 ppm in ordinate; no pointwise measurement errors stated.",
+        "direction": "Both carburization and decarburization are reported in aggregate; individual directions are not identified."
+    }
+}

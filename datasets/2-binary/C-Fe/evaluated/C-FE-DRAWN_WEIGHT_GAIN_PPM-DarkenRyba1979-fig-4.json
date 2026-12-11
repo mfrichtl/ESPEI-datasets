@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "T": 973.15, "AC_C_PLOT": [1.087], "X_FE_HOST": [1.0]},
+    "output": "DRAWN_WEIGHT_GAIN_PPM",
+    "values": [[[152.1]]],
+    "reference": "Darken and Ryba (1979), Fig. 4, p. 3-2 (PDF p. 23)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: geometry of the drawn line from the plot origin to its endpoint or knee. The Fig. 4 vertical branches are graphical guides, not equilibrium boundaries.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 4, p. 3-2 (PDF p. 23)",
+        "raw_table": "source-data/DarkenRyba1979-figures-4-5.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "author-drawn guide geometry",
+        "stored_units": "Weight gain per gram alloy (ppm) at the drawn endpoint or knee.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_ids": ["4-Fe-knee"],
+        "nominal_cr_wt_percent": [0],
+        "chromium_basis": "Host fractions use nominal Fe/Cr feed proportions with carbon excluded; no local chromium assays were reported.",
+        "activity_basis": "Dimensionless as plotted; graphite is suggested by the unit-activity comparator, but the experimental gas settings, reference pressure and equilibrium constant are not given.",
+        "uncertainty": "Graphical reading precision about 0.005 in activity and 1–2 ppm in ordinate; no pointwise measurement errors stated."
+    }
+}

@@ -1,0 +1,15 @@
+segment,endpoint_1_pixel_x,endpoint_1_pixel_y,endpoint_2_pixel_x,endpoint_2_pixel_y
+M3C-locus,324,941,497,942
+M3C-to-M7C3,497,942,684,895
+M7C3-locus,684,895,998,897
+M23C6-locus,758,949,1033,950
+Cr3C2-locus,861,826,956,826
+Fe-rich-base-to-M3C,235,1114,497,942
+Fe-rich-base-to-M7C3,235,1114,684,895
+base-to-M7C3,308,1114,781,897
+base-to-M23C6,308,1114,758,949
+M7C3-to-M23C6,781,897,758,949
+base-to-M23C6-near-sigma-left,515,1114,781,950
+base-to-M23C6-sigma-left,631,1114,781,950
+base-to-M23C6-sigma-right,678,1114,851,950
+base-to-M23C6-Cr-side,827,1114,851,950

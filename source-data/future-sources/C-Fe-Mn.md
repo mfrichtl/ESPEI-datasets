@@ -1,5 +1,7 @@
 # C–Fe–Mn — source checklist
 
+- [ ] Richardson (1953), *J. Iron Steel Inst.* **175**, 33–51 — likely [Darken–Ryba](../DarkenRyba1979-carbon-uptake.md#citation-and-overlap-audit) [9], cited for the ideal metal-site treatment of (Fe,Mn)₃C. Trace the underlying partition or activity measurements before using the model comparison. Distinct from Richardson–Dennis (1953).
+
 - [ ] [Fasiska–Jeffrey (1965), *On the cementite structure*](https://doi.org/10.1107/S0365110X65003602) — [Wood §3.3](../Wood2004-cementite-volume.md#citation-and-overlap-audit), primary single-crystal XRD on Fe₂.₇Mn₀.₃C. Verify composition, axis setting, uncertainties and measurement temperature; do not pool with nominal binary Fe₃C.
 
 - [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison; Mori (1963) [14], Eq. (8) model. Audit Mn additions separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [P](C-Fe-P.md)/[Si](C-Fe-Si.md) series; Ueda reports only a binary equation value.

@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE"],
+    "phases": ["BCC_A2", "CEMENTITE_D011", "M7C3_D101", "M23C6_D84"],
+    "conditions": {"P": -1, "T": 973.15, "X_C": [0.0457071, 0.021924871, 0.022365163, 0.023252917, 0.043467645, 0.014224165, 0.014216999, 0.014662091, 0.01737349, 0.016913129, 0.016003635, 0.017800588, 0.017792831, 0.015544273, 0.016433451, 0.018678881, 0.016024399, 0.015943861, 0.016833744, 0.01456171, 0.015457415, 0.018113635, 0.007782681, 0.01273847, 0.01808495, 0.009134264, 0.01048322, 0.008661133, 0.013675243, 0.009970222], "X_CR": [0.00496859, 0.005592166, 0.011070664, 0.016324781, 0.03012283, 0.028511875, 0.035807281, 0.043924055, 0.044040062, 0.051951219, 0.058092717, 0.06326003, 0.069555707, 0.065266205, 0.076976386, 0.079560443, 0.039342781, 0.112068476, 0.119809774, 0.142958411, 0.145975899, 0.171552821, 0.134305068, 0.167095505, 0.194257893, 0.152974828, 0.166353661, 0.185328487, 0.128464171, 0.253341251]},
+    "output": "FERRITE_CR_ASSAY_WT_PERCENT",
+    "values": [[[0.12, 0.23, 0.41, 0.59, 0.59, 0.933, 1.407, 1.97, 1.87, 2.38, 2.93, 3.21, 3.89, 3.48, 4.27, 4.51, 5.75, 6.85, 6.86, 9.66, 9.93, 11.9, 11.6, 12.6, 13.7, 13.6, 14.5, 16.2, 8.58, 22.8]]],
+    "reference": "Darken and Ryba (1979), Table 1, pp. 4-4–4-5 (PDF pp. 29–30)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: secondary copy from Kuo and Jellinghaus–Keller, without verified original specimen descriptions, phase-purity checks or a complete ferrite composition. Neither bulk carbon nor zero carbon is a ferrite endpoint.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Table 1, pp. 4-4–4-5 (PDF pp. 29–30)",
+        "raw_table": "source-data/DarkenRyba1979-table-1.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "secondary transcription of separated-constituent assays",
+        "stored_units": "Ferrite chromium in wt%. Bulk conditions and carbide fractions are atomic fractions with Fe by mass balance; no ferrite carbon was reported.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_ids": ["I-01", "I-02", "I-03", "I-04", "I-05", "II-01", "II-02", "II-03", "II-04", "II-05", "II-06", "II-07", "II-08", "II-09", "II-10", "II-11", "IIIa-01", "IIIa-02", "IIIa-03", "IIIa-04", "IIIa-05", "IIIa-06", "IIIa-07", "IIIa-08", "IIIa-09", "IIIa-10", "IIIa-11", "IIIa-12", "IIIb-01", "IIIb-02"],
+        "primary_key_by_row": ["Kuo1953Carbides", "Kuo1953Carbides", "Kuo1953Carbides", "Kuo1953Carbides", "Kuo1953Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "JellinghausKeller1972Carbides", "Kuo1953Carbides", "Kuo1953Carbides"],
+        "carbide_by_row": ["M3C", "M3C", "M3C", "M3C", "M3C", "M7C3", "M7C3", "M7C3", "M7C3", "M7C3", "M7C3", "M7C3", "M7C3", "M7C3", "M7C3", "M7C3", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6", "M23C6"],
+        "carbide_x_c": [0.258765147, 0.250536724, 0.241478361, 0.256199265, 0.249724878, 0.308514757, 0.308077218, 0.306975209, 0.307984032, 0.321252356, 0.302836335, 0.30090275, 0.296576126, 0.301546203, 0.297231317, 0.304303275, 0.214485377, 0.213796739, 0.215236831, 0.232063902, 0.217945209, 0.215840721, 0.227090896, 0.220381517, 0.202998849, 0.226999125, 0.210643129, 0.209658705, 0.209669332, 0.205753353],
+        "carbide_x_cr": [0.026471456, 0.056156191, 0.094119714, 0.137355441, 0.154226894, 0.357512814, 0.424329654, 0.463106146, 0.46337031, 0.48346918, 0.52485459, 0.519941446, 0.493733816, 0.537440046, 0.559914183, 0.55069696, 0.566115109, 0.571352327, 0.556788026, 0.568678579, 0.596523936, 0.596100901, 0.602507806, 0.594345408, 0.616372901, 0.608127813, 0.618435023, 0.623045996, 0.520399449, 0.555216936],
+        "annealing_hours": [120, 120, 120, 120, 120, 260, 260, 260, 547, 547, 550, 307, 547, 550, 550, 307, 550, 550, 507, 257, 250, 257, 1460, 490, 507, 1460, 1460, 1460, 120, 120]
+    }
+}

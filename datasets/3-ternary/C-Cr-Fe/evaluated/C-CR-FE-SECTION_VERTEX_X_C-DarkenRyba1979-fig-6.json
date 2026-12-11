@@ -1,0 +1,24 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE"],
+    "phases": [],
+    "conditions": {"P": -1, "T": 973.15, "X_CR": [0.0, 0.191, 0.366, 0.714, 0.482, 0.784, 0.516, 0.62, 0.015, 0.095, 0.474, 0.322, 0.508, 0.45, 0.501, 0.585, 0.664], "X_FE": [0.772, 0.582, 0.345, 0.0, 0.3, 0.0, 0.104, 0.0, 0.985, 0.905, 0.24, 0.678, 0.276, 0.55, 0.499, 0.199, 0.336]},
+    "output": "SECTION_VERTEX_X_C",
+    "values": [[[0.228, 0.227, 0.289, 0.286, 0.218, 0.216, 0.38, 0.38, 0.0, 0.0, 0.286, 0.0, 0.216, 0.0, 0.0, 0.216, 0.0]]],
+    "reference": "Darken and Ryba (1979), Fig. 6, p. 4-2 (PDF p. 27)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: partial historical section with boundaries explicitly described as questionable. Vertices/segments describe the drawing and do not constitute measured tie lines.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 6, p. 4-2 (PDF p. 27)",
+        "raw_table": "source-data/DarkenRyba1979-figure-6.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "digitized geometry of the Woodhead–Quarrell replot",
+        "stored_units": "Approximate atomic fractions from the ternary plot; inferred atom basis from carbide loci, not stated on the axes.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "underlying_reference": "WoodheadQuarrell1965",
+        "segments": {"M3C-locus": [0, 1], "M3C-to-M7C3": [1, 2], "M7C3-locus": [2, 3], "M23C6-locus": [4, 5], "Cr3C2-locus": [6, 7], "Fe-rich-base-to-M3C": [8, 1], "Fe-rich-base-to-M7C3": [8, 2], "base-to-M7C3": [9, 10], "base-to-M23C6": [9, 4], "M7C3-to-M23C6": [10, 4], "base-to-M23C6-near-sigma-left": [11, 12], "base-to-M23C6-sigma-left": [13, 12], "base-to-M23C6-sigma-right": [14, 15], "base-to-M23C6-Cr-side": [16, 15]},
+        "vertex_indexing": "Zero-based endpoint indices into the conditions and values arrays. Vertices drawn on a binary edge have that edge's missing component set to zero before closure."
+    }
+}

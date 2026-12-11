@@ -1,5 +1,7 @@
 # Fe–O — source checklist
 
+- [ ] McKewan (1960), *Trans. TMS-AIME* **218**, 2–6 — [Darken–Ryba](../DarkenRyba1979-carbon-uptake.md#citation-and-overlap-audit) [1], primary hematite pellet reduction kinetics and preparation guide. Recover the reduction curves, oxide and gas conditions before using any rate; Darken–Ryba's approximate reduction duration is a preparation condition.
+
 - [ ] [Gorton–Bitsianes–Joseph (1965)](https://onetunnel.org/documents/institute-of-metals-division-thermal-expansion-coefficients-for-iron-and-its-oxides-from-x-ray-diffraction-measurements-at-elevated-temperatures) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [4]. Primary oxide diffraction lead (wüstite, magnetite, hematite and goethite); verify oxide stoichiometry, temperature and atmosphere. Separate measured lengths from fitted expansions and the [metallic Fe](Fe.md) data; goethite contains H.
 
 - [ ] [Floridis–Chipman (1958)](https://www.osti.gov/biblio/4305517) — Suzuki [10], primary H₂/H₂O oxygen self-interaction and gas calibration. Separate the reproduced early results from new Fe–O assays and alloy series in [Co](Co-Fe-O.md), [Mo](Fe-Mo-O.md), [W](Fe-O-W.md), [Cu](Cu-Fe-O.md), [Au](Au-Fe-O.md) and [Pt](Fe-O-Pt.md). Check the AIME volume against OneMine's later catalog date.

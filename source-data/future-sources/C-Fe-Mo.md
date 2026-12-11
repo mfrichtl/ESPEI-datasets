@@ -1,5 +1,8 @@
 # C–Fe–Mo — source checklist
 
+- [ ] Kuo (1953), *J. Iron Steel Inst.* **173**, 363–375 — [Darken–Ryba](../DarkenRyba1979-carbon-uptake.md#citation-and-overlap-audit) [6]. Recover primary carbide chemistry and phase identities for the Mo-bearing specimens; the copied [Cr rows](C-Cr-Fe.md) contain no Mo assays.
+- [ ] [Small (1980), EPRI-AP-1478](https://doi.org/10.2172/5312577) and RP838-1 reports [9–12] — related ferrite carburization campaign with separate dilute Mo alloys. Recover primary specimen assays and gas settings and distinguish estimates of clustering energy from measured carbon; check shared [pure-Fe controls](C-Fe.md#ferrite-and-gas-reference-checks).
+
 - [ ] [Mori–Fujimura–Noda (1967), Kyoto Table 3](https://hdl.handle.net/2433/280696) — Mori (1968) [1], primary 1550 °C unsaturated Mo gas-equilibration assays. Heats 72/78 are [shared binary controls](../Mori1968-liquid-carbon-activities.md#disposition-and-overlap); verify the 1966 edition and distinguish 1960 graphite-saturated Mo measurements.
 
 ## Open

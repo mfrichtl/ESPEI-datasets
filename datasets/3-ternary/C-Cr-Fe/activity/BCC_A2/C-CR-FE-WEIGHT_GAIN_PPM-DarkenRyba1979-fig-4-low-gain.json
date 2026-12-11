@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "T": 973.15, "AC_C_PLOT": [0.165, 0.252, 0.283, 0.317, 0.34, 0.402, 0.414, 0.463, 0.531, 0.536, 0.582, 0.634, 0.712, 0.758, 0.027, 0.039, 0.041, 0.061, 0.086, 0.087, 0.117, 0.127, 0.141, 0.17, 0.178, 0.203, 0.21, 0.009, 0.012, 0.025, 0.032, 0.035, 0.047, 0.056], "X_FE_HOST": [0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.98926772, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.9785513, 0.96785071, 0.96785071, 0.96785071, 0.96785071, 0.96785071, 0.96785071, 0.96785071], "X_CR_HOST": [0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.01073228, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.0214487, 0.03214929, 0.03214929, 0.03214929, 0.03214929, 0.03214929, 0.03214929, 0.03214929]},
+    "output": "WEIGHT_GAIN_PPM",
+    "values": [[[33.1, 51.0, 57.4, 77.4, 70.2, 76.9, 83.0, 82.0, 93.8, 109.0, 104.2, 116.0, 137.0, 155.3, 9.5, 13.2, 18.0, 25.1, 22.0, 28.8, 34.8, 30.1, 42.0, 53.5, 45.3, 54.4, 66.0, 21.4, 26.2, 30.9, 34.6, 40.7, 48.9, 54.3]]],
+    "reference": "Darken and Ryba (1979), Fig. 4, p. 3-2 (PDF p. 23)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: net weight gain relative to the H2 plateau is not a quantitative dissolved-carbon assay; the gas-to-activity calibration is unreported.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 4, p. 3-2 (PDF p. 23)",
+        "raw_table": "source-data/DarkenRyba1979-figures-4-5.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "digitized thermogravimetric markers",
+        "stored_units": "Micrograms of mass gained per gram of starting alloy (ppm), relative to the hydrogen-treatment plateau.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_ids": ["4-Cr1-01", "4-Cr1-02", "4-Cr1-03", "4-Cr1-04", "4-Cr1-05", "4-Cr1-06", "4-Cr1-07", "4-Cr1-08", "4-Cr1-09", "4-Cr1-10", "4-Cr1-11", "4-Cr1-12", "4-Cr1-13", "4-Cr1-14", "4-Cr2-01", "4-Cr2-02", "4-Cr2-03", "4-Cr2-04", "4-Cr2-05", "4-Cr2-06", "4-Cr2-07", "4-Cr2-08", "4-Cr2-09", "4-Cr2-10", "4-Cr2-11", "4-Cr2-12", "4-Cr2-13", "4-Cr3-01", "4-Cr3-02", "4-Cr3-03", "4-Cr3-04", "4-Cr3-05", "4-Cr3-06", "4-Cr3-07"],
+        "nominal_cr_wt_percent": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3],
+        "chromium_basis": "Host fractions use nominal Fe/Cr feed proportions with carbon excluded; no local chromium assays were reported.",
+        "activity_basis": "Dimensionless as plotted; graphite is suggested by the unit-activity comparator, but the experimental gas settings, reference pressure and equilibrium constant are not given.",
+        "uncertainty": "Graphical reading precision about 0.005 in activity and 1–2 ppm in ordinate; no pointwise measurement errors stated.",
+        "direction": "Both carburization and decarburization are reported in aggregate; individual directions are not identified."
+    }
+}

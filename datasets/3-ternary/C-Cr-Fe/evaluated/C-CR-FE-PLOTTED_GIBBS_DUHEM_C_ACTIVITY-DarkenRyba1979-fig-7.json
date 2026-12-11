@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["C", "CR", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "T": 973.15, "X_FE_HOST": [0.99999495, 0.99872322, 0.9974526, 0.99552405, 0.9936435, 0.99007322, 0.98500505, 0.97999083, 0.9787733, 0.97446691, 0.96866763, 0.96534935, 0.96278005, 0.95829769, 0.95162632, 0.94598625], "X_CR_HOST": [5.05e-06, 0.00127678, 0.0025474, 0.00447595, 0.0063565, 0.00992678, 0.01499495, 0.02000917, 0.0212267, 0.02553309, 0.03133237, 0.03465065, 0.03721995, 0.04170231, 0.04837368, 0.05401375]},
+    "output": "PLOTTED_GIBBS_DUHEM_C_ACTIVITY",
+    "values": [[[1.249, 1.118, 1.012, 0.867, 0.739, 0.538, 0.323, 0.216, 0.201, 0.151, 0.111, 0.094, 0.086, 0.072, 0.062, 0.057]]],
+    "reference": "Darken and Ryba (1979), Fig. 7, p. 4-11 (PDF p. 36)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: graphical comparison only; overlaps Table 2 and the Chipman anchor and does not reproduce every Table 2 row.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 7, p. 4-11 (PDF p. 36)",
+        "raw_table": "source-data/DarkenRyba1979-figures-7-12.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "dependent replot of the Gibbs–Duhem results",
+        "stored_units": "Carbon activity relative to graphite, dimensionless; chromium plotted in ferrite wt%.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_kind": ["calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "calculated_marker", "curve_endpoint"],
+        "ferrite_cr_wt_percent": [0.0, 0.12, 0.24, 0.42, 0.59, 0.92, 1.4, 1.87, 1.98, 2.38, 2.92, 3.23, 3.47, 3.89, 4.52, 5.05]
+    }
+}

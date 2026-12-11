@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": [],
+    "conditions": {"P": -1, "T": 973.15, "AC_C_PLOT": [1.086, 1.089], "X_FE_HOST": [1.0, 1.0]},
+    "output": "WEIGHT_GAIN_PPM",
+    "values": [[[178.0, 190.5]]],
+    "reference": "Darken and Ryba (1979), Fig. 4, p. 3-2 (PDF p. 23)",
+    "bibtex": "DarkenRyba1979",
+    "comments": "Held: the authors considered the precipitation branch likely supersaturated. No carbide identity or equilibrium endpoint is assigned.",
+    "source": {
+        "doi": "10.2172/5775692",
+        "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",
+        "locator": "Fig. 4, p. 3-2 (PDF p. 23)",
+        "raw_table": "source-data/DarkenRyba1979-figures-4-5.csv",
+        "audit": "source-data/DarkenRyba1979-carbon-uptake.md",
+        "kind": "digitized thermogravimetric markers",
+        "stored_units": "Micrograms of mass gained per gram of starting alloy (ppm), relative to the hydrogen-treatment plateau.",
+        "pressure": "P = -1 indexes unreported or inapplicable total pressure; it is not an evaluation pressure.",
+        "row_ids": ["4-Fe-13", "4-Fe-14"],
+        "nominal_cr_wt_percent": [0, 0],
+        "chromium_basis": "Host fractions use nominal Fe/Cr feed proportions with carbon excluded; no local chromium assays were reported.",
+        "activity_basis": "Dimensionless as plotted; graphite is suggested by the unit-activity comparator, but the experimental gas settings, reference pressure and equilibrium constant are not given.",
+        "uncertainty": "Graphical reading precision about 0.005 in activity and 1–2 ppm in ordinate; no pointwise measurement errors stated.",
+        "direction": "Both carburization and decarburization are reported in aggregate; individual directions are not identified."
+    }
+}

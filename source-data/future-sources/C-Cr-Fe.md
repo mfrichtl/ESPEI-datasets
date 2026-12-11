@@ -1,5 +1,13 @@
 # C–Cr–Fe — source checklist
 
+## Ferrite and solid carbides
+
+- [x] [Darken–Ryba (1979)](../DarkenRyba1979-carbon-uptake.md) — archived 47 Cr-bearing balance markers, four separate 600 °C LECO assays, the inherited Fig. 6 section and Tables 1–2, and the dependent activity and ideal-carbide plots. All held. See [C–Fe](C-Fe.md#ferrite-and-gas-reference-checks) for the pure-Fe controls, [Cr–Fe](Cr-Fe.md) for the binary model projection and [C–Cr–Fe–H](C-Cr-Fe-H.md) for the methane calculation.
+- [ ] Kuo (1953), *J. Iron Steel Inst.* **173**, 363–375 — Darken–Ryba [6], primary separated chemistry and carbide identifications. Check the seven reused M₃C/M₂₃C₆ rows, original phase assignment, Cr mass balance and whether any additional heats are distinct. See the [Mo](C-Fe-Mo.md) and [W](C-Fe-W.md) carbide subsets.
+- [ ] Jellinghaus–Keller (1972), *Arch. Eisenhüttenwes.* **43**, 319–328 — Darken–Ryba [7], primary M₇C₃/M₂₃C₆ partition measurements. Verify the 23 reused rows, annealing times, local ferrite carbon coverage, and the printed IIIa-01 bulk Cr below both reported constituent assays. Original scan and DOI unverified.
+- [ ] Woodhead–Quarrell (1965), *The Role of Carbides in Low-Alloy Creep-Resisting Steels*, Climax Molybdenum — Darken–Ryba [3], source of the partial 700 °C Fig. 6 section. Trace original endpoint assays, diagram basis, the sigma field and dependence on earlier carbide studies before treating any tie as primary. See [C–Cr](C-Cr.md) for the carbide loci at the binary edge.
+- [ ] [Small (1980), EPRI-AP-1478](https://doi.org/10.2172/5312577) — same project, follow-up clustering model using carburization at 600–700 °C. Crosswalk its Cr reductions and micrographs against Darken–Ryba before assigning independent observations; locate the interim project reports [9–12] for the primary gas and mass-balance records. The [Mo](C-Fe-Mo.md) and [V](C-Fe-V.md) experiments are separate source leads.
+
 ## Open
 
 - [ ] Bungardt–Preisendanz–Lehnert (1964), *Arch. Eisenhüttenw.* **35**, 999–1007 — Okamoto [64Bun] and Lobo–Geiger [8]. Recover carbon activities in Cr-bearing material at 1000 °C and phase/configuration assignments; check [binary reference](C-Fe.md#fcc-activities-and-solid-boundaries) and Poirier's reuse.

@@ -1,5 +1,7 @@
 # Cr–Fe — source checklist
 
+- [x] [Darken–Ryba (1979), Fig. 12](../DarkenRyba1979-carbon-uptake.md#figs-712-graphical-comparisons) — held regular-solution activity projection at 700 °C with Raoult comparator; dependent on the [C–Cr–Fe](C-Cr-Fe.md#ferrite-and-solid-carbides) reduction.
+- [ ] Williams–Paxton (1957), *J. Iron Steel Inst.* **185**, 358–374, and Williams (1958), *Trans. TMS-AIME* **212**, 497–502 — candidate primary/assessment sources for the 560 °C gap input attributed to Williams in Darken–Ryba [8], omitted from its bibliography. Identify which contains the quoted critical temperature and trace measured boundaries separately from the regular-solution extrapolation.
 - [ ] [Olsson–Domain–Wallenius (2007)](https://doi.org/10.1103/PhysRevB.75.014110) — [Schneider ref. 21](../Schneider2020-bcc-iron-diffusion.md#citation-and-overlap-audit), primary DFT for Cr interactions with defects in BCC Fe, with unary reference calculations. Verify states and nearest-neighbor geometry.
 - [ ] [Lavrentiev–Nguyen-Manh–Dudarev (2010)](https://doi.org/10.1103/PhysRevB.81.184202) — Schneider [30], primary magnetic cluster expansion for Fe and Fe–Cr. Distinguish model phase stability from vacancy energies and check the unary baseline.
 - [ ] [Martínez et al. (2012)](https://doi.org/10.1103/PhysRevB.86.224109) — Schneider [36], BCC decomposition model with vacancy mediation. Trace DFT binding and migration inputs and separately identify external measured kinetics.
