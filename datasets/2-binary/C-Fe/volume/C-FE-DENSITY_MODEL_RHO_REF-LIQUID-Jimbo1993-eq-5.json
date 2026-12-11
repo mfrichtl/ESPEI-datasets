@@ -1,0 +1,57 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DENSITY_MODEL_RHO_REF",
+  "conditions": {
+    "P": 101325,
+    "T": 1823,
+    "X_C": [
+      0.0
+    ]
+  },
+  "reference": "Jimbo and Cramb (1993), Eq. (5)",
+  "bibtex": "JimboCramb1993",
+  "comments": "Disabled published model. The indexed value is the pure-Fe density intercept at the temperature pivot, not an observation. No sampled correlation values.",
+  "source": {
+    "doi": "10.1007/BF02657866",
+    "snapshot_sha256": "9b747731320b123fabd43a17f1af2f5d9670c60f35fca20d0dcf3d186fd71bfb",
+    "printed_page": 9,
+    "pdf_page": 5,
+    "locator": "Eq. (5)",
+    "audit": "source-data/Jimbo1993-liquid-density.md",
+    "pressure_convention": "Absolute pressure not reported; 101325 Pa is a nominal ambient index.",
+    "kind": "published density correlation",
+    "units": "kg/m^3",
+    "equation_as_printed": "rho = (7.10 - 0.0732*c) - (8.28 - 0.874*c)*1e-4*(T - 1823)",
+    "equation_units": {
+      "rho": "g/cm^3",
+      "c": "wt pct C",
+      "T": "K"
+    },
+    "reported_domain": {
+      "C_wt_pct": [
+        0,
+        4
+      ],
+      "T_degC": [
+        1250,
+        1550
+      ],
+      "phase": "liquid only"
+    },
+    "overlap": "Table II measurements and the Steinberg [32] evaluated pure-Fe temperature slope."
+  },
+  "values": [
+    [
+      [
+        7100.0
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1823.15,
+      1723.15
+    ],
+    "X_C": [
+      0.08301840407675162
+    ]
+  },
+  "reference": "Jimbo and Cramb (1993), Table II, 1.91 wt pct C",
+  "bibtex": "JimboCramb1993",
+  "comments": "Disabled: the native ESPEI volume fit does not target the detached Fe–C MQMQA liquid. DENSITY and VM for the same Table II rows share measurement evidence.",
+  "source": {
+    "doi": "10.1007/BF02657866",
+    "snapshot_sha256": "9b747731320b123fabd43a17f1af2f5d9670c60f35fca20d0dcf3d186fd71bfb",
+    "printed_page": 6,
+    "pdf_page": 2,
+    "locator": "Table II, 1.91 wt pct C",
+    "audit": "source-data/Jimbo1993-liquid-density.md",
+    "pressure_convention": "Absolute pressure not reported; 101325 Pa is a nominal ambient index.",
+    "kind": "converted measurement",
+    "units": "m^3/mol atoms",
+    "raw_file": "source-data/Jimbo1993-table-II.csv",
+    "as_printed": [
+      {
+        "row": "2",
+        "T_degC": "1550",
+        "C_wt_pct": "1.91",
+        "density_g_cm3": "6.926"
+      },
+      {
+        "row": "3",
+        "T_degC": "1450",
+        "C_wt_pct": "1.91",
+        "density_g_cm3": "6.982"
+      }
+    ],
+    "method": "X-ray sessile-drop profiles, Young–Laplace volume reduction",
+    "composition_basis": "Carbon assay of the mother alloy; Fe by balance on a binary basis.",
+    "uncertainty": "Authors estimate absolute density error within 1.8%; no row uncertainties.",
+    "temperature_conversion": "T_K = T_degC + 273.15",
+    "molar_masses_kg_mol": {
+      "C": 0.012011,
+      "FE": 0.055845
+    },
+    "conversion": "w_C = C_wt_pct / 100; VM = 1 / (rho * (w_C/M_C + (1-w_C)/M_FE)); rho in kg/m^3; X_C = (w_C/M_C) / (w_C/M_C + (1-w_C)/M_FE)."
+  },
+  "values": [
+    [
+      [
+        7.537679941625711e-06
+      ],
+      [
+        7.477223041492363e-06
+      ]
+    ]
+  ]
+}

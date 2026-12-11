@@ -1,0 +1,66 @@
+{
+  "disabled": false,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1823.15
+    ]
+  },
+  "reference": "Jimbo and Cramb (1993), Table II, 0.00 wt pct C",
+  "bibtex": "JimboCramb1993",
+  "comments": "Unary volume anchor for opt-in ESPEI volume fitting with a supplied V0; not a standalone expansion series. DENSITY and VM for the same Table II rows share measurement evidence.",
+  "source": {
+    "doi": "10.1007/BF02657866",
+    "snapshot_sha256": "9b747731320b123fabd43a17f1af2f5d9670c60f35fca20d0dcf3d186fd71bfb",
+    "printed_page": 6,
+    "pdf_page": 2,
+    "locator": "Table II, 0.00 wt pct C",
+    "audit": "source-data/Jimbo1993-liquid-density.md",
+    "pressure_convention": "Absolute pressure not reported; 101325 Pa is a nominal ambient index.",
+    "kind": "converted measurement",
+    "units": "m^3/mol atoms",
+    "raw_file": "source-data/Jimbo1993-table-II.csv",
+    "as_printed": [
+      {
+        "row": "1",
+        "T_degC": "1550",
+        "C_wt_pct": "0.00",
+        "density_g_cm3": "7.124"
+      }
+    ],
+    "method": "X-ray sessile-drop profiles, Young–Laplace volume reduction",
+    "composition_basis": "Carbon assay of the mother alloy; Fe by balance on a binary basis.",
+    "uncertainty": "Authors estimate absolute density error within 1.8%; no row uncertainties.",
+    "temperature_conversion": "T_K = T_degC + 273.15",
+    "molar_masses_kg_mol": {
+      "C": 0.012011,
+      "FE": 0.055845
+    },
+    "conversion": "w_C = C_wt_pct / 100; VM = 1 / (rho * (w_C/M_C + (1-w_C)/M_FE)); rho in kg/m^3; X_C = (w_C/M_C) / (w_C/M_C + (1-w_C)/M_FE)."
+  },
+  "values": [
+    [
+      [
+        7.83899494665918e-06
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  }
+}

@@ -244,6 +244,18 @@
 - [ ] Ridley–Stuart (1970), *Met. Sci. J.* **4**, 219–222 — Okamoto [70Rid], pure-FCC thermal-expansion control shared with [Fe–C](C-Fe.md#secondary-guides-and-comparator-assessments). Verify printed high-temperature points and the graph-derived Table 4 intercept separately.
 - [ ] King1/King2 structure and lattice tables — Okamoto Tables 3–4, secondary α/FCC-Fe constants. Identify editions via the issue's general bibliography and recover original temperature, specimen and pressure.
 
+## Liquid density
+
+- [x] [Jimbo–Cramb (1993)](../Jimbo1993-liquid-density.md) — Table II gives one pure-Fe density at 1550 °C. Archived the density and molar volume as the same observation; the six alloy observations are under [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes).
+- [ ] [Jimbo–Cramb (1992)](https://doi.org/10.2355/isijinternational.32.26) — Jimbo–Cramb [8], §4.2/Table 4 reports 7.127 g/cm³ at 1550 °C; crosswalk runs with the 1993 paper's 7.124 g/cm³ before selecting both.
+- [ ] Lucas (1960), *C. R. Acad. Sci.* **250**, 1850–1852 — Jimbo–Cramb [18], potential primary unary liquid density. Resolve the disagreement between the 1992 and 1993 Jimbo–Cramb summaries about the measurement method.
+- [ ] Kirshenbaum–Cahill (1962), *Trans. Metall. Soc. AIME* **224**, 816 — Jimbo–Cramb [20], potential primary Archimedean Fe density; recover original conditions and temperature dependence.
+- [ ] Dzhemilev et al. (1964), *Fiz. Met. Metalloved.* **18**, 83 — Jimbo–Cramb [24], potential primary sessile-drop Fe density; verify original table and assay.
+- [ ] Morita–Ogino–Kaito–Adachi (1970), *J. Japan Inst. Metals* **34**, 248–253 — Jimbo–Cramb [27], potential primary Archimedean Fe density; distinguish measured rows from the regressions and check overlap with the separate Adachi levitation report [28].
+- [ ] [Steinberg (1974)](https://doi.org/10.1007/BF02646618) — Jimbo–Cramb [32], evaluated liquid-density slope used in their Fe–C correlation. Trace the 8.8 × 10⁻⁴ g/cm³/K pure-Fe average to its primary inputs.
+- [ ] [Crawley (1974)](https://doi.org/10.1179/imtlr.1974.19.1.32) — Jimbo–Cramb [33], density review; separate source measurements from evaluated slopes.
+- [ ] Iida–Guthrie (1988), *The Physical Properties of Liquid Metals*, Clarendon Press, p. 64 — Jimbo–Cramb [34], secondary liquid-density guide; verify edition and source provenance.
+
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 10–11: archived the verified parameter and/or selected comparison scope.
