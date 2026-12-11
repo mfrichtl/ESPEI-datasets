@@ -7,7 +7,15 @@
     "values": [[[21.2, 25.6, 47.5, 51.2, 69.3, 70.6, 84.2, 76.3, 94.5, 105.7, 116.7, 152.3]]],
     "reference": "Darken and Ryba (1979), Fig. 4, p. 3-2 (PDF p. 23)",
     "bibtex": "DarkenRyba1979",
-    "comments": "Held: net weight gain relative to the H2 plateau is not a quantitative dissolved-carbon assay; the gas-to-activity calibration is unreported.",
+    "comments": "Conditional gas-buffered comparison only. ESPEI has no native mass-gain likelihood; these readings are neither dissolved-carbon assays nor direct graphite-solvus measurements.",
+    "comparison": {
+        "activity_condition": "AC_C_PLOT",
+        "activity_reference": "Use the digitized activity directly as provisionally graphite-relative; the Chipman alpha-Fe marker near unit activity supports this interpretation.",
+        "nominal_model_pressure_pa": 101325,
+        "pressure_basis": "Nominal model evaluation pressure only; actual run pressure is unreported.",
+        "assumptions": "The H2-plateau starting carbon is negligible and the full gain is dissolved carbon in single-phase ferrite.",
+        "prediction": "At each AC_C_PLOT and the recorded T, solve for X_C in BCC_A2 on the dilute branch using the pure graphite reference. Convert X_C to final carbon mass fraction w_C, then compare 1e6 * w_C / (1 - w_C) to WEIGHT_GAIN_PPM."
+    },
     "source": {
         "doi": "10.2172/5775692",
         "snapshot_sha256": "938eb6ff0c192a78253bc91741cba7b37f0be99063e664bcfc507d31c3b84e90",

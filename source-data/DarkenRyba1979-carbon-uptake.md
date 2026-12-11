@@ -123,11 +123,35 @@ single-phase comparison also requires establishing that the assay or
 gain represents dissolved carbon in ferrite alone. These conversions
 are not used to populate an absolute ferrite \(X_C\) for Figs. 4–5;
 the JSONs retain only the nominal carbon-free Fe/Cr host fractions as
-indexing. The mass-gain observations are unsupported as a native
-ESPEI activity observable. The LECO assays are held for the shared gas
-calibration, low-range assay/blank and phase issues. The 700 °C pure-Fe
-balance data remain a candidate for a gas-buffered comparison after
-those checks, rather than a qualified quantitative holdout.
+indexing. ESPEI does not natively fit the mass-gain observable.
+
+### Conditional pure-Fe comparison at 700 °C
+
+Use the 12 [Fig. 4 low-gain pure-Fe markers](../datasets/2-binary/C-Fe/activity/BCC_A2/C-FE-WEIGHT_GAIN_PPM-DarkenRyba1979-fig-4-low-gain.json)
+as a gas-buffered comparison on the reported \(a_C\) scale. The Chipman
+α-Fe marker near \(a_C=1\) supports treating the scale as graphite-relative.
+Use `AC_C_PLOT` as digitized, without a gas recalibration. The absence of
+run gas records limits verification of the scale and its uncertainty.
+
+At \(T=973.15\,\mathrm{K}\) and **nominal model pressure** \(P=101325\,\mathrm{Pa}\),
+solve for carbon on the dilute single-phase `BCC_A2` branch at each
+reported \(a_C\), with
+\(\mu_C^{\rm BCC}-\mu_C^{\rm graphite}=RT\ln a_C\) and pure graphite at
+the same \(T,P\). The chemical potentials are per mole of carbon and
+\(R\) is the molar gas constant. For predicted atomic fraction \(X_C\), use
+\(w_C=X_C M_C/[X_C M_C+(1-X_C)M_{\rm Fe}]\). Assuming negligible starting
+carbon at the hydrogen-treatment plateau and that all gain is dissolved C,
+compare the predicted \(q=10^6w_C/(1-w_C)\) in ppm of initial pellet mass
+with `WEIGHT_GAIN_PPM`. The experimental pressure remains unknown (`P=-1`
+in the source record); the nominal model pressure does not imply a
+pressure correction or a pressure assignment to the runs.
+
+Use only these 12 measured markers for this comparison. The precipitation
+branch, Chipman comparators, drawn lines, and [600 °C LECO assays](../datasets/2-binary/C-Fe/activity/BCC_A2/C-FE-LECO_C_PPM-DarkenRyba1979-fig-5.json)
+are separate records. The LECO assays report total carbon in different
+pellets and all four pure-Fe values are below the lowest reported standard.
+The Fig. 4 comparison supplies no direct graphite-solvus observation and
+stays disabled for ESPEI fitting.
 
 ## Fig. 6 and Tables 1–2: inherited data and reductions
 
