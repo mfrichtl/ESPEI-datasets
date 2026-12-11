@@ -1,5 +1,7 @@
 # C–Fe–Mn — source checklist
 
+- [ ] [Fasiska–Jeffrey (1965), *On the cementite structure*](https://doi.org/10.1107/S0365110X65003602) — [Wood §3.3](../Wood2004-cementite-volume.md#citation-and-overlap-audit), primary single-crystal XRD on Fe₂.₇Mn₀.₃C. Verify composition, axis setting, uncertainties and measurement temperature; do not pool with nominal binary Fe₃C.
+
 - [ ] Turkdogan–Leake (1955), *J. Iron Steel Inst.* **179**, 39–43 — Ueda [19], graphite-saturation comparison; Mori (1963) [14], Eq. (8) model. Audit Mn additions separately from the [binary baseline](C-Fe.md#high-temperature-and-invariant-checks) and [P](C-Fe-P.md)/[Si](C-Fe-Si.md) series; Ueda reports only a binary equation value.
 
 - [x] [Okamoto et al. (1982/1983), Table 1](Al-C-Fe-Mn-P-S-Si.md) — bulk Mn was <0.005 wt% in four specimens in the Japanese original and 0.010 wt% in specimen 4. No phase-specific Mn or isolated Mn additions.

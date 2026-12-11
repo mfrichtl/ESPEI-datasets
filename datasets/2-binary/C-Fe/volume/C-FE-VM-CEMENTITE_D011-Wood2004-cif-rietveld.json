@@ -1,0 +1,181 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "CEMENTITE_D011"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 3000,
+    "T": [
+      4.2,
+      20.0,
+      40.0,
+      60.0,
+      80.0,
+      100.0,
+      120.0,
+      140.0,
+      160.0,
+      180.0,
+      200.0,
+      220.0,
+      240.0,
+      260.0,
+      280.0,
+      300.0,
+      320.0,
+      340.0,
+      360.0,
+      380.0,
+      400.0,
+      420.0,
+      440.0,
+      460.0,
+      480.0,
+      500.0,
+      520.0,
+      540.0,
+      560.0,
+      580.0,
+      600.0
+    ]
+  },
+  "reference": "Wood et al. (2004), supporting CIF, phase_1 blocks",
+  "bibtex": "Wood2004Cementite",
+  "comments": "Disabled: exact two-bank Rietveld cell volumes reduce the same patterns as the selected CAILS series.",
+  "source": {
+    "doi": "10.1107/S0021889803024695",
+    "snapshot_sha256": "663df7b5f08c6136c3a2245acbb1d6764553b8e68230aa1029e37d3132f76c28",
+    "locator": "supporting CIF, phase_1 blocks",
+    "units": "m^3/mol atoms",
+    "audit": "source-data/Wood2004-cementite-volume.md",
+    "raw_file": "source-data/Wood2004-fe3c-structure.csv",
+    "shared_evidence": "One HRPD heating series on the pooled Fe3C specimen.",
+    "pressure_convention": "30 mbar helium exchange gas; no correction to 1 atm.",
+    "composition_basis": "Nominal stoichiometric Fe3C, Pnma, Z=4.",
+    "supplement_cif": {
+      "doi": "10.1107/S0021889803024695/ks0206sup1.cif",
+      "sha256": "b93a970957cda696dc2bc138f2957dbac98a722965ba8b956606c52081ac4a4f"
+    },
+    "supplement_zip": {
+      "doi": "10.1107/S0021889803024695/ks0206sup2.zip",
+      "sha256": "7a9d1cd47da38bb223432944d5f40a38da7501b8a3e16100edb27482161365a8"
+    },
+    "method": "GSAS Rietveld refinement of 90-degree and backscattering banks; temperatures checked against ZIP EXP and pattern headers.",
+    "conversion": "VM = CIF _cell_volume * 1e-30 * N_A / 16; four Fe3C formula units per cell."
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      3,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "C"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        5.8196835389409525e-06
+      ],
+      [
+        5.82032677885088e-06
+      ],
+      [
+        5.81973962012678e-06
+      ],
+      [
+        5.820025295429083e-06
+      ],
+      [
+        5.820519110971403e-06
+      ],
+      [
+        5.821831184889488e-06
+      ],
+      [
+        5.822765369474883e-06
+      ],
+      [
+        5.8242080485707e-06
+      ],
+      [
+        5.826508506341021e-06
+      ],
+      [
+        5.827789716787711e-06
+      ],
+      [
+        5.829803370104335e-06
+      ],
+      [
+        5.8319664477885675e-06
+      ],
+      [
+        5.8339386988874675e-06
+      ],
+      [
+        5.836154846687147e-06
+      ],
+      [
+        5.837671673391073e-06
+      ],
+      [
+        5.839665001982633e-06
+      ],
+      [
+        5.841509282590383e-06
+      ],
+      [
+        5.8434788990027e-06
+      ],
+      [
+        5.8450469139030855e-06
+      ],
+      [
+        5.846489592998903e-06
+      ],
+      [
+        5.8475114750091155e-06
+      ],
+      [
+        5.8488028478183385e-06
+      ],
+      [
+        5.849029430864432e-06
+      ],
+      [
+        5.849706921699932e-06
+      ],
+      [
+        5.852951350034383e-06
+      ],
+      [
+        5.856740782107613e-06
+      ],
+      [
+        5.861611941214858e-06
+      ],
+      [
+        5.866095801394475e-06
+      ],
+      [
+        5.87175887201166e-06
+      ],
+      [
+        5.877015824511342e-06
+      ],
+      [
+        5.882188090656589e-06
+      ]
+    ]
+  ]
+}

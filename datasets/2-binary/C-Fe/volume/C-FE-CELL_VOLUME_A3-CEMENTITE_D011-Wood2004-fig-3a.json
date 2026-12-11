@@ -1,0 +1,176 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "CEMENTITE_D011"
+  ],
+  "output": "CELL_VOLUME_A3",
+  "conditions": {
+    "P": 3000,
+    "T": [
+      4.2,
+      20,
+      40,
+      60,
+      80,
+      100,
+      120,
+      140,
+      160,
+      180,
+      200,
+      220,
+      240,
+      260,
+      280,
+      300,
+      320,
+      340,
+      360,
+      380,
+      400,
+      420,
+      440,
+      460,
+      480,
+      500,
+      520,
+      540,
+      560,
+      580,
+      600
+    ]
+  },
+  "reference": "Wood et al. (2004), Figure 3(a), p. 85",
+  "bibtex": "Wood2004Cementite",
+  "comments": "Disabled: cell volumes and their matched VM conversions represent the same observations.",
+  "source": {
+    "doi": "10.1107/S0021889803024695",
+    "snapshot_sha256": "663df7b5f08c6136c3a2245acbb1d6764553b8e68230aa1029e37d3132f76c28",
+    "locator": "Figure 3(a), p. 85",
+    "units": "angstrom^3/unit cell",
+    "audit": "source-data/Wood2004-cementite-volume.md",
+    "raw_file": "source-data/Wood2004-fe3c-figures.json",
+    "shared_evidence": "One HRPD heating series on the pooled Fe3C specimen.",
+    "pressure_convention": "30 mbar helium exchange gas; no correction to 1 atm.",
+    "composition_basis": "Nominal stoichiometric Fe3C, Pnma, Z=4.",
+    "method": "Digitized markers, backscattering CAILS (Pawley) refinement.",
+    "temperature_control_K": 0.1,
+    "printed_page": 85,
+    "pdf_page": 4,
+    "uncertainty": "Estimated standard uncertainties are within the plotted symbols; exact values and axis covariance are unreported."
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      3,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "C"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        154.401
+      ],
+      [
+        154.422
+      ],
+      [
+        154.409
+      ],
+      [
+        154.412
+      ],
+      [
+        154.418
+      ],
+      [
+        154.452
+      ],
+      [
+        154.481
+      ],
+      [
+        154.526
+      ],
+      [
+        154.581
+      ],
+      [
+        154.622
+      ],
+      [
+        154.689
+      ],
+      [
+        154.743
+      ],
+      [
+        154.776
+      ],
+      [
+        154.849
+      ],
+      [
+        154.89
+      ],
+      [
+        154.914
+      ],
+      [
+        154.973
+      ],
+      [
+        155.033
+      ],
+      [
+        155.088
+      ],
+      [
+        155.128
+      ],
+      [
+        155.146
+      ],
+      [
+        155.177
+      ],
+      [
+        155.181
+      ],
+      [
+        155.181
+      ],
+      [
+        155.287
+      ],
+      [
+        155.369
+      ],
+      [
+        155.497
+      ],
+      [
+        155.64
+      ],
+      [
+        155.768
+      ],
+      [
+        155.898
+      ],
+      [
+        156.068
+      ]
+    ]
+  ]
+}

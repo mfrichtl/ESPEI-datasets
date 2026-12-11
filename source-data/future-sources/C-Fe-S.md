@@ -1,5 +1,7 @@
 # C–Fe–S — source checklist
 
+- [ ] [Bernard J. Wood (1993), *Carbon in the core*](https://doi.org/10.1016/0012-821X%2893%2990105-I) — Wood et al. (2004) cites the proposed cementite equation of state. Recover Fe–C–S experiments to 9 GPa separately from the modeled core compositions and the [binary experiments](C-Fe.md#carbide-and-fe-c-solution-volumes).
+
 - [ ] [Dünwald–Wagner (1931)](https://doi.org/10.1002/zaac.19311990132) — Okamoto [31Dun], primary Fe–C–S equilibrium lead. Recover phase, sulfur/C analyses and gas activity convention; trace the [binary Fe–C](C-Fe.md#ferrite-and-gas-reference-checks) component that was reused.
 - [ ] Loentaritis (1963), D. Eng. thesis, Aachen — Okamoto [63Loe]; check for Mn-free primary sulfur controls from the [combined Mn/S series](C-Fe-Mn-S.md) and verify liquid demixing and graphite saturation before comparison.
 - [x] [Mori–Fujimura–Kanoshima (1963), Table 3](../Mori1963-graphite-saturation.md#alloy-saturation-assays) — 15 enabled 1550 °C states. S-7-5 split into two layers and is held without phase endpoints. Fig. 4 time controls do not supply independent equilibrium points.

@@ -1,0 +1,113 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "CEMENTITE_D011"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 3000,
+    "T": [
+      4.2,
+      20,
+      40,
+      60,
+      80,
+      100,
+      120,
+      140,
+      160,
+      180,
+      200,
+      220,
+      240,
+      260,
+      280
+    ]
+  },
+  "reference": "Wood et al. (2004), Figure 3(a), p. 85",
+  "bibtex": "Wood2004Cementite",
+  "comments": "Disabled: installed ESPEI parameter selection filters T below 298.15 K.",
+  "source": {
+    "doi": "10.1107/S0021889803024695",
+    "snapshot_sha256": "663df7b5f08c6136c3a2245acbb1d6764553b8e68230aa1029e37d3132f76c28",
+    "locator": "Figure 3(a), p. 85",
+    "units": "m^3/mol atoms",
+    "audit": "source-data/Wood2004-cementite-volume.md",
+    "raw_file": "source-data/Wood2004-fe3c-figures.json",
+    "shared_evidence": "One HRPD heating series on the pooled Fe3C specimen.",
+    "pressure_convention": "30 mbar helium exchange gas; no correction to 1 atm.",
+    "composition_basis": "Nominal stoichiometric Fe3C, Pnma, Z=4.",
+    "method": "Digitized markers, backscattering CAILS (Pawley) refinement.",
+    "temperature_control_K": 0.1,
+    "printed_page": 85,
+    "pdf_page": 4,
+    "uncertainty": "Estimated standard uncertainties are within the plotted symbols; exact values and axis covariance are unreported.",
+    "conversion": "VM = V_cell(angstrom^3) * 1e-30 * N_A / 16; four Fe3C formula units per cell."
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      3,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "C"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        5.81140347177975e-06
+      ],
+      [
+        5.812193877754501e-06
+      ],
+      [
+        5.81170457881775e-06
+      ],
+      [
+        5.811817493957001e-06
+      ],
+      [
+        5.8120433242355e-06
+      ],
+      [
+        5.813323029147e-06
+      ],
+      [
+        5.814414542159751e-06
+      ],
+      [
+        5.816108269248501e-06
+      ],
+      [
+        5.81817838013475e-06
+      ],
+      [
+        5.819721553704501e-06
+      ],
+      [
+        5.82224332514775e-06
+      ],
+      [
+        5.8242757976542504e-06
+      ],
+      [
+        5.825517864186001e-06
+      ],
+      [
+        5.82826546590775e-06
+      ],
+      [
+        5.829808639477501e-06
+      ]
+    ]
+  ]
+}

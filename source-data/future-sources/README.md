@@ -101,6 +101,7 @@ cross-link the queues and track only the relevant scope in each.
 - [Cu–Si](Cu-Si.md)
 - [Cu–Sn](Cu-Sn.md)
 - [Cu–Zn](Cu-Zn.md)
+- [F–K–Mg](F-K-Mg.md)
 - [Fe (unary iron)](Fe.md)
 - [Fe–Mn](Fe-Mn.md)
 - [Fe–Mo](Fe-Mo.md)
