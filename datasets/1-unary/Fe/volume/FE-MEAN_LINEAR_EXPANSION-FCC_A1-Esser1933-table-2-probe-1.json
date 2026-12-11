@@ -1,0 +1,109 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "MEAN_LINEAR_EXPANSION",
+  "conditions": {
+    "T": [
+      1223.15,
+      1273.15,
+      1323.15,
+      1373.15
+    ],
+    "P": 101325
+  },
+  "reference": "Esser and Müller (1933), Table 2, probe-1, p. 267",
+  "bibtex": "EsserMueller1933",
+  "comments": "Disabled: Interval-mean linear expansion derived from the lattice results; T selects the upper endpoint. This is neither an instantaneous derivative nor an independent dilatometry measurement.",
+  "source": {
+    "doi": "10.1002/srin.193300047",
+    "snapshot_sha256": "1871c66e79063fcce3c5fdd0ead0ca89152ca3d397a7195a781a10d36965631f",
+    "printed_page": 267,
+    "pdf_page": 3,
+    "locator": "Table 2, probe-1",
+    "specimen": "probe-1",
+    "units": "1/K",
+    "temperature_C_as_printed": [
+      950,
+      1000,
+      1050,
+      1100
+    ],
+    "pressure_convention": "Evacuated camera; residual pressure unreported. 101325 Pa is a nominal index; no pressure correction.",
+    "audit": "source-data/Esser1933-lattice-expansion.md",
+    "raw_file": "source-data/Esser1933-fe-c-lattice.json",
+    "lower_endpoint_K": [
+      1173.15,
+      1173.15,
+      1173.15,
+      1173.15
+    ],
+    "interval_C_as_printed": [
+      [
+        900,
+        950
+      ],
+      [
+        900,
+        1000
+      ],
+      [
+        900,
+        1050
+      ],
+      [
+        900,
+        1100
+      ]
+    ],
+    "coefficients_as_printed": [
+      25.81,
+      25.53,
+      25.44,
+      25.53
+    ],
+    "specimen_details": {
+      "preparation": "Vacuum-remelted electrolytic iron",
+      "C_mass_percent": 0.004,
+      "calibration": {
+        "a_as_printed": 2.8611,
+        "plus_minus_as_printed": 8e-05,
+        "exposures": 8
+      }
+    }
+  },
+  "values": [
+    [
+      [
+        2.581e-05
+      ],
+      [
+        2.553e-05
+      ],
+      [
+        2.544e-05
+      ],
+      [
+        2.553e-05
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

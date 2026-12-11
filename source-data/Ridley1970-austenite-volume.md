@@ -132,7 +132,7 @@ ambient-pressure BCC insertion entropy `VBBS` or the 1-atm peritectic.
 | Ref. | Role and remaining source work |
 |---|---|
 | [1] | Pearson (1958), p. 921: handbook of retained-austenite XRD; trace the primary specimen and quench conditions. |
-| [2] | `EsserMueller1933`: primary Fe and Fe–C high-temperature lattice comparator. Hilliard used it for the earlier FCC partial volumes; his reduction is dependent on it. |
+| [2] | [Esser–Müller (1933)](Esser1933-lattice-expansion.md): primary Fe and Fe–C high-temperature lattice comparator. Hilliard used it for the earlier FCC partial volumes; his reduction is dependent on it. The archived alloy series has bulk assays and no local FCC composition measurements. |
 | [3–4] | `BasinskiHumeRotherySutton1955` and `Goldschmidt1962`: pure-Fe calibration and replot sources. The Goldschmidt contribution is cited as 1962; the online conference metadata dates it 1961. |
 | [5] | `HumeRotheryReynolds1938`: primary Ag standard, no Ag measurements in the results of the present paper. |
 | [6] | Stuart–Ridley (1966), *JISI* **204**, 711–717: earlier camera/workflow and cementite thermal expansion; verify the basis and 727 °C reduction of 24.03 cm³/mol formula in the original. |

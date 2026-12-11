@@ -1,0 +1,251 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "MEAN_LINEAR_EXPANSION",
+  "conditions": {
+    "T": [
+      373.15,
+      423.15,
+      473.15,
+      523.15,
+      573.15,
+      623.15,
+      673.15,
+      723.15,
+      773.15,
+      823.15,
+      873.15,
+      923.15,
+      973.15,
+      1023.15,
+      1073.15,
+      1123.15,
+      1173.15
+    ],
+    "P": 101325
+  },
+  "reference": "Esser and Müller (1933), Table 2, probe-2, p. 267",
+  "bibtex": "EsserMueller1933",
+  "comments": "Disabled: Interval-mean linear expansion derived from the lattice results; T selects the upper endpoint. This is neither an instantaneous derivative nor an independent dilatometry measurement.",
+  "source": {
+    "doi": "10.1002/srin.193300047",
+    "snapshot_sha256": "1871c66e79063fcce3c5fdd0ead0ca89152ca3d397a7195a781a10d36965631f",
+    "printed_page": 267,
+    "pdf_page": 3,
+    "locator": "Table 2, probe-2",
+    "specimen": "probe-2",
+    "units": "1/K",
+    "temperature_C_as_printed": [
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900
+    ],
+    "pressure_convention": "Evacuated camera; residual pressure unreported. 101325 Pa is a nominal index; no pressure correction.",
+    "audit": "source-data/Esser1933-lattice-expansion.md",
+    "raw_file": "source-data/Esser1933-fe-c-lattice.json",
+    "lower_endpoint_K": [
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15
+    ],
+    "interval_C_as_printed": [
+      [
+        20,
+        100
+      ],
+      [
+        20,
+        150
+      ],
+      [
+        20,
+        200
+      ],
+      [
+        20,
+        250
+      ],
+      [
+        20,
+        300
+      ],
+      [
+        20,
+        350
+      ],
+      [
+        20,
+        400
+      ],
+      [
+        20,
+        450
+      ],
+      [
+        20,
+        500
+      ],
+      [
+        20,
+        550
+      ],
+      [
+        20,
+        600
+      ],
+      [
+        20,
+        650
+      ],
+      [
+        20,
+        700
+      ],
+      [
+        20,
+        750
+      ],
+      [
+        20,
+        800
+      ],
+      [
+        20,
+        850
+      ],
+      [
+        20,
+        900
+      ]
+    ],
+    "coefficients_as_printed": [
+      16.17,
+      15.86,
+      15.92,
+      15.96,
+      15.98,
+      15.99,
+      16.0,
+      16.09,
+      16.09,
+      16.09,
+      16.09,
+      16.09,
+      16.09,
+      16.09,
+      16.09,
+      16.09,
+      16.09
+    ],
+    "specimen_details": {
+      "preparation": "Vacuum-remelted electrolytic iron",
+      "C_mass_percent": 0.01,
+      "calibration": {
+        "a_as_printed": 2.8611,
+        "assumed": true
+      }
+    }
+  },
+  "values": [
+    [
+      [
+        1.617e-05
+      ],
+      [
+        1.5859999999999997e-05
+      ],
+      [
+        1.592e-05
+      ],
+      [
+        1.596e-05
+      ],
+      [
+        1.598e-05
+      ],
+      [
+        1.599e-05
+      ],
+      [
+        1.6e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ],
+      [
+        1.609e-05
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

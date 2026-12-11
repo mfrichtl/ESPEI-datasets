@@ -1,0 +1,168 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "conditions": {
+    "T": [
+      293.15,
+      373.15,
+      423.15,
+      473.15,
+      523.15,
+      573.15,
+      623.15,
+      673.15,
+      723.15,
+      773.15,
+      823.15,
+      873.15,
+      923.15,
+      973.15,
+      1023.15,
+      1073.15,
+      1123.15
+    ],
+    "P": 101325
+  },
+  "reference": "Esser and Müller (1933), Table 1, probe-2, p. 267",
+  "bibtex": "EsserMueller1933",
+  "comments": "Disabled: Comparison on the printed length scale with uncertain absolute calibration. Projection treats the near-pure specimen as Fe and includes the room-temperature calibration where tabulated and the two-phase observation where reported.",
+  "source": {
+    "doi": "10.1002/srin.193300047",
+    "snapshot_sha256": "1871c66e79063fcce3c5fdd0ead0ca89152ca3d397a7195a781a10d36965631f",
+    "printed_page": 267,
+    "pdf_page": 3,
+    "locator": "Table 1, probe-2",
+    "specimen": "probe-2",
+    "units": "m^3/mol atoms (unary approximation)",
+    "temperature_C_as_printed": [
+      20,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850
+    ],
+    "pressure_convention": "Evacuated camera; residual pressure unreported. 101325 Pa is a nominal index; no pressure correction.",
+    "audit": "source-data/Esser1933-lattice-expansion.md",
+    "raw_file": "source-data/Esser1933-fe-c-lattice.json",
+    "conversion": "N_A*(a_as_printed*1e-10)^3/2; 2 metal sites per conventional cell.",
+    "a_as_printed": [
+      2.8611,
+      2.8648,
+      2.8667,
+      2.8692,
+      2.8718,
+      2.8739,
+      2.8766,
+      2.8785,
+      2.8815,
+      2.8826,
+      2.8845,
+      2.8879,
+      2.8894,
+      2.8927,
+      2.894,
+      2.8973,
+      2.8986
+    ],
+    "lattice_unit_as_printed": "Å",
+    "length_scale": "The original labels the values Å. No historical wavelength or kX rescaling was applied.",
+    "shared_evidence": "The lattice data and the converted volumes represent the same diffraction results.",
+    "table_footnotes": [],
+    "two_phase_temperature_C": [],
+    "specimen_details": {
+      "preparation": "Vacuum-remelted electrolytic iron",
+      "C_mass_percent": 0.01,
+      "calibration": {
+        "a_as_printed": 2.8611,
+        "assumed": true
+      }
+    }
+  },
+  "values": [
+    [
+      [
+        7.0521252785072315e-06
+      ],
+      [
+        7.0795202890973274e-06
+      ],
+      [
+        7.093615526028632e-06
+      ],
+      [
+        7.112190377456246e-06
+      ],
+      [
+        7.131542590726775e-06
+      ],
+      [
+        7.1471988273715095e-06
+      ],
+      [
+        7.167361921694541e-06
+      ],
+      [
+        7.181573474575776e-06
+      ],
+      [
+        7.204050996552132e-06
+      ],
+      [
+        7.212304491198197e-06
+      ],
+      [
+        7.226575371084712e-06
+      ],
+      [
+        7.252159696679236e-06
+      ],
+      [
+        7.2634660688951285e-06
+      ],
+      [
+        7.2883814396427215e-06
+      ],
+      [
+        7.298212208054742e-06
+      ],
+      [
+        7.323206928431382e-06
+      ],
+      [
+        7.33306898063674e-06
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

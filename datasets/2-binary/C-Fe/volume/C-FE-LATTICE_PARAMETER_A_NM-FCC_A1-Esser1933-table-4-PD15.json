@@ -1,0 +1,106 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LATTICE_PARAMETER_A_NM",
+  "conditions": {
+    "T": [
+      993.15,
+      993.15,
+      1073.15,
+      1173.15,
+      1173.15,
+      1273.15,
+      1373.15
+    ],
+    "P": 101325,
+    "X_C": [
+      -1
+    ]
+  },
+  "reference": "Esser and Müller (1933), Table 4, PD15, p. 268",
+  "bibtex": "EsserMueller1933",
+  "comments": "Disabled: No native lattice-parameter fitting step.",
+  "source": {
+    "doi": "10.1002/srin.193300047",
+    "snapshot_sha256": "1871c66e79063fcce3c5fdd0ead0ca89152ca3d397a7195a781a10d36965631f",
+    "printed_page": 268,
+    "pdf_page": 4,
+    "locator": "Table 4, PD15",
+    "specimen": "PD15",
+    "units": "nm on the printed Å scale",
+    "temperature_C_as_printed": [
+      720,
+      720,
+      800,
+      900,
+      900,
+      1000,
+      1100
+    ],
+    "pressure_convention": "Evacuated camera; residual pressure unreported. 101325 Pa is a nominal index; no pressure correction.",
+    "audit": "source-data/Esser1933-lattice-expansion.md",
+    "raw_file": "source-data/Esser1933-fe-c-lattice.json",
+    "a_as_printed": [
+      3.6545,
+      3.6565,
+      3.6634,
+      3.682,
+      3.6828,
+      3.697,
+      3.7011
+    ],
+    "lattice_unit_as_printed": "Å",
+    "length_scale": "The original labels the values Å. No historical wavelength or kX rescaling was applied.",
+    "shared_evidence": "The lattice data and the converted volumes represent the same diffraction results.",
+    "table_row_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "bulk_mass_percent_as_printed": {
+      "C": 1.52,
+      "SI": null,
+      "MN": null,
+      "P": null,
+      "S": null
+    },
+    "room_temperature_a_calibration_assumed": 2.8611,
+    "treatment_at_720_C": "Heated first to 900 °C, cooled slowly to 720 °C, and photographed at 720 °C.",
+    "composition_convention": "X_C=-1 is an archive index for unknown FCC composition, not an evaluation condition. Table 3 lists bulk assays."
+  },
+  "values": [
+    [
+      [
+        0.36545
+      ],
+      [
+        0.36565
+      ],
+      [
+        0.36634
+      ],
+      [
+        0.3682
+      ],
+      [
+        0.36828
+      ],
+      [
+        0.3697
+      ],
+      [
+        0.37011
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LATTICE_PARAMETER_A_NM",
+  "conditions": {
+    "T": [
+      1153.15,
+      1173.15,
+      1223.15,
+      1273.15,
+      1323.15,
+      1373.15
+    ],
+    "P": 101325
+  },
+  "reference": "Esser and Müller (1933), Table 1, probe-3, p. 267",
+  "bibtex": "EsserMueller1933",
+  "comments": "Disabled: No native lattice-parameter fitting step.",
+  "source": {
+    "doi": "10.1002/srin.193300047",
+    "snapshot_sha256": "1871c66e79063fcce3c5fdd0ead0ca89152ca3d397a7195a781a10d36965631f",
+    "printed_page": 267,
+    "pdf_page": 3,
+    "locator": "Table 1, probe-3",
+    "specimen": "probe-3",
+    "units": "nm on the printed Å scale",
+    "temperature_C_as_printed": [
+      880,
+      900,
+      950,
+      1000,
+      1050,
+      1100
+    ],
+    "pressure_convention": "Evacuated camera; residual pressure unreported. 101325 Pa is a nominal index; no pressure correction.",
+    "audit": "source-data/Esser1933-lattice-expansion.md",
+    "raw_file": "source-data/Esser1933-fe-c-lattice.json",
+    "a_as_printed": [
+      3.6401,
+      3.6447,
+      3.6497,
+      3.6541,
+      3.6592,
+      3.6628
+    ],
+    "lattice_unit_as_printed": "Å",
+    "length_scale": "The original labels the values Å. No historical wavelength or kX rescaling was applied.",
+    "shared_evidence": "The lattice data and the converted volumes represent the same diffraction results.",
+    "table_footnotes": [
+      {
+        "note": 4,
+        "table_row_T_C": 870,
+        "specimen": "probe-3",
+        "T_C": 880,
+        "phase": "FCC_A1",
+        "a": 3.6401
+      }
+    ],
+    "two_phase_temperature_C": [
+      880
+    ],
+    "specimen_details": {
+      "preparation": "Sintered carbonyl iron",
+      "C_mass_percent": null,
+      "carbon_note": "Traces; no numerical assay",
+      "calibration": {
+        "a_as_printed": 2.8617,
+        "plus_minus_as_printed": 9e-05,
+        "exposures": 14
+      }
+    }
+  },
+  "values": [
+    [
+      [
+        0.36401
+      ],
+      [
+        0.36447
+      ],
+      [
+        0.36497
+      ],
+      [
+        0.36541
+      ],
+      [
+        0.36592
+      ],
+      [
+        0.36628
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

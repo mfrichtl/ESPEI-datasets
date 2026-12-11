@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LATTICE_PARAMETER_A_NM",
+  "conditions": {
+    "T": [
+      1173.15,
+      1223.15,
+      1273.15,
+      1373.15
+    ],
+    "P": 101325
+  },
+  "reference": "Esser and Müller (1933), Table 1, probe-2, p. 267",
+  "bibtex": "EsserMueller1933",
+  "comments": "Disabled: No native lattice-parameter fitting step.",
+  "source": {
+    "doi": "10.1002/srin.193300047",
+    "snapshot_sha256": "1871c66e79063fcce3c5fdd0ead0ca89152ca3d397a7195a781a10d36965631f",
+    "printed_page": 267,
+    "pdf_page": 3,
+    "locator": "Table 1, probe-2",
+    "specimen": "probe-2",
+    "units": "nm on the printed Å scale",
+    "temperature_C_as_printed": [
+      900,
+      950,
+      1000,
+      1100
+    ],
+    "pressure_convention": "Evacuated camera; residual pressure unreported. 101325 Pa is a nominal index; no pressure correction.",
+    "audit": "source-data/Esser1933-lattice-expansion.md",
+    "raw_file": "source-data/Esser1933-fe-c-lattice.json",
+    "a_as_printed": [
+      3.646,
+      3.6502,
+      3.6559,
+      3.6669
+    ],
+    "lattice_unit_as_printed": "Å",
+    "length_scale": "The original labels the values Å. No historical wavelength or kX rescaling was applied.",
+    "shared_evidence": "The lattice data and the converted volumes represent the same diffraction results.",
+    "table_footnotes": [],
+    "two_phase_temperature_C": [],
+    "specimen_details": {
+      "preparation": "Vacuum-remelted electrolytic iron",
+      "C_mass_percent": 0.01,
+      "calibration": {
+        "a_as_printed": 2.8611,
+        "assumed": true
+      }
+    }
+  },
+  "values": [
+    [
+      [
+        0.3646
+      ],
+      [
+        0.36502
+      ],
+      [
+        0.36559
+      ],
+      [
+        0.36669
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}
