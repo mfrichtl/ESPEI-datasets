@@ -1,0 +1,124 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VOLUME_PER_MOL_METAL_SITES",
+  "conditions": {
+    "T": [
+      1093,
+      1113,
+      1133,
+      1153,
+      1173
+    ],
+    "P": 0.003,
+    "X_FE": [
+      -1
+    ]
+  },
+  "reference": "Onink et al. (1993), Figure 6, Fe, p. 1015",
+  "bibtex": "Onink1993",
+  "comments": "Disabled comparison. Geometric volume N_A*(a_nm*1e-9)^3/2; two Fe sites per BCC cell. Local ferrite carbon was not measured. X_FE=-1 indexes the near-pure specimen with unmeasured phase composition.",
+  "source": {
+    "doi": "10.1016/0956-716X(93)90169-S",
+    "snapshot_sha256": "7e4d800e20a00ce4e05a840e8b57ff76b0fe244de6bb46a5c1bc7aaecef997cb",
+    "printed_page": 1015,
+    "pdf_page": 5,
+    "locator": "Figure 6, Fe",
+    "units": "m^3/mol metal sites",
+    "audit": "source-data/Onink1993-lattice-volume.md",
+    "raw_file": "source-data/Onink1993-fe-c-lattice.json",
+    "specimen": "Fe",
+    "bulk_mass_percent_as_printed": {
+      "C": "0.01",
+      "Cr": "0.001",
+      "Cu": "0.001",
+      "Mn": "0.0007",
+      "Mo": "0.002",
+      "Ni": "0.003",
+      "P": "<0.001",
+      "S": "<0.005",
+      "Sn": "0.002",
+      "Total excluding C": "<0.016"
+    },
+    "bulk_C_uncertainty_mass_percent": 0.03,
+    "pressure_convention": "Typical reported furnace vacuum 3e-8 bar = 0.003 Pa; no pointwise pressure or correction.",
+    "marker_pixel_xy": [
+      [
+        939,
+        2037
+      ],
+      [
+        960,
+        2011
+      ],
+      [
+        982,
+        1991
+      ],
+      [
+        1004,
+        1972
+      ],
+      [
+        1026,
+        1957
+      ]
+    ],
+    "lattice_nm_digitized": [
+      0.28996,
+      0.29008,
+      0.29017,
+      0.29026,
+      0.29032
+    ],
+    "uncertainty": "Reported typical dispersion among reflections: 0.00005 nm (range 0.00001–0.0002 nm); no table of pointwise uncertainties. Temperature along specimen within 2–3 K.",
+    "shared_evidence": "A lattice marker and its matching volume conversion represent one measurement.",
+    "phase_assignment": "Alpha ferrite; neither a delta-ferrite observation nor a dissolved-carbon determination.",
+    "visible_error_bar_y_top_bottom": [
+      [
+        1989,
+        2081
+      ],
+      [
+        1963,
+        2055
+      ],
+      [
+        1937,
+        2042
+      ],
+      [
+        1919,
+        2020
+      ],
+      [
+        1906,
+        2001
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        7.34066119667623e-06
+      ],
+      [
+        7.349778770955149e-06
+      ],
+      [
+        7.3566219039624526e-06
+      ],
+      [
+        7.363469283260103e-06
+      ],
+      [
+        7.368036562492447e-06
+      ]
+    ]
+  ]
+}

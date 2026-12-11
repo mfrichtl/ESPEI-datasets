@@ -1,0 +1,122 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "LATTICE_PARAMETER_A_NM",
+  "conditions": {
+    "T": [
+      872,
+      889,
+      906,
+      926,
+      944,
+      965,
+      985
+    ],
+    "P": 0.003,
+    "X_C": [
+      -1
+    ]
+  },
+  "reference": "Onink et al. (1993), Figure 6, Fe-0.8C, p. 1015",
+  "bibtex": "Onink1993",
+  "comments": "Disabled lattice representation of the paired metal-site volume series. Local ferrite carbon was not measured. X_C=-1 indexes the unknown phase composition.",
+  "source": {
+    "doi": "10.1016/0956-716X(93)90169-S",
+    "snapshot_sha256": "7e4d800e20a00ce4e05a840e8b57ff76b0fe244de6bb46a5c1bc7aaecef997cb",
+    "printed_page": 1015,
+    "pdf_page": 5,
+    "locator": "Figure 6, Fe-0.8C",
+    "units": "nm",
+    "audit": "source-data/Onink1993-lattice-volume.md",
+    "raw_file": "source-data/Onink1993-fe-c-lattice.json",
+    "specimen": "Fe-0.8C",
+    "bulk_mass_percent_as_printed": {
+      "C": "0.80",
+      "Cr": "0.0002",
+      "Cu": "0.006",
+      "Mn": "0.0005",
+      "Mo": "<0.002",
+      "Ni": "0.003",
+      "P": "0.038",
+      "S": "0.005",
+      "Sn": "0.003",
+      "Total excluding C": "<0.056"
+    },
+    "bulk_C_uncertainty_mass_percent": 0.03,
+    "pressure_convention": "Typical reported furnace vacuum 3e-8 bar = 0.003 Pa; no pointwise pressure or correction.",
+    "marker_pixel_xy": [
+      [
+        699,
+        2222
+      ],
+      [
+        717,
+        2207
+      ],
+      [
+        736,
+        2187
+      ],
+      [
+        758,
+        2164
+      ],
+      [
+        778,
+        2146
+      ],
+      [
+        800,
+        2124
+      ],
+      [
+        822,
+        2094
+      ]
+    ],
+    "lattice_nm_digitized": [
+      0.28912,
+      0.28919,
+      0.28928,
+      0.28938,
+      0.28947,
+      0.28957,
+      0.2897
+    ],
+    "uncertainty": "Reported typical dispersion among reflections: 0.00005 nm (range 0.00001–0.0002 nm); no table of pointwise uncertainties. Temperature along specimen within 2–3 K.",
+    "shared_evidence": "A lattice marker and its matching volume conversion represent one measurement.",
+    "phase_assignment": "Alpha ferrite; neither a delta-ferrite observation nor a dissolved-carbon determination.",
+    "excluded_from_equation_3": true
+  },
+  "values": [
+    [
+      [
+        0.28912
+      ],
+      [
+        0.28919
+      ],
+      [
+        0.28928
+      ],
+      [
+        0.28938
+      ],
+      [
+        0.28947
+      ],
+      [
+        0.28957
+      ],
+      [
+        0.2897
+      ]
+    ]
+  ]
+}

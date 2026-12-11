@@ -1,5 +1,7 @@
 # Al — source checklist
 
+- [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Al dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
+
 - [ ] [Forsblom–Sandberg–Grimvall (2004)](https://doi.org/10.1103/PhysRevB.69.165106) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [73], primary calculations of Al anharmonic heat capacity and a method source for the electronic expression used for Fe. Verify which Al branches are calculated and how electronic and anharmonic terms are separated.
 
 - [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Al linear expansion to roughly 400 °C per abstract. Verify specimen, units and reference length independently of the [Au](Au.md), [Ni](Ni.md), [Cu](Cu.md) and [Fe](Fe.md) measurements.

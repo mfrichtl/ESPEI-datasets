@@ -1,0 +1,206 @@
+{
+  "disabled": false,
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "T": [
+      1021,
+      1040,
+      1060,
+      1079,
+      1098,
+      1117,
+      1136,
+      1155,
+      1174,
+      1193,
+      1213,
+      1231,
+      1249
+    ],
+    "P": 0.003
+  },
+  "reference": "Onink et al. (1993), Figure 2, Fe-0.8C, p. 1013",
+  "bibtex": "Onink1993",
+  "comments": "Opt-in ESPEI StepLogVA with positive seeded FCC V0. Bulk Table 2 atom fraction represents single-phase FCC on a binary Fe–C projection; the matched lattice rows reuse the same markers.",
+  "source": {
+    "doi": "10.1016/0956-716X(93)90169-S",
+    "snapshot_sha256": "7e4d800e20a00ce4e05a840e8b57ff76b0fe244de6bb46a5c1bc7aaecef997cb",
+    "printed_page": 1013,
+    "pdf_page": 3,
+    "locator": "Figure 2, Fe-0.8C",
+    "units": "m^3/mol atoms",
+    "audit": "source-data/Onink1993-lattice-volume.md",
+    "raw_file": "source-data/Onink1993-fe-c-lattice.json",
+    "specimen": "Fe-0.8C",
+    "bulk_mass_percent_as_printed": {
+      "C": "0.80",
+      "Cr": "0.0002",
+      "Cu": "0.006",
+      "Mn": "0.0005",
+      "Mo": "<0.002",
+      "Ni": "0.003",
+      "P": "0.038",
+      "S": "0.005",
+      "Sn": "0.003",
+      "Total excluding C": "<0.056"
+    },
+    "bulk_C_uncertainty_mass_percent": 0.03,
+    "pressure_convention": "Typical reported furnace vacuum 3e-8 bar = 0.003 Pa; no pointwise pressure or correction.",
+    "marker_pixel_xy": [
+      [
+        750,
+        1744
+      ],
+      [
+        772,
+        1731
+      ],
+      [
+        795,
+        1718
+      ],
+      [
+        817,
+        1706
+      ],
+      [
+        839,
+        1691
+      ],
+      [
+        860,
+        1679
+      ],
+      [
+        882,
+        1665
+      ],
+      [
+        904,
+        1652
+      ],
+      [
+        925,
+        1640
+      ],
+      [
+        947,
+        1627
+      ],
+      [
+        968,
+        1611
+      ],
+      [
+        988,
+        1599
+      ],
+      [
+        1007,
+        1586
+      ]
+    ],
+    "lattice_nm_digitized": [
+      0.36611,
+      0.36627,
+      0.36644,
+      0.36658,
+      0.36677,
+      0.36692,
+      0.36709,
+      0.36725,
+      0.3674,
+      0.36755,
+      0.36775,
+      0.3679,
+      0.36806
+    ],
+    "uncertainty": "Reported typical dispersion among reflections: 0.00005 nm (range 0.00001–0.0002 nm); no table of pointwise uncertainties. Temperature along specimen within 2–3 K.",
+    "shared_evidence": "A lattice marker and its matching volume conversion represent one measurement.",
+    "conversion": "VM = (1-X_C)*N_A*(a_nm*1e-9)^3/4; four Fe sites per FCC cell.",
+    "X_C_binary_projection": 0.0365,
+    "Table_2_bulk_C_atom_percent": 3.65,
+    "Table_2_bulk_C_atoms_per_100_Fe": 3.79,
+    "Table_2_single_phase_fit_range_K": [
+      1000,
+      1250
+    ],
+    "phase_assignment": "Single-phase FCC above the Table 2 lower fit boundary. Digitized upper readings within 2 K of the 1253 K observed maximum are retained."
+  },
+  "values": [
+    [
+      [
+        7.118318308915272e-06
+      ],
+      [
+        7.127655082663405e-06
+      ],
+      [
+        7.137584346716881e-06
+      ],
+      [
+        7.1457683083162525e-06
+      ],
+      [
+        7.156885116106011e-06
+      ],
+      [
+        7.1656696830774104e-06
+      ],
+      [
+        7.175634212089713e-06
+      ],
+      [
+        7.18502102697399e-06
+      ],
+      [
+        7.19382859739751e-06
+      ],
+      [
+        7.202643362568422e-06
+      ],
+      [
+        7.214407579702629e-06
+      ],
+      [
+        7.223239144040803e-06
+      ],
+      [
+        7.232667420409602e-06
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        [
+          "C",
+          "VA"
+        ]
+      ]
+    ],
+    "sublattice_occupancies": [
+      [
+        1,
+        [
+          0.03788271925272444,
+          0.9621172807472755
+        ]
+      ]
+    ]
+  }
+}

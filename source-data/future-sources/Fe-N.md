@@ -1,5 +1,7 @@
 # Fe–N — source checklist
 
+- [ ] [Cheng et al. (1990)](https://doi.org/10.1016/0956-716X%2890%2990192-J) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [5]. Recover Fe–N lattice measurements, martensite/retained-austenite assignments and reduction basis separately from [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes).
+
 - [ ] Paranjpe–Cohen–Bever–Floe (1950), *Trans. AIME* **188**, 261 — [Ridley–Stuart](../Ridley1970-austenite-volume.md) [13], potential primary lattice data behind the room-temperature FCC Fe extrapolation. Recover specimen states and composition before using the inferred unary intercept.
 
 - [ ] [Diehl–Merbold–Weller (1977)](https://doi.org/10.1016/0036-9748%2877%2990080-1) — [Schaefer ref. 6](../Schaefer1977-iron-vacancies.md#citation-and-overlap-audit), irradiation recovery and N impurity trapping. Recover specimen and thermal histories; separate [C-bearing specimens](C-Fe.md#carbonvacancy-trapping).

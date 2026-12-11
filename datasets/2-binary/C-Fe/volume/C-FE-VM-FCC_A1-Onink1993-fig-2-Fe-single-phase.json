@@ -1,0 +1,125 @@
+{
+  "disabled": false,
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "T": [
+      1188,
+      1206,
+      1226,
+      1245
+    ],
+    "P": 0.003
+  },
+  "reference": "Onink et al. (1993), Figure 2, Fe, p. 1013",
+  "bibtex": "Onink1993",
+  "comments": "Opt-in ESPEI StepLogVA with positive seeded FCC V0. Bulk Table 2 atom fraction represents single-phase FCC on a binary Fe–C projection; the matched lattice rows reuse the same markers.",
+  "source": {
+    "doi": "10.1016/0956-716X(93)90169-S",
+    "snapshot_sha256": "7e4d800e20a00ce4e05a840e8b57ff76b0fe244de6bb46a5c1bc7aaecef997cb",
+    "printed_page": 1013,
+    "pdf_page": 3,
+    "locator": "Figure 2, Fe",
+    "units": "m^3/mol atoms",
+    "audit": "source-data/Onink1993-lattice-volume.md",
+    "raw_file": "source-data/Onink1993-fe-c-lattice.json",
+    "specimen": "Fe",
+    "bulk_mass_percent_as_printed": {
+      "C": "0.01",
+      "Cr": "0.001",
+      "Cu": "0.001",
+      "Mn": "0.0007",
+      "Mo": "0.002",
+      "Ni": "0.003",
+      "P": "<0.001",
+      "S": "<0.005",
+      "Sn": "0.002",
+      "Total excluding C": "<0.016"
+    },
+    "bulk_C_uncertainty_mass_percent": 0.03,
+    "pressure_convention": "Typical reported furnace vacuum 3e-8 bar = 0.003 Pa; no pointwise pressure or correction.",
+    "marker_pixel_xy": [
+      [
+        943,
+        1847
+      ],
+      [
+        964,
+        1832
+      ],
+      [
+        985,
+        1817
+      ],
+      [
+        1005,
+        1802
+      ]
+    ],
+    "lattice_nm_digitized": [
+      0.36484,
+      0.36502,
+      0.36521,
+      0.3654
+    ],
+    "uncertainty": "Reported typical dispersion among reflections: 0.00005 nm (range 0.00001–0.0002 nm); no table of pointwise uncertainties. Temperature along specimen within 2–3 K.",
+    "shared_evidence": "A lattice marker and its matching volume conversion represent one measurement.",
+    "conversion": "VM = (1-X_C)*N_A*(a_nm*1e-9)^3/4; four Fe sites per FCC cell.",
+    "X_C_binary_projection": 0.0005,
+    "Table_2_bulk_C_atom_percent": 0.05,
+    "Table_2_bulk_C_atoms_per_100_Fe": 0.05,
+    "Table_2_single_phase_fit_range_K": [
+      1180,
+      1250
+    ],
+    "phase_assignment": "Single-phase FCC above the Table 2 lower fit boundary. Digitized upper readings within 2 K of the 1253 K observed maximum are retained."
+  },
+  "values": [
+    [
+      [
+        7.307705730164006e-06
+      ],
+      [
+        7.3185272089490995e-06
+      ],
+      [
+        7.329961465329902e-06
+      ],
+      [
+        7.34140762521471e-06
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        [
+          "C",
+          "VA"
+        ]
+      ]
+    ],
+    "sublattice_occupancies": [
+      [
+        1,
+        [
+          0.0005002501250625312,
+          0.9994997498749375
+        ]
+      ]
+    ]
+  }
+}

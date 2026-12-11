@@ -1,5 +1,7 @@
 # Au — source checklist
 
+- [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Au dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
+
 - [ ] [Rice-Evans–Chaglar–El Khangi (1978)](https://doi.org/10.1103/PhysRevLett.40.716) — [Matter ref. 18](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary low-temperature Au positron comparator. Separate deformation and thermal effects; other measurements are [In](In.md), [Zn](Zn.md), and [Cd](Cd.md).
 
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 300–800 K FCC rate changes and inputs archived disabled. Observed and predicted decreases differ by 3.6 percentage points.

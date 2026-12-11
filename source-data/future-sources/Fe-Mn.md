@@ -14,5 +14,5 @@
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [ ] [Lu et al. atmospheric assessment](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 10, fcc Fe extrapolations: secondary guide. Any unary estimates already archived do not supply the parent alloy data.
-- [ ] C. Liu, A. Bottger, Th.H. de Keijser, E.J. Mittemeijer, Scr. Metall. 24 (1990) 509. — Lu atmospheric [124], Fig. 10, fcc Fe extrapolations. Source guide or evaluated comparison; trace reused inputs.
+- [ ] [Cheng et al. (1990)](https://doi.org/10.1016/0956-716X%2890%2990192-J) — Lu atmospheric [124], Fig. 10, source guide for an extrapolated [FCC Fe](Fe.md) comparison. The paper is identified as Fe–C and Fe–N; no primary Fe–Mn evidence has been verified.
 - [ ] C.-M. Li, F. Sommer, E.J. Mittemeijer, Mater. Sci. Eng. 325A (2002) 307. — Lu atmospheric [125], Fig. 10, fcc Fe extrapolations. Source guide or evaluated comparison; trace reused inputs.

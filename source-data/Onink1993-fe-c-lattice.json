@@ -1,0 +1,96 @@
+{
+  "doi": "10.1016/0956-716X(93)90169-S",
+  "repository_url": "https://resolver.tudelft.nl/uuid:2c2306e8-8159-40a3-aeac-077b283f6510",
+  "snapshot_sha256": "7e4d800e20a00ce4e05a840e8b57ff76b0fe244de6bb46a5c1bc7aaecef997cb",
+  "typical_furnace_pressure_bar": 3e-8,
+  "table_1": {
+    "printed_page": 1011,
+    "columns_mass_percent": ["C", "Cr", "Cu", "Mn", "Mo", "Ni", "P", "S", "Sn", "Total excluding C"],
+    "C_uncertainty_mass_percent": 0.03,
+    "specimen_rows_as_printed": {
+      "Fe": ["0.01", "0.001", "0.001", "0.0007", "0.002", "0.003", "<0.001", "<0.005", "0.002", "<0.016"],
+      "Fe-0.3C": ["0.28", "0.002", "0.001", "0.0002", "<0.002", "<0.001", "<0.004", "<0.005", "<0.004", "<0.019"],
+      "Fe-0.4C": ["0.38", "<0.001", "0.001", "0.0001", "<0.002", "<0.001", "<0.003", "<0.005", "<0.004", "<0.016"],
+      "Fe-0.6C": ["0.57", "0.001", "0.002", "0.0009", "0.002", "0.001", "<0.001", "<0.005", "0.001", "<0.014"],
+      "Fe-0.8C": ["0.80", "0.0002", "0.006", "0.0005", "<0.002", "0.003", "0.038", "0.005", "0.003", "<0.056"]
+    }
+  },
+  "table_2": {
+    "printed_page": 1013,
+    "role": "Fits to single-phase FCC markers from Figure 2, with specimen compositions. Parentheses denote the printed uncertainty subscript.",
+    "columns": ["C_atom_percent", "C_atoms_per_100_Fe_atoms", "fit_range_K", "a1000_nm", "alpha_in_1e-6_per_K"],
+    "specimen_rows": {
+      "Fe": [0.05, 0.05, [1180, 1250], "0.36320(4)", "24.7(2)"],
+      "Fe-0.3C": [1.30, 1.32, [1080, 1250], "0.36399(4)", "24.5(3)"],
+      "Fe-0.4C": [1.75, 1.78, [1060, 1250], "0.36436(2)", "24.2(3)"],
+      "Fe-0.6C": [2.60, 2.72, [1030, 1250], "0.36511(6)", "23.2(3)"],
+      "Fe-0.8C": [3.65, 3.79, [1000, 1250], "0.36595(6)", "22.9(3)"]
+    }
+  },
+  "table_3": {
+    "printed_page": 1014,
+    "role": "Dependent pure-Fe FCC fits to this work and literature. Parentheses denote the printed uncertainty subscript.",
+    "columns": ["fit_range_K", "a1000_nm", "alpha_in_1e-6_per_K"],
+    "rows": {
+      "this work": [[1180, 1250], "0.36320(4)", "24.7(3)"],
+      "[1] Basinski": [[1189, 1661], "0.36303(3)", "23.6(1)"],
+      "[2] Goldschmidt": [[1185, 1528], "0.36321(7)", "21.5(6)"],
+      "[3] Kohlhaas": [[1223, 1634], "0.36375(6)", "20.3(3)"],
+      "[4] Gorton": [[1193, 1343], "0.36341(4)", "19.5(6)"]
+    }
+  },
+  "equations": {
+    "1": {
+      "printed_page": 1013,
+      "equation": "a_gamma(T) = a1000 * (1 + alpha * (T - 1000)); T in K, lattice lengths in nm, alpha in K^-1."
+    },
+    "2a": {
+      "printed_page": 1015,
+      "equation": "a_gamma(r,T) = (a0 + a1*r) * (1 + (b0 - b1*r)*1e-6*(T - 1000)); r = C atoms per 100 Fe atoms.",
+      "coefficients_as_printed": {"a0": "0.36308(6)", "a1": "0.00075(2)", "b0": "24.9(2)", "b1": "0.6(1)"}
+    },
+    "2b": {
+      "printed_page": 1015,
+      "equation": "a_gamma(f,T) = (a0 + a1*f) * (1 + (b0 - b1*f)*1e-6*(T - 1000)); f = atomic percent C.",
+      "coefficients_as_printed": {"a0": "0.36306(7)", "a1": "0.00078(3)", "b0": "24.9(2)", "b1": "0.5(1)"}
+    },
+    "3": {
+      "printed_page": 1015,
+      "equation": "a_alpha(T) = a800 * (1 + b*1e-6*(T - 800)); T in K, lattice length in nm.",
+      "coefficients_as_printed": {"a800": "0.28863(4)", "b": "17.5(5)"},
+      "range_K": [800, 1200],
+      "excluded_specimens": ["Fe-0.8C"]
+    }
+  },
+  "digitization": {
+    "coordinates": "Zero-indexed (x right, y down) pixels in the embedded 2480 x 3504 scan, reproduced by pdfimages -png.",
+    "method": "Manually locate resolvable marker centers. Interpolate temperatures between top and bottom tick positions, then between adjacent ticks. Interpolate lattice lengths between paired left/right tick heights, then between adjacent ticks. No fit-line sampling or snapping to the nominal cooling schedule.",
+    "figure_2": {
+      "printed_page": 1013,
+      "temperature_ticks_K_top_bottom": [[1000, 722, 730], [1100, 839, 845], [1200, 953, 959], [1300, 1061.5, 1067]],
+      "temperature_axis_y_top_bottom": [1509, 1996],
+      "lattice_ticks_nm_left_right": [[0.369, 1508, 1510], [0.368, 1589, 1591], [0.367, 1672, 1673], [0.366, 1753, 1754], [0.365, 1834, 1834], [0.364, 1915, 1915], [0.363, 1996, 1996]],
+      "lattice_axis_x_left_right": [672, 1108],
+      "markers": {
+        "Fe": [[943, 1847], [964, 1832], [985, 1817], [1005, 1802]],
+        "Fe-0.3C": [[757, 1829], [779, 1849], [841, 1849], [864, 1833], [887, 1814], [909, 1801], [931, 1786], [952, 1772], [975, 1758], [995, 1745], [1015, 1731]],
+        "Fe-0.4C": [[820, 1834], [841, 1818], [863, 1801], [885, 1791], [907, 1778], [929, 1766], [951, 1750], [972, 1736], [993, 1722], [1013, 1707]],
+        "Fe-0.6C": [[771, 1801], [792, 1788], [814, 1775], [837, 1760], [857, 1750], [879, 1735], [902, 1721], [924, 1708], [947, 1692], [968, 1677], [989, 1667], [1017, 1650]],
+        "Fe-0.8C": [[726, 1758], [750, 1744], [772, 1731], [795, 1718], [817, 1706], [839, 1691], [860, 1679], [882, 1665], [904, 1652], [925, 1640], [947, 1627], [968, 1611], [988, 1599], [1007, 1586]]
+      }
+    },
+    "figure_6": {
+      "printed_page": 1015,
+      "temperature_ticks_K_top_bottom": [[800, 614.5, 620], [900, 726, 731], [1000, 836, 841], [1100, 944.5, 949], [1200, 1054, 1058]],
+      "temperature_axis_y_top_bottom": [1808, 2359],
+      "lattice_ticks_nm_left_right": [[0.291, 1808, 1808], [0.2905, 1918, 1918], [0.290, 2029, 2029], [0.2895, 2138.5, 2138.5], [0.289, 2248, 2248.5], [0.2885, 2359, 2359]],
+      "lattice_axis_x_left_right": [623, 1049],
+      "markers": {
+        "Fe": [[939, 2037], [960, 2011], [982, 1991], [1004, 1972], [1026, 1957]],
+        "Fe-0.8C": [[699, 2222], [717, 2207], [736, 2187], [758, 2164], [778, 2146], [800, 2124], [822, 2094]]
+      },
+      "Fe_visible_error_bar_y_top_bottom": [[1989, 2081], [1963, 2055], [1937, 2042], [1919, 2020], [1906, 2001]],
+      "held_extraction": "Only the separated high-temperature Fe branch and distinguishable Fe-0.8C circles are assigned. Other specimens and the crowded lower-temperature Fe markers overlap each other, error bars and the fit line."
+    }
+  }
+}

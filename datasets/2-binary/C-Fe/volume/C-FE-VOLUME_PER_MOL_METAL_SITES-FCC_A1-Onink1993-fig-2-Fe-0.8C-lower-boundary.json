@@ -1,0 +1,74 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VOLUME_PER_MOL_METAL_SITES",
+  "conditions": {
+    "T": [
+      1000
+    ],
+    "P": 0.003,
+    "X_C": [
+      -1
+    ]
+  },
+  "reference": "Onink et al. (1993), Figure 2, Fe-0.8C, p. 1013",
+  "bibtex": "Onink1993",
+  "comments": "Disabled comparison. X_C=-1 is an archive index; no local FCC composition assigned.",
+  "source": {
+    "doi": "10.1016/0956-716X(93)90169-S",
+    "snapshot_sha256": "7e4d800e20a00ce4e05a840e8b57ff76b0fe244de6bb46a5c1bc7aaecef997cb",
+    "printed_page": 1013,
+    "pdf_page": 3,
+    "locator": "Figure 2, Fe-0.8C",
+    "units": "m^3/mol metal sites",
+    "audit": "source-data/Onink1993-lattice-volume.md",
+    "raw_file": "source-data/Onink1993-fe-c-lattice.json",
+    "specimen": "Fe-0.8C",
+    "bulk_mass_percent_as_printed": {
+      "C": "0.80",
+      "Cr": "0.0002",
+      "Cu": "0.006",
+      "Mn": "0.0005",
+      "Mo": "<0.002",
+      "Ni": "0.003",
+      "P": "0.038",
+      "S": "0.005",
+      "Sn": "0.003",
+      "Total excluding C": "<0.056"
+    },
+    "bulk_C_uncertainty_mass_percent": 0.03,
+    "pressure_convention": "Typical reported furnace vacuum 3e-8 bar = 0.003 Pa; no pointwise pressure or correction.",
+    "marker_pixel_xy": [
+      [
+        726,
+        1758
+      ]
+    ],
+    "lattice_nm_digitized": [
+      0.36594
+    ],
+    "uncertainty": "Reported typical dispersion among reflections: 0.00005 nm (range 0.00001–0.0002 nm); no table of pointwise uncertainties. Temperature along specimen within 2–3 K.",
+    "shared_evidence": "A lattice marker and its matching volume conversion represent one measurement.",
+    "conversion": "V_sites = N_A*(a_nm*1e-9)^3/4; four Fe sites per FCC cell.",
+    "Table_2_bulk_C_atom_percent": 3.65,
+    "Table_2_bulk_C_atoms_per_100_Fe": 3.79,
+    "Table_2_single_phase_fit_range_K": [
+      1000,
+      1250
+    ],
+    "phase_assignment": "Within 3 K of the Table 2 lower boundary; single-phase assignment is unresolved."
+  },
+  "values": [
+    [
+      [
+        7.377692708547047e-06
+      ]
+    ]
+  ]
+}

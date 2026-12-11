@@ -1,5 +1,7 @@
 # Al–O — source checklist
 
+- [ ] [NBS Circular 539 **9** (1960), p. 3](https://doi.org/10.6028/NBS.CIRC.539v9) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [7], corundum calibration source for the neutron wavelength (cited as 1959). Verify the reference specimen/temperature and relationship to the certified powder; Onink reports no new alumina lattice measurement.
+
 - [x] [Krielaart–Brakman–van der Zwaag (1996), §3](../Krielaart1996-Fe-C-DSC.md#citation-and-overlap-audit) — sapphire was run as a heat-flow reference for the [Fe–C scans](C-Fe.md#solid-state-transformation-calorimetry). The adopted reference function and unprinted sapphire signal supply no new Al–O observation.
 - [ ] [Cox, enthalpy section of the IUPAC reference-material recommendations (1974), pp. 403–404](https://doi.org/10.1351/pac197440030391) — Krielaart [7] mislocates the α-alumina section at p. 419. Verify the evaluated reference Cp, temperature range and primary calorimetry before comparing with the Ferrier–Olette or NBS sapphire series. This is a separate question from [DSC temperature and lag calibration](C-Fe.md#solid-state-transformation-calorimetry).
 - [x] [Morris et al. (1966), Table 1](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit) — seven alumina instrument calibration drops archived disabled; the listed enthalpies were adopted from Ferrier–Olette rather than measured independently. The tabular and prose standard deviations disagree.

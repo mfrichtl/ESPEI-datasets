@@ -89,7 +89,7 @@
 - [ ] F. Foote, E.R. Jette, Phys. Rev. 58 (1940) 81. — Lu atmospheric [16], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] I.-K. Suh, H. Ohta, Y. Waseda, J. Mater. Sci. 23 (1988) 757. — Lu atmospheric [26], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] E.R. Jette, F. Foote, J. Chem. Phys. 3 (1935) 605. — Lu atmospheric [59], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
-- [ ] R. Kohlhaas, P. Dunner, N. Schmitz-Pranghe, Z. Ang. Phys. 23 (1967) 245. — Lu atmospheric [73], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Kohlhaas–Dünner–Schmitz-Pranghe (1967), *Z. Angew. Phys.* **23**, 245–249 — Lu atmospheric [73], Fig. 17 and [Onink](../Onink1993-lattice-volume.md#citation-leads) [3]. Recover primary Ni diffraction and units separately from [Fe](Fe.md) and [Co](Co.md), and check against the Lu reduction.
 - [ ] V.V. Makeev, P.S. Popel, High Temp. 28 (1990) 525. — Lu atmospheric [96], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] M. Kantola, E. Tokola, Ann. Acad. Sci. Fenn. Ser. A6: Physica 223A (1967) 1. — Lu atmospheric [105], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] F.W. Batchelder, R.F. Raeuchle, Acta Cryst. 7 (1954) 464. — Lu atmospheric [111], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.

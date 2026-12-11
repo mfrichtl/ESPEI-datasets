@@ -40,7 +40,7 @@
 - [ ] E.A. Owen, D.M. Jones, Proc. Phys. Soc. (London) 67B (1954) 456. — Lu atmospheric [70], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] I.S. Bolgov, Y.N. Smirnov, V.A. Finkel, Phys. Metals Metallogr. (translated from Fiz. Metal. Metalloved) 17 (1964) 76. — Lu atmospheric [71], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] S. Müller, P. Scholten, Z. Ang. Phys. 20 (1966) 498. — Lu atmospheric [72], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
-- [ ] R. Kohlhaas, P. Dunner, N. Schmitz-Pranghe, Z. Ang. Phys. 23 (1967) 245. — Lu atmospheric [73], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] Kohlhaas–Dünner–Schmitz-Pranghe (1967), *Z. Angew. Phys.* **23**, 245–249 — Lu atmospheric [73], Figs. 6–7 and [Onink](../Onink1993-lattice-volume.md#citation-leads) [3]. Recover primary Co XRD by phase and check units and replot overlap; see the [Fe](Fe.md) and [Ni](Ni.md) studies in the same paper.
 - [ ] F. Vincent, M. Figlarz, Comptes Rendus Hebdomadaires des Seances de l’Academie des Sciences, Serie C: Sciences Chimiques 264C (1967) 1270. — Lu atmospheric [74], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] G.I. Kulesko, A.L. Seryugin, Phys. Metals Metallogr. (translated from Fiz. Metal. Metalloved) 26 (1968) 140. — Lu atmospheric [75], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] M.P. Arbuzov, I.A. Zelenko, Phys. Metals. Metallogr. 18 (1964) 149. — Lu atmospheric [76], Fig. 6–7. Potential primary evidence; check specimen, units and overlap before use.

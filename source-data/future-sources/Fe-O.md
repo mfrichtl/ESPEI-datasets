@@ -1,5 +1,7 @@
 # Fe–O — source checklist
 
+- [ ] [Gorton–Bitsianes–Joseph (1965)](https://onetunnel.org/documents/institute-of-metals-division-thermal-expansion-coefficients-for-iron-and-its-oxides-from-x-ray-diffraction-measurements-at-elevated-temperatures) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [4]. Primary oxide diffraction lead (wüstite, magnetite, hematite and goethite); verify oxide stoichiometry, temperature and atmosphere. Separate measured lengths from fitted expansions and the [metallic Fe](Fe.md) data; goethite contains H.
+
 - [ ] [Floridis–Chipman (1958)](https://www.osti.gov/biblio/4305517) — Suzuki [10], primary H₂/H₂O oxygen self-interaction and gas calibration. Separate the reproduced early results from new Fe–O assays and alloy series in [Co](Co-Fe-O.md), [Mo](Fe-Mo-O.md), [W](Fe-O-W.md), [Cu](Cu-Fe-O.md), [Au](Au-Fe-O.md) and [Pt](Fe-O-Pt.md). Check the AIME volume against OneMine's later catalog date.
 - [ ] [Matoba–Kuwana (1965), Japanese](https://doi.org/10.2355/tetsutohagane1955.51.2_163) — Suzuki [11], gas comparison for dilute O, especially Co, Mo and W. Resolve Fe controls and the common gas convention across [Co](Co-Fe-O.md), [Cr](Cr-Fe-O.md), [Mo](Fe-Mo-O.md), [Ni](Fe-Ni-O.md), [Sn](Fe-O-Sn.md) and [W](Fe-O-W.md).
 - [ ] [Matoba–Kuwana (1965), *Tetsu-to-Hagané Overseas*](https://doi.org/10.2355/isijintoverseas.5.3_187) — related publication to Suzuki [11]; compare contents and same-temperature gas/assay rows before counting both.

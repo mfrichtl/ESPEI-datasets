@@ -1,5 +1,7 @@
 # Ag — source checklist
 
+- [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Ag dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
+
 - [x] [Rogez–Le Coze (1980), §6.1](../Fe-solid-calorimetry-crosswalk.md#rogez-and-le-coze-1980) — pure Ag at 800–1100 K was used for an apparatus-addendum calibration with literature Cp. No numerical raw or corrected Ag specimen data are tabulated; do not infer a new Cp series from the calibration.
 
 - [ ] [McGervey–Triftshäuser (1973)](https://doi.org/10.1016/0375-9601%2873%2990957-2) — [Herlach ref. 4](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Ag/[Cu](Cu.md) positron comparator. Check overlap with the expanded 1975 Ag/Cu/Au study before treating the reductions as independent.

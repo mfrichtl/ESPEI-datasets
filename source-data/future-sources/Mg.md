@@ -1,5 +1,7 @@
 # Mg — source checklist
 
+- [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Mg dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
+
 - [ ] [McCammon–White (1965)](https://doi.org/10.1080/14786436508224923) — [Herlach ref. 17](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary HCP Mg low-temperature directional expansion. Verify basis and basal/axial assignments separately from [Cd](Cd.md) and [Zn](Zn.md).
 
 - [ ] [Triftshäuser (1975)](https://doi.org/10.1103/PhysRevB.12.4634) — [Matter ref. 2](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary solid-Mg angular correlation with an expansion signal but no resolved trapping per the abstract. Check the temperature range and baseline independently of the [Al](Al.md), [In](In.md) and [Pb](Pb.md) curves.

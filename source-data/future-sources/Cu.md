@@ -1,5 +1,7 @@
 # Cu — source checklist
 
+- [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Cu dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
+
 - [ ] [Morris–Zellars (1956)](https://doi.org/10.1007/BF03377824) — [Morris RI 6723 n. 8](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit), precursor apparatus and primary liquid Cu vapor-pressure data. Verify temperatures, pressure basis and reduction of the [Cu–Fe](Cu-Fe.md) activity reference; RI 6723 specifies no Cu drop or freezing-point number.
 
 - [ ] [Braun–Kohlhaas (1965) Fig. 1](../BraunKohlhaas1965-calorimetry.md#fe-heat-capacity-and-transformations) — the Cu curve is a comparison with no assigned source or acquisition. Locate the original series before quantitative use. [Shimizu et al. (1963)](https://doi.org/10.1143/jpsj.18.801), Braun [44], is a separate source guide for low-T Cu Cp used in the [Cu–Ni](Cu-Ni.md) band model.

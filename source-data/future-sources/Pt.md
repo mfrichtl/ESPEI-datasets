@@ -1,5 +1,7 @@
 # Pt — source checklist
 
+- [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Pt dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
+
 - [x] [Morris et al. (1966), Table 1](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit) — eight Pt instrument calibration drops archived disabled. The listed Pt enthalpies were adopted, so they do not independently constrain Pt.
 - [x] [Pattison–Willows (1956), Table IX](../PattisonWillows1956-iron-enthalpy.md#cross-system-controls-and-citation-audit) — evaluated suspension correction archived disabled; no new Pt drops.
 - [ ] Wüst–Meuthen–Durrer (1918), *Forschungsarbeiten* **204**, p. 1 — Pattison–Willows [13], primary Pt and [Fe](Fe.md) enthalpy lead. Table IX uses Wüst's smoothed Pt data without recalibration; recover the original temperatures and experiment IDs.
