@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["C"],
+    "phases": ["GRAPHITE"],
+    "conditions": {"P": 101325, "T": [800, 900], "X_C": [1.0]},
+    "output": "LOG10_KP_CH4_FORM",
+    "values": [[[0.1494], [-0.4881]]],
+    "reference": "Wagman et al. (1945), Table 8, methane formation log10 Kf (800–900 K)",
+    "bibtex": "Wagman1945",
+    "comments": "External graphite reference bracketing Smith (1962) Fig. 6; disabled reference data, not a graphite or gas phase-fitting target. The 800 K Gibbs value from the same table is already archived in the Browning background comparison and is not independent.",
+    "source": {
+        "doi": "10.6028/jres.034.004",
+        "url": "https://nvlpubs.nist.gov/nistpubs/jres/34/jresv34n2p143_A1b.pdf",
+        "snapshot_sha256": "40b6d52c243989728d35fe15c1418d853ddba45dee1a3f0d1611f521445b1d07",
+        "locator": "Table 8, facing printed p. 156 (PDF p. 15), log10 Kf block, methane row; 1 atm convention on printed p. 144 (PDF p. 2).",
+        "raw_table": "source-data/Wagman1945-smith-graphite-calibration.csv",
+        "audit": "source-data/Wagman1945-smith-graphite-calibration.md",
+        "reaction_stoichiometry": {"C(graphite)": -1, "H2(g)": -2, "CH4(g)": 1},
+        "stored_units": "Printed common logarithm of dimensionless K at 1 atm.",
+        "uncertainty": "No pointwise standard deviations tabulated for these values."
+    }
+}

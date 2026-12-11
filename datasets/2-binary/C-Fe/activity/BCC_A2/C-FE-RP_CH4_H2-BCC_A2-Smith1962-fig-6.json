@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "T": 892.15, "X_C": [0.0001213401, 0.0002036150, 0.0002087278]},
+    "output": "RP_CH4_H2",
+    "values": [[[0.248, 0.422, 0.423]]],
+    "reference": "Smith (1962), Fig. 6, open circles at 619 °C",
+    "bibtex": "Smith1962CarbonFerrite",
+    "comments": "Disabled raw gas-quotient comparison; conditions retain total combustion carbon. The two upper circles partly overlap and are not assumed to be independent replicates. The graphite line is a dependent reduction stored separately.",
+    "source": {
+        "snapshot_sha256": "795e8762bc8faeb6c44dd75e061f353bce4cada526568cab5aaf6196d75daa2e",
+        "locator": "Fig. 6, p. 108 (PDF p. 4), three open-circle centers",
+        "raw_table": "source-data/Smith1962-fig-6.csv",
+        "audit": "source-data/Smith1962-ferrite-diffusivity.md",
+        "kind": "digitized gas-equilibration and ferrite combustion assay pairs",
+        "stored_units": "As-plotted p_CH4/p_H2^2; the graphite line and Wagman Table 8 agree on the numeric 1-atm convention. X_C is binary atomic fraction from plotted wt% C, using 12.011 g/mol C and 55.845 g/mol Fe.",
+        "pressure": "P = -1 indexes unreported total run pressure, distinct from the reaction reference pressure.",
+        "uncertainty": "No pointwise gas or assay errors reported; see audit for graphical reading resolution."
+    }
+}

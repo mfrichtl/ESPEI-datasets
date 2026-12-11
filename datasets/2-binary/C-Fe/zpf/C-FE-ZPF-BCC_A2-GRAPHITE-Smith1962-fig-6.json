@@ -1,0 +1,21 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2", "GRAPHITE"],
+    "conditions": {"P": -1, "T": [892.15]},
+    "output": "ZPF",
+    "values": [[["BCC_A2", ["C"], [0.0001743319]], ["GRAPHITE", ["C"], [null]]]],
+    "reference": "Smith (1962), Fig. 6, gas-calibrated graphite saturation at 619 °C",
+    "bibtex": "Smith1962CarbonFerrite",
+    "comments": "Disabled comparison. About 38 wt ppm C from the intersection of Smith's line with the Wagman graphite gas quotient. Graphite was not contacted or assayed. Shares the Fig. 6 measurements with the gas-quotient record and the derived cementite saturation.",
+    "source": {
+        "snapshot_sha256": "795e8762bc8faeb6c44dd75e061f353bce4cada526568cab5aaf6196d75daa2e",
+        "locator": "Fig. 6, p. 108 (PDF p. 4), dashed graphite line intersection",
+        "raw_table": "source-data/Smith1962-fig-6.csv",
+        "audit": "source-data/Smith1962-ferrite-diffusivity.md",
+        "kind": "digitized gas-calibrated solubility estimate",
+        "graphite_calibration": "datasets/1-unary/C/equilibrium-thermochemical/Wagman1945/C-LOG10_KP_CH4_FORM-GRAPHITE-Wagman1945-800-900K.json",
+        "stored_units": "Binary atomic fraction from 0.00375 wt% total C, using 12.011 g/mol C and 55.845 g/mol Fe.",
+        "pressure": "P = -1 indexes unreported total run pressure; graphite gas reference uses 1 atm."
+    }
+}

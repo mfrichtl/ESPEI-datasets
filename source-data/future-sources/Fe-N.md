@@ -1,5 +1,7 @@
 # Fe–N — source checklist
 
+- [ ] [Maringer–Manning (1959), PB149865](https://www.osti.gov/biblio/4244720) — [Smith (1962)](../Smith1962-ferrite-diffusivity.md#citation-and-overlap-audit) [36], magnetic-relaxation lead. Check the report and related short paper for separate nitrogen additions and overlapping carbon runs before assigning Fe–N data.
+
 - [ ] [Cheng et al. (1990)](https://doi.org/10.1016/0956-716X%2890%2990192-J) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [5]. Recover Fe–N lattice measurements, martensite/retained-austenite assignments and reduction basis separately from [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes).
 
 - [ ] Paranjpe–Cohen–Bever–Floe (1950), *Trans. AIME* **188**, 261 — [Ridley–Stuart](../Ridley1970-austenite-volume.md) [13], potential primary lattice data behind the room-temperature FCC Fe extrapolation. Recover specimen states and composition before using the inferred unary intercept.

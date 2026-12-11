@@ -1,5 +1,8 @@
 # C–Fe–Si — source checklist
 
+- [ ] Leak–Leak (1958), *J. Iron Steel Inst.* **189**, p. 256 — [Smith (1962)](../Smith1962-ferrite-diffusivity.md#citation-and-overlap-audit) [35], silicon–iron carbon solubility and diffusion. Recover the Si assay, probe method and phase scope before comparing with binary ferrite.
+- [ ] [Smith (1948)](https://doi.org/10.1021/ja01188a028) — Smith (1962) [8], methane equilibration at 1000 °C. Recover the Fe–Si–C assays and graphite reference alongside the [Fe–Mn–C](C-Fe-Mn.md) runs; keep the [binary extrapolation](C-Fe.md#fcc-activities-and-solid-boundaries) separate.
+
 - [ ] [Kawai–Tsuji–Kanemoto (1974)](https://doi.org/10.2355/tetsutohagane1955.60.1_38) — [Ogino](../Ogino1984-liquid-density.md) [27], primary melt viscosity. Verify ternary specimen conditions separately from the [Fe–C](C-Fe.md#ogino-liquid-volume-comparison-sources) series.
 
 - [ ] Kraume (1969), TU Clausthal thesis — Okamoto [69Kra]; recover Si-dependent liquidus onsets, measured carbon and silicon and phase identity. Cross-check binary controls and distinguish from P/Ni/Mn or mixed alloy runs.

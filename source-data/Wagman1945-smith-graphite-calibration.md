@@ -17,6 +17,11 @@ records use only the printed common logarithms, with no energy conversion:
   his uncalibrated 1200 °C isotherm. The lower nodes bracket his two
   directly calibrated isotherms for comparison.
 
+The separate [800–900 K Table 8 record](../datasets/1-unary/C/equilibrium-thermochemical/Wagman1945/C-LOG10_KP_CH4_FORM-GRAPHITE-Wagman1945-800-900K.json)
+brackets the [Smith (1962) 619 °C isotherm](Smith1962-ferrite-diffusivity.md#the-619-c-gas-equilibration).
+The printed 800 K log equilibrium constant and the 800 K Gibbs value
+archived for Browning describe the same evaluated reaction.
+
 Both use the historical gas standard of **1 atm**, matching the numeric
 quotients in Smith. For reference reductions use \(K=10^{\log_{10}K}\) at
 the required temperature and \(a_C=q/K\) only with the matching reaction.

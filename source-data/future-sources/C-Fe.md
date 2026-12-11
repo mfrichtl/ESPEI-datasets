@@ -24,8 +24,6 @@ for the independent FCC assessment.
 - [ ] J. Driesen (1914), *Ferrum* **11**, p. 129 — [Ruer–Goerens p. 173 n. 3](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary pearlite hysteresis lead. Recover runs and cooling/heating protocols underlying the cited 30 °C difference.
 - [ ] Schwartz (1935), *Trans. ASM* **23**, starting p. 126 — Wells [3,13,18] and the published discussion; recover the high-carbon heating arrests and specimen histories. Check overlap with Schwartz's later discussion of Wells and the separate 1938 Schwartz–Barnett paper (same issue, starts at p. 358).
 - [ ] [Smith (1948)](https://doi.org/10.1021/ja01188a028) — [Smith citation audit](../Smith1959-cementite-solubility.md), Hasebe Fig. 7/ref. 37 and Hawkes [10]; recover the Fe–Si–C and [Fe–Mn–C](C-Fe-Mn.md) runs. Do not store the 1000 °C zero-Si extrapolation as measured binary graphite saturation.
-- [ ] Smith (1953) — Smith citation audit; verify phase and calibration.
-- [ ] Smith (1962), *Trans. TMS-AIME* **224**, 105–111 — Smith citation audit and Hasebe Fig. 4/ref. 14; recover the 619 °C methane-buffered estimate and distinguish new graphite/cementite runs from the earlier Smith gas calibration.
 - [ ] [Scheil–Saftig (1957)](https://doi.org/10.1002/srin.195702115) — Heumann [12]; audit precipitate stress or other lattice shifts and distinguish any alloy extrapolation from direct binary FCC observations.
 - [ ] [Falkenhagen–Hofmann (1952)](https://doi.org/10.1002/srin.195200926) — Heumann [13]; check retained FCC and transformation during quench before using inferred FCC–cementite saturation.
 - [ ] Smith–Darken (1959), primary eutectoid evaluation — Smith citation audit / Naraghi [77]; separate the invariant from Smith's FCC–cementite solvus results and later replots.
@@ -57,6 +55,7 @@ for the independent FCC assessment.
 
 ## Ferrite and gas-reference checks
 
+- [x] [Smith (1962), Fig. 6](../Smith1962-ferrite-diffusivity.md#the-619-c-gas-equilibration) — Hasebe Fig. 4/ref. 14. Archived three gas-quotient/carbon pairs and the dependent graphite and cementite estimates at 619 °C, all disabled. The Wagman bracket confirms the numeric gas-standard convention; absolute run pressure and any assay blank remain unreported.
 - [ ] [Dunn–McLellan (1971)](https://doi.org/10.1007/BF02664239) and [Dunn's open Rice thesis (1970)](https://hdl.handle.net/1911/14593) — Jacob Fig. 14 and Lobo's re-reduction. Thesis Part I Table IV (p. 23, PDF p. 35) contains 33 α-Fe CH₄/H₂ rows at six temperatures from 575 to 825 °C; no δ runs. Crosswalk journal and thesis; check the Table V intercept treatment, foil thickness, paired assay/occupancy inconsistencies and graphite supersaturation before reduction.
 - [ ] Wert (1950), *Trans. AIME* **188**, 1242–1244 — Hasebe Fig. 8/ref. 25; recover the original internal-friction data and annealing durations, distinct from the fitted Eq. [22].
 - [x] [Swartz (1969), Tables I–IV and Fig. 11](../Swartz1969-carbon-solubility.md) — Hasebe Figs. 4, 7–8/ref. 17. Enabled α and δ graphite-relative activities and two external-cementite solvus points. Archived bulk assays, gas activities, held runs, self-stressed cementite evidence and shared calibration/curve reductions. The five δ treatments include three with matched Snoek data.
@@ -65,7 +64,7 @@ for the independent FCC assessment.
 - [ ] Hultgren–Orr–Kelley (1965), *Supplement to Selected Values of Thermodynamic Properties of Metals and Alloys* — Swartz (1969) [15], evaluated graphite-to-monatomic-C enthalpy. Recover the entry and compare with the 1963 values reused by Dunn before interpreting the absolute solution enthalpies. See [C](C.md#open).
 - [ ] [Lindstrand (1955)](https://doi.org/10.1016/0001-6160(55)90130-9) — Jacob Fig. 16(b); audit elastic relaxation as a derived ferrite solubility and verify the precipitate assignments.
 - [ ] [Dijkstra (1949)](https://doi.org/10.1007/BF03398106) — Jacob Fig. 16(b) and Swartz; distinguish precipitation kinetics from inferred α/θ solubility and Chipman's reuse.
-- [ ] [Stanley (1949)](https://doi.org/10.1007/BF03398933) — Lobo/Naraghi; check the primary ferrite-side carbon profiles and phase assignment.
+- [ ] [Stanley (1949)](https://doi.org/10.1007/BF03398933) — Lobo/Naraghi and [Smith (1962)](../Smith1962-ferrite-diffusivity.md#citation-and-overlap-audit) [2], Figs. 5 and 8. Check the primary ferrite-side profiles and phase assignment, and separate diffusion-weld and decarburization measurements from derived solvi and D.
 - [ ] Schürmann–Schmidt–Tillmann (1967) — Lobo [8]; check ferrite phase and graphite reference.
 - [ ] [Jiang–Carter (2003)](https://doi.org/10.1103/PhysRevB.67.214103) — Jacob Fig. 15 uses the 0 K ferrite DFT; check supercell, magnetic state, and carbon reference per mol C versus per mol atoms. FCC high-spin results are not paramagnetic FCC measurements.
 - [ ] [Hristova et al. (2011)](https://doi.org/10.1016/j.commatsci.2010.11.006) — Jacob Fig. 15; identify the stress-free bulk DFT case and separate strain and grain-boundary configurations.
@@ -85,6 +84,20 @@ for the independent FCC assessment.
 - [x] [Swartz (1967), Table IV](../C-Fe-cementite.md#swartz-1967-table-iv) — Okamoto [67Swa] cites it under the graphite solvus, but it concerns cementite precipitates. The [1969 reanalysis](../Swartz1969-carbon-solubility.md#citation-and-overlap-audit) uses the same A/B experiments with revised calibration; its smoothed B series is archived as a dependent comparison.
 - [ ] Pennington (1949), *Trans. ASM* **41**, 213–258 — Okamoto [49Pen], decarburization with mill scale cited for the α-side α/γ boundary. Verify whether observed carbon profiles establish a local equilibrium and separate any oxygen-bearing conditions from binary points.
 - [ ] Borelius (1951), *Trans. AIME* **191**, 477–484 — Okamoto [51Bor1], primary precipitation-kinetics study. Check specimen and run overlap with [51Bor2], and distinguish measured kinetics from an inferred solubility or a transient carbide limit.
+
+## Ferrite diffusion
+
+- [x] [Smith (1962), Tables I–II](../Smith1962-ferrite-diffusivity.md#decarburization-and-diffusivity) — 31 boundary-motion slopes, 31 D values derived from those slopes, and 19 smoothed D values in separate disabled kinetics records. The alternative anelastic reduction reuses the same runs.
+- [ ] [Smith (1953)](https://doi.org/10.1016/0001-6160(53)90088-1) — Smith citation audit and [Smith (1962)](../Smith1962-ferrite-diffusivity.md#citation-and-overlap-audit) [1], Fig. 8. Recover the 802 and 851 °C ferrite results from the p. 584 footnote and distinguish them from the composition-dependent FCC steady-state runs.
+- [ ] [Wert (1950), *Phys. Rev.* **79**, 601–605](https://doi.org/10.1103/PhysRev.79.601) — Smith [3], Fig. 9, primary low-temperature interstitial transport. Check the original relaxation measurements and the conversion to D; distinct from Wert's cementite-solubility paper.
+- [ ] Babikova–Gurzin (1957), *Fiz. Met. Metalloved.* **5**, p. 57 — Smith [12], Fig. 8, primary radioactive-carbon lead. Check whether the measurements include unforced diffusion, and crosswalk the companion Gurzin et al. report in *Radioisotopes in Scientific Research* **1**, p. 249.
+- [ ] [Thomas–Leak (1954), *Phil. Mag.* **45**, 986–987](https://doi.org/10.1080/14786440908520512) — Smith [34], Fig. 9, primary low-temperature anelastic diffusion lead. Recover the temperature, relaxation times and jump-to-D convention.
+- [ ] [Maringer–Manning (1959), PB149865](https://www.osti.gov/biblio/4244720) — Smith [36], Fig. 9, primary magnetic-relaxation data and secondary guide to Brissoneau and Rathenau. Separate the author's carbon-bearing traces from inherited points before reducing diffusivity, and check the [Fe–N](Fe-N.md) context.
+- [ ] Darken (1942), *Trans. AIME* **150**, p. 157 — Smith [4], moving-boundary method. Check any primary runs separately from the model, and cross-check Wagner's result in Jost (1960), p. 69, Smith [5].
+- [ ] [Stark–Averbach–Cohen (1958)](https://doi.org/10.1016/0001-6160(58)90001-4) — Smith [16], primary damping and quench-loss study. Check retained dissolved carbon versus the apparent cementite solvus used for the alternative D branch.
+- [ ] Bruk (1959), *Sov. Phys. Dokl.* **4**, p. 1093 — Smith [24], potential primary isotope-based ferrite solubility; recover the \(^{14}\)C reduction, phase and precipitate identification before using the reported low-solubility branch.
+- [ ] Kaufman–Radcliffe–Cohen (1960), *Thermodynamics of Interstitial Solid Solutions*, Semiannual Report No. 2, p. 38 — Smith [27], calculated pearlite formation heat. Identify the published version and thermochemical inputs before comparing with calorimetry.
+- [ ] Kramer–Pound–Mehl, “The Free Energy of Formation and the Interfacial Enthalpy in Pearlite” — Smith [28], cited as forthcoming. Recover the publication and distinguish the measured transformation heat from the interfacial and free-energy reductions.
 
 ## Carbon–vacancy trapping
 

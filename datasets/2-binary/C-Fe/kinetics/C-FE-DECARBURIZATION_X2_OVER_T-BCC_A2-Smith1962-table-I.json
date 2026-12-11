@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2", "FCC_A1", "CEMENTITE_D011"],
+    "conditions": {"P": -1, "X_C": [-1], "T": [
+        1138.15, 1137.15, 1137.15, 1129.65, 1052.15, 1052.15, 1050.65, 1032.65,
+        1003.95, 1003.95, 996.85, 970.25, 967.05, 966.75, 966.15, 966.15, 966.15,
+        964.45, 963.15, 963.15, 925.85, 920.75, 920.15, 919.45, 919.35, 919.35,
+        919.25, 874.85, 871.95, 821.85, 776.15
+    ]},
+    "output": "DECARBURIZATION_X2_OVER_T",
+    "values": [[
+        [7.82e-11], [6.39e-11], [9.00e-11], [8.86e-11], [2.31e-11], [2.45e-11],
+        [2.62e-11], [4.54e-11], [1.85e-11], [1.62e-11], [6.81e-12], [2.63e-12],
+        [3.04e-12], [5.76e-13], [5.31e-12], [4.74e-12], [4.06e-12], [5.20e-13],
+        [4.33e-12], [6.62e-12], [1.24e-12], [1.94e-12], [7.50e-13], [1.95e-12],
+        [9.03e-13], [2.52e-12], [7.81e-13], [2.89e-13], [5.12e-13], [9.0e-14],
+        [1.8e-14]
+    ]],
+    "reference": "Smith (1962), Table I, column 4",
+    "bibtex": "Smith1962CarbonFerrite",
+    "comments": "Primary boundary-motion evidence; disabled because ESPEI does not fit decarburization kinetics. The diffusivity in column 6 uses the same measurements.",
+    "source": {
+        "snapshot_sha256": "795e8762bc8faeb6c44dd75e061f353bce4cada526568cab5aaf6196d75daa2e",
+        "locator": "Table I, p. 107 (PDF p. 3), rows 1–31 in print order",
+        "raw_table": "source-data/Smith1962-table-I.csv",
+        "audit": "source-data/Smith1962-ferrite-diffusivity.md",
+        "kind": "slope from measured squared ferrite-layer depth versus time",
+        "stored_units": "m^2/s; printed x^2/t column multiplied by 1e-12; T = degrees C + 273.15",
+        "pressure": "P = -1 indexes unreported total furnace pressure.",
+        "composition_basis": "X_C = -1 indexes row-specific initial bulk wt% C in the linked CSV; no uniform layer composition. Do not evaluate at this sentinel.",
+        "phase_context": "Rows 1–10: BCC layer against BCC + FCC. Rows 11–31: BCC layer against BCC + cementite in Smith's reduction.",
+        "uncertainty": "No row-specific slope uncertainties reported."
+    }
+}

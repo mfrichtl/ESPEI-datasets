@@ -1,0 +1,35 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "X_C": [-1], "T": [
+        1138.15, 1137.15, 1137.15, 1129.65, 1052.15, 1052.15, 1050.65, 1032.65,
+        1003.95, 1003.95, 996.85, 970.25, 967.05, 966.75, 966.15, 966.15, 966.15,
+        964.45, 963.15, 963.15, 925.85, 920.75, 920.15, 919.45, 919.35, 919.35,
+        919.25, 874.85, 871.95, 821.85, 776.15
+    ]},
+    "output": "CARBON_DIFFUSIVITY",
+    "values": [[
+        [5.59e-10], [5.11e-10], [5.99e-10], [4.95e-10], [2.50e-10], [2.48e-10],
+        [2.53e-10], [1.73e-10], [1.32e-10], [1.29e-10], [1.11e-10], [7.2e-11],
+        [7.6e-11], [8.2e-11], [7.8e-11], [6.9e-11], [6.8e-11], [7.6e-11],
+        [7.7e-11], [7.9e-11], [4.1e-11], [3.6e-11], [3.6e-11], [3.8e-11],
+        [4.3e-11], [3.8e-11], [3.7e-11], [2.0e-11], [2.3e-11], [1.1e-11],
+        [4.2e-12]
+    ]],
+    "reference": "Smith (1962), Table I, column 6",
+    "bibtex": "Smith1962CarbonFerrite",
+    "comments": "Disabled kinetic evidence; apparent carbon diffusivity in dilute ferrite from boundary motion. This is a shared reduction of column 4, with calculated boundary carbon. It is not an independent tracer measurement or equilibrium observation.",
+    "source": {
+        "snapshot_sha256": "795e8762bc8faeb6c44dd75e061f353bce4cada526568cab5aaf6196d75daa2e",
+        "locator": "Table I, p. 107 (PDF p. 3), rows 1–31 in print order",
+        "raw_table": "source-data/Smith1962-table-I.csv",
+        "audit": "source-data/Smith1962-ferrite-diffusivity.md",
+        "kind": "derived kinetic result",
+        "stored_units": "m^2/s; printed D column multiplied by 1e-11; T = degrees C + 273.15",
+        "pressure": "P = -1 indexes unreported total furnace pressure.",
+        "composition_basis": "X_C = -1 indexes a layer-average diffusion coefficient with no single ferrite composition; see raw table for initial bulk and calculated interface carbon. Do not evaluate at this sentinel.",
+        "reduction": "Eq. (1): D = (C_i - (2/3) C_B) (x^2/t) / (2 C_B). Rows 1–10 use evaluated BCC/FCC C_B; rows 11–31 use thermodynamic BCC/cementite C_B. Stored D is as published, not recalculated.",
+        "uncertainty": "No row-specific diffusivity uncertainties reported."
+    }
+}

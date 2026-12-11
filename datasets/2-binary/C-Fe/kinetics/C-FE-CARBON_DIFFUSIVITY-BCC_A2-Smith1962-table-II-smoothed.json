@@ -1,0 +1,31 @@
+{
+    "disabled": true,
+    "components": ["C", "FE"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "X_C": [-1], "T": [
+        1123.15, 1073.15, 1023.15, 1000.15, 973.15, 923.15, 873.15, 823.15,
+        773.15, 723.15, 673.15, 623.15, 573.15, 523.15, 473.15, 423.15,
+        373.15, 323.15, 298.15
+    ]},
+    "output": "CARBON_DIFFUSIVITY",
+    "values": [[
+        [4.8e-10], [2.8e-10], [1.6e-10], [1.2e-10], [8.7e-11], [4.5e-11],
+        [2.2e-11], [9.9e-12], [4.1e-12], [1.2e-12], [5.0e-13], [1.4e-13],
+        [2.9e-14], [4.8e-15], [5.3e-16], [4.7e-17], [2.0e-18], [3.6e-20],
+        [2.8e-22]
+    ]],
+    "reference": "Smith (1962), Table II, smoothed D column",
+    "bibtex": "Smith1962CarbonFerrite",
+    "comments": "Disabled comparison curve. Smoothed from Fig. 9, which incorporates Smith's decarburization reductions and compares older diffusivity data. These are not additional measurements, including below the Table I range. The 25 °C row is retained as printed; its permeability disagrees with the product of the printed D and boundary carbon by a factor of ten.",
+    "source": {
+        "snapshot_sha256": "795e8762bc8faeb6c44dd75e061f353bce4cada526568cab5aaf6196d75daa2e",
+        "locator": "Table II, p. 110 (PDF p. 6), rows 1–19 in print order",
+        "raw_table": "source-data/Smith1962-table-II.csv",
+        "audit": "source-data/Smith1962-ferrite-diffusivity.md",
+        "kind": "author-smoothed diffusivity",
+        "stored_units": "m^2/s; printed D in cm^2/s multiplied by 1e-4; T = degrees C + 273.15",
+        "pressure": "P = -1 indexes no reported pressure for the comparison curve.",
+        "composition_basis": "X_C = -1 indexes no assigned uniform ferrite composition. The calculated boundary C_B and corresponding permeability are retained in the CSV.",
+        "uncertainty": "No uncertainty band reported."
+    }
+}
