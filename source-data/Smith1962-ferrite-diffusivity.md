@@ -97,10 +97,23 @@ Keep the source's intersection (~38 wt ppm C), without overwriting it
 with a new reduction of the graph. The [62 wt ppm cementite estimate](../datasets/2-binary/C-Fe/zpf/C-FE-ZPF-BCC_A2-CEMENTITE_D011-Smith1962-619C.json)
 uses the same gas data and the evaluated ratio of graphite to cementite
 solubility from ref. 18. The separate 61 wt ppm is the line C prediction.
-Neither is an independent cementite-contact measurement. All Fig. 6
-records are disabled: the quotient is a custom observable with no total
-pressure or blank given, and the two solubilities are dependent
-comparison estimates.
+Neither is an independent cementite-contact measurement.
+
+The [enabled `ACR_C` record](../datasets/2-binary/C-Fe/activity/BCC_A2/C-FE-ACR_C-BCC_A2-Smith1962-619C-fig-6-reduced.json)
+divides the three plotted quotients by the interpolated Wagman
+\(K_p=0.3603916671\) at 892.15 K. It preserves the plotted combustion
+compositions without a blank correction and uses pure graphite at the same
+temperature and nominal 101325 Pa. This model pressure is distinct from
+the gas standard pressure and does not establish the experimental total
+pressure. Evaluate `BCC_A2` alone, including for the two points at
+\(a_C>1\); an unrestricted equilibrium can precipitate graphite and give
+the wrong residual. In ESPEI 0.9.1, evaluating the pure graphite reference
+as a binary `X_C=1` equilibrium yields a nonfinite chemical potential in
+the tested Fe–C database. Use the unary graphite reference adapter with
+phase-constrained ferrite for finite residuals. Treat the three points as
+one experimental source, with overlapping upper markers and a shared
+calibration. The raw quotients and both derived solubilities remain
+disabled so the same evidence is represented only once by default.
 
 The [Smith (1946) raw archive](Smith1946-carbon-activities.md) has no
 619 °C isotherm. Its Table I runs are not the Fig. 6 assays, although

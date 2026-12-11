@@ -1,0 +1,25 @@
+{
+    "components": ["C", "FE", "VA"],
+    "phases": ["BCC_A2"],
+    "output": "ACR_C",
+    "conditions": {"P": 101325, "T": 892.15, "X_C": [0.0001213401, 0.0002036150, 0.0002087278]},
+    "reference_state": {"phases": ["GRAPHITE"], "conditions": {"P": 101325, "T": 892.15, "X_C": 1.0}},
+    "values": [[[0.6881402169327426, 1.1709482723613605, 1.1737230313006053]]],
+    "reference": "Smith (1962), Fig. 6, gas-equilibrated ferrite at 619 °C, reduced with Wagman graphite reference",
+    "bibtex": "Smith1962CarbonFerrite",
+    "comments": "Dimensionless graphite-relative activities from the three plotted gas–assay pairs. Evaluate phase-constrained BCC_A2 even above unit activity. The two upper markers partly overlap; the three rows share one calibration. Do not count the derived graphite or cementite solubilities in the same objective.",
+    "source": {
+        "snapshot_sha256": "795e8762bc8faeb6c44dd75e061f353bce4aca526568cab5aaf6196d75daa2e",
+        "locator": "Fig. 6, p. 108 (PDF p. 4), three open-circle centers",
+        "raw_table": "source-data/Smith1962-fig-6.csv",
+        "audit": "source-data/Smith1962-ferrite-diffusivity.md",
+        "quotient_record": "datasets/2-binary/C-Fe/activity/BCC_A2/C-FE-RP_CH4_H2-BCC_A2-Smith1962-fig-6.json",
+        "calibration_record": "datasets/1-unary/C/equilibrium-thermochemical/Wagman1945/C-LOG10_KP_CH4_FORM-GRAPHITE-Wagman1945-800-900K.json",
+        "calibration_bibtex": "Wagman1945",
+        "calibration_method": "a_C = (p° p_CH4 / p_H2^2) / Kp(T) using ideal partial pressures and p° = 1 atm. Interpolate log10 Kp linearly in 1/T between 800 and 900 K. The numeric dimensionless quotients are the Fig. 6 readings in the 1 atm convention.",
+        "Kp_used": 0.3603916671305944,
+        "composition_basis": "Binary carbon atomic fraction from the plotted total combustion carbon. No carbon blank is reported or applied.",
+        "pressure": "101325 Pa is nominal for model and pure graphite evaluation; the total experimental pressure is unreported. No pressure correction is applied.",
+        "uncertainty": "No pointwise gas or assay uncertainty is published; the two upper plotted markers partly overlap."
+    }
+}
