@@ -1,0 +1,75 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "FCC_LATTICE_INTERCEPT_NM",
+  "conditions": {
+    "T": [
+      298.15,
+      1000.15,
+      1473.15
+    ],
+    "P": 101325,
+    "X_C": [
+      0
+    ]
+  },
+  "reference": "Ridley and Stuart (1970), Figure 2, printed coefficients, p. 220",
+  "bibtex": "RidleyStuart1970",
+  "comments": "Disabled composition regressions derived from Figure 1 and its pure-Fe literature inputs. X_C=0 selects the intercept; P is a nominal index.",
+  "source": {
+    "doi": "10.1179/msc.1970.4.1.219",
+    "snapshot_sha256": "07b0243e1d8e632ae791fe0be6f8d3fc53ceccec127a3aec3580929c3559bf72",
+    "printed_page": 220,
+    "pdf_page": 2,
+    "locator": "Figure 2, printed coefficients",
+    "units": "nm",
+    "audit": "source-data/Ridley1970-austenite-volume.md",
+    "raw_file": "source-data/Ridley1970-fe-c-austenite.json",
+    "equation": "a(angstrom) = a0 + slope * C_mass_percent; T selects the reported coefficient pair.",
+    "coefficients_as_printed": [
+      {
+        "T_C": 25,
+        "T_K_as_printed": 298,
+        "a0_angstrom": 3.5735,
+        "slope_angstrom_per_mass_percent_c": 0.0316,
+        "a0_error_angstrom": 0.0017,
+        "slope_error_angstrom_per_mass_percent_c": 0.0018
+      },
+      {
+        "T_C": 727,
+        "T_K_as_printed": 1000,
+        "a0_angstrom": 3.63,
+        "slope_angstrom_per_mass_percent_c": 0.0296,
+        "a0_error_angstrom": 0.0011,
+        "slope_error_angstrom_per_mass_percent_c": 0.0012
+      },
+      {
+        "T_C": 1200,
+        "T_K_as_printed": 1473,
+        "a0_angstrom": 3.6681,
+        "slope_angstrom_per_mass_percent_c": 0.0282,
+        "a0_error_angstrom": 0.0012,
+        "slope_error_angstrom_per_mass_percent_c": 0.0013
+      }
+    ]
+  },
+  "values": [
+    [
+      [
+        0.35735
+      ],
+      [
+        0.363
+      ],
+      [
+        0.36681
+      ]
+    ]
+  ]
+}

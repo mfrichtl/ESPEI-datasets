@@ -1,5 +1,7 @@
 # Fe–Ni — source checklist
 
+- [ ] [Kaufman–Clougherty–Weiss (1963)](https://doi.org/10.1016/0001-6160(63)90157-3) — [Ridley–Stuart](../Ridley1970-austenite-volume.md) [15], secondary guide to FCC lattice extrapolations from >30% Ni. Trace original compositions, units and magnetic states; see [Fe–Pd](Fe-Pd.md), [Fe–Pt](Fe-Pt.md) and [Fe](Fe.md).
+
 - [ ] [Ruban et al. (2007)](https://doi.org/10.1103/PhysRevB.76.014420) and [Crişan et al. (2002)](https://doi.org/10.1103/PhysRevB.66.014416) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [18,16], magnetic/Invar model leads. Recover volume, order and composition dependence before comparing alloy results with unary FCC Fe. The He paper supplies no Fe–Ni fit.
 
 - [ ] [Barth–Eckler–Herlach–Alexander (1991)](https://doi.org/10.1016/0921-5093%2891%2990187-R) — [Barth et al. (1993)](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [11], primary recalescence and growth lead. Separate alloy growth data and any unary controls from the later Fe/Ni drop calorimetry and post-recalescence durations.

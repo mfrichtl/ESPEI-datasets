@@ -32,7 +32,7 @@
 - [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 2: archived the verified parameter and/or selected comparison scope.
 - [ ] [Remaining atmospheric figure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 2: Recover unassigned, overlapping and remaining plotted series from the original lattice/expansion data. Keep evaluations and repeat panels separate.
 - [ ] E.A. Owen, E.L. Yates, Phil. Mag. 17 (1934) 113. — Lu atmospheric [13], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
-- [ ] W. Hume-Rothery, P.W. Reynolds, Proc. Roy. Soc. A 167 (1938) 25. — Lu atmospheric [14], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] [Hume-Rothery–Reynolds (1938)](https://doi.org/10.1098/rspa.1938.0116) — Lu atmospheric [14], Fig. 2, and [Ridley–Stuart](../Ridley1970-austenite-volume.md) [5]. Primary high-temperature Ag diffraction and calibration reference; verify temperatures, original spacing units and overlap before combining replots.
 - [ ] E.A. Owen, E.W. Roberts, Phil. Mag. 27 (1939) 294. — Lu atmospheric [15], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] F. Foote, E.R. Jette, Phys. Rev. 58 (1940) 81. — Lu atmospheric [16], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] E.A. Owen, G.I. Williams, J. Sci. Instrum. 31 (1954) 49. — Lu atmospheric [17], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.

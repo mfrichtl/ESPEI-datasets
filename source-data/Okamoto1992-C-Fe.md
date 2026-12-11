@@ -120,10 +120,9 @@ data. Their reply gives 1494–1498 °C as an open bracket. The separate 1962
   (c) monoclinic distortion.
 - The seven Table 4 [70Rid] values marked “From graph” are kept as
   such; they have no stated measurement temperature in the table.
-  Fig. 15 separately shows Ridley–Stuart's high-temperature FCC data.
-  Recover their original values and the derivation of the Table 4
-  intercepts before combining them. The pure Fe Table 5 ε-Fe value
-  retains 13 GPa (= 13×10⁹ Pa); no temperature is specified.
+  Fig. 15 replots [Ridley–Stuart's high-temperature FCC data](Ridley1970-austenite-volume.md).
+  Use the original markers for in-situ values. The pure Fe Table 5 ε-Fe
+  value retains 13 GPa (= 13×10⁹ Pa); no temperature is specified.
 - On p. 555 the reported Gachon–Schmitt [71Gac] relations are
   \(d(T)=d_0(1+A T+B T^2)\): for a, b and c respectively
   \((d_0,A,B)=(0.45198,4.11\times10^{-6},12.1\times10^{-9})\),

@@ -1,5 +1,7 @@
 # Fe–Mn — source checklist
 
+- [ ] Troiano–McGuire (1943), *Trans. Am. Soc. Metals* **31**, 340 — [Ridley–Stuart](../Ridley1970-austenite-volume.md) [14], potential primary room-temperature FCC lattice series. Recover the Mn range, heat treatments and extrapolation convention for the Fe limit.
+
 - [ ] Dzhemilev–Popel–Tsarevskii (1964), *Fiz. Metal. Metalloved.* **18**, 468 — [Ogino](../Ogino1984-liquid-density.md) [37], potential primary liquid density. Check the 1823 K Fig. 5 label against the 1873 K Table 4 caption, and resolve the relation to the different p. 83 citation used by Jimbo–Cramb for Fe.
 
 - [ ] [Ohno (1970)](https://doi.org/10.1143/JPSJ.31.92) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [53], guide to the inherited HCP Fe–Mn extrapolation. Locate the underlying alloy measurements and compare with [Fe–Ru](Fe-Ru.md) and [Fe–Os](Fe-Os.md); the pure-Fe transition projected from Fe–Mn differed from those other projections.

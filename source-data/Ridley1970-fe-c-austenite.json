@@ -1,0 +1,77 @@
+{
+  "doi": "10.1179/msc.1970.4.1.219",
+  "snapshot_sha256": "07b0243e1d8e632ae791fe0be6f8d3fc53ceccec127a3aec3580929c3559bf72",
+  "table_1_mass_percent_c": {
+    "C32": 0.32,
+    "V1462": 0.62,
+    "V1750": 0.86,
+    "V64": 1.02,
+    "5959": 1.17,
+    "V495": 1.44
+  },
+  "general_impurity_levels_mass_percent_as_printed": {
+    "Mn": 0.01,
+    "Si": 0.01,
+    "S": 0.006,
+    "P": 0.001,
+    "Ni": 0.005,
+    "Cr": 0.005,
+    "Mo": 0.005,
+    "O2": 0.003,
+    "N2": 0.002
+  },
+  "figure_1": {
+    "printed_page": 220,
+    "pdf_page": 2,
+    "native_image_size_px": [3947, 5420],
+    "crop_box_px": [440, 440, 1990, 1860],
+    "coordinates": "Crop-local pixel centers, origin at upper left, x right and y down.",
+    "temperature_C_ticks": [[39, 1404, 700], [1532, 1393, 1200]],
+    "lattice_angstrom_ticks": [[37, 1102, 3.65], [32.5, 181.5, 3.71]],
+    "alloy_markers": {
+      "C32": [[435, 1139], [533, 1088], [705, 1027.5], [874.5, 952.5], [1077, 866], [1178.5, 817], [1350.5, 756], [1487, 689]],
+      "V1462": [[416, 1019], [546.5, 958], [740.5, 889], [893.5, 829], [951, 808], [1132.5, 739], [1159.5, 725]],
+      "V1750": [[388.5, 937], [546, 861], [754.5, 807], [895.5, 736], [1060.5, 670], [1290.5, 574.5]],
+      "V64": [[428.5, 862.5], [518.5, 807], [545, 800.5], [659, 767], [710.5, 737], [801.5, 712], [978, 631.5], [1116.5, 581], [1264.5, 505]],
+      "5959": [[694, 624.5], [788.5, 599], [813.5, 584], [942, 516.5], [1126.5, 447], [1217.5, 419.5], [1301.5, 393.5], [1495, 292.5]],
+      "V495": [[900, 416], [1016, 365.5], [1199, 296.5], [1322.5, 238], [1400.5, 216.5], [1485.5, 173.5]]
+    },
+    "pure_fe_markers": {
+      "Basinski et al. [3]": [[783.5, 1102.5], [1156, 945.5], [1482.5, 795]],
+      "Goldschmidt [4]": [[933.5, 1049.5], [1266.5, 907]]
+    },
+    "omitted_pure_fe_cluster_px": [655, 1108, 729, 1161]
+  },
+  "page_220_lattice_model": [
+    {"T_C": 25, "T_K_as_printed": 298, "a0_angstrom": 3.5735, "slope_angstrom_per_mass_percent_c": 0.0316, "a0_error_angstrom": 0.0017, "slope_error_angstrom_per_mass_percent_c": 0.0018},
+    {"T_C": 727, "T_K_as_printed": 1000, "a0_angstrom": 3.63, "slope_angstrom_per_mass_percent_c": 0.0296, "a0_error_angstrom": 0.0011, "slope_error_angstrom_per_mass_percent_c": 0.0012},
+    {"T_C": 1200, "T_K_as_printed": 1473, "a0_angstrom": 3.6681, "slope_angstrom_per_mass_percent_c": 0.0282, "a0_error_angstrom": 0.0012, "slope_error_angstrom_per_mass_percent_c": 0.0013}
+  ],
+  "figures_3_and_4_model_limits": {
+    "n_C_mol": [0, 0.1],
+    "upper_mass_percent_c_as_printed": 2.1,
+    "figure_3_T_C": [25, 200, 400, 727, 1000, 1200],
+    "figure_4_T_C": [25, 200, 400, 600, 727, 1000, 1200]
+  },
+  "reported_room_temperature_fe_partial_volume": {
+    "T_C": 25,
+    "volume_cm3_per_mol_fe": 6.871,
+    "error_limit_cm3_per_mol_fe": 0.01
+  },
+  "page_221_pressure_comparison": {
+    "T_C": 727,
+    "eutectoid_reference_pressure_atm": 1,
+    "x_c_fcc": 0.0346,
+    "x_c_cementite": 0.25,
+    "partial_volume_c_cm3_per_mol_c": 3.76,
+    "partial_volume_c_error_limit_cm3_per_mol_c": 0.16,
+    "partial_volume_fe_cm3_per_mol_fe": 7.203,
+    "partial_volume_fe_error_limit_cm3_per_mol_fe": 0.007,
+    "cementite_volume_cm3_per_mol_formula": 24.03,
+    "fcc_carbon_thermodynamic_factor": 1.28,
+    "calculated_d_log_xc_d_p_per_kbar": -0.0062,
+    "calculated_error_limit_per_kbar": 0.0017,
+    "hilliard_calculated_d_log_xc_d_p_per_kbar": -0.0095,
+    "hilliard_experimental_d_log_xc_d_p_per_kbar": -0.0059
+  }
+}

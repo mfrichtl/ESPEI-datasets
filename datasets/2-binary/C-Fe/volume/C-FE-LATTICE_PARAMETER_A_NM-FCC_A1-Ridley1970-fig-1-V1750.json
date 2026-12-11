@@ -1,0 +1,83 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LATTICE_PARAMETER_A_NM",
+  "conditions": {
+    "T": [
+      1091.15,
+      1144.15,
+      1214.15,
+      1261.15,
+      1316.15,
+      1393.15
+    ],
+    "P": 101325,
+    "X_C": [
+      0.03876881417656372
+    ]
+  },
+  "reference": "Ridley and Stuart (1970), Figure 1, V1750, p. 220",
+  "bibtex": "RidleyStuart1970",
+  "comments": "Disabled: ESPEI has no lattice-parameter fitting step. The matched VM record uses the same markers.",
+  "source": {
+    "doi": "10.1179/msc.1970.4.1.219",
+    "snapshot_sha256": "07b0243e1d8e632ae791fe0be6f8d3fc53ceccec127a3aec3580929c3559bf72",
+    "printed_page": 220,
+    "pdf_page": 2,
+    "locator": "Figure 1, V1750",
+    "units": "nm",
+    "audit": "source-data/Ridley1970-austenite-volume.md",
+    "raw_file": "source-data/Ridley1970-fe-c-austenite.json",
+    "a_angstrom_digitized": [
+      3.6606,
+      3.6655,
+      3.6689,
+      3.6734,
+      3.6777,
+      3.6838
+    ],
+    "specimen": "V1750",
+    "C_mass_percent_as_printed": 0.86,
+    "X_C_binary_projection": 0.03876881417656372,
+    "temperature_C_digitized": [
+      818,
+      871,
+      941,
+      988,
+      1043,
+      1120
+    ],
+    "measurement": "In-situ high-temperature powder XRD of single-phase austenite.",
+    "reproducibility": "Authors report ±0.0002 Å reproducibility and ±2 °C temperature control; no pointwise errors.",
+    "pressure_convention": "Sealed evacuated capillaries; specimen pressure unreported. 101325 Pa is a nominal index without a pressure correction.",
+    "shared_evidence": "Figure 1 alloy markers for V1750; LATTICE_PARAMETER_A_NM and VM are alternate representations."
+  },
+  "values": [
+    [
+      [
+        0.36606
+      ],
+      [
+        0.36655
+      ],
+      [
+        0.36689
+      ],
+      [
+        0.36734
+      ],
+      [
+        0.36777
+      ],
+      [
+        0.36838
+      ]
+    ]
+  ]
+}

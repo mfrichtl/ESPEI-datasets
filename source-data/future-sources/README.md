@@ -116,6 +116,8 @@ cross-link the queues and track only the relevant scope in each.
 - [Fe–O–W](Fe-O-W.md)
 - [Fe–Os](Fe-Os.md)
 - [Fe–P](Fe-P.md)
+- [Fe–Pd](Fe-Pd.md)
+- [Fe–Pt](Fe-Pt.md)
 - [Fe–Ru](Fe-Ru.md)
 - [Fe–S](Fe-S.md)
 - [Fe–Si](Fe-Si.md)

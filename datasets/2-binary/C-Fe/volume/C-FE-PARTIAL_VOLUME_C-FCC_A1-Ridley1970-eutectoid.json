@@ -1,0 +1,40 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "PARTIAL_VOLUME_C",
+  "conditions": {
+    "T": 1000.15,
+    "P": 101325,
+    "X_C": [
+      -1
+    ]
+  },
+  "reference": "Ridley and Stuart (1970), austenite–cementite pressure calculation, p. 221",
+  "bibtex": "RidleyStuart1970",
+  "comments": "Disabled: published derivative of the fitted FCC volume, reused in the eutectoid pressure calculation. X_C=-1 is an archive index for an unspecified evaluation composition, not a material state.",
+  "source": {
+    "doi": "10.1179/msc.1970.4.1.219",
+    "snapshot_sha256": "07b0243e1d8e632ae791fe0be6f8d3fc53ceccec127a3aec3580929c3559bf72",
+    "printed_page": 221,
+    "pdf_page": 3,
+    "locator": "austenite–cementite pressure calculation",
+    "units": "m^3/mol C",
+    "audit": "source-data/Ridley1970-austenite-volume.md",
+    "raw_file": "source-data/Ridley1970-fe-c-austenite.json",
+    "reported_error_limit": 1.6e-07,
+    "used_at_eutectoid_X_C": 0.0346
+  },
+  "values": [
+    [
+      [
+        3.7599999999999996e-06
+      ]
+    ]
+  ]
+}

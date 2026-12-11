@@ -1,0 +1,113 @@
+{
+  "disabled": false,
+  "components": [
+    "C",
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "T": [
+      1194.15,
+      1225.15,
+      1234.15,
+      1277.15,
+      1339.15,
+      1369.15,
+      1397.15,
+      1462.15
+    ],
+    "P": 101325
+  },
+  "reference": "Ridley and Stuart (1970), Figure 1, 5959, p. 220",
+  "bibtex": "RidleyStuart1970",
+  "comments": "Opt-in FCC VM data for ESPEI StepLogVA with a supplied positive V0 model. Each row is the atom-basis conversion of one XRD marker.",
+  "source": {
+    "doi": "10.1179/msc.1970.4.1.219",
+    "snapshot_sha256": "07b0243e1d8e632ae791fe0be6f8d3fc53ceccec127a3aec3580929c3559bf72",
+    "printed_page": 220,
+    "pdf_page": 2,
+    "locator": "Figure 1, 5959",
+    "units": "m^3/mol atoms",
+    "audit": "source-data/Ridley1970-austenite-volume.md",
+    "raw_file": "source-data/Ridley1970-fe-c-austenite.json",
+    "conversion": "VM = (1-X_C)*N_A*(a_angstrom*1e-10)^3/4; four Fe sites per FCC cell.",
+    "atomic_weights_g_mol": {
+      "C": 12.011,
+      "FE": 55.845
+    },
+    "specimen": "5959",
+    "C_mass_percent_as_printed": 1.17,
+    "X_C_binary_projection": 0.05217134451973736,
+    "temperature_C_digitized": [
+      921,
+      952,
+      961,
+      1004,
+      1066,
+      1096,
+      1124,
+      1189
+    ],
+    "measurement": "In-situ high-temperature powder XRD of single-phase austenite.",
+    "reproducibility": "Authors report ±0.0002 Å reproducibility and ±2 °C temperature control; no pointwise errors.",
+    "pressure_convention": "Sealed evacuated capillaries; specimen pressure unreported. 101325 Pa is a nominal index without a pressure correction.",
+    "shared_evidence": "Figure 1 alloy markers for 5959; LATTICE_PARAMETER_A_NM and VM are alternate representations."
+  },
+  "values": [
+    [
+      [
+        7.1161878898793525e-06
+      ],
+      [
+        7.125471891175195e-06
+      ],
+      [
+        7.1312784904641685e-06
+      ],
+      [
+        7.156282814591727e-06
+      ],
+      [
+        7.182512647897793e-06
+      ],
+      [
+        7.1924383515493405e-06
+      ],
+      [
+        7.202373195385607e-06
+      ],
+      [
+        7.240443724079271e-06
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        [
+          "C",
+          "VA"
+        ]
+      ]
+    ],
+    "sublattice_occupancies": [
+      [
+        1,
+        [
+          0.055043012487633915,
+          0.9449569875123661
+        ]
+      ]
+    ]
+  }
+}

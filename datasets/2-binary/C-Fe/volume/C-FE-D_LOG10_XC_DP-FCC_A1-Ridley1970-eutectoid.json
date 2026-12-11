@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "D_LOG10_XC_DP",
+  "conditions": {
+    "T": 1000.15,
+    "P": 101325,
+    "X_C": [
+      0.0346
+    ]
+  },
+  "reference": "Ridley and Stuart (1970), austenite–cementite pressure calculation, p. 221",
+  "bibtex": "RidleyStuart1970",
+  "comments": "Disabled dependent calculation for FCC_A1 in equilibrium with CEMENTITE_D011; neither a new solvus observation nor a compressibility measurement.",
+  "source": {
+    "doi": "10.1179/msc.1970.4.1.219",
+    "snapshot_sha256": "07b0243e1d8e632ae791fe0be6f8d3fc53ceccec127a3aec3580929c3559bf72",
+    "printed_page": 221,
+    "pdf_page": 3,
+    "locator": "austenite–cementite pressure calculation",
+    "units": "1/Pa",
+    "audit": "source-data/Ridley1970-austenite-volume.md",
+    "raw_file": "source-data/Ridley1970-fe-c-austenite.json",
+    "basis": "Base-10 log of FCC atom fraction; kbar to Pa by multiplication of the derivative by 1e-8.",
+    "reported_inputs_and_comparators": {
+      "T_C": 727,
+      "eutectoid_reference_pressure_atm": 1,
+      "x_c_fcc": 0.0346,
+      "x_c_cementite": 0.25,
+      "partial_volume_c_cm3_per_mol_c": 3.76,
+      "partial_volume_c_error_limit_cm3_per_mol_c": 0.16,
+      "partial_volume_fe_cm3_per_mol_fe": 7.203,
+      "partial_volume_fe_error_limit_cm3_per_mol_fe": 0.007,
+      "cementite_volume_cm3_per_mol_formula": 24.03,
+      "fcc_carbon_thermodynamic_factor": 1.28,
+      "calculated_d_log_xc_d_p_per_kbar": -0.0062,
+      "calculated_error_limit_per_kbar": 0.0017,
+      "hilliard_calculated_d_log_xc_d_p_per_kbar": -0.0095,
+      "hilliard_experimental_d_log_xc_d_p_per_kbar": -0.0059
+    }
+  },
+  "values": [
+    [
+      [
+        -6.199999999999999e-11
+      ]
+    ]
+  ]
+}
