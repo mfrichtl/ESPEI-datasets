@@ -1,0 +1,115 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1772,
+      1897,
+      1917,
+      1778,
+      1801,
+      1831,
+      1873,
+      1796,
+      1807,
+      1863,
+      1902,
+      1923
+    ],
+    "X_C": [
+      0.0301
+    ]
+  },
+  "reference": "Ogino, Nishiwaki and Hosotani (1984), Figure 1, Fe-0.68C",
+  "bibtex": "OginoNishiwakiHosotani1984FeCDensity",
+  "comments": "Disabled: The detached Fe–C MQMQA liquid has no native ESPEI volume fitting path. DENSITY and VM use the same Figure 1 markers.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.48.10_1004",
+    "snapshot_sha256": "cc9d36703f120ed0467920eb1532d95203f9b63502b79e814589db6c40356495",
+    "printed_page": 1005,
+    "pdf_page": 2,
+    "locator": "Figure 1, Fe-0.68C",
+    "audit": "source-data/Ogino1984-liquid-density.md",
+    "raw_file": "source-data/Ogino1984-fe-c-density.json",
+    "pressure_convention": "Absolute measurement pressure not reported; 101325 Pa is a nominal ambient index.",
+    "kind": "converted digitized density observation",
+    "units": "m^3/mol atoms",
+    "table_1": {
+      "sample": "Fe-0.68C",
+      "C_at_pct": 3.01,
+      "C_mass_pct": "0.68",
+      "O_as_printed_10^-6_mass_pct": 25
+    },
+    "run_by_row": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "method": "X-ray manometric liquid density",
+    "digitization": "Manual marker centers, independently calibrated per panel; integer K and kg/m^3.",
+    "uncertainty": "No pointwise uncertainties; Table 2 reports one density scatter per composition.",
+    "composition_basis": "Table 1 atomic percent, divided by 100; Fe by balance on a binary basis.",
+    "molar_masses_kg_mol": {
+      "C": 0.012011,
+      "FE": 0.055845
+    },
+    "conversion": "VM = ((1-X_C)*M_FE + X_C*M_C) / rho, rho in kg/m^3."
+  },
+  "values": [
+    [
+      [
+        7.863512633400634e-06
+      ],
+      [
+        7.924080308094753e-06
+      ],
+      [
+        7.913729550072569e-06
+      ],
+      [
+        7.843152560414269e-06
+      ],
+      [
+        7.856714207492795e-06
+      ],
+      [
+        7.879421473988438e-06
+      ],
+      [
+        7.890824399421129e-06
+      ],
+      [
+        7.886259271044257e-06
+      ],
+      [
+        7.902260376811593e-06
+      ],
+      [
+        7.849927526634034e-06
+      ],
+      [
+        7.88511881417209e-06
+      ],
+      [
+        7.909137888018566e-06
+      ]
+    ]
+  ]
+}

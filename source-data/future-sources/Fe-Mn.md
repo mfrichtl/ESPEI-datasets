@@ -1,5 +1,7 @@
 # Fe–Mn — source checklist
 
+- [ ] Dzhemilev–Popel–Tsarevskii (1964), *Fiz. Metal. Metalloved.* **18**, 468 — [Ogino](../Ogino1984-liquid-density.md) [37], potential primary liquid density. Check the 1823 K Fig. 5 label against the 1873 K Table 4 caption, and resolve the relation to the different p. 83 citation used by Jimbo–Cramb for Fe.
+
 - [ ] [Ohno (1970)](https://doi.org/10.1143/JPSJ.31.92) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [53], guide to the inherited HCP Fe–Mn extrapolation. Locate the underlying alloy measurements and compare with [Fe–Ru](Fe-Ru.md) and [Fe–Os](Fe-Os.md); the pure-Fe transition projected from Fe–Mn differed from those other projections.
 - [ ] [Bigdeli–Selleby (2019)](https://doi.org/10.1016/j.calphad.2018.11.004) — He [31], secondary third-generation Fe–Mn assessment. Trace the Fe and Mn HCP references and audit shared evidence with the [2016 metastable-unary model](https://doi.org/10.1002/pssb.201600096).
 

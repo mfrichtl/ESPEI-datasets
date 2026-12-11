@@ -2,6 +2,9 @@
 
 ## Liquid thermodynamics
 
+- [ ] Frohberg–Weber (1964), *Arch. Eisenhüttenwes.* **35**, 877 — [Ogino](../Ogino1984-liquid-density.md) [35], potential primary density behind Fig. 5 and Table 4. Verify run states and pure-metal baselines.
+- [ ] [Watanabe–Saitō (1971)](https://doi.org/10.2320/jinstmet1952.35.6_554) — Ogino [36], primary bubble-pressure density. Recover Fe–Cu data before using the Fig. 5 excess volume; see [Co–Cu](Co-Cu.md), [Cu–Ni](Cu-Ni.md), and [Cu–Sn](Cu-Sn.md) for other binaries in the source.
+
 - [ ] [Morris–Zellars (1956)](https://doi.org/10.1007/BF03377824) — [Morris RI 6723 n. 8](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit), primary liquid activities and [unary Cu](Cu.md) vapor pressures. Recover original assay, temperature, measured species and activity standard state; the iron calorimetry report cites the furnace control and does not reproduce alloy results.
 
 ## Dilute diffusion and vacancies

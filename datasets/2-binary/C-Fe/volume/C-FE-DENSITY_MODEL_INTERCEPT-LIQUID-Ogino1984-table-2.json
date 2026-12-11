@@ -1,0 +1,106 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DENSITY_MODEL_INTERCEPT",
+  "conditions": {
+    "P": 101325,
+    "T": 0,
+    "X_C": [
+      0.0037,
+      0.013300000000000001,
+      0.0301,
+      0.047,
+      0.0682,
+      0.0867,
+      0.12380000000000001,
+      0.16579999999999998
+    ]
+  },
+  "reference": "Ogino, Nishiwaki and Hosotani (1984), Table 2",
+  "bibtex": "OginoNishiwakiHosotani1984FeCDensity",
+  "comments": "Disabled published regressions; T=0 indexes the fitted intercepts and is not a liquid state. The alloy regressions reduce the Figure 1 observations.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.48.10_1004",
+    "snapshot_sha256": "cc9d36703f120ed0467920eb1532d95203f9b63502b79e814589db6c40356495",
+    "printed_page": 1005,
+    "pdf_page": 2,
+    "locator": "Table 2",
+    "audit": "source-data/Ogino1984-liquid-density.md",
+    "raw_file": "source-data/Ogino1984-fe-c-density.json",
+    "pressure_convention": "Absolute measurement pressure not reported; 101325 Pa is a nominal ambient index.",
+    "kind": "published density regression coefficients",
+    "units": "kg/m^3",
+    "equation": "rho(T) = intercept + slope*T (T in K); +/- sigma denotes density scatter.",
+    "table_2": [
+      {
+        "sample": "Fe-0.08C",
+        "intercept_kg_m3": 9811,
+        "slope_kg_m3_K": -1.496,
+        "sigma_kg_m3": 27.5
+      },
+      {
+        "sample": "Fe-0.29C",
+        "intercept_kg_m3": 8309,
+        "slope_kg_m3_K": -0.7258,
+        "sigma_kg_m3": 14.8
+      },
+      {
+        "sample": "Fe-0.68C",
+        "intercept_kg_m3": 7449,
+        "slope_kg_m3_K": -0.2893,
+        "sigma_kg_m3": 18.4
+      },
+      {
+        "sample": "Fe-1.05C",
+        "intercept_kg_m3": 8584,
+        "slope_kg_m3_K": -0.8635,
+        "sigma_kg_m3": 24.3
+      },
+      {
+        "sample": "Fe-1.55C",
+        "intercept_kg_m3": 8337,
+        "slope_kg_m3_K": -0.7403,
+        "sigma_kg_m3": 21.1
+      },
+      {
+        "sample": "Fe-2.00C",
+        "intercept_kg_m3": 8681,
+        "slope_kg_m3_K": -0.9407,
+        "sigma_kg_m3": 20.7
+      },
+      {
+        "sample": "Fe-2.95C",
+        "intercept_kg_m3": 8006,
+        "slope_kg_m3_K": -0.6067,
+        "sigma_kg_m3": 23.0
+      },
+      {
+        "sample": "Fe-4.10C",
+        "intercept_kg_m3": 7775,
+        "slope_kg_m3_K": -0.5075,
+        "sigma_kg_m3": 21.9
+      }
+    ],
+    "overlap": "The alloy regressions reduce the Figure 1 observations."
+  },
+  "values": [
+    [
+      [
+        9811,
+        8309,
+        7449,
+        8584,
+        8337,
+        8681,
+        8006,
+        7775
+      ]
+    ]
+  ]
+}

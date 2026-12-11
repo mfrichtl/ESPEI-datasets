@@ -1,5 +1,7 @@
 # Al–Fe — source checklist
 
+- [ ] Ayushina–Levin–Gelid (1968), *Zh. Fiz. Khim.* **42**, 2799 — [Ogino](../Ogino1984-liquid-density.md) [39], potential primary liquid density behind Fig. 5 and Table 4. Recover the original compositions, temperature and pure-liquid references before using the secondary volume reduction.
+
 - [ ] J. R. Lee (1960), *J. Iron Steel Inst.* **194**, 222–224 — Buckley [10], source for the comparison to very dilute Fe–Al liquidus behavior in the discussion of possible O contamination. Recover the primary paper and distinguish measured Al/O and freezing arrests from interpretation; the Fe–C paper reproduces no Al–Fe measurements.
 
 - [ ] [Chipman–Floridis (1955)](https://doi.org/10.1016/0001-6160(55)90135-8) — Mori (1963) [13], primary Al distribution at 1600 °C. Recover the carbon-free Fe–Al series and reference phase; check which [Ag–Al](Ag-Al.md) calibrations and [Al–C–Fe](Al-C-Fe.md) heats are shared.

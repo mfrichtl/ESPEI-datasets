@@ -1,0 +1,58 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DENSITY_MODEL_INTERCEPT",
+  "conditions": {
+    "P": 101325,
+    "T": 0
+  },
+  "reference": "Ogino, Nishiwaki and Hosotani (1984), Table 2",
+  "bibtex": "OginoNishiwakiHosotani1984FeCDensity",
+  "comments": "Disabled published regressions; T=0 indexes the fitted intercepts and is not a liquid state. Pure iron* is repeated from the companion paper (ref. 1), Eq. (2).",
+  "source": {
+    "doi": "10.2320/jinstmet1952.48.10_1004",
+    "snapshot_sha256": "cc9d36703f120ed0467920eb1532d95203f9b63502b79e814589db6c40356495",
+    "printed_page": 1005,
+    "pdf_page": 2,
+    "locator": "Table 2",
+    "audit": "source-data/Ogino1984-liquid-density.md",
+    "raw_file": "source-data/Ogino1984-fe-c-density.json",
+    "pressure_convention": "Absolute measurement pressure not reported; 101325 Pa is a nominal ambient index.",
+    "kind": "published density regression coefficients",
+    "units": "kg/m^3",
+    "equation": "rho(T) = intercept + slope*T (T in K); +/- sigma denotes density scatter.",
+    "table_2": [
+      {
+        "sample": "Pure iron*",
+        "intercept_kg_m3": 9733,
+        "slope_kg_m3_K": -1.436,
+        "sigma_kg_m3": 14.7
+      }
+    ],
+    "overlap": "Pure iron* is repeated from the companion paper (ref. 1), Eq. (2).",
+    "original_source_doi": "10.2320/jinstmet1952.48.10_996"
+  },
+  "values": [
+    [
+      [
+        9733
+      ]
+    ]
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  }
+}

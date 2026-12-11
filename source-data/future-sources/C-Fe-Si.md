@@ -1,5 +1,7 @@
 # C–Fe–Si — source checklist
 
+- [ ] [Kawai–Tsuji–Kanemoto (1974)](https://doi.org/10.2355/tetsutohagane1955.60.1_38) — [Ogino](../Ogino1984-liquid-density.md) [27], primary melt viscosity. Verify ternary specimen conditions separately from the [Fe–C](C-Fe.md#ogino-liquid-volume-comparison-sources) series.
+
 - [ ] Kraume (1969), TU Clausthal thesis — Okamoto [69Kra]; recover Si-dependent liquidus onsets, measured carbon and silicon and phase identity. Cross-check binary controls and distinguish from P/Ni/Mn or mixed alloy runs.
 - [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Okamoto [31Soh]; recover measured Si in liquid or solid and identify the coexisting phase. Audit overlap with [binary and alloy subsets](C-Fe.md#fcc-activities-and-solid-boundaries) and distinguish the earlier Schichtel measurements.
 - [x] [Ruer–Goerens (1917), pp. 166, 168 and plate](../RuerGoerens1917-iron-carbon.md#cross-system-scope) — two paired bulk C/Si assays archived disabled with graphite and combined C. Repeatedly cooled specimens have no hot endpoint assays or isolated Si effect.

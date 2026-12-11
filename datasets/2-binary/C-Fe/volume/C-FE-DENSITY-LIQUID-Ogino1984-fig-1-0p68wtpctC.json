@@ -1,0 +1,110 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1772,
+      1897,
+      1917,
+      1778,
+      1801,
+      1831,
+      1873,
+      1796,
+      1807,
+      1863,
+      1902,
+      1923
+    ],
+    "X_C": [
+      0.0301
+    ]
+  },
+  "reference": "Ogino, Nishiwaki and Hosotani (1984), Figure 1, Fe-0.68C",
+  "bibtex": "OginoNishiwakiHosotani1984FeCDensity",
+  "comments": "Disabled: ESPEI has no density fitting step. DENSITY and VM use the same Figure 1 markers.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.48.10_1004",
+    "snapshot_sha256": "cc9d36703f120ed0467920eb1532d95203f9b63502b79e814589db6c40356495",
+    "printed_page": 1005,
+    "pdf_page": 2,
+    "locator": "Figure 1, Fe-0.68C",
+    "audit": "source-data/Ogino1984-liquid-density.md",
+    "raw_file": "source-data/Ogino1984-fe-c-density.json",
+    "pressure_convention": "Absolute measurement pressure not reported; 101325 Pa is a nominal ambient index.",
+    "kind": "digitized manometric density observation",
+    "units": "kg/m^3",
+    "table_1": {
+      "sample": "Fe-0.68C",
+      "C_at_pct": 3.01,
+      "C_mass_pct": "0.68",
+      "O_as_printed_10^-6_mass_pct": 25
+    },
+    "run_by_row": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "method": "X-ray manometric liquid density",
+    "digitization": "Manual marker centers, independently calibrated per panel; integer K and kg/m^3.",
+    "uncertainty": "No pointwise uncertainties; Table 2 reports one density scatter per composition.",
+    "composition_basis": "Table 1 atomic percent, divided by 100; Fe by balance on a binary basis."
+  },
+  "values": [
+    [
+      [
+        6934
+      ],
+      [
+        6881
+      ],
+      [
+        6890
+      ],
+      [
+        6952
+      ],
+      [
+        6940
+      ],
+      [
+        6920
+      ],
+      [
+        6910
+      ],
+      [
+        6914
+      ],
+      [
+        6900
+      ],
+      [
+        6946
+      ],
+      [
+        6915
+      ],
+      [
+        6894
+      ]
+    ]
+  ]
+}

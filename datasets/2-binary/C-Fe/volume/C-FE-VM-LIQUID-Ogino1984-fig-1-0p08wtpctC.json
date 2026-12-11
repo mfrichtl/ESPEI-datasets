@@ -1,0 +1,110 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1827,
+      1848,
+      1868,
+      1897,
+      1933,
+      1827,
+      1852,
+      1878,
+      1933,
+      1823,
+      1923
+    ],
+    "X_C": [
+      0.0037
+    ]
+  },
+  "reference": "Ogino, Nishiwaki and Hosotani (1984), Figure 1, Fe-0.08C",
+  "bibtex": "OginoNishiwakiHosotani1984FeCDensity",
+  "comments": "Disabled: The detached Fe–C MQMQA liquid has no native ESPEI volume fitting path. DENSITY and VM use the same Figure 1 markers.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.48.10_1004",
+    "snapshot_sha256": "cc9d36703f120ed0467920eb1532d95203f9b63502b79e814589db6c40356495",
+    "printed_page": 1005,
+    "pdf_page": 2,
+    "locator": "Figure 1, Fe-0.08C",
+    "audit": "source-data/Ogino1984-liquid-density.md",
+    "raw_file": "source-data/Ogino1984-fe-c-density.json",
+    "pressure_convention": "Absolute measurement pressure not reported; 101325 Pa is a nominal ambient index.",
+    "kind": "converted digitized density observation",
+    "units": "m^3/mol atoms",
+    "table_1": {
+      "sample": "Fe-0.08C",
+      "C_at_pct": 0.37,
+      "C_mass_pct": "0.08",
+      "O_as_printed_10^-6_mass_pct": 20
+    },
+    "run_by_row": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "method": "X-ray manometric liquid density",
+    "digitization": "Manual marker centers, independently calibrated per panel; integer K and kg/m^3.",
+    "uncertainty": "No pointwise uncertainties; Table 2 reports one density scatter per composition.",
+    "composition_basis": "Table 1 atomic percent, divided by 100; Fe by balance on a binary basis.",
+    "molar_masses_kg_mol": {
+      "C": 0.012011,
+      "FE": 0.055845
+    },
+    "conversion": "VM = ((1-X_C)*M_FE + X_C*M_C) / rho, rho in kg/m^3."
+  },
+  "values": [
+    [
+      [
+        7.827215940399213e-06
+      ],
+      [
+        7.903877104329312e-06
+      ],
+      [
+        7.947875278332857e-06
+      ],
+      [
+        8.006155887850467e-06
+      ],
+      [
+        8.023460259365994e-06
+      ],
+      [
+        7.896031508791832e-06
+      ],
+      [
+        7.894911980717424e-06
+      ],
+      [
+        7.959235877644368e-06
+      ],
+      [
+        8.053632369106161e-06
+      ],
+      [
+        7.855927511286683e-06
+      ],
+      [
+        8.029245018024513e-06
+      ]
+    ]
+  ]
+}

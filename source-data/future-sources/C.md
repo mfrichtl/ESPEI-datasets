@@ -18,6 +18,9 @@
 
 ### Molar volume and thermal expansion
 
+- [ ] [Touloukian–Kirby–Taylor–Lee (1977), TPRC vol. 13, p. 79](https://www.osti.gov/biblio/5438520) — [Ogino [9]](../Ogino1984-liquid-density.md#citation-and-overlap-audit), secondary graphite density and expansion guide. Identify the graphite specimen, axes and reference temperature; Ogino adds a separate assumed melting correction for [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes).
+- [ ] Scheil (1943), *Z. Elektrochem.* **49**, 242 — [Ogino [19]](../Ogino1984-liquid-density.md#dependent-quantities-and-reference-conventions), reference for their adopted entropy of carbon fusion. Verify pressure, method and graphite-to-hypothetical-liquid reference before using it in a [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes) reduction.
+
 - [ ] [Nelson–Riley (1945), Part I](https://doi.org/10.1088/0959-5309/57/6/303) — Day Table A4 and Fig. A8; primary graphite basal and axial diffraction. Preserve temperature and verify the kX-to-Å conversion.
 - [ ] [Hanfland–Beister–Syassen (1989)](https://doi.org/10.1103/PhysRevB.39.12598) — Day Table A4; primary graphite compression. Keep the lattice axes, hydrostatic range and pressure calibration.
 - [ ] [Stoupin–Shvyd'ko (2011)](https://doi.org/10.1103/PhysRevB.83.104102) — primary low-temperature diamond expansivity; keep the crystal-type assignments and verify linear versus volumetric expansion.

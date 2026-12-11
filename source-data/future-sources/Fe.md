@@ -246,6 +246,12 @@
 
 ## Liquid density
 
+- [ ] [Ogino–Nishiwaki–Hosotani (1984), pure Fe](https://doi.org/10.2320/jinstmet1952.48.10_996) — [Fe–C paper](../Ogino1984-liquid-density.md) [1]. Primary manometer and separate dilatometry measurements. The Fe–C Table 2 Eq. (2) reprint is archived disabled; recover the primary run markers, gas assignments and dilatometric reference separately.
+- [ ] Olsson (1981), *Scand. J. Metall.* **10**, 263–271 — Ogino [4] and Lacaze [7], potential primary bubble-pressure Fe controls. Recover the original Fe run conditions and check reuse for [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes), [Fe–Si](Fe-Si.md) and [Fe–Mo](Fe-Mo.md).
+- [ ] Lucas (1964), *Mém. Sci. Rev. Métall.* **61**, 97–116 — Ogino [5], pure-Fe comparator behind Figs. 2–3 and 8. Locate the reference series in the primary paper and establish any overlap with Lucas (1960) and the [alloy branches](C-Fe.md#carbide-and-fe-c-solution-volumes).
+- [ ] Benedicks–Ericsson–Ericson (1930), *Arch. Eisenhüttenwes.* **3**, 473 — Ogino [6], potential primary liquid specific volumes. Verify the pure-Fe specimen and separate [Ni](Ni.md) and [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes).
+- [ ] [Waseda–Tokuda–Ohtani (1975)](https://doi.org/10.2355/tetsutohagane1955.61.1_54) — Ogino [13], primary diffraction for Fe and [Fe–C](C-Fe.md#ogino-liquid-volume-comparison-sources); verify whether packing estimates depend on adopted Fe density.
+
 - [x] [Jimbo–Cramb (1993)](../Jimbo1993-liquid-density.md) — Table II gives one pure-Fe density at 1550 °C. Archived the density and molar volume as the same observation; the six alloy observations are under [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes).
 - [ ] [Jimbo–Cramb (1992)](https://doi.org/10.2355/isijinternational.32.26) — Jimbo–Cramb [8], §4.2/Table 4 reports 7.127 g/cm³ at 1550 °C; crosswalk runs with the 1993 paper's 7.124 g/cm³ before selecting both.
 - [ ] Lucas (1960), *C. R. Acad. Sci.* **250**, 1850–1852 — Jimbo–Cramb [18], potential primary unary liquid density. Resolve the disagreement between the 1992 and 1993 Jimbo–Cramb summaries about the measurement method.
