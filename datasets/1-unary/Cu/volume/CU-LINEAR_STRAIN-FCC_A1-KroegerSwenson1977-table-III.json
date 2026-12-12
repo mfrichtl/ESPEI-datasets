@@ -1,0 +1,36 @@
+{
+  "disabled": true,
+  "components": ["CU"],
+  "phases": ["FCC_A1"],
+  "output": "LINEAR_STRAIN",
+  "conditions": {
+    "P": 101325,
+    "T": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 220, 240, 260, 273.15, 280, 293.15, 300, 320]
+  },
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["CU"]]},
+  "values": [[
+    [-3257e-6], [-3257e-6], [-3257e-6], [-3257e-6], [-3257e-6], [-3257e-6], [-3257e-6],
+    [-3257e-6], [-3257e-6], [-3256e-6], [-3256e-6], [-3254e-6], [-3250e-6], [-3244e-6],
+    [-3234e-6], [-3221e-6], [-3204e-6], [-3157e-6], [-3095e-6], [-3018e-6], [-2929e-6],
+    [-2829e-6], [-2602e-6], [-2349e-6], [-2077e-6], [-1789e-6], [-1491e-6], [-1183e-6],
+    [-867e-6], [-545e-6], [-331e-6], [-218e-6], [0], [114e-6], [451e-6]
+  ]],
+  "reference": "Kroeger and Swenson (1977), Table III, Cu relative length",
+  "bibtex": "KroegerSwenson1977Expansion",
+  "comments": "Dependent author-tabulated integration of alpha_L, including the extrapolated 0 K row. Disabled because the observable is unsupported in ESPEI.",
+  "source": {
+    "doi": "10.1063/1.323746",
+    "page": 859, "pdf_page": 8, "locator": "Table III, delta L/L (Cu); Eq. (12), p. 860",
+    "pdf_sha256": "70d46f3aa0adc64e5c4dc35c2ea081ede86cd2a8aca45a84f1b295bbf6e7a12f",
+    "transcription": "source-data/KroegerSwenson1977-table-III.csv",
+    "audit": "source-data/KroegerSwenson1977-expansion.md",
+    "units": "1", "original_units": "10^-6", "conversion_factor": 1e-6,
+    "basis": "L(T)/L(293.15 K) - 1, not ln(L/L_ref); no molar normalization",
+    "reference_temperature_K": 293.15,
+    "extrapolated_temperatures_K": [0],
+    "evidence_kind": "dependent_integration_of_author_smoothed_expansivity",
+    "temperature_scale": "IPTS-68 Pt / ISU magnetic-scale Ge; reported temperatures unchanged.",
+    "pressure_convention": "Inherited from the expansivity measured below 1e-5 Torr. P=101325 Pa is a nominal archive index only.",
+    "shared_lineage": "KroegerSwenson1977Expansion:Cu"
+  }
+}

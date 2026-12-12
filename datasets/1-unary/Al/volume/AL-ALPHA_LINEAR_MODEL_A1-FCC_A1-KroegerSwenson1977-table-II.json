@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "ALPHA_LINEAR_MODEL_A1",
+  "conditions": {"P": 101325, "T": -1},
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "values": [[[1.24952e-9]]],
+  "reference": "Kroeger and Swenson (1977), Table II, Al linear expansivity model",
+  "bibtex": "KroegerSwenson1977Expansion",
+  "comments": "The value is the first-branch A1, with all printed coefficients retained in source.branches. Unsupported in ESPEI. The as-printed first branch disagrees with Table III and is held from quantitative use. T=-1 is archive indexing only.",
+  "source": {
+    "doi": "10.1063/1.323746",
+    "page": 858, "pdf_page": 7, "locator": "Table II, Al",
+    "pdf_sha256": "70d46f3aa0adc64e5c4dc35c2ea081ede86cd2a8aca45a84f1b295bbf6e7a12f",
+    "transcription": "source-data/KroegerSwenson1977-table-II.csv",
+    "audit": "source-data/KroegerSwenson1977-expansion.md",
+    "units": "K^-2 (A1); A_i in K^(-i-1)",
+    "basis": "alpha_L(T) = sum A_i T^i, alpha_L in K^-1 and T in K; no molar normalization",
+    "equations": ["Eq. (7), odd powers", "Eq. (9), powers 0 through 5"],
+    "evidence_kind": "author_polynomial_fit_to_capacitance_dilatometry",
+    "temperature_scale": "IPTS-68 Pt / ISU magnetic-scale Ge; reported temperatures unchanged.",
+    "pressure_convention": "Inherited from the expansivity measured below 1e-5 Torr. P=101325 Pa is a nominal archive index only.",
+    "shared_lineage": "KroegerSwenson1977Expansion:Al",
+    "branches": [
+      {
+        "fit_range_K": [2, 35], "useful_range_K": [2, 32], "rmsd_percent": 0.61, "n_points": 69,
+        "coefficients": {"A1": 1.24952e-9, "A3": 2.55016e-11, "A5": 1.20423e-14, "A7": 4.55295e-17, "A9": -4.07725e-20, "A11": 1.18198e-23},
+        "status": "as_printed_inconsistent_with_Table_III"
+      },
+      {
+        "fit_range_K": [30, 85], "useful_range_K": [32, 75], "rmsd_percent": 0.10, "n_points": 18,
+        "coefficients": {"A0": 2.66061e-6, "A1": -2.47479e-7, "A2": 7.36181e-9, "A3": -3.15842e-11, "A4": -2.69863e-13, "A5": 1.93783e-15}
+      },
+      {
+        "fit_range_K": [55, 150], "useful_range_K": [75, 130], "rmsd_percent": 0.04, "n_points": 20,
+        "coefficients": {"A0": 3.24378e-7, "A1": -1.69657e-7, "A2": 7.81560e-9, "A3": -7.71090e-11, "A4": 3.31978e-13, "A5": -5.44608e-16}
+      },
+      {
+        "fit_range_K": [100, 330], "useful_range_K": [130, 330], "rmsd_percent": 0.04, "n_points": 22,
+        "coefficients": {"A0": -1.55127e-5, "A1": 4.83878e-7, "A2": -2.88998e-9, "A3": 9.83700e-12, "A4": -1.79715e-14, "A5": 1.37621e-17}
+      }
+    ]
+  }
+}

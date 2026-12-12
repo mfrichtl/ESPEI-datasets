@@ -1,5 +1,8 @@
 # Au — source checklist
 
+- [ ] Leksina–Novikova (1963), *Sov. Phys. Solid State* **5**, 798–801 — [Kroeger–Swenson [10]](../KroegerSwenson1977-expansion.md#citation-and-overlap-audit), primary pushrod expansion. Recover Au conditions separately from [Cu](Cu.md) and [Ag](Ag.md).
+- [ ] White–Collins (1972), *J. Low Temp. Phys.* **7**, 43–75 — Kroeger–Swenson [12], primary capacitance expansion. Trace the Au cell reference and overlap with the [Cu](Cu.md) and [Ag](Ag.md) series.
+- [ ] [McLean–Swenson–Case (1972)](https://doi.org/10.1007/BF00629121) — Kroeger–Swenson [13], primary low-temperature variable-transformer expansion. Verify the Au specimen and length basis separately from [Cu](Cu.md) and [Ag](Ag.md).
 - [ ] [Furukawa–Saba–Reilly (1968)](https://doi.org/10.6028/NBS.NSRDS.18) — [Downie–Martin [17]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). 0–300 K evaluation and guide to primary Au, [Cu](Cu.md), and [Ag](Ag.md) calorimetry; trace inputs and scales before comparing recommendations.
 
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Au dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.

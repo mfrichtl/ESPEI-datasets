@@ -1,0 +1,38 @@
+{
+  "disabled": true,
+  "components": ["CU"],
+  "phases": ["FCC_A1"],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 220, 240, 260, 273.15, 280, 293.15, 300, 320]
+  },
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["CU"]]},
+  "values": [[
+    [7.21e-10], [2.73e-9], [7.33e-9], [1.590e-8], [3.00e-8], [5.16e-8], [8.28e-8], [1.264e-7],
+    [1.856e-7], [2.633e-7], [5.555e-7], [9.990e-7], [1.582e-6], [2.278e-6], [3.046e-6],
+    [3.852e-6], [5.483e-6], [7.004e-6], [8.350e-6], [9.521e-6], [10.521e-6], [12.080e-6],
+    [13.217e-6], [14.060e-6], [14.700e-6], [15.205e-6], [15.616e-6], [15.960e-6], [16.250e-6],
+    [16.416e-6], [16.497e-6], [16.640e-6], [16.711e-6], [16.911e-6]
+  ]],
+  "reference": "Kroeger and Swenson (1977), Table III, Cu linear expansivity",
+  "bibtex": "KroegerSwenson1977Expansion",
+  "comments": "Author-smoothed linear expansivities. The 0 K alpha cell is blank. Disabled because the observable is unsupported in ESPEI.",
+  "source": {
+    "doi": "10.1063/1.323746",
+    "page": 859, "pdf_page": 8, "locator": "Table III, alpha (Cu)",
+    "pdf_sha256": "70d46f3aa0adc64e5c4dc35c2ea081ede86cd2a8aca45a84f1b295bbf6e7a12f",
+    "transcription": "source-data/KroegerSwenson1977-table-III.csv",
+    "audit": "source-data/KroegerSwenson1977-expansion.md",
+    "units": "K^-1",
+    "basis": "alpha_L = (d ln L(T)/dT)_P; no molar normalization",
+    "conversion": "Carry each explicit exponent forward only within its own column.",
+    "evidence_kind": "author_smoothed_capacitance_dilatometry",
+    "specimen": "99.999+% ASARCO stock; electron-beam vacuum-melted, annealed at 300 deg C for 1 h and lightly gold plated. Three fitted cooldowns; same starting lot as McLean et al. Cu-3.",
+    "sample_sensitive_below_K": 15,
+    "temperature_scale": "IPTS-68 Pt / ISU magnetic-scale Ge; reported temperatures unchanged.",
+    "pressure_upper_bound_Pa": 0.0013332236842105263,
+    "pressure_convention": "Measurement can below 1e-5 Torr. Exact pressure unreported; P=101325 Pa is a nominal archive index only. No pressure correction.",
+    "shared_lineage": "KroegerSwenson1977Expansion:Cu"
+  }
+}

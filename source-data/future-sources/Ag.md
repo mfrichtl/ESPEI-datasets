@@ -1,5 +1,8 @@
 # Ag — source checklist
 
+- [ ] Leksina–Novikova (1963), *Sov. Phys. Solid State* **5**, 798–801 — [Kroeger–Swenson [10]](../KroegerSwenson1977-expansion.md#citation-and-overlap-audit), primary pushrod expansion. Recover Ag conditions separately from [Cu](Cu.md) and [Au](Au.md).
+- [ ] White–Collins (1972), *J. Low Temp. Phys.* **7**, 43–75 — Kroeger–Swenson [12], primary capacitance expansion. Trace the Ag cell reference and overlap with the [Cu](Cu.md) and [Au](Au.md) series.
+- [ ] [McLean–Swenson–Case (1972)](https://doi.org/10.1007/BF00629121) — Kroeger–Swenson [13], primary low-temperature variable-transformer expansion. Verify the Ag specimen and length basis separately from [Cu](Cu.md) and [Au](Au.md).
 - [ ] [Meads–Forsythe–Giauque (1941)](https://doi.org/10.1021/ja01852a028) — [Giauque–Meads ref. 5](../GiauqueMeads1941-low-temperature-calorimetry.md#citation-and-overlap-audit). Recover primary 15–300 K Ag measurements and separate their integrations and the [Pb](Pb.md) specimen.
 - [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Ag calorimetry. Separate raw heat inputs and derived Cp from the [Al](Al.md) series.
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — Bigdeli [17], primary low-temperature Ag calorimetry. Separate observations from the weighted fits and the other metals listed in the [Al checklist](Al.md).

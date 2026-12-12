@@ -1,0 +1,36 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "LINEAR_STRAIN",
+  "conditions": {
+    "P": 101325,
+    "T": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 220, 240, 260, 273.15, 280, 293.15, 300, 320]
+  },
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "values": [[
+    [-4140e-6], [-4140e-6], [-4140e-6], [-4140e-6], [-4140e-6], [-4140e-6], [-4140e-6],
+    [-4140e-6], [-4140e-6], [-4139e-6], [-4138e-6], [-4137e-6], [-4134e-6], [-4129e-6],
+    [-4120e-6], [-4109e-6], [-4092e-6], [-4047e-6], [-3983e-6], [-3901e-6], [-3802e-6],
+    [-3688e-6], [-3421e-6], [-3111e-6], [-2769e-6], [-2400e-6], [-2010e-6], [-1602e-6],
+    [-1180e-6], [-745e-6], [-453e-6], [-299e-6], [0], [157e-6], [622e-6]
+  ]],
+  "reference": "Kroeger and Swenson (1977), Table III, Al relative length",
+  "bibtex": "KroegerSwenson1977Expansion",
+  "comments": "Dependent author-tabulated integration of alpha_L, including the extrapolated 0 K row. Unsupported in ESPEI. The printed 20 K value is retained; see source audit.",
+  "source": {
+    "doi": "10.1063/1.323746",
+    "page": 859, "pdf_page": 8, "locator": "Table III, delta L/L (Al); Eq. (12), p. 860",
+    "pdf_sha256": "70d46f3aa0adc64e5c4dc35c2ea081ede86cd2a8aca45a84f1b295bbf6e7a12f",
+    "transcription": "source-data/KroegerSwenson1977-table-III.csv",
+    "audit": "source-data/KroegerSwenson1977-expansion.md",
+    "units": "1", "original_units": "10^-6", "conversion_factor": 1e-6,
+    "basis": "L(T)/L(293.15 K) - 1, not ln(L/L_ref); no molar normalization",
+    "reference_temperature_K": 293.15,
+    "extrapolated_temperatures_K": [0],
+    "evidence_kind": "dependent_integration_of_author_smoothed_expansivity",
+    "temperature_scale": "IPTS-68 Pt / ISU magnetic-scale Ge; reported temperatures unchanged.",
+    "pressure_convention": "Inherited from the expansivity measured below 1e-5 Torr. P=101325 Pa is a nominal archive index only.",
+    "shared_lineage": "KroegerSwenson1977Expansion:Al"
+  }
+}

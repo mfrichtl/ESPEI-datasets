@@ -1,0 +1,38 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "ALPHA_LINEAR",
+  "conditions": {
+    "P": 101325,
+    "T": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 220, 240, 260, 273.15, 280, 293.15, 300, 320]
+  },
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "values": [[
+    [2.70e-9], [6.62e-9], [1.292e-8], [2.27e-8], [3.72e-8], [5.75e-8], [8.50e-8], [1.214e-7],
+    [1.690e-7], [2.303e-7], [4.626e-7], [8.365e-7], [1.360e-6], [2.027e-6], [2.805e-6],
+    [3.662e-6], [5.502e-6], [7.354e-6], [9.105e-6], [10.714e-6], [12.157e-6], [14.553e-6],
+    [16.415e-6], [17.882e-6], [19.054e-6], [20.009e-6], [20.803e-6], [21.475e-6], [22.054e-6],
+    [22.395e-6], [22.563e-6], [22.870e-6], [23.024e-6], [23.466e-6]
+  ]],
+  "reference": "Kroeger and Swenson (1977), Table III, Al linear expansivity",
+  "bibtex": "KroegerSwenson1977Expansion",
+  "comments": "Author-smoothed linear expansivities. The 0 K alpha cell is blank. Disabled because the observable is unsupported in ESPEI.",
+  "source": {
+    "doi": "10.1063/1.323746",
+    "page": 859, "pdf_page": 8, "locator": "Table III, alpha (Al)",
+    "pdf_sha256": "70d46f3aa0adc64e5c4dc35c2ea081ede86cd2a8aca45a84f1b295bbf6e7a12f",
+    "transcription": "source-data/KroegerSwenson1977-table-III.csv",
+    "audit": "source-data/KroegerSwenson1977-expansion.md",
+    "units": "K^-1",
+    "basis": "alpha_L = (d ln L(T)/dT)_P; no molar normalization",
+    "conversion": "Carry each explicit exponent forward only within its own column.",
+    "evidence_kind": "author_smoothed_capacitance_dilatometry",
+    "specimen": "High-purity Cominco Al; initially vacuum-annealed at 200 deg C. See audit for repeat measurements after handling and additional anneals.",
+    "sample_sensitive_below_K": 15,
+    "temperature_scale": "IPTS-68 Pt / ISU magnetic-scale Ge; reported temperatures unchanged.",
+    "pressure_upper_bound_Pa": 0.0013332236842105263,
+    "pressure_convention": "Measurement can below 1e-5 Torr. Exact pressure unreported; P=101325 Pa is a nominal archive index only. No pressure correction.",
+    "shared_lineage": "KroegerSwenson1977Expansion:Al"
+  }
+}
