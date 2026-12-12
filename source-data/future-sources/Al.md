@@ -59,6 +59,7 @@ determinations remain priorities.
 - [ ] [Stølen–Grønvold (1999)](https://doi.org/10.1016/S0040-6031(98)00613-3) — fusion evaluation and source guide. Match original fusion determinations to the enthalpy data used to derive them, and distinguish narrow equilibrium brackets from pulse-heating extrapolations.
 - [ ] [Buyco–Davis (1970)](https://doi.org/10.1021/je60047a035) — Leitner [37], Kozyrev–Gordeev [9]. Trace recommendations and any original data before using; the published liquid \(C_p\) is a recommended value and is not a new series of observations.
 - [ ] [He et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102250) — third-generation unary Al and [C](C.md) assessment in [Al–C](Al-C.md). Recover published phase definitions and parameter functions; compare with SGTE in compatible Gibbs references. The [ORCHID TDB listing](https://data.orchid-project.org/systems/AL-C.md#calculated-phase-diagrams) provides a candidate transcription to verify.
+- [x] [He et al. (2021), Table 4 pure liquid Al](../He2021-liquid-aluminum.md) — the rendered pure-Al liquid-amorphous equation is archived as a disabled assessed-model input. Its published affine terms are kept separate from any new reference calibration.
 - [ ] [Kozyrev–Gordeev (2022)](https://doi.org/10.3390/met12081346) — secondary pressure/volume source guide and Tait EoS comparison. Section 3.1 largely uses evaluated thermochemistry; §3.3 lists primary liquid density sources. Keep modeled compression and the fitted melting curve separate from atmospheric calorimetry.
 
 ### Neutral atomic gas and vapor

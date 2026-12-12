@@ -1,0 +1,33 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"T": [0], "P": 101325},
+  "output": "GIBBS_MODEL_EINSTEIN_TEMPERATURE",
+  "values": [[[254]]],
+  "reference": "He et al. (2021), Table 4, pure Al liquid-amorphous endmember",
+  "bibtex": "HeKaplanMaoSelleby2021AlC",
+  "source": {
+    "doi": "10.1016/j.calphad.2021.102250",
+    "pdf_sha256": "50980b910c2a1473acde604dc54e2d35ddf00727c6c65ca4909c7e36e00e9257",
+    "printed_page": 9,
+    "pdf_page": 9,
+    "locator": "Table 4, Liquid-amorphous (Al,C), pure Al row and GEIN/G2ST definitions; §3.2.1 and §6.2",
+    "basis": "J/mol formula unit; one mole of Al atoms",
+    "printed_equation": "GEIN(254) - 209 - 3.777*T - 4.5e-4*T^2 + G2ST(13398 - R*T - 0.16597*T*ln(T))",
+    "reference_convention": "Retain the authors' published affine terms. Their method references stable Al at 298.15 K; the offsets do not calibrate a different assessment.",
+    "indexing_conditions": "T=0 and P=101325 Pa are archive indices, not evaluation conditions or measured pressure. The analytic form has no pressure term.",
+    "coefficients": {
+      "theta_E_K": 254,
+      "h0_J_per_mol": -209,
+      "s0_J_per_mol_K": 3.777,
+      "gibbs_T_squared_J_per_mol_K2": -0.00045,
+      "gamma_J_per_mol_K2": 0.0009,
+      "A_J_per_mol": 13398,
+      "B": "R",
+      "C_J_per_mol_K": -0.16597
+    }
+  },
+  "comments": "Assessed model and explicitly selected fixed inputs or initial values, outside stock ESPEI fitting. No experimental temperatures or heat capacities."
+}
