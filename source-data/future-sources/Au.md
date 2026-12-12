@@ -1,5 +1,7 @@
 # Au — source checklist
 
+- [ ] [Furukawa–Saba–Reilly (1968)](https://doi.org/10.6028/NBS.NSRDS.18) — [Downie–Martin [17]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). 0–300 K evaluation and guide to primary Au, [Cu](Cu.md), and [Ag](Ag.md) calorimetry; trace inputs and scales before comparing recommendations.
+
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Au dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
 
 - [ ] [Rice-Evans–Chaglar–El Khangi (1978)](https://doi.org/10.1103/PhysRevLett.40.716) — [Matter ref. 18](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary low-temperature Au positron comparator. Separate deformation and thermal effects; other measurements are [In](In.md), [Zn](Zn.md), and [Cd](Cd.md).

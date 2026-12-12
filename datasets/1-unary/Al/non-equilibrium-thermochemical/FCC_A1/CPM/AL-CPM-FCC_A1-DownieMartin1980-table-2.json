@@ -1,0 +1,39 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 110, 120, 130,
+          140, 150, 160, 170, 180, 190, 200, 210, 220, 230, 240, 250, 260, 270, 280, 290, 298.15, 300]
+  },
+  "output": "CPM",
+  "values": [[
+    [0.0092], [0.0351], [0.0957], [0.2232], [0.4596], [0.8426], [1.362], [2.078], [2.880], [3.820], [5.820], [7.762], [9.668], [11.44], [12.98], [14.37], [15.60], [16.68],
+    [17.62], [18.44], [19.16], [19.80], [20.37], [20.88], [21.34], [21.75], [22.13], [22.46], [22.76], [23.03], [23.30], [23.56], [23.81], [24.04], [24.21], [24.25]
+  ]],
+  "reference": "Downie and Martin (1980), Table 2, smoothed Cp",
+  "bibtex": "DownieMartin1980Al",
+  "comments": "Comparison only; polynomial and graphical smoothing shares the Table 1 measurements. P is nominal. The low-T regression is also dependent; its linear term is not an independently determined electronic coefficient.",
+  "source": {
+    "locator": "Table 2, printed p. 784 (PDF p. 6), Cp column",
+    "transcription": "source-data/DownieMartin1980-table-2.csv",
+    "audit": "source-data/DownieMartin1980-low-temperature-calorimetry.md",
+    "snapshot_sha256": "a1673c852e3fe3f52e16665220767ac47fe14d7ca9091d9abc2402afec2ae038",
+    "units": "J/(mol Al K)",
+    "temperature_scale": "IPTS-68",
+    "low_temperature_regression": {
+      "locator": "Section 3, printed p. 783 (PDF p. 5)",
+      "expression": "Cp = gamma*T + beta*T^3",
+      "fit_selection": "T < 15 K; the seven Table 1 points at 7.152–14.590 K",
+      "gamma_J_per_mol_Al_K2": 0.001299,
+      "beta_J_per_mol_Al_K4": 0.00002208,
+      "rms_J_per_mol_Al_K": 0.001
+    }
+  }
+}

@@ -1,6 +1,10 @@
 # Cu — source checklist
 
-- [ ] [Giauque–Meads (1941)](https://doi.org/10.1021/ja01852a027) — primary 15–300 K heat capacities and derived entropies for Cu and [Al](Al.md#primary-calorimetry-and-melting). Recover the Cu specimen and observations separately, tracing overlap with evaluated reference tables.
+- [x] [Downie–Martin (1980), Figs. 2–3](../DownieMartin1980-low-temperature-calorimetry.md#calibration-figures-and-overlap) — apparatus calibration on half-hard Cu. Archived 30 and 25 assignable deviation markers respectively, both disabled. They share the Cu experiment; the paper does not tabulate absolute Cu observations.
+- [ ] [Giauque–Meads (1941)](https://doi.org/10.1021/ja01852a027) — Downie–Martin [18], Figs. 2–3. Primary 15–300 K heat capacities and derived entropies for Cu and [Al](Al.md#primary-calorimetry-and-melting). Recover the Cu specimen and observations separately, tracing overlap with evaluated reference tables.
+- [ ] [Martin (1960)](https://doi.org/10.1139/p60-003) — Downie–Martin [19], Fig. 2 crosses; primary Cu \(C_p\), 20–300 K. Recover the specimen/temper dependence and original points rather than count the replot.
+- [ ] [Robie–Hemingway–Wilson (1976)](https://pubs.usgs.gov/publication/70233426) — Downie–Martin [20], Fig. 2 squares; primary Calorimetry Conference Cu \(C_p\), 15–375 K. Recover observations and distinguish the integrated table from them.
+- [ ] [Furukawa–Saba–Reilly (1968)](https://doi.org/10.6028/NBS.NSRDS.18) — Downie–Martin [17], selected Cu values in Fig. 2. Evaluation and primary-source guide for Cu, [Ag](Ag.md), and [Au](Au.md); trace pre-1968 calorimetry and the scale correction applied in the replot.
 
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Cu dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
 
@@ -77,7 +81,7 @@
 - [ ] E.A. Owen, E.W. Roberts, Phil. Mag. 27 (1939) 294. — Lu atmospheric [15], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] F. Foote, E.R. Jette, Phys. Rev. 58 (1940) 81. — Lu atmospheric [16], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] I.-K. Suh, H. Ohta, Y. Waseda, J. Mater. Sci. 23 (1988) 757. — Lu atmospheric [26], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
-- [ ] S.K. Seshadri, D.B. Downie, Met. Sci. 13 (1979) 696. — Lu atmospheric [43], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] [Seshadri–Downie (1979)](https://doi.org/10.1179/030634579790434330) — Lu atmospheric [43], Fig. 9; Downie–Martin [6]. Primary [Al–Cu](Al-Cu.md) lattice parameters; verify whether the unary Cu endpoint was measured in the same runs or adopted.
 - [ ] D.N. Batchelder, R.O. Simmons, J. Appl. Phys. 36 (1965) 2864. — Lu atmospheric [54], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] S.S. Lu, Y.L. Chang, Proc. Phys. Soc. 53 (1941) 517. — Lu atmospheric [63], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] W. Hume-Rothery, K.W. Andrews, J. Inst. Metals 68 (1942) 19. — Lu atmospheric [101], Fig. 9. Potential primary evidence; check specimen, units and overlap before use.

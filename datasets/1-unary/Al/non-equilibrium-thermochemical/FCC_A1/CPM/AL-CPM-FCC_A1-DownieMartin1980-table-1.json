@@ -1,0 +1,42 @@
+{
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [7.152, 8.390, 9.618, 10.693, 11.878, 13.175, 14.590, 16.085, 17.676, 19.338, 21.037, 22.883, 27.506, 30.340, 33.678, 37.105, 40.502,
+          44.398, 48.639, 53.119, 63.324, 70.534, 75.974, 80.128, 84.010, 88.156, 92.554, 96.729, 100.865, 104.978, 109.334, 113.928, 118.378, 123.013,
+          127.832, 132.532, 137.120, 141.617, 146.030, 150.370, 159.051, 164.574, 170.010, 175.366, 180.655, 185.880, 191.044, 196.159, 201.221, 206.238, 211.214,
+          216.151, 221.053, 225.923, 230.767, 235.574, 240.344, 245.073, 249.775, 254.840, 259.499, 264.167, 269.077, 274.246, 279.301, 284.315, 289.241, 294.155]
+  },
+  "output": "CPM",
+  "values": [[
+    [0.0181], [0.0248], [0.0302], [0.0400], [0.0526], [0.0677], [0.0884], [0.1156], [0.1516], [0.1967], [0.2724], [0.3418], [0.6263], [0.8552], [1.205], [1.646], [2.158],
+    [2.863], [3.784], [4.699], [6.435], [7.863], [8.919], [9.712], [10.421], [11.111], [11.842], [12.511], [13.106], [13.693], [14.282], [14.873], [15.405], [15.926],
+    [16.469], [16.948], [17.368], [17.734], [18.092], [18.453], [19.080], [19.467], [19.821], [20.149], [20.426], [20.687], [20.946], [21.162], [21.353], [21.585], [21.803],
+    [21.986], [22.156], [22.253], [22.438], [22.626], [22.774], [22.968], [23.114], [23.225], [23.329], [23.36], [23.47], [23.69], [23.78], [23.93], [24.05], [24.20]
+  ]],
+  "reference": "Downie and Martin (1980), Table 1",
+  "bibtex": "DownieMartin1980Al",
+  "comments": "Corrected experimental molar Cp, unchanged from print. VA denotes the empty interstitial sublattice, and does not enter the mole-of-Al basis. The nominal pressure is a modeling condition; no temperature-scale or pressure correction is applied. All points are below the installed ESPEI thermochemical likelihood's 298.15 K cutoff; use the low-temperature Cp workflow.",
+  "source": {
+    "locator": "Table 1, printed p. 784 (PDF p. 6), column pairs 1–4",
+    "transcription": "source-data/DownieMartin1980-table-1.csv",
+    "audit": "source-data/DownieMartin1980-low-temperature-calorimetry.md",
+    "snapshot_sha256": "a1673c852e3fe3f52e16665220767ac47fe14d7ca9091d9abc2402afec2ae038",
+    "method": "Adiabatic calorimetry, charged and empty cell with authors' addendum correction",
+    "units": "J/(mol Al K)",
+    "temperature_scale": "IPTS-68",
+    "specimen": "Soft Johnson Matthey Specpure Al, 5 mm diameter rods, about 100 g",
+    "metallic_impurity_mass_fraction_upper_limit": 0.000027,
+    "helium_sealing_pressure_Pa_approx": 4000,
+    "external_cryostat_pressure_Pa_approx": 0.0001,
+    "measurement_pressure_Pa": null,
+    "pulse_endpoints_reported": false,
+    "pointwise_uncertainty_reported": false
+  }
+}

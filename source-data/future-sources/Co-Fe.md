@@ -1,5 +1,7 @@
 # Co–Fe — source checklist
 
+- [ ] [Arslan–Bell–Downie (1978)](https://doi.org/10.1179/msc.1978.12.4.198) — [Downie–Martin [3]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). Primary formation enthalpies of ordered Fe–Co. Verify alloy compositions, degree of order, temperatures and reference states.
+
 - [ ] [Tsunoda (1989)](https://doi.org/10.1088/0953-8984/1/51/015) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [50], primary spin-density-wave measurements on FCC Fe and Fe–Co precipitates in Cu. Track actual Fe/Co compositions and precipitate sizes; see [Cu–Fe](Cu-Fe.md#phase-boundaries-and-magnetic-probes) for strain and pure-Fe controls.
 
 - [ ] Castanet–Ferrier (1971), *C. R. Acad. Sci.* **272**, 15, and (1972), *Colloque CNRS* **201**, 345 — [Rogez–Le Coze ref. 4](../Fe-solid-calorimetry-crosswalk.md#rogez-and-le-coze-1980), calorimetry application to Fe–Co. Recover alloys, temperatures, property and overlap of the two publications.

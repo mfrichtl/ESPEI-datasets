@@ -1,0 +1,30 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [20, 40, 51, 60, 70, 80, 90, 100, 140, 150, 160, 170, 180, 190, 200, 209, 221, 229, 240, 250, 260, 270, 290, 299]
+  },
+  "output": "CPM_DEVIATION",
+  "values": [[
+    [-0.003], [-0.014], [-0.001], [0.047], [0.014], [0.013], [0.018], [-0.064], [-0.041], [-0.082], [-0.143], [-0.181], [-0.208], [-0.229], [-0.240], [-0.222], [-0.203], [-0.209], [-0.211], [-0.224], [-0.212], [-0.193], [-0.143], [-0.135]
+  ]],
+  "reference": "Downie and Martin (1980), Figure 3, Al",
+  "bibtex": "DownieMartin1980Al",
+  "comments": "Comparison only. Digitized Cp(this work) − Cp(Giauque–Meads, ref. 18). Shares the Table 1 measurement series; only separated triangles retained. P is nominal, with about 4 kPa He at sealing; no absolute Cp recovered.",
+  "source": {
+    "locator": "Figure 3, printed p. 785 (PDF p. 7), filled triangles",
+    "transcription": "source-data/DownieMartin1980-figure-markers.csv",
+    "audit": "source-data/DownieMartin1980-low-temperature-calorimetry.md",
+    "snapshot_sha256": "a1673c852e3fe3f52e16665220767ac47fe14d7ca9091d9abc2402afec2ae038",
+    "units": "J/(mol Al K)",
+    "temperature_scale": "As plotted; no separate comparator scale correction specified in caption",
+    "comparator_bibtex": "GiauqueMeads1941AlCu"
+  }
+}

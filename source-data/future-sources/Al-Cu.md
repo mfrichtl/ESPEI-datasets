@@ -1,0 +1,5 @@
+# Al–Cu — source checklist
+
+- [ ] [Martin–Downie (1980)](https://doi.org/10.1016/0021-9614(80)90177-9) — [Downie–Martin [9]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit), printed as “12, 000.” Primary low-temperature calorimetry for six alloy phases. Trace each specimen, phase assignment, and shared [Al](Al.md) and [Cu](Cu.md) endmember references. Distinguish \(C_p\) measurements from derived formation functions.
+- [ ] [Hair–Downie (1973)](https://doi.org/10.1039/FS9730800056) — Downie–Martin [2], thermodynamic measurements and bonding analysis. Recover measured formation quantities, temperature and reference; trace overlap with the 1980 alloy discussion.
+- [ ] [Seshadri–Downie (1979)](https://doi.org/10.1179/030634579790434330) — Downie–Martin [6], primary high-temperature Al–Cu lattice parameters. Check compositions, phase fields, and whether the pure Al and Cu endpoints cited by Lu were measured or adopted.

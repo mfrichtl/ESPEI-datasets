@@ -3,22 +3,25 @@
 ## First FCC and liquid thermochemistry fit
 
 The [unary assessment setup](https://github.com/mfrichtl/librecalphad-databases/blob/main/librecalphad_databases/LC-steels_validation/AL/README.md)
-audits the existing 42 disabled Al records. Recover the direct FCC heat
-capacities, independent FCC enthalpies, and liquid enthalpy/fusion
-measurements first. The evaluated and simulation references below are leads
-for comparison or source tracing.
+audits the original 42 disabled Al records. Downie–Martin adds primary
+low-temperature FCC heat capacities. The remaining priorities are direct
+FCC \(C_p\) above room temperature, independent FCC enthalpies, and liquid
+enthalpy/fusion measurements. The evaluated and simulation references
+below are leads for comparison or source tracing.
 
 ### Primary calorimetry and melting
 
-- [ ] [Downie–Martin (1980)](https://doi.org/10.1016/0021-9614(80)90176-7) — Ditmars [21], Gabriel [27], and Takahashi [2]. Primary adiabatic FCC \(C_p\), 6–300 K. Recover the measured runs and their corrections separately from interpolated thermodynamic functions.
+- [x] [Downie–Martin (1980)](../DownieMartin1980-low-temperature-calorimetry.md) — Ditmars [21], Gabriel [27], and Takahashi [2]. 68 enabled Table 1 adiabatic FCC \(C_p\) points, 7.152–294.155 K on IPTS-68. Table 2 and the low-\(T\) regression are dependent; the conflicting 298.15 K entropy values are both disabled. Calibration deviations are archived separately for [Cu](Cu.md) and [Al–O](Al-O.md).
 - [ ] [Takahashi–Azumi–Sekine (1989)](https://doi.org/10.1016/0040-6031(89)87016-9) — direct FCC \(C_p\), 80–880 K. Recover the observation table for the 99.999% sample and check whether it supersedes the earlier data cited as a private communication by Ditmars [3].
-- [ ] [Ditmars–Plint–Shukla (1985)](https://doi.org/10.1007/BF00508893) — JANAF crystal evaluation and Kozyrev–Gordeev [21]. Primary SRM 44f drop enthalpy at 273–929 K on IPTS-68. The publisher abstract is public; measured table still needed. Separate Pt–Rh and quartz data and preserve reference temperature. Differentiated and spline-merged heat capacities are dependent.
+- [ ] [Ditmars–Plint–Shukla (1985)](https://doi.org/10.1007/BF00508893) — JANAF crystal evaluation and Kozyrev–Gordeev [21]. Primary SRM 44f drop enthalpy at 273–929 K on IPTS-68. The publisher exposes an abstract and references; the PDF requires subscription access. Separate Pt–Rh and quartz data and preserve reference temperature. Differentiated and spline-merged heat capacities are dependent.
 - [ ] [McDonald (1967)](https://doi.org/10.1021/je60032a037) — Ditmars [26], Gabriel [36], Leitner [33]. Primary solid/liquid drop enthalpy, 366–1647 K, and a fusion reduction. Recover the original tables and identify the temperature scale, enthalpy zero, caloric unit and effect of the TiB₂ crucible reaction. Compare the linked Gabriel workbook against the original before separating independent observations from derived \(C_p\) and fusion.
 - [ ] [Schmidt–Vollmer–Kohlhaas (1970)](https://doi.org/10.1515/zna-1970-8-914) — Gabriel [32], Leitner [34], and Stølen–Grønvold [167]. Primary high-temperature calorimetry spanning solid and liquid Al; compare liquid slope and fusion with McDonald. Trace calibration and distinguish measured and reduced data; audit the [W](W.md) series independently.
 - [ ] [Leitner et al. (2017)](https://doi.org/10.1007/s11661-017-4053-6) — open full text, §III.C and Fig. 3. Primary pulse-heating enthalpy (filled circles, averaged replicates) at 2.3 bar N₂. Melting was used to calibrate the pyrometer; the solid branch is estimated and the smeared transition is extrapolated. Preserve the room-temperature zero and distinguish liquid observations from Tables I–II, calculated \(C_p\), and the derived jump. Figure 1 has separate pulse-heating and levitation density experiments (2.3 bar and 850 mbar respectively); crosswalk the two methods and reduce each observation to `VM` once in a separate volume assessment.
 - [ ] [Leitner et al. erratum (2017)](https://doi.org/10.1007/s11661-017-4091-0) — publisher correction confirms Table II and corrects the sign of the Gathers enthalpy comparison. Apply when auditing the original; no additional observations.
 - [ ] [Phillips (1959)](https://doi.org/10.1103/PhysRev.114.676) — Ditmars [23], Desai [2]. Primary sub-4 K calorimetry. Recover field and samples for normal and superconducting branches; any extracted electronic coefficient and reduced \(C_p\) share the same data.
-- [ ] [Giauque–Meads (1941)](https://doi.org/10.1021/ja01852a027) — Ditmars [20], Gabriel [24], JANAF crystal evaluation. Primary 15–300 K calorimetry. Preserve measured \(C_p\) separately from the derived entropy and trace the [Cu](Cu.md) measurements separately.
+- [ ] [Giauque–Meads (1941)](https://doi.org/10.1021/ja01852a027) — Ditmars [20], Gabriel [24], Downie–Martin [18] and Fig. 3, JANAF crystal evaluation. Primary 15–300 K calorimetry. Preserve measured \(C_p\) separately from the derived entropy and trace the [Cu](Cu.md) measurements separately. Fig. 3 is a deviation plot sharing the 1941 comparison series.
+- [ ] [Berg (1968)](https://doi.org/10.1103/PhysRev.167.583) — [Downie–Martin [21]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). Primary low-temperature calorimetry. Check the title's 2.7–20 K against the 1–22 K range cited by Downie–Martin, and distinguish observed \(C_p\), the electronic coefficient and the smoothed comparisons at 10 and 15 K.
+- [ ] [Leadbetter (1968), Part I](https://doi.org/10.1088/0022-3719/1/6/304) — Downie–Martin [22] (start page 1481 rather than 1486), Ditmars [2]. Primary FCC Al calorimetry from about 300 to 773 K; recover measured points and separately trace the smoothed comparison at 300 K. Also covers [Al₂O₃](Al-O.md) and [Pb](Pb.md).
 - [ ] [Gupta et al. (2017)](https://doi.org/10.1103/PhysRevB.95.094307) — independent low-temperature calorimetry and vibrational/electronic calculations. Recover only new bulk-Al markers or tables; distinguish the Phillips comparison and the [Al₃Sc](Al-Sc.md) measurements.
 - [ ] [Stedman–Nilsson (1966)](https://doi.org/10.1103/PhysRev.145.492) — primary phonon dispersion at 80 and 300 K. Recover branches, wavevectors and conditions if using independent phonon constraints; dispersion data are not calorimetry.
 - [ ] Brooks–Bingham (1968), *J. Phys. Chem. Solids* **29**, 1553–1560 — Ditmars [1]. Primary near-melting solid \(C_p\); recover as an independent high-temperature check and distinguish measured \(C_p\) from the vacancy/anharmonic subtraction.
@@ -26,6 +29,9 @@ for comparison or source tracing.
 - [ ] [Preston-Thomas (1990), ITS-90](https://doi.org/10.1088/0026-1394/27/1/002) — Leitner [4]. Evaluated fixed point and scale definition. Archive the reference pressure and distinguish the conventional temperature from individual calorimeter calibrations.
 
 ### Source guides and model comparisons
+
+- [ ] [Leadbetter (1968), Part II](https://doi.org/10.1088/0022-3719/1/6/305) — secondary analysis of Part I for Al and [Pb](Pb.md); trace which terms are inferred from the same calorimetry.
+- [ ] Hultgren–Orr–Kelley (1970), *Supplement to Selected Values of Thermodynamic Properties of Metals and Alloys*, University of California, Berkeley — Downie–Martin [23], evaluated standard Al entropy. Verify this supplement and input lineage rather than substitute the 1963 or 1973 compilation.
 
 - [ ] [Gabriel et al. (2021)](https://doi.org/10.1016/j.mtla.2021.101216) and [MDF workbook v1.1](https://doi.org/10.18126/to2p-lmot) — §2.2.1 and references [22]–[36] trace the calorimetry; the workbook landing page lists source-coded experimental, DFT and MD tabs. The paper subsampled observations and rescaled uncertainties. Verify workbook rows and any uncertainties against primary pages before use; the workbook is not a new experiment.
 - [ ] [Desai (1987)](https://doi.org/10.1007/BF00503647) — Leitner [35], Gabriel [38], Kozyrev–Gordeev [11]. Evaluated \(C_p\), enthalpy, fusion, and vapor properties. Crosswalk the primary calorimetry, the selection and exclusions, and published recommendations.
@@ -88,7 +94,7 @@ for comparison or source tracing.
 - [ ] D. King, A.J. Cornish, J. Burke, J. Appl. Phys. 37 (1966) 4717. — Lu atmospheric [40], Fig. 3. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] W. Witt, Z. Naturforsch. A 22 (1967) 92. — Lu atmospheric [41], Fig. 3. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] J. Bandyopadhyay, K.P. Gupta, Cryogenics 18 (1978) 54. — Lu atmospheric [42], Fig. 3. Potential primary evidence; check specimen, units and overlap before use.
-- [ ] S.K. Seshadri, D.B. Downie, Met. Sci. 13 (1979) 696. — Lu atmospheric [43], Fig. 3. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] [Seshadri–Downie (1979)](https://doi.org/10.1179/030634579790434330) — Lu atmospheric [43], Fig. 3; Downie–Martin [6]. Primary [Al–Cu](Al-Cu.md) lattice parameters; verify whether the unary Al endpoint was measured in the same runs or adopted.
 - [ ] R.O. Simmons, R.W. Balluffi, Phys. Rev. 117 (1960) 52. — Lu atmospheric [44], Fig. 3. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] B. von Guerard, H. Peisl, R. Zitzmann, Appl. Phys. 3 (1974) 37. — Lu atmospheric [45], Fig. 3. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] C.E. Birchenall, A.J. Harrison, S.N. Balart, Metall. Trans. A 11 (1980) 1213. — Lu atmospheric [46], Fig. 3. Potential primary evidence; check specimen, units and overlap before use.

@@ -1,0 +1,27 @@
+{
+  "disabled": true,
+  "components": ["AL", "O"],
+  "phases": ["CORUNDUM"],
+  "conditions": {
+    "P": 101325,
+    "T": [60, 70, 79, 90, 100, 109, 120, 130, 139, 150, 161, 170, 180, 190, 200, 210, 219, 229, 240, 250, 259, 270, 280, 290],
+    "X_AL": [0.4]
+  },
+  "output": "CPM_DEVIATION",
+  "values": [[
+    [0.008], [-0.006], [-0.027], [-0.032], [-0.049], [-0.036], [-0.012], [0], [0.010], [0.022], [0.008], [0.010], [0.008], [0.001], [-0.001], [0.010], [0.019], [0.040], [0.071], [0.092], [0.129], [0.130], [0.079], [-0.020]
+  ]],
+  "reference": "Downie and Martin (1980), Figure 1",
+  "bibtex": "DownieMartin1980Al",
+  "comments": "Comparison only. Digitized Cp(ref. 15) − Cp(this work, smoothed), per mole of Al2O3 formula on the printed basis. Custom residual output, with no conversion to absolute Cp. X_AL is stoichiometric and P nominal; the cell was sealed at about 4 kPa He.",
+  "source": {
+    "locator": "Figure 1, printed p. 782 (PDF p. 4), filled circles",
+    "transcription": "source-data/DownieMartin1980-figure-markers.csv",
+    "audit": "source-data/DownieMartin1980-low-temperature-calorimetry.md",
+    "snapshot_sha256": "a1673c852e3fe3f52e16665220767ac47fe14d7ca9091d9abc2402afec2ae038",
+    "units": "J/(mol Al2O3 formula K)",
+    "temperature_scale": "IPTS-68",
+    "comparator_bibtex": "DitmarsDouglas1971Alumina",
+    "specimen": "NBS Calorimetry Conference alpha-Al2O3 sample, about 70 g"
+  }
+}

@@ -1,5 +1,8 @@
 # Pb — source checklist
 
+- [ ] [Leadbetter (1968), Part I](https://doi.org/10.1088/0022-3719/1/6/304) — [Downie–Martin [22]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). Primary Pb adiabatic calorimetry in the apparatus report; verify Pb's range and specimen separately from [Al](Al.md) and [Al₂O₃](Al-O.md).
+- [ ] [Leadbetter (1968), Part II](https://doi.org/10.1088/0022-3719/1/6/305) — secondary analysis of Part I for Pb and [Al](Al.md); separate inferred terms from independent observations.
+
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md#what-was-archived) — qualitative Pb comparison only; the first-order calculation was deemed unreliable and no interval or tabulated value was reported.
 - [ ] [Killean–Lisher (1975)](https://doi.org/10.1088/0305-4608/5/6/012) — [Stott–West Table 1k](../Stott1978-positron-temperature.md#table-1), secondary displacement evaluation for [Ag](Ag.md) and [Au](Au.md) that also covers Pb. Recover the Pb primary diffraction evidence separately.
 

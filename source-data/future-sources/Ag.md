@@ -1,5 +1,7 @@
 # Ag — source checklist
 
+- [ ] [Furukawa–Saba–Reilly (1968)](https://doi.org/10.6028/NBS.NSRDS.18) — [Downie–Martin [17]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). 0–300 K evaluation and guide to primary Ag, [Cu](Cu.md), and [Au](Au.md) calorimetry; trace inputs and scales before comparing recommendations.
+
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Ag dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
 
 - [x] [Rogez–Le Coze (1980), §6.1](../Fe-solid-calorimetry-crosswalk.md#rogez-and-le-coze-1980) — pure Ag at 800–1100 K was used for an apparatus-addendum calibration with literature Cp. No numerical raw or corrected Ag specimen data are tabulated; do not infer a new Cp series from the calibration.

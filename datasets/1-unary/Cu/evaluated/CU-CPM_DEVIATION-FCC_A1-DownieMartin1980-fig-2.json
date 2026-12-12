@@ -1,0 +1,31 @@
+{
+  "disabled": true,
+  "components": ["CU", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["CU", "VA"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [10, 19, 30, 39, 49, 59, 70, 80, 91, 100, 110, 121, 130, 140, 150, 160, 171, 180, 190, 200, 210, 220, 230, 240, 250, 260, 270, 280, 290, 300]
+  },
+  "output": "CPM_DEVIATION",
+  "values": [[
+    [0.001], [0.011], [-0.016], [0.052], [0.030], [-0.041], [0.001], [0.031], [0.041], [0.020], [0], [-0.010], [-0.020], [-0.020], [-0.020], [-0.020], [0], [0.009], [0.040], [0.060], [0.050], [0.071], [0.050], [0.041], [0.030], [0.010], [0.020], [0.050], [0.050], [0.050]
+  ]],
+  "reference": "Downie and Martin (1980), Figure 2, open circles",
+  "bibtex": "DownieMartin1980Al",
+  "comments": "Comparison only. Digitized Cp(ref. 17 selected values) − Cp(this work, smoothed). Figure 3 uses the same Cu work with a different comparator and opposite sign. P is nominal, with about 4 kPa He at sealing. No absolute Cp or data from the dashed envelopes or literature replots were reconstructed.",
+  "source": {
+    "locator": "Figure 2, printed p. 783 (PDF p. 5), open circles",
+    "transcription": "source-data/DownieMartin1980-figure-markers.csv",
+    "audit": "source-data/DownieMartin1980-low-temperature-calorimetry.md",
+    "snapshot_sha256": "a1673c852e3fe3f52e16665220767ac47fe14d7ca9091d9abc2402afec2ae038",
+    "units": "J/(mol Cu K)",
+    "temperature_scale": "As plotted; caption specifies correction to IPTS-68 above 90 K",
+    "comparator_bibtex": "FurukawaSabaReilly1968CuAgAu",
+    "specimen": "Johnson Matthey Specpure Cu, 5 mm rods, about 100 g, half-hard equivalent"
+  }
+}

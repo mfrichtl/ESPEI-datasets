@@ -1,0 +1,24 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "SM",
+  "values": [[[28.4]]],
+  "reference": "Downie and Martin (1980), p. 786, standard entropy",
+  "bibtex": "DownieMartin1980Al",
+  "comments": "Dependent comparison only. The final discussion gives 28.4 ± 0.1 at 298.15 K, whereas Table 2 prints 28.24 at that temperature. P is nominal. This is a conflicting published summary from the same calorimetry, not a second measurement.",
+  "source": {
+    "locator": "Section 4, printed p. 786 (PDF p. 8), second paragraph",
+    "audit": "source-data/DownieMartin1980-low-temperature-calorimetry.md",
+    "snapshot_sha256": "a1673c852e3fe3f52e16665220767ac47fe14d7ca9091d9abc2402afec2ae038",
+    "units": "J/(mol Al K)",
+    "temperature_scale": "IPTS-68",
+    "reported_estimated_uncertainty_J_per_mol_Al_K": 0.1
+  }
+}
