@@ -35,6 +35,10 @@
 - [ ] [Glensk et al. (2015)](https://doi.org/10.1103/PhysRevLett.114.195901) — Obaied [30], primary anharmonic calculation and model comparator. Verify the vacancy-free Ag Cp terms behind Fig. 1.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated SGTE baseline. Trace shared Cp measurements in Fig. 6c.
 
+## Elasticity leads from Gerlich–Fisher
+
+- [ ] [Neighbours–Alers (1958)](https://doi.org/10.1103/PhysRev.111.707) — [Gerlich–Fisher](../GerlichFisher1969-aluminum-elasticity.md#citation-leads) [18]/Table 7, primary 4.2–300 K ultrasonic single-crystal moduli. Separate Ag from [Au](Au.md) and the derived temperature slopes.
+
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 2: archived the verified parameter and/or selected comparison scope.

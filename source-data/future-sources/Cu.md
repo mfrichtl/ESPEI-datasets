@@ -89,6 +89,11 @@
 - [ ] [Glensk et al. (2014)](https://doi.org/10.1103/PhysRevX.4.011018) — Bigdeli [61], Obaied [38], primary [Al](Al.md)/Cu atomistic calculations and secondary conversion of experimental vacancy fractions to Gibbs energies; recover the experimental lineage separately from calculated values.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated FCC Cu reference for the Cp comparisons. Trace the original calorimetry before reusing points.
 
+## Elasticity leads from Gerlich–Fisher
+
+- [ ] [Overton–Gaffney (1955)](https://doi.org/10.1103/PhysRev.98.969) — [Gerlich–Fisher](../GerlichFisher1969-aluminum-elasticity.md#citation-leads) [17]/Table 7, primary 4.2–300 K ultrasonic single-crystal moduli. Recover the measured series separately from derived temperature slopes.
+- [ ] [Lazarus (1949)](https://doi.org/10.1103/PhysRev.76.545) — Gerlich–Fisher [16], primary pressure-dependent adiabatic constants; separate [Al](Al.md) and [Cu–Zn](Cu-Zn.md) from Cu.
+
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 9: archived the verified parameter and/or selected comparison scope.

@@ -21,6 +21,10 @@
 - [ ] [Janot–Malléjac–George (1970)](https://doi.org/10.1103/PhysRevB.2.3088) — [Kraftmakher](../Kraftmakher1998-vacancies.md#secondary-tables-and-shared-evidence) [214], primary Mg differential dilatometry. Check HCP direction averaging, vacancy fraction basis and sample conditions before use.
 - [ ] [Schaefer (1987)](https://doi.org/10.1002/pssa.2211020104) — Kraftmakher [32], secondary guide to the positron mean-lifetime enthalpy. Recover the original data and separate trapping assumptions from thermal expansion.
 
+## Elasticity leads from Gerlich–Fisher
+
+- [ ] [Schmunk–Smith (1959)](https://doi.org/10.1016/0022-3697%2859%2990200-8) — [Gerlich–Fisher](../GerlichFisher1969-aluminum-elasticity.md#citation-leads) [5], primary pressure derivatives; verify the HCP Mg stress and stiffness conventions separately from [Al](Al.md).
+
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 14: archived the verified parameter and/or selected comparison scope.

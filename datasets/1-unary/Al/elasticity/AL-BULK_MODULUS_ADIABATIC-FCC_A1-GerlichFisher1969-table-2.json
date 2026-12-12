@@ -1,0 +1,44 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "BULK_MODULUS_ADIABATIC",
+  "conditions": {
+    "P": 101325,
+    "T": [293, 300, 325, 350, 375, 400, 425, 450, 475, 500, 525, 550, 575, 600,
+          625, 650, 675, 700, 725, 750, 775, 800, 825, 850, 875, 900, 925]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "values": [[
+    [75760000000], [75710000000], [75300000000], [74910000000], [74450000000], [73990000000],
+    [73520000000], [72990000000], [72500000000], [72010000000], [71500000000], [70930000000],
+    [70410000000], [69910000000], [69320000000], [68800000000], [68290000000], [67690000000],
+    [67150000000], [66590000000], [66050000000], [65450000000], [64820000000], [64180000000],
+    [63550000000], [62880000000], [62230000000]
+  ]],
+  "reference": "Gerlich and Fisher (1969), Table 2",
+  "bibtex": "GerlichFisher1969AlElasticity",
+  "comments": "As-printed B, identified as adiabatic from the ultrasonic method. Dependent on c11 and c12 from the same fit; use once. The elastic observable is unsupported in ESPEI.",
+  "source": {
+    "doi": "10.1016/0022-3697(69)90377-1",
+    "page": 1200,
+    "pdf_page": 4,
+    "locator": "Table 2, B column",
+    "pdf_sha256": "40245b0a59fe2983d9027d1884457592e5056760e4d93b5ca8d5779a850418d8",
+    "transcription": "source-data/GerlichFisher1969-table-2.csv",
+    "original_units": "10^11 dyn/cm^2",
+    "units": "Pa",
+    "conversion_factor_to_Pa": 10000000000,
+    "basis": "Cubic hydrostatic bulk modulus, adiabatic; no molar normalization",
+    "evidence_kind": "dependent_reduction_of_fitted_stiffnesses",
+    "method": "Printed B from ultrasonic phase comparison on at least 99.999% Al single crystals; five propagation modes reduced by least squares from smoothed resonance curves, using the 293 K anchor, 2.697 g/cm^3 at 293 K and Touloukian expansion.",
+    "reduction": "B_S = (c11 + 2*c12)/3 within Table 2 rounding; c44 is not involved.",
+    "pressure_reported_Pa": null,
+    "pressure_convention": "Evacuated bell jar; residual pressure unreported. P=101325 Pa is nominal indexing only; no pressure correction applied.",
+    "shared_lineage": "GerlichFisher1969AlElasticity:Table2"
+  }
+}

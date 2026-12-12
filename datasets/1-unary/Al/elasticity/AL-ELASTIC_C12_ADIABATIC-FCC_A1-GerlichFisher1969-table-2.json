@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "ELASTIC_C12_ADIABATIC",
+  "conditions": {
+    "P": 101325,
+    "T": [293, 300, 325, 350, 375, 400, 425, 450, 475, 500, 525, 550, 575, 600,
+          625, 650, 675, 700, 725, 750, 775, 800, 825, 850, 875, 900, 925]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "values": [[
+    [60390000000], [60350000000], [60120000000], [59920000000], [59710000000], [59500000000],
+    [59300000000], [59050000000], [58830000000], [58620000000], [58390000000], [58080000000],
+    [57820000000], [57580000000], [57240000000], [57000000000], [56760000000], [56420000000],
+    [56150000000], [55860000000], [55600000000], [55270000000], [54940000000], [54600000000],
+    [54270000000], [53920000000], [53590000000]
+  ]],
+  "reference": "Gerlich and Fisher (1969), Table 2",
+  "bibtex": "GerlichFisher1969AlElasticity",
+  "comments": "Archived cubic adiabatic stiffness c12 for pure FCC Al. The elastic observable is unsupported in ESPEI; the solver supplies the archive array layout.",
+  "source": {
+    "doi": "10.1016/0022-3697(69)90377-1",
+    "page": 1200,
+    "pdf_page": 4,
+    "locator": "Table 2, c12 column",
+    "pdf_sha256": "40245b0a59fe2983d9027d1884457592e5056760e4d93b5ca8d5779a850418d8",
+    "transcription": "source-data/GerlichFisher1969-table-2.csv",
+    "original_units": "10^11 dyn/cm^2",
+    "units": "Pa",
+    "conversion_factor_to_Pa": 10000000000,
+    "basis": "Cubic single-crystal stiffness, adiabatic; no molar normalization",
+    "evidence_kind": "author_reduction_of_ultrasonic_measurements",
+    "method": "Ultrasonic phase comparison on at least 99.999% Al single crystals; five propagation modes reduced by least squares from smoothed resonance curves, using the 293 K anchor, 2.697 g/cm^3 at 293 K and Touloukian expansion.",
+    "pressure_reported_Pa": null,
+    "pressure_convention": "Evacuated bell jar; residual pressure unreported. P=101325 Pa is nominal indexing only; no pressure correction applied.",
+    "shared_lineage": "GerlichFisher1969AlElasticity:Table2"
+  }
+}

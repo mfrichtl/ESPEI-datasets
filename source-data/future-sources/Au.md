@@ -34,6 +34,10 @@
 - [ ] Kraftmakher–Strelkov (1966), *Sov. Phys. Solid State* **8**, 460–462 — Kraftmakher [140], primary Au modulation calorimetry. Recover high-temperature \(C_p\) and the assumed vacancy-free background.
 - [ ] [Neumann–Tölle (1986)](https://doi.org/10.1080/01418618608244022) — Kraftmakher [421], secondary FCC Au diffusion reanalysis. Trace the source measurements and thermal-defect assumptions separately from the [Ag](Ag.md) fit.
 
+## Elasticity leads from Gerlich–Fisher
+
+- [ ] [Neighbours–Alers (1958)](https://doi.org/10.1103/PhysRev.111.707) — [Gerlich–Fisher](../GerlichFisher1969-aluminum-elasticity.md#citation-leads) [18]/Table 7, primary 4.2–300 K ultrasonic single-crystal moduli. Separate Au from [Ag](Ag.md) and the derived temperature slopes.
+
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 4: archived the verified parameter and/or selected comparison scope.
