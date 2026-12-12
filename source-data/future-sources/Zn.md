@@ -1,5 +1,7 @@
 # Zn — source checklist
 
+- [ ] [Alers–Neighbours (1958)](https://doi.org/10.1016/0022-3697%2858%2990180-X) — [Kamm–Alers](../KammAlers1964-aluminum-elasticity.md#citation-leads) [8], method citation and primary HCP Zn adiabatic single-crystal constants over 4.2–670 K. Recover crystal orientations and separate data from the reduced bulk modulus and 0 K extrapolation.
+
 - [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Zn calorimetry. Verify Zn phase, heat content and Cp reduction separately from [Al](Al.md).
 
 - [ ] [McCammon–White (1965)](https://doi.org/10.1080/14786436508224923) — [Herlach ref. 17](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary HCP Zn low-temperature anisotropic expansion. Trace the two axes and zero separately from [Cd](Cd.md) and [Mg](Mg.md).

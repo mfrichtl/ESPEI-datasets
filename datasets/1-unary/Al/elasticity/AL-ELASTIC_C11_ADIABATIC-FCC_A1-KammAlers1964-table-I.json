@@ -1,0 +1,35 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "ELASTIC_C11_ADIABATIC",
+  "conditions": {"P": 101325, "T": [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280, 300]},
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "values": [[
+    [114300000000], [114280000000], [114200000000], [114040000000], [113730000000], [113330000000],
+    [112850000000], [112310000000], [111710000000], [111080000000], [110400000000], [109730000000],
+    [109030000000], [108280000000], [107530000000], [106780000000]
+  ]],
+  "reference": "Kamm and Alers (1964), Table I",
+  "bibtex": "KammAlers1964AlElasticity",
+  "comments": "Mean of direct and inferred c11 from the two Al crystals, tabulated from smooth curves. Elasticity is unsupported in ESPEI.",
+  "source": {
+    "doi": "10.1063/1.1713309",
+    "page": 329,
+    "pdf_page": 4,
+    "locator": "Table I, c11 column",
+    "pdf_sha256": "939121aaf77a97f8835b354de706536b0a167f59adba7191a32b1aa5a153a6c3",
+    "transcription": "source-data/KammAlers1964-table-I.csv",
+    "original_units": "10^11 dyn/cm^2",
+    "units": "Pa",
+    "conversion_factor_to_Pa": 10000000000,
+    "basis": "Cubic single-crystal stiffness, adiabatic; no molar normalization",
+    "evidence_kind": "author_smooth_curve_reduction_of_ultrasonic_measurements",
+    "method": "10 MHz quartz transducers in pulse-echo measurements on two high-purity Al single crystals; sample-length corrections used Corruccini and Gniewek.",
+    "experimental_temperature_range_K": [4.2, 300],
+    "extrapolated_temperatures_K": [0],
+    "pressure_reported_Pa": null,
+    "pressure_convention": "Cryostat sample pressure not reported numerically. P=101325 Pa is nominal indexing only; no pressure correction applied.",
+    "shared_lineage": "KammAlers1964AlElasticity:TableI"
+  }
+}

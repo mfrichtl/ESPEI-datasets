@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "ELASTIC_C12_ADIABATIC",
+  "conditions": {"P": 101325, "T": [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280, 300]},
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "values": [[
+    [61920000000], [61900000000], [61920000000], [61940000000], [61910000000], [61850000000],
+    [61790000000], [61690000000], [61590000000], [61420000000], [61300000000], [61190000000],
+    [61090000000], [60960000000], [60850000000], [60740000000]
+  ]],
+  "reference": "Kamm and Alers (1964), Table I",
+  "bibtex": "KammAlers1964AlElasticity",
+  "comments": "Dependent c12, with the 40 K row reconstructed from printed c11 and C'; see source audit. Elasticity is unsupported in ESPEI.",
+  "source": {
+    "doi": "10.1063/1.1713309",
+    "page": 329,
+    "pdf_page": 4,
+    "locator": "Table I, c12 column",
+    "pdf_sha256": "939121aaf77a97f8835b354de706536b0a167f59adba7191a32b1aa5a153a6c3",
+    "transcription": "source-data/KammAlers1964-table-I.csv",
+    "original_units": "10^11 dyn/cm^2",
+    "units": "Pa",
+    "conversion_factor_to_Pa": 10000000000,
+    "basis": "Cubic single-crystal stiffness, adiabatic; no molar normalization",
+    "evidence_kind": "dependent_reduction_of_smoothed_stiffnesses",
+    "method": "Calculated by the authors from the same stiffnesses reduced from 10 MHz pulse-echo measurements on high-purity Al, using Corruccini and Gniewek length corrections.",
+    "experimental_temperature_range_K": [4.2, 300],
+    "extrapolated_temperatures_K": [0],
+    "corrections": [
+      {
+        "T_K": 40,
+        "printed_value_Pa": 61970000000,
+        "corrected_value_Pa": 61920000000,
+        "basis": "Arithmetic reconstruction from printed c11 - 2*C'; assumes the two originating stiffness columns are correct."
+      }
+    ],
+    "pressure_reported_Pa": null,
+    "pressure_convention": "Cryostat sample pressure not reported numerically. P=101325 Pa is nominal indexing only; no pressure correction applied.",
+    "shared_lineage": "KammAlers1964AlElasticity:TableI"
+  }
+}

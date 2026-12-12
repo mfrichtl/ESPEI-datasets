@@ -1,0 +1,35 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "ELASTIC_C44_ADIABATIC",
+  "conditions": {"P": 101325, "T": [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280, 300]},
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "values": [[
+    [31620000000], [31600000000], [31550000000], [31410000000], [31280000000], [31040000000],
+    [30780000000], [30500000000], [30220000000], [29930000000], [29640000000], [29350000000],
+    [29070000000], [28780000000], [28490000000], [28210000000]
+  ]],
+  "reference": "Kamm and Alers (1964), Table I",
+  "bibtex": "KammAlers1964AlElasticity",
+  "comments": "As-printed c44, measured as a shear mode on the {110} crystal and tabulated from its smooth curve. Elasticity is unsupported in ESPEI.",
+  "source": {
+    "doi": "10.1063/1.1713309",
+    "page": 329,
+    "pdf_page": 4,
+    "locator": "Table I, c44 column",
+    "pdf_sha256": "939121aaf77a97f8835b354de706536b0a167f59adba7191a32b1aa5a153a6c3",
+    "transcription": "source-data/KammAlers1964-table-I.csv",
+    "original_units": "10^11 dyn/cm^2",
+    "units": "Pa",
+    "conversion_factor_to_Pa": 10000000000,
+    "basis": "Cubic single-crystal stiffness, adiabatic; no molar normalization",
+    "evidence_kind": "author_smooth_curve_reduction_of_ultrasonic_measurements",
+    "method": "10 MHz quartz transducers in pulse-echo measurements on high-purity Al; sample-length corrections used Corruccini and Gniewek.",
+    "experimental_temperature_range_K": [4.2, 300],
+    "extrapolated_temperatures_K": [0],
+    "pressure_reported_Pa": null,
+    "pressure_convention": "Cryostat sample pressure not reported numerically. P=101325 Pa is nominal indexing only; no pressure correction applied.",
+    "shared_lineage": "KammAlers1964AlElasticity:TableI"
+  }
+}
