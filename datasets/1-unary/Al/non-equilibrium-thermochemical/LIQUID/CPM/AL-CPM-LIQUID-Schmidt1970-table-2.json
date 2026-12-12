@@ -1,0 +1,27 @@
+{
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"P": 101325, "T": [933.25, 950, 1000, 1025, 1045, 1050, 1075, 1100, 1125, 1135, 1150, 1175, 1200, 1225, 1225, 1250, 1300]},
+  "output": "CPM",
+  "values": [[[29.9], [29.9], [29.9], [29.4], [28.3], [28.5], [29.2], [29.2], [28.8], [27.8], [28.5], [29.2], [29.4], [29.5], [28.4], [28.4], [28.4]]],
+  "reference": "Schmidt et al. (1970), Table 2, liquid Al c_p^exp",
+  "bibtex": "SchmidtVollmerKohlhaas1970AlW",
+  "comments": "Total experimental Cp reported on the liquid branch, including the liquid-side value at T_sm. Retains both entries at 1225 K and the reported anomalies; all rows are LIQUID.",
+  "source": {
+    "doi": "10.1515/zna-1970-8-914",
+    "locator": "Table 2, printed p. 1260 (PDF p. 3), c_p^exp",
+    "transcription": "source-data/Schmidt1970-table-2.csv",
+    "table_rows": [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+    "audit": "source-data/Schmidt1970-aluminum-tungsten-calorimetry.md",
+    "snapshot_sha256": "389318515a863738eb1e9f19b480390239664b77ac1139b824e1e8fce7366206",
+    "units": "J/(mol Al K)",
+    "basis": "One g-atom equals one mole of Al; grad denotes a kelvin interval. Numerical values unchanged.",
+    "temperature_scale": "Unreported; printed temperatures retained.",
+    "pressure": "Measurement pressure unreported; 101325 Pa is nominal. 1e-5 Torr refers to specimen annealing.",
+    "printed_row_labels": {"15": "(l) T_sm", "19": "T_U1", "24": "T_U2", "28": "T_U3", "29": "T_U3"},
+    "method": "Continuous quasi-adiabatic high-temperature calorimetry",
+    "specimen": "Several polycrystalline specimens from one nominal 99.99% Al stock; individual runs not identified.",
+    "reported_mean_total_relative_error": 0.03
+  }
+}

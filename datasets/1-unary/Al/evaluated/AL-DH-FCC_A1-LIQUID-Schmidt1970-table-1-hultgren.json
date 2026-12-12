@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 101325, "T": [933.25]},
+  "output": "DH-FCC_A1-LIQUID",
+  "values": [[[10790]]],
+  "reference": "Schmidt et al. (1970), Table 1, Hultgren et al. evaluated comparator",
+  "bibtex": "SchmidtVollmerKohlhaas1970AlW",
+  "comments": "Critical mean quoted by Schmidt et al.; disabled as an evaluated comparison with unresolved primary-source overlap.",
+  "source": {
+    "doi": "10.1515/zna-1970-8-914",
+    "locator": "Table 1, printed p. 1259 (PDF p. 2), Delta h_sm",
+    "transcription": "source-data/Schmidt1970-table-1.csv",
+    "table_rows": [2],
+    "audit": "source-data/Schmidt1970-aluminum-tungsten-calorimetry.md",
+    "snapshot_sha256": "389318515a863738eb1e9f19b480390239664b77ac1139b824e1e8fce7366206",
+    "units": "J/mol Al",
+    "basis": "One g-atom equals one mole of Al; grad denotes a kelvin interval. Numerical values unchanged.",
+    "source_bibtex": "HultgrenOrrKelley1969Supplement",
+    "reaction": "Al(FCC_A1) -> Al(LIQUID); H(liquid) minus H(solid) at the same T and P.",
+    "reported_plus_minus_J_per_mol_Al": 125,
+    "temperature_scale": "Unreported; no conversion applied.",
+    "temperature_assignment": "933.25 K is a disabled indexing placeholder from Schmidt's Table 2; the comparator's temperature is not reported in Table 1.",
+    "pressure": "Comparator pressure unreported in Table 1; 101325 Pa is a disabled indexing placeholder."
+  }
+}

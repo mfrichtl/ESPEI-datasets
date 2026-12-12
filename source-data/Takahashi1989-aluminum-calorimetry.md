@@ -77,7 +77,7 @@ reported temperatures; verify coverage against that fit's inputs.
 | Open circles | Present work | Replot of Table 1. The 1% scale marker is not a rowwise error bar. |
 | Filled circles | Leadbetter [11] | Literature replot; recover the original Al data. |
 | Long-dashed line | Brooks–Bingham [12] | Literature curve; trace observations and reductions in the original. |
-| Crossed circles | Schmidt et al. [13] | Literature replot; recover the original Al and W series separately. |
+| Crossed circles | Schmidt et al. [13] | Literature replot; use the [verified Table 2 Al series](Schmidt1970-aluminum-tungsten-calorimetry.md#tables-and-selection). W is separate, in Schmidt Table 3. |
 | Short-dashed line | Ditmars et al. [3] and Chase et al. [4] | Shared curve attribution; use original Ditmars drop enthalpy for an independent check. Neither differentiated Cp nor the evaluated JANAF curve adds primary observations. |
 | Open triangles | Desai [5] | Evaluated comparison. |
 

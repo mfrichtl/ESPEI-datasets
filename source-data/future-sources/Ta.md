@@ -1,5 +1,7 @@
 # Ta — source checklist
 
+- [ ] [V'yugov–Gumenyuk (1965)](https://energy.ihed.ras.ru/arhive/article/5303) — [Schmidt ref. 21](../Schmidt1970-aluminum-tungsten-calorimetry.md#citation-and-overlap-audit), primary high-temperature thermal expansion. Verify the Ta specimen and scale separately from the [W](W.md) series.
+
 - [x] [Maier et al. (1978)](../Maier1978-bcc-positron-annihilation.md) — Fig. 5 wing observations and caps plus both correlated detrapping alternatives and the positron baseline energy archived disabled. Unsaturated signal and later proof-note baseline discrepancy; exact overlap with the PRL and 1979 study is unresolved.
 - [ ] [Schultz (1974)](https://doi.org/10.1016/0036-9748%2874%2990029-5) — [Maier ref. 2](../Maier1978-bcc-positron-annihilation.md#citation-and-overlap-audit), BCC recovery guide. Trace Ta quench/irradiation data and identify any inherited migration energies in the later PRL.
 - [ ] N. L. Peterson (1968), “Diffusion in Metals,” *Solid State Physics* **22**, 409–512 — Maier [1], secondary self-diffusion guide. Locate Ta tracer sources and track whether the activation slope compares to the same temperature region as Doppler.

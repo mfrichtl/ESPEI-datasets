@@ -1,6 +1,11 @@
 # W — source checklist
 
-- [ ] [Schmidt–Vollmer–Kohlhaas (1970)](https://doi.org/10.1515/zna-1970-8-914) — [Takahashi ref. 13](../Takahashi1989-aluminum-calorimetry.md#citation-audit) and the [Al checklist](Al.md#primary-calorimetry-and-melting). Publisher requests have not returned the text. Recover the primary high-temperature W measurements and separate authors' reductions from observations; trace possible overlap with other Kohlhaas-group work.
+- [x] [Schmidt–Vollmer–Kohlhaas (1970)](../Schmidt1970-aluminum-tungsten-calorimetry.md) — Table 3 gives 33 enabled BCC \(C_p\) values at 300–1900 K. Integrated \(H/S\) and calculated \(C_v\) are disabled. See [Al](Al.md#primary-calorimetry-and-melting) for the separate Al observations.
+- [ ] Braun–Kohlhaas–Vollmer (1968), *Z. Angew. Phys.* **25**, 365–372 — [Schmidt ref. 1](../Schmidt1970-aluminum-tungsten-calorimetry.md#citation-and-overlap-audit), apparatus paper. Recover the full text to check thermometry, atmosphere, addenda, and whether any [Al](Al.md) or W trials overlap.
+- [ ] [Kirillin–Sheindlin–Chekhovskoi (1962)](https://geodesic.mathdoc.fr/item/DAN_1962_142_6_a25/) — Schmidt [8], Fig. 2. Primary enthalpy up to 2400 °C. Trace tables, enthalpy zero and pressure assignments; the \(C_p\) replot is a reduction.
+- [ ] Hultgren–Orr–Kelley (1969), *Supplement to Selected Values of Thermodynamic Properties of Metals and Alloys*, University of California, Berkeley — Schmidt [2], Fig. 2. Evaluated W \(C_p\); recover the source sheets and distinguish them from the 1963 edition and separate [Al](Al.md) values.
+- [ ] [Heiniger–Bucher–Müller (1966)](https://doi.org/10.1007/BF02422667) — Schmidt [27], primary low-temperature calorimetry behind the W electronic and Debye inputs. Check W rows and distinguish low-temperature reductions from fixed high-temperature approximations.
+- [ ] [Katsuki–Shimizu (1966)](https://doi.org/10.1143/JPSJ.21.279) — Schmidt [28], electronic heat-capacity model. Trace the experimental density-of-states inputs before comparing with the constant electronic coefficient.
 
 - [ ] [Maier–Peo–Saile–Schaefer–Seeger (1979), *Philos. Mag. A* **40**, 701–728](https://doi.org/10.1080/01418617908234869) — primary high-temperature positron study cited by [De Schepper, Appendix A, ref. 45](../DeSchepper1983-iron-vacancies.md#citation-and-overlap-audit). Recover W signal and reduction; the repeated trapping prefactor does not independently measure formation entropy.
 
@@ -29,6 +34,16 @@
 - [ ] Volkov (1980), *Fiz. Met. Metall.* **50**, 1094–1097 — Kraftmakher [228], theoretical W resistivity per unit vacancy fraction. Check model reference and thermal range, distinguishing it from calibrated pulse resistivity and the [Fe](Fe.md#thermal-vacancies) and [Ni](Ni.md#thermal-vacancies) predictions.
 - [ ] Hultgren–Orr–Anderson–Kelley (1963), *Selected Values of the Thermodynamic Properties of Metals and Alloys* — Cezairliyan–McClure [6], evaluated Cp below 1000 K used to build the non-vacancy baseline. Audit the primary measurements and the edition before reusing the two anchors.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated W comparator. Check high-temperature Cp overlap with the vacancy-aware assessments.
+
+## Physical inputs from Schmidt et al. (1970)
+
+- [ ] [Bernstein (1962)](https://doi.org/10.1063/1.1728910) — Schmidt [13], primary polycrystalline elasticity. Recover the specimen and identify the conversion to isothermal compressibility.
+- [ ] [Lowrie–Gonas (1965)](https://doi.org/10.1063/1.1714447) — Schmidt [14], primary polycrystalline elasticity. Verify the porosity correction and measurement lineage relative to Bernstein and the 1967 single-crystal series.
+- [ ] *AIP Handbook*, 2nd ed., p. 4-66 (1963 as cited) — Schmidt [18], W expansion input. Verify the edition, table and primary measurements.
+- [ ] Smithells, *Tungsten* (1952) — Schmidt [20], expansion comparator. Identify the underlying observations and common evidence with the handbook.
+- [ ] [Kraftmakher–Cheremisina (1965)](https://doi.org/10.1007/BF00915625) — Schmidt [19], primary modulation expansion. Check specimen and calibration before comparing with handbook values.
+- [ ] [V'yugov–Gumenyuk (1965)](https://energy.ihed.ras.ru/arhive/article/5303) — Schmidt [21], high-temperature expansion of W and [Ta](Ta.md). Recover W measurements separately and distinguish extrapolation below the measured range.
+- [ ] [Schramm (1962)](https://doi.org/10.1515/ijmr-1962-530508) — Schmidt [22], source of room-temperature molar-volume inputs for W and [Al](Al.md). Identify the underlying reference measurements.
 
 ## Lu–Selleby–Sundman volume and pressure sources
 

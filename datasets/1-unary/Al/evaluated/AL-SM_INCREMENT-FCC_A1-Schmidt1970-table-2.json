@@ -1,0 +1,27 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 101325, "T": [300, 350, 400, 450, 500, 550, 600, 650, 700, 750, 800, 850, 900, 933.25]},
+  "output": "SM_INCREMENT",
+  "values": [[[0], [3.69], [6.98], [9.97], [12.69], [15.16], [17.51], [19.61], [21.49], [23.65], [25.54], [27.36], [29.14], [30.29]]],
+  "reference": "Schmidt et al. (1970), Table 2, Delta s_p(T)",
+  "bibtex": "SchmidtVollmerKohlhaas1970AlW",
+  "comments": "Integrated from the same published Cp series; disabled as dependent and requires an explicit 300 K entropy reference.",
+  "source": {
+    "doi": "10.1515/zna-1970-8-914",
+    "locator": "Table 2, printed p. 1260 (PDF p. 3), Delta s_p(T)",
+    "transcription": "source-data/Schmidt1970-table-2.csv",
+    "table_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+    "audit": "source-data/Schmidt1970-aluminum-tungsten-calorimetry.md",
+    "snapshot_sha256": "389318515a863738eb1e9f19b480390239664b77ac1139b824e1e8fce7366206",
+    "units": "J/(mol Al K)",
+    "basis": "One g-atom equals one mole of Al; grad denotes a kelvin interval. Numerical values unchanged.",
+    "temperature_scale": "Unreported; printed temperatures retained.",
+    "pressure": "Measurement pressure unreported; 101325 Pa is nominal. 1e-5 Torr refers to specimen annealing.",
+    "printed_row_labels": {"14": "(s) T_sm"},
+    "reference_temperature_K": 300,
+    "reference_phase": "FCC_A1"
+  }
+}
