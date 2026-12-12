@@ -1,5 +1,8 @@
 # Ag — source checklist
 
+- [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Ag calorimetry. Separate raw heat inputs and derived Cp from the [Al](Al.md) series.
+- [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — Bigdeli [17], primary low-temperature Ag calorimetry. Separate observations from the weighted fits and the other metals listed in the [Al checklist](Al.md).
+
 - [ ] [Furukawa–Saba–Reilly (1968)](https://doi.org/10.6028/NBS.NSRDS.18) — [Downie–Martin [17]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). 0–300 K evaluation and guide to primary Ag, [Cu](Cu.md), and [Au](Au.md) calorimetry; trace inputs and scales before comparing recommendations.
 
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Ag dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.

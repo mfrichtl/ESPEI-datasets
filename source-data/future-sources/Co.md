@@ -1,5 +1,7 @@
 # Co — source checklist
 
+- [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Co calorimetry. Check phase and separate the nuclear term and weighted reductions from observations; see [Al](Al.md) for the other metals.
+
 - [ ] [Haglöf et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102320) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [52], primary magnetic calculations for Co allotropes, separate from [Fe](Fe.md) and [Ni](Ni.md). Verify magnetic states, temperatures and lattice constraints; the He paper does not tabulate the Co results.
 - [ ] [Li et al. (2017)](https://doi.org/10.1007/s11669-017-1001-6) — He [28], secondary pure-Co assessment; trace its magnetic parameters and calorimetric inputs before comparing with Haglöf or the later FCC two-state assessment.
 

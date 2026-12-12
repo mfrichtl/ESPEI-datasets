@@ -1,5 +1,8 @@
 # Pb — source checklist
 
+- [ ] [Pochapsky (1953)](https://doi.org/10.1016/0001-6160%2853%2990034-0) — [Bigdeli ref. 13](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary Pb wire calorimetry and resistance. Verify overlap with the 1954 apparatus report and distinguish the separate [Al](Al.md) runs.
+- [ ] [Feder–Nowick (1958)](https://doi.org/10.1103/PhysRev.109.1959) — Bigdeli [53], primary paired Pb dilatometry and lattice expansion. Recover observations and uncertainty of the inferred upper bound, separately from the [Al](Al.md) and 1967 Pb results.
+
 - [ ] [Leadbetter (1968), Part I](https://doi.org/10.1088/0022-3719/1/6/304) — [Downie–Martin [22]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). Primary Pb adiabatic calorimetry in the apparatus report; verify Pb's range and specimen separately from [Al](Al.md) and [Al₂O₃](Al-O.md).
 - [ ] [Leadbetter (1968), Part II](https://doi.org/10.1088/0022-3719/1/6/305) — secondary analysis of Part I for Pb and [Al](Al.md); separate inferred terms from independent observations.
 

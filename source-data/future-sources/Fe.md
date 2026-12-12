@@ -1,5 +1,8 @@
 # Fe — source checklist
 
+- [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Fe calorimetry. Separate observed Cp from electronic, lattice and spin-wave reductions; see [Al](Al.md) for other metals.
+- [ ] [Jacobs–Schmid-Fetzer (2010)](https://doi.org/10.1007/s00269-010-0371-6) — Bigdeli [74], assessed BCC Fe thermochemistry and thermophysical properties. Trace model-dependent magnetic and vibrational contributions separately from the primary input data and the [Al](Al.md) endmember.
+
 ## Thermal vacancies
 
 - [x] [De Schepper et al. (1983)](../DeSchepper1983-iron-vacancies.md) — paramagnetic α and fully ordered Fe-site formation-enthalpy inferences archived disabled, including the correlated alternate fit. No independent formation entropy or direct δ measurement.

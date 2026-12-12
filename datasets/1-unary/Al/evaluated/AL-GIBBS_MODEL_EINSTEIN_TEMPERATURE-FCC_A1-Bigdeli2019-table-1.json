@@ -1,0 +1,54 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["FCC_A1"],
+  "output": "GIBBS_MODEL_EINSTEIN_TEMPERATURE",
+  "conditions": {"P": 100000, "T": -1},
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["AL"]]
+  },
+  "values": [[[287]]],
+  "reference": "Bigdeli et al. (2019), Table 1 and Al_I.TDB",
+  "bibtex": "BigdeliEtAl2019Al",
+  "comments": "Published FCC Gibbs model, comparison only. The custom output indexes the fixed Einstein temperature in K; T=-1 is an archive placeholder. No experimental rows.",
+  "source": {
+    "doi": "10.1016/j.calphad.2019.02.008",
+    "snapshot_sha256": "463c076471eecdd004883c44ae621bba595efca10e492106d601f4782f4952f3",
+    "printed_page": 80,
+    "pdf_page": 2,
+    "locator": "Table 1; Fig. 1 black curve and Fig. 5 curve II; Appendix A supplement",
+    "audit": "source-data/Bigdeli2019-fcc-aluminum.md",
+    "kind": "published model parameters",
+    "basis": "J/mol Al for G; T and Einstein temperature in K; 1 bar",
+    "energy_reference": "Published affine coefficients retained. The TDB ELEMENT AL metadata are not applied as offsets.",
+    "einstein": "1.5*R*theta + 3*R*T*ln(1-exp(-theta/T)); negative exponent from Eqs. (1)-(2), missing minus sign in table",
+    "coefficient_convention": "powers[n] multiplies T**n (J/mol Al/K**n); each linear term multiplies T and t_log_t multiplies T*ln(T/1 K) (J/mol Al/K). Sum terms and add the Einstein function.",
+    "breakpoint_K": 933.47,
+    "upper_bound_K": 6000,
+    "printed": {
+      "lower": {"powers": {"0": -8205, "2": -2.225e-3, "3": -3.706e-8, "5": -2.846e-13}},
+      "upper": {
+        "powers": {"0": -13613, "-5": -6.335e16, "-11": 1.087e34},
+        "linear": [65.574],
+        "t_log_t": -9.0754
+      }
+    },
+    "supplement": {
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0364591618301718-mmc1.zip",
+      "archive_sha256": "94133a5f5cc8c2f77be7bd81140a92d3bb6fe17d783e4bc49feed127838eb9df",
+      "member": "Al_I.TDB",
+      "member_sha256": "9d9104016e8d0a85847023b860dd2323d0c9f5ffa3fa218ed23d75159de5173a",
+      "g_parameter_lower_K": 1,
+      "function_and_theta_lower_K": 298.15,
+      "al_element_metadata": {"mass_g_per_mol": 26.982, "H298_J_per_mol": 4577.3, "S298_J_per_mol_K": 28.322},
+      "lower": {"powers": {"0": -8204.58041223753, "2": -2.225654613758721e-3, "3": -3.705975801769394e-8, "5": -2.846094745419754e-13}},
+      "upper": {
+        "powers": {"0": -13613.757, "-5": -6.3359e16, "-11": 1.0865e34},
+        "linear": [56.52431, 9.07440906698128],
+        "t_log_t": -9.07440906698128
+      }
+    }
+  }
+}

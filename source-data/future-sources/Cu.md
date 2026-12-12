@@ -1,5 +1,9 @@
 # Cu — source checklist
 
+- [ ] [Hirano–Maniwa–Takagi (1955)](https://doi.org/10.1143/jpsj.10.909) — [Bigdeli ref. 14](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary quench-annealed Cu heat capacity. Recover pure Cu and thermal history separately from [Al–Cu](Al-Cu.md) alloys.
+- [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — Bigdeli [17], primary low-temperature Cu calorimetry. Separate observations from the weighted reductions and [Al](Al.md) runs.
+- [ ] [Kroeger–Swenson (1977)](https://doi.org/10.1063/1.323746) — Bigdeli [47], primary low-temperature Cu dilatometry. Trace the Cu specimen, reference and temperature scale independently of [Al](Al.md).
+
 - [x] [Downie–Martin (1980), Figs. 2–3](../DownieMartin1980-low-temperature-calorimetry.md#calibration-figures-and-overlap) — apparatus calibration on half-hard Cu. Archived 30 and 25 assignable deviation markers respectively, both disabled. They share the Cu experiment; the paper does not tabulate absolute Cu observations.
 - [ ] [Giauque–Meads (1941)](https://doi.org/10.1021/ja01852a027) — Downie–Martin [18], Figs. 2–3. Primary 15–300 K heat capacities and derived entropies for Cu and [Al](Al.md#primary-calorimetry-and-melting). Recover the Cu specimen and observations separately, tracing overlap with evaluated reference tables.
 - [ ] [Martin (1960)](https://doi.org/10.1139/p60-003) — Downie–Martin [19], Fig. 2 crosses; primary Cu \(C_p\), 20–300 K. Recover the specimen/temper dependence and original points rather than count the replot.
@@ -71,7 +75,7 @@
 
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — Figs. 3a and 5a contain original DFT; Table S2 is the fitted model. Trace shared vacancy fractions between Figs. 7c and 8b and the unary inputs reused in [Cu–Zn](Cu-Zn.md).
 - [ ] [Hehenkamp (1994)](https://doi.org/10.1016/0022-3697(94)90110-4) — Obaied [36], Kraftmakher [83], survey and data guide. Verify overlap with the original 1992 Cu measurements (Kraftmakher [80]), especially the melting-point fraction.
-- [ ] [Glensk et al. (2014)](https://doi.org/10.1103/PhysRevX.4.011018) — Obaied [38], primary Al/Cu atomistic calculations and secondary conversion of experimental vacancy fractions to Gibbs energies; recover the experimental lineage separately from calculated values.
+- [ ] [Glensk et al. (2014)](https://doi.org/10.1103/PhysRevX.4.011018) — Bigdeli [61], Obaied [38], primary [Al](Al.md)/Cu atomistic calculations and secondary conversion of experimental vacancy fractions to Gibbs energies; recover the experimental lineage separately from calculated values.
 - [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated FCC Cu reference for the Cp comparisons. Trace the original calorimetry before reusing points.
 
 ## Lu–Selleby–Sundman volume and pressure sources

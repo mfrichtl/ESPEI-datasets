@@ -1,5 +1,7 @@
 # V — source checklist
 
+- [ ] Goodman (1957), *C. R. Acad. Sci.* **244**, 2899–2902 — [Bigdeli ref. 15](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary sub-kelvin superconducting calorimetry. Select any V observations separately from the [Al](Al.md) and [Sn](Sn.md) reductions.
+
 - [ ] [Treverton–Margrave (1971), levitation calorimetry III](https://doi.org/10.1016/S0021-9614%2871%2980029-0) — Desai [3,62] and [He [57]](../He2022-third-generation-iron.md#overlap-and-primary-source-leads), primary liquid V enthalpy and fusion data; full tables not recovered. Verify measurements and uncertainty against Schaefers. He only replots [Fe](Fe.md), and [Ti](Ti.md) is a separate series.
 
 - [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — twelve primary V liquid drops verified; the line in Fig. 5 is a separate literature comparator. See [Fe](Fe.md), [Ni](Ni.md) and [Nb](Nb.md).

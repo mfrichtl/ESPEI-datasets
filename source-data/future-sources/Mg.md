@@ -1,5 +1,8 @@
 # Mg — source checklist
 
+- [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Mg calorimetry. Recover heat content, Cp reduction and phase separately from [Al](Al.md).
+- [ ] [Hallstedt (2007)](https://doi.org/10.1016/j.calphad.2006.10.006) — Bigdeli [82], assessed Mg solid/liquid volume; trace primary expansivity and density sources separately from [Al](Al.md).
+
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Mg dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
 
 - [ ] [McCammon–White (1965)](https://doi.org/10.1080/14786436508224923) — [Herlach ref. 17](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary HCP Mg low-temperature directional expansion. Verify basis and basal/axial assignments separately from [Cd](Cd.md) and [Zn](Zn.md).

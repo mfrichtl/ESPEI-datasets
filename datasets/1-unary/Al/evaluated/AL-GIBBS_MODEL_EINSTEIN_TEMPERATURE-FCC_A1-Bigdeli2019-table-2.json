@@ -1,0 +1,54 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["FCC_A1"],
+  "output": "GIBBS_MODEL_EINSTEIN_TEMPERATURE",
+  "conditions": {"P": 100000, "T": -1},
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [["AL"]]
+  },
+  "values": [[[281]]],
+  "reference": "Bigdeli et al. (2019), Table 2 and Al_II.TDB",
+  "bibtex": "BigdeliEtAl2019Al",
+  "comments": "Published vacancy-subtracted FCC Gibbs model, comparison only. The custom output indexes the fixed Einstein temperature in K; T=-1 is an archive placeholder. No experimental rows.",
+  "source": {
+    "doi": "10.1016/j.calphad.2019.02.008",
+    "snapshot_sha256": "463c076471eecdd004883c44ae621bba595efca10e492106d601f4782f4952f3",
+    "printed_page": 83,
+    "pdf_page": 5,
+    "locator": "Table 2; Fig. 5 curve I; Appendix A supplement",
+    "audit": "source-data/Bigdeli2019-fcc-aluminum.md",
+    "kind": "published model parameters",
+    "basis": "J/mol Al for G; T and Einstein temperature in K; 1 bar",
+    "energy_reference": "Published affine coefficients retained. The TDB ELEMENT AL metadata are not applied as offsets.",
+    "einstein": "1.5*R*theta + 3*R*T*ln(1-exp(-theta/T)); negative exponent from Eqs. (1)-(2), missing minus sign in table",
+    "coefficient_convention": "powers[n] multiplies T**n (J/mol Al/K**n); each linear term multiplies T and t_log_t multiplies T*ln(T/1 K) (J/mol Al/K). Sum terms and add the Einstein function.",
+    "breakpoint_K": 1200,
+    "upper_bound_K": 6000,
+    "printed": {
+      "lower": {"powers": {"0": -8135, "2": -1.232e-3, "3": -8.337e-7, "5": -3.315e-14}},
+      "upper": {
+        "powers": {"0": -17360, "-5": -2.742e17, "-11": 2.217e35},
+        "linear": [90.54],
+        "t_log_t": -12.07
+      }
+    },
+    "supplement": {
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0364591618301718-mmc1.zip",
+      "archive_sha256": "94133a5f5cc8c2f77be7bd81140a92d3bb6fe17d783e4bc49feed127838eb9df",
+      "member": "Al_II.TDB",
+      "member_sha256": "48b21bbb28d82a2fe8bd2d41eff71cc47fc590f84f2bea9e8411e3cff6562395",
+      "g_parameter_lower_K": 1,
+      "function_and_theta_lower_K": 298.15,
+      "al_element_metadata": {"mass_g_per_mol": 26.982, "H298_J_per_mol": 4577.3, "S298_J_per_mol_K": 28.322},
+      "lower": {"powers": {"0": -8135.07320349102, "2": -1.232482297838943e-3, "3": -8.337563488450832e-7, "5": -3.315710803609382e-14}},
+      "upper": {
+        "powers": {"0": -17360.23, "-5": -2.7415e17, "-11": 2.2173e35},
+        "linear": [78.483026, 12.065],
+        "t_log_t": -12.065
+      }
+    }
+  }
+}

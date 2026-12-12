@@ -1,5 +1,7 @@
 # Pt — source checklist
 
+- [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Pt calorimetry. Separate observations from the weighted reductions; see [Al](Al.md) for other metals.
+
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Pt dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
 
 - [x] [Morris et al. (1966), Table 1](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit) — eight Pt instrument calibration drops archived disabled. The listed Pt enthalpies were adopted, so they do not independently constrain Pt.

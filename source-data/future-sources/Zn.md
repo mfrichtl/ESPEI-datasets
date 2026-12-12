@@ -1,5 +1,7 @@
 # Zn — source checklist
 
+- [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Zn calorimetry. Verify Zn phase, heat content and Cp reduction separately from [Al](Al.md).
+
 - [ ] [McCammon–White (1965)](https://doi.org/10.1080/14786436508224923) — [Herlach ref. 17](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary HCP Zn low-temperature anisotropic expansion. Trace the two axes and zero separately from [Cd](Cd.md) and [Mg](Mg.md).
 
 - [ ] [Rice-Evans–Chaglar–El Khangi (1978)](https://doi.org/10.1103/PhysRevLett.40.716) — [Matter ref. 18](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary Zn low-temperature positron data. Verify specimen preparation and separate possible grain-boundary effects from thermal vacancies; related [In](In.md), [Cd](Cd.md), and [Au](Au.md) runs.
