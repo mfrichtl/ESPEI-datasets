@@ -86,11 +86,15 @@ def dataset_records(row):
             convention = "Uses Wagman's formation convention at the tabulated temperature."
         else:
             convention = "Uses Wagman's tabulated standard-state convention."
-        path = (
+        directory = (
             Path("datasets") / f"{len(elements)}-{system_type}" / system
-            / "non-equilibrium-thermochemical" / "Wagman1968"
-            / f"{system.upper()}-{output}-{tag}-Wagman1968.json"
+            / "non-equilibrium-thermochemical"
         )
+        if crystalline_al:
+            directory = directory / phase / output
+        else:
+            directory = directory / "Wagman1968"
+        path = directory / f"{system.upper()}-{output}-{tag}-Wagman1968.json"
         record = {
             "disabled": True,
             "components": configuration,
