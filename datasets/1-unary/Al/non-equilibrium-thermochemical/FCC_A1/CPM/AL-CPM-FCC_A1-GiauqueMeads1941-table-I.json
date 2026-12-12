@@ -1,0 +1,71 @@
+{
+  "components": [
+    "AL",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL",
+        "VA"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [15.29, 17.68, 20.08, 22.67, 27.01, 31.61, 35.94, 40.68, 45.98, 51.11, 55.18, 58.59, 61.90, 65.79,
+          70.16, 70.52, 74.66, 79.35, 84.00, 88.52, 93.63, 97.97, 102.24, 106.65, 111.17, 115.78,
+          119.44, 119.74, 124.85, 129.77, 134.95, 138.91, 143.55, 148.50, 153.54, 158.60, 163.66,
+          167.26, 172.78, 178.45, 183.79, 189.05, 194.06, 199.45, 204.92, 209.38, 210.52, 214.35,
+          216.53, 220.40, 225.75, 231.37, 236.95, 242.44, 247.80, 253.32, 257.99, 263.44, 268.80,
+          273.03, 278.57, 284.01, 289.65, 295.40, 295.94, 301.60]
+  },
+  "output": "CPM",
+  "values": [[
+    [0.100416], [0.154808], [0.230120], [0.338904], [0.606680], [1.016712], [1.506240],
+    [2.184048], [3.079424], [4.050112], [4.840888], [5.506144], [6.158848], [6.920336],
+    [7.786424], [7.857552], [8.681800], [9.539520], [10.393056], [11.179648], [12.066656],
+    [12.811408], [13.359512], [13.936904], [14.539400], [15.150264], [15.664896], [15.681632],
+    [16.183712], [16.715080], [17.204608], [17.581168], [17.999568], [18.371944], [18.794528],
+    [19.158536], [19.593672], [19.890736], [20.120856], [20.497416], [20.786112], [21.058072],
+    [21.334216], [21.593624], [21.807008], [21.936712], [22.112440], [22.104072], [22.283984],
+    [22.321640], [22.493184], [22.681464], [22.928320], [23.070576], [23.154256], [23.313248],
+    [23.447136], [23.601944], [23.652152], [23.811144], [23.949216], [24.028712], [24.292304],
+    [24.321592], [24.271384], [24.488952]
+  ]],
+  "reference": "Giauque and Meads (1941), Table I",
+  "bibtex": "GiauqueMeads1941AlCu",
+  "comments": "Single-crystal calorimetry at the reported average temperatures. The paper does not give heating-interval endpoints or report a finite-step curvature correction. Use the tabulated Cp directly at reported T; do not reconstruct intervals or shift the temperature scale.",
+  "source": {
+    "doi": "10.1021/ja01852a027",
+    "snapshot_sha256": "bc51a7cef1c06c7f288cc04b0541b33bc3b6e30d6d84b595599b2a0fa06c9ce0",
+    "printed_page": 1898,
+    "pdf_page": 2,
+    "locator": "Table I",
+    "raw_file": "source-data/GiauqueMeads1941-tables-I-II.csv",
+    "raw_sha256": "5dafe8178602407511a2ed375fb0608569bc1f0074699ec45eeaed9108830daf",
+    "audit": "source-data/GiauqueMeads1941-low-temperature-calorimetry.md",
+    "specimen": "Single crystal, Alcoa Research Laboratory Al, 99.944% supplier purity, 266.37 g.",
+    "measurement_pressure_Pa": null,
+    "pressure_convention": "101325 Pa is nominal; no pressure correction.",
+    "kind": "experimental",
+    "units": "J/(mol Al K)",
+    "method": "Electrically heated calorimeter with gold resistance thermometer and thermocouple no. 103.",
+    "room_temperature_helium_fill_pressure_Pa": 101325,
+    "pulse_endpoints_reported": false,
+    "pointwise_uncertainty_reported": false,
+    "basis": "per mol Al atoms (one printed gram-atom); VA is an empty sublattice",
+    "reported_atomic_weight_g_per_g_atom": 26.97,
+    "source_calorie_international_J_per_cal": 4.1833,
+    "conversion_J_per_cal": 4.184,
+    "temperature_scale": "Authors' historical scale, 0 deg C = 273.10 K; T unchanged."
+  }
+}

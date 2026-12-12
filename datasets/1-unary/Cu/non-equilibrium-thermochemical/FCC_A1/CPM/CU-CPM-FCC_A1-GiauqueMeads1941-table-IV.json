@@ -1,0 +1,60 @@
+{
+  "disabled": true,
+  "components": [
+    "CU",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CU",
+        "VA"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190,
+          200, 210, 220, 230, 240, 250, 260, 270, 280, 290, 298.1, 300]
+  },
+  "output": "CPM",
+  "values": [[
+    [0.171544], [0.476976], [0.974872], [1.723808], [2.665208], [3.769784], [4.983144],
+    [6.246712], [8.677616], [10.941160], [12.932744], [14.644000], [16.095848], [17.313392],
+    [18.325920], [19.162720], [19.882368], [20.518336], [21.095728], [21.601992], [22.020392],
+    [22.384400], [22.719120], [23.007816], [23.254672], [23.484792], [23.723280], [23.928296],
+    [24.078920], [24.216992], [24.338328], [24.422008], [24.468032], [24.476400]
+  ]],
+  "reference": "Giauque and Meads (1941), Table IV",
+  "bibtex": "GiauqueMeads1941AlCu",
+  "comments": "Cp evaluated from the smooth curve through the measured series. Disabled because it is derived from the same calorimetry as the experimental Cp.",
+  "source": {
+    "doi": "10.1021/ja01852a027",
+    "snapshot_sha256": "bc51a7cef1c06c7f288cc04b0541b33bc3b6e30d6d84b595599b2a0fa06c9ce0",
+    "printed_page": 1899,
+    "pdf_page": 3,
+    "locator": "Table IV",
+    "raw_file": "source-data/GiauqueMeads1941-tables-III-IV.csv",
+    "raw_sha256": "40e3834f297c322c8c1aa275143944ee461f66a02479a7bdbed412f230f3a035",
+    "audit": "source-data/GiauqueMeads1941-low-temperature-calorimetry.md",
+    "specimen": "Single crystal, Bureau of Standards standard temperature sample Lot 45a, better than 99.96% reported purity, 825.24 g.",
+    "measurement_pressure_Pa": null,
+    "pressure_convention": "101325 Pa is nominal; no pressure correction.",
+    "units": "J/(mol Cu K)",
+    "kind": "smoothed",
+    "depends_on_table": "II",
+    "basis": "per mol Cu atoms (one printed gram-atom); VA is an empty sublattice",
+    "reported_atomic_weight_g_per_g_atom": 63.57,
+    "source_calorie_international_J_per_cal": 4.1833,
+    "conversion_J_per_cal": 4.184,
+    "temperature_scale": "Authors' historical scale, 0 deg C = 273.10 K; T unchanged."
+  }
+}

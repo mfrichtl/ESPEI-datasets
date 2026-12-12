@@ -1,5 +1,7 @@
 # W — source checklist
 
+- [ ] [Fine (1939)](https://doi.org/10.1103/PhysRev.56.355) — [Giauque–Meads ref. 4](../GiauqueMeads1941-low-temperature-calorimetry.md#citation-and-overlap-audit). BCC lattice-dynamics comparison for W; trace the elastic inputs and the observations used to check the calculation.
+
 - [x] [Schmidt–Vollmer–Kohlhaas (1970)](../Schmidt1970-aluminum-tungsten-calorimetry.md) — Table 3 gives 33 enabled BCC \(C_p\) values at 300–1900 K. Integrated \(H/S\) and calculated \(C_v\) are disabled. See [Al](Al.md#primary-calorimetry-and-melting) for the separate Al observations.
 - [ ] Braun–Kohlhaas–Vollmer (1968), *Z. Angew. Phys.* **25**, 365–372 — [Schmidt ref. 1](../Schmidt1970-aluminum-tungsten-calorimetry.md#citation-and-overlap-audit), apparatus paper. Recover the full text to check thermometry, atmosphere, addenda, and whether any [Al](Al.md) or W trials overlap.
 - [ ] [Kirillin–Sheindlin–Chekhovskoi (1962)](https://geodesic.mathdoc.fr/item/DAN_1962_142_6_a25/) — Schmidt [8], Fig. 2. Primary enthalpy up to 2400 °C. Trace tables, enthalpy zero and pressure assignments; the \(C_p\) replot is a reduction.

@@ -1,0 +1,60 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL",
+        "VA"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190,
+          200, 210, 220, 230, 240, 250, 260, 270, 280, 290, 298.1, 300]
+  },
+  "output": "SM",
+  "values": [[
+    [0.029288], [0.071128], [0.146440], [0.263592], [0.430952], [0.661072], [0.958136],
+    [1.309592], [2.175680], [3.213312], [4.376464], [5.614928], [6.903600], [8.217376],
+    [9.535336], [10.819824], [12.095944], [13.342776], [14.564504], [15.752760], [16.915912],
+    [18.037224], [19.129248], [20.191984], [21.225432], [22.225408], [23.196096], [24.137496],
+    [25.057976], [25.949168], [26.815256], [27.656240], [28.321496], [28.476304]
+  ]],
+  "reference": "Giauque and Meads (1941), Table III",
+  "bibtex": "GiauqueMeads1941AlCu",
+  "comments": "Entropy integrated from Cp/T with a 0 K extrapolation; nuclear-spin and isotope contributions omitted. Disabled because it is derived from the same calorimetry as the experimental Cp.",
+  "source": {
+    "doi": "10.1021/ja01852a027",
+    "snapshot_sha256": "bc51a7cef1c06c7f288cc04b0541b33bc3b6e30d6d84b595599b2a0fa06c9ce0",
+    "printed_page": 1899,
+    "pdf_page": 3,
+    "locator": "Table III",
+    "raw_file": "source-data/GiauqueMeads1941-tables-III-IV.csv",
+    "raw_sha256": "40e3834f297c322c8c1aa275143944ee461f66a02479a7bdbed412f230f3a035",
+    "audit": "source-data/GiauqueMeads1941-low-temperature-calorimetry.md",
+    "specimen": "Single crystal, Alcoa Research Laboratory Al, 99.944% supplier purity, 266.37 g.",
+    "measurement_pressure_Pa": null,
+    "pressure_convention": "101325 Pa is nominal; no pressure correction.",
+    "units": "J/(mol Al K)",
+    "kind": "integrated",
+    "depends_on_table": "I",
+    "basis": "per mol Al atoms (one printed gram-atom); VA is an empty sublattice",
+    "reported_atomic_weight_g_per_g_atom": 26.97,
+    "source_calorie_international_J_per_cal": 4.1833,
+    "conversion_J_per_cal": 4.184,
+    "temperature_scale": "Authors' historical scale, 0 deg C = 273.10 K; T unchanged."
+  }
+}

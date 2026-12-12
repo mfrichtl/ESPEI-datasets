@@ -1,5 +1,6 @@
 # Ag — source checklist
 
+- [ ] [Meads–Forsythe–Giauque (1941)](https://doi.org/10.1021/ja01852a028) — [Giauque–Meads ref. 5](../GiauqueMeads1941-low-temperature-calorimetry.md#citation-and-overlap-audit). Recover primary 15–300 K Ag measurements and separate their integrations and the [Pb](Pb.md) specimen.
 - [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Ag calorimetry. Separate raw heat inputs and derived Cp from the [Al](Al.md) series.
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — Bigdeli [17], primary low-temperature Ag calorimetry. Separate observations from the weighted fits and the other metals listed in the [Al checklist](Al.md).
 

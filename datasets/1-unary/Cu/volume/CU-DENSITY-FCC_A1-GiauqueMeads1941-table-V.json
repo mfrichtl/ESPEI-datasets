@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "CU",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CU",
+        "VA"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [-1]
+  },
+  "output": "DENSITY",
+  "values": [[
+    [8952.8000]
+  ]],
+  "reference": "Giauque and Meads (1941), Table V",
+  "bibtex": "GiauqueMeads1941AlCu",
+  "comments": "Density measured by C. G. Maier on the same single crystal used in Table II. T=-1 is an archival index only; density temperature, pressure and measurement method are unreported.",
+  "source": {
+    "doi": "10.1021/ja01852a027",
+    "snapshot_sha256": "bc51a7cef1c06c7f288cc04b0541b33bc3b6e30d6d84b595599b2a0fa06c9ce0",
+    "printed_page": 1901,
+    "pdf_page": 5,
+    "locator": "Table V",
+    "raw_file": "source-data/GiauqueMeads1941-table-V.csv",
+    "raw_sha256": "c85c3e0a47127eaf0d03fdd473b945f9c7da18c5496ede08a31d72409dee9a0b",
+    "audit": "source-data/GiauqueMeads1941-low-temperature-calorimetry.md",
+    "specimen": "Single crystal, Bureau of Standards standard temperature sample Lot 45a, better than 99.96% reported purity, 825.24 g.",
+    "measurement_pressure_Pa": null,
+    "pressure_convention": "101325 Pa is nominal; no pressure correction.",
+    "kind": "reported measurement",
+    "units": "kg/m^3",
+    "measurement_temperature_K": null,
+    "density_analyst": "C. G. Maier (personal communication, ref. 17)",
+    "table_row": 1
+  }
+}

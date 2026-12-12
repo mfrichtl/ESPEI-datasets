@@ -1,0 +1,69 @@
+{
+  "components": [
+    "CU",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CU",
+        "VA"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [14.70, 14.82, 17.63, 19.75, 19.87, 23.35, 28.21, 33.52, 38.86, 44.21, 48.17, 53.34, 59.08, 65.12,
+          70.12, 75.36, 80.60, 85.62, 90.73, 95.78, 101.24, 106.72, 112.25, 117.86, 123.40,
+          128.99, 134.54, 140.20, 146.02, 151.01, 156.91, 162.77, 168.28, 174.05, 179.36, 184.72,
+          190.18, 195.81, 201.39, 207.07, 213.03, 218.90, 224.23, 229.66, 235.25, 240.71, 245.98,
+          251.58, 256.60, 261.34, 266.61, 272.18, 277.69, 283.59, 289.51, 294.76, 300.15]
+  },
+  "output": "CPM",
+  "values": [[
+    [0.167360], [0.167360], [0.301248], [0.447688], [0.460240], [0.782408], [1.422560],
+    [2.384880], [3.514560], [4.757208], [5.782288], [7.100248], [8.464232], [9.811480],
+    [10.899320], [12.033184], [13.045712], [13.915984], [14.698392], [15.497536], [16.288312],
+    [16.982856], [17.614640], [18.104168], [18.652272], [19.053936], [19.476520], [19.886552],
+    [20.263112], [20.602016], [20.920000], [21.196144], [21.576888], [21.702408], [21.924160],
+    [22.183568], [22.355112], [22.576864], [22.735856], [22.940872], [23.154256], [23.179360],
+    [23.342536], [23.442952], [23.581024], [23.735832], [23.865536], [23.965952], [23.991056],
+    [24.087288], [24.179336], [24.225360], [24.350880], [24.396904], [24.380168], [24.493136],
+    [24.434560]
+  ]],
+  "reference": "Giauque and Meads (1941), Table II",
+  "bibtex": "GiauqueMeads1941AlCu",
+  "comments": "Single-crystal calorimetry at the reported average temperatures. The paper does not give heating-interval endpoints or report a finite-step curvature correction. Use the tabulated Cp directly at reported T; do not reconstruct intervals or shift the temperature scale.",
+  "source": {
+    "doi": "10.1021/ja01852a027",
+    "snapshot_sha256": "bc51a7cef1c06c7f288cc04b0541b33bc3b6e30d6d84b595599b2a0fa06c9ce0",
+    "printed_page": 1898,
+    "pdf_page": 2,
+    "locator": "Table II",
+    "raw_file": "source-data/GiauqueMeads1941-tables-I-II.csv",
+    "raw_sha256": "5dafe8178602407511a2ed375fb0608569bc1f0074699ec45eeaed9108830daf",
+    "audit": "source-data/GiauqueMeads1941-low-temperature-calorimetry.md",
+    "specimen": "Single crystal, Bureau of Standards standard temperature sample Lot 45a, better than 99.96% reported purity, 825.24 g.",
+    "measurement_pressure_Pa": null,
+    "pressure_convention": "101325 Pa is nominal; no pressure correction.",
+    "kind": "experimental",
+    "units": "J/(mol Cu K)",
+    "method": "Electrically heated calorimeter with gold resistance thermometer and thermocouple no. 103.",
+    "room_temperature_helium_fill_pressure_Pa": 101325,
+    "pulse_endpoints_reported": false,
+    "pointwise_uncertainty_reported": false,
+    "basis": "per mol Cu atoms (one printed gram-atom); VA is an empty sublattice",
+    "reported_atomic_weight_g_per_g_atom": 63.57,
+    "source_calorie_international_J_per_cal": 4.1833,
+    "conversion_J_per_cal": 4.184,
+    "temperature_scale": "Authors' historical scale, 0 deg C = 273.10 K; T unchanged."
+  }
+}

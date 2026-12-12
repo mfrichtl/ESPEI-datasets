@@ -1,5 +1,8 @@
 # Pb — source checklist
 
+- [ ] [Meads–Forsythe–Giauque (1941)](https://doi.org/10.1021/ja01852a028) — [Giauque–Meads ref. 5](../GiauqueMeads1941-low-temperature-calorimetry.md#citation-and-overlap-audit). Recover primary 15–300 K Pb calorimetry separately from integrated functions and the [Ag](Ag.md) experiment.
+- [ ] Keesom–Kamerlingh Onnes, Leiden Communication [No. 143 (1914)](https://doi.org/10.1080/00033790701780303) — Giauque–Meads [14]. Primary 14–80 K Pb \(C_p\); recover the original thermometry, endpoints and specimen separately from [Cu](Cu.md). The linked history identifies the proceedings reprint.
+
 - [ ] [Drotning (1979)](https://www.osti.gov/biblio/5186228) and [SAND-79-0074](https://doi.org/10.2172/6007362) — [Leitner ref. 28](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary molten Pb gamma attenuation. Compare journal/report overlap and separate the [Al](Al.md#volume-sources-cited-by-leitner) and [Sn](Sn.md) specimens.
 
 - [ ] [Pochapsky (1953)](https://doi.org/10.1016/0001-6160%2853%2990034-0) — [Bigdeli ref. 13](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary Pb wire calorimetry and resistance. Verify overlap with the 1954 apparatus report and distinguish the separate [Al](Al.md) runs.

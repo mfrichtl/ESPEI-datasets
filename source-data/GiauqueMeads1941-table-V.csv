@@ -1,0 +1,5 @@
+row,sample,delta_Cp_cal_per_g_atom_K_as_printed,density_g_cm3,observer_as_printed
+1,Single crystal,(0.000),8.9528,Giauque and Meads
+2,Annealed wire,-0.009,8.9209,Maier and Anderson
+3,Cold rolled bar,-.018,8.91,Dockerty
+4,Hard drawn wire,-.20,8.9140,Maier and Anderson

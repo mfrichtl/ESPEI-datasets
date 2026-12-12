@@ -59,3 +59,9 @@ All five remain disabled. The 298.15 K \(C_p\) and entropy are evaluated
 comparisons. The `DH` value is \(H^\circ(298.15\,\mathrm K)-H^\circ(0\,\mathrm K)\),
 with an explicit 0 K FCC reference; the formation zeros express the
 elemental reference convention.
+
+The [Giauque–Meads crosswalk](GiauqueMeads1941-low-temperature-calorimetry.md#citation-and-overlap-audit)
+confirms that NBS Report 6484 used the 1941 single-crystal measurements
+and Kok–Keesom in its Al evaluation. Neither the 1941 table on its
+298.1 K scale nor the 1959 evaluation reproduces all three Wagman
+room-temperature values. The exact reduction for row 1 remains unresolved.

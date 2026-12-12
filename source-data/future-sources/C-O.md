@@ -2,6 +2,8 @@
 
 ## Open
 
+- [ ] [Giauque–Egan (1937)](https://doi.org/10.1063/1.1749929) — [Giauque–Meads ref. 6](../GiauqueMeads1941-low-temperature-calorimetry.md#citation-and-overlap-audit). Primary solid CO₂ calorimetry and vapor pressure, and the precursor instrument for the Al/Cu measurements. Separate the measured \(C_p\), vapor-pressure reductions, and derived gas entropy.
+
 - [ ] NBS *Selected Values of Thermodynamic Properties*, Series III (1948–49) — [Richardson–Dennis ref. 17](../Richardson1953-liquid-activities.md#other-systems-and-citation-audit), also cited for graphite by [Ban-ya–Matoba (1963)](https://doi.org/10.2355/isijintoverseas.3.1_21). Recover CO, CO₂ and graphite sheets and the numerical convention used to obtain K at 1833–2033 K. The bound Circular 500 contains Series I/II, and Wagman 1945 Table 11 stops at 1500 K. If the original reduction cannot be recovered, document a verified high-temperature replacement as a separate calibration.
 
 - [ ] [Coughlin (1954)](https://digital.library.unt.edu/ark:/67531/metadc12702/) — Ban-ya 1969 [6] and 1970 [4]; trace the high-temperature CO/CO₂–graphite evaluation to Wagman/NBS and check coverage for six unreduced Ban-ya runs above 1600 K. Scheil's measured graphite brackets do not extend that far.
