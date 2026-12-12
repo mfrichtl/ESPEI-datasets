@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 230000, "T": [933.47]},
+  "output": "DH-FCC_A1-LIQUID",
+  "values": [[[9712.8]]],
+  "reference": "Leitner et al. (2017), Table III, extrapolated fusion gap",
+  "bibtex": "Leitner2017Al",
+  "author": "OpenAI assistant (figure digitization and transcription)",
+  "comments": "Disabled: difference of the estimated solid and liquid enthalpy fits at the pyrometry fixed point; reuses Fig. 3.",
+  "source": {
+    "doi": "10.1007/s11661-017-4053-6",
+    "audit": "source-data/Leitner2017-liquid-aluminum.md",
+    "snapshot_sha256": "e8009f03dff15f91eff0ad495bbe02e02b6fc44e6a7d4b4d4b2bcb2b8fd43905",
+    "locator": "Table III, printed p. 3042 (PDF p. 7), This work",
+    "data_kind": "dependent author reduction from Fig. 3 pulse-heating traces",
+    "molar_mass_kg_mol": 0.02698,
+    "pressure": "2.3 bar N2 in the pulse-heating chamber",
+    "units": "J/mol Al",
+    "reaction": "Al(FCC_A1, 933.47 K) -> Al(LIQUID, 933.47 K)",
+    "reported_H_solid_kJ_kg": 740,
+    "reported_H_liquid_kJ_kg": 1100,
+    "reported_gap_kJ_kg": 360,
+    "relative_expanded_uncertainty_percent_k2": 12
+  }
+}

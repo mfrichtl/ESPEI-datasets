@@ -6,9 +6,10 @@ The [unary assessment setup](https://github.com/mfrichtl/librecalphad-databases/
 audits the original 42 disabled Al records. Downie–Martin, Takahashi and
 Schmidt provide 271 direct FCC heat-capacity values from 7.152 to 933.25 K.
 Schmidt also supplies liquid heat capacities and a measured fusion heat.
-McDonald supplies independent FCC and liquid drop enthalpies. Additional
-high-temperature solid enthalpy, liquid holdout data, and independent
-fusion determinations remain priorities.
+McDonald supplies independent FCC and liquid drop enthalpies. Leitner
+supplies a separate liquid holdout with sparse unobscured coverage above
+1165 K. Additional high-temperature solid enthalpy and primary fusion
+determinations remain priorities.
 
 ### Primary calorimetry and melting
 
@@ -19,8 +20,8 @@ fusion determinations remain priorities.
 - [x] [McDonald (1967)](../McDonald1967-aluminum-drop-calorimetry.md) — Ditmars [26], Gabriel [36], Leitner [33]. Tables I–V verified from the supplied article. Table III gives 16 FCC and 10 liquid drops in enabled `DH` records with the FCC Al reference fixed at 298.15 K. The derived \(C_p\) and 933 K fusion estimate reuse these drops. See [B–Ti](B-Ti.md) for the empty crucible and the apparatus lead below for unresolved thermometry and calorie details.
 - [x] [Schmidt–Vollmer–Kohlhaas (1970)](../Schmidt1970-aluminum-tungsten-calorimetry.md) — Takahashi [13]/Fig. 1, Ditmars [32], Gabriel [32], Leitner [34], and Stølen–Grønvold [167]. Table 2 supplies 14 enabled FCC and 17 enabled liquid \(C_p\) values. Table 1's measured fusion heat is archived separately; integrated \(H/S\), calculated \(C_v\) and the critical means are disabled. See [W](W.md) for Table 3 and the apparatus lead below.
 - [ ] Marchidan–Ciopec (1970), *Rev. Roum. Chim.* **15**, p. 1005 — Leitner [36] and Fig. 3, potential independent solid enthalpy up to 879.26 K. Recover the original values, drop method and enthalpy zero instead of digitizing the replot.
-- [ ] [Leitner et al. (2017)](https://doi.org/10.1007/s11661-017-4053-6) — open full text, §III.C and Fig. 3. Primary pulse-heating enthalpy (filled circles, averaged replicates) at 2.3 bar N₂. Melting was used to calibrate the pyrometer; the solid branch is estimated and the smeared transition is extrapolated. Preserve the room-temperature zero and distinguish liquid observations from Tables I–II, calculated \(C_p\), and the derived jump. Figure 1 has separate pulse-heating and levitation density experiments (2.3 bar and 850 mbar respectively); crosswalk the two methods and reduce each observation to `VM` once in a separate volume assessment.
-- [ ] [Leitner et al. erratum (2017)](https://doi.org/10.1007/s11661-017-4091-0) — publisher correction confirms Table II and corrects the sign of the Gathers enthalpy comparison. Apply when auditing the original; no additional observations.
+- [x] [Leitner et al. (2017)](../Leitner2017-liquid-aluminum.md) — Fig. 3 supplies 19 clear liquid `DH` markers at 2.3 bar N₂ for a whole-source holdout and 86 separate fit-overprinted circles for disabled sensitivity review. The original zero is room-temperature solid Al. Keep the derived fusion gap and liquid \(C_p\) disabled. Fig. 1 supplies 224 selected `VM` conversions for explicit volume review, split by phase and method at 2.3 bar (pulse) and 850 mbar (levitation).
+- [x] [Leitner et al. erratum (2017)](../Leitner2017-liquid-aluminum.md) — applied the corrected Table II pointer, the Gathers +2.9% enthalpy comparison, and the \(1014\pm21\) K surface-tension wording. No additional observations.
 - [ ] [Phillips (1959)](https://doi.org/10.1103/PhysRev.114.676) — Ditmars [23], Desai [2]. Primary sub-4 K calorimetry. Recover field and samples for normal and superconducting branches; any extracted electronic coefficient and reduced \(C_p\) share the same data.
 - [ ] [Giauque–Meads (1941)](https://doi.org/10.1021/ja01852a027) — Ditmars [20], Gabriel [24], Downie–Martin [18]/Fig. 3, McDonald [4], JANAF crystal evaluation. Primary 15–300 K calorimetry. Preserve measured \(C_p\) separately from the derived entropy and trace the [Cu](Cu.md) measurements separately. McDonald Tables IV–V reuse the Al \(C_p\); the Downie–Martin Fig. 3 comparison shares the 1941 series.
 - [ ] [Berg (1968)](https://doi.org/10.1103/PhysRev.167.583) — [Downie–Martin [21]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). Primary low-temperature calorimetry. Check the title's 2.7–20 K against the 1–22 K range cited by Downie–Martin, and distinguish observed \(C_p\), the electronic coefficient and the smoothed comparisons at 10 and 15 K.
@@ -47,6 +48,15 @@ fusion determinations remain priorities.
 - [ ] [Buyco–Davis (1970)](https://doi.org/10.1021/je60047a035) — Leitner [37], Kozyrev–Gordeev [9]. Trace recommendations and any original data before using; the published liquid \(C_p\) is a recommended value and is not a new series of observations.
 - [ ] [He et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102250) — third-generation unary Al and [C](C.md) assessment in [Al–C](Al-C.md). Recover published phase definitions and parameter functions; compare with SGTE in compatible Gibbs references. The [ORCHID TDB listing](https://data.orchid-project.org/systems/AL-C.md#calculated-phase-diagrams) provides a candidate transcription to verify.
 - [ ] [Kozyrev–Gordeev (2022)](https://doi.org/10.3390/met12081346) — secondary pressure/volume source guide and Tait EoS comparison. Section 3.1 largely uses evaluated thermochemistry; §3.3 lists primary liquid density sources. Keep modeled compression and the fitted melting curve separate from atmospheric calorimetry.
+
+### Volume sources cited by Leitner
+
+- [ ] [Peng et al. (2015)](https://doi.org/10.1103/PhysRevB.92.184201) — [Leitner ref. 22](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary pure-liquid Al density lead. Trace the original observations separately from its fits, simulations, and [Al–Au](Al-Au.md) measurements.
+- [ ] [Schmitz et al. (2012)](https://doi.org/10.1007/s10853-011-6219-8) — Leitner [23], primary pure-liquid Al density lead. Recover levitation observations apart from the fit sampled by Leitner and from the [Al–Si](Al-Si.md) alloy series.
+- [ ] [Assael et al. (2006)](https://doi.org/10.1063/1.2149380) — Leitner [24], evaluated liquid density and viscosity and a guide to original Al and [Fe](Fe.md) data; distinguish accepted versus rejected series.
+- [ ] [Drotning (1979), *High Temp. Sci.* **11**, 265–276](https://www.osti.gov/biblio/5186228) and [SAND-79-0074](https://doi.org/10.2172/6007362) — Leitner [28], primary molten Al thermal expansion via gamma attenuation. Recover the original Al values and compare journal/report overlap; the report also describes a separate solid Al run and molten [Pb](Pb.md)/[Sn](Sn.md).
+- [ ] [Gathers (1983)](https://doi.org/10.1007/BF00502353) — Leitner [29], primary isobaric expansion at 0.3 GPa. Trace raw and corrected enthalpy, specific volume and resistivity; do not treat the two Leitner replots as independent or merge with atmospheric calorimetry. See [Cu](Cu.md) for the separate experiments.
+- [ ] Mills (2002), *Recommended Values for Selected Commercial Alloys*, pp. 19–25; Touloukian (1966), *Recommended Values for Eight Alloys, Major Constituents and Their Oxides*, pp. 434–435; *Smithells Metals Reference Book*, 7th ed. (1992), pp. 14/7–14/10 — Leitner [25–27], evaluated comparison values. Trace the Al density and thermal-property primary sources before comparing with newly digitized observations.
 
 ### Drop calorimetry and fusion leads from McDonald (1967)
 

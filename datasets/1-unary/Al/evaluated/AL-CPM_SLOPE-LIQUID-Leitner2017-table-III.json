@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"P": 230000, "T": [933.47]},
+  "output": "CPM_SLOPE",
+  "values": [[[30.40646]]],
+  "reference": "Leitner et al. (2017), Tables I and III, liquid enthalpy slope",
+  "bibtex": "Leitner2017Al",
+  "author": "OpenAI assistant (figure digitization and transcription)",
+  "comments": "Disabled: a single slope of the published H(T) fit, indexed at the interval start; not a point calorimetry measurement.",
+  "source": {
+    "doi": "10.1007/s11661-017-4053-6",
+    "audit": "source-data/Leitner2017-liquid-aluminum.md",
+    "snapshot_sha256": "e8009f03dff15f91eff0ad495bbe02e02b6fc44e6a7d4b4d4b2bcb2b8fd43905",
+    "locator": "Table III, printed p. 3042 (PDF p. 7), This work",
+    "data_kind": "dependent author reduction from Fig. 3 pulse-heating traces",
+    "molar_mass_kg_mol": 0.02698,
+    "pressure": "2.3 bar N2 in the pulse-heating chamber",
+    "units": "J/(mol Al K)",
+    "temperature_interval_K": [
+      933.47,
+      1491
+    ],
+    "reported_specific_heat_kJ_kg_K": 1.127,
+    "relative_expanded_uncertainty_percent_k2": 4
+  }
+}

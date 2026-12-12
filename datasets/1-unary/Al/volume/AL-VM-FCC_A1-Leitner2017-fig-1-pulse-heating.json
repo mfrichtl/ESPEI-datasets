@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 230000, "T": [
+      592.3, 613.3, 621.4, 631.0, 639.1, 645.6, 645.6, 648.8, 650.4, 658.5,
+      674.6, 679.5, 681.1, 682.7, 687.5, 688.3, 695.6, 695.6, 708.5, 715.0,
+      718.2, 721.5, 721.5, 726.3, 727.9, 731.1, 732.8, 737.6, 737.6, 748.9,
+      752.1, 757.0, 768.3, 773.1, 786.0, 805.4, 807.0, 832.9, 861.1, 868.4,
+      896.6, 902.3, 903.9
+    ]},
+  "output": "VM",
+  "values": [[
+    [1.01162355e-05], [1.01976793e-05], [1.02882855e-05], [1.03008552e-05], [1.03427126e-05], [1.02425876e-05],
+    [1.03008552e-05], [1.014858e-05], [1.01772916e-05], [1.01892065e-05], [1.01546916e-05], [1.01405698e-05],
+    [1.01082762e-05], [1.01162355e-05], [1.02015351e-05], [1.02550458e-05], [1.02220202e-05], [1.02344283e-05],
+    [1.03853112e-05], [1.01447641e-05], [1.01772916e-05], [1.02425876e-05], [1.03637691e-05], [1.06241386e-05],
+    [1.03637691e-05], [1.01124438e-05], [1.02757465e-05], [1.01608105e-05], [1.04318911e-05], [1.01730704e-05],
+    [1.02550458e-05], [1.03071516e-05], [1.03470757e-05], [1.03470757e-05], [1.03637691e-05], [1.05402977e-05],
+    [1.06775368e-05], [1.02757465e-05], [1.06241386e-05], [1.07408734e-05], [1.06149428e-05], [1.06195387e-05],
+    [1.06800728e-05]
+  ]],
+  "reference": "Leitner et al. (2017), Fig. 1, FCC_A1 pulse-heating density markers",
+  "bibtex": "Leitner2017Al",
+  "author": "OpenAI assistant (figure digitization and transcription)",
+  "comments": "Disabled for default ESPEI use: reviewed volume data for a separate explicit VM comparison. Estimated solid temperatures: emissivity was fixed to its melt value; pulse-heating density is normalized to an assumed 2700 kg/m^3 at room temperature.",
+  "source": {
+    "doi": "10.1007/s11661-017-4053-6",
+    "audit": "source-data/Leitner2017-liquid-aluminum.md",
+    "snapshot_sha256": "e8009f03dff15f91eff0ad495bbe02e02b6fc44e6a7d4b4d4b2bcb2b8fd43905",
+    "locator": "Fig. 1, printed p. 3041 (PDF p. 6)",
+    "raw_file": "source-data/Leitner2017-fig-1.csv",
+    "raw_sha256": "b40a386c029088d053bb50c921c92c8a7bcdb4a34d7f7804331e4ea3ebff519a",
+    "data_kind": "digitized primary figure markers",
+    "molar_mass_kg_mol": 0.02698,
+    "temperature_scale": "Source pyrometry with melting/freezing plateau assigned to the ITS-90 Al fixed point; no temperature conversion.",
+    "series": "pulse_density",
+    "selection": "selected",
+    "pressure": "2.3 bar N2, separate shadowgraph pulse-heating runs",
+    "units": "m^3/mol Al",
+    "basis": "One mole of Al atoms; VM = 0.02698 kg/mol divided by the plotted density in kg/m^3.",
+    "density_expanded_relative_uncertainty": {
+      "coverage_factor": 2,
+      "percent": 3.3,
+      "locator": "Table IV"
+    }
+  }
+}

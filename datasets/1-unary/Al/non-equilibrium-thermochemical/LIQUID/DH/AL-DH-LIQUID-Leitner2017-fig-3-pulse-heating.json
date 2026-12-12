@@ -1,0 +1,47 @@
+{
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"P": 230000, "T": [
+      1102.0, 1105.7, 1108.2, 1111.9, 1119.4, 1121.9, 1125.6, 1129.3, 1133.0, 1136.2,
+      1139.3, 1143.0, 1146.7, 1150.4, 1152.9, 1156.6, 1160.4, 1164.1, 1439.8
+    ]},
+  "output": "DH",
+  "values": [[
+    [34582.964], [34690.884], [34798.804], [34906.724], [35176.524], [35281.746],
+    [35389.666], [35497.586], [35605.506], [35713.426], [35821.346], [35926.568],
+    [36034.488], [36142.408], [36250.328], [36358.248], [36466.168], [36598.37],
+    [45008.036]
+  ]],
+  "reference": "Leitner et al. (2017), Fig. 3, selected liquid pulse-heating markers",
+  "bibtex": "Leitner2017Al",
+  "author": "OpenAI assistant (figure digitization and transcription)",
+  "comments": "Whole-source holdout for the unary Al assessment. Use explicit solid-reference enthalpy subtraction at the reported pressure.",
+  "source": {
+    "doi": "10.1007/s11661-017-4053-6",
+    "audit": "source-data/Leitner2017-liquid-aluminum.md",
+    "snapshot_sha256": "e8009f03dff15f91eff0ad495bbe02e02b6fc44e6a7d4b4d4b2bcb2b8fd43905",
+    "locator": "Fig. 3, printed p. 3042 (PDF p. 7)",
+    "raw_file": "source-data/Leitner2017-fig-3.csv",
+    "raw_sha256": "b650bb6d9b7a6570a3da1b50ff787666fe67ea79dd62ea1d6b293af4c89bff49",
+    "data_kind": "digitized primary figure markers",
+    "molar_mass_kg_mol": 0.02698,
+    "temperature_scale": "Source pyrometry with melting/freezing plateau assigned to the ITS-90 Al fixed point; no temperature conversion.",
+    "series": "pulse_enthalpy",
+    "selection": "selected",
+    "phase_scope": "stable liquid above 1100 K; excludes the estimated solid branch and smeared near-melting region",
+    "basis": "H(liquid Al,T) - H(FCC Al,room temperature) in J/mol Al; multiply plotted kJ/kg by 26.98.",
+    "units": "J/mol Al",
+    "reference_phase": "FCC_A1",
+    "reference_temperature_K": 298.15,
+    "reference_temperature_as_reported": "room temperature",
+    "reference_temperature_status": "Nominal 25 °C for comparison; the exact initial wire temperature is not reported.",
+    "pressure": "2.3 bar N2 in the pulse-heating chamber; no pressure correction.",
+    "replicates": "The paper states the enthalpy trace averages six consecutive measurements.",
+    "expanded_relative_uncertainty": {
+      "coverage_factor": 2,
+      "liquid_H_percent": 3.3,
+      "locator": "Table IV"
+    }
+  }
+}

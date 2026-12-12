@@ -1,5 +1,7 @@
 # Fe — source checklist
 
+- [ ] [Assael et al. (2006)](https://doi.org/10.1063/1.2149380) — [Leitner ref. 24](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), evaluated liquid Fe density/viscosity and guide to the accepted and rejected primary measurements. Trace evidence separately from [Al](Al.md#volume-sources-cited-by-leitner).
+
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Fe calorimetry. Separate observed Cp from electronic, lattice and spin-wave reductions; see [Al](Al.md) for other metals.
 - [ ] [Jacobs–Schmid-Fetzer (2010)](https://doi.org/10.1007/s00269-010-0371-6) — Bigdeli [74], assessed BCC Fe thermochemistry and thermophysical properties. Trace model-dependent magnetic and vibrational contributions separately from the primary input data and the [Al](Al.md) endmember.
 

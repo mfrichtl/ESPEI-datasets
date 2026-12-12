@@ -1,5 +1,7 @@
 # Pb — source checklist
 
+- [ ] [Drotning (1979)](https://www.osti.gov/biblio/5186228) and [SAND-79-0074](https://doi.org/10.2172/6007362) — [Leitner ref. 28](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary molten Pb gamma attenuation. Compare journal/report overlap and separate the [Al](Al.md#volume-sources-cited-by-leitner) and [Sn](Sn.md) specimens.
+
 - [ ] [Pochapsky (1953)](https://doi.org/10.1016/0001-6160%2853%2990034-0) — [Bigdeli ref. 13](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary Pb wire calorimetry and resistance. Verify overlap with the 1954 apparatus report and distinguish the separate [Al](Al.md) runs.
 - [ ] [Feder–Nowick (1958)](https://doi.org/10.1103/PhysRev.109.1959) — Bigdeli [53], primary paired Pb dilatometry and lattice expansion. Recover observations and uncertainty of the inferred upper bound, separately from the [Al](Al.md) and 1967 Pb results.
 

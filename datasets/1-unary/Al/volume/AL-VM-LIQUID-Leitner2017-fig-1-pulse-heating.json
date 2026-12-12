@@ -1,0 +1,41 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"P": 230000, "T": [
+      997.5, 1033.1, 1083.1, 1123.5, 1233.3, 1278.5, 1297.1, 1297.9, 1372.1, 1401.2,
+      1464.2, 1522.3, 1567.5, 1632.9, 1680.5
+    ]},
+  "output": "VM",
+  "values": [[
+    [1.14886731e-05], [1.1304785e-05], [1.16468811e-05], [1.14215562e-05], [1.16043011e-05], [1.18645558e-05],
+    [1.21422142e-05], [1.2067269e-05], [1.15254817e-05], [1.19143299e-05], [1.1948098e-05], [1.21949015e-05],
+    [1.24337527e-05], [1.18812753e-05], [1.26690458e-05]
+  ]],
+  "reference": "Leitner et al. (2017), Fig. 1, LIQUID pulse-heating density markers",
+  "bibtex": "Leitner2017Al",
+  "author": "OpenAI assistant (figure digitization and transcription)",
+  "comments": "Disabled for default ESPEI use: reviewed volume data for a separate explicit VM comparison. Pulse-heating density is normalized to an assumed 2700 kg/m^3 at room temperature and uses the radial expansion under inhibited axial expansion.",
+  "source": {
+    "doi": "10.1007/s11661-017-4053-6",
+    "audit": "source-data/Leitner2017-liquid-aluminum.md",
+    "snapshot_sha256": "e8009f03dff15f91eff0ad495bbe02e02b6fc44e6a7d4b4d4b2bcb2b8fd43905",
+    "locator": "Fig. 1, printed p. 3041 (PDF p. 6)",
+    "raw_file": "source-data/Leitner2017-fig-1.csv",
+    "raw_sha256": "b40a386c029088d053bb50c921c92c8a7bcdb4a34d7f7804331e4ea3ebff519a",
+    "data_kind": "digitized primary figure markers",
+    "molar_mass_kg_mol": 0.02698,
+    "temperature_scale": "Source pyrometry with melting/freezing plateau assigned to the ITS-90 Al fixed point; no temperature conversion.",
+    "series": "pulse_density",
+    "selection": "selected",
+    "pressure": "2.3 bar N2, separate shadowgraph pulse-heating runs",
+    "units": "m^3/mol Al",
+    "basis": "One mole of Al atoms; VM = 0.02698 kg/mol divided by the plotted density in kg/m^3.",
+    "density_expanded_relative_uncertainty": {
+      "coverage_factor": 2,
+      "percent": 3.8,
+      "locator": "Table IV"
+    }
+  }
+}

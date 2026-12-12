@@ -1,5 +1,7 @@
 # Cu — source checklist
 
+- [ ] [Gathers (1983)](https://doi.org/10.1007/BF00502353) — [Leitner ref. 29](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary liquid Cu expansion and resistivity. Verify the Cu pressure, temperatures and reductions separately from the [Al](Al.md#volume-sources-cited-by-leitner) series at 0.3 GPa.
+
 - [ ] [Hirano–Maniwa–Takagi (1955)](https://doi.org/10.1143/jpsj.10.909) — [Bigdeli ref. 14](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary quench-annealed Cu heat capacity. Recover pure Cu and thermal history separately from [Al–Cu](Al-Cu.md) alloys.
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — Bigdeli [17], primary low-temperature Cu calorimetry. Separate observations from the weighted reductions and [Al](Al.md) runs.
 - [ ] [Kroeger–Swenson (1977)](https://doi.org/10.1063/1.323746) — Bigdeli [47], primary low-temperature Cu dilatometry. Trace the Cu specimen, reference and temperature scale independently of [Al](Al.md).
