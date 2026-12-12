@@ -1,14 +1,13 @@
 {
-  "disabled": true,
   "components": ["AL"],
   "phases": ["LIQUID"],
   "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
   "conditions": {"P": 101325, "T": [941.4, 998.6, 1011.5, 1081.0, 1097.8, 1208.4, 1244.9, 1384.2, 1512.1, 1647.2]},
-  "output": "HM_INCREMENT",
+  "output": "DH",
   "values": [[[29179.216], [30718.928], [31380.0], [33388.32], [34107.968], [37768.968], [38689.448], [43086.832], [47086.736], [51580.352]]],
   "reference": "McDonald (1967), Table III, observed Al drop enthalpy",
   "bibtex": "McDonald1967Al",
-  "comments": "Independent drop calorimetry. Disabled in generic loading because the ESPEI property likelihood cannot select the fixed 298.15 K FCC enthalpy reference. The reference is solid Al even for these liquid drops.",
+  "comments": "Independent drop calorimetry. Evaluate H(liquid Al,T) - H(FCC Al,298.15 K) at the same nominal pressure. The measured phase is liquid; the reference phase is solid.",
   "source": {
     "doi": "10.1021/je60032a037",
     "locator": "Table III, printed p. 116 (PDF p. 2)",

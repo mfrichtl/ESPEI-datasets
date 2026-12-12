@@ -4,7 +4,7 @@
   "phases": ["LIQUID"],
   "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
   "conditions": {"P": 101325, "T": [933, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700]},
-  "output": "HM_INCREMENT",
+  "output": "DH",
   "values": [[[28819.392], [30944.864], [34120.52], [37296.176], [40471.832], [43643.304], [46818.96], [49994.616], [53170.272]]],
   "reference": "McDonald (1967), Table IV, smoothed liquid Al enthalpy",
   "bibtex": "McDonald1967Al",

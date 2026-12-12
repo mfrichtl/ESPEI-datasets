@@ -14,8 +14,8 @@ on pp. 115 and 118 are outside this source.
 |---|---|
 | [Table I](McDonald1967-table-I.csv), p. 116 | 19 observed empty TiB₂ crucible drops (326.7–1765.6 K) and their printed deviations. One disabled `CRUCIBLE_HM_INCREMENT` record under [B–Ti](../datasets/2-binary/B-Ti/evaluated). |
 | [Table II](McDonald1967-table-II.csv), p. 116 | 17 smoothed crucible enthalpies, including the 298.15 K zero; derived from Table I using Shomate [20]. One disabled crucible record. |
-| [Table III](McDonald1967-table-III.csv), p. 116 | 16 independent FCC Al drops (365.8–920.8 K) and 10 independent liquid Al drops (941.4–1647.2 K), split by phase in two disabled `HM_INCREMENT` records in [Al/evaluated](../datasets/1-unary/Al/evaluated). Row 17 is the printed `(933.0) (M.P.)` marker; it has no measured enthalpy. Deviations from the smoothed curves are preserved in the CSV, including the internally inconsistent −4 cal/mol and −0.01% at 727.5 K. They are not uncertainties. |
-| [Table IV](McDonald1967-table-IV.csv), p. 117 | Nine solid and nine liquid smoothed \(H\) and \(C_p\) values archived by phase and property (four disabled records). Both sides of 933 K are retained. For solid Al, the author took rough 50 K averages from a curve drawn by eye through the drops, then smoothed the \(C_p\) with older data [4, 6, 11] and integrated a 20 K grid. Fig. 1 is that same smoothed \(C_p\) curve. |
+| [Table III](McDonald1967-table-III.csv), p. 116 | 16 independent [FCC Al drops](../datasets/1-unary/Al/non-equilibrium-thermochemical/FCC_A1/DH/AL-DH-FCC_A1-McDonald1967-table-III.json) (365.8–920.8 K) and 10 independent [liquid Al drops](../datasets/1-unary/Al/non-equilibrium-thermochemical/LIQUID/DH/AL-DH-LIQUID-McDonald1967-table-III.json) (941.4–1647.2 K) in two enabled `DH` records. Row 17 is the printed `(933.0) (M.P.)` marker; it has no measured enthalpy. Deviations from the smoothed curves are preserved in the CSV, including the internally inconsistent −4 cal/mol and −0.01% at 727.5 K. They are not uncertainties. |
+| [Table IV](McDonald1967-table-IV.csv), p. 117 | Nine solid and nine liquid smoothed \(H\) and \(C_p\) values archived by phase and property (disabled `DH` and `CPM_SMOOTHED` records). Both sides of 933 K are retained. For solid Al, the author took rough 50 K averages from a curve drawn by eye through the drops, then smoothed the \(C_p\) with older data [4, 6, 11] and integrated a 20 K grid. Fig. 1 is that same smoothed \(C_p\) curve. |
 | [Table V](McDonald1967-table-V.csv), p. 117 | Eleven literature quotations and one fusion estimate from this work. The literature rows are transcription/citation leads; their original temperatures, methods and input overlap have not been verified. Only the author's estimate has a JSON record here, disabled as a reduction of Tables III–IV. |
 
 The author fitted the liquid Table III drops by least squares:
@@ -80,12 +80,14 @@ one evaluation.
 Use \(H_\mathrm{phase}(T,P)-H_\mathrm{FCC}(298.15\,\mathrm K,P)\) for both
 Table III branches, with matched pressure assumption and per-mole-Al units.
 These drops are independent of the direct \(C_p\) measurements used in the
-Al assessment. They are disabled for **generic loading**: the installed
-ESPEI fixed-configuration likelihood does not select `HM_INCREMENT`, and
-its `HM_FORM` subtracts the database reference phase at the observation
-temperature rather than at fixed 298.15 K. For pure FCC Al that same-phase
-subtraction would erase the sensible heat. An explicit consumer can read
-the archived records and compute the difference from two model evaluations.
+Al assessment. ESPEI's dataset loader preserves `DH`,
+`source.reference_phase` (`FCC_A1`) and `source.reference_temperature_K`
+(`298.15`) for both enabled records. A reference-aware consumer computes
+the difference from two model evaluations. The stock ESPEI
+fixed-configuration likelihood does not evaluate `DH`. The
+same-phase unary trial reader can use the FCC branch with a matching
+reference temperature; the liquid branch requires explicit cross-phase
+evaluation against FCC Al.
 
 For a solid check, use the candidate's solid enthalpy difference or
 \(\int_{298.15\,\mathrm K}^T C_{p,\mathrm{FCC}}\,dT'\). For a liquid
@@ -124,5 +126,7 @@ tabulated temperatures, values, deviations and uncertainty cells with the
 positioned PDF text, correcting text-extraction artifacts against the
 rendered pages. Checked JSON row selections and all 99 converted values
 against the transcriptions and verified the Table IV fusion difference.
-The loader returns zero of the nine new records by default and all nine
-with disabled records included. `espei --check-datasets datasets` passes.
+The loader returns the two measured Al `DH` records by default and all
+nine McDonald records with disabled records included. Both enabled records
+retain their explicit reference fields. `espei --check-datasets datasets`
+passes.

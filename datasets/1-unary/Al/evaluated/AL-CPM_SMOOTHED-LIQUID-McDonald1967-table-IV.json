@@ -21,6 +21,6 @@
     "basis": "Printed cal/(mol Al K) multiplied by 4.184 J/cal (thermochemical calorie assumed).",
     "pressure": "101325 Pa is nominal.",
     "parent_table": "III",
-    "regression_record": "AL-HM_INCREMENT-LIQUID-McDonald1967-table-IV.json"
+    "regression_record": "AL-DH-LIQUID-McDonald1967-table-IV.json"
   }
 }

@@ -86,6 +86,12 @@ existing records, or revise an approved assessment's input selection.
   operating, and measurement conditions. Preserve the source pressure (e.g.
   1 bar); if an assessment encodes unreported pressure as nominal 101325 Pa,
   label it and do not infer pressure dependence or apply a correction.
+- Encode unary drop enthalpy increments as `DH` with explicit
+  `source.reference_phase` and `source.reference_temperature_K`. Record the
+  source's actual reference, commonly the stable solid at 298.15 K, even
+  if the observed phase is different. Keep `DH-INITIAL-FINAL` for
+  same-temperature interphase differences. Loading preserves the metadata;
+  comparison or fitting consumers must apply the stated reference.
 - State and check conversions explicitly, especially mass fraction vs mole
   fraction vs sublattice occupancy, cal vs J, and moles of formula units vs
   moles of atoms. For Fe₃C use `FE:C` (3:1) and one division by four for

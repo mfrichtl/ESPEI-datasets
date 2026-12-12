@@ -4,7 +4,7 @@
   "phases": ["FCC_A1"],
   "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
   "conditions": {"P": 101325, "T": [298.15, 300, 400, 500, 600, 700, 800, 900, 933]},
-  "output": "HM_INCREMENT",
+  "output": "DH",
   "values": [[[0], [46.024], [2556.424], [5196.528], [7949.6], [10819.824], [13819.752], [17007.96], [18108.352]]],
   "reference": "McDonald (1967), Table IV, smoothed solid Al enthalpy",
   "bibtex": "McDonald1967Al",
