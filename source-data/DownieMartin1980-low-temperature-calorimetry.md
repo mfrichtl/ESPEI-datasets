@@ -34,9 +34,9 @@ values without inventing pulse intervals or converting to ITS-90.
   `CPM` observations, 7.152–294.155 K, in J/(mol Al·K) with no rescaling.
   The ordered `FCC_A1` configuration is `AL:VA` on 1:1 sites: the second
   sublattice is empty, so there is one mole of Al per mole of this
-  endmember formula. The installed ESPEI thermochemical likelihood
-  filters below 298.15 K and uses none of this series. Use the validated
-  `CPM` file in the low-temperature Cp workflow when the assessment is ready.
+  endmember formula. Use the validated `CPM` file directly in libreCalphad
+  at the printed temperatures. The ESPEI thermochemical filter excludes
+  sub-298.15 K data, so ESPEI fit selection is not a Cp coverage check.
 - **[Table 2](DownieMartin1980-table-2.csv), same page:** 36 rows from 5 to
   300 K, stored as three disabled series: smoothed \(C_p\), standard
   molar \(S^\circ(T)\), and \([H^\circ(T)-H^\circ(0)]/T\), all on the

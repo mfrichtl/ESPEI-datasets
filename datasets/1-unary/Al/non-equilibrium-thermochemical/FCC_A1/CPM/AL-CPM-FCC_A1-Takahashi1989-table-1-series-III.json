@@ -1,0 +1,38 @@
+{
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [334.55, 357.44, 377.36, 397.99, 416.65, 449.76, 502.76, 516.44, 530.03, 545.46, 561.72, 585.31, 610.77,
+          632.81, 660.02]
+  },
+  "output": "CPM",
+  "values": [[
+    [24.53], [24.78], [25.13], [25.33], [25.56], [25.92], [26.54], [26.82], [26.84], [27.13], [27.17], [27.58],
+    [27.86], [28.13], [28.53]
+  ]],
+  "reference": "Takahashi, Azumi and Sekine (1989), Table 1, Series III",
+  "bibtex": "TakahashiAzumiSekine1989Al",
+  "comments": "Experimental laser-flash Cp as printed. All five series share one specimen and room-temperature alumina calibration; preserve repeats and joint lineage. P is nominal. VA denotes the empty interstitial sublattice.",
+  "source": {
+    "locator": "Table 1, Series III, printed p. 135 (PDF p. 3), column pair 3",
+    "transcription": "source-data/Takahashi1989-table-1.csv",
+    "audit": "source-data/Takahashi1989-aluminum-calorimetry.md",
+    "snapshot_sha256": "809facd8c293b6e61f50a871642307d2d2c634d6461e46e3f88dde9a45800579",
+    "units": "J/(mol Al K)",
+    "molar_mass_g_per_mol_Al": 26.981539,
+    "temperature_scale": null,
+    "measurement_pressure_Pa": null,
+    "lineage": "Takahashi1989-annealed-Sumitomo-Al-disc",
+    "series": "III",
+    "method": "Laser-flash calorimetry",
+    "specimen": "99.999% Sumitomo Al disc, 0.6081 g, annealed 4 h at 880 K in vacuo",
+    "interseries_reproducibility_percent": 1.5,
+    "pointwise_uncertainty_reported": false
+  }
+}

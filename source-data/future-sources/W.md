@@ -1,6 +1,6 @@
 # W — source checklist
 
-- [ ] [Schmidt–Vollmer–Kohlhaas (1970)](https://doi.org/10.1515/zna-1970-8-914) — located through the [Al calorimetry audit](Al.md#primary-calorimetry-and-melting). Recover the primary high-temperature W measurements and separate authors' reductions from observations; trace possible overlap with other Kohlhaas-group work.
+- [ ] [Schmidt–Vollmer–Kohlhaas (1970)](https://doi.org/10.1515/zna-1970-8-914) — [Takahashi ref. 13](../Takahashi1989-aluminum-calorimetry.md#citation-audit) and the [Al checklist](Al.md#primary-calorimetry-and-melting). Publisher requests have not returned the text. Recover the primary high-temperature W measurements and separate authors' reductions from observations; trace possible overlap with other Kohlhaas-group work.
 
 - [ ] [Maier–Peo–Saile–Schaefer–Seeger (1979), *Philos. Mag. A* **40**, 701–728](https://doi.org/10.1080/01418617908234869) — primary high-temperature positron study cited by [De Schepper, Appendix A, ref. 45](../DeSchepper1983-iron-vacancies.md#citation-and-overlap-audit). Recover W signal and reduction; the repeated trapping prefactor does not independently measure formation entropy.
 

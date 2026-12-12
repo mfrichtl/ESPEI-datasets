@@ -4,6 +4,8 @@
 
 ## Open
 
+- [ ] [Takahashi–Westrum (1970)](https://doi.org/10.1016/0021-9614(70)90028-5) — [Takahashi (1989) ref. 9](../Takahashi1989-aluminum-calorimetry.md#citation-audit), misdated 1979 in print. Recover primary glassy-carbon calorimetry and the addenda correction applied to the [Al](Al.md) room-temperature calibration. Glassy carbon is not graphite.
+- [ ] [Kadokura–Yokokawa–Takahashi (1977)](https://doi.org/10.11311/jscta1974.4.52) — [Takahashi (1989) ref. 10](../Takahashi1989-aluminum-calorimetry.md#citation-audit), [Al](Al.md) addenda source. Trace Apiezon-N separately from Apiezon-T and silicone grease; the mixtures are not unary C observations.
 - [ ] JANAF (1971) graphite/CH₄/H₂ and high-temperature graphite/CO/CO₂ — [Ohtani (1984), Eqs. (17)–(18)](../Ohtani1984-C-Fe-Co-Ni.md#model-and-calibration-transcription) use this edition, as does Bradley for CO/CO₂. Verify the relevant tabulations, approximation ranges and reference pressure independently before using the equations as alternate reductions or to address the 1400 °C hold.
 
 - [ ] [Coughlin (1954), Bureau of Mines Bulletin 542](https://digital.library.unt.edu/ark:/67531/metadc12702/) — Ban-ya 1969 [6] / [1970 [4]](../Banya1970-austenite.md#citation-and-overlap-audit), a secondary source behind the graphite–CO/CO₂ reference; trace the evaluated values and identify any independent coverage above 1600 K.

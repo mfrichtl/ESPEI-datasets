@@ -1,9 +1,11 @@
 # Al–O — source checklist
 
 - [x] [Downie–Martin (1980), Fig. 1](../DownieMartin1980-low-temperature-calorimetry.md#calibration-figures-and-overlap) — archived 24 disabled residuals for the NBS Calorimetry Conference corundum sample, per mole Al₂O₃. No absolute \(C_p\) observations are printed.
+- [ ] [Takahashi et al. (1979), laser-flash calorimetry I](https://doi.org/10.1016/0021-9614(79)90058-2) — [Takahashi (1989) ref. 8](../Takahashi1989-aluminum-calorimetry.md#citation-audit). Recover the primary α-Al₂O₃ tests and distinguish them from the adopted reference function. Verify whether the calibration material is shared with the later [Al](Al.md) runs.
+- [ ] [Brooks–Stansbury (1974)](https://doi.org/10.1179/cmq.1974.13.2.345) — Takahashi [1], source guide to the calorimetry standards and separate [Al](Al.md) comparison. Trace the reported alumina agreement and distinguish observations from the adopted NBS functions.
 - [ ] [Furukawa et al. (1956)](https://doi.org/10.6028/jres.057.008) — Downie–Martin [14], primary Calorimetry Conference α-Al₂O₃ calorimetry, 0–1200 K study. Recover measured ranges and specimen; separate their recommended functions and overlaps with the later SRM 720 assessment.
 - [ ] [Ditmars–Douglas (1971)](https://doi.org/10.6028/jres.075A.031) — Downie–Martin [15], Fig. 1 baseline with IPTS-68 correction. Primary drop enthalpy plus evaluation. Trace SRM 720 and Calorimetry Conference measurements and separate reuse of Furukawa's low-temperature data.
-- [ ] [Leadbetter (1968), Part I](https://doi.org/10.1088/0022-3719/1/6/304) — Downie–Martin [22], primary adiabatic Al₂O₃ calorimetry as well as [Al](Al.md) and [Pb](Pb.md). Verify the alumina specimen and independence from NBS calibration functions.
+- [ ] [Leadbetter (1968), Part I](https://doi.org/10.1088/0022-3719/1/6/304) — Downie–Martin [22] and Takahashi [11], primary adiabatic Al₂O₃ calorimetry as well as [Al](Al.md) and [Pb](Pb.md). Verify the alumina specimen and independence from NBS calibration functions.
 
 - [ ] [NBS Circular 539 **9** (1960), p. 3](https://doi.org/10.6028/NBS.CIRC.539v9) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [7], corundum calibration source for the neutron wavelength (cited as 1959). Verify the reference specimen/temperature and relationship to the certified powder; Onink reports no new alumina lattice measurement.
 

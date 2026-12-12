@@ -1,0 +1,44 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [80, 100, 150, 200, 298.15, 300, 350, 400, 450, 500, 550, 600, 650, 700, 750, 800, 850, 880]
+  },
+  "output": "CPM",
+  "values": [[
+    [9.91], [13.11], [18.47], [21.35], [24.05], [24.08], [24.77], [25.44], [25.98], [26.53], [27.12], [27.71],
+    [28.27], [28.81], [29.39], [30.13], [31.20], [32.00]
+  ]],
+  "reference": "Takahashi, Azumi and Sekine (1989), Table 2, smoothed Cp",
+  "bibtex": "TakahashiAzumiSekine1989Al",
+  "comments": "Comparison only; Table 2 and Eq. (1) share the Table 1 observations. Table 2 is preserved as printed, not recalculated from the equation. Smoothing above 350 K was graphical. P is nominal.",
+  "source": {
+    "locator": "Table 2, printed p. 137 (PDF p. 5), column pairs 1–2",
+    "transcription": "source-data/Takahashi1989-table-2.csv",
+    "audit": "source-data/Takahashi1989-aluminum-calorimetry.md",
+    "snapshot_sha256": "809facd8c293b6e61f50a871642307d2d2c634d6461e46e3f88dde9a45800579",
+    "units": "J/(mol Al K)",
+    "molar_mass_g_per_mol_Al": 26.981539,
+    "temperature_scale": null,
+    "measurement_pressure_Pa": null,
+    "lineage": "Takahashi1989-annealed-Sumitomo-Al-disc",
+    "equation_1": {
+      "locator": "printed p. 134 (PDF p. 2)",
+      "expression": "Cp = 21.18 + 24.45*x - 30.17*x^2 - 0.1791*x^(-2) + 0.007654*x^(-3)",
+      "x": "T / (1000 K)",
+      "valid_T_K": [
+        80,
+        350
+      ],
+      "units": "J/(mol Al K)",
+      "evidence": "Regression of Table 1; analytic comparison only."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [504.61, 505.68, 506.77, 551.10, 552.07, 624.38, 625.39, 653.11, 654.12, 655.09, 680.95, 681.78, 682.69,
+          710.90, 711.55, 712.73, 741.11, 743.12, 743.99, 771.38, 772.27, 773.12, 801.45, 801.67, 802.43, 825.18,
+          826.09, 826.76, 850.29, 850.57, 851.43, 873.13, 874.04]
+  },
+  "output": "CPM",
+  "values": [[
+    [26.45], [26.49], [26.71], [27.03], [27.22], [28.07], [28.06], [28.22], [28.30], [28.34], [28.54], [28.55],
+    [28.61], [28.89], [28.88], [28.94], [29.41], [29.30], [29.39], [29.71], [29.67], [29.74], [30.12], [30.04],
+    [30.30], [30.64], [30.73], [30.58], [31.04], [31.22], [31.19], [31.79], [32.09]
+  ]],
+  "reference": "Takahashi, Azumi and Sekine (1989), Table 1, Series V",
+  "bibtex": "TakahashiAzumiSekine1989Al",
+  "comments": "Experimental laser-flash Cp as printed. All five series share one specimen and room-temperature alumina calibration; preserve repeats and joint lineage. P is nominal. VA denotes the empty interstitial sublattice.",
+  "source": {
+    "locator": "Table 1, Series V, printed p. 136 (PDF p. 4), column pairs 2–3",
+    "transcription": "source-data/Takahashi1989-table-1.csv",
+    "audit": "source-data/Takahashi1989-aluminum-calorimetry.md",
+    "snapshot_sha256": "809facd8c293b6e61f50a871642307d2d2c634d6461e46e3f88dde9a45800579",
+    "units": "J/(mol Al K)",
+    "molar_mass_g_per_mol_Al": 26.981539,
+    "temperature_scale": null,
+    "measurement_pressure_Pa": null,
+    "lineage": "Takahashi1989-annealed-Sumitomo-Al-disc",
+    "series": "V",
+    "method": "Laser-flash calorimetry",
+    "specimen": "99.999% Sumitomo Al disc, 0.6081 g, annealed 4 h at 880 K in vacuo",
+    "interseries_reproducibility_percent": 1.5,
+    "pointwise_uncertainty_reported": false
+  }
+}

@@ -125,6 +125,12 @@ existing records, or revise an approved assessment's input selection.
   evaluates the converted records with the intended system, phases and
   reference. A successful JSON load alone is not enough. Keep alternate
   reductions of the same measurement from contributing twice.
+- Experimental `CPM` for LC-steels is fitted directly with libreCalphad. For
+  these records, validate the source, JSON, and direct-fit inputs. Do not
+  check ESPEI parameter generation or likelihood selection for Cp coverage:
+  its thermochemical temperature filter excludes rows below 298.15 K. Keep
+  eligible low-temperature observations at their reported temperatures;
+  do not disable, shift, or relabel them to satisfy ESPEI.
 - When conversion is blocked or deferred, identify the affected systems,
   required model coverage or source inputs, and the conversion to use
   once they are available. Preserve unresolved assays and reference
@@ -170,9 +176,8 @@ existing records, or revise an approved assessment's input selection.
   order, shapes, units, conversions, flags, exact configurations and
   bibliographic links independently. Load the new records both with and
   without disabled datasets, then run `espei --check-datasets datasets`.
-  Passing validation does not establish scientific eligibility or that a
-  fitter uses a row (for example, the installed ESPEI thermochemical fitter
-  filters below 298.15 K).
+  These are structural checks; passing them does not establish scientific
+  eligibility or that a fitter uses a row.
 - Preserve the existing `disabled` flags and approved selections unless
   a selection change is explicitly requested. Keep transcriptions,
   source-derived JSON, and standalone source audits separate from
