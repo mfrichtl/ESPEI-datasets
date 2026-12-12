@@ -65,3 +65,16 @@ confirms that NBS Report 6484 used the 1941 single-crystal measurements
 and Kok–Keesom in its Al evaluation. Neither the 1941 table on its
 298.1 K scale nor the 1959 evaluation reproduces all three Wagman
 room-temperature values. The exact reduction for row 1 remains unresolved.
+
+## Neutral monatomic aluminum
+
+Table 29(1), row 2 (`Al`, `g`), is neutral monatomic gas, separate from
+the immediately following Al ion rows and row 15 Al₂. The five disabled
+[`P207R02` records](../datasets/1-unary/Al/non-equilibrium-thermochemical/Wagman1968/)
+remain on `WAGMAN_GAS_P207R02`; one mole of formula is one mole of Al
+atoms. `DH` references the same gas at 0 K, while `HM_FORM` and
+`GM_FORM` reference crystalline Al at the tabulated temperature.
+Wagman's ideal gas at unit fugacity and the nominal 101325 Pa indexing
+condition should be kept explicit when comparing against 1-bar values.
+See the [neutral gas source audit](Al-gas-spectroscopy-and-thermochemistry.md)
+for the separate CODATA, JANAF, and spectroscopic records.

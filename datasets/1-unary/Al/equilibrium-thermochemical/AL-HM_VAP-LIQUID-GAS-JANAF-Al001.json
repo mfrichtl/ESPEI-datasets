@@ -1,0 +1,41 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "LIQUID",
+    "GAS"
+  ],
+  "conditions": {
+    "P": 100000,
+    "T": [
+      2790.812
+    ],
+    "X_AL": [
+      1.0
+    ]
+  },
+  "output": "HM_VAP",
+  "values": [
+    [
+      [
+        294002.0
+      ]
+    ]
+  ],
+  "units": "J/mol Al",
+  "basis": "per mole of Al atoms",
+  "source_note": "source-data/Al-gas-spectroscopy-and-thermochemistry.md",
+  "reported_uncertainty": null,
+  "reference": "NIST–JANAF Al-001, June 1983 evaluation (1 bar)",
+  "bibtex": "Chase_1998_NISTJAN-Thermoc-Tables",
+  "source_url": "https://janaf.nist.gov/tables/Al-001.html",
+  "source_snapshot_sha256": "b363e922cad190fe9293a602e0dcb698b3859cf57a66f9c44cf6f8c3d5a57ce6",
+  "transcription": "source-data/JANAF-Al-001-boiling.tsv",
+  "source": {
+    "reaction": "Al(l) → Al(g)",
+    "reference_phase": "LIQUID"
+  },
+  "comments": "Evaluated 1-bar coexistence. GM_VAP uses the stated transition; HM_VAP subtracts the two enthalpies on the common Al1(ref) baseline. Al-005 shares the gas branch; neither record is a separate measured anchor."
+}

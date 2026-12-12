@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "GAS"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ]
+  },
+  "output": "LEVEL_WAVENUMBER",
+  "values": [
+    [
+      [
+        112.06495
+      ]
+    ]
+  ],
+  "units": "cm^-1",
+  "basis": "per neutral Al atom, excitation wavenumber above the ground level",
+  "source_note": "source-data/Al-gas-spectroscopy-and-thermochemistry.md",
+  "reported_uncertainty": [
+    6e-05
+  ],
+  "reference": "Brown and Evenson (1999), printed p. 956 (PDF p. 1), abstract",
+  "bibtex": "BrownEvenson1999AlI",
+  "source_url": "https://tf.nist.gov/general/pdf/1352.pdf",
+  "source_snapshot_sha256": "69c347817d308a2ba0b2bbc48c2cb7863269a09c343d0a5486d4ea4969ae3074",
+  "J": [
+    1.5
+  ],
+  "reference_J": 0.5,
+  "isotope_mass_number": 27,
+  "asd_rows": [
+    2
+  ],
+  "comments": "Measured ground-term fine-structure interval, 112.06495(6) cm^-1. An alternative to ASD row 2, not an additive level. T=0 and P=101325 Pa are archive indices.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL"
+      ]
+    ]
+  }
+}

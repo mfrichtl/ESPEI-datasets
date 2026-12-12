@@ -1,0 +1,242 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "GAS"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "output": "LEVEL_WAVENUMBER",
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        112.061
+      ],
+      [
+        25347.756
+      ],
+      [
+        29020.41
+      ],
+      [
+        29066.96
+      ],
+      [
+        29142.78
+      ],
+      [
+        32435.453
+      ],
+      [
+        32436.796
+      ],
+      [
+        32949.807
+      ],
+      [
+        32965.639
+      ],
+      [
+        37689.407
+      ],
+      [
+        38929.413
+      ],
+      [
+        38933.968
+      ],
+      [
+        40271.978
+      ],
+      [
+        40277.883
+      ],
+      [
+        41319.39
+      ],
+      [
+        41319.398
+      ],
+      [
+        42144.411
+      ],
+      [
+        42233.742
+      ],
+      [
+        42237.783
+      ],
+      [
+        43335.024
+      ],
+      [
+        43337.889
+      ],
+      [
+        43831.101
+      ],
+      [
+        43831.105
+      ],
+      [
+        43875.749
+      ],
+      [
+        43875.749
+      ],
+      [
+        44166.398
+      ],
+      [
+        44168.847
+      ]
+    ]
+  ],
+  "units": "cm^-1",
+  "basis": "per neutral Al atom, excitation wavenumber above the ground level",
+  "source_note": "source-data/Al-gas-spectroscopy-and-thermochemistry.md",
+  "reported_uncertainty": null,
+  "reference": "NIST Handbook, Energy Levels of Neutral Aluminum (Al I)",
+  "bibtex": "NISTHandbook_AlI",
+  "source_url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/aluminumtable5.htm",
+  "source_snapshot_sha256": "67a6ea371cd0f43bdc6a9bddab799fc2a9d21b30c4d04b080409609a0ac163fe",
+  "transcription": "source-data/AlI-NIST-Handbook.csv",
+  "J": [
+    0.5,
+    1.5,
+    0.5,
+    0.5,
+    1.5,
+    2.5,
+    1.5,
+    2.5,
+    0.5,
+    1.5,
+    0.5,
+    1.5,
+    2.5,
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    0.5,
+    1.5,
+    2.5,
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    3.5,
+    4.5,
+    1.5,
+    2.5
+  ],
+  "handbook_rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    25,
+    26,
+    27
+  ],
+  "asd_rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "comments": "Fixed-input comparison subset of ASD; do not pool the lists. The joint 5g row specifies two J levels at the same printed energy. T=0 and P=101325 Pa are archive indices, not spectroscopic conditions.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL"
+      ]
+    ]
+  }
+}

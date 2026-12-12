@@ -61,6 +61,17 @@ determinations remain priorities.
 - [ ] [He et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102250) — third-generation unary Al and [C](C.md) assessment in [Al–C](Al-C.md). Recover published phase definitions and parameter functions; compare with SGTE in compatible Gibbs references. The [ORCHID TDB listing](https://data.orchid-project.org/systems/AL-C.md#calculated-phase-diagrams) provides a candidate transcription to verify.
 - [ ] [Kozyrev–Gordeev (2022)](https://doi.org/10.3390/met12081346) — secondary pressure/volume source guide and Tait EoS comparison. Section 3.1 largely uses evaluated thermochemistry; §3.3 lists primary liquid density sources. Keep modeled compression and the fitted melting curve separate from atmospheric calorimetry.
 
+### Neutral atomic gas and vapor
+
+- [x] [Wagman (1968), neutral Al row](../Wagman1968.md#neutral-monatomic-aluminum) — evaluated historical source; the five existing disabled `P207R02` records are unchanged.
+- [x] [NIST Handbook and ASD v5.12](../Al-gas-spectroscopy-and-thermochemistry.md#spectroscopic-inputs) — 28 Handbook levels crosswalked to 114 ASD bound levels; fixed-input alternatives, with estimates flagged and ionization limits and higher assignments archived outside the bound-level JSON.
+- [x] [Brown–Evenson (1999)](../Al-gas-spectroscopy-and-thermochemistry.md#spectroscopic-inputs) — Handbook note `BE99`; primary ground-term interval by laser magnetic resonance, archived as an alternate value for the same second level.
+- [x] [CODATA Key Values, elemental Al](../Al-gas-spectroscopy-and-thermochemistry.md#evaluated-1-bar-references) — 1-bar evaluated atomization and thermal anchors for atomic gas and FCC Al. NIST WebBook CODATA values are duplicates.
+- [x] [JANAF Al-005 and Al-001 boiling rows](../Al-gas-spectroscopy-and-thermochemistry.md#evaluated-1-bar-references) — 1-bar evaluated atomic gas table and shared liquid–gas coexistence. The separate condensed Al-002 and Al-003 tables remain open above.
+- [ ] Eriksson–Isberg (1963), *Ark. Fys.* **23**, 527–542 — source of Al I line identifications and earlier ground fine structure, cited by Martin–Zalubas and Brown–Evenson [10]. Recover the original table and distinguish directly observed transitions from inferred energies.
+- [ ] [Kaufman–Martin (1991)](https://doi.org/10.1063/1.555895) — Handbook `KM91b` source guide. Trace which neutral levels and limits changed relative to Martin–Zalubas, and keep the ionic classifications separate.
+- [ ] [Alcock–Itkin–Horrigan (1984)](https://ui.adsabs.harvard.edu/abs/1984CaMQ...23..309A/abstract) and [Desai (1987)](https://doi.org/10.1007/BF00503647) — evaluated vapor-pressure guides. Recover the original pure-Al observations, methods and pressure/species conventions before comparing liquid–gas equilibrium; do not treat the correlations and their source observations as independent.
+
 ### Volume sources cited by Leitner
 
 - [ ] [Peng et al. (2015)](https://doi.org/10.1103/PhysRevB.92.184201) — [Leitner ref. 22](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary pure-liquid Al density lead. Trace the original observations separately from its fits, simulations, and [Al–Au](Al-Au.md) measurements.

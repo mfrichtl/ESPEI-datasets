@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "GAS"
+  ],
+  "conditions": {
+    "P": 100000,
+    "T": [
+      298.15
+    ]
+  },
+  "output": "SM",
+  "values": [
+    [
+      [
+        164.554
+      ]
+    ]
+  ],
+  "units": "J/(mol Al K)",
+  "basis": "per mole of Al atoms",
+  "source_note": "source-data/Al-gas-spectroscopy-and-thermochemistry.md",
+  "reported_uncertainty": [
+    0.004
+  ],
+  "reference": "CODATA Key Values for Thermodynamics (1989), elemental Al rows",
+  "bibtex": "Cox_1989_CODATA_key_values_for",
+  "source_url": "https://codata.info/resources/databases/key1.html",
+  "source_snapshot_sha256": "88049de2c7700bf44d233dacee019ac70c9b46ad280596270ebb3d5d0235d460",
+  "transcription": "source-data/CODATA-Al.tsv",
+  "comments": "Evaluated CODATA key value, with the published uncertainty limit in the same units as the ordinate; no confidence factor assigned.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL"
+      ]
+    ]
+  }
+}
