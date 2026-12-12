@@ -1,5 +1,9 @@
 # Al–O — source checklist
 
+- [ ] [McDonald–Stull (1961), AZ-80](https://doi.org/10.1021/je60011a039) — [McDonald Al ref. 12](../McDonald1967-aluminum-drop-calorimetry.md#citation-and-overlap-audit), Ditmars–Douglas [54]. Recover the alumina apparatus check separately from [AZ-80 alloy](Al-Mg-Zn.md) drops.
+- [ ] [McDonald–Stull (1961), BN](https://doi.org/10.1021/j100827a518) — McDonald Al [13], Ditmars–Douglas [55]. Recover the alumina comparison and check whether the same runs were used for AZ-80; the [BN](B-N.md) calorimetry is a separate material.
+- [ ] [McDonald (1967), Mg](https://doi.org/10.1021/je60032a041) — Ditmars–Douglas [27], later alumina check above 500 °C with changed containers. Recover its observations and capsule treatment separately from [pure Mg](Mg.md) and the 1961 alumina comparisons.
+
 - [x] [Downie–Martin (1980), Fig. 1](../DownieMartin1980-low-temperature-calorimetry.md#calibration-figures-and-overlap) — archived 24 disabled residuals for the NBS Calorimetry Conference corundum sample, per mole Al₂O₃. No absolute \(C_p\) observations are printed.
 - [ ] [Takahashi et al. (1979), laser-flash calorimetry I](https://doi.org/10.1016/0021-9614(79)90058-2) — [Takahashi (1989) ref. 8](../Takahashi1989-aluminum-calorimetry.md#citation-audit). Recover the primary α-Al₂O₃ tests and distinguish them from the adopted reference function. Verify whether the calibration material is shared with the later [Al](Al.md) runs.
 - [ ] [Brooks–Stansbury (1974)](https://doi.org/10.1179/cmq.1974.13.2.345) — Takahashi [1], source guide to the calorimetry standards and separate [Al](Al.md) comparison. Trace the reported alumina agreement and distinguish observations from the adopted NBS functions.

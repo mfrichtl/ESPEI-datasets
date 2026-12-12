@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["B", "TI"],
+  "phases": ["TIB2_CRUCIBLE_SPECIMEN"],
+  "conditions": {"P": 101325, "T": [298.15, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800], "X_B": [0.6666666666666666]},
+  "output": "CRUCIBLE_HM_INCREMENT",
+  "values": [[[0], [81.46248], [5062.64], [10911.872], [17371.968], [24229.544], [31346.528], [38630.872], [46044.92], [53555.2], [61128.24], [68747.304], [76450.048], [84207.184], [92068.92], [99972.496], [107980.672]]],
+  "reference": "McDonald (1967), Table II, smoothed empty crucible enthalpy",
+  "bibtex": "McDonald1967Al",
+  "comments": "Disabled: smoothing of the impure crucible drops in Table I, without a pure-TiB2 correction or a native endmember mapping.",
+  "source": {
+    "doi": "10.1021/je60032a037",
+    "locator": "Table II, printed p. 116 (PDF p. 2)",
+    "transcription": "source-data/McDonald1967-table-II.csv",
+    "table_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    "audit": "source-data/McDonald1967-aluminum-drop-calorimetry.md",
+    "snapshot_sha256": "d9a9e987bde6806c9ffad676dce099aadc2698e509983e3a462b9c84b02938df",
+    "data_kind": "author_smoothing",
+    "units": "J per source mole of crucible",
+    "source_molar_mass_g_per_mol": 69.54,
+    "basis": "One source mole represents 69.54 g of the as-tested crucible. Printed cal/source mole multiplied by 4.184 J/cal (thermochemical calorie assumed).",
+    "temperature_scale": "Printed K retained; drop thermometry unverified.",
+    "pressure": "101325 Pa is nominal.",
+    "reference_temperature_K": 298.15,
+    "reference_material": "Same as-tested empty TiB2 crucible specimen.",
+    "composition_axis": "Nominal TiB2 formula used only as a loader index; actual bulk X_B is unresolved.",
+    "parent_table": "I"
+  }
+}

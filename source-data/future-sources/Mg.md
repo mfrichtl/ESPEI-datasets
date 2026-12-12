@@ -1,5 +1,6 @@
 # Mg — source checklist
 
+- [ ] [McDonald (1967)](https://doi.org/10.1021/je60032a041) — Ditmars–Douglas [27], separate pure Mg drop enthalpy at 404–1300 K. Recover the capsule comparisons and distinguish [AZ-80](Al-Mg-Zn.md) and [alumina](Al-O.md) evidence.
 - [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Mg calorimetry. Recover heat content, Cp reduction and phase separately from [Al](Al.md).
 - [ ] [Hallstedt (2007)](https://doi.org/10.1016/j.calphad.2006.10.006) — Bigdeli [82], assessed Mg solid/liquid volume; trace primary expansivity and density sources separately from [Al](Al.md).
 

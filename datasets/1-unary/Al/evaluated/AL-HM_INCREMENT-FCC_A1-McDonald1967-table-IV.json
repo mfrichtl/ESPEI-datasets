@@ -1,0 +1,27 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 101325, "T": [298.15, 300, 400, 500, 600, 700, 800, 900, 933]},
+  "output": "HM_INCREMENT",
+  "values": [[[0], [46.024], [2556.424], [5196.528], [7949.6], [10819.824], [13819.752], [17007.96], [18108.352]]],
+  "reference": "McDonald (1967), Table IV, smoothed solid Al enthalpy",
+  "bibtex": "McDonald1967Al",
+  "comments": "Disabled: integration of author-smoothed heat capacity derived from the Table III drops and older calorimetry.",
+  "source": {
+    "doi": "10.1021/je60032a037",
+    "locator": "Table IV, printed p. 117 (PDF p. 3), crystalline branch",
+    "transcription": "source-data/McDonald1967-table-IV.csv",
+    "table_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "audit": "source-data/McDonald1967-aluminum-drop-calorimetry.md",
+    "snapshot_sha256": "d9a9e987bde6806c9ffad676dce099aadc2698e509983e3a462b9c84b02938df",
+    "data_kind": "author_smoothing",
+    "units": "J/mol Al",
+    "basis": "Printed cal/mol Al multiplied by 4.184 J/cal (thermochemical calorie assumed).",
+    "pressure": "101325 Pa is nominal.",
+    "reference_temperature_K": 298.15,
+    "reference_phase": "FCC_A1",
+    "parent_table": "III"
+  }
+}

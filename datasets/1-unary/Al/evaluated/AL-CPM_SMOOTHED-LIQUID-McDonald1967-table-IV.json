@@ -1,0 +1,26 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"P": 101325, "T": [933, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700]},
+  "output": "CPM_SMOOTHED",
+  "values": [[[31.75656], [31.75656], [31.75656], [31.75656], [31.75656], [31.75656], [31.75656], [31.75656], [31.75656]]],
+  "reference": "McDonald (1967), Table IV, smoothed liquid Al heat capacity",
+  "bibtex": "McDonald1967Al",
+  "comments": "Disabled: the repeated 7.59 cal/(mol Al K) is the rounded slope of the liquid enthalpy regression of Table III, not a series of point measurements.",
+  "source": {
+    "doi": "10.1021/je60032a037",
+    "locator": "Table IV and Results, printed p. 117 (PDF p. 3), liquid branch",
+    "transcription": "source-data/McDonald1967-table-IV.csv",
+    "table_rows": [10, 11, 12, 13, 14, 15, 16, 17, 18],
+    "audit": "source-data/McDonald1967-aluminum-drop-calorimetry.md",
+    "snapshot_sha256": "d9a9e987bde6806c9ffad676dce099aadc2698e509983e3a462b9c84b02938df",
+    "data_kind": "author_regression_slope",
+    "units": "J/(mol Al K)",
+    "basis": "Printed cal/(mol Al K) multiplied by 4.184 J/cal (thermochemical calorie assumed).",
+    "pressure": "101325 Pa is nominal.",
+    "parent_table": "III",
+    "regression_record": "AL-HM_INCREMENT-LIQUID-McDonald1967-table-IV.json"
+  }
+}

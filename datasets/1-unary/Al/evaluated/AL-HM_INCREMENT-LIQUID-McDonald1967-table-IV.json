@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"P": 101325, "T": [933, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700]},
+  "output": "HM_INCREMENT",
+  "values": [[[28819.392], [30944.864], [34120.52], [37296.176], [40471.832], [43643.304], [46818.96], [49994.616], [53170.272]]],
+  "reference": "McDonald (1967), Table IV, smoothed liquid Al enthalpy",
+  "bibtex": "McDonald1967Al",
+  "comments": "Disabled: author regression of Table III liquid drops. Preserve the printed 1700 K extrapolation separately from the stated fit range.",
+  "source": {
+    "doi": "10.1021/je60032a037",
+    "locator": "Table IV and Results, printed p. 117 (PDF p. 3), liquid branch",
+    "transcription": "source-data/McDonald1967-table-IV.csv",
+    "table_rows": [10, 11, 12, 13, 14, 15, 16, 17, 18],
+    "audit": "source-data/McDonald1967-aluminum-drop-calorimetry.md",
+    "snapshot_sha256": "d9a9e987bde6806c9ffad676dce099aadc2698e509983e3a462b9c84b02938df",
+    "data_kind": "author_smoothing",
+    "units": "J/mol Al",
+    "basis": "Printed cal/mol Al multiplied by 4.184 J/cal (thermochemical calorie assumed).",
+    "pressure": "101325 Pa is nominal.",
+    "reference_temperature_K": 298.15,
+    "reference_phase": "FCC_A1",
+    "parent_table": "III",
+    "published_regression": {"temperature_bounds_K": [933, 1650], "slope_cal_per_mol_Al_K": 7.588, "intercept_cal_per_mol_Al": -191.2}
+  }
+}

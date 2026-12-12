@@ -1,0 +1,30 @@
+{
+  "disabled": true,
+  "components": ["B", "TI"],
+  "phases": ["TIB2_CRUCIBLE_SPECIMEN"],
+  "conditions": {"P": 101325, "T": [326.7, 441.8, 445.3, 558.0, 667.8, 757.1, 890.0, 954.7, 970.4, 1072.1, 1155.5, 1246.7, 1305.7, 1320.5, 1385.1, 1457.2, 1544.0, 1642.3, 1765.6], "X_B": [0.6666666666666666]},
+  "output": "CRUCIBLE_HM_INCREMENT",
+  "values": [[[1364.4024], [7401.496], [7623.248], [14572.872], [22032.944], [28208.528], [37999.088], [42488.52], [43839.952], [51768.632], [57827.064], [64513.096], [68839.352], [70165.68], [75274.344], [80943.664], [87629.696], [95922.384], [105336.384]]],
+  "reference": "McDonald (1967), Table I, observed empty crucible enthalpy",
+  "bibtex": "McDonald1967Al",
+  "comments": "Disabled: impure TiB2 crucible specimen, with unresolved impurity correction and no native endmember mapping.",
+  "source": {
+    "doi": "10.1021/je60032a037",
+    "locator": "Table I, printed p. 116 (PDF p. 2)",
+    "transcription": "source-data/McDonald1967-table-I.csv",
+    "table_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    "audit": "source-data/McDonald1967-aluminum-drop-calorimetry.md",
+    "snapshot_sha256": "d9a9e987bde6806c9ffad676dce099aadc2698e509983e3a462b9c84b02938df",
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J per source mole of crucible",
+    "source_molar_mass_g_per_mol": 69.54,
+    "basis": "One source mole represents 69.54 g of the as-tested crucible. Printed cal/source mole multiplied by 4.184 J/cal (thermochemical calorie assumed).",
+    "temperature_scale": "Printed K retained; drop thermometry unverified.",
+    "pressure": "101325 Pa is nominal. About 8 cm Hg of He is the capsule sealing condition; hot pressure unreported.",
+    "reference_temperature_K": 298.15,
+    "reference_material": "Same as-tested empty TiB2 crucible specimen.",
+    "composition_axis": "Nominal TiB2 formula used only as a loader index; actual bulk X_B is unresolved.",
+    "maximum_reported_TiB2_percent": 95.7,
+    "reported_impurities_percent": {"Al": 0.02, "Cr": 3, "Fe": 1.2, "Mo": 0.07, "V": 0.04}
+  }
+}

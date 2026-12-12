@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 101325, "T": [365.8, 426.0, 431.1, 486.7, 528.9, 595.6, 656.8, 727.5, 762.1, 775.6, 777.1, 805.5, 870.7, 895.4, 909.1, 920.8]},
+  "output": "HM_INCREMENT",
+  "values": [[[1593.6856], [3189.8816], [3437.5744], [4757.208], [6104.456], [7748.768], [9627.384], [11614.784], [12510.16], [13125.208], [13016.424], [14020.584], [16179.528], [16593.744], [17212.976], [17844.76]]],
+  "reference": "McDonald (1967), Table III, observed Al drop enthalpy",
+  "bibtex": "McDonald1967Al",
+  "comments": "Independent drop calorimetry. Disabled in generic loading because the ESPEI property likelihood cannot select the fixed 298.15 K FCC enthalpy reference. Use explicitly referenced comparisons; preserve the last BN drop and specimen grouping.",
+  "source": {
+    "doi": "10.1021/je60032a037",
+    "locator": "Table III, printed p. 116 (PDF p. 2)",
+    "transcription": "source-data/McDonald1967-table-III.csv",
+    "table_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+    "audit": "source-data/McDonald1967-aluminum-drop-calorimetry.md",
+    "snapshot_sha256": "d9a9e987bde6806c9ffad676dce099aadc2698e509983e3a462b9c84b02938df",
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J/mol Al",
+    "basis": "Printed cal/mol Al at 26.98 g/mol multiplied by 4.184 J/cal (thermochemical calorie assumed); no molar-mass or reaction correction.",
+    "temperature_scale": "Printed K retained. McDonald assigns the 933 K fusion point to IPTS-48; the drop thermometry is unverified.",
+    "pressure": "101325 Pa is nominal. About 8 cm Hg of He is the capsule sealing condition; hot pressure unreported.",
+    "reference_temperature_K": 298.15,
+    "reference_phase": "FCC_A1",
+    "crucible_by_row": ["BN", "TiB2", "TiB2", "BN", "TiB2", "BN", "TiB2", "BN", "TiB2", "TiB2", "BN", "TiB2", "TiB2", "TiB2", "BN", "BN"],
+    "last_BN_drop_rows": [8]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"P": 101325, "T": [941.4, 998.6, 1011.5, 1081.0, 1097.8, 1208.4, 1244.9, 1384.2, 1512.1, 1647.2]},
+  "output": "HM_INCREMENT",
+  "values": [[[29179.216], [30718.928], [31380.0], [33388.32], [34107.968], [37768.968], [38689.448], [43086.832], [47086.736], [51580.352]]],
+  "reference": "McDonald (1967), Table III, observed Al drop enthalpy",
+  "bibtex": "McDonald1967Al",
+  "comments": "Independent drop calorimetry. Disabled in generic loading because the ESPEI property likelihood cannot select the fixed 298.15 K FCC enthalpy reference. The reference is solid Al even for these liquid drops.",
+  "source": {
+    "doi": "10.1021/je60032a037",
+    "locator": "Table III, printed p. 116 (PDF p. 2)",
+    "transcription": "source-data/McDonald1967-table-III.csv",
+    "table_rows": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27],
+    "audit": "source-data/McDonald1967-aluminum-drop-calorimetry.md",
+    "snapshot_sha256": "d9a9e987bde6806c9ffad676dce099aadc2698e509983e3a462b9c84b02938df",
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J/mol Al",
+    "basis": "Printed cal/mol Al at 26.98 g/mol multiplied by 4.184 J/cal (thermochemical calorie assumed); no molar-mass or reaction correction.",
+    "temperature_scale": "Printed K retained. McDonald assigns the 933 K fusion point to IPTS-48; the drop thermometry is unverified.",
+    "pressure": "101325 Pa is nominal. About 8 cm Hg of He is the capsule sealing condition; hot pressure unreported.",
+    "reference_temperature_K": 298.15,
+    "reference_phase": "FCC_A1",
+    "crucible_by_row": ["BN", "TiB2", "TiB2", "TiB2", "BN", "TiB2", "BN", "BN", "BN", "BN"]
+  }
+}

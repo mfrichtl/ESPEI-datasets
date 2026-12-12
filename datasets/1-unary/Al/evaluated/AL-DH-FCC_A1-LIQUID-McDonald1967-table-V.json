@@ -1,0 +1,30 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 101325, "T": [933]},
+  "output": "DH-FCC_A1-LIQUID",
+  "values": [[[10711.04]]],
+  "reference": "McDonald (1967), Table V, Al fusion extrapolation",
+  "bibtex": "McDonald1967Al",
+  "comments": "Disabled: gap between Table IV branches extrapolated from Table III drops. The published scatter estimate is not a rowwise uncertainty for the drops.",
+  "source": {
+    "doi": "10.1021/je60032a037",
+    "locator": "Table V and Results, printed p. 117 (PDF p. 3), this work",
+    "transcription": "source-data/McDonald1967-table-V.csv",
+    "table_rows": [12],
+    "audit": "source-data/McDonald1967-aluminum-drop-calorimetry.md",
+    "snapshot_sha256": "d9a9e987bde6806c9ffad676dce099aadc2698e509983e3a462b9c84b02938df",
+    "data_kind": "author_extrapolation",
+    "units": "J/mol Al",
+    "basis": "One mole of Al transformed; printed cal/mol multiplied by 4.184 J/cal (thermochemical calorie assumed).",
+    "reaction": "Al(FCC_A1, 933 K) -> Al(LIQUID, 933 K)",
+    "temperature_scale": "Author's IPTS-48 melting point; no conversion applied.",
+    "pressure": "101325 Pa is nominal; hot measurement pressure unreported.",
+    "parent_table": "III",
+    "smoothed_table_IV_rows": [9, 10],
+    "reported_plus_minus_J_per_mol_Al": 209.2,
+    "alternative_excluding_near_melt_upturn_cal_per_mol_Al": 2590
+  }
+}
