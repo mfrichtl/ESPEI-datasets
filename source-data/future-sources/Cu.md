@@ -1,5 +1,7 @@
 # Cu — source checklist
 
+- [ ] [Giauque–Meads (1941)](https://doi.org/10.1021/ja01852a027) — primary 15–300 K heat capacities and derived entropies for Cu and [Al](Al.md#primary-calorimetry-and-melting). Recover the Cu specimen and observations separately, tracing overlap with evaluated reference tables.
+
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Cu dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.
 
 - [ ] [Morris–Zellars (1956)](https://doi.org/10.1007/BF03377824) — [Morris RI 6723 n. 8](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit), precursor apparatus and primary liquid Cu vapor-pressure data. Verify temperatures, pressure basis and reduction of the [Cu–Fe](Cu-Fe.md) activity reference; RI 6723 specifies no Cu drop or freezing-point number.

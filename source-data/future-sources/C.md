@@ -1,5 +1,7 @@
 # C — source checklist
 
+- [ ] [He et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102250) — [Al–C](Al-C.md) assessment revising the unary [Al](Al.md#source-guides-and-model-comparisons) and C references. Trace the graphite/liquid reference and evidence overlap with the installed He–Selleby (2022) model before comparing the two.
+
 ## Open
 
 - [ ] JANAF (1971) graphite/CH₄/H₂ and high-temperature graphite/CO/CO₂ — [Ohtani (1984), Eqs. (17)–(18)](../Ohtani1984-C-Fe-Co-Ni.md#model-and-calibration-transcription) use this edition, as does Bradley for CO/CO₂. Verify the relevant tabulations, approximation ranges and reference pressure independently before using the equations as alternate reductions or to address the 1400 °C hold.
