@@ -34,11 +34,25 @@ def dataset_records(row):
     system_type = SYSTEM_TYPES[len(elements)]
     system = "-".join(elements)
     tag = f"P{int(row['page']):03d}R{int(row['row']):02d}"
+    crystalline_al = (tag, formula, row["state"]) == ("P207R01", "Al", "c")
     phase = f"WAGMAN_{STATES[row['state']]}_{tag}"
     # ESPEI checks components against constituent labels, not elemental
     # decomposition. A placeholder therefore uses the entire formula as one
     # pseudo-component and is not a claim of compatibility with any model.
-    species = formula.upper()
+    configuration = [formula.upper()]
+    site_ratios = [1]
+    phase_context = (
+        "Source-specific single-sublattice placeholder, not an existing CALPHAD phase. "
+        "P is nominal; source state, solvent or concentration are not modeled."
+    )
+    if crystalline_al:
+        phase = "FCC_A1"
+        configuration = ["AL", "VA"]
+        site_ratios = [1, 1]
+        phase_context = (
+            "Wagman's state c maps to stable elemental FCC Al at ambient pressure. "
+            "P is nominal; one mole of formula is one mole of Al atoms."
+        )
     reference = f"Wagman et al. (1968), Table {row['table']}"
     props = {}
     for output, temp, column, factor in COLUMNS:
@@ -77,14 +91,14 @@ def dataset_records(row):
             / "non-equilibrium-thermochemical" / "Wagman1968"
             / f"{system.upper()}-{output}-{tag}-Wagman1968.json"
         )
-        yield path, {
+        record = {
             "disabled": True,
-            "components": [species],
+            "components": configuration,
             "phases": [phase],
             "solver": {
                 "mode": "manual",
-                "sublattice_site_ratios": [1],
-                "sublattice_configurations": [[species]],
+                "sublattice_site_ratios": site_ratios,
+                "sublattice_configurations": [configuration],
             },
             "conditions": {"P": 101325, "T": [temp for temp, _ in points]},
             "output": output,
@@ -94,12 +108,13 @@ def dataset_records(row):
             "author": "OpenAI assistant (table transcription)",
             "wagman1968": metadata,
             "comments": (
-                "Comparison only. Source-specific single-sublattice placeholder, not an "
-                "existing CALPHAD phase. P is nominal; source state, solvent or concentration "
-                f"are not modeled. {convention} Converted thermochemical calories to SI "
+                f"Comparison only. {phase_context} {convention} Converted thermochemical calories to SI "
                 f"({basis}) without formula-unit, atomic-mass, or site-ratio normalization."
             ),
         }
+        if crystalline_al and output == "DH":
+            record["source"] = {"reference_phase": phase, "reference_temperature_K": 0}
+        yield path, record
 
 
 def render(record):

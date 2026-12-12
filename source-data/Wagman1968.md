@@ -25,11 +25,11 @@ source anomalies are preserved with notes, not corrected by inference.
 Run `python source-data/generate_wagman1968.py .` from the repository root to
 create or verify the files, or add `--check` to verify without writing.
 The files are under `datasets/<system size>/<element system>/non-equilibrium-thermochemical/Wagman1968/`.
-They use a source-specific phase per row and a single unit site occupied by
-the whole formula as a pseudo-component. No matching configuration from
-existing datasets was identified for these newly imported rows. The site and
-phase identifiers are placeholders, not assessed CALPHAD models. Polymorphs,
-isotopes, ions, and different solvents and concentrations remain distinct.
+Except for the verified crystalline Al mapping below, the files use a
+source-specific phase per row and a single unit site occupied by the whole
+formula as a pseudo-component. These site and phase identifiers are
+placeholders. Polymorphs, isotopes, ions, and different solvents and
+concentrations remain distinct.
 The system directory reflects the formula, not any separately listed solvent.
 
 All files in this import are disabled. The existing Wagman diamond formation
@@ -42,3 +42,19 @@ conversion is 4184 J/kcal or 4.184 J/cal. `HM_FORM` and `GM_FORM` use the
 source’s formation references; `DH` is the reported 298.15 K minus 0 K
 thermal increment. Blank cells yield no records. The symbolic liquid-HF
 entropy on p. 22 is retained in the CSV but not exported as a number.
+
+## Crystalline aluminum
+
+Table 29(1), printed p. 207 (PDF p. 213), row 1 identifies elemental
+`Al` in state `c`. This is stable FCC Al at ambient pressure over the
+tabulated 0–298.15 K interval; see the solid-Al phase discussion in
+[Bigdeli et al. (2019)](https://doi.org/10.1016/j.calphad.2019.02.008).
+The five records map to `FCC_A1`, `AL:VA` on 1:1 sites, with one
+mole of Al atoms per mole of the tabulated formula. The printed `c` is
+retained in the source metadata and does not establish a single-crystal
+specimen. Gas and aqueous rows retain their own identifiers.
+
+All five remain disabled. The 298.15 K \(C_p\) and entropy are evaluated
+comparisons. The `DH` value is \(H^\circ(298.15\,\mathrm K)-H^\circ(0\,\mathrm K)\),
+with an explicit 0 K FCC reference; the formation zeros express the
+elemental reference convention.

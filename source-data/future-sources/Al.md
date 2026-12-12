@@ -33,6 +33,7 @@ fusion determinations remain priorities.
 
 ### Source guides and model comparisons
 
+- [x] [Wagman et al. (1968), Table 29(1), crystalline Al](../Wagman1968.md#crystalline-aluminum) — five evaluated records mapped to `FCC_A1` from the rendered elemental `c` row. All remain disabled; the tabulated enthalpy increment uses a 0 K reference.
 - [x] [Bigdeli et al. (2019)](../Bigdeli2019-fcc-aluminum.md) — both FCC Gibbs models and the more precise Appendix A TDB coefficients verified and archived as disabled model records. Table 2 (`Al_II.TDB`) is the primary FCC baseline; Table 1 (`Al_I.TDB`) is the bulk-calorimetry companion. The plotted experiments are literature replots, and no liquid model is supplied.
 - [ ] [Brooks–Stansbury (1974)](https://doi.org/10.1179/cmq.1974.13.2.345) — Takahashi [1], source guide to correlated sample/calorimeter errors in solid-metal \(C_p\) above 300 K. An [OSTI preprint](https://www.osti.gov/servlets/purl/4458436) is available. Trace the original Al measurements behind Fig. 1 and the separate [Al–O](Al-O.md) calibration discussion.
 - [ ] Chase et al. (1985), *JANAF Thermochemical Tables*, 3rd ed., p. 62 — Takahashi [4] and Fig. 1, evaluated Al thermochemistry using preliminary Takahashi results. Verify the edition and input lineage separately from the 1998 tables.

@@ -1,11 +1,11 @@
 {
   "disabled": true,
-  "components": ["AL"],
-  "phases": ["WAGMAN_CRYSTAL_P207R01"],
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
   "solver": {
     "mode": "manual",
-    "sublattice_site_ratios": [1],
-    "sublattice_configurations": [["AL"]]
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [["AL", "VA"]]
   },
   "conditions": {"P": 101325, "T": [0, 298.15]},
   "output": "HM_FORM",
@@ -24,5 +24,5 @@
     "basis": "J/mol formula",
     "source_csv": "source-data/Wagman1968-tables-reviewed.csv"
   },
-  "comments": "Comparison only. Source-specific single-sublattice placeholder, not an existing CALPHAD phase. P is nominal; source state, solvent or concentration are not modeled. Uses Wagman's formation convention at the tabulated temperature. Converted thermochemical calories to SI (J/mol formula) without formula-unit, atomic-mass, or site-ratio normalization."
+  "comments": "Comparison only. Wagman's state c maps to stable elemental FCC Al at ambient pressure. P is nominal; one mole of formula is one mole of Al atoms. Uses Wagman's formation convention at the tabulated temperature. Converted thermochemical calories to SI (J/mol formula) without formula-unit, atomic-mass, or site-ratio normalization."
 }
