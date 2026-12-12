@@ -1,5 +1,7 @@
 # Pt — source checklist
 
+- [ ] [Macleod (1972)](https://doi.org/10.1016/0021-9614%2872%2990022-5) — Primary Pt drop enthalpy, 400–1700 K, and separate [Pt–Rh](Pt-Rh.md) alloy series. Recover reference, drop observations and the fitted functions separately; neither is a sealed-capsule blank.
+
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Pt calorimetry. Separate observations from the weighted reductions; see [Al](Al.md) for other metals.
 
 - [ ] [Esser–Eusterbrock (1941)](https://doi.org/10.1002/srin.194101845) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [10], primary Pt dilatometry lead from the abstract. Verify specimen, calibration, temperature range and measured lengths separately from reported coefficients.

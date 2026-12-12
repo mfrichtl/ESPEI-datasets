@@ -1,5 +1,8 @@
 # Cu — source checklist
 
+- [ ] [Brooks et al. (1968)](https://doi.org/10.1016/0022-3697%2868%2990023-1) — Brooks–Stansbury bibliography, primary Cu calorimetry on bicrystalline/polycrystalline specimens. Recover the data and distinguish the [alumina](Al-O.md) instrument check.
+- [ ] A. Avramescu (1939), *Z. Tech. Phys.* **20**, 213–217 — Ditmars [30], heat-capacity lead for Cu and [Al](Al.md). Recover the Cu observations separately from the Al replot and author reductions.
+
 - [ ] [Gathers (1983)](https://doi.org/10.1007/BF00502353) — [Leitner ref. 29](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary liquid Cu expansion and resistivity. Verify the Cu pressure, temperatures and reductions separately from the [Al](Al.md#volume-sources-cited-by-leitner) series at 0.3 GPa.
 
 - [ ] [Hirano–Maniwa–Takagi (1955)](https://doi.org/10.1143/jpsj.10.909) — [Bigdeli ref. 14](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary quench-annealed Cu heat capacity. Recover pure Cu and thermal history separately from [Al–Cu](Al-Cu.md) alloys.

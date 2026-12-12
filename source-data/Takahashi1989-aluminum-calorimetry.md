@@ -83,9 +83,11 @@ reported temperatures; verify coverage against that fit's inputs.
 
 The authors say Chase (1985) and Desai used their earlier laser-flash
 results. The two preliminary reports [6–7] and Takahashi's private
-communication cited by Ditmars are possible duplicates of Table 1;
-the exact row-level overlap is unresolved. Do not count them separately
-without a crosswalk. Downie–Martin's adiabatic data are a separate
+communication cited by Ditmars are possible duplicates of Table 1.
+The [Ditmars crosswalk](DitmarsPlintShukla1985-aluminum-drop-calorimetry.md#citation-and-overlap-audit)
+finds that both the 1981 communication and this Table 1 have exactly
+107 measurements above 250 K. Row identity is unresolved; do not count
+the preliminary series separately. Downie–Martin's adiabatic data are a separate
 experiment; the 24.21 J/(mol Al·K) quoted from their work is a comparison,
 not a new datum. No other Al, alumina, W or carbon observation series
 appears in this paper.
@@ -94,13 +96,13 @@ appears in this paper.
 
 | Ref. | Bibliography or printed locator | Follow-up |
 |---|---|---|
-| 1 | `BrooksStansbury1974HeatCapacity` | Review and source guide for the scatter in solid Cp above 300 K. |
+| 1 | `BrooksStansbury1974HeatCapacity` | [Reviewed Al and alumina crosswalk](BrooksStansbury1974-calorimetry-crosswalk.md); no primary rows in its replot. |
 | 2 | `DownieMartin1980Al` | [Archived primary FCC calorimetry](DownieMartin1980-low-temperature-calorimetry.md); retain independent source lineage. |
-| 3 | `DitmarsPlintShukla1985Al` | Primary relative enthalpy and a derived Cp. Original drop rows and the private-communication crosswalk are still needed. |
+| 3 | `DitmarsPlintShukla1985Al` | [Verified Table II drops](DitmarsPlintShukla1985-aluminum-drop-calorimetry.md#table-ii--independent-fcc-holdout); Table AI's derived Cp remains dependent. |
 | 4 | `ChaseEtAl1985JANAF` | Third edition, Al entry p. 62 as cited; keep separate from the 1998 edition. |
 | 5 | `Desai1987Al` | Evaluated; trace the inputs and distinguish recommendations from observations. |
 | 6 | Takahashi, Azumi, Kadokura, Sekine, Yokokawa and Kamimoto, in H. Chihara (ed.), *Thermal Analysis*, Kagaku Gijutsu-sha, Tokyo (1977), p. 152 | Preliminary Al results; chapter title and exact overlap unverified. |
-| 7 | Takahashi and Nakamura, in Y. A. Chang and J. F. Smith (eds.), *Calculation of Phase Diagrams and Thermochemistry of Alloy Phases*, TMS-AIME (1979), p. 229 | Preliminary Al lead; chapter title and exact overlap unverified. |
+| 7 | Takahashi and Nakamura, “Laser-Flash Calorimetry and the Evaluation of Heat-Capacity Data on Metals at Ambient Temperature,” in Y. A. Chang and J. F. Smith (eds.), *Calculation of Phase Diagrams and Thermochemistry of Alloy Phases*, TMS-AIME (1979), p. 229 | Title cross-checked against the [Th–V bibliography](https://doi.org/10.1007/BF02880526). Original chapter and row overlap still unverified. |
 | 8 | `TakahashiEtAl1979Alumina` | Method and α-Al₂O₃ calibration; trace the reference specimen, adopted baseline and primary test results. |
 | 9 | `TakahashiWestrum1970GlassyCarbon` | The matching glassy-carbon paper is from 1970, not 1979 as printed. It supplies addenda data, not graphite Cp. |
 | 10 | `KadokuraYokokawaTakahashi1977Greases` | Published in *Netsu Sokutei* **4**, 52–54. Check Apiezon-N separately from Apiezon-T and silicone grease. |

@@ -1,0 +1,36 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 101325, "T": [373.525, 523.038, 774.064]},
+  "output": "DH",
+  "values": [[[2477.97], [6385.12], [13525.69]]],
+  "reference": "Ditmars et al. (1985), Table II, FCC Al drop enthalpy",
+  "bibtex": "DitmarsPlintShukla1985Al",
+  "comments": "Author statistical outliers (footnote h), zero weight in the published fit. Keep separate for optional sensitivity; exclude from the default holdout score.",
+  "source": {
+    "doi": "10.1007/BF00508893",
+    "locator": "Table II, printed p. 506 (PDF p. 8)",
+    "transcription": "source-data/DitmarsPlintShukla1985-table-II.csv",
+    "raw_sha256": "41696341f486796bc4b7a5882d355093d72a218c90bf79e6e3aa1d379843502f",
+    "snapshot_sha256": "c12c6181627dc19cd56f7bb8cf5d82795129942ef2df8caa1c3fc93c3d55176e",
+    "audit": "source-data/DitmarsPlintShukla1985-aluminum-drop-calorimetry.md",
+    "measurement_pressure_Pa": null,
+    "units": "J/mol Al",
+    "basis": "Authors’ printed net values, already per mole of Al at 26.9815 g/mol; no conversion or re-reduction.",
+    "sample": "4.97679 g (reported 0.184452 mol), polycrystalline NBS SRM 44f, at least 99.999% Al.",
+    "capsule": "A: 4.80481 g vitreous silica inside sealed Pt–10Rh; corrected for unequal silica masses in A and B.",
+    "temperature_scale": "IPTS-68, reported temperatures unchanged.",
+    "pressure": "101325 Pa is nominal; calorimetric measurement pressure is unreported. The reported few mm Hg of He is a capsule fill, not the hot measurement pressure.",
+    "reference_temperature_K": 273.15,
+    "reference_phase": "FCC_A1",
+    "run_ids": [
+      674,
+      729,
+      702
+    ],
+    "author_table_flag": "h",
+    "data_kind": "observed_drop_enthalpy"
+  }
+}

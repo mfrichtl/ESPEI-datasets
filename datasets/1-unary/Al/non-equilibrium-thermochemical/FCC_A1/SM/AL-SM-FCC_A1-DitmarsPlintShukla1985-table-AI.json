@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 101325, "T": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 40.0, 50.0, 60.0, 70.0, 80.0, 90.0, 100.0, 110.0, 120.0, 130.0, 140.0, 150.0, 160.0, 170.0, 180.0, 190.0, 200.0, 210.0, 220.0, 230.0, 240.0, 250.0, 260.0, 270.0, 273.15, 280.0, 290.0, 298.15, 300.0, 310.0, 320.0, 330.0, 340.0, 350.0, 360.0, 370.0, 380.0, 390.0, 400.0, 420.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 600.0, 620.0, 640.0, 660.0, 680.0, 700.0, 720.0, 740.0, 760.0, 780.0, 800.0, 820.0, 840.0, 860.0, 880.0, 900.0, 920.0, 933.45]},
+  "output": "SM",
+  "values": [[
+    [0.0], [0.000858], [0.00232], [0.00383], [0.00549], [0.00733],
+    [0.00942], [0.0118], [0.0145], [0.0175], [0.021], [0.0249],
+    [0.0294], [0.0343], [0.0399], [0.0461], [0.053], [0.0607],
+    [0.0693], [0.0788], [0.0894], [0.101], [0.114], [0.129],
+    [0.144], [0.162], [0.181], [0.202], [0.224], [0.249],
+    [0.275], [0.676], [1.342], [2.237], [3.292], [4.458],
+    [5.7], [6.987], [8.292], [9.597], [10.888], [12.158],
+    [13.402], [14.615], [15.796], [16.945], [18.061], [19.144],
+    [20.195], [21.216], [22.208], [23.171], [24.108], [25.019],
+    [25.904], [26.179], [26.767], [27.607], [28.275], [28.425],
+    [29.223], [30.002], [30.763], [31.505], [32.231], [32.941],
+    [33.635], [34.314], [34.979], [35.63], [36.894], [38.109],
+    [39.279], [40.409], [41.501], [42.557], [43.582], [44.576],
+    [45.543], [46.485], [47.403], [48.299], [49.175], [50.032],
+    [50.872], [51.696], [52.504], [53.299], [54.08], [54.85],
+    [55.609], [56.357], [57.096], [57.826], [58.548], [59.262],
+    [59.738]
+  ]],
+  "reference": "Ditmars et al. (1985), Table AI, composite SM",
+  "bibtex": "DitmarsPlintShukla1985Al",
+  "comments": "Disabled: dependent on Chase/JANAF and the same Table II drops; no new calorimetry.",
+  "source": {
+    "doi": "10.1007/BF00508893",
+    "locator": "Table AI, printed pp. 511–513 (PDF pp. 13–15)",
+    "transcription": "source-data/DitmarsPlintShukla1985-table-AI.csv",
+    "raw_sha256": "3d486180b850582c3bdd676c711ea15074f0c913df115d62fbee88cc037adb15",
+    "snapshot_sha256": "c12c6181627dc19cd56f7bb8cf5d82795129942ef2df8caa1c3fc93c3d55176e",
+    "audit": "source-data/DitmarsPlintShukla1985-aluminum-drop-calorimetry.md",
+    "measurement_pressure_Pa": null,
+    "data_kind": "composite_evaluation",
+    "units": "J/(mol Al K)",
+    "basis": "Per mole of Al, as printed. See source audit for internal closure discrepancies.",
+    "pressure": "101325 Pa is nominal; calorimetric measurement pressure is unreported.",
+    "temperature_scale": "Printed K unchanged; high-temperature segment comes from IPTS-68 drops.",
+    "segments": [
+      "Chase/JANAF at T <= 290 K",
+      "Spline at 290 < T < 350 K",
+      "Eq. (4) derivative at 350 <= T <= 933.45 K; extrapolated above 922.89 K"
+    ],
+    "enthalpy_datum_phase": "FCC_A1",
+    "enthalpy_datum_temperature_K": 0
+  }
+}

@@ -1,5 +1,7 @@
 # Na — source checklist
 
+- [ ] [Ginnings–Douglas–Ball (1950), RP2110](https://nvlpubs.nist.gov/nistpubs/jres/045/jresv45n1p23_A1b.pdf) — Ditmars Al [13], primary drop calorimetry for Na, including the triple point and fusion. Verify phase/temperature references, corrections and any shared evidence with later NBS work.
+
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K BCC free-positron rate comparisons and reused inputs archived disabled; the displacement calculation is unpublished.
 - [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to the Na expansion interval. Trace the primary lattice measurements and keep them distinct from [K](K.md).
 - [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide to the room-temperature Na spacing behind \(R_0\); recover the original lattice measurement if using it as an absolute anchor.
