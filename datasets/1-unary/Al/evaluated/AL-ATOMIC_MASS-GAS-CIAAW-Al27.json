@@ -1,0 +1,20 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["GAS"],
+  "solver": {"mode": "manual", "sublattice_configurations": [["AL"]], "sublattice_site_ratios": [1]},
+  "conditions": {"P": -1, "T": [-1]},
+  "output": "ATOMIC_MASS",
+  "values": [[[26.9815384]]],
+  "reference": "IUPAC CIAAW, Aluminium, 2017 revision",
+  "comments": "Atomic input for neutral monatomic Al translation, not a thermochemical fit target. Conditions are indexing placeholders.",
+  "source": {
+    "url": "https://ciaaw.org/aluminium.htm",
+    "snapshot_sha256": "7bdaa47e770030807af4b0b45331b087a6a149df818f1dc6d518a40627930715",
+    "locator": "Isotope table, 27Al row; standard atomic weight since 2017",
+    "units": "Da per atom",
+    "basis": "Neutral 27Al atom; abundance 1 in the table",
+    "reported_uncertainty_Da": 0.0000003,
+    "audit": "source-data/Al-energy-reference-inputs.md"
+  }
+}

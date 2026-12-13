@@ -1,0 +1,24 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "solver": {"mode": "manual", "sublattice_configurations": [["AL"]], "sublattice_site_ratios": [1]},
+  "conditions": {"P": 101325, "T": [933.473]},
+  "output": "FREEZING_T",
+  "values": [[[933.473]]],
+  "reference": "BIPM Guide to the Realization of the ITS-90, Introduction (2018), Table 1",
+  "comments": "Defined scale fixed point for explicitly constraining pure-Al FCC–liquid coexistence; stock ESPEI does not fit this observable.",
+  "source": {
+    "url": "https://www.bipm.org/documents/20126/41773843/Guide_ITS-90_1_Introduction_2018.pdf/1cbdf00e-441e-e154-536b-62e96ef7f4c7",
+    "snapshot_sha256": "35f9d986b6dfde831ccf0524b63194f48431bcd049295b5a30631313f835629f",
+    "locator": "Table 1, Al fp, printed/PDF p. 11; note 2, p. 12",
+    "units": "K",
+    "basis": "Ideal pure, naturally isotopic Al; equilibrium between solid and liquid",
+    "temperature_scale": "ITS-90; 660.323 degrees Celsius as also printed",
+    "typical_practical_realization_u_K": 0.002,
+    "smallest_practical_realization_u_K": 0.0005,
+    "estimated_T_minus_T90_K": 0.0287,
+    "estimated_T_minus_T90_u_K": 0.0066,
+    "audit": "source-data/Al-energy-reference-inputs.md"
+  }
+}
