@@ -1,5 +1,7 @@
 # Cu–Fe — source checklist
 
+- [ ] Wooley–Elliott (1967), *Trans. AIME* **239**, 1872–1883 — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [67Woo], primary liquid Cu-in-Fe solution calorimetry. Identify Cu runs and increment/reference conventions separately from [Al–Fe](Al-Fe.md) and [Fe–Si](Fe-Si.md).
+
 ## Liquid thermodynamics
 
 - [ ] Frohberg–Weber (1964), *Arch. Eisenhüttenwes.* **35**, 877 — [Ogino](../Ogino1984-liquid-density.md) [35], potential primary density behind Fig. 5 and Table 4. Verify run states and pure-metal baselines.

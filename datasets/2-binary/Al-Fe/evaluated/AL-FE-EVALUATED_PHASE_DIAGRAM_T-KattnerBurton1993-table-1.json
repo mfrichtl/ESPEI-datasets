@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["LIQUID", "BCC_A2", "FCC_A1", "BCC_B2", "BCC_D03", "AL8FE5_D82", "AL2FE", "AL5FE2", "AL13FE4", "AL6FE"],
+  "output": "EVALUATED_PHASE_DIAGRAM_T",
+  "conditions": {
+    "P": 101325,
+    "T": [1583.15, 1505.15, 1438.15, 1433.15, 928.15, 1429.15, 1375.15, 1442.15, 935.15, 825.65, 1811.15, 933.602, 1667.15, 1185.15, 926.15],
+    "X_AL": [-1]
+  },
+  "values": [[[1583.15], [1505.15], [1438.15], [1433.15], [928.15], [1429.15], [1375.15], [1442.15], [935.15], [825.65], [1811.15], [933.602], [1667.15], [1185.15], [926.15]]],
+  "bibtex": "KattnerBurton1993AlFe",
+  "reference": "Kattner and Burton (1993), Table 1, Invariant Points of the Assessed Fe-Al Phase Diagram",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Historical evaluated comparison only; this custom output has no stock ESPEI likelihood. Includes chemical ordering, unary, unresolved and metastable events. Source rows are in printed order. Phase IDs are source crosswalk labels, not implemented phase declarations or independent observations.",
+  "source": {
+    "url": "https://www.researchgate.net/publication/334684428",
+    "snapshot_sha256": "2aac55df5794dcd4abe5f00af20df5fb75551ce26eb8332ebf07a69cdce7fa7c",
+    "locator": "Table 1, printed p. 13 / PDF p. 3; Figs. 1 and 3 and Table 2 for interpretation.",
+    "audit": "source-data/KattnerBurton1993-Al-Fe.md",
+    "units": "K (conditions and values); degrees Celsius and atomic percent Al (source rows).",
+    "basis": "Atomic percent Al = 100 x_Al among atoms. Compositions are the three printed cells in order; null is a blank, and ~ marks an approximate entry. X_AL = -1 is only a numeric indexing placeholder required by the dataset loader; it is not an evaluation condition. Use the per-row source compositions.",
+    "pressure": "Nominal 101325 Pa for atmospheric comparison; pressure not tabulated.",
+    "conversion": "T/K = printed t/degree Celsius + 273.15. Approximate temperature stays approximate. No temperature-scale correction.",
+    "rows": [
+      {"reaction": "(αFe) ↔ FeAl", "at_pct_al": [null, "45", null], "t_C": "1310", "type": "Critical"},
+      {"reaction": "L + FeAl ↔ ε", "at_pct_al": ["60", "52", "~58"], "t_C": "1232", "type": "Peritectic", "composition_phases": ["L", "FeAl", "ε"]},
+      {"reaction": "L ↔ ε + Fe2Al5", "at_pct_al": ["68.5", "~70.5", "~64.5"], "t_C": "1165", "type": "Eutectic", "composition_phases": ["L", "Fe2Al5", "ε"]},
+      {"reaction": "L ↔ Fe2Al5 + FeAl3", "at_pct_al": ["~75", "~72", "~75"], "t_C": "~1160", "type": "Unknown", "composition_phases": ["L", "Fe2Al5", "FeAl3"], "qualification": "Reaction topology unresolved in the chapter."},
+      {"reaction": "L ↔ FeAl3 + (Al)", "at_pct_al": ["99.1", "76.6", "99.975"], "t_C": "655", "type": "Eutectic", "composition_phases": ["L", "FeAl3", "(Al)"]},
+      {"reaction": "ε + Fe2Al5 ↔ FeAl2", "at_pct_al": ["~65", "~70", "~66.5"], "t_C": "1156", "type": "Peritectoid", "composition_phases": ["ε", "Fe2Al5", "FeAl2"]},
+      {"reaction": "ε ↔ FeAl + FeAl2", "at_pct_al": ["~71", "~55", "~66"], "t_C": "1102", "type": "Eutectoid", "composition_phases": [null, "FeAl", "FeAl2"], "qualification": "First cell retained as printed; conflicts with Fig. 3 and the ε field. Do not use it as an ε endpoint."},
+      {"reaction": "L ↔ Fe2Al5", "at_pct_al": [null, "71", null], "t_C": "1169", "type": "Congruent"},
+      {"reaction": "(αFe) ↔ FeAl", "at_pct_al": [null, "23.9", null], "t_C": "662", "type": "Tricritical"},
+      {"reaction": "FeAl ↔ Fe3Al", "at_pct_al": [null, "26.5", null], "t_C": "552.5", "type": "Critical"},
+      {"reaction": "L ↔ δFe", "at_pct_al": [null, "0", null], "t_C": "1538", "type": "Melting"},
+      {"reaction": "L ↔ Al", "at_pct_al": [null, "100", null], "t_C": "660.452", "type": "Melting"},
+      {"reaction": "δFe ↔ γFe", "at_pct_al": [null, "0", null], "t_C": "1394", "type": "Allotropic"},
+      {"reaction": "γFe ↔ αFe", "at_pct_al": [null, "0", null], "t_C": "912", "type": "Allotropic"},
+      {"reaction": "L ↔ FeAl6 + (Al)", "at_pct_al": ["98.9", "85.7", "~99.97"], "t_C": "653", "type": "Eutectic", "composition_phases": ["L", "FeAl6", "(Al)"], "qualification": "Printed under Metastable phase; applicable only to a separately declared suppressed-phase comparison."}
+    ]
+  }
+}
