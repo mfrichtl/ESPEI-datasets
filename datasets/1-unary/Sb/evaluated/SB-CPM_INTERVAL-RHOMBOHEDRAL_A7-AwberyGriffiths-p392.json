@@ -1,0 +1,30 @@
+{
+  "components": ["SB"],
+  "phases": ["RHOMBOHEDRAL_A7"],
+  "disabled": true,
+  "conditions": {"P": 101325, "T": [423.15, 523.15, 623.15, 723.15, 823.15], "X_SB": [1.0]},
+  "output": "CPM_INTERVAL",
+  "values": [[[26.694857216], [27.051467904], [27.357134208], [27.713744896], [27.968466816]]],
+  "reference": "Awbery and Griffiths (1925/1926), printed p. 392",
+  "bibtex": "AwberyGriffithsFusion",
+  "comments": "Comparison only: means from the same smoothed drop curves, with both printed interval endpoints retained. T indexes the lower endpoint; the value is not point Cp.",
+  "source": {
+    "doi": "10.1088/1478-7814/38/1/343",
+    "audit": "source-data/AwberyGriffiths-drop-calorimetry.md",
+    "snapshot_sha256": "807b8088325dd8d871979843baf51949962fab04a8b4e0c1897d96d777ac20d7",
+    "pdf_pages": [16],
+    "printed_pages": [392],
+    "locator": "Reported solid mean specific heat for Sb",
+    "transcription": "source-data/AwberyGriffiths-mean-specific-heat.csv",
+    "data_kind": "reported_interval_mean_from_smoothed_drops",
+    "units": "J/(mol K)",
+    "interval_upper_temperature_K": [523.15, 623.15, 723.15, 823.15, 893.15],
+    "basis": "Nominal unary Sb, using 121.76 g/mol of element and 4.184 J/cal (thermochemical calorie assumed); no composition correction.",
+    "molar_mass_g_mol": 121.76,
+    "temperature_scale": "Printed historical Celsius + 273.15; no modern scale correction.",
+    "pressure": "101325 Pa is nominal ambient; measurement pressure unreported.",
+    "specimen": "Cookson & Co.; stated purity 99.95%.",
+    "specimen_freezing_temperature_K": 903.15,
+    "uncertainty": "No observation-level uncertainty reported."
+  }
+}

@@ -103,7 +103,7 @@ whole-source holdout. These are comparison conventions; no fit was run.
 
 | Ref. | Role and unresolved scope |
 |---|---|
-| 1–2 | Awbery (1938) and Awbery–Griffiths (1925/1926; `AwberyGriffithsFusion`), original fusion leads. Compare the sources before treating the two values as independent. McDonald suspects a typo in [2]'s 0.66 cal/(g·K) mean at 933–1033 K; his proposed 0.33 is conjecture. |
+| 1–2 | Awbery (1938; `Awbery1938AlFusion`) remains an overlap lead. The [Awbery–Griffiths original](AwberyGriffiths-drop-calorimetry.md#aluminum-crosswalk) gives 92.4 cal/g, consistent with McDonald's 2493 cal/mol quotation, and prints 0.66 cal/(g·K) over 657–760 °C. The mean conflicts with the drops. McDonald's proposed 0.33 remains conjecture. |
 | 3 | Evans–Jacobson–Munson–Wagman (1955), *J. Res. NBS* **55**, 83; alkali-metal heat-capacity analogy. No Al input or alkali observation is reproduced. |
 | 4, 6, 11 | Giauque–Meads (`GiauqueMeads1941AlCu`), Griffiths–Griffiths (`GriffithsGriffiths1914LowTemperature`), and Maier–Anderson: older \(C_p\) and the single- to multicrystal adjustment reused in the smoothed solid branch. [Cu](future-sources/Cu.md) from Giauque–Meads and the [Pb](future-sources/Pb.md) measurements from Pochapsky are separate leads. |
 | 5, 24, 27 | Glaser, Umino and Wüst–Meuthen–Durrer: older liquid calorimetry. Recover original drops and intervals before using the quoted mean heat capacities. The text calls Glaser “Glasser” once and mispoints to Umino as [14]; the bibliography and Table V identify Umino as [24]. |

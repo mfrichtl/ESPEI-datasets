@@ -1,5 +1,11 @@
 # Zn — source checklist
 
+- [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — four HCP and four liquid drops relative to solid Zn at 18 °C. Derived fusion and interval means disabled. See [Al](Al.md) for companion metals.
+- [ ] Iitaka, *Sci. Rep. Tohoku Univ.* **8**, 99 (1919) — Awbery–Griffiths [17], p. 397, primary lead for the quoted liquid mean of 0.121 cal/(g·K). Verify its interval and separate the literature-adjusted fusion estimate.
+- [ ] [Heycock–Neville (1897)](https://doi.org/10.1039/CT8977100383) — Awbery–Griffiths [6], p. 379, indirect Zn fusion from alloy freezing-point depressions. Recover compositions and calibration before using the reduction.
+- [ ] Person (*Ann. Chim. Phys.* (3) **24**, 136 and 274, 1848 / *Pogg. Ann.* **76**, 432, 1849), Mazzotto (*Atti Torino* **17**, 111, 1882), and Robertson (*Proc. Chem. Soc.* **18**, 131, 1903) — Awbery–Griffiths [2, 7, 10], pp. 379–380 and 397. Resolve individual determinations and their reuse in Roos.
+- [ ] Harker–Greenwood (*Engineering* **92**, 419, 1911), Glaser (*Metallurgie* **1**, 103 and 121, 1904), [Wüst–Meuthen–Durrer (1918), no. 204](https://doi.org/10.1007/978-3-642-91075-3) / no. 241 (1922), and Laschtschenko (*J. Russ. Chem. Soc.* **45**, 552, 1913 / **46**, 311, 1914) — Awbery–Griffiths [8, 13–15], p. 397. Verify originals, dates, and fusion reduction.
+
 - [ ] [Alers–Neighbours (1958)](https://doi.org/10.1016/0022-3697%2858%2990180-X) — [Kamm–Alers](../KammAlers1964-aluminum-elasticity.md#citation-leads) [8], method citation and primary HCP Zn adiabatic single-crystal constants over 4.2–670 K. Recover crystal orientations and separate data from the reduced bulk modulus and 0 K extrapolation.
 
 - [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Zn calorimetry. Verify Zn phase, heat content and Cp reduction separately from [Al](Al.md).

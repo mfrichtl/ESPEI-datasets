@@ -1,5 +1,7 @@
 # Cd — source checklist
 
+- [ ] [Roos (1916)](https://doi.org/10.1002/zaac.19160940120) and Person, *Ann. Chim. Phys.* (3) **24**, 136 and 274 (1848) / *Pogg. Ann.* **76**, 432 (1849) — [Awbery–Griffiths refs. 2 and 12](../AwberyGriffiths-drop-calorimetry.md#citation-and-overlap-audit), pp. 380–381. The quoted Person value is a calibration input; the Cd table varies Roos's reduction and is not new calorimetry.
+
 - [ ] [Rice-Evans–Chaglar–El Khangi (1978)](https://doi.org/10.1103/PhysRevLett.40.716) — [Matter ref. 18](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary single-crystal/polycrystal Cd comparator for grain-boundary effects. Verify grain conditions and hold apart from vacancy onset; separate [In](In.md), [Zn](Zn.md), and [Au](Au.md).
 
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K HCP rate changes and directional inputs archived disabled. The observed change and reference rate are attributed to Fellows, without primary spectra.

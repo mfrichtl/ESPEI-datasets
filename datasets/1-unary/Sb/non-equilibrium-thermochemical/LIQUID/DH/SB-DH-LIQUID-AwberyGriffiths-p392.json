@@ -1,0 +1,32 @@
+{
+  "components": ["SB"],
+  "phases": ["LIQUID"],
+  "conditions": {"P": 101325, "T": [882.15, 911.15, 923.15, 1028.15], "X_SB": [1.0]},
+  "output": "DH",
+  "values": [[[27566.0061824], [29848.3145856], [31076.07424], [38707.5429632]]],
+  "reference": "Awbery and Griffiths (1925/1926), printed p. 392",
+  "bibtex": "AwberyGriffithsFusion",
+  "comments": "Individual drops on the declared LIQUID branch, relative to RHOMBOHEDRAL_A7 at 290.15 K. Evaluate with a phase-resolved, reference-aware DH consumer. Retain the undercooled rows on the metastable liquid branch.",
+  "source": {
+    "doi": "10.1088/1478-7814/38/1/343",
+    "audit": "source-data/AwberyGriffiths-drop-calorimetry.md",
+    "snapshot_sha256": "807b8088325dd8d871979843baf51949962fab04a8b4e0c1897d96d777ac20d7",
+    "pdf_pages": [16],
+    "printed_pages": [392],
+    "locator": "Individual total-heat table for Sb",
+    "transcription": "source-data/AwberyGriffiths-total-heat.csv",
+    "table_rows": [6, 7, 8, 9],
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J/mol",
+    "reference_phase": "RHOMBOHEDRAL_A7",
+    "reference_temperature_K": 290.15,
+    "branch_by_row": ["undercooled_liquid", "liquid", "liquid", "liquid"],
+    "basis": "Nominal unary Sb, using 121.76 g/mol of element and 4.184 J/cal (thermochemical calorie assumed); no composition correction.",
+    "molar_mass_g_mol": 121.76,
+    "temperature_scale": "Printed historical Celsius + 273.15; no modern scale correction.",
+    "pressure": "101325 Pa is nominal ambient; measurement pressure unreported.",
+    "specimen": "Cookson & Co.; stated purity 99.95%.",
+    "specimen_freezing_temperature_K": 903.15,
+    "uncertainty": "No observation-level uncertainty reported."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "components": ["ZN"],
+  "phases": ["LIQUID"],
+  "conditions": {"P": 101325, "T": [722.15, 764.15, 783.15, 914.15], "X_ZN": [1.0]},
+  "output": "DH",
+  "values": [[[19706.5362368], [20743.2904336], [21306.8032688], [25032.5531792]]],
+  "reference": "Awbery and Griffiths (1925/1926), printed p. 396",
+  "bibtex": "AwberyGriffithsFusion",
+  "comments": "Individual drops on the declared LIQUID branch, relative to HCP_A3 at 291.15 K. Evaluate with a phase-resolved, reference-aware DH consumer.",
+  "source": {
+    "doi": "10.1088/1478-7814/38/1/343",
+    "audit": "source-data/AwberyGriffiths-drop-calorimetry.md",
+    "snapshot_sha256": "807b8088325dd8d871979843baf51949962fab04a8b4e0c1897d96d777ac20d7",
+    "pdf_pages": [20],
+    "printed_pages": [396],
+    "locator": "Individual total-heat table for Zn",
+    "transcription": "source-data/AwberyGriffiths-total-heat.csv",
+    "table_rows": [6, 7, 8, 9],
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J/mol",
+    "reference_phase": "HCP_A3",
+    "reference_temperature_K": 291.15,
+    "branch_by_row": ["liquid", "liquid", "liquid", "liquid"],
+    "basis": "Nominal unary Zn, using 65.38 g/mol of element and 4.184 J/cal (thermochemical calorie assumed); no composition correction.",
+    "molar_mass_g_mol": 65.38,
+    "temperature_scale": "Printed historical Celsius + 273.15; no modern scale correction.",
+    "pressure": "101325 Pa is nominal ambient; measurement pressure unreported.",
+    "specimen": "Described as very pure electrolytic Zn; no numerical assay reported.",
+    "specimen_freezing_temperature_K": 693.15,
+    "uncertainty": "No observation-level uncertainty reported."
+  }
+}

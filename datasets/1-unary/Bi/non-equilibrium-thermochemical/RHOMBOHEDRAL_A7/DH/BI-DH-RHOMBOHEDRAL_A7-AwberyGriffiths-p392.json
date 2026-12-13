@@ -1,0 +1,32 @@
+{
+  "components": ["BI"],
+  "phases": ["RHOMBOHEDRAL_A7"],
+  "conditions": {"P": 101325, "T": [423.15, 468.15, 479.15, 513.15, 527.15], "X_BI": [1.0]},
+  "output": "DH",
+  "values": [[[3593.6702352], [4730.3542512], [5753.3698656], [6085.6313472], [6024.4252848]]],
+  "reference": "Awbery and Griffiths (1925/1926), printed p. 392",
+  "bibtex": "AwberyGriffithsFusion",
+  "comments": "Individual drops on the declared RHOMBOHEDRAL_A7 branch, relative to RHOMBOHEDRAL_A7 at 288.15 K. Evaluate with a phase-resolved, reference-aware DH consumer.",
+  "source": {
+    "doi": "10.1088/1478-7814/38/1/343",
+    "audit": "source-data/AwberyGriffiths-drop-calorimetry.md",
+    "snapshot_sha256": "807b8088325dd8d871979843baf51949962fab04a8b4e0c1897d96d777ac20d7",
+    "pdf_pages": [16],
+    "printed_pages": [392],
+    "locator": "Individual total-heat table for Bi",
+    "transcription": "source-data/AwberyGriffiths-total-heat.csv",
+    "table_rows": [2, 3, 4, 5, 6],
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J/mol",
+    "reference_phase": "RHOMBOHEDRAL_A7",
+    "reference_temperature_K": 288.15,
+    "branch_by_row": ["solid", "solid", "solid", "solid", "solid"],
+    "basis": "Nominal unary Bi, using 208.98 g/mol of element and 4.184 J/cal (thermochemical calorie assumed); no composition correction.",
+    "molar_mass_g_mol": 208.98,
+    "temperature_scale": "Printed historical Celsius + 273.15; no modern scale correction.",
+    "pressure": "101325 Pa is nominal ambient; measurement pressure unreported.",
+    "specimen": "Johnson, Matthey & Co.; chief impurity Ag 0.013%.",
+    "specimen_freezing_temperature_K": 542.15,
+    "uncertainty": "No observation-level uncertainty reported."
+  }
+}

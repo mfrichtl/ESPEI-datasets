@@ -1,0 +1,33 @@
+{
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [["AL", "VA"]]},
+  "conditions": {"P": 101325, "T": [716.15, 789.15, 789.15, 864.15, 870.15, 888.15]},
+  "output": "DH",
+  "values": [[[11300.36474222656], [13569.46895120512], [13783.96138886976], [16244.97988417984], [16696.54291084224], [16640.09753250944]]],
+  "reference": "Awbery and Griffiths (1925/1926), printed p. 390",
+  "bibtex": "AwberyGriffithsFusion",
+  "comments": "Individual drops on the declared FCC_A1 branch, relative to FCC_A1 at 293.15 K. Evaluate with a phase-resolved, reference-aware DH consumer.",
+  "source": {
+    "doi": "10.1088/1478-7814/38/1/343",
+    "audit": "source-data/AwberyGriffiths-drop-calorimetry.md",
+    "snapshot_sha256": "807b8088325dd8d871979843baf51949962fab04a8b4e0c1897d96d777ac20d7",
+    "pdf_pages": [14],
+    "printed_pages": [390],
+    "locator": "Individual total-heat table for Al",
+    "transcription": "source-data/AwberyGriffiths-total-heat.csv",
+    "table_rows": [2, 3, 4, 5, 6, 7],
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J/mol",
+    "reference_phase": "FCC_A1",
+    "reference_temperature_K": 293.15,
+    "branch_by_row": ["solid", "solid", "solid", "solid", "solid", "solid"],
+    "basis": "Nominal unary Al, using 26.9815384 g/mol of element and 4.184 J/cal (thermochemical calorie assumed); no composition correction.",
+    "molar_mass_g_mol": 26.9815384,
+    "temperature_scale": "Printed historical Celsius + 273.15; no modern scale correction.",
+    "pressure": "101325 Pa is nominal ambient; measurement pressure unreported.",
+    "specimen": "Commercial Al; chief impurities Fe 0.13% and Si 0.15%.",
+    "specimen_freezing_temperature_K": 929.65,
+    "uncertainty": "No observation-level uncertainty reported."
+  }
+}

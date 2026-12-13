@@ -1,0 +1,32 @@
+{
+  "components": ["MG"],
+  "phases": ["LIQUID"],
+  "conditions": {"P": 101325, "T": [922.15, 976.15, 1023.15], "X_MG": [1.0]},
+  "output": "DH",
+  "values": [[[22107.866888], [23409.526024], [25829.79848]]],
+  "reference": "Awbery and Griffiths (1925/1926), printed p. 395",
+  "bibtex": "AwberyGriffithsFusion",
+  "comments": "Individual drops on the declared LIQUID branch, relative to HCP_A3 at 289.15 K. Evaluate with a phase-resolved, reference-aware DH consumer.",
+  "source": {
+    "doi": "10.1088/1478-7814/38/1/343",
+    "audit": "source-data/AwberyGriffiths-drop-calorimetry.md",
+    "snapshot_sha256": "807b8088325dd8d871979843baf51949962fab04a8b4e0c1897d96d777ac20d7",
+    "pdf_pages": [19],
+    "printed_pages": [395],
+    "locator": "Individual total-heat table for Mg",
+    "transcription": "source-data/AwberyGriffiths-total-heat.csv",
+    "table_rows": [10, 11, 12],
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J/mol",
+    "reference_phase": "HCP_A3",
+    "reference_temperature_K": 289.15,
+    "branch_by_row": ["liquid", "liquid", "liquid"],
+    "basis": "Nominal unary Mg, using 24.305 g/mol of element and 4.184 J/cal (thermochemical calorie assumed); no composition correction.",
+    "molar_mass_g_mol": 24.305,
+    "temperature_scale": "Printed historical Celsius + 273.15; no modern scale correction.",
+    "pressure": "101325 Pa is nominal ambient; measurement pressure unreported.",
+    "specimen": "Si 0.05% and Fe 0.02%; sealed in a welded crucible, hot internal pressure not reported.",
+    "specimen_freezing_temperature_K": 917.15,
+    "uncertainty": "No observation-level uncertainty reported."
+  }
+}

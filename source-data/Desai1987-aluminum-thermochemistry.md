@@ -97,7 +97,7 @@ no temperature assigned and no additional fit records.
 | Desai reference | Quoted \(\Delta H_\mathrm{fus}\) (J/mol) | Provenance |
 |---|---:|---|
 | McDonald [34] | 10,711 ± 210 | [Original](McDonald1967-aluminum-drop-calorimetry.md), Table V gap derived from the same drops as Table III. With the archived 4.184 J/cal conversion, the original gives 10711.04 ± 209.2 J/mol at 933 K. |
-| Awbery–Griffiths [35] | 10,376 | `AwberyGriffithsFusion`; contributes to Desai's liquid enthalpy. Publisher PDF link currently returns a sign-in/purchase page. |
+| Awbery–Griffiths [35] | 10,376 | `AwberyGriffithsFusion`; contributes to Desai's liquid enthalpy. The [original p. 390](AwberyGriffiths-drop-calorimetry.md#aluminum-crosswalk) gives 92.4 cal/g (10,431 J/mol under the documented conversion); Desai's quoted value is retained separately. |
 | Schmidt et al. [36] | 10,710 ± 10 | Disagrees with the [primary Table 1](Schmidt1970-aluminum-tungsten-calorimetry.md): **10,700 ± 100 J/mol**. Use the original, with its own temperature convention. |
 | Wüst et al. [37] | 10,627 | `WustMeuthenDurrer1918HeatContent`; quoted fusion and liquid calorimetry need an original-run crosswalk. |
 | Speros–Woodhouse [43] | 10,736 | `SperosWoodhouse1963DTA`; verify overlap with the Nature communication. |
@@ -105,7 +105,7 @@ no temperature assigned and no additional fit records.
 | Oelsen–Rieskamp–Oelsen [45] | 11,129 | Compare original with [46], especially specimen and calorimeter reuse. |
 | Oelsen–Oelsen–Thiel [46] | 10,586 | Compare with [45]; keep separately quoted. |
 | Wittig [47] | 10,460 | Original reduction unresolved. |
-| Awbery [48] | 10,293 | Check overlap with [35]. |
+| Awbery [48] | 10,293 | `Awbery1938AlFusion`; check overlap with [35]. |
 | Berthon et al. [62] | 10,544 | Same bibliographic locator cited for liquid Al–Si thermochemistry; verify how the unary value was obtained. |
 
 Section 3.4 also quotes liquid \(C_p\) values of **26.778** for

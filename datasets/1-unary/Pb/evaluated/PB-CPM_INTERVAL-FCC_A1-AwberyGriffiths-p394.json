@@ -1,0 +1,30 @@
+{
+  "components": ["PB"],
+  "phases": ["FCC_A1"],
+  "disabled": true,
+  "conditions": {"P": 101325, "T": [373.15, 473.15], "X_PB": [1.0]},
+  "output": "CPM_INTERVAL",
+  "values": [[[26.96136128], [29.4754432]]],
+  "reference": "Awbery and Griffiths (1925/1926), printed p. 394",
+  "bibtex": "AwberyGriffithsFusion",
+  "comments": "Comparison only: means from the same smoothed drop curves, with both printed interval endpoints retained. T indexes the lower endpoint; the value is not point Cp.",
+  "source": {
+    "doi": "10.1088/1478-7814/38/1/343",
+    "audit": "source-data/AwberyGriffiths-drop-calorimetry.md",
+    "snapshot_sha256": "807b8088325dd8d871979843baf51949962fab04a8b4e0c1897d96d777ac20d7",
+    "pdf_pages": [18],
+    "printed_pages": [394],
+    "locator": "Reported solid mean specific heat for Pb",
+    "transcription": "source-data/AwberyGriffiths-mean-specific-heat.csv",
+    "data_kind": "reported_interval_mean_from_smoothed_drops",
+    "units": "J/(mol K)",
+    "interval_upper_temperature_K": [473.15, 573.15],
+    "basis": "Nominal unary Pb, using 207.2 g/mol of element and 4.184 J/cal (thermochemical calorie assumed); no composition correction.",
+    "molar_mass_g_mol": 207.2,
+    "temperature_scale": "Printed historical Celsius + 273.15; no modern scale correction.",
+    "pressure": "101325 Pa is nominal ambient; measurement pressure unreported.",
+    "specimen": "Initial Fe and Cu each 0.002%; after the runs Fe 0.012% and O 0.0046% by weight. No row-specific assay.",
+    "specimen_freezing_temperature_K": 599.65,
+    "uncertainty": "No observation-level uncertainty reported."
+  }
+}

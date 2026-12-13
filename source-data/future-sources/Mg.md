@@ -1,5 +1,9 @@
 # Mg — source checklist
 
+- [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — eight solid and three liquid drops from a welded crucible, relative to solid Mg at 16 °C. Derived fusion and means disabled; the as-printed solid means disagree by about a factor of ten with the drop slope. See [Al](Al.md) for companion metals.
+- [ ] [Roos (1916)](https://doi.org/10.1002/zaac.19160940120) — Awbery–Griffiths [12], pp. 380–381 and 395, and [NBS Circular 346](https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular346.pdf), Table 97 and ref. 103e. Separate the sealed quartz calorimetry from the indirect cooling reduction and trace shared literature inputs.
+- [ ] [Schübel (1914)](https://doi.org/10.1002/zaac.19140870108) and [Schimpff (1910)](https://doi.org/10.1515/zpch-1910-7118) — NBS Circular 346 refs. 103f–h and Awbery–Griffiths [21, 24] for companion metals. Verify primary Mg interval and heat-content evidence.
+
 - [ ] [McDonald (1967)](https://doi.org/10.1021/je60032a041) — Ditmars–Douglas [27], separate pure Mg drop enthalpy at 404–1300 K. Recover the capsule comparisons and distinguish [AZ-80](Al-Mg-Zn.md) and [alumina](Al-O.md) evidence.
 - [ ] [Eastman–Williams–Young (1924)](https://doi.org/10.1021/ja01670a010) — [Bigdeli ref. 10](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary high-temperature Mg calorimetry. Recover heat content, Cp reduction and phase separately from [Al](Al.md).
 - [ ] [Hallstedt (2007)](https://doi.org/10.1016/j.calphad.2006.10.006) — Bigdeli [82], assessed Mg solid/liquid volume; trace primary expansivity and density sources separately from [Al](Al.md).

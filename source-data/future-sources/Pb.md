@@ -1,5 +1,10 @@
 # Pb — source checklist
 
+- [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — four solid and four liquid drops relative to solid Pb at 18 °C; Fe pickup and the post-run oxygen assay are documented. Derived fusion and means disabled. See [Al](Al.md) for companion metals.
+- [ ] Iitaka, *Sci. Rep. Tohoku Univ.* **8**, 99 (1919) — Awbery–Griffiths [17], pp. 383 and 394. Recover observed Pb enthalpy and any calibration drops separately from the literature-adjusted fusion estimate.
+- [ ] Rudberg (*Pogg. Ann.* **19**, 133, 1830), Person (*Ann. Chim. Phys.* (3) **24**, 136 and 274, 1848 / *Pogg. Ann.* **76**, 432, 1849), Spring (*Bull. Bruxelles* **11**, 400, 1886), Mazzotto (*Atti Torino* **17**, 111, 1882), and Robertson (*Proc. Chem. Soc.* **18**, 131, 1903) — Awbery–Griffiths [1–3, 7, 10], pp. 379–380 and 394. Recover primary Pb data; distinguish cooling-rate estimates and alloy studies from direct heat, and check reuse in Roos.
+- [ ] Glaser (*Metallurgie* **1**, 103 and 121, 1904), [Roos (1916)](https://doi.org/10.1002/zaac.19160940120), and [Wüst–Meuthen–Durrer (1918), no. 204](https://doi.org/10.1007/978-3-642-91075-3) / no. 241 (1922) — Awbery–Griffiths [12–14], p. 394. Verify the original reductions and scope of the quoted Pb fusion values.
+
 - [ ] [Meads–Forsythe–Giauque (1941)](https://doi.org/10.1021/ja01852a028) — [Giauque–Meads ref. 5](../GiauqueMeads1941-low-temperature-calorimetry.md#citation-and-overlap-audit). Recover primary 15–300 K Pb calorimetry separately from integrated functions and the [Ag](Ag.md) experiment.
 - [ ] Keesom–Kamerlingh Onnes, Leiden Communication [No. 143 (1914)](https://doi.org/10.1080/00033790701780303) — Giauque–Meads [14]. Primary 14–80 K Pb \(C_p\); recover the original thermometry, endpoints and specimen separately from [Cu](Cu.md). The linked history identifies the proceedings reprint.
 

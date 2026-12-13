@@ -1,0 +1,59 @@
+printed_page,element,attribution_as_printed,reference,quantity,value,unit,T_degC,note
+378,Al,Pionchon,4,fusion,80,cal/g,,Repeated on p. 391
+378,Al,Glaser,13,fusion,77,cal/g,,Repeated on p. 391
+378,Al,Greenwood,8,fusion,93,cal/g,,Introductory table says 1911
+378,Al,Lascento,15,fusion,64,cal/g,,Repeated on p. 391; bibliography uses Laschtschenko
+378,Al,Wüst,14,fusion,94,cal/g,,Repeated on p. 391; introductory table says 1919
+379,Pb,Rudberg,1,fusion,5.86,cal/g,,Cooling-rate estimate
+379,Sn,Person,2,fusion,14.252,cal/g,,Hg 235.0 °C and air 232.7 °C; rounded to 14.3 on p. 396
+379,Bi,Person,2,fusion,12.640,cal/g,,Hg 270.5 °C and air 266.8 °C; 12.64 on p. 380 and 12.6 on p. 393
+379,Pb,Person,2,fusion,5.369,cal/g,,Hg 334.0 °C and air 326.2 °C; rounded to 5.37 on pp. 380 and 394
+379,Zn,Person,2,fusion,28.13,cal/g,,Hg 433.3 °C and air 415.3 °C; rounded to 28.1 on p. 397
+379,Al,Richards,5,liquid_total_heat_at_melt,258.2,cal/g,,Revises Pionchon; enthalpy datum unverified
+379,Al,Pionchon,4,liquid_total_heat_at_melt,239.4,cal/g,,Enthalpy datum unverified
+379,Zn,Heycock and Neville,6,fusion,28.33,cal/g,,Freezing-point-depression estimate; 28.3 on p. 397
+380,Sn,Guinchant,9,fusion,14.3,cal/g,,Electrical method; repeated on p. 396
+380,Sn,Spring,3,fusion,14.65,cal/g,,Roos input; repeated on p. 396
+380,Sn,Mazzotto,10,fusion,13.6,cal/g,,Roos input; repeated on p. 396
+380,Sn,Robertson,7,fusion,14.05,cal/g,,Roos input; repeated on p. 396
+380,Bi,Mazzotto,10,fusion,12.4,cal/g,,Roos input; repeated on p. 393
+380,Cd,Person,2,fusion,13.7,cal/g,,Roos input
+380,Pb,Spring,3,fusion,5.32,cal/g,,Roos input; repeated on p. 394
+380,Pb,Mazzotto,10,fusion,5.37,cal/g,,Roos input; repeated on p. 394
+380,Pb,Robertson,7,fusion,6.45,cal/g,,Roos input; repeated on p. 394
+380,Zn,Mazzotto,10,fusion,28.0,cal/g,,Roos input; repeated on p. 397
+380,Zn,Robertson,7,fusion,28.1,cal/g,,Roos input; distinct attribution from the identical rounded Person value on p. 397
+381,Al,Roos,12,fusion,80,cal/g,,Comparative cooling estimate; repeated on p. 391
+381,Al,Roos,12,fusion,82,cal/g,,Calorimetric estimate using literature and Tammann's rule; repeated on p. 391
+381,Mg,Roos,12,fusion,70,cal/g,,Comparative cooling estimate
+381,Mg,Roos,12,fusion,72,cal/g,,Calorimetric estimate using literature and Tammann's rule; repeated on p. 395
+391,Al,Jaeger and Diesselhorst,25,specific_heat,0.2144,cal/(g K),18,
+391,Al,Jaeger and Diesselhorst,25,specific_heat,0.2227,cal/(g K),100,
+391,Al,Griffiths and Griffiths,26,specific_heat,0.1899,cal/(g K),-73,
+391,Al,Griffiths and Griffiths,26,specific_heat,0.2045,cal/(g K),-23,
+391,Al,Griffiths and Griffiths,26,specific_heat,0.2144,cal/(g K),27,
+391,Al,Griffiths and Griffiths,26,specific_heat,0.2207,cal/(g K),67,
+391,Al,Griffiths and Griffiths,26,specific_heat,0.2263,cal/(g K),107,
+391,Al,Nernst and Lindemann,27,specific_heat,0.1963,cal/(g K),-38,Bibliography lists Nernst without Lindemann
+391,Al,Nernst and Lindemann,27,specific_heat,0.2098,cal/(g K),58,
+391,Al,Nernst and Lindemann,27,specific_heat,0.2250,cal/(g K),160,
+391,Al,Nernst and Lindemann,27,specific_heat,0.2391,cal/(g K),283,
+392,Sb,Wüst,14,fusion,38.9,cal/g,,Quoted in the per-metal discussion
+393,Bi,Iitaka,17,fusion,12.2,cal/g,,Check measured vs literature-adjusted estimate
+393,Bi,Wüst,14,fusion,10.2,cal/g,,Awbery–Griffiths warn of alloy extrapolation
+394,Pb,Glaser,13,fusion,4.78,cal/g,,
+394,Pb,Iitaka,17,fusion,5.52,cal/g,,Check measured vs literature-adjusted estimate
+394,Pb,Wüst,14,fusion,5.47,cal/g,,
+394,Pb,Roos,12,fusion,6.37,cal/g,,
+396,Sn,Rudberg,1,fusion,13.3,cal/g,,
+396,Sn,Pionchon,4,fusion,14.6,cal/g,,
+396,Sn,Glaser,13,fusion,13.6,cal/g,,
+396,Sn,Roos,12,fusion,14.2,cal/g,,
+396,Sn,Iitaka,17,fusion,13.4,cal/g,,Check measured vs literature-adjusted estimate
+396,Sn,Wüst,14,fusion,13.8,cal/g,,
+397,Zn,Lascento,15,fusion,27,cal/g,,Bibliography uses Laschtschenko
+397,Zn,Greenwood,8,fusion,26,cal/g,,
+397,Zn,Wüst,14,fusion,23,cal/g,,
+397,Zn,Glaser,13,fusion,29.9,cal/g,,
+397,Zn,Iitaka,17,fusion,23.1,cal/g,,Check measured vs literature-adjusted estimate
+397,Zn,Iitaka,17,liquid_specific_heat,0.121,cal/(g K),,Temperature interval not stated in quotation

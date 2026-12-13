@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] White, *Chem. Metall. Eng.* **25**, 17 (1921) — [Awbery–Griffiths ref. 16](../AwberyGriffiths-drop-calorimetry.md#citation-and-overlap-audit), pp. 382–383, primary Ni fusion calorimetry and a molten-pour cross-check. Keep the Monel alloy runs and the critique of Wüst separate from the unary Ni data.
+
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Ni calorimetry. Separate measured Cp from the alternative lattice/electronic and spin-wave reductions; see [Al](Al.md) for other metals.
 
 - [ ] [Haglöf et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102320) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [52], primary magnetic calculations for Ni allotropes. Verify phase, volume and finite-temperature treatment; He only adopts the separate Fe values. See [Co](Co.md).

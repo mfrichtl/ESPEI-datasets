@@ -1,0 +1,32 @@
+{
+  "components": ["SN"],
+  "phases": ["BCT_A5"],
+  "conditions": {"P": 101325, "T": [366.15, 421.15, 421.15, 453.15], "X_SN": [1.0]},
+  "output": "DH",
+  "values": [[[2210.237748], [3586.0486608], [3660.5510568], [4599.2812464]]],
+  "reference": "Awbery and Griffiths (1925/1926), printed p. 396",
+  "bibtex": "AwberyGriffithsFusion",
+  "comments": "Individual drops on the declared BCT_A5 branch, relative to BCT_A5 at 291.15 K. Evaluate with a phase-resolved, reference-aware DH consumer.",
+  "source": {
+    "doi": "10.1088/1478-7814/38/1/343",
+    "audit": "source-data/AwberyGriffiths-drop-calorimetry.md",
+    "snapshot_sha256": "807b8088325dd8d871979843baf51949962fab04a8b4e0c1897d96d777ac20d7",
+    "pdf_pages": [20],
+    "printed_pages": [396],
+    "locator": "Individual total-heat table for Sn",
+    "transcription": "source-data/AwberyGriffiths-total-heat.csv",
+    "table_rows": [2, 3, 4, 5],
+    "data_kind": "observed_drop_enthalpy",
+    "units": "J/mol",
+    "reference_phase": "BCT_A5",
+    "reference_temperature_K": 291.15,
+    "branch_by_row": ["solid", "solid", "solid", "solid"],
+    "basis": "Nominal unary Sn, using 118.71 g/mol of element and 4.184 J/cal (thermochemical calorie assumed); no composition correction.",
+    "molar_mass_g_mol": 118.71,
+    "temperature_scale": "Printed historical Celsius + 273.15; no modern scale correction.",
+    "pressure": "101325 Pa is nominal ambient; measurement pressure unreported.",
+    "specimen": "Carbon 0.02%; traces of Pb and Fe; Sn 99.98% by difference.",
+    "specimen_freezing_temperature_K": 505.15,
+    "uncertainty": "No observation-level uncertainty reported."
+  }
+}
