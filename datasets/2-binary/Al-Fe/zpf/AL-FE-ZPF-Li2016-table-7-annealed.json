@@ -1,0 +1,33 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "AL2FE", "AL5FE2", "AL13FE4"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1373.15, 1273.15, 1273.15, 1273.15, 1173.15, 1073.15, 1073.15, 1073.15, 873.15, 873.15, 873.15]},
+  "values": [
+    [["AL2FE", ["AL"], [0.664]], ["AL5FE2", ["AL"], [0.692]]],
+    [["BCC_B2", ["AL"], [0.518]], ["AL2FE", ["AL"], [0.649]]],
+    [["AL2FE", ["AL"], [0.667]], ["AL5FE2", ["AL"], [0.700]]],
+    [["AL5FE2", ["AL"], [0.725]], ["AL13FE4", ["AL"], [0.746]]],
+    [["BCC_B2", ["AL"], [0.515]], ["AL2FE", ["AL"], [0.653]]],
+    [["BCC_B2", ["AL"], [0.518]], ["AL2FE", ["AL"], [0.659]]],
+    [["AL2FE", ["AL"], [0.668]], ["AL5FE2", ["AL"], [0.699]]],
+    [["AL5FE2", ["AL"], [0.728]], ["AL13FE4", ["AL"], [0.756]]],
+    [["BCC_B2", ["AL"], [0.52]], ["AL2FE", ["AL"], [0.652]]],
+    [["AL2FE", ["AL"], [0.667]], ["AL5FE2", ["AL"], [0.707]]],
+    [["AL5FE2", ["AL"], [0.731]], ["AL13FE4", ["AL"], [0.763]]]
+  ],
+  "bibtex": "LiScherfHeilmaierStein2016AlFe",
+  "reference": "Li et al. (2016), Table 7, heat-treated alloys (HT)",
+  "comments": "Separate adjacent two-phase fields at each anneal temperature. Some reported endpoints are author averages; Table 8 examples are part of the same campaign.",
+  "source": {
+    "doi": "10.1007/s11669-015-0446-7",
+    "snapshot_sha256": "2ce7f37cffdff6bac7c028c56ad21b59fe4a33c8463a1a208924c29b311703f4",
+    "locator": "Tables 4 and 7, pp. 166 and 170 (PDF pp. 5 and 9).",
+    "audit": "source-data/Li2016-Al-Fe.md#table-7-phase-limits-and-tie-lines",
+    "table_7_rows": [1, 2, 2, 2, 3, 5, 5, 5, 8, 8, 8],
+    "composition_basis": "EPMA phase at.% Al divided by 100; stated accuracy ±0.5 at.% Al.",
+    "temperature_conversion": "Anneal °C + 273.15; no correction.",
+    "pressure_convention": "Nominal 101325 Pa; Ar backfill reported, absolute pressure unreported."
+  }
+}

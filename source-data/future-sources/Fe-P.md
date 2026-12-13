@@ -1,6 +1,6 @@
 # Fe–P — source checklist
 
-- [ ] Schürmann–Kaiser (1980), *Arch. Eisenhüttenwes.* **51**, 325–327 — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [80Sch], primary melting equilibria. Recover Fe–P runs and phase assignments separately from [Al–Fe](Al-Fe.md).
+- [ ] Schürmann–Kaiser (1980), *Arch. Eisenhüttenwes.* **51**, 325–327 — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [80Sch] and [Li et al.](../Li2016-Al-Fe.md) [21], primary melting equilibria. Li's overlays are Al–Fe only; recover Fe–P runs and phase assignments separately from [Al–Fe](Al-Fe.md).
 
 - [ ] Hattendorf–Buchner–Inden, *Steel Research* **59** (1988), 279–280 as cited — [Onink](../Onink1993-lattice-volume.md#citation-leads) [11]. Resolve the original reference and the reported sign of the effect of dissolved P on ferrite lattice parameter; do not derive a correction from the [P-bearing Fe–C specimen](C-Fe-P.md).
 

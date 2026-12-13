@@ -1,0 +1,27 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "AL2FE", "AL5FE2", "AL13FE4"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1123.15, 1123.15, 1123.15, 1073.15, 1073.15]},
+  "values": [
+    [["BCC_B2", ["AL"], [0.509]], ["AL2FE", ["AL"], [0.655]]],
+    [["AL2FE", ["AL"], [0.668]], ["AL5FE2", ["AL"], [0.702]]],
+    [["AL5FE2", ["AL"], [0.729]], ["AL13FE4", ["AL"], [0.765]]],
+    [["BCC_B2", ["AL"], [0.517]], ["AL2FE", ["AL"], [0.656]]],
+    [["AL2FE", ["AL"], [0.669]], ["AL5FE2", ["AL"], [0.701]]]
+  ],
+  "bibtex": "LiScherfHeilmaierStein2016AlFe",
+  "reference": "Li et al. (2016), Table 7, 800 and 850 °C diffusion-couple solid interfaces (DC)",
+  "comments": "Each row is a distinct local solid–solid interface, not a bulk equilibrium of all layers. Compositions were extrapolated to the interfaces from EPMA profiles. The couples were furnace-cooled; compare separately with the independently annealed bulk-alloy series.",
+  "source": {
+    "doi": "10.1007/s11669-015-0446-7",
+    "snapshot_sha256": "2ce7f37cffdff6bac7c028c56ad21b59fe4a33c8463a1a208924c29b311703f4",
+    "locator": "Tables 5 and 7 and Fig. 9, pp. 166, 170–171 (PDF pp. 5, 9–10).",
+    "audit": "source-data/Li2016-Al-Fe.md#table-7-phase-limits-and-tie-lines",
+    "table_7_rows": [4, 4, 4, 6, 6],
+    "composition_basis": "EPMA interface at.% Al divided by 100; stated accuracy ±0.5 at.% Al. Use Table 7 averages in preference to the individual Fig. 9 profile.",
+    "temperature_conversion": "Couple anneal °C + 273.15; no correction.",
+    "pressure_convention": "Nominal 101325 Pa; anneal under Ar, absolute pressure unreported."
+  }
+}

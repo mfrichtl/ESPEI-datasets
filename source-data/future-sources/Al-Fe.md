@@ -5,8 +5,7 @@ Recover original runs and specimen metadata before using replotted or reduced da
 
 ## 1. Equilibria and ordering
 
-- [ ] [Li, Scherf, Heilmaier & Stein (2016)](https://doi.org/10.1007/s11669-015-0446-7) — primary 50–80 at.% Al study; long anneals, EPMA, diffusion couples and DTA. Prioritize measured ties, ε event temperatures and formation of θ; distinguish DTA-extrapolated ε boundaries and literature Tables 2–3 from primary results.
-- [ ] [Stein & Palm (2007)](https://doi.org/10.3139/146.101512) — primary DTA on 64 alloys; liquidus/solidus including the shallow Fe-rich melting maximum, ordering, magnetic transitions and Al-rich arrests. Separate equilibrium events from defect annealing and possible carbide effects.
+- [ ] [Stein & Palm (2007)](https://doi.org/10.3139/146.101512) — [Li et al.](../Li2016-Al-Fe.md) [29], primary DTA on 64 alloys; liquidus/solidus including the shallow Fe-rich melting maximum, ordering, magnetic transitions and Al-rich arrests. Separate equilibrium events from defect annealing and possible carbide effects; Li Fig. 1 and the Turchanin evaluation reuse some results.
 - [ ] [Hamada et al. (2021)](https://doi.org/10.1080/14686996.2021.1915691) — primary η/η′/η″/η‴/ηₘ equilibria. Recover Table 4 ties and Table 2 DSC with run direction, flags and quench effects. Check the phase diagram and conclusions alongside the ambiguous abstract reaction wording.
 - [ ] [Han, Ohnuma & Kainuma (2016)](https://doi.org/10.1016/j.jallcom.2016.01.215) — primary Al-rich tie lines, ε range, heating arrests and evidence for the θ peritectic. Candidate whole-source holdout against Li et al.; retain disagreement in θ solubility.
 - [ ] [Ikeda et al. (2001)](https://doi.org/10.1016/S0966-9795(01)00058-9) — primary Fe-rich ordered-bcc boundaries. Verify phase-specific compositions, method and equilibration.
@@ -30,6 +29,13 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [ ] Edgar (1949) [49Edg], *Trans. AIME* **180**, 225–229 — primary dilute Fe-in-Al solvus by electrical resistivity; compare measurement limits with Oscarsson's methods and avoid treating literature overlays as separate rows.
 - [ ] Isawa–Murakami (1927) [27Isa], *Kinzoku no Kenkyu* **4**, 467–477 — primary legacy γ loop and ε thermal arrests; lower midrange temperatures and possible superheating/undercooling.
 - [ ] Gebhardt–Obrowski (1953) [53Geb], *Z. Metallkd.* **44**, 154–160 — primary Al-rich homogeneity limits; separate pure-Al melts from alloy runs and compare anneal histories.
+- [ ] [Gwyer (1908)](https://doi.org/10.1002/zaac.19080570106) — Li [11], primary legacy alloy survey; isolate original Fe–Al results from [Al–Cd](Al-Cd.md), [Al–Co](Al-Co.md), [Al–Cu](Al-Cu.md), [Al–Ni](Al-Ni.md) and [Al–Pb](Al-Pb.md). Verify composition basis and overlapping later thermal records.
+- [ ] [Kurnakow, Urasow & Grigorjew (1922)](https://doi.org/10.1002/zaac.19221250112) — Li [12], primary historical binary equilibria. Recover underlying assays and arrests before interpreting the Fig. 1 overlay.
+- [ ] Ageew & Vher (1930), *J. Inst. Met.* **44**, 83–96 — Li [15], primary diffusion and Al-rich melting evidence. Verify original author spelling, thermal runs, phase labels and evidence for the θ reaction.
+- [ ] Osawa (1933), *Sci. Rep. Tohoku Univ.* **22**, 803–823 — Li [16], primary binary thermal data. Confirm the ε peritectic/eutectoid and distinguish from Isawa–Murakami.
+- [ ] [Honda & Horikawa (1972)](https://doi.org/10.1007/BF00437635) — Li [20], primary extraction and identification of FeAl₃ (historical θ label); isolate [Al–Co](Al-Co.md), [Al–Cu](Al-Cu.md), [Al–Mg](Al-Mg.md) and [Al–Ni](Al-Ni.md) results. Verify alloy preparation and whether limits are equilibrium or residues after extraction.
+- [ ] Li et al. (2015), *MRS Proceedings* **1760**, 55–60 — Li [35], primary B2 + ζ microstructure and DTA. Trace reused samples and Fig. 2(d); reconcile earlier wet-chemical assays with 2016 EPMA before counting independent observations.
+- [ ] [Stein, Sauthoff & Palm (2004)](https://doi.org/10.1515/ijmr-2004-0096) — Li [34], binary-edge evidence cited for ζ/η/θ widths at 1000 °C. Verify whether original compositions and assays were on the binary edge or in [Al–Fe–Zr](Al-Fe-Zr.md).
 
 ## 2. Thermochemistry and magnetic properties, in parallel with equilibria
 
@@ -60,6 +66,7 @@ Recover original runs and specimen metadata before using replotted or reduced da
 ## 3. Structures, model benchmarks and optional properties
 
 - [ ] [Stein et al. (2010)](https://doi.org/10.1016/j.intermet.2009.07.006) — primary in-situ neutron refinement of ε-Fe₅Al₈; check site ratios and occupancies for competing CEF models.
+- [ ] [Vogel, Stein & Palm (2010)](https://doi.org/10.1007/s00339-010-5619-y) — Li [6], primary high-temperature ε diffraction; compare specimen, neutron runs and refinements with Li [5] (Stein et al.) before using separate constraints.
 - [ ] [Chumak, Richter & Ehrenberg (2010)](https://doi.org/10.1107/S0108270110033202) — primary FeAl₂ redetermination; compare mixed sites and phase basis with the older refinements.
 - [ ] Corby–Black (1973) [73Cor], *Acta Crystallogr. B* **29**, 2669–2677 — primary ζ structure by anomalous dispersion; reconcile cell contents and sites with Chumak et al.
 - [ ] [Burkhardt et al. (1994)](https://doi.org/10.1107/S0108768193013989) — primary η-parent refinement; compare the partially occupied channels with newer Fe/Al co-occupation refinements.
@@ -67,13 +74,25 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [ ] [Okamoto et al. (2017)](https://doi.org/10.1016/j.actamat.2017.02.060) — primary η′-Fe₃Al₈ structure; use alongside the η-family equilibria, without treating ideal composition as a measured tie endpoint.
 - [ ] [Okamoto et al. (2019)](https://doi.org/10.1080/14686996.2019.1613174) — primary η″ structure and composition modulation; check possible ordering induced by quenching.
 - [ ] [Black (1955), Part I](https://doi.org/10.1107/S0365110X5500011X) [55Bla] — primary θ structure under the historical FeAl₃ label; compare against the refined structure.
+- [ ] Black (1955), Part II, *Acta Crystallogr.* **8**, 175–182 — Li [10], continuation of the primary θ refinement. Trace which measurements are shared with Part I and reconcile formula/cell contents with Grin et al.
 - [ ] [Grin et al. (1994)](https://doi.org/10.1524/zkri.1994.209.6.479) — primary Fe₄Al₁₃ refinement; check which crystallographic sites justify θ sublattice constraints.
-- [ ] [Sundman et al. (2009)](https://doi.org/10.1016/j.actamat.2009.02.046) — four-sublattice chemical and magnetic-order comparator; [NIST download](https://materialsdata.nist.gov/handle/11115/58). Audit B2, D0₃ and B32 branch mapping and engine support.
+- [ ] [Sundman et al. (2009)](https://doi.org/10.1016/j.actamat.2009.02.046) — Li [32], four-sublattice chemical and magnetic-order comparator; [SGTE file index](https://data.orchid-project.org/systems/AL-FE.html). Audit B2, D0₃ and B32 branch mapping and engine support.
+- [ ] Seiersten (1998), COST 507, EUR 18499 vol. 2, pp. 34–39 — Li [30], binary model comparison. Match the published version and assess ε/η reaction spacings separately from the historical measurements.
+- [ ] [Du et al. (2008)](https://doi.org/10.1016/j.intermet.2008.01.003) — Li [31], binary-edge model benchmark with congruent θ in Li Table 3. Distinguish the assessed binary from experiments in [Al–Fe–Si](Al-Fe-Si.md).
+- [ ] [Jacobs & Schmid-Fetzer (2009)](https://doi.org/10.1016/j.calphad.2008.07.010) — Li [33], Gibbs and thermochemical model comparator. Locate both ε eutectoid alternatives and distinguish model predictions from legacy arrests selected for optimization.
 - [ ] [Rank, Franke & Seifert (2019)](https://doi.org/10.3139/146.111765) — benchmark for Al-rich CEF and measured-Cp descriptions. Shares Rank (2018) measurements; the modeled properties are comparisons.
 - [ ] [Ilatovskaia et al. (2023)](https://doi.org/10.1016/j.jallcom.2022.168361) — updated η-parent sublattice model; check occupancies and which low-temperature variants the parameterization actually supports.
 - [ ] [Paek, Pak & Kang (2015)](https://doi.org/10.1007/s11663-015-0369-z) — MQM liquid benchmark with an Al–Fe binary description. Recover normalization and coordination convention independently of the [Al–Fe–O](Al-Fe-O.md) fit.
 - [ ] [Desai (1987), selected binary Al alloys](https://doi.org/10.1063/1.555788) — evaluated values and locator for Fe-rich primary Cp, low-temperature electronic coefficients and formation/activity data. Separate reused primary data and the other binary Al systems from evaluated Al–Fe functions.
 - [ ] Kubaschewski (1982) [82Kub], *Iron-Binary Phase Diagrams*, pp. 5–9 — historical chart and source guide; check shared evidence with Kattner–Burton.
+- [ ] Burkhardt et al. (1998), *Aluminium–Transition Metal Phase Diagrams*, pp. 54–58 — Li [27], evaluated invariant temperatures without a plotted diagram. Trace primary data and θ congruency assumption; distinct from the 1994 η refinement.
+- [ ] [Turchanin et al. (2013)](https://doi.org/10.7121/msi-eureka-20.10236.1.8) — Li [28], assessed chart and source guide. Identify temperatures revised from Stein–Palm DTA and distinguish them from the later MSI evaluation.
+- [ ] [Palm (2009)](https://doi.org/10.3139/146.110056) — Li [2], source guide for MPIE Fe–Al experiments; trace transitions and structures to the original studies rather than using overview plots as new data.
+- [ ] [Stoloff (1998)](https://doi.org/10.1016/S0921-5093(98)00909-5) — Li [1], iron-aluminide review and guide to Fe-rich ordering and specimen state.
+- [ ] [Morris & Morris-Muñoz (2011)](https://doi.org/10.1002/adem.201000210) — Li [3], source guide for structural Fe–Al alloys. Separate processing and property studies from binary equilibrium evidence.
+- [ ] Villars & Calvert (1991), *Pearson's Handbook of Crystallographic Data for Intermetallic Phases*, 2nd ed. — Li [4], structure source guide for the FeAl B2 lattice parameter; recover the underlying composition and measurement conditions.
+- [ ] [Höhne et al. (1990)](https://doi.org/10.1016/0040-6031(90)80235-Q) — Li [36], DTA tangent-onset and rate-dependent temperature calibration guide. See [Al–Co](Al-Co.md) for Li [38] on obtaining liquidus temperatures.
+- [ ] [Höhne (1991)](https://doi.org/10.1007/BF01912232) — Li [37], follow-up on thermal calibration. Check distinctions between instrument calibration and sample-specific thermal lag.
 - [ ] [Stein (2022), MSI evaluation](https://doi.org/10.7121/msi-eureka-20.10236.2.7) — revised diagram and literature guide, including η-family evidence. Record which boundaries reuse Hamada et al.
 - [ ] [Hallstedt (2025), SGTE collection](https://doi.org/10.1016/j.calphad.2025.102833) — [Al–Fe file index](https://data.orchid-project.org/systems/AL-FE.html); obtain named TDB versions with original headers, especially Sundman, Zienert–Fabrichnaya, Rank and Ilatovskaia. Database outputs are not extra measurements.
 - [ ] Saunders–Rivlin (1987) [87Sau], *Z. Metallkd.* **78**, 795–801 — evaluated legacy Al-rich binary/ternary context; see [Al–Cr–Fe](Al-Cr-Fe.md).
@@ -89,4 +108,5 @@ Recover original runs and specimen metadata before using replotted or reduced da
 
 ## Ingested
 
+- [x] [Li, Scherf, Heilmaier & Stein (2016)](../Li2016-Al-Fe.md) — 46 enabled annealed, diffusion-interface and DTA boundary rows; 16 held DTA temperatures. The digitized ε markers are distinct from extrapolated boundaries. θ formation remains tentative in this source.
 - [x] [Kattner–Burton (1993)](../KattnerBurton1993-Al-Fe.md) — inspected the supplied diagram and transcribed 15 evaluated Table 1 entries as a disabled comparison. Figure overlays and Table 4 are source leads and a historical model, respectively; no primary observations were recovered from them.

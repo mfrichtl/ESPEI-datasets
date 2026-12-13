@@ -1,5 +1,8 @@
 # Al–Cu — source checklist
 
+- [ ] [Gwyer (1908)](https://doi.org/10.1002/zaac.19080570106) — [Li et al.](../Li2016-Al-Fe.md) [11], primary binary survey. Isolate Al–Cu runs and compare with later thermal studies for overlap; see [Al–Fe](Al-Fe.md) for the other binaries.
+- [ ] [Honda & Horikawa (1972)](https://doi.org/10.1007/BF00437635) — Li [20], primary Al₂Cu isolation; verify assays, thermal history and effects of dissolution before treating residues as bulk phase compositions.
+
 - [ ] [Hidnert (1925), NBS S497](https://nvlpubs.nist.gov/nistpubs/scientificpapers/nbsscientificpaper497vol19_a2b.pdf) — [Pochapsky ref. 8](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), primary macroscopic expansion, §V.2. Verify composition, thermal history and the measured length basis separately from [pure Al](Al.md).
 
 - [ ] [Stoebe et al. (1965)](https://doi.org/10.1016/0001-6160%2865%2990135-5) — [Kramer–Nölting Table 1 ref. 12](../KramerNoelting1972-calorimetry.md#citation-and-overlap-audit) leads to NMR Al self-diffusion in solid solutions. Recover Al–Cu composition and temperature dependence separately from [unary Al](Al.md), [Al–Mg](Al-Mg.md), and [Al–Zn](Al-Zn.md).

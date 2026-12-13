@@ -1,0 +1,41 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "AL2FE", "AL5FE2", "AL8FE5_D82", "AL13FE4", "FCC_A1", "LIQUID"],
+  "output": "DTA_EVENT_T",
+  "conditions": {
+    "P": 101325,
+    "T": [1418.15, 1429.15, 1418.15, 1428.15, 1432.15, 1428.15, 1423.15, 1424.15, 1423.15, 1423.15, 1422.15, 926.15, 1423.15, 927.15, 1504.15, 1368.15],
+    "X_AL": [-1]
+  },
+  "values": [[[1418.15], [1429.15], [1418.15], [1428.15], [1432.15], [1428.15], [1423.15], [1424.15], [1423.15], [1423.15], [1422.15], [926.15], [1423.15], [927.15], [1504.15], [1368.15]]],
+  "bibtex": "LiScherfHeilmaierStein2016AlFe",
+  "reference": "Li et al. (2016), Table 6 held events and two ε invariant temperatures from §3.1",
+  "comments": "Temperature-only invariants lack the compositions required by the native ZPF likelihood. The θ formation assignment is tentative, and the Fe-68.0Al and Fe-76.7Al liquidus points are too near branch joins for an unambiguous incipient-solid assignment. X_AL = -1 is only a loader index. Bulk compositions below identify specimens; these are not phase endpoints.",
+  "source": {
+    "doi": "10.1007/s11669-015-0446-7",
+    "snapshot_sha256": "2ce7f37cffdff6bac7c028c56ad21b59fe4a33c8463a1a208924c29b311703f4",
+    "locator": "Table 6 and Fig. 7, p. 169 (PDF p. 8); §3.1, p. 165 (PDF p. 4).",
+    "audit": "source-data/Li2016-Al-Fe.md#table-6-and-the-invariant-arrests",
+    "rows": [
+      {"alloy_at_pct_al": 66.8, "event": "ζ ⇌ η + ε", "t_C": 1145, "accuracy_K": 1},
+      {"alloy_at_pct_al": 66.8, "event": "L ⇌ η + ε", "t_C": 1156, "accuracy_K": 2},
+      {"alloy_at_pct_al": 68.0, "event": "ζ ⇌ η + ε", "t_C": 1145, "accuracy_K": 1},
+      {"alloy_at_pct_al": 68.0, "event": "L ⇌ η + ε", "t_C": 1155, "accuracy_K": 1},
+      {"alloy_at_pct_al": 68.0, "event": "liquidus", "t_C": 1159, "accuracy_K": 3},
+      {"alloy_at_pct_al": 69.4, "event": "L ⇌ η + ε", "t_C": 1155, "accuracy_K": 1},
+      {"alloy_at_pct_al": 71.7, "event": "L + η ⇌ θ (tentative)", "t_C": 1150, "accuracy_K": 1},
+      {"alloy_at_pct_al": 72.9, "event": "L + η ⇌ θ (tentative)", "t_C": 1151, "accuracy_K": 1},
+      {"alloy_at_pct_al": 74.2, "event": "L + η ⇌ θ (tentative)", "t_C": 1150, "accuracy_K": 1},
+      {"alloy_at_pct_al": 74.5, "event": "L + η ⇌ θ (tentative)", "t_C": 1150, "accuracy_K": 1},
+      {"alloy_at_pct_al": 74.9, "event": "L + η ⇌ θ (tentative)", "t_C": 1149, "accuracy_K": 1},
+      {"alloy_at_pct_al": 76.7, "event": "L ⇌ θ + (Al)", "t_C": 653, "accuracy_K": 1},
+      {"alloy_at_pct_al": 76.7, "event": "liquidus", "t_C": 1150, "accuracy_K": 3},
+      {"alloy_at_pct_al": 78.9, "event": "L ⇌ θ + (Al)", "t_C": 654, "accuracy_K": 1},
+      {"alloy_at_pct_al": null, "event": "L + B2 ⇌ ε", "t_C": 1231, "accuracy_K": null},
+      {"alloy_at_pct_al": null, "event": "ε ⇌ B2 + ζ", "t_C": 1095, "accuracy_K": null}
+    ],
+    "temperature_conversion": "Reported °C + 273.15. Last two rows are study-level temperatures; remaining Table 2 summaries repeat or estimate the Table 6 events.",
+    "pressure_convention": "Nominal 101325 Pa; DTA under Ar, absolute pressure unreported."
+  }
+}

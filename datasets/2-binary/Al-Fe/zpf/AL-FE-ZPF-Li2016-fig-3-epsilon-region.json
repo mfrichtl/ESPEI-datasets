@@ -1,0 +1,42 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "AL2FE", "AL8FE5_D82", "LIQUID"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1522.15, 1510.15, 1493.15, 1488.15, 1481.15, 1471.15, 1467.15, 1497.15, 1490.15, 1480.15, 1465.15, 1459.15, 1450.15, 1436.15, 1482.15, 1450.15, 1417.15, 1376.15, 1396.15, 1407.15]},
+  "values": [
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.573]]],
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.590]]],
+    [["AL8FE5_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.609]]],
+    [["AL8FE5_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.612]]],
+    [["AL8FE5_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.626]]],
+    [["AL8FE5_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.636]]],
+    [["AL8FE5_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.644]]],
+    [["AL8FE5_D82", ["AL"], [0.573]], ["LIQUID", ["AL"], [null]]],
+    [["AL8FE5_D82", ["AL"], [0.590]], ["LIQUID", ["AL"], [null]]],
+    [["AL8FE5_D82", ["AL"], [0.597]], ["LIQUID", ["AL"], [null]]],
+    [["AL8FE5_D82", ["AL"], [0.609]], ["LIQUID", ["AL"], [null]]],
+    [["AL8FE5_D82", ["AL"], [0.612]], ["LIQUID", ["AL"], [null]]],
+    [["AL8FE5_D82", ["AL"], [0.626]], ["LIQUID", ["AL"], [null]]],
+    [["AL8FE5_D82", ["AL"], [0.636]], ["LIQUID", ["AL"], [null]]],
+    [["BCC_B2", ["AL"], [null]], ["AL8FE5_D82", ["AL"], [0.573]]],
+    [["BCC_B2", ["AL"], [null]], ["AL8FE5_D82", ["AL"], [0.590]]],
+    [["BCC_B2", ["AL"], [null]], ["AL8FE5_D82", ["AL"], [0.597]]],
+    [["AL8FE5_D82", ["AL"], [0.612]], ["AL2FE", ["AL"], [null]]],
+    [["AL8FE5_D82", ["AL"], [0.626]], ["AL2FE", ["AL"], [null]]],
+    [["AL8FE5_D82", ["AL"], [0.636]], ["AL2FE", ["AL"], [null]]]
+  ],
+  "bibtex": "LiScherfHeilmaierStein2016AlFe",
+  "reference": "Li et al. (2016), Fig. 3, digitized DTA boundary observations",
+  "comments": "Blue marker centers on resolved branches only. Liquidus points locate the liquid; ε solidus and solvus points locate the edge of single-phase ε at the bulk alloy composition. No sampled or extrapolated diagram curves, horizontal invariant arrests or second endpoints.",
+  "source": {
+    "doi": "10.1007/s11669-015-0446-7",
+    "snapshot_sha256": "2ce7f37cffdff6bac7c028c56ad21b59fe4a33c8463a1a208924c29b311703f4",
+    "locator": "Fig. 3, p. 167 (PDF p. 6); §§2 and 3.1.",
+    "audit": "source-data/Li2016-Al-Fe.md#figure-3-dta-of-the-epsilon-field",
+    "raw_points": "source-data/Li2016-fig-3-dta.csv",
+    "composition_basis": "Marker centers rounded to 0.1 at.% Al, confirmed against Table 4 alloy compositions, then divided by 100.",
+    "temperature_conversion": "Marker centers rounded to the nearest °C before adding 273.15; digitizer rounding is not reported measurement accuracy.",
+    "pressure_convention": "Nominal 101325 Pa; DTA under Ar, absolute pressure unreported."
+  }
+}
