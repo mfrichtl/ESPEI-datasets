@@ -1,0 +1,30 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "conditions": {"P": 101325, "T": [933.61], "X_AL": [1.0]},
+  "output": "DS-FCC_A1-LIQUID",
+  "values": [[[11.332]]],
+  "reference": "Desai (1987), Table VII footer, entropy of melting",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Derived from the same fusion enthalpy and the IPTS-68 melting temperature.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table VII footer, entropy of melting",
+    "printed_pages": [
+      631
+    ],
+    "pdf_pages": [
+      11
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/(mol Al K)",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "reaction": "Al(FCC_A1) -> Al(LIQUID) at the same T and P",
+    "reported_plus_minus_J_per_mol_Al_K": 0.16
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1", "GAS"],
+  "conditions": {"P": 101325, "T": [0], "X_AL": [1.0]},
+  "output": "HM_SUB",
+  "values": [[[327346]]],
+  "reference": "Desai (1987), Table X annotation, sublimation enthalpy at 0 K",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Standard-state extrapolation; no equilibrium vapor pressure is inferred at 0 K.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table X annotation, sublimation enthalpy at 0 K",
+    "printed_pages": [
+      635
+    ],
+    "pdf_pages": [
+      15
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/mol Al",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "reaction": "Al(FCC_A1) -> Al(GAS)",
+    "reference_phase": "FCC_A1",
+    "printed_value_kJ_per_mol_Al": 327.346,
+    "reported_plus_minus_J_per_mol_Al": 2100
+  }
+}

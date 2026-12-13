@@ -1,0 +1,63 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "conditions": {"P": 101325, "T": [298.15, 300.0, 350.0, 400.0, 450.0, 500.0, 550.0, 600.0, 650.0, 700.0, 750.0, 800.0, 900.0, 933.61]},
+  "output": "DH",
+  "values": [[[0.0], [45.0], [1278.0], [2548.0], [3849.0], [5178.0], [6536.0], [7924.0], [9343.0], [10796.0], [12285.0], [13812.0], [16986.0], [18090.0]]],
+  "reference": "Desai (1987), Table VII, solid branch, DH_cond_J_mol",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Solid branch of the joint heat capacity and enthalpy evaluation. The inconsistent printed 850 K enthalpy is preserved in the raw table and excluded here.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table VII, solid branch, DH_cond_J_mol",
+    "printed_pages": [
+      630
+    ],
+    "pdf_pages": [
+      10
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/mol Al",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "transcription": "source-data/Desai1987-Al-table-VII.csv",
+    "table_rows": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15
+    ],
+    "reference_temperature_K": 298.15,
+    "reference_phase": "FCC_A1",
+    "excluded_table_rows": [
+      13
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL",
+        "VA"
+      ]
+    ]
+  }
+}

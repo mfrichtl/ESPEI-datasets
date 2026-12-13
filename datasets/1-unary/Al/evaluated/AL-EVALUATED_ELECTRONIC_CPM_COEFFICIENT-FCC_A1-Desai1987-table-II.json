@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "conditions": {"P": 101325, "T": [0]},
+  "output": "EVALUATED_ELECTRONIC_CPM_COEFFICIENT",
+  "values": [[[0.00135]]],
+  "reference": "Desai (1987), Table II and Table IV footnote, recommended electronic coefficient",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. T = 0 indexes a low-temperature coefficient in Cp,e = gamma T, not a point observation.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table II and Table IV footnote, recommended electronic coefficient",
+    "printed_pages": [
+      626,
+      627
+    ],
+    "pdf_pages": [
+      6,
+      7
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/(mol Al K^2)",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "printed_value_mJ_per_mol_Al_K2": 1.35,
+    "printed_plus_minus_mJ_per_mol_Al_K2": 0.001,
+    "reported_plus_minus_J_per_mol_Al_K2": 1e-06,
+    "temperature_index": "Low-temperature limiting coefficient; no single measurement temperature."
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL",
+        "VA"
+      ]
+    ]
+  }
+}

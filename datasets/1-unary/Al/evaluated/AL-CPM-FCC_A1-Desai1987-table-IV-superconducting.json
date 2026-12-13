@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "conditions": {"P": 101325, "T": [0.1, 0.3, 0.5, 1.0, 1.16]},
+  "output": "CPM",
+  "values": [[[8.37e-07], [6.63e-05], [0.000491], [0.00278], [0.00366]]],
+  "reference": "Desai (1987), Table IV, superconducting Al",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Footnote b: superconducting. The phase label identifies the FCC structure only; it does not imply native superconducting model support.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table IV, superconducting Al",
+    "printed_pages": [
+      627
+    ],
+    "pdf_pages": [
+      7
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/(mol Al K)",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "branch": "superconducting",
+    "transcription": "source-data/Desai1987-Al-table-IV.csv",
+    "table_rows": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL",
+        "VA"
+      ]
+    ]
+  }
+}

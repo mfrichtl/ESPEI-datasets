@@ -1,0 +1,31 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["LIQUID", "GAS"],
+  "conditions": {"P": 101325, "T": [2793], "X_AL": [1.0]},
+  "output": "SM_VAP",
+  "values": [[[105.26]]],
+  "reference": "Desai (1987), Table X annotation, vaporization entropy at normal boiling",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Shares the evaluated 1-atm boiling row (2793 K, 293995 J/mol Al).",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table X annotation, vaporization entropy at normal boiling",
+    "printed_pages": [
+      635
+    ],
+    "pdf_pages": [
+      15
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/(mol Al K)",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "reaction": "Al(LIQUID) -> Al(GAS)",
+    "reference_phase": "LIQUID",
+    "reported_plus_minus_J_per_mol_Al_K": 0.8
+  }
+}

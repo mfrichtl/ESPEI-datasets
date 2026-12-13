@@ -1,0 +1,44 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1"],
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "DH",
+  "values": [[[4543]]],
+  "reference": "Desai (1987), Table IV footnote, FCC_A1 enthalpy increment",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Uses the same-phase 0 K enthalpy zero.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table IV footnote, FCC_A1 enthalpy increment",
+    "printed_pages": [
+      627
+    ],
+    "pdf_pages": [
+      7
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/mol Al",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "reference_phase": "FCC_A1",
+    "reference_temperature_K": 0.0,
+    "reported_plus_minus_J_per_mol_Al": 10
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL",
+        "VA"
+      ]
+    ]
+  }
+}

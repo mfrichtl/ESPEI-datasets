@@ -1,0 +1,32 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "conditions": {"P": 101325, "T": [933.61], "X_AL": [1.0]},
+  "output": "DH-FCC_A1-LIQUID",
+  "values": [[[10580]]],
+  "reference": "Desai (1987), Table VIII and §3.4, recommended enthalpy of melting",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Extrapolated difference of the Table VII solid and liquid enthalpies. The liquid trend uses McDonald and Awbery–Griffiths; He et al. (2021) reuse the recommendation.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table VIII and §3.4, recommended enthalpy of melting",
+    "printed_pages": [
+      632,
+      633
+    ],
+    "pdf_pages": [
+      12,
+      13
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/mol Al",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "reaction": "Al(FCC_A1) -> Al(LIQUID) at the same T and P",
+    "reported_plus_minus_J_per_mol_Al": 150
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["GAS"],
+  "conditions": {"P": 101325, "T": [298.15]},
+  "output": "SM",
+  "values": [[[164.444]]],
+  "reference": "Desai (1987), Table IV footnote and §3.5, monatomic gas entropy",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Adopted from Glushko et al. [51]; it is the absolute anchor for the Table VII gas entropy increments.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table IV footnote and §3.5, monatomic gas entropy",
+    "printed_pages": [
+      627,
+      634
+    ],
+    "pdf_pages": [
+      7,
+      14
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "J/(mol Al K)",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "reported_plus_minus_J_per_mol_Al_K": 0.002
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL"
+      ]
+    ]
+  }
+}

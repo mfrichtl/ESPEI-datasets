@@ -1,0 +1,31 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "conditions": {"P": 101325, "T": [933.61], "X_AL": [1.0]},
+  "output": "EVALUATED_TRANSFORMATION_T",
+  "values": [[[933.61]]],
+  "reference": "Desai (1987), Table VII footer and §3.1, IPTS-68 secondary reference point",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Historical scale assignment; the modern ITS-90 Al fixed point is a separate record.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table VII footer and §3.1, IPTS-68 secondary reference point",
+    "printed_pages": [
+      625,
+      631
+    ],
+    "pdf_pages": [
+      5,
+      11
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "K",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "reaction": "Al(FCC_A1) -> Al(LIQUID)"
+  }
+}

@@ -24,7 +24,10 @@ This description is an assessment and supplies no new calorimetric
 observations. The constant and linear Gibbs terms are the authors'
 offsets, which cancel from the \(C_p\) calculation. Section 3.2
 cites the two-state framework and uses prior thermochemical
-evaluations. Keep their lineage distinct from new primary fitting
+evaluations. Table 1 and §2.2.1 use the
+[Desai (1987) fusion recommendation](Desai1987-aluminum-thermochemistry.md#fusion-recommendation-and-quotations),
+10580 J/mol, derived from Desai's evaluated solid and liquid enthalpy
+branches. Keep their lineage distinct from new primary fitting
 rows. The remaining [Al](future-sources/Al.md),
 [C](future-sources/C.md) and [Al–C](future-sources/Al-C.md) model
 and source crosswalks remain separate; this record is scoped to

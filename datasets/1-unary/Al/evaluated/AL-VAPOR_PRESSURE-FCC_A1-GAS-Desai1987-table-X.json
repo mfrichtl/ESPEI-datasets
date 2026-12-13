@@ -1,0 +1,44 @@
+{
+  "disabled": true,
+  "components": ["AL", "VA"],
+  "phases": ["FCC_A1", "GAS"],
+  "conditions": {"P": 101325, "T": [298.15, 300.0, 400.0, 500.0, 600.0, 700.0, 800.0, 900.0, 933.61], "X_AL": [1.0]},
+  "output": "VAPOR_PRESSURE",
+  "values": [[[2.2798125e-46], [5.1777075e-46], [1.1449725e-31], [4.49883e-23], [2.3608725e-17], [2.816835e-13], [3.1512075e-10], [7.3055325e-08], [3.48558e-07]]],
+  "reference": "Desai (1987), Table X, solid-to-gas branch, p_atm",
+  "bibtex": "Desai1987Al",
+  "comments": "Disabled: evaluated comparison only. Calculated from the shared Table VII functions and Table IX 298.15 K sublimation anchor. Gas ideality is assumed up to boiling.",
+  "source": {
+    "doi": "10.1007/BF00503647",
+    "snapshot_sha256": "99c527f03059c5cbd7c480ffb5158c6aa57923c8b54769ec48d2ad6096b77877",
+    "locator": "Table X, solid-to-gas branch, p_atm",
+    "printed_pages": [
+      635
+    ],
+    "pdf_pages": [
+      15
+    ],
+    "audit": "source-data/Desai1987-aluminum-thermochemistry.md",
+    "data_kind": "evaluated_recommendation",
+    "units": "Pa",
+    "basis": "Per mole of Al atoms.",
+    "pressure": "1 atm standard-state convention (Table X); no pressure correction applied.",
+    "temperature_scale": "Temperatures as printed. The 933.61 K melting point is IPTS-68; Desai did not convert underlying IPTS-48/58 measurements.",
+    "transcription": "source-data/Desai1987-Al-table-X.csv",
+    "table_rows": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "reaction": "Al(FCC_A1) -> Al(GAS), neutral monatomic Al",
+    "reference_phase": "FCC_A1",
+    "printed_units": "atm",
+    "conversion": "p_Pa = p_atm * 101325. Conditions P is the standard pressure, not the saturation pressure."
+  }
+}
