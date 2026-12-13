@@ -1,0 +1,26 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["FCC_A1"],
+  "output": "MONOVACANCY_FORMATION_VOLUME_RATIO",
+  "conditions": {"T": -1, "P": -1},
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "values": [[[0.62]]],
+  "reference": "Khellaf, Seeger and Emrick (2002), Sec. 4.6, quoting Emrick and McArdle (1969)",
+  "bibtex": "KhellafSeegerEmrick2002AlVacancies",
+  "comments": "Dimensionless formation volume per monovacancy divided by the host atomic volume. Secondary reduction for a detached expansion sensitivity, not a native volume parameter or an ESPEI-supported observable.",
+  "source": {
+    "doi": "10.2320/matertrans.43.186",
+    "snapshot_sha256": "fb36be92d6d9146768572b8697f54679b2456c5b65541d3b83a8c550034a70a8",
+    "locator": "Sec. 4.6, p. 195 (PDF p. 10), paragraph following Eq. (25), reference [55].",
+    "audit": "source-data/Khellaf2002-aluminum-monovacancies.md",
+    "primary_bibtex": "EmrickMcArdle1969AuAlVacancies",
+    "primary_doi": "10.1103/PhysRev.188.1156",
+    "kind": "secondary quoted formation-to-atomic-volume ratio",
+    "units": "dimensionless",
+    "formation_reference": "Isothermal pressure derivative of the vacancy formation Gibbs energy, including local relaxation, divided by the host atomic volume.",
+    "conditions": "Pressure-dependent electrical resistance quenched from about 700 K. The primary abstract reports a pressure range up to 6 kbar; no single pressure or exact temperature is assigned to the ratio record.",
+    "raw": {"Vf_over_Vatomic": 0.62, "reported_plus_minus": 0.015},
+    "uncertainty": "As printed by Khellaf et al.; no uncertainty is assigned to extrapolating this ratio to higher temperature."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["FCC_A1"],
+  "output": "MONOVACANCY_ARRHENIUS_H",
+  "conditions": {"T": -1, "P": -1},
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "values": [[[62715.46588015151]]],
+  "reference": "Khellaf, Seeger and Emrick (2002), Eq. (7) and Sec. 4.1",
+  "bibtex": "KhellafSeegerEmrick2002AlVacancies",
+  "comments": "Author-reduced enthalpy and paired formation entropy for dilute monovacancies. Fixed sensitivity-model inputs only; neither a Cp observation nor an ESPEI-supported observable. Negative condition values index a parameter pair, not a measurement state.",
+  "source": {
+    "doi": "10.2320/matertrans.43.186",
+    "snapshot_sha256": "fb36be92d6d9146768572b8697f54679b2456c5b65541d3b83a8c550034a70a8",
+    "locator": "Eq. (4) and Eq. (7), p. 190 (PDF p. 5); Sec. 4.1 below Eq. (9), p. 191 (PDF p. 6).",
+    "audit": "source-data/Khellaf2002-aluminum-monovacancies.md",
+    "kind": "derived monovacancy parameters, with shared differential-dilatometry lineage",
+    "units": "J/mol of monovacancies",
+    "formation_reference": "One thermal monovacancy in elemental FCC Al, excluding configurational site mixing and vacancy migration.",
+    "conditions": "Enthalpy from residual electrical resistivity after quenching from 530–800 K; entropy from comparison with differential dilatometry around 800 K. No numerical equilibration pressure reported.",
+    "raw": {"Hf_eV_per_monovacancy": 0.65, "Hf_reported_plus_minus_eV": 0.01, "Sf_over_kB": 0.76, "Sf_reported_plus_minus_over_kB": 0.04},
+    "ev_per_defect_to_j_per_mol": 96485.33212331001,
+    "uncertainty": "The abstract and Sec. 4.1 give ±0.04 k_B. Conclusion (2) prints ±0.4 k_B and migration Table 1 uses 0.78 k_B for a different reduction. No covariance supplied; retain the Sec. 4.1 central value and do not propagate the ambiguous uncertainty."
+  }
+}
