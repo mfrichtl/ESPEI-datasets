@@ -24,5 +24,6 @@
 - [ ] Seeger, *Crystal Lattice Defects* **4**, p. 221 (1973) — Schulte [19], secondary guide to the Eq. (4) Pb dilatometric energy. Resolve the overlap with Feder–Nowick and the independent positron baseline.
 
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated entropy bound and vacancy model archived disabled. Dilation and thermal inferences give markedly different fractions.
-- [ ] [Kramer–Nölting (1972)](https://doi.org/10.1016/0001-6160(72)90070-3) — Kraftmakher [69], primary Cp; compare with Pochapsky [40] and recover the vacancy baseline. See [Al](Al.md) for cross-system scope.
+- [x] [Kramer–Nölting (1972)](../KramerNoelting1972-calorimetry.md) — Kraftmakher [69]. Figure 4 gives 72 enabled FCC Pb \(C_p\) markers; Table 1 reductions disabled. See [Al](Al.md) for the other metals and apparatus/review leads.
+- [ ] [Nachtrieb–Handler (1955)](https://doi.org/10.1063/1.1742387) and [Frenzel (1966)](https://doi.org/10.1524/zpch.1966.51.1_2.067) — Kramer–Nölting Table 1 [9] is printed as two Pb self-diffusion citations. Recover unirradiated data separately from irradiation effects and the quoted energy range.
 - [ ] [Feder–Nowick (1967)](https://doi.org/10.1080/14786436708220928) — Kraftmakher [210], primary Pb differential dilatometry; check lineage against their 1958 [44] result, which also covers Al and not necessarily the same specimen.

@@ -1,0 +1,380 @@
+figure,pdf_page,marker,element,branch,x_px,y_px,center_method,T_K,ordinate,ordinate_unit,Cp_J_mol_K
+2,4,1,Sn,solid,277.00,858.00,ring_center,182.5,25.26907,J/(mol K),25.27
+2,4,2,Sn,solid,289.78,844.72,enclosed_center,188.3,25.41997,J/(mol K),25.42
+2,4,3,Sn,solid,300.00,833.69,enclosed_center,193.0,25.54531,J/(mol K),25.55
+2,4,4,Sn,solid,312.04,832.82,enclosed_center,198.5,25.55519,J/(mol K),25.56
+2,4,5,Sn,solid,321.36,820.42,enclosed_center,202.8,25.69610,J/(mol K),25.7
+2,4,6,Sn,solid,334.27,816.61,enclosed_center,208.7,25.73939,J/(mol K),25.74
+2,4,7,Sn,solid,343.99,804.22,enclosed_center,213.1,25.88018,J/(mol K),25.88
+2,4,8,Sn,solid,355.77,801.89,enclosed_center,218.5,25.90666,J/(mol K),25.91
+2,4,9,Sn,solid,374.74,789.64,enclosed_center,227.2,26.04585,J/(mol K),26.05
+2,4,10,Sn,solid,386.56,780.03,enclosed_center,232.6,26.15505,J/(mol K),26.16
+2,4,11,Sn,solid,397.00,775.62,enclosed_center,237.3,26.20517,J/(mol K),26.21
+2,4,12,Sn,solid,408.30,767.27,enclosed_center,242.5,26.30005,J/(mol K),26.3
+2,4,13,Sn,solid,419.40,760.56,enclosed_center,247.6,26.37630,J/(mol K),26.38
+2,4,14,Sn,solid,430.09,755.43,enclosed_center,252.5,26.43459,J/(mol K),26.43
+2,4,15,Sn,solid,441.29,748.45,enclosed_center,257.6,26.51390,J/(mol K),26.51
+2,4,16,Sn,solid,452.00,744.00,ring_center,262.5,26.56447,J/(mol K),26.56
+2,4,17,Sn,solid,464.73,738.73,enclosed_center,268.3,26.62435,J/(mol K),26.62
+2,4,18,Sn,solid,487.05,727.46,enclosed_center,278.5,26.75242,J/(mol K),26.75
+2,4,19,Sn,solid,498.28,715.60,enclosed_center,283.6,26.88718,J/(mol K),26.89
+2,4,20,Sn,solid,509.00,710.00,ring_center,288.5,26.95082,J/(mol K),26.95
+2,4,21,Sn,solid,521.47,703.61,enclosed_center,294.2,27.02343,J/(mol K),27.02
+2,4,22,Sn,solid,534.87,684.92,enclosed_center,300.4,27.23581,J/(mol K),27.24
+2,4,23,Sn,solid,579.45,664.77,enclosed_center,320.7,27.46478,J/(mol K),27.46
+2,4,24,Sn,solid,599.60,648.07,enclosed_center,329.9,27.65454,J/(mol K),27.65
+2,4,25,Sn,solid,612.11,641.67,enclosed_center,335.7,27.72727,J/(mol K),27.73
+2,4,26,Sn,solid,622.86,626.11,enclosed_center,340.6,27.90408,J/(mol K),27.9
+2,4,27,Sn,solid,634.62,624.26,enclosed_center,345.9,27.92510,J/(mol K),27.93
+2,4,28,Sn,solid,644.70,618.65,enclosed_center,350.5,27.98885,J/(mol K),27.99
+2,4,29,Sn,solid,656.44,615.58,enclosed_center,355.9,28.02373,J/(mol K),28.02
+2,4,30,Sn,solid,667.28,615.51,enclosed_center,360.9,28.02453,J/(mol K),28.02
+2,4,31,Sn,solid,678.00,607.00,ring_center,365.8,28.12123,J/(mol K),28.12
+2,4,32,Sn,solid,689.00,594.00,ring_center,370.8,28.26895,J/(mol K),28.27
+2,4,33,Sn,solid,711.00,584.00,ring_center,380.8,28.38258,J/(mol K),28.38
+2,4,34,Sn,solid,722.18,578.08,enclosed_center,386.0,28.44985,J/(mol K),28.45
+2,4,35,Sn,solid,730.53,569.45,enclosed_center,389.8,28.54791,J/(mol K),28.55
+2,4,36,Sn,solid,745.00,559.00,ring_center,396.4,28.66666,J/(mol K),28.67
+2,4,37,Sn,solid,755.46,553.77,enclosed_center,401.2,28.72609,J/(mol K),28.73
+2,4,38,Sn,solid,767.38,545.64,enclosed_center,406.6,28.81847,J/(mol K),28.82
+2,4,39,Sn,solid,779.00,536.69,enclosed_center,411.9,28.92017,J/(mol K),28.92
+2,4,40,Sn,solid,790.53,527.55,enclosed_center,417.2,29.02403,J/(mol K),29.02
+2,4,41,Sn,solid,803.00,520.00,ring_center,422.9,29.10982,J/(mol K),29.11
+2,4,42,Sn,solid,826.00,501.00,ring_center,433.4,29.32573,J/(mol K),29.33
+2,4,43,Sn,solid,837.64,487.45,enclosed_center,438.7,29.47970,J/(mol K),29.48
+2,4,44,Sn,solid,849.00,483.00,ring_center,443.9,29.53026,J/(mol K),29.53
+2,4,45,Sn,solid,861.34,472.74,enclosed_center,449.6,29.64685,J/(mol K),29.65
+2,4,46,Sn,solid,872.89,464.33,enclosed_center,454.8,29.74241,J/(mol K),29.74
+2,4,47,Sn,solid,885.22,455.43,enclosed_center,460.5,29.84355,J/(mol K),29.84
+2,4,48,Sn,solid,896.50,443.76,enclosed_center,465.6,29.97615,J/(mol K),29.98
+2,4,49,Sn,solid,910.21,433.57,enclosed_center,471.9,30.09194,J/(mol K),30.09
+2,4,50,Sn,solid,921.26,424.62,enclosed_center,476.9,30.19365,J/(mol K),30.19
+2,4,51,Sn,solid,943.00,410.50,enclosed_center,486.9,30.35409,J/(mol K),30.35
+2,4,52,Sn,solid,954.35,391.54,enclosed_center,492.1,30.56954,J/(mol K),30.57
+2,4,53,Sn,solid,964.58,378.79,enclosed_center,496.7,30.71442,J/(mol K),30.71
+2,4,54,Sn,solid,975.74,347.27,enclosed_center,501.8,31.07259,J/(mol K),31.07
+2,4,55,Sn,solid,977.00,365.37,enclosed_center,502.4,30.86691,J/(mol K),30.87
+3,4,1,In,solid,255.50,2551.50,enclosed_center,184.7,3.05949,Cp/R,25.44
+3,4,2,In,solid,271.32,2544.28,enclosed_center,189.5,3.06832,Cp/R,25.51
+3,4,3,In,solid,288.33,2530.63,enclosed_center,194.7,3.08503,Cp/R,25.65
+3,4,4,In,solid,303.40,2525.96,enclosed_center,199.3,3.09075,Cp/R,25.7
+3,4,5,In,solid,320.67,2519.40,enclosed_center,204.5,3.09878,Cp/R,25.76
+3,4,6,In,solid,336.50,2508.24,enclosed_center,209.3,3.11244,Cp/R,25.88
+3,4,7,In,solid,354.00,2503.00,ring_center,214.6,3.11885,Cp/R,25.93
+3,4,8,In,solid,386.02,2486.66,enclosed_center,224.3,3.13885,Cp/R,26.1
+3,4,9,In,solid,402.95,2480.82,enclosed_center,229.5,3.14600,Cp/R,26.16
+3,4,10,In,solid,420.00,2471.00,ring_center,234.6,3.15802,Cp/R,26.26
+3,4,11,In,solid,435.76,2467.78,enclosed_center,239.4,3.16196,Cp/R,26.29
+3,4,12,In,solid,452.89,2461.92,enclosed_center,244.6,3.16913,Cp/R,26.35
+3,4,13,In,solid,470.00,2456.00,ring_center,249.8,3.17638,Cp/R,26.41
+3,4,14,In,solid,485.67,2448.10,enclosed_center,254.6,3.18605,Cp/R,26.49
+3,4,15,In,solid,502.90,2437.33,enclosed_center,259.8,3.19923,Cp/R,26.6
+3,4,16,In,solid,519.86,2431.10,enclosed_center,265.0,3.20685,Cp/R,26.66
+3,4,17,In,solid,553.96,2416.11,enclosed_center,275.3,3.22520,Cp/R,26.82
+3,4,18,In,solid,570.22,2408.72,enclosed_center,280.2,3.23425,Cp/R,26.89
+3,4,19,In,solid,587.55,2403.12,enclosed_center,285.5,3.24110,Cp/R,26.95
+3,4,20,In,solid,604.13,2395.66,enclosed_center,290.5,3.25023,Cp/R,27.02
+3,4,21,In,solid,621.84,2390.02,enclosed_center,295.9,3.25714,Cp/R,27.08
+3,4,22,In,solid,637.75,2384.74,enclosed_center,300.7,3.26360,Cp/R,27.14
+3,4,23,In,solid,657.94,2379.09,enclosed_center,306.9,3.27051,Cp/R,27.19
+3,4,24,In,solid,672.00,2366.00,ring_center,311.1,3.28654,Cp/R,27.33
+3,4,25,In,solid,688.22,2361.98,enclosed_center,316.1,3.29146,Cp/R,27.37
+3,4,26,In,solid,722.00,2343.00,ring_center,326.3,3.31469,Cp/R,27.56
+3,4,27,In,solid,741.00,2337.00,ring_center,332.1,3.32203,Cp/R,27.62
+3,4,28,In,solid,759.26,2329.84,enclosed_center,337.6,3.33080,Cp/R,27.69
+3,4,29,In,solid,774.00,2318.00,ring_center,342.1,3.34529,Cp/R,27.81
+3,4,30,In,solid,792.77,2312.77,enclosed_center,347.8,3.35169,Cp/R,27.87
+3,4,31,In,solid,810.70,2300.71,enclosed_center,353.2,3.36645,Cp/R,27.99
+3,4,32,In,solid,825.94,2293.01,enclosed_center,357.8,3.37588,Cp/R,28.07
+3,4,33,In,solid,843.23,2282.61,enclosed_center,363.1,3.38860,Cp/R,28.17
+3,4,34,In,solid,860.44,2271.99,enclosed_center,368.3,3.40160,Cp/R,28.28
+3,4,35,In,solid,896.10,2256.44,enclosed_center,379.1,3.42064,Cp/R,28.44
+3,4,36,In,solid,911.34,2246.54,enclosed_center,383.8,3.43275,Cp/R,28.54
+3,4,37,In,solid,930.60,2232.96,enclosed_center,389.6,3.44938,Cp/R,28.68
+3,4,38,In,solid,949.25,2222.58,enclosed_center,395.3,3.46208,Cp/R,28.79
+3,4,39,In,solid,965.61,2214.03,enclosed_center,400.2,3.47255,Cp/R,28.87
+3,4,40,In,solid,982.65,2201.57,enclosed_center,405.4,3.48780,Cp/R,29.0
+3,4,41,In,solid,1003.03,2195.87,enclosed_center,411.6,3.49477,Cp/R,29.06
+3,4,42,In,solid,1016.99,2176.93,enclosed_center,415.8,3.51796,Cp/R,29.25
+3,4,43,In,solid,1036.15,2168.49,enclosed_center,421.6,3.52829,Cp/R,29.34
+3,4,44,In,solid,1052.72,2147.21,enclosed_center,426.7,3.55433,Cp/R,29.55
+4,4,1,Pb,solid,1274.03,781.52,enclosed_center,179.8,3.04531,Cp/R,25.32
+4,4,2,Pb,solid,1286.74,783.94,enclosed_center,187.3,3.04239,Cp/R,25.3
+4,4,3,Pb,solid,1293.58,775.02,enclosed_center,191.4,3.05314,Cp/R,25.39
+4,4,4,Pb,solid,1300.28,758.02,enclosed_center,195.4,3.07364,Cp/R,25.56
+4,4,5,Pb,solid,1310.89,760.25,enclosed_center,201.7,3.07095,Cp/R,25.53
+4,4,6,Pb,solid,1320.15,756.36,enclosed_center,207.2,3.07564,Cp/R,25.57
+4,4,7,Pb,solid,1325.80,748.50,enclosed_center,210.6,3.08511,Cp/R,25.65
+4,4,8,Pb,solid,1335.46,747.07,enclosed_center,216.4,3.08684,Cp/R,25.67
+4,4,9,Pb,solid,1350.04,738.19,enclosed_center,225.1,3.09754,Cp/R,25.75
+4,4,10,Pb,solid,1359.20,733.62,enclosed_center,230.5,3.10305,Cp/R,25.8
+4,4,11,Pb,solid,1369.87,732.11,enclosed_center,236.9,3.10487,Cp/R,25.82
+4,4,12,Pb,solid,1376.26,724.68,enclosed_center,240.7,3.11383,Cp/R,25.89
+4,4,13,Pb,solid,1383.69,717.46,enclosed_center,245.1,3.12253,Cp/R,25.96
+4,4,14,Pb,solid,1394.01,721.07,enclosed_center,251.3,3.11818,Cp/R,25.93
+4,4,15,Pb,solid,1400.15,712.69,enclosed_center,254.9,3.12828,Cp/R,26.01
+4,4,16,Pb,solid,1410.85,714.37,enclosed_center,261.3,3.12626,Cp/R,25.99
+4,4,17,Pb,solid,1417.11,706.82,enclosed_center,265.0,3.13536,Cp/R,26.07
+4,4,18,Pb,solid,1434.63,696.27,enclosed_center,275.5,3.14808,Cp/R,26.17
+4,4,19,Pb,solid,1445.29,695.93,enclosed_center,281.8,3.14849,Cp/R,26.18
+4,4,20,Pb,solid,1454.19,694.19,enclosed_center,287.1,3.15059,Cp/R,26.2
+4,4,21,Pb,solid,1461.11,684.18,enclosed_center,291.2,3.16265,Cp/R,26.3
+4,4,22,Pb,solid,1471.53,685.88,enclosed_center,297.5,3.16060,Cp/R,26.28
+4,4,23,Pb,solid,1479.41,679.89,enclosed_center,302.2,3.16782,Cp/R,26.34
+4,4,24,Pb,solid,1488.30,676.58,enclosed_center,307.5,3.17181,Cp/R,26.37
+4,4,25,Pb,solid,1497.41,674.60,enclosed_center,312.9,3.17420,Cp/R,26.39
+4,4,26,Pb,solid,1503.89,667.30,enclosed_center,316.7,3.18300,Cp/R,26.46
+4,4,27,Pb,solid,1521.87,659.52,enclosed_center,327.5,3.19238,Cp/R,26.54
+4,4,28,Pb,solid,1533.15,659.86,enclosed_center,334.2,3.19197,Cp/R,26.54
+4,4,29,Pb,solid,1539.08,652.11,enclosed_center,337.7,3.20131,Cp/R,26.62
+4,4,30,Pb,solid,1548.89,648.33,enclosed_center,343.6,3.20587,Cp/R,26.66
+4,4,31,Pb,solid,1559.70,647.77,enclosed_center,350.0,3.20655,Cp/R,26.66
+4,4,32,Pb,solid,1568.07,640.21,enclosed_center,355.0,3.21566,Cp/R,26.74
+4,4,33,Pb,solid,1577.83,638.28,enclosed_center,360.8,3.21799,Cp/R,26.76
+4,4,34,Pb,solid,1584.98,627.90,enclosed_center,365.1,3.23050,Cp/R,26.86
+4,4,35,Pb,solid,1595.92,630.74,enclosed_center,371.6,3.22708,Cp/R,26.83
+4,4,36,Pb,solid,1611.27,616.52,enclosed_center,380.7,3.24422,Cp/R,26.97
+4,4,37,Pb,solid,1622.00,613.79,enclosed_center,387.1,3.24751,Cp/R,27.0
+4,4,38,Pb,solid,1629.26,606.61,enclosed_center,391.5,3.25617,Cp/R,27.07
+4,4,39,Pb,solid,1639.07,604.22,enclosed_center,397.3,3.25905,Cp/R,27.1
+4,4,40,Pb,solid,1647.79,599.83,enclosed_center,402.5,3.26434,Cp/R,27.14
+4,4,41,Pb,solid,1655.52,590.70,enclosed_center,407.1,3.27535,Cp/R,27.23
+4,4,42,Pb,solid,1666.81,590.18,enclosed_center,413.8,3.27597,Cp/R,27.24
+4,4,43,Pb,solid,1676.43,589.59,enclosed_center,419.6,3.27668,Cp/R,27.24
+4,4,44,Pb,solid,1683.14,575.53,enclosed_center,423.6,3.29363,Cp/R,27.38
+4,4,45,Pb,solid,1698.61,568.99,enclosed_center,432.8,3.30152,Cp/R,27.45
+4,4,46,Pb,solid,1708.79,563.34,enclosed_center,438.8,3.30833,Cp/R,27.51
+4,4,47,Pb,solid,1719.38,561.31,enclosed_center,445.2,3.31078,Cp/R,27.53
+4,4,48,Pb,solid,1725.86,549.72,enclosed_center,449.0,3.32475,Cp/R,27.64
+4,4,49,Pb,solid,1737.27,548.16,enclosed_center,455.8,3.32663,Cp/R,27.66
+4,4,50,Pb,solid,1745.48,541.27,enclosed_center,460.7,3.33494,Cp/R,27.73
+4,4,51,Pb,solid,1755.87,533.95,enclosed_center,466.9,3.34376,Cp/R,27.8
+4,4,52,Pb,solid,1763.70,526.34,enclosed_center,471.6,3.35294,Cp/R,27.88
+4,4,53,Pb,solid,1774.00,522.00,ring_center,477.7,3.35817,Cp/R,27.92
+4,4,54,Pb,solid,1790.92,508.41,enclosed_center,487.8,3.37455,Cp/R,28.06
+4,4,55,Pb,solid,1801.10,500.99,enclosed_center,493.9,3.38350,Cp/R,28.13
+4,4,56,Pb,solid,1808.13,491.93,enclosed_center,498.0,3.39442,Cp/R,28.22
+4,4,57,Pb,solid,1820.35,490.35,enclosed_center,505.3,3.39632,Cp/R,28.24
+4,4,58,Pb,solid,1827.86,478.12,enclosed_center,509.8,3.41107,Cp/R,28.36
+4,4,59,Pb,solid,1838.33,475.17,enclosed_center,516.0,3.41462,Cp/R,28.39
+4,4,60,Pb,solid,1847.51,470.23,enclosed_center,521.5,3.42058,Cp/R,28.44
+4,4,61,Pb,solid,1857.34,463.32,enclosed_center,527.4,3.42891,Cp/R,28.51
+4,4,62,Pb,solid,1867.50,450.09,enclosed_center,533.4,3.44486,Cp/R,28.64
+4,4,63,Pb,solid,1884.36,436.04,enclosed_center,543.5,3.46180,Cp/R,28.78
+4,4,64,Pb,solid,1894.80,429.28,enclosed_center,549.7,3.46994,Cp/R,28.85
+4,4,65,Pb,solid,1904.14,421.20,enclosed_center,555.3,3.47969,Cp/R,28.93
+4,4,66,Pb,solid,1913.95,415.76,enclosed_center,561.1,3.48624,Cp/R,28.99
+4,4,67,Pb,solid,1920.68,402.90,enclosed_center,565.1,3.50175,Cp/R,29.12
+4,4,68,Pb,solid,1930.71,393.80,enclosed_center,571.1,3.51272,Cp/R,29.21
+4,4,69,Pb,solid,1941.04,387.61,enclosed_center,577.3,3.52018,Cp/R,29.27
+4,4,70,Pb,solid,1948.67,371.64,enclosed_center,581.8,3.53943,Cp/R,29.43
+4,4,71,Pb,solid,1959.49,363.99,enclosed_center,588.2,3.54865,Cp/R,29.51
+4,4,72,Pb,solid,1976.20,335.16,enclosed_center,598.2,3.58341,Cp/R,29.79
+5,4,1,Zn,solid,1436.95,2729.31,enclosed_center,328.1,3.13607,Cp/R,26.07
+5,4,2,Zn,solid,1445.94,2723.78,enclosed_center,334.0,3.14712,Cp/R,26.17
+5,4,3,Zn,solid,1455.60,2720.09,enclosed_center,340.3,3.15449,Cp/R,26.23
+5,4,4,Zn,solid,1465.51,2720.26,enclosed_center,346.8,3.15415,Cp/R,26.23
+5,4,5,Zn,solid,1468.62,2712.09,enclosed_center,348.8,3.17047,Cp/R,26.36
+5,4,6,Zn,solid,1477.99,2714.38,enclosed_center,355.0,3.16589,Cp/R,26.32
+5,4,7,Zn,solid,1486.30,2709.57,enclosed_center,360.4,3.17550,Cp/R,26.4
+5,4,8,Zn,solid,1493.70,2704.04,enclosed_center,365.3,3.18655,Cp/R,26.49
+5,4,9,Zn,solid,1503.07,2701.34,enclosed_center,371.4,3.19194,Cp/R,26.54
+5,4,10,Zn,solid,1517.95,2692.54,enclosed_center,381.2,3.20951,Cp/R,26.69
+5,4,11,Zn,solid,1530.78,2688.32,enclosed_center,389.6,3.21794,Cp/R,26.76
+5,4,12,Zn,solid,1542.09,2681.57,enclosed_center,397.0,3.23142,Cp/R,26.87
+5,4,13,Zn,solid,1551.35,2676.88,enclosed_center,403.1,3.24079,Cp/R,26.95
+5,4,14,Zn,solid,1561.29,2677.20,enclosed_center,409.6,3.24015,Cp/R,26.94
+5,4,15,Zn,solid,1570.39,2675.55,enclosed_center,415.6,3.24345,Cp/R,26.97
+5,4,16,Zn,solid,1577.20,2670.12,enclosed_center,420.1,3.25429,Cp/R,27.06
+5,4,17,Zn,solid,1584.51,2666.22,enclosed_center,424.9,3.26208,Cp/R,27.12
+5,4,18,Zn,solid,1610.02,2656.07,enclosed_center,441.6,3.28236,Cp/R,27.29
+5,4,19,Zn,solid,1618.63,2650.46,enclosed_center,447.3,3.29356,Cp/R,27.38
+5,4,20,Zn,solid,1631.11,2645.50,enclosed_center,455.5,3.30347,Cp/R,27.47
+5,4,21,Zn,solid,1683.73,2616.27,enclosed_center,490.0,3.36185,Cp/R,27.95
+5,4,22,Zn,solid,1698.83,2611.75,enclosed_center,499.9,3.37088,Cp/R,28.03
+5,4,23,Zn,solid,1707.00,2602.00,ring_center,505.2,3.39035,Cp/R,28.19
+5,4,24,Zn,solid,1730.56,2591.42,enclosed_center,520.7,3.41148,Cp/R,28.36
+5,4,25,Zn,solid,1740.35,2584.66,enclosed_center,527.1,3.42498,Cp/R,28.48
+5,4,26,Zn,solid,1749.67,2580.44,enclosed_center,533.2,3.43341,Cp/R,28.55
+5,4,27,Zn,solid,1766.07,2568.01,enclosed_center,544.0,3.45824,Cp/R,28.75
+5,4,28,Zn,solid,1778.00,2563.18,enclosed_center,551.8,3.46789,Cp/R,28.83
+5,4,29,Zn,solid,1785.84,2557.65,enclosed_center,557.0,3.47893,Cp/R,28.93
+5,4,30,Zn,solid,1791.98,2552.85,enclosed_center,561.0,3.48852,Cp/R,29.01
+5,4,31,Zn,solid,1798.66,2546.61,enclosed_center,565.4,3.50098,Cp/R,29.11
+5,4,32,Zn,solid,1809.73,2544.78,enclosed_center,572.7,3.50464,Cp/R,29.14
+5,4,33,Zn,solid,1816.93,2536.69,enclosed_center,577.4,3.52079,Cp/R,29.27
+5,4,34,Zn,solid,1843.87,2515.44,enclosed_center,595.1,3.56324,Cp/R,29.63
+5,4,35,Zn,solid,1861.80,2506.84,enclosed_center,606.8,3.58041,Cp/R,29.77
+5,4,36,Zn,solid,1869.28,2498.34,enclosed_center,611.7,3.59739,Cp/R,29.91
+5,4,37,Zn,solid,1879.26,2491.42,enclosed_center,618.3,3.61121,Cp/R,30.03
+5,4,38,Zn,solid,1887.01,2482.57,enclosed_center,623.4,3.62889,Cp/R,30.17
+5,4,39,Zn,solid,1892.57,2472.46,enclosed_center,627.0,3.64908,Cp/R,30.34
+5,4,40,Zn,solid,1903.61,2469.53,enclosed_center,634.3,3.65493,Cp/R,30.39
+5,4,41,Zn,solid,1914.05,2457.02,enclosed_center,641.1,3.67992,Cp/R,30.6
+5,4,42,Zn,solid,1925.00,2451.15,enclosed_center,648.3,3.69164,Cp/R,30.69
+5,4,43,Zn,solid,1933.00,2442.00,ring_center,653.5,3.70992,Cp/R,30.85
+5,4,44,Zn,solid,1949.41,2422.14,enclosed_center,664.3,3.74959,Cp/R,31.18
+5,4,45,Zn,solid,1956.36,2411.71,enclosed_center,668.9,3.77042,Cp/R,31.35
+5,4,46,Zn,solid,1967.38,2399.62,enclosed_center,676.1,3.79456,Cp/R,31.55
+5,4,47,Zn,solid,1975.44,2384.62,enclosed_center,681.4,3.82452,Cp/R,31.8
+5,4,48,Zn,solid,1982.80,2372.39,enclosed_center,686.2,3.84895,Cp/R,32.0
+6,5,1,Sb,solid,273.95,713.22,enclosed_center,331.4,25.54326,J/(mol K),25.54
+6,5,2,Sb,solid,287.84,708.71,enclosed_center,341.8,25.62835,J/(mol K),25.63
+6,5,3,Sb,solid,294.59,708.59,enclosed_center,346.8,25.63062,J/(mol K),25.63
+6,5,4,Sb,solid,312.86,703.02,enclosed_center,360.5,25.73570,J/(mol K),25.74
+6,5,5,Sb,solid,329.04,696.64,enclosed_center,372.6,25.85607,J/(mol K),25.86
+6,5,6,Sb,solid,344.00,694.00,ring_center,383.8,25.90588,J/(mol K),25.91
+6,5,7,Sb,solid,362.16,687.61,enclosed_center,397.4,26.02644,J/(mol K),26.03
+6,5,8,Sb,solid,379.00,682.00,ring_center,410.0,26.13228,J/(mol K),26.13
+6,5,9,Sb,solid,399.00,677.00,ring_center,424.9,26.22661,J/(mol K),26.23
+6,5,10,Sb,solid,407.45,674.49,enclosed_center,431.2,26.27397,J/(mol K),26.27
+6,5,11,Sb,solid,424.03,669.10,enclosed_center,443.6,26.37566,J/(mol K),26.38
+6,5,12,Sb,solid,434.73,666.96,enclosed_center,451.6,26.41603,J/(mol K),26.42
+6,5,13,Sb,solid,447.36,661.27,enclosed_center,461.1,26.52338,J/(mol K),26.52
+6,5,14,Sb,solid,488.00,651.00,ring_center,491.5,26.71714,J/(mol K),26.72
+6,5,15,Sb,solid,496.27,645.39,enclosed_center,497.7,26.82299,J/(mol K),26.82
+6,5,16,Sb,solid,503.67,642.94,enclosed_center,503.2,26.86921,J/(mol K),26.87
+6,5,17,Sb,solid,525.19,639.08,enclosed_center,519.3,26.94203,J/(mol K),26.94
+6,5,18,Sb,solid,532.00,635.00,ring_center,524.4,27.01901,J/(mol K),27.02
+6,5,19,Sb,solid,553.00,633.00,ring_center,540.1,27.05674,J/(mol K),27.06
+6,5,20,Sb,solid,561.00,633.00,ring_center,546.1,27.05674,J/(mol K),27.06
+6,5,21,Sb,solid,569.89,631.11,enclosed_center,552.8,27.09240,J/(mol K),27.09
+6,5,22,Sb,solid,577.23,628.38,enclosed_center,558.3,27.14391,J/(mol K),27.14
+6,5,23,Sb,solid,584.56,628.64,enclosed_center,563.7,27.13900,J/(mol K),27.14
+6,5,24,Sb,solid,591.59,624.47,enclosed_center,569.0,27.21767,J/(mol K),27.22
+6,5,25,Sb,solid,599.94,622.41,enclosed_center,575.2,27.25654,J/(mol K),27.26
+6,5,26,Sb,solid,608.28,621.23,enclosed_center,581.5,27.27880,J/(mol K),27.28
+6,5,27,Sb,solid,619.00,617.00,ring_center,589.5,27.35861,J/(mol K),27.36
+6,5,28,Sb,solid,629.00,616.00,ring_center,597.0,27.37747,J/(mol K),27.38
+6,5,29,Sb,solid,637.70,612.28,enclosed_center,603.5,27.44766,J/(mol K),27.45
+6,5,30,Sb,solid,645.60,610.20,enclosed_center,609.4,27.48690,J/(mol K),27.49
+6,5,31,Sb,solid,652.59,606.24,enclosed_center,614.6,27.56161,J/(mol K),27.56
+6,5,32,Sb,solid,675.55,603.36,enclosed_center,631.8,27.61595,J/(mol K),27.62
+6,5,33,Sb,solid,684.02,599.44,enclosed_center,638.1,27.68990,J/(mol K),27.69
+6,5,34,Sb,solid,697.67,597.40,enclosed_center,648.4,27.72839,J/(mol K),27.73
+6,5,35,Sb,solid,706.45,592.27,enclosed_center,654.9,27.82518,J/(mol K),27.83
+6,5,36,Sb,solid,718.51,588.43,enclosed_center,664.0,27.89763,J/(mol K),27.9
+6,5,37,Sb,solid,753.00,584.00,ring_center,689.8,27.98120,J/(mol K),27.98
+6,5,38,Sb,solid,785.00,570.00,ring_center,713.7,28.24534,J/(mol K),28.25
+6,5,39,Sb,solid,794.11,570.38,enclosed_center,720.5,28.23817,J/(mol K),28.24
+6,5,40,Sb,solid,799.87,563.86,enclosed_center,724.8,28.36118,J/(mol K),28.36
+6,5,41,Sb,solid,817.47,560.76,enclosed_center,738.0,28.41966,J/(mol K),28.42
+6,5,42,Sb,solid,823.00,554.00,ring_center,742.1,28.54720,J/(mol K),28.55
+6,5,43,Sb,solid,832.99,553.24,enclosed_center,749.6,28.56154,J/(mol K),28.56
+6,5,44,Sb,solid,841.77,553.19,enclosed_center,756.2,28.56248,J/(mol K),28.56
+6,5,45,Sb,solid,849.15,547.85,enclosed_center,761.7,28.66323,J/(mol K),28.66
+6,5,46,Sb,solid,856.61,542.39,enclosed_center,767.3,28.76624,J/(mol K),28.77
+6,5,47,Sb,solid,863.80,535.01,enclosed_center,772.6,28.90548,J/(mol K),28.91
+6,5,48,Sb,solid,872.27,529.27,enclosed_center,779.0,29.01377,J/(mol K),29.01
+6,5,49,Sb,solid,881.99,527.05,enclosed_center,786.3,29.05566,J/(mol K),29.06
+6,5,50,Sb,solid,897.00,516.00,ring_center,797.5,29.26413,J/(mol K),29.26
+6,5,51,Sb,solid,905.38,510.36,enclosed_center,803.8,29.37054,J/(mol K),29.37
+6,5,52,Sb,solid,921.00,499.00,ring_center,815.4,29.58486,J/(mol K),29.58
+6,5,53,Sb,solid,937.00,491.00,ring_center,827.4,29.73580,J/(mol K),29.74
+6,5,54,Sb,solid,945.69,485.00,enclosed_center,833.9,29.84900,J/(mol K),29.85
+6,5,55,Sb,solid,962.00,470.00,ring_center,846.1,30.13199,J/(mol K),30.13
+6,5,56,Sb,solid,989.00,445.00,ring_center,866.3,30.60366,J/(mol K),30.6
+6,5,57,Sb,solid,998.00,433.00,ring_center,873.0,30.83006,J/(mol K),30.83
+6,5,58,Sb,solid,1006.00,423.00,ring_center,879.0,31.01872,J/(mol K),31.02
+6,5,59,Sb,solid,1024.00,399.00,visual_center,892.5,31.47152,J/(mol K),31.47
+7,5,1,Al,solid,243.78,2726.28,enclosed_center,326.2,2.97469,Cp/R,24.73
+7,5,2,Al,solid,258.23,2718.66,enclosed_center,338.0,2.98967,Cp/R,24.86
+7,5,3,Al,solid,265.79,2712.86,enclosed_center,344.1,3.00107,Cp/R,24.95
+7,5,4,Al,solid,271.18,2704.84,enclosed_center,348.5,3.01684,Cp/R,25.08
+7,5,5,Al,solid,280.68,2700.67,enclosed_center,356.2,3.02504,Cp/R,25.15
+7,5,6,Al,solid,289.17,2697.00,enclosed_center,363.1,3.03225,Cp/R,25.21
+7,5,7,Al,solid,299.78,2684.20,enclosed_center,371.7,3.05742,Cp/R,25.42
+7,5,8,Al,solid,307.62,2678.88,enclosed_center,378.1,3.06787,Cp/R,25.51
+7,5,9,Al,solid,313.95,2675.74,enclosed_center,383.3,3.07405,Cp/R,25.56
+7,5,10,Al,solid,319.77,2668.96,enclosed_center,388.0,3.08738,Cp/R,25.67
+7,5,11,Al,solid,327.71,2665.03,enclosed_center,394.5,3.09510,Cp/R,25.73
+7,5,12,Al,solid,333.40,2661.53,enclosed_center,399.1,3.10198,Cp/R,25.79
+7,5,13,Al,solid,340.07,2658.98,enclosed_center,404.5,3.10700,Cp/R,25.83
+7,5,14,Al,solid,346.25,2654.33,enclosed_center,409.5,3.11614,Cp/R,25.91
+7,5,15,Al,solid,354.00,2651.00,ring_center,415.8,3.12268,Cp/R,25.96
+7,5,16,Al,solid,365.17,2643.53,enclosed_center,424.9,3.13737,Cp/R,26.09
+7,5,17,Al,solid,371.70,2637.05,enclosed_center,430.2,3.15011,Cp/R,26.19
+7,5,18,Al,solid,380.99,2637.66,enclosed_center,437.8,3.14891,Cp/R,26.18
+7,5,19,Al,solid,390.27,2638.62,enclosed_center,445.3,3.14702,Cp/R,26.17
+7,5,20,Al,solid,400.82,2625.47,enclosed_center,453.9,3.17287,Cp/R,26.38
+7,5,21,Al,solid,406.52,2620.45,enclosed_center,458.5,3.18274,Cp/R,26.46
+7,5,22,Al,solid,413.79,2618.57,enclosed_center,464.5,3.18644,Cp/R,26.49
+7,5,23,Al,solid,420.75,2613.57,enclosed_center,470.1,3.19627,Cp/R,26.58
+7,5,24,Al,solid,430.87,2610.71,enclosed_center,478.3,3.20189,Cp/R,26.62
+7,5,25,Al,solid,438.18,2604.36,enclosed_center,484.3,3.21437,Cp/R,26.73
+7,5,26,Al,solid,447.31,2602.62,enclosed_center,491.7,3.21779,Cp/R,26.75
+7,5,27,Al,solid,455.56,2598.22,enclosed_center,498.4,3.22644,Cp/R,26.83
+7,5,28,Al,solid,463.11,2595.24,enclosed_center,504.6,3.23230,Cp/R,26.87
+7,5,29,Al,solid,466.25,2588.02,enclosed_center,507.1,3.24649,Cp/R,26.99
+7,5,30,Al,solid,471.07,2581.41,enclosed_center,511.0,3.25949,Cp/R,27.1
+7,5,31,Al,solid,479.54,2590.45,enclosed_center,517.9,3.24172,Cp/R,26.95
+7,5,32,Al,solid,486.95,2580.29,enclosed_center,524.0,3.26169,Cp/R,27.12
+7,5,33,Al,solid,499.07,2574.25,enclosed_center,533.8,3.27356,Cp/R,27.22
+7,5,34,Al,solid,507.44,2569.04,enclosed_center,540.6,3.28381,Cp/R,27.3
+7,5,35,Al,solid,515.80,2568.41,enclosed_center,547.4,3.28504,Cp/R,27.31
+7,5,36,Al,solid,522.56,2567.11,enclosed_center,552.9,3.28760,Cp/R,27.33
+7,5,37,Al,solid,528.35,2560.89,enclosed_center,557.6,3.29983,Cp/R,27.44
+7,5,38,Al,solid,537.43,2557.92,enclosed_center,565.0,3.30567,Cp/R,27.48
+7,5,39,Al,solid,543.27,2552.84,enclosed_center,569.8,3.31565,Cp/R,27.57
+7,5,40,Al,solid,550.25,2549.98,enclosed_center,575.4,3.32127,Cp/R,27.61
+7,5,41,Al,solid,557.53,2547.95,enclosed_center,581.4,3.32527,Cp/R,27.65
+7,5,42,Al,solid,568.62,2544.51,enclosed_center,590.4,3.33203,Cp/R,27.7
+7,5,43,Al,solid,575.84,2538.93,enclosed_center,596.2,3.34300,Cp/R,27.8
+7,5,44,Al,solid,588.65,2533.66,enclosed_center,606.7,3.35336,Cp/R,27.88
+7,5,45,Al,solid,596.10,2528.44,enclosed_center,612.7,3.36362,Cp/R,27.97
+7,5,46,Al,solid,603.08,2524.44,enclosed_center,618.4,3.37148,Cp/R,28.03
+7,5,47,Al,solid,612.75,2522.18,enclosed_center,626.3,3.37593,Cp/R,28.07
+7,5,48,Al,solid,619.45,2516.11,enclosed_center,631.7,3.38786,Cp/R,28.17
+7,5,49,Al,solid,625.82,2512.49,enclosed_center,636.9,3.39498,Cp/R,28.23
+7,5,50,Al,solid,636.78,2505.70,enclosed_center,645.8,3.40832,Cp/R,28.34
+7,5,51,Al,solid,646.96,2501.90,enclosed_center,654.1,3.41579,Cp/R,28.4
+7,5,52,Al,solid,654.61,2500.39,enclosed_center,660.3,3.41876,Cp/R,28.43
+7,5,53,Al,solid,664.00,2488.00,ring_center,667.9,3.44312,Cp/R,28.63
+7,5,54,Al,solid,675.49,2489.24,enclosed_center,677.3,3.44068,Cp/R,28.61
+7,5,55,Al,solid,683.77,2485.80,enclosed_center,684.0,3.44744,Cp/R,28.66
+7,5,56,Al,solid,691.62,2483.10,enclosed_center,690.4,3.45275,Cp/R,28.71
+7,5,57,Al,solid,695.72,2473.14,enclosed_center,693.7,3.47233,Cp/R,28.87
+7,5,58,Al,solid,710.20,2471.55,enclosed_center,705.5,3.47546,Cp/R,28.9
+7,5,59,Al,solid,720.15,2466.71,enclosed_center,713.6,3.48497,Cp/R,28.98
+7,5,60,Al,solid,727.06,2459.93,enclosed_center,719.2,3.49830,Cp/R,29.09
+7,5,61,Al,solid,736.42,2461.48,enclosed_center,726.8,3.49525,Cp/R,29.06
+7,5,62,Al,solid,739.93,2454.07,enclosed_center,729.7,3.50982,Cp/R,29.18
+7,5,63,Al,solid,746.31,2452.74,enclosed_center,734.9,3.51244,Cp/R,29.2
+7,5,64,Al,solid,754.69,2450.03,enclosed_center,741.7,3.51776,Cp/R,29.25
+7,5,65,Al,solid,763.76,2444.20,enclosed_center,749.1,3.52922,Cp/R,29.34
+7,5,66,Al,solid,772.12,2439.46,enclosed_center,755.9,3.53854,Cp/R,29.42
+7,5,67,Al,solid,784.58,2432.05,enclosed_center,766.0,3.55311,Cp/R,29.54
+7,5,68,Al,solid,793.28,2426.39,enclosed_center,773.1,3.56424,Cp/R,29.63
+7,5,69,Al,solid,800.42,2423.91,enclosed_center,778.9,3.56911,Cp/R,29.68
+7,5,70,Al,solid,807.59,2419.95,enclosed_center,784.7,3.57690,Cp/R,29.74
+7,5,71,Al,solid,818.25,2417.09,enclosed_center,793.4,3.58252,Cp/R,29.79
+7,5,72,Al,solid,822.09,2407.19,enclosed_center,796.5,3.60198,Cp/R,29.95
+7,5,73,Al,solid,833.68,2403.93,enclosed_center,805.9,3.60839,Cp/R,30.0
+7,5,74,Al,solid,837.00,2393.00,enclosed_center,808.6,3.62988,Cp/R,30.18
+7,5,75,Al,solid,845.81,2387.37,enclosed_center,815.8,3.64094,Cp/R,30.27
+7,5,76,Al,solid,860.02,2379.95,enclosed_center,827.3,3.65553,Cp/R,30.39
+7,5,77,Al,solid,868.98,2368.57,enclosed_center,834.6,3.67790,Cp/R,30.58
+7,5,78,Al,solid,874.42,2360.63,enclosed_center,839.1,3.69351,Cp/R,30.71
+7,5,79,Al,solid,882.10,2354.31,enclosed_center,845.3,3.70594,Cp/R,30.81
+7,5,80,Al,solid,887.04,2345.20,enclosed_center,849.3,3.72385,Cp/R,30.96
+7,5,81,Al,solid,896.95,2343.93,enclosed_center,857.4,3.72634,Cp/R,30.98
+7,5,82,Al,solid,905.27,2335.23,enclosed_center,864.1,3.74345,Cp/R,31.12
+7,5,83,Al,solid,912.56,2325.63,enclosed_center,870.1,3.76232,Cp/R,31.28
+7,5,84,Al,solid,921.89,2314.89,enclosed_center,877.7,3.78343,Cp/R,31.46
+7,5,85,Al,solid,938.40,2294.67,enclosed_center,891.1,3.82318,Cp/R,31.79
+7,5,86,Al,solid,947.82,2285.92,enclosed_center,898.7,3.84038,Cp/R,31.93
+7,5,87,Al,solid,954.36,2275.95,enclosed_center,904.1,3.85998,Cp/R,32.09
+7,5,88,Al,solid,964.39,2267.46,enclosed_center,912.2,3.87667,Cp/R,32.23
+7,5,89,Al,solid,970.15,2259.08,enclosed_center,916.9,3.89315,Cp/R,32.37
+7,5,90,Al,solid,978.89,2242.88,enclosed_center,924.0,3.92499,Cp/R,32.63
+7,5,91,Al,solid,984.68,2223.17,enclosed_center,928.7,3.96374,Cp/R,32.96
+7,5,92,Al,liquid,999.74,2318.02,enclosed_center,941.0,3.77728,Cp/R,31.41
+7,5,93,Al,liquid,1014.73,2324.57,enclosed_center,953.2,3.76440,Cp/R,31.3
+7,5,94,Al,liquid,1024.20,2329.89,enclosed_center,960.9,3.75394,Cp/R,31.21
+7,5,95,Al,liquid,1030.37,2337.30,enclosed_center,965.9,3.73938,Cp/R,31.09
+7,5,96,Al,liquid,1041.09,2338.27,enclosed_center,974.6,3.73747,Cp/R,31.08
+7,5,97,Al,liquid,1048.01,2348.28,enclosed_center,980.2,3.71779,Cp/R,30.91
+7,5,98,Al,liquid,1058.80,2344.89,enclosed_center,989.0,3.72446,Cp/R,30.97
+7,5,99,Al,liquid,1065.02,2351.61,enclosed_center,994.1,3.71124,Cp/R,30.86
+7,5,100,Al,liquid,1073.85,2359.02,enclosed_center,1001.2,3.69668,Cp/R,30.74
+7,5,101,Al,liquid,1083.01,2352.34,enclosed_center,1008.7,3.70981,Cp/R,30.85

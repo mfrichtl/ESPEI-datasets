@@ -1,0 +1,28 @@
+{
+  "components": ["AL"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_configurations": [["AL"]]},
+  "conditions": {"P": 101325, "T": [941.0, 953.2, 960.9, 965.9, 974.6, 980.2, 989.0, 994.1, 1001.2, 1008.7]},
+  "output": "CPM",
+  "values": [[[31.41], [31.3], [31.21], [31.09], [31.08], [30.91], [30.97], [30.86], [30.74], [30.85]]],
+  "reference": "Kramer and Nölting (1972), Fig. 7, printed p. 1357 (PDF p. 5), liquid open circles",
+  "bibtex": "KramerNoelting1972HeatCapacity",
+  "comments": "Resolved open-circle experimental CPM markers only; a graphical transcription from continuous heating. The samples in this trace share a calorimetric lineage. Small rounding increments do not imply measurement precision. Liquid markers are on the separate measured branch to the right of the printed 933 K melting line.",
+  "source": {
+    "doi": "10.1016/0001-6160(72)90070-3",
+    "snapshot_sha256": "4b1dc29819f6043cc7699169a3898f38f3b2a3abfc2496942302fecae9fefc4c",
+    "audit": "source-data/KramerNoelting1972-calorimetry.md",
+    "locator": "Fig. 7, printed p. 1357 (PDF p. 5), liquid open circles",
+    "transcription": "source-data/KramerNoelting1972-figure-markers.csv",
+    "calibration": "source-data/KramerNoelting1972-figure-calibration.csv",
+    "marker_ids": [92, 93, 94, 95, 96, 97, 98, 99, 100, 101],
+    "data_kind": "digitized_observed_heat_capacity",
+    "units": "J/(mol Al K)",
+    "basis": "Cp/R axis multiplied by R = 8.31446261815324 J/(mol K).",
+    "temperature_scale": "Temperature in K as plotted; scale unreported. No shift or melt-point snapping.",
+    "pressure": "101325 Pa is nominal for calorimetry; 1 atm is specified for the authors' Al reduction in section 2(c).",
+    "specimen": "HEK, Lübeck; stated purity 99.999%.",
+    "printed_melting_marker_K": 933,
+    "uncertainty": "No pointwise error bars. See audit for instrument comparisons and digitization resolution."
+  }
+}

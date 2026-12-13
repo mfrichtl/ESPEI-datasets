@@ -1,5 +1,7 @@
 # Al–Cu — source checklist
 
+- [ ] [Stoebe et al. (1965)](https://doi.org/10.1016/0001-6160%2865%2990135-5) — [Kramer–Nölting Table 1 ref. 12](../KramerNoelting1972-calorimetry.md#citation-and-overlap-audit) leads to NMR Al self-diffusion in solid solutions. Recover Al–Cu composition and temperature dependence separately from [unary Al](Al.md), [Al–Mg](Al-Mg.md), and [Al–Zn](Al-Zn.md).
+
 - [ ] [Hirano–Maniwa–Takagi (1955)](https://doi.org/10.1143/jpsj.10.909) — [Bigdeli ref. 14](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary quench-annealed α-alloy heat capacity. Recover alloy compositions, heat history and phase conditions separately from the pure [Al](Al.md) and [Cu](Cu.md) evidence.
 
 - [ ] [Martin–Downie (1980)](https://doi.org/10.1016/0021-9614(80)90177-9) — [Downie–Martin [9]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit), printed as “12, 000.” Primary low-temperature calorimetry for six alloy phases. Trace each specimen, phase assignment, and shared [Al](Al.md) and [Cu](Cu.md) endmember references. Distinguish \(C_p\) measurements from derived formation functions.

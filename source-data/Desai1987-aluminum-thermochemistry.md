@@ -42,8 +42,10 @@ IPTS-68 secondary reference point.
   in the solid enthalpy trend. Section 3.4 uses McDonald [34] and
   Awbery–Griffiths [35] for the liquid trend, describes the lower
   Umino, Wüst, and Schmidt values, and notes agreement with McDonald
-  and Kramer–Nölting [61] for the resulting constant liquid \(C_p\) of
-  **31.757 J/(mol·K)**. The liquid curve is the evaluated enthalpy
+  and [Kramer–Nölting Fig. 7](KramerNoelting1972-calorimetry.md#aluminum-liquid-crosswalk)
+  [61] for the resulting constant liquid \(C_p\) of
+  **31.757 J/(mol·K)**. The original Fig. 7 liquid markers span
+  30.74–31.41 J/(mol·K) over 941–1009 K. Desai's liquid curve is the evaluated enthalpy
   slope through 2800 K, beyond the primary liquid calorimetry used to
   set it. Desai estimates \(C_p\) uncertainty at ±3% below 10 K,
   ±2% from 10 to 298.15 K, ±1.5% from 298.15 K to melting,

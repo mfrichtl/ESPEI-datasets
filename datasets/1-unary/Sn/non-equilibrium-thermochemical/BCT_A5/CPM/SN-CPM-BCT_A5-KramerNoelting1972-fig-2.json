@@ -1,0 +1,27 @@
+{
+  "components": ["SN"],
+  "phases": ["BCT_A5"],
+  "conditions": {"P": 101325, "T": [182.5, 188.3, 193.0, 198.5, 202.8, 208.7, 213.1, 218.5, 227.2, 232.6, 237.3, 242.5, 247.6, 252.5, 257.6, 262.5, 268.3, 278.5, 283.6, 288.5, 294.2, 300.4, 320.7, 329.9, 335.7, 340.6, 345.9, 350.5, 355.9, 360.9, 365.8, 370.8, 380.8, 386.0, 389.8, 396.4, 401.2, 406.6, 411.9, 417.2, 422.9, 433.4, 438.7, 443.9, 449.6, 454.8, 460.5, 465.6, 471.9, 476.9, 486.9, 492.1, 496.7, 501.8, 502.4], "X_SN": [1.0]},
+  "output": "CPM",
+  "values": [[[25.27], [25.42], [25.55], [25.56], [25.7], [25.74], [25.88], [25.91], [26.05], [26.16], [26.21], [26.3], [26.38], [26.43], [26.51], [26.56], [26.62], [26.75], [26.89], [26.95], [27.02], [27.24], [27.46], [27.65], [27.73], [27.9], [27.93], [27.99], [28.02], [28.02], [28.12], [28.27], [28.38], [28.45], [28.55], [28.67], [28.73], [28.82], [28.92], [29.02], [29.11], [29.33], [29.48], [29.53], [29.65], [29.74], [29.84], [29.98], [30.09], [30.19], [30.35], [30.57], [30.71], [31.07], [30.87]]],
+  "reference": "Kramer and Nölting (1972), Fig. 2, printed p. 1356 (PDF p. 4), solid open circles",
+  "bibtex": "KramerNoelting1972HeatCapacity",
+  "comments": "Resolved open-circle experimental CPM markers only; a graphical transcription from continuous heating. The samples in this trace share a calorimetric lineage. Small rounding increments do not imply measurement precision.",
+  "source": {
+    "doi": "10.1016/0001-6160(72)90070-3",
+    "snapshot_sha256": "4b1dc29819f6043cc7699169a3898f38f3b2a3abfc2496942302fecae9fefc4c",
+    "audit": "source-data/KramerNoelting1972-calorimetry.md",
+    "locator": "Fig. 2, printed p. 1356 (PDF p. 4), solid open circles",
+    "transcription": "source-data/KramerNoelting1972-figure-markers.csv",
+    "calibration": "source-data/KramerNoelting1972-figure-calibration.csv",
+    "marker_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55],
+    "data_kind": "digitized_observed_heat_capacity",
+    "units": "J/(mol Sn K)",
+    "basis": "The J/(g-atom degree) or J/(mol degree) ordinate is already per mole of atoms per kelvin.",
+    "temperature_scale": "Temperature in K as plotted; scale unreported. No shift or melt-point snapping.",
+    "pressure": "101325 Pa is nominal for calorimetry; 1 atm is specified for the authors' Al reduction in section 2(c).",
+    "specimen": "HEK, Lübeck; stated purity 99.999%.",
+    "printed_melting_marker_K": 505,
+    "uncertainty": "No pointwise error bars. See audit for instrument comparisons and digitization resolution."
+  }
+}

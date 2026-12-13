@@ -1,0 +1,24 @@
+{
+  "components": ["ZN"],
+  "phases": ["HCP_A3"],
+  "disabled": true,
+  "conditions": {"P": 101325, "T": [693], "X_ZN": [1.0]},
+  "output": "DISORDER_FRACTION_AT_MELT",
+  "values": [[[0.0023]]],
+  "reference": "Kramer and Nölting (1972), Table 1, printed p. 1358 (PDF p. 6), Zn row",
+  "bibtex": "KramerNoelting1972HeatCapacity",
+  "comments": "Disabled: model-dependent result from the same solid calorimetry, not an independent disorder measurement or a stock ESPEI observable.",
+  "source": {
+    "doi": "10.1016/0001-6160(72)90070-3",
+    "snapshot_sha256": "4b1dc29819f6043cc7699169a3898f38f3b2a3abfc2496942302fecae9fefc4c",
+    "audit": "source-data/KramerNoelting1972-calorimetry.md",
+    "locator": "Table 1, printed p. 1358 (PDF p. 6), Zn row",
+    "transcription": "source-data/KramerNoelting1972-disorder-tables.csv",
+    "data_kind": "disorder_reduction_from_same_calorimetry",
+    "reduction": "Cp anomaly above a linear solid background",
+    "units": "fraction",
+    "basis": "Printed gamma times 10^3 divided by 1000.",
+    "temperature": "Fraction on the solid side at the figure's printed melting marker.",
+    "pressure": "101325 Pa is nominal for calorimetry; the Al Cv reduction is on the stated 1 atm path."
+  }
+}

@@ -127,6 +127,9 @@ also double-count source evidence.
   is the printed number times \(10^{-4}\), not a percent. A: adiabatic;
   D: drop; M: modulation; P: pulse. No independent vacancy-fraction
   measurement follows from fitting both numbers to the same \(C_p\).
+  Ref. [69] traces to [Kramer–Nölting Table 1](KramerNoelting1972-calorimetry.md#disorder-reductions-and-shared-evidence),
+  including Al's 22 in \(10^{-4}\) units. Kramer–Nölting Table 2's
+  smaller Al estimate reuses the same calorimetry with a different background.
 - [Table 6](Kraftmakher1998-table-6.csv) (p. 122, PDF p. 44) gives
   \(c_\mathrm{mp}\) in the same scale from thermal expansion. L: linear
   background extrapolation; D: differential dilatometry; M: modulation;
