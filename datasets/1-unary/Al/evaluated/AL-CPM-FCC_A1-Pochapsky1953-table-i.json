@@ -1,0 +1,29 @@
+{
+  "components": ["AL"],
+  "phases": ["FCC_A1"],
+  "disabled": true,
+  "conditions": {"P": 0, "T": [273.15, 373.15, 473.15, 573.15, 673.15, 773.15, 823.15, 873.15, 898.15, 923.15], "X_AL": [1.0]},
+  "output": "CPM",
+  "values": [[[22.5936], [24.6856], [26.5684], [27.78176], [29.03696], [30.50136], [31.38], [32.6352], [33.472], [34.43432]]],
+  "reference": "Pochapsky (1953), Table I, printed p. 751 (PDF p. 5), Cp_cal_mol_deg",
+  "bibtex": "Pochapsky1953AlPb",
+  "comments": "Disabled: smoothed Cp from the same measurements as the figure markers, not a second set of observations.",
+  "source": {
+    "doi": "10.1016/0001-6160(53)90034-0",
+    "snapshot_sha256": "a7327bede395653d22e1aef153a5a725f6e0219caec4d027f5ef2a6346e4cbdf",
+    "audit": "source-data/Pochapsky1953-aluminum-lead.md",
+    "temperature_scale": "Printed Celsius + 273.15; historical temperature scale unspecified.",
+    "pressure": "Vacuum furnace; numerical pressure unreported. P = 0 Pa is the vacuum-limit evaluation convention; no pressure correction.",
+    "specimen": "Nominal Al wire, 99.9% pure after testing; 0.05% Si and 0.03% B reported as chief impurities. The author questions B, detected in one of three assayed wires.",
+    "measurement_lineage": "Pochapsky1953-Al-double-pulse",
+    "locator": "Table I, printed p. 751 (PDF p. 5), Cp_cal_mol_deg",
+    "printed_pages": [751],
+    "pdf_pages": [5],
+    "transcription": "source-data/Pochapsky1953-Al-Pb-tables.csv",
+    "table_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "column": "Cp_cal_mol_deg",
+    "data_kind": "author_smoothed_heat_capacity",
+    "units": "J/(mol Al K)",
+    "basis": "Printed cal/(mol degree) × 4.184 J/cal (thermochemical calorie assumed); per mole of atoms."
+  }
+}

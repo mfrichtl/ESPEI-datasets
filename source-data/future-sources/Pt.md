@@ -1,5 +1,8 @@
 # Pt — source checklist
 
+- [ ] [Kurrelmeyer–Mais–Green (1943)](https://doi.org/10.1063/1.1770101) — [Pochapsky ref. 3](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), pulse-calorimetry precursor. Check which wire observations are new and which values are calibration inputs.
+- [ ] [Pochapsky (1954)](https://doi.org/10.1063/1.1771030) — Pochapsky [4], wire-calorimetry apparatus. Trace the adopted Pt standard and distinguish its values from new Pt runs or reuse of the [Al](Al.md) and [Pb](Pb.md) experiment.
+
 - [ ] [Macleod (1972)](https://doi.org/10.1016/0021-9614%2872%2990022-5) — Primary Pt drop enthalpy, 400–1700 K, and separate [Pt–Rh](Pt-Rh.md) alloy series. Recover reference, drop observations and the fitted functions separately; neither is a sealed-capsule blank.
 
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Pt calorimetry. Separate observations from the weighted reductions; see [Al](Al.md) for other metals.

@@ -1,5 +1,7 @@
 # Bi — source checklist
 
+- [ ] [Carpenter–Harle–Steward (1938)](https://doi.org/10.1038/1411015a0) — [Pochapsky ref. 11](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), secondary lead for the Bi heat-capacity comparison. The publisher preview does not establish its data lineage; recover the original Bi comparison separately from [Hg](Hg.md) and [I](I.md).
+
 - [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — five solid drops enabled, four liquid drops held owing to possible oxidation; derived fusion and means disabled. Solid datum 15 °C. See [Al](Al.md) for companion metals.
 - [ ] Iitaka, *Sci. Rep. Tohoku Univ.* **8**, 99 (1919) — Awbery–Griffiths [17], p. 393. Recover primary Bi drops and separate the experimental fusion estimate from the literature-adjusted value; see [Pb](Pb.md), [Sn](Sn.md), and [Zn](Zn.md).
 - [ ] Person, *Ann. Chim. Phys.* (3) **24**, 136 and 274 (1848) / *Pogg. Ann.* **76**, 432 (1849), and Mazzotto, *Atti Torino* **17**, 111 (1882) — Awbery–Griffiths [2, 10], pp. 379–380 and 393. Verify determinations vs editions, thermometric scales, and Roos reuse.

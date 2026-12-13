@@ -1,6 +1,8 @@
 # Na — source checklist
 
-- [ ] [Ginnings–Douglas–Ball (1950), RP2110](https://nvlpubs.nist.gov/nistpubs/jres/045/jresv45n1p23_A1b.pdf) — Ditmars Al [13], primary drop calorimetry for Na, including the triple point and fusion. Verify phase/temperature references, corrections and any shared evidence with later NBS work.
+- [ ] [Ginnings–Douglas–Ball (1950), RP2110](https://nvlpubs.nist.gov/nistpubs/jres/045/jresv45n1p23_A1b.pdf) — Ditmars Al [13] and [Pochapsky ref. 2](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), primary drop calorimetry for Na. Verify phase/temperature references, corrections and overlap with later NBS work; Pochapsky's activation example reuses these data.
+- [ ] [Nachtrieb–Weil–Catalano–Lawson (1952)](https://doi.org/10.1063/1.1700709) — Pochapsky [10], primary solid Na self-diffusion under pressure. Separate the diffusion measurements from any inference of vacancy energetics.
+- [ ] [Carpenter–Harle–Steward (1938)](https://doi.org/10.1038/1411015a0) — Pochapsky [11], alkali heat-capacity lead. Publisher preview gives no individual data; verify the Na specimens and whether the values are new or quoted. See [K](K.md).
 
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K BCC free-positron rate comparisons and reused inputs archived disabled; the displacement calculation is unpublished.
 - [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to the Na expansion interval. Trace the primary lattice measurements and keep them distinct from [K](K.md).

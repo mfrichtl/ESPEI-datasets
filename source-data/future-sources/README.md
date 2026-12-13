@@ -145,6 +145,7 @@ cross-link the queues and track only the relevant scope in each.
 - [Hf (unary hafnium)](Hf.md)
 - [Hf–Zr](Hf-Zr.md)
 - [Hg (unary mercury)](Hg.md)
+- [I (unary iodine)](I.md)
 - [In (unary indium)](In.md)
 - [In–Sb](In-Sb.md)
 - [Ir (unary iridium)](Ir.md)

@@ -1,6 +1,6 @@
 # Pb — source checklist
 
-- [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — four solid and four liquid drops relative to solid Pb at 18 °C; Fe pickup and the post-run oxygen assay are documented. Derived fusion and means disabled. See [Al](Al.md) for companion metals.
+- [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — Pochapsky [9]/Fig. 3. Four solid and four liquid drops relative to solid Pb at 18 °C; Fe pickup and the post-run oxygen assay are documented. Derived fusion and means disabled. See [Al](Al.md) for companion metals.
 - [ ] Iitaka, *Sci. Rep. Tohoku Univ.* **8**, 99 (1919) — Awbery–Griffiths [17], pp. 383 and 394. Recover observed Pb enthalpy and any calibration drops separately from the literature-adjusted fusion estimate.
 - [ ] Rudberg (*Pogg. Ann.* **19**, 133, 1830), Person (*Ann. Chim. Phys.* (3) **24**, 136 and 274, 1848 / *Pogg. Ann.* **76**, 432, 1849), Spring (*Bull. Bruxelles* **11**, 400, 1886), Mazzotto (*Atti Torino* **17**, 111, 1882), and Robertson (*Proc. Chem. Soc.* **18**, 131, 1903) — Awbery–Griffiths [1–3, 7, 10], pp. 379–380 and 394. Recover primary Pb data; distinguish cooling-rate estimates and alloy studies from direct heat, and check reuse in Roos.
 - [ ] Glaser (*Metallurgie* **1**, 103 and 121, 1904), [Roos (1916)](https://doi.org/10.1002/zaac.19160940120), and [Wüst–Meuthen–Durrer (1918), no. 204](https://doi.org/10.1007/978-3-642-91075-3) / no. 241 (1922) — Awbery–Griffiths [12–14], p. 394. Verify the original reductions and scope of the quoted Pb fusion values.
@@ -10,7 +10,16 @@
 
 - [ ] [Drotning (1979)](https://www.osti.gov/biblio/5186228) and [SAND-79-0074](https://doi.org/10.2172/6007362) — [Leitner ref. 28](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary molten Pb gamma attenuation. Compare journal/report overlap and separate the [Al](Al.md#volume-sources-cited-by-leitner) and [Sn](Sn.md) specimens.
 
-- [ ] [Pochapsky (1953)](https://doi.org/10.1016/0001-6160%2853%2990034-0) — [Bigdeli ref. 13](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary Pb wire calorimetry and resistance. Verify overlap with the 1954 apparatus report and distinguish the separate [Al](Al.md) runs.
+- [x] [Pochapsky (1953)](../Pochapsky1953-aluminum-lead.md) — Fig. 1 supplies 22 enabled FCC \(C_p\) markers from two Pb wires. Table II's smoothed thermal and normalized resistance data and Holborn quotes are archived disabled. The 325 °C row has resistance data only; see [Al](Al.md) for the separate wire.
+- [ ] [Pochapsky (1954)](https://doi.org/10.1063/1.1771030) — [Pochapsky ref. 4](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), apparatus paper. Recover the Pt calibration and verify overlap with the Pb and [Al](Al.md) wire runs.
+- [ ] [Uffelmann (1930)](https://doi.org/10.1080/14786443009461615) — Pochapsky [5], primary macroscopic expansion lead. Verify Pb specimens, range and reduction before using it to cross-check \(C_p-C_v\).
+- [ ] [Stokes–Wilson (1941)](https://doi.org/10.1088/0959-5309/53/6/304) — Pochapsky [6], primary Pb lattice expansion from 0 to 320 °C. Recover lattice reference and observations separately from Uffelmann's macroscopic expansion.
+- [ ] [Klinkhardt (1927)](https://doi.org/10.1002/andp.19273891711) — Pochapsky [9]/Fig. 3 (cited p. 182), primary Pb calorimetry lead. Recover the underlying electron-heating observations and their temperature and heat-capacity conventions.
+- [ ] [Griffiths–Griffiths (1913)](https://doi.org/10.1098/rspa.1913.0052) — Pochapsky [9]/Fig. 3, preliminary Pb calorimetry. Check overlap with the [full study](https://doi.org/10.1098/rsta.1914.0004) before counting either series.
+- [ ] [Schübel (1914)](https://doi.org/10.1002/zaac.19140870108) — Pochapsky [9]/Fig. 3, primary Pb heat-content lead. Verify the original temperature intervals and phase assignments separately from [Al](Al.md).
+- [ ] [Magnus (1910)](https://doi.org/10.1002/andp.19103360308) — Pochapsky [9]/Fig. 3, primary mixture calorimetry lead. Recover the Pb intervals and keep them separate from [Al](Al.md).
+- [ ] [Kelley (1949), Bulletin 476](https://digital.library.unt.edu/ark:/67531/metadc12636) — Pochapsky [9]/Fig. 3, evaluated comparator. Separate its underlying Pb observations from the [Al](Al.md) evaluation.
+- [ ] Holborn via *Landolt–Börnstein*, Pochapsky Table II — secondary normalized wire-resistance quotations archived; recover the original Pb experiment, scale, and reference resistance separately from [Al](Al.md).
 - [ ] [Feder–Nowick (1958)](https://doi.org/10.1103/PhysRev.109.1959) — Bigdeli [53], primary paired Pb dilatometry and lattice expansion. Recover observations and uncertainty of the inferred upper bound, separately from the [Al](Al.md) and 1967 Pb results.
 
 - [ ] [Leadbetter (1968), Part I](https://doi.org/10.1088/0022-3719/1/6/304) — [Downie–Martin [22]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). Primary Pb adiabatic calorimetry in the apparatus report; verify Pb's range and specimen separately from [Al](Al.md) and [Al₂O₃](Al-O.md).

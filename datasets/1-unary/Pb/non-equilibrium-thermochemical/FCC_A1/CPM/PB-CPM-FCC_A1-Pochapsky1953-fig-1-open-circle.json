@@ -1,0 +1,33 @@
+{
+  "components": ["PB"],
+  "phases": ["FCC_A1"],
+  "conditions": {"P": 0, "T": [288.7, 297.5, 312.0, 336.1, 393.5, 433.4, 495.6, 528.5, 529.2, 572.0, 581.9], "X_PB": [1.0]},
+  "output": "CPM",
+  "values": [[[25.92], [26.52], [26.37], [26.21], [27.07], [27.26], [28.37], [28.38], [28.82], [30.18], [30.02]]],
+  "reference": "Pochapsky (1953), Fig. 1, printed p. 749 (PDF p. 3), open circle markers",
+  "bibtex": "Pochapsky1953AlPb",
+  "comments": "Digitized individual solid Cp markers from the author's pulse calorimetry, reduced using smoothed resistance coefficients. The other marker series and the smoothed table share this calibration; no liquid or melt-point value is inferred.",
+  "source": {
+    "doi": "10.1016/0001-6160(53)90034-0",
+    "snapshot_sha256": "a7327bede395653d22e1aef153a5a725f6e0219caec4d027f5ef2a6346e4cbdf",
+    "audit": "source-data/Pochapsky1953-aluminum-lead.md",
+    "temperature_scale": "Printed Celsius + 273.15; historical temperature scale unspecified.",
+    "pressure": "Vacuum furnace; numerical pressure unreported. P = 0 Pa is the vacuum-limit evaluation convention; no pressure correction.",
+    "specimen": "Nominal Pb wire, 99.99% pure, with Al, Ag and Si in the remainder.",
+    "measurement_lineage": "Pochapsky1953-Pb-double-pulse",
+    "locator": "Fig. 1, printed p. 749 (PDF p. 3), open circle markers",
+    "printed_pages": [749],
+    "pdf_pages": [3],
+    "transcription": "source-data/Pochapsky1953-figure-markers.csv",
+    "calibration": "source-data/Pochapsky1953-figure-calibration.csv",
+    "marker_ids": [1, 2, 4, 5, 7, 9, 13, 14, 15, 18, 20],
+    "marker_symbol": "open_circle",
+    "series_identity": "Two Pb specimens; marker shapes distinguish plotted series, but the paper does not identify which physical wire is which by shape.",
+    "data_kind": "digitized_observed_heat_capacity",
+    "units": "J/(mol Pb K)",
+    "basis": "Printed cal/(g degree) × 4.184 J/cal (thermochemical calorie assumed) × nominal elemental molar mass; no impurity correction.",
+    "molar_mass_g_mol": 207.2,
+    "molar_mass_reference": "CIAAW abridged standard atomic weights, https://ciaaw.org/abridged-atomic-weights.htm",
+    "uncertainty": "Author estimates approximately ±1% variation for a given wire, less than 5% maximum absolute Cp error, and ±1 °C thermometry. Includes additional graphical extraction error; no pointwise uncertainty."
+  }
+}

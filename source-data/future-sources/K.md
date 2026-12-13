@@ -1,5 +1,7 @@
 # K — source checklist
 
+- [ ] [Carpenter–Harle–Steward (1938)](https://doi.org/10.1038/1411015a0) — [Pochapsky ref. 11](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), alkali heat-capacity lead. Check which K data are present in the full paper and whether they are new or quoted; see [Na](Na.md).
+
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md) — 100–300 K BCC free-positron rate comparisons and reused inputs archived disabled; the displacement calculation is unpublished.
 - [ ] *AIP Handbook* (1963), 2nd ed. — [Stott–West Table 1b](../Stott1978-positron-temperature.md#table-1), secondary guide to the K expansion interval. Trace the primary lattice measurements and keep them distinct from [Na](Na.md).
 - [ ] Pearson (1958), *Handbook of Lattice Spacings and Structures of Metals and Alloys* — [Stott–West §3.2](../Stott1978-positron-temperature.md#table-1), secondary guide to the room-temperature K spacing used for \(R_0\). Check the original lattice parameter and temperature.

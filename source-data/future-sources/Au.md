@@ -1,5 +1,7 @@
 # Au — source checklist
 
+- [ ] [Kauffman–Koehler (1952)](https://doi.org/10.1103/PhysRev.88.149.2) — [Pochapsky ref. 12](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), primary Au quench/resistance precedent. Recover the thermal history and resistance changes separately from the inferred vacancy concentrations.
+
 - [ ] Leksina–Novikova (1963), *Sov. Phys. Solid State* **5**, 798–801 — [Kroeger–Swenson [10]](../KroegerSwenson1977-expansion.md#citation-and-overlap-audit), primary pushrod expansion. Recover Au conditions separately from [Cu](Cu.md) and [Ag](Ag.md).
 - [ ] White–Collins (1972), *J. Low Temp. Phys.* **7**, 43–75 — Kroeger–Swenson [12], primary capacitance expansion. Trace the Au cell reference and overlap with the [Cu](Cu.md) and [Ag](Ag.md) series.
 - [ ] [McLean–Swenson–Case (1972)](https://doi.org/10.1007/BF00629121) — Kroeger–Swenson [13], primary low-temperature variable-transformer expansion. Verify the Au specimen and length basis separately from [Cu](Cu.md) and [Ag](Ag.md).

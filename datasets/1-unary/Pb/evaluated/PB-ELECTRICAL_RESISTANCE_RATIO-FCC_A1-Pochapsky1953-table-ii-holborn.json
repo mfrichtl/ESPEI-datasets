@@ -1,0 +1,32 @@
+{
+  "components": ["PB"],
+  "phases": ["FCC_A1"],
+  "disabled": true,
+  "conditions": {"P": -1, "T": [273.15, 373.15, 473.15, 573.15], "X_PB": [1.0]},
+  "output": "ELECTRICAL_RESISTANCE_RATIO",
+  "values": [[[1.0], [1.422], [1.877], [2.379]]],
+  "reference": "Pochapsky (1953), Table II, printed p. 751 (PDF p. 5), Holborn_R_over_R0",
+  "bibtex": "Pochapsky1953AlPb",
+  "comments": "Disabled: Holborn comparison quoted from Landolt–Börnstein; original edition, specimen and test conditions unverified.",
+  "source": {
+    "doi": "10.1016/0001-6160(53)90034-0",
+    "snapshot_sha256": "a7327bede395653d22e1aef153a5a725f6e0219caec4d027f5ef2a6346e4cbdf",
+    "audit": "source-data/Pochapsky1953-aluminum-lead.md",
+    "temperature_scale": "Printed Celsius + 273.15; historical temperature scale unspecified.",
+    "pressure": "Holborn original pressure unverified; P = -1 is an archival placeholder.",
+    "specimen": "Holborn specimen details unreported in the quotation.",
+    "measurement_lineage": "Holborn as quoted via Landolt–Börnstein; edition and original run not identified.",
+    "locator": "Table II, printed p. 751 (PDF p. 5), Holborn_R_over_R0",
+    "printed_pages": [751],
+    "pdf_pages": [5],
+    "transcription": "source-data/Pochapsky1953-Al-Pb-tables.csv",
+    "table_rows": [1, 3, 5, 8],
+    "column": "Holborn_R_over_R0",
+    "data_kind": "secondary_quotation",
+    "units": "dimensionless",
+    "basis": "Quoted R(T)/R0 unchanged; the unit-valued 0 °C row is the normalization.",
+    "reference_temperature_K": 273.15,
+    "normalization_table_row": 1,
+    "uncertainty": "Not stated in the quotation."
+  }
+}

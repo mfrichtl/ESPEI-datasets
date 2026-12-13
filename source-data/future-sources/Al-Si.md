@@ -1,4 +1,6 @@
 # Al–Si — source checklist
 
+- [ ] [Hidnert (1925), NBS S497](https://nvlpubs.nist.gov/nistpubs/scientificpapers/nbsscientificpaper497vol19_a2b.pdf) — [Pochapsky ref. 8](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), primary macroscopic expansion, §V.3. Verify composition and thermal history separately from [pure Al](Al.md).
+
 - [ ] [Schmitz et al. (2012)](https://doi.org/10.1007/s10853-011-6219-8) — [Leitner ref. 23](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary levitation density of liquid Al–Si. Recover measured composition, pressure and temperature per series; separate individual measurements, the regressions and the pure [Al](Al.md#volume-sources-cited-by-leitner) endpoint.
 - [ ] Berthon–Petot-Ervas–Petot–Desré (1969), *C. R. Acad. Sci. Paris*, series C **268**, 1939 — cited in Desai's 1987 Al–Si evaluation [8] and in his separate [unary fusion review](Al.md). Recover liquid Al–Si thermochemistry, checking measured compositions and activity references as well as the basis of the quoted pure-Al value.

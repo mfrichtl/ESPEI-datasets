@@ -1,0 +1,32 @@
+{
+  "components": ["PB"],
+  "phases": ["FCC_A1"],
+  "disabled": true,
+  "conditions": {"P": 0, "T": [273.15, 323.15, 373.15, 423.15, 473.15, 523.15, 548.15, 573.15, 588.15, 598.15], "X_PB": [1.0]},
+  "output": "ELECTRICAL_RESISTANCE_RATIO",
+  "values": [[[1.0], [1.206], [1.419], [1.642], [1.874], [2.112], [2.239], [2.369], [2.448], [2.502]]],
+  "reference": "Pochapsky (1953), Table II, printed p. 751 (PDF p. 5), R_over_R0",
+  "bibtex": "Pochapsky1953AlPb",
+  "comments": "Disabled for thermochemical fitting: smoothed wire resistance divided by its 0 °C reference. The unit-valued 0 °C row is the normalization, not independent data.",
+  "source": {
+    "doi": "10.1016/0001-6160(53)90034-0",
+    "snapshot_sha256": "a7327bede395653d22e1aef153a5a725f6e0219caec4d027f5ef2a6346e4cbdf",
+    "audit": "source-data/Pochapsky1953-aluminum-lead.md",
+    "temperature_scale": "Printed Celsius + 273.15; historical temperature scale unspecified.",
+    "pressure": "Vacuum furnace; numerical pressure unreported. P = 0 Pa is the vacuum-limit evaluation convention; no pressure correction.",
+    "specimen": "Nominal Pb wire, 99.99% pure, with Al, Ag and Si in the remainder.",
+    "measurement_lineage": "Pochapsky1953-Pb-double-pulse",
+    "locator": "Table II, printed p. 751 (PDF p. 5), R_over_R0",
+    "printed_pages": [751],
+    "pdf_pages": [5],
+    "transcription": "source-data/Pochapsky1953-Al-Pb-tables.csv",
+    "table_rows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "column": "R_over_R0",
+    "data_kind": "author_smoothed_resistance",
+    "units": "dimensionless",
+    "basis": "R(T)/R0 as printed; absolute R0 and a conversion to material resistivity are unavailable.",
+    "reference_temperature_K": 273.15,
+    "normalization_table_row": 1,
+    "uncertainty": "Author estimates resistance readings accurate to a fraction of 1%; no pointwise errors or unsmoothed readings tabulated."
+  }
+}
