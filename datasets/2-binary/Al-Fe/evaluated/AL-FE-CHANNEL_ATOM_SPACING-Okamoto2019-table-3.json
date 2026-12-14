@@ -1,0 +1,27 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["η″"],
+  "output": "CHANNEL_ATOM_SPACING",
+  "conditions": {"T": -1, "P": -1, "X_FE": [-1, -1, -1]},
+  "values": [[[0.29, 0.29, 0.29]]],
+  "bibtex": "OkamotoHigashiInui2019AlFe",
+  "reference": "Okamoto, Higashi and Inui (2019), Table 3, commensurate refinement and borrowed powder approximants",
+  "comments": "Distances derive from three structural models. Only M = 19 is from Okamoto's SXRD; M = 13 and 21 represent Becker–Leineweber's powder refinements.",
+  "source": {
+    "doi": "10.1080/14686996.2019.1613174",
+    "snapshot_sha256": "e9341341b33953bc686b0e81b369aa355f04d5a0d066c4878b6db410e4cafed5",
+    "locator": "Printed pp. 552–553 (PDF pp. 10–11), §4.1, Fig. 8(c) and Table 3.",
+    "audit": "source-data/Okamoto2019-Al-Fe.md#comparison-with-becker-and-leineweber",
+    "kind": ["Present SXRD commensurate refinement", "Borrowed rational approximant", "Borrowed rational approximant"],
+    "model_bibtex": ["OkamotoHigashiInui2019AlFe", "BeckerLeineweber2018AlFe", "BeckerLeineweber2018AlFe"],
+    "temperature": "T = -1 indexes mixed source models; SXRD specimen measured at 300 K, Becker powder measurement temperature unreported.",
+    "pressure": "Measurement pressures unreported; P = -1 is an archival index.",
+    "basis": "Nearest occupied channel-atom separations in nm. The ± term is the reported distance spread, not a phase-composition uncertainty. X_FE = -1 indexes models with different composition bases; the footnote Fe labels are retained below.",
+    "period_M": [19, 13, 21],
+    "table_3_Fe_label_at_pct": [31.0, 29.3, 29.4],
+    "reported_spread_nm": [0.01, 0.02, 0.05],
+    "minimum_nm": [0.268, 0.256, 0.217],
+    "maximum_nm": [0.307, 0.323, 0.354]
+  }
+}

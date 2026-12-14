@@ -1,5 +1,7 @@
 # Al–C–Fe — source checklist
 
+- [ ] [Lemmens et al. (2014)](https://doi.org/10.1016/j.surfcoat.2014.06.064) — [Okamoto (2019)](../Okamoto2019-Al-Fe.md) [4], primary phase identification in aluminized steel used for corrosion tests. Check substrate and bath chemistry and whether there are local assays of the as-coated layers.
+
 - [ ] [Van Alboom et al. (2017)](https://doi.org/10.1016/j.surfcoat.2017.05.091) — [Becker–Leineweber](../BeckerLeineweber2018-Al-Fe.md) [29], primary atom-probe assays and structure of Al-coated steel. Check substrate/bath chemistry and local C/Si assays before making an [Al–Fe](Al-Fe.md) comparison. Their [18] is the Springer study below; verify whether its Fig. 6(c) was from the pure-Al or Al–Si arm before using the retrospective η‴ identification.
 
 ## Open

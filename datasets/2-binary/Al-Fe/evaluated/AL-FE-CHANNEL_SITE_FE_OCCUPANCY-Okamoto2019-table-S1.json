@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["η″"],
+  "output": "CHANNEL_SITE_FE_OCCUPANCY",
+  "conditions": {"T": 300, "P": -1, "X_FE": [0.31, 0.31, 0.31, 0.31, 0.31, 0.31, 0.31, 0.31, 0.31, 0.31, 0.31, 0.31, 0.31, 0.31]},
+  "values": [[[0.365, 0.414, 0.117, 0.283, 0.212, 0, 0, 0, 0.014, 0, 0.117, 0.038, 0.180, 0]]],
+  "bibtex": "OkamotoHigashiInui2019AlFe",
+  "reference": "Okamoto, Higashi and Inui (2019), Supplementary Table S1, η″ channel sites",
+  "comments": "Site occupancies and Table 2 composition are from the same SXRD refinement. These crystallographic site labels and multiplicities do not specify CEF sublattices.",
+  "source": {
+    "doi": "10.1080/14686996.2019.1613174",
+    "snapshot_sha256": "879b9894a62fd8061631c384a897b0d23483e7275798189ce0934b819a748fd4",
+    "locator": "Supplementary Table S1; main article §3.3.2, printed pp. 548–549 (PDF pp. 6–7).",
+    "audit": "source-data/Okamoto2019-Al-Fe.md#local-single-crystal-refinement",
+    "raw_table": "source-data/Okamoto2019-table-S1.csv",
+    "snapshot_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6566962.1/TSTA_A_1613174_SM5085.docx",
+    "kind": "Crystallographic site occupancies, same ex-situ η″ crystal as Table 2.",
+    "temperature": "SXRD at 300 K, quenched from 300 °C after annealing.",
+    "pressure": "SXRD pressure unreported; P = -1 is an archival index.",
+    "basis": "X_FE repeats the same nominal alloy composition for each channel site. Values are Fe atoms per modeled occupied channel position, with Al + Fe = 1 at each position. Table S1 prints uncertainties on Al entries only.",
+    "period_M": 19,
+    "channel_site_labels": ["Al21", "Al22", "Al23", "Al24", "Al25", "Al31", "Al32", "Al33", "Al34", "Al35", "Al36", "Al37", "Al38", "Al39"],
+    "channel_wyckoff": "4c",
+    "channel_Al_occupancy": [0.635, 0.586, 0.883, 0.717, 0.788, 1, 1, 1, 0.986, 1, 0.883, 0.962, 0.820, 1],
+    "channel_Al_occupancy_reported_esd": [0.009, 0.009, 0.008, 0.012, 0.011, null, null, null, 0.011, null, 0.012, 0.011, 0.012, null],
+    "main_text_group_occupancies_percent": {"Al2_equivalent_Fe": [27, 12], "Al3_equivalent_Al": [96, 7]}
+  }
+}

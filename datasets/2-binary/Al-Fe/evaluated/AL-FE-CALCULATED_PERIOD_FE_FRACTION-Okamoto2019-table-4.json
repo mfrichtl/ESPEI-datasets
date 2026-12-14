@@ -1,0 +1,23 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["η″"],
+  "output": "CALCULATED_PERIOD_FE_FRACTION",
+  "conditions": {"T": -1, "P": -1, "X_FE": [-1, -1, -1, -1, -1, -1, -1, -1, -1]},
+  "values": [[[0.2885, 0.2910, 0.2927, 0.2938, 0.2946, 0.2953, 0.2958, 0.2962, 0.2965]]],
+  "bibtex": "OkamotoHigashiInui2019AlFe",
+  "reference": "Okamoto, Higashi and Inui (2019), Table 4, idealized commensurate series",
+  "comments": "All nine values are calculated with idealized site occupancies, including when M matches an observed period or a borrowed approximant. No values are phase assays or equilibrium endpoints.",
+  "source": {
+    "doi": "10.1080/14686996.2019.1613174",
+    "snapshot_sha256": "e9341341b33953bc686b0e81b369aa355f04d5a0d066c4878b6db410e4cafed5",
+    "locator": "Printed pp. 553–554 (PDF pp. 11–12), §4.2 and Table 4.",
+    "audit": "source-data/Okamoto2019-Al-Fe.md#calculated-period-series",
+    "raw_table": "source-data/Okamoto2019-table-4.csv",
+    "kind": "Site-count calculation, not a diffraction refinement or a fitted phase boundary.",
+    "temperature": "No temperature or pressure is assigned to the site-count model; T = P = -1 are archival indices.",
+    "basis": "Calculated Fe atoms divided by total atoms (15M−1), converted from the published rounded at.% Fe by division by 100. X_FE = -1 indexes the archive only; each calculated composition is an output.",
+    "period_M": [7, 9, 11, 13, 15, 17, 19, 21, 23],
+    "period_provenance": ["model only", "model only", "model only", "Becker approximant", "present-study diffraction and STEM", "model only", "present-study diffraction and SXRD", "Becker approximant", "model only"]
+  }
+}

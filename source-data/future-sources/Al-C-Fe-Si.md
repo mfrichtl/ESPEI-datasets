@@ -1,5 +1,7 @@
 # Al–C–Fe–Si — source checklist
 
+- [ ] [Abro & Lee (2017)](https://doi.org/10.1007/s12540-017-6366-9) — [Okamoto (2019)](../Okamoto2019-Al-Fe.md) [3], carbon-steel coating formed in separate Al and Al–Si baths. Check as-coated phase assays before the Ar/SO₂ exposure; oxidized and sulfided layers are a different chemical scope.
+
 - [ ] [Maki, Suehiro & Ikematsu (2010)](https://doi.org/10.2355/isijinternational.50.1205) — [Becker–Leineweber](../BeckerLeineweber2018-Al-Fe.md) [19], primary aluminized steel-sheet reaction study. Verify bath and substrate chemistry, including the actual C/Si scope; separate transformation sequences from equilibrium interfaces.
 - [ ] [Cheng & Wang (2011)](https://doi.org/10.1016/j.intermet.2011.05.013) — Becker–Leineweber [20], primary Si-bearing aluminide layers on mild steel. Recover local phase assays; distinguish [Al–Fe–Si](Al-Fe-Si.md) phase identifications from quaternary equilibria.
 

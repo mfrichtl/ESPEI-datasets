@@ -1,0 +1,32 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["η″"],
+  "output": "MOTIF_CELL_VOLUME",
+  "conditions": {"T": -1, "P": -1, "X_FE": [0.30]},
+  "values": [[[0.4055]]],
+  "bibtex": "OkamotoHigashiInui2019AlFe",
+  "reference": "Okamoto, Higashi and Inui (2019), Supplementary Table S2, relaxed Fe3Al7 motif",
+  "comments": "The ordered motif is a structural calculation for an assumed Fe3Al7 arrangement. The paper does not report a formation energy in Table S2.",
+  "source": {
+    "doi": "10.1080/14686996.2019.1613174",
+    "snapshot_sha256": "879b9894a62fd8061631c384a897b0d23483e7275798189ce0934b819a748fd4",
+    "locator": "Supplementary Table S2 and its preceding methods; compare main-article Table 1, printed p. 548 (PDF p. 6).",
+    "audit": "source-data/Okamoto2019-Al-Fe.md#calculated-motif",
+    "raw_table": "source-data/Okamoto2019-table-S2.csv",
+    "snapshot_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6566962.1/TSTA_A_1613174_SM5085.docx",
+    "kind": "VASP PAW/PBE relaxation of the cell and atomic positions, 480 eV cutoff, residual forces below 0.0001 eV/angstrom.",
+    "temperature": "Static calculation without a specified thermodynamic T or P; T = P = -1 index this archive.",
+    "basis": "Volume in nm³ per modeled P2/m motif cell of 9 Fe + 21 Al atoms; X_FE is the assumed motif stoichiometry. The assumed Fe/Al order splits the C2/m 2a sites.",
+    "calculated_cell_formula": {"FE": 9, "AL": 21},
+    "space_group": "P2/m",
+    "lattice_parameters_abc_nm": [1.0609, 0.7591, 0.6369],
+    "beta_deg": 127.76,
+    "unrefined_transformed_C2_m_motif_from_table_1": {
+      "input_bibtex": "BurkhardtGrinEllnerPeters1994AlFe",
+      "lattice_parameters_abc_nm": [1.0599, 0.7656, 0.6415],
+      "beta_deg": 127.25,
+      "cell_volume_nm3": 0.4144
+    }
+  }
+}

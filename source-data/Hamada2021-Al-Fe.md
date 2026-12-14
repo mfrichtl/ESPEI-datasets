@@ -129,7 +129,8 @@ so it supplies no additional independent points.
 Table 1 is a structural summary from earlier work, with no new
 equilibrium compositions. η′ is listed as monoclinic `mC44`. η″ is
 modulated; the `oP284` entry applies specifically to the \(M=19\)
-supercell. η‴ is incommensurate, and the ηₘ formula and Pearson symbol
+supercell refined by [Okamoto et al.](Okamoto2019-Al-Fe.md#local-single-crystal-refinement).
+η‴ is incommensurate, and the ηₘ formula and Pearson symbol
 are unresolved. These distinctions matter for choosing the phase models;
 they do not specify a unique thermodynamic sublattice model.
 
@@ -158,6 +159,9 @@ nominal at.% Al within η″ for a model of its antiphase boundaries
 width in units of the parent repeat \(c\). The calculation assumes a
 boundary of stoichiometric η composition and an abrupt change to the
 η″ domain; the two limiting compositions are Fe₂Al₅ and Fe₃Al₇.
+[Okamoto's calculated series](Okamoto2019-Al-Fe.md#calculated-period-series)
+instead models a Fe₃Al₈-like boundary with different site-count
+assumptions. Treat both series as model comparisons.
 Blank cells below are blank in print.
 
 | \(\delta/c\) \ \(M\) | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 |

@@ -125,6 +125,11 @@ of the diffraction patterns; they do not define unique Pearson
 symbols or line-compound stoichiometries for the incommensurate phases.
 The supplements and deposited CIFs were not part of the supplied PDF.
 
+[Okamoto et al. (2019)](Okamoto2019-Al-Fe.md#comparison-with-becker-and-leineweber)
+compare the η″ \(6/13\) and \(10/21\) approximants with their local
+commensurate refinement. The mean spacing is similar; the sequence of
+occupied channel sites and the basis of the Fe occupancy are different.
+
 The authors note η″/η‴ ordering can begin during an inefficient
 750 °C quench; their similar channel densities make ordering by
 short-range rearrangement plausible. They argue η′ formation requires

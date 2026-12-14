@@ -1,0 +1,31 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["η″"],
+  "output": "REFINED_PHASE_FE_FRACTION",
+  "conditions": {"T": 300, "P": -1, "X_FE": [0.31]},
+  "values": [[[0.292]]],
+  "bibtex": "OkamotoHigashiInui2019AlFe",
+  "reference": "Okamoto, Higashi and Inui (2019), Table 2, local η″ structure refinement",
+  "comments": "The SXRD composition was derived from refined occupancies of a crystal cut from a multiphase alloy. It is not an independent chemical assay, tie endpoint or CALPHAD endmember.",
+  "source": {
+    "doi": "10.1080/14686996.2019.1613174",
+    "snapshot_sha256": "e9341341b33953bc686b0e81b369aa355f04d5a0d066c4878b6db410e4cafed5",
+    "locator": "Printed pp. 544–545, 548–550 (PDF pp. 2–3, 6–8), §§2 and 3.3.2 and Table 2.",
+    "audit": "source-data/Okamoto2019-Al-Fe.md#local-single-crystal-refinement",
+    "kind": "Ex-situ single-crystal synchrotron X-ray diffraction refinement.",
+    "temperature": "SXRD at 300 K after 900 °C for 1 day, 300 °C for 28 days and iced-water quench.",
+    "pressure": "SXRD pressure unreported; P = -1 is an archival index.",
+    "basis": "X_FE is nominal bulk alloy Fe atomic fraction. The value is published local η″ Fe at.% divided by 100.",
+    "refined_Fe_at_pct": 29.2,
+    "refined_formula": {"FE": 20.74, "AL": 50.26},
+    "formula_units_per_cell": 4,
+    "period_M": 19,
+    "space_group": "Pmcn",
+    "pearson_symbol_for_this_cell": "oP284",
+    "lattice_parameters_abc_nm": [0.76603, 0.64285, 8.01655],
+    "lattice_parameters_abc_reported_esd_nm": [0.00002, 0.00001, 0.00024],
+    "cell_volume_nm3": 3.9477,
+    "density_calculated_Mg_per_m3": 4.146
+  }
+}

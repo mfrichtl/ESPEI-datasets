@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["η″"],
+  "output": "SUPERLATTICE_PERIOD",
+  "conditions": {"T": -1, "P": -1, "X_FE": [0.30, 0.30, 0.31, 0.31]},
+  "values": [[[15, 15, 19, 19]]],
+  "bibtex": "OkamotoHigashiInui2019AlFe",
+  "reference": "Okamoto, Higashi and Inui (2019), Fig. 2 and sections 3.1 and 3.3.1",
+  "comments": "Ex-situ structural evidence. Repeated periods are the reported assignments for the two heat histories at each nominal alloy composition, not four independent composition assays. No η″ phase model or ESPEI observable is assigned.",
+  "source": {
+    "doi": "10.1080/14686996.2019.1613174",
+    "snapshot_sha256": "e9341341b33953bc686b0e81b369aa355f04d5a0d066c4878b6db410e4cafed5",
+    "locator": "Printed pp. 544–546, 548–549 (PDF pp. 2–4, 6–7); Fig. 2(a–l), §§2, 3.1 and 3.3.1.",
+    "audit": "source-data/Okamoto2019-Al-Fe.md#diffraction-periods-after-quenching",
+    "kind": "Period indexing from selected-area electron diffraction, checked against bright-field TEM fringes.",
+    "temperature": "T = -1 indexes ex-situ SEM/TEM/SAED with unreported measurement temperature. Quench temperatures are preparation conditions, not evaluation temperatures.",
+    "pressure": "Measurement pressure not tabulated; P = -1 is an archival index.",
+    "basis": "X_FE is nominal alloy atomic fraction Fe. M counts parent Cmcm c-axis repeats in the assigned η″ supercell.",
+    "quench_from_degC": [300, 1000, 300, 1000],
+    "figure_2_panels": ["a/e/i", "b/f/j", "c/g/k", "d/h/l"],
+    "phase_labels_as_reported": [["η″"], ["η″"], ["η″", "ζ"], ["η″", "ζ"]],
+    "phase_labels": [["η″"], ["η″"], ["η″", "AL2FE_AP19"], ["η″", "AL2FE_AP19"]],
+    "parent_c_repeat_nm_used_for_indexing": 0.42184,
+    "approximate_TEM_fringe_spacing_nm": [6, 6, 8, 8],
+    "approximate_SAED_period_nm_by_nominal_Fe_at_pct": {"30.0": 6.3, "31.0": 8.0},
+    "figure_5_twin_domain": {"nominal_Fe_at_pct": 30.0, "quench_from_degC": 300, "parent_c_repeats": 7.5, "approximate_thickness_nm": 3.16}
+  }
+}
