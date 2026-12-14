@@ -1,0 +1,38 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102", "LIQUID"],
+  "output": "DTA_EVENT_T",
+  "conditions": {
+    "P": 101325,
+    "T": [1504.15, 1368.15, 1504.15, 1369.15, 1504.15, 1368.15, 1419.15, 1428.15, 1441.15, 1422.15, 1403.15],
+    "X_AL": [-1]
+  },
+  "values": [[[1504.15], [1368.15], [1504.15], [1369.15], [1504.15], [1368.15], [1419.15], [1428.15], [1441.15], [1422.15], [1403.15]]],
+  "bibtex": "SteinPalm2007AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Stein and Palm (2007), Table 2 and §3.1, invariant and unresolved DTA events",
+  "comments": "Heating observations with no measured phase endpoints at invariant reactions or unresolved high-Al assignments. X_AL = -1 is a loader index only; specimen bulk compositions below are not tie-line endpoints.",
+  "source": {
+    "doi": "10.3139/146.101512",
+    "snapshot_sha256": "e0e7d1e5145eb54f25236ea84226f4f0a6204cbc7531b7f559c292d9cea11805",
+    "locator": "Table 2, p. 583 (PDF p. 4); §3.1, pp. 584–585 (PDF pp. 5–6).",
+    "audit": "source-data/SteinPalm2007-Al-Fe.md#ordering-magnetism-and-held-events",
+    "raw_table": "source-data/SteinPalm2007-table-2.csv",
+    "rows": [
+      {"table_2_data_row": 47, "column": "solidus_degC", "bulk_at_pct_al": 52.0, "t_C": 1231, "event": "epsilon peritectic at melting onset"},
+      {"table_2_data_row": 48, "column": "B2_plus_zeta_to_epsilon_degC", "bulk_at_pct_al": 53.0, "t_C": 1095, "event": "epsilon eutectoid; very weak"},
+      {"table_2_data_row": 48, "column": "solidus_degC", "bulk_at_pct_al": 53.0, "t_C": 1231, "event": "epsilon peritectic at melting onset"},
+      {"table_2_data_row": 49, "column": "B2_plus_zeta_to_epsilon_degC", "bulk_at_pct_al": 54.0, "t_C": 1096, "event": "epsilon eutectoid"},
+      {"table_2_data_row": 49, "column": "solidus_degC", "bulk_at_pct_al": 54.0, "t_C": 1231, "event": "epsilon peritectic at melting onset"},
+      {"table_2_data_row": 50, "column": "B2_plus_zeta_to_epsilon_degC", "bulk_at_pct_al": 60.0, "t_C": 1095, "event": "epsilon eutectoid"},
+      {"table_2_data_row": 51, "column": "zeta_to_epsilon_plus_eta_degC", "bulk_at_pct_al": 66.5, "t_C": 1146, "event": "zeta peritectoid"},
+      {"table_2_data_row": 51, "column": "solidus_degC", "bulk_at_pct_al": 66.5, "t_C": 1155, "event": "epsilon–eta eutectic at melting onset"},
+      {"table_2_data_row": 51, "column": "liquidus_degC", "bulk_at_pct_al": 66.5, "t_C": 1168, "event": "liquidus; incipient solid left unresolved"},
+      {"table_2_data_row": 53, "column": "solidus_degC", "bulk_at_pct_al": 74.0, "t_C": 1149, "event": "theta-related onset; congruent vs peritectic unresolved"},
+      {"table_2_data_row": null, "column": null, "bulk_at_pct_al": 71.4, "t_C": 1130, "event": "very weak peak, unassigned in §3.1"}
+    ],
+    "units_and_conversion": "Composition is as printed in at.% Al. Temperature in °C plus 273.15.",
+    "pressure": "Nominal 101325 Pa for DTA under argon; absolute pressure not reported."
+  }
+}

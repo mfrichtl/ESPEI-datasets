@@ -1,0 +1,26 @@
+{
+  "disabled": true,
+  "components": ["FE"],
+  "phases": ["BCC_A2", "LIQUID"],
+  "output": "DTA_EVENT_T",
+  "conditions": {"P": 101325, "T": [1043.15, 1808.55], "X_FE": [1.0]},
+  "values": [[[1043.15], [1808.55]]],
+  "bibtex": "SteinPalm2007AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Stein and Palm (2007), Table 2, zero-Al Fe specimen",
+  "comments": "Unary comparison observations for the electron-beam-zoned end of the Al–Fe series. The melting onset is below the 1538 °C reference quoted by the authors. Both are kept separate from the alloy boundary objectives and the adopted unary references.",
+  "source": {
+    "doi": "10.3139/146.101512",
+    "snapshot_sha256": "e0e7d1e5145eb54f25236ea84226f4f0a6204cbc7531b7f559c292d9cea11805",
+    "locator": "Table 1, p. 581 and Table 2, p. 583 (PDF pp. 2 and 4); §§3.1 and 3.3.",
+    "audit": "source-data/SteinPalm2007-Al-Fe.md#melting-and-solvus-boundaries",
+    "raw_table": "source-data/SteinPalm2007-table-2.csv",
+    "specimen": "ES30-97",
+    "rows": [
+      {"table_2_data_row": 1, "column": "TC_A2_degC", "t_C": 770, "event": "BCC_A2 Curie peak", "reported_plus_minus_K": 1},
+      {"table_2_data_row": 1, "column": "solidus_degC", "t_C": 1535.4, "event": "melting onset", "heating_rate_K_per_min": 1}
+    ],
+    "units_and_conversion": "Pure-Fe end of the binary at reported zero Al. Temperature in °C plus 273.15; no scale adjustment.",
+    "pressure": "Nominal 101325 Pa for DTA under argon; absolute pressure not reported."
+  }
+}

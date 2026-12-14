@@ -1,0 +1,26 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "AL2FE_AP19", "CU5ZN8_D82"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1295.15, 1440.15]},
+  "values": [
+    [["BCC_B2", ["AL"], [0.53]], ["AL2FE_AP19", ["AL"], [null]]],
+    [["BCC_B2", ["AL"], [0.53]], ["CU5ZN8_D82", ["AL"], [null]]]
+  ],
+  "bibtex": "SteinPalm2007AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Stein and Palm (2007), Table 2, 53 at.% Al B2 solvus effects assigned in §3.1",
+  "comments": "Weak heating DTA effects on one alloy: B2 is the single-phase limit on crossing out of B2 + zeta at 1022 °C or into B2 + epsilon at 1167 °C. The adjoining phase compositions were not observed.",
+  "source": {
+    "doi": "10.3139/146.101512",
+    "snapshot_sha256": "e0e7d1e5145eb54f25236ea84226f4f0a6204cbc7531b7f559c292d9cea11805",
+    "locator": "Table 2, p. 583 (PDF p. 4); §3.1, p. 584 (PDF p. 5); Fig. 3.",
+    "audit": "source-data/SteinPalm2007-Al-Fe.md#melting-and-solvus-boundaries",
+    "raw_table": "source-data/SteinPalm2007-table-2.csv",
+    "table_2_data_rows": [48, 48],
+    "table_2_columns": ["B2_plus_zeta_to_B2_degC", "B2_to_B2_plus_epsilon_degC"],
+    "units_and_conversion": "Bulk 53.0 at.% Al divided by 100; temperatures in °C plus 273.15.",
+    "pressure": "Nominal 101325 Pa for DTA under argon; absolute pressure not reported."
+  }
+}

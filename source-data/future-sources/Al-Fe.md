@@ -5,7 +5,6 @@ Recover original runs and specimen metadata before using replotted or reduced da
 
 ## 1. Equilibria and ordering
 
-- [ ] [Stein & Palm (2007)](https://doi.org/10.3139/146.101512) — [Li et al.](../Li2016-Al-Fe.md) [29], primary DTA on 64 alloys; liquidus/solidus including the shallow Fe-rich melting maximum, ordering, magnetic transitions and Al-rich arrests. Separate equilibrium events from defect annealing and possible carbide effects; Li Fig. 1 and the Turchanin evaluation reuse some results.
 - [ ] [Hamada et al. (2021)](https://doi.org/10.1080/14686996.2021.1915691) — primary η/η′/η″/η‴/ηₘ equilibria. Recover Table 4 ties and Table 2 DSC with run direction, flags and quench effects. Check the phase diagram and conclusions alongside the ambiguous abstract reaction wording.
 - [ ] [Han, Ohnuma & Kainuma (2016)](https://doi.org/10.1016/j.jallcom.2016.01.215) — primary Al-rich tie lines, ε range, heating arrests and evidence for the θ peritectic. Candidate whole-source holdout against Li et al.; retain disagreement in θ solubility.
 - [ ] [Ikeda et al. (2001)](https://doi.org/10.1016/S0966-9795(01)00058-9) — primary Fe-rich ordered-bcc boundaries. Verify phase-specific compositions, method and equilibration.
@@ -18,13 +17,16 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [ ] Inden–Pepperhoff (1990) [90Ind], *Z. Metallkd.* **81**, 770–773 — primary in-situ neutron ordering and high-temperature phase boundaries; verify transition criteria and Curie-point assignment.
 - [ ] Schürmann–Kaiser (1980) [80Sch], *Arch. Eisenhüttenwes.* **51**, 325–327 — primary liquidus/solidus; distinguish possible segregated ordering arrest from a peritectic and separate [Fe–P](Fe-P.md).
 - [ ] Wachtel–Bahle (1987) [87Wac], *Z. Metallkd.* **78**, 229–232 — primary magnetothermal data at 38–52 at.% Al. Separate order and melting signals.
+- [ ] Swann, Duff & Fisher (1969), *Trans. Metall. Soc. AIME* **245**, 851 — [Stein–Palm](../SteinPalm2007-Al-Fe.md) [31], primary ordering and coherent miscibility evidence. Recover original marker assignments rather than digitizing the combined Fig. 4.
+- [ ] Köster–Gödecke (1980), *Z. Metallkd.* **71**, 765 — Stein–Palm [32], primary ordering and magnetic comparison, including the D0₃ Curie maximum. Separate coherent boundaries from magnetic measurements.
+- [ ] Lihl–Ebel (1961), *Arch. Eisenhüttenwes.* **32**, 461 — Stein–Palm [23], primary melting lead; track the quoted ε–η eutectic and the conjectural peritectic temperature separately.
 - [ ] J. R. Lee (1960) [60Lee], *J. Iron Steel Inst.* **194**, 222–224 — primary liquidus/solidus, including the proposed Fe-rich maximum; also Buckley [10]. Verify heating/holding history, calibration and Al/O assays.
 - [ ] Archer–Fink (1928) [28Arc], *J. Inst. Met.* **40**, 350–357 — primary Al-rich cooling arrests; check undercooling and the relationship to Dix and Gwyer–Phillips.
 - [ ] Hirano–Hishinuma (1968) [68Hir], *J. Jpn. Inst. Met.* **32**, 516–521 — primary diffusion-couple γ loop; compare both limbs against Rocquet et al. before interpreting a wider two-phase field.
 - [ ] Nishio, Nasu & Murakami (1970) [70Nis], *J. Jpn. Inst. Met.* **34**, 1173–1177 — primary Mössbauer Fe-in-FCC-Al solvus; compare to Oscarsson's method split.
 - [ ] Griger, Stefániai & Turmezey (1986) [86Gri], *Z. Metallkd.* **77**, 30–35 — primary Al-rich solubility limits and crystallography; verify annealing history and which compositions are phase assays.
-- [ ] [Lendvai (1986)](https://doi.org/10.1007/BF01729370) [86Len], *J. Mater. Sci. Lett.* **5**, 1219–1220 — primary Al-rich melting data; verify the original mass basis, heating protocol and θ reaction evidence.
-- [ ] [Lendvai (1985)](https://doi.org/10.1016/0040-6031(85)85171-6) — primary DTA and heats of fusion for η and θ; check overlap with the 1986 paper, calibration, and whether the inferred θ heat assumes congruency.
+- [ ] [Lendvai (1986)](https://doi.org/10.1007/BF01729370) [86Len], *J. Mater. Sci. Lett.* **5**, 1219–1220 — Stein–Palm [28], primary Al-rich melting data; verify the original mass basis, heating protocol and θ reaction evidence.
+- [ ] [Lendvai (1985)](https://doi.org/10.1016/0040-6031(85)85171-6) — Stein–Palm [29], primary DTA and heats of fusion for η and θ; check overlap with the 1986 paper, calibration, and whether the inferred θ heat assumes congruency.
 - [ ] Swann, Duff & Fisher (1969) [69Swa], *Trans. AIME* **245**, 851–853 — primary quenched TEM observations of bcc ordering. Compare with Allen–Cahn before assigning a bulk equilibrium boundary.
 - [ ] Edgar (1949) [49Edg], *Trans. AIME* **180**, 225–229 — primary dilute Fe-in-Al solvus by electrical resistivity; compare measurement limits with Oscarsson's methods and avoid treating literature overlays as separate rows.
 - [ ] Isawa–Murakami (1927) [27Isa], *Kinzoku no Kenkyu* **4**, 467–477 — primary legacy γ loop and ε thermal arrests; lower midrange temperatures and possible superheating/undercooling.
@@ -64,6 +66,12 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [ ] Taylor–Jones (1958) [58Tay], *J. Phys. Chem. Solids* **6**, 16–37 — primary Fe-rich ordering, moments and lattice/expansion series; distinguish quench temperature from measurement temperature and normalize the D0₃ cell correctly.
 
 ## 3. Structures, model benchmarks and optional properties
+
+- [ ] Stein–Palm [39–46], FeAl anomalies near 800 °C — recover Rieu–Goux and Gödecke–Köster expansion [39–41], Köster–Wachtel susceptibility/elastic data [42, 45], and [Frantz–Lück–Predel (1994)](https://doi.org/10.1016/0925-8388(94)90789-7) and [Frantz–Lück–Predel (1997)](https://doi.org/10.1016/S0925-8388(96)02658-8) magnetothermal evidence [43–44]. Separate rate-dependent anomalies from equilibrium ordering; [46] compares length and lattice changes.
+- [ ] [Kerl–Wolff–Hehenkamp (1999)](https://doi.org/10.1016/S0966-9795(98)00118-6), Hehenkamp et al. (2001), *Defect Diffus. Forum* **194–199**, 389, [Wolff et al. (2001)](https://doi.org/10.1016/S0966-9795(01)00061-9), and [Haraguchi et al. (2005)](https://doi.org/10.1016/j.actamat.2004.09.013) — Stein–Palm [46, 48–50], vacancy measurements and alternative defect assignments. Verify which observables constrain concentrations independently of the model and separate quench history from equilibrium.
+- [ ] [Wolff et al. (1997)](https://doi.org/10.1016/S0921-5093(97)00584-4), Köster–Gödecke (1984), *Z. Metallkd.* **75**, 432, [Rivière–Grilhé (1974)](https://doi.org/10.1002/pssa.2210250208), and [Zaroual et al. (2000)](https://doi.org/10.1016/S0921-5093(99)00211-7) — Stein–Palm [47, 51–53], defect recovery and vacancy interpretation. Audit dilatometry, resistivity, susceptibility and DSC separately from equilibrium phase boundaries.
+- [ ] [Sarge et al. (1995)](https://doi.org/10.1351/pac199567111789) — Stein–Palm [13], heating-scan calibration method; distinguish extrapolated onset from peak temperatures. [Höhne et al. (1990)](https://doi.org/10.1016/0040-6031(90)80235-Q) and Höhne–Sarge (1991), *J. Thermal Anal.* **37**, 1981, are [11–12].
+- [ ] Thomas (1950), *Z. Metallkd.* **41**, 185 — Stein–Palm [59], original proposed K state. Check impurity, thermal history and any independent evidence for a phase boundary; compare Ikeda [37] and the [Al–C–Fe](Al-C-Fe.md) carbide interpretation.
 
 - [ ] [Stein et al. (2010)](https://doi.org/10.1016/j.intermet.2009.07.006) — primary in-situ neutron refinement of ε-Fe₅Al₈; check site ratios and occupancies for competing CEF models.
 - [ ] [Vogel, Stein & Palm (2010)](https://doi.org/10.1007/s00339-010-5619-y) — Li [6], primary high-temperature ε diffraction; compare specimen, neutron runs and refinements with Li [5] (Stein et al.) before using separate constraints.
@@ -107,6 +115,8 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [ ] [Kim (1988)](https://doi.org/10.1016/0022-3697(88)90136-9) — Kraftmakher [418], model comparator for ordered stoichiometric compounds. Trace which Fe–Al evidence is fitted versus extrapolated; distinguish it from measured equilibrium populations.
 
 ## Ingested
+
+- [x] [Stein & Palm (2007)](../SteinPalm2007-Al-Fe.md) — 80 enabled ZPF rows (46 solidus, 32 liquidus, two B2 solvus) and 75 disabled Al–Fe temperatures. Pure Fe is archived separately in [Fe](Fe.md). Li Fig. 1 and the Turchanin evaluation reuse earlier diagram evidence.
 
 - [x] [Li, Scherf, Heilmaier & Stein (2016)](../Li2016-Al-Fe.md) — 46 enabled annealed, diffusion-interface and DTA boundary rows; 16 held DTA temperatures. The digitized ε markers are distinct from extrapolated boundaries. θ formation remains tentative in this source.
 - [x] [Kattner–Burton (1993)](../KattnerBurton1993-Al-Fe.md) — inspected the supplied diagram and transcribed 15 evaluated Table 1 entries as a disabled comparison. Figure overlays and Table 4 are source leads and a historical model, respectively; no primary observations were recovered from them.

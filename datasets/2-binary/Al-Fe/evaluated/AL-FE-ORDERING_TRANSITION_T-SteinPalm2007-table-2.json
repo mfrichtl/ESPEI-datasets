@@ -1,0 +1,39 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2", "BCC_B2", "BCC_D03"],
+  "output": "ORDERING_TRANSITION_T",
+  "conditions": {
+    "P": 101325,
+    "T": [663.15, 666.15, 748.15, 812.15, 863.15, 960.15, 815.15, 1026.15, 818.15, 1094.15, 816.15, 1141.15, 807.15, 1189.15, 791.15, 1239.15, 769.15, 1287.15, 745.15, 1332.15, 713.15, 1366.15, 713.15, 1382.15, 1429.15, 1456.15, 1486.15, 1534.15, 1531.15, 1561.15, 1560.15, 1579.15, 1591.15, 1591.15, 1591.15, 1591.15, 1591.15, 814.15],
+    "X_AL": [-1]
+  },
+  "values": [[[663.15], [666.15], [748.15], [812.15], [863.15], [960.15], [815.15], [1026.15], [818.15], [1094.15], [816.15], [1141.15], [807.15], [1189.15], [791.15], [1239.15], [769.15], [1287.15], [745.15], [1332.15], [713.15], [1366.15], [713.15], [1382.15], [1429.15], [1456.15], [1486.15], [1534.15], [1531.15], [1561.15], [1560.15], [1579.15], [1591.15], [1591.15], [1591.15], [1591.15], [1591.15], [814.15]]],
+  "bibtex": "SteinPalm2007AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Stein and Palm (2007), Table 2 and §3.2, bcc ordering and adjacent two-phase boundaries",
+  "comments": "Mixed order-parameter transitions, first-order boundaries and repeated critical-temperature arrests. No native ordering likelihood for this record; use the per-cell transition identity and distinguish coherent and incoherent scopes. X_AL = -1 is a loader index only.",
+  "source": {
+    "doi": "10.3139/146.101512",
+    "snapshot_sha256": "e0e7d1e5145eb54f25236ea84226f4f0a6204cbc7531b7f559c292d9cea11805",
+    "locator": "Table 2, p. 583 (PDF p. 4); §3.2 and Figs. 4–5, pp. 585–586 (PDF pp. 6–7).",
+    "audit": "source-data/SteinPalm2007-Al-Fe.md#ordering-magnetism-and-held-events",
+    "raw_table": "source-data/SteinPalm2007-table-2.csv",
+    "table_2_cells": [
+      [20, "A2_plus_D03_to_A2_degC"], [21, "A2_plus_D03_to_A2_degC"], [22, "A2_plus_D03_to_A2_degC"],
+      [23, "D03_to_B2_degC"], [23, "A2_plus_B2_to_B2_degC"], [23, "B2_to_A2_degC"],
+      [24, "D03_to_B2_degC"], [24, "B2_to_A2_degC"], [25, "D03_to_B2_degC"], [25, "B2_to_A2_degC"],
+      [26, "D03_to_B2_degC"], [26, "B2_to_A2_degC"], [27, "D03_to_B2_degC"], [27, "B2_to_A2_degC"],
+      [28, "D03_to_B2_degC"], [28, "B2_to_A2_degC"], [29, "D03_to_B2_degC"], [29, "B2_to_A2_degC"],
+      [30, "D03_to_B2_degC"], [30, "B2_to_A2_degC"], [31, "D03_to_B2_degC"], [31, "B2_to_A2_degC"],
+      [32, "D03_to_B2_degC"], [32, "B2_to_A2_degC"], [33, "B2_to_A2_degC"], [34, "B2_to_A2_degC"],
+      [35, "B2_to_A2_degC"], [36, "B2_to_A2_degC"], [37, "B2_to_A2_degC"], [38, "B2_to_A2_degC"],
+      [39, "B2_to_A2_degC"], [40, "B2_to_A2_degC"], [41, "B2_to_A2_degC"], [42, "B2_to_A2_degC"],
+      [43, "B2_to_A2_degC"], [44, "B2_to_A2_degC"], [45, "B2_to_A2_degC"]
+    ],
+    "bulk_at_pct_al": [19.8, 20.0, 22.0, 24.0, 24.0, 24.0, 25.0, 25.0, 26.0, 26.0, 27.0, 27.0, 28.0, 28.0, 29.0, 29.0, 30.0, 30.0, 31.0, 31.0, 32.0, 32.0, 32.5, 32.5, 34.2, 35.0, 36.0, 38.0, 38.4, 39.8, 40.0, 42.0, 45.0, 47.5, 48.0, 49.6, 50.0, null],
+    "last_event": {"transition": "A2 + D03 to A2 + B2", "temperature_degC": 541, "reported_plus_minus_K": 2, "locator": "§3.2, p. 585 (PDF p. 6); no per-run composition given."},
+    "units_and_conversion": "Composition is as printed in at.% Al. Temperature in °C plus 273.15.",
+    "pressure": "Nominal 101325 Pa for DTA under argon; absolute pressure not reported."
+  }
+}

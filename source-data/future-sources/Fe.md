@@ -1,5 +1,7 @@
 # Fe — source checklist
 
+- [x] [Stein–Palm (2007), Table 2](../SteinPalm2007-Al-Fe.md#melting-and-solvus-boundaries) — archived the zero-Al Fe specimen's Curie peak (770 °C) and melting onset (1535.4 °C) as disabled comparisons. References [14–16, 38] are unary source leads, including *Gmelin-Durrer*, a 1986 *Bull. Alloy Phase Diagrams* note, Dinsdale, and Swartzendruber. The relative melting maximum belongs to [Al–Fe](Al-Fe.md).
+
 - [ ] [Assael et al. (2006)](https://doi.org/10.1063/1.2149380) — [Leitner ref. 24](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), evaluated liquid Fe density/viscosity and guide to the accepted and rejected primary measurements. Trace evidence separately from [Al](Al.md#volume-sources-cited-by-leitner).
 
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Fe calorimetry. Separate observed Cp from electronic, lattice and spin-wave reductions; see [Al](Al.md) for other metals.
