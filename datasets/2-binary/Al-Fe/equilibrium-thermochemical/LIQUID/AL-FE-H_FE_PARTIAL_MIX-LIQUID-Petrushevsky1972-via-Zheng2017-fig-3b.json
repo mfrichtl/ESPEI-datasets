@@ -1,0 +1,29 @@
+{
+    "components": ["AL", "FE"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_AL": [
+        0.054, 0.104, 0.157, 0.199, 0.254, 0.300, 0.352, 0.402,
+        0.453, 0.499, 0.555, 0.603, 0.703, 0.804, 0.904, 1.000
+    ]},
+    "output": "H_FE_PARTIAL_MIX",
+    "values": [[[
+        -100, -500, -700, -1400, -2500, -4700, -5600, -7700,
+        -10700, -13300, -18600, -23800, -37700, -56300, -76600, -94600
+    ]]],
+    "reference": "Petrushevsky et al. (1972), as replotted by Zheng et al. (2017), Fig. 3(b), Fe diamonds",
+    "bibtex": "Petrushevsky1972",
+    "disabled": true,
+    "comments": "Partial molar mixing enthalpy in J/mol Fe; x_Al = 1 is the solute dilute limit in liquid Al. Custom output, correlated with the integral series. Unresolved overlaps are omitted.",
+    "source": {
+        "kind": "secondary_digitization",
+        "figure_bibtex": "Zheng2017AlCFe",
+        "temperature_bibtex": "Phan2014FeAlC",
+        "audit": "source-data/Petrushevsky1972-via-Zheng2017-Al-Fe.md",
+        "transcription": "source-data/Zheng2017-fig-3-Petrushevsky.csv",
+        "transcription_series": "partial_Fe",
+        "raw_units": "kJ/mol Fe",
+        "reference_phases": {"FE": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Original pressure unverified; 101325 Pa is nominal."
+    }
+}

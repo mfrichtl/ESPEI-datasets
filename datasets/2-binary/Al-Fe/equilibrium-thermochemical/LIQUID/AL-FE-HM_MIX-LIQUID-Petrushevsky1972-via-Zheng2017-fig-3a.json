@@ -1,0 +1,28 @@
+{
+    "components": ["AL", "FE"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_AL": [
+        0.055, 0.101, 0.149, 0.201, 0.300, 0.352, 0.399,
+        0.453, 0.504, 0.556, 0.605, 0.702, 0.804, 0.905
+    ]},
+    "output": "HM_MIX",
+    "values": [[[
+        -3600, -6100, -8800, -11400, -15900, -17900, -18900,
+        -19900, -20500, -20900, -20500, -18800, -14900, -8600
+    ]]],
+    "reference": "Petrushevsky et al. (1972), as replotted by Zheng et al. (2017), Fig. 3(a), diamonds",
+    "bibtex": "Petrushevsky1972",
+    "comments": "Digitized integral liquid mixing enthalpy per mole of atoms. Phan et al. Fig. 1(b) identifies the same series at 1600 °C. The original run records and reduction are unavailable. Do not count alternate replots or Fig. 3(b) partial molar values as independent constraints on these data.",
+    "source": {
+        "kind": "secondary_digitization",
+        "figure_bibtex": "Zheng2017AlCFe",
+        "temperature_bibtex": "Phan2014FeAlC",
+        "audit": "source-data/Petrushevsky1972-via-Zheng2017-Al-Fe.md",
+        "transcription": "source-data/Zheng2017-fig-3-Petrushevsky.csv",
+        "transcription_series": "integral",
+        "raw_units": "kJ/mol atoms",
+        "reference_phases": {"AL": "LIQUID", "FE": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Original pressure unverified; 101325 Pa is nominal."
+    }
+}

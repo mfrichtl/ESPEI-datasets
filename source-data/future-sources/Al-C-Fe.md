@@ -6,6 +6,8 @@
 
 ## Open
 
+- [ ] [Zheng et al. (2017)](https://doi.org/10.1016/j.calphad.2017.05.003) — assessed ternary diagrams, 0 K ordered structures and κ endmembers. The [Fig. 3 extraction](../Petrushevsky1972-via-Zheng2017-Al-Fe.md) covers only [binary Al–Fe](Al-Fe.md). Recover the article tables and captions before assigning ternary compositions, phase boundaries or DFT reference states.
+- [ ] [Phan, Paek & Kang (2014)](https://doi.org/10.1016/j.actamat.2014.07.006) and [2016 corrigendum](https://doi.org/10.1016/j.actamat.2016.05.038) — original ternary EPMA/ICP tie-line data and MQM model. Separate equilibrated specimens from literature overlays and verify the corrected model before evaluating. The binary liquid plots are corroborating sources for the same primary calorimetry and activities.
 - [ ] [Springer et al. (2011)](https://doi.org/10.1016/j.actamat.2010.11.023) — [Han](../Han2016-Al-Fe.md) [24] and [Hamada](../Hamada2021-Al-Fe.md) [11], low-carbon-steel/pure-Al interdiffusion experiments. Recover measured layer chemistries and conditions, including any local C assay; distinguish interfaces and growth data from equilibrium ties. The Al–Si alloy couples belong in [Al–C–Fe–Si](Al-C-Fe-Si.md).
 - [ ] [Kobayashi & Yakou (2002)](https://doi.org/10.1016/S0921-5093(02)00053-9) — Han [25], formation and growth of diffusion-treated steel/aluminum intermetallic layers. Check steel and coating assays and separate any genuinely binary Fe/Al control from the steel interfaces.
 - [ ] [Bahadur & Mohanty (1991)](https://doi.org/10.2320/matertrans1989.32.1053) — Han [26], primary structural study of hot-dip aluminized mild steel. Check coating composition, layer assignments and heat treatment before using any layer assay as an equilibrium comparison.

@@ -1,0 +1,45 @@
+panel,series,u_px,v_px,X_AL,H_mix_kJ_per_mol,H_mix_J_per_mol,note
+3a,integral,349,206,0.055,-3.6,-3600,
+3a,integral,402,328,0.101,-6.1,-6100,Woolley–Elliott circle overlies the diamond
+3a,integral,459,457,0.149,-8.8,-8800,
+3a,integral,520,582,0.201,-11.4,-11400,Woolley–Elliott circle overlies the diamond
+3a,integral,636,795,0.300,-15.9,-15900,Diamond center above Woolley–Elliott circle center
+3a,integral,697,889,0.352,-17.9,-17900,Woolley–Elliott circle overlies the diamond
+3a,integral,752,939,0.399,-18.9,-18900,Phan square obscures upper left side
+3a,integral,816,988,0.453,-19.9,-19900,
+3a,integral,876,1013,0.504,-20.5,-20500,
+3a,integral,937,1034,0.556,-20.9,-20900,
+3a,integral,994,1013,0.605,-20.5,-20500,
+3a,integral,1108,933,0.702,-18.8,-18800,
+3a,integral,1228,747,0.804,-14.9,-14900,
+3a,integral,1347,445,0.905,-8.6,-8600,Desai hourglass partly obscures the diamond
+3b,partial_Al,1745,799,0.000,-63.9,-63900,Al dilute limit at the Fe endpoint
+3b,partial_Al,1816,756,0.063,-60.4,-60400,
+3b,partial_Al,1865,719,0.103,-57.3,-57300,
+3b,partial_Al,1924,686,0.152,-54.5,-54500,
+3b,partial_Al,1986,640,0.204,-50.6,-50600,
+3b,partial_Al,2170,507,0.356,-39.5,-39500,
+3b,partial_Al,2226,452,0.402,-34.9,-34900,
+3b,partial_Al,2289,402,0.454,-30.7,-30700,
+3b,partial_Al,2351,349,0.506,-26.3,-26300,
+3b,partial_Al,2409,315,0.554,-23.5,-23500,
+3b,partial_Al,2469,252,0.603,-18.2,-18200,
+3b,partial_Al,2591,169,0.704,-11.3,-11300,
+3b,partial_Al,2705,93,0.799,-4.9,-4900,
+3b,partial_Al,2826,44,0.899,-0.8,-800,
+3b,partial_Fe,1805,36,0.054,-0.1,-100,Near zero line
+3b,partial_Fe,1866,41,0.104,-0.5,-500,
+3b,partial_Fe,1930,43,0.157,-0.7,-700,
+3b,partial_Fe,1980,51,0.199,-1.4,-1400,
+3b,partial_Fe,2047,64,0.254,-2.5,-2500,
+3b,partial_Fe,2103,91,0.300,-4.7,-4700,
+3b,partial_Fe,2165,101,0.352,-5.6,-5600,
+3b,partial_Fe,2226,127,0.402,-7.7,-7700,
+3b,partial_Fe,2287,163,0.453,-10.7,-10700,
+3b,partial_Fe,2343,193,0.499,-13.3,-13300,
+3b,partial_Fe,2410,257,0.555,-18.6,-18600,
+3b,partial_Fe,2468,319,0.603,-23.8,-23800,
+3b,partial_Fe,2589,485,0.703,-37.7,-37700,
+3b,partial_Fe,2711,708,0.804,-56.3,-56300,
+3b,partial_Fe,2832,950,0.904,-76.6,-76600,
+3b,partial_Fe,2949,1165,1.000,-94.6,-94600,Fe dilute limit at the Al endpoint
