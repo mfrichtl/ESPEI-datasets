@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AG", "AL", "FE", "VA"],
+  "phases": ["LIQUID"],
+  "output": "ZPF",
+  "conditions": {"P": 101325, "T": [1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15]},
+  "values": [
+    [["LIQUID", ["AL", "FE"], [0.0047, 0.0143]], ["LIQUID", ["AL", "AG"], [0.0080, 0.0044]]],
+    [["LIQUID", ["AL", "FE"], [0.0241, 0.0149]], ["LIQUID", ["AL", "AG"], [0.0377, 0.0048]]],
+    [["LIQUID", ["AL", "FE"], [0.0994, 0.0207]], ["LIQUID", ["AL", "AG"], [0.1447, 0.0089]]],
+    [["LIQUID", ["AL", "FE"], [0.2435, 0.0299]], ["LIQUID", ["AL", "AG"], [0.3330, 0.0233]]],
+    [["LIQUID", ["AL", "FE"], [0.3033, 0.0462]], ["LIQUID", ["AL", "AG"], [0.3993, 0.0347]]],
+    [["LIQUID", ["AL", "FE"], [0.2690, 0.0574]], ["LIQUID", ["AL", "AG"], [0.3501, 0.0369]]],
+    [["LIQUID", ["AL", "FE"], [0.0673, 0.0253]], ["LIQUID", ["AL", "AG"], [0.0954, 0.0089]]],
+    [["LIQUID", ["AL", "FE"], [0.1400, 0.0242]], ["LIQUID", ["AL", "AG"], [0.1858, 0.0130]]]
+  ],
+  "reference": "Chipman & Floridis (1955), Table II",
+  "bibtex": "ChipmanFloridis1955AlActivity",
+  "comment": "Held pending Ag–Al–Fe miscibility-gap coverage and a same-phase endpoint sensitivity check. Each pair is Ag-rich liquid then Fe-rich liquid. Neither endpoint is a binary composition.",
+  "source": {
+    "locator": "Table II and Fig. 2 (open circles), p. 458 (PDF p. 3)",
+    "heat_ids": [2, 3, 4, 6, 7, 21, 29, 30],
+    "reported_temperature_C": 1600,
+    "temperature_control_plus_minus_C": 10,
+    "pressure_basis": "101325 Pa nominal for model comparison; Ar atmosphere, absolute pressure not reported",
+    "raw_table": "source-data/ChipmanFloridis1955-table-II.csv",
+    "audit": "source-data/ChipmanFloridis1955-Al-partition.md"
+  }
+}

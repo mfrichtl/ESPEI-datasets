@@ -14,7 +14,6 @@
 - [ ] [Palm–Inden (1995)](https://doi.org/10.1016/0966-9795(95)00003-H) — [Stein–Palm](../SteinPalm2007-Al-Fe.md) [55], ternary Fe₃AlC equilibria. Recover the 800 °C phase compositions and carbon basis; the DTA paper cites this section without measuring ternary ties.
 - [ ] [Taylor–Jones (1958)](https://doi.org/10.1016/0022-3697(58)90213-0), [Herrmann–Inden–Sauthoff (2004)](https://doi.org/10.1002/srin.200405965), Herrmann (2000) dissertation, and Herrmann–Inden–Sauthoff (2003), *Acta Mater.* **51**, 2847 — Stein–Palm [54, 56–58], carbide precipitation and carbon-solubility leads. Recover paired C and Al assays, phase identification and equilibration; distinguish nominally binary [Al–Fe](Al-Fe.md), controlled ternary alloys, and [Si-bearing alloys](Al-C-Fe-Si.md).
 - [ ] [Söhnchen–Piwowarsky (1931)](https://doi.org/10.1002/srin.193101154) — Okamoto [31Soh] names separate Al additions in liquid and solid iron. Recover measured Al and C and identify saturation partners; distinguish the [binary](C-Fe.md#fcc-activities-and-solid-boundaries) and [Ni](C-Fe-Ni.md), [Si](C-Fe-Si.md), [P](C-Fe-P.md) runs.
-- [ ] [Chipman–Floridis (1955)](https://doi.org/10.1016/0001-6160(55)90135-8) — Mori (1960) [17] and Mori (1963) [13], Fig. 11. Publisher confirms author order. Recover the 1600 °C Al partition measurements, trace how Mori inferred the carbon-saturation slope, and check overlap with Mori (1956). Separate [Al–Fe](Al-Fe.md), [Ag–Al](Ag-Al.md) and [Al–C–Fe–Si](Al-C-Fe-Si.md).
 - [ ] [Fuwa–Chipman (1959), *Trans. TMS-AIME* **215**, 708–716](https://onetunnel.org/documents/iron-and-steel-division-activity-of-carbon-in-liquid-iron-alloys) — Mori (1963) [19], cited for V but its abstract also reports a positive Al effect. Verify whether Al was directly measured or taken from Chipman–Floridis; distinguish graphite saturation from dilute gas runs and Al pickup from alumina.
 - [ ] Mori (1956), *Suiyō Kaishi* **13**(3), 139–141 — Mori et al. (1960) [18], Tables 4–5; identify whether the Al–C interaction is an independent result or derived from the Chipman/Floridis partition data.
 
@@ -29,6 +28,8 @@
 - [ ] [Niwa–Shinmei–Kudo–Miyamura (1962)](https://www.jstage.jst.go.jp/article/jinstmet1952/26/12/26_12_769/_article/-char/en) — alumina/carbon/liquid iron reactions, 1430–1700 °C. Separate direct assays from alumina reduction estimates and verify the dissolved Al standard state.
 
 ## Ingested (scoped)
+
+- [x] [Chipman–Floridis (1955), Table II and Fig. 6](../ChipmanFloridis1955-Al-partition.md#primary-paired-assays-table-ii) — Mori (1960) [17] and Mori (1963) [13], Fig. 11. Eight graphite-saturated and seven other carbon-bearing pairs are archived under [Ag–Al–C–Fe](Ag-Al-C-Fe.md); the saturation correlation uses the Ag-bearing Fe-rich liquid. How Mori inferred the slope and any overlap with Mori (1956) remain open.
 
 - [x] [Adcock (1937), p. 283P](../Adcock1937-delta-ferrite.md#other-systems-and-cited-leads) — paired 0.92 wt% Al and 0.28 wt% C after one alumina-crucible trial, archived disabled. No time, T, pressure or equilibrium basis; the subsequent Fe–C measurements used thoria.
 

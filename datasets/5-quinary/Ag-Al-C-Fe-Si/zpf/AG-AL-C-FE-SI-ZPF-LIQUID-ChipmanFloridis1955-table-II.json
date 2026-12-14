@@ -1,0 +1,30 @@
+{
+  "disabled": true,
+  "components": ["AG", "AL", "C", "FE", "SI", "VA"],
+  "phases": ["LIQUID"],
+  "output": "ZPF",
+  "conditions": {"P": 101325, "T": [1873.15, 1873.15, 1873.15, 1873.15]},
+  "values": [
+    [["LIQUID", ["AL", "C", "FE", "SI"], [null, null, null, null]], ["LIQUID", ["AL", "AG", "C", "SI"], [0.0440, 0.0001, 0.0971, 0.1319]]],
+    [["LIQUID", ["AL", "C", "FE", "SI"], [null, null, null, null]], ["LIQUID", ["AL", "AG", "C", "SI"], [0.0371, 0.0018, 0.0445, 0.2308]]],
+    [["LIQUID", ["AL", "C", "FE", "SI"], [null, null, null, null]], ["LIQUID", ["AL", "AG", "C", "SI"], [0.0365, 0.0036, 0.0217, 0.3325]]],
+    [["LIQUID", ["AL", "C", "FE", "SI"], [null, null, null, null]], ["LIQUID", ["AL", "AG", "C", "SI"], [0.0346, 0.0048, 0.0070, 0.3816]]]
+  ],
+  "reference": "Chipman & Floridis (1955), Table II",
+  "bibtex": "ChipmanFloridis1955AlActivity",
+  "comment": "Held: Ag-rich liquid C is unreported, and no covering Ag–Al–C–Fe–Si liquid likelihood was verified. Each pair is Ag-rich then Fe-rich liquid; both have measured Si and neither is silver-free.",
+  "source": {
+    "locator": "Table II, p. 458 (PDF p. 3), and Fig. 5, p. 459 (PDF p. 4)",
+    "heat_ids": [35, 36, 37, 38],
+    "Ag_rich_partial_assays_at_pct": {
+      "AL": [8.61, 9.57, 10.96, 10.28],
+      "FE": [0.90, 0.78, 0.94, 1.49],
+      "SI": [0.14, 0.85, 2.81, 7.82]
+    },
+    "reported_temperature_C": 1600,
+    "temperature_control_plus_minus_C": 10,
+    "pressure_basis": "101325 Pa nominal for model comparison; Ar atmosphere, absolute pressure not reported",
+    "raw_table": "source-data/ChipmanFloridis1955-table-II.csv",
+    "audit": "source-data/ChipmanFloridis1955-Al-partition.md"
+  }
+}

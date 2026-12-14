@@ -1,0 +1,41 @@
+{
+  "disabled": true,
+  "components": ["AG", "AL", "C", "FE", "VA"],
+  "phases": ["LIQUID", "GRAPHITE_A9"],
+  "output": "ZPF",
+  "conditions": {"P": 101325, "T": [1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15, 1873.15]},
+  "values": [
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.0488, 0.0007, 0.1835]], ["GRAPHITE_A9", ["AG", "AL", "FE"], [0, 0, 0]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.1551, 0.0046, 0.1408]], ["GRAPHITE_A9", ["AG", "AL", "FE"], [0, 0, 0]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.2969, 0.0193, 0.0928]], ["GRAPHITE_A9", ["AG", "AL", "FE"], [0, 0, 0]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.2615, 0.0311, 0.1313]], ["GRAPHITE_A9", ["AG", "AL", "FE"], [0, 0, 0]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.3611, 0.0203, 0.0789]], ["GRAPHITE_A9", ["AG", "AL", "FE"], [0, 0, 0]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.0173, 0.0003, 0.1944]], ["GRAPHITE_A9", ["AG", "AL", "FE"], [0, 0, 0]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.2700, 0.0393, 0.1008]], ["GRAPHITE_A9", ["AG", "AL", "FE"], [0, 0, 0]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.0490, 0.0016, 0.1880]], ["GRAPHITE_A9", ["AG", "AL", "FE"], [0, 0, 0]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.0408, 0.0023, 0.0388]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.2375, 0.0145, 0.0353]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.3668, 0.0265, 0.0372]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.0224, 0.0014, 0.0538]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.1178, 0.0083, 0.0474]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.2169, 0.0127, 0.0365]]],
+    [["LIQUID", ["AL", "C", "FE"], [null, null, null]], ["LIQUID", ["AL", "AG", "C"], [0.1300, 0.0065, 0.0415]]]
+  ],
+  "reference": "Chipman & Floridis (1955), Table II",
+  "bibtex": "ChipmanFloridis1955AlActivity",
+  "comment": "Held: Ag-rich liquid C is unreported, and no covering Ag–Al–C–Fe liquid likelihood was verified. Each pair is Ag-rich then Fe-rich liquid. Pure graphite identifies the graphite-crucible series only; its composition was not assayed.",
+  "source": {
+    "locator": "Table II and Fig. 2, p. 458 (PDF p. 3); Figs. 4 and 6, p. 459 (PDF p. 4)",
+    "heat_ids": [8, 9, 11, 12, 13, 31, 32, 34, 16, 18, 20, 22, 24, 25, 33],
+    "graphite_crucible_heat_ids": [8, 9, 11, 12, 13, 31, 32, 34],
+    "Ag_rich_partial_assays_at_pct": {
+      "AL": [6.01, 16.25, 28.15, 27.75, 32.60, 2.35, 27.00, 7.31, 2.94, 18.56, 30.34, 1.98, 10.04, 18.01, 10.44],
+      "FE": [1.54, 2.59, 2.80, 3.48, 4.06, 0.74, 3.07, 1.33, 1.87, 3.63, 4.66, 1.92, 1.51, 2.15, 2.67]
+    },
+    "reported_temperature_C": 1600,
+    "temperature_control_plus_minus_C": 10,
+    "pressure_basis": "101325 Pa nominal for model comparison; Ar atmosphere, absolute pressure not reported",
+    "raw_table": "source-data/ChipmanFloridis1955-table-II.csv",
+    "audit": "source-data/ChipmanFloridis1955-Al-partition.md"
+  }
+}

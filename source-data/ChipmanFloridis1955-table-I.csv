@@ -1,0 +1,5 @@
+x_Al_solid,E_mV_at_820_K,printed_dE_dT_times_100_mV_per_K,E_calculated_mV_at_1052_K,log10_gamma_Al_solid_at_1052_K,solidus_K,x_Al_liquid_on_liquidus,log10_gamma_Al_liquid_on_liquidus
+0.185,105,10.2,129,-1.12,,,
+0.140,126,12.3,154,-1.36,1093,0.170,-1.35
+0.100,144,14.6,178,-1.56,1138,0.120,-1.53
+0.053,170,20.8,218,-1.85,1183,0.070,-1.71

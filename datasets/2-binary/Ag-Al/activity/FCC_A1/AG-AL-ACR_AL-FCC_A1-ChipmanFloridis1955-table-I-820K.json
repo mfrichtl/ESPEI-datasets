@@ -1,0 +1,20 @@
+{
+  "components": ["AG", "AL", "VA"],
+  "phases": ["FCC_A1"],
+  "output": "ACR_AL",
+  "conditions": {"P": 101325, "T": 820, "X_AL": [0.185, 0.140, 0.100, 0.053]},
+  "reference_state": {"phases": ["FCC_A1"], "conditions": {"P": 101325, "T": 820, "X_AL": 1.0}},
+  "values": [[[0.0115876762425, 0.00475111588105, 0.00221263248151, 0.000733698961227]]],
+  "reference": "Hillert (1954), as tabulated by Chipman & Floridis (1955), Table I",
+  "bibtex": "ChipmanFloridis1955AlActivity",
+  "comment": "Activities derived from Hillert's four reported 820 K solid-cell EMFs using a_Al = exp(-3 F E / (R T)). Pure FCC Al is the reference. Extrapolations in Table I and Fig. 1 are excluded. Reconcile with Hillert et al. (1956) before using both sources.",
+  "source": {
+    "locator": "Table I, p. 457 (PDF p. 2), measured E at 820 K",
+    "reported_emf_mV": [105, 126, 144, 170],
+    "faraday_constant_C_per_mol": 96485.33212331,
+    "gas_constant_J_per_mol_K": 8.3145,
+    "pressure_basis": "101325 Pa nominal for model comparison; pressure not reported",
+    "raw_table": "source-data/ChipmanFloridis1955-table-I.csv",
+    "audit": "source-data/ChipmanFloridis1955-Al-partition.md"
+  }
+}

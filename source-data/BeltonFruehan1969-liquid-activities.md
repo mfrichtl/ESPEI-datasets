@@ -86,7 +86,9 @@ Neither is an additional activity dataset.
   infinite-dilution values 0.028 (indirect) and 0.024 (Table II/direct
   reduction) are not independent evidence. The Fig. 5/6 literature
   comparisons, Eq. 9, and the Phan/Zheng replots were not entered as
-  new observations.
+  new observations. The [partition audit](ChipmanFloridis1955-Al-partition.md#comparison-with-beltonfruehan)
+  documents the measured mutual solubilities and the difference between
+  printed Eq. 9 and a literal substitution of Eqs. 6–8 away from dilution.
 
 ## Validation
 
