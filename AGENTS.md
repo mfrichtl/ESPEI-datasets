@@ -178,6 +178,16 @@ existing records, or revise an approved assessment's input selection.
   the archival convention is a single sublattice and the note
   “Extracted prior to phase implementation.” Do not fabricate comparison
   state points from incomplete source summaries; keep those in source notes.
+- When an assessment introduces or revises a phase model, audit existing
+  records for that phase, including disabled comparisons, against the
+  selected model. Check model-facing phase IDs in `phases`, `ZPF` endpoints,
+  and reference-phase fields. For site-resolved records, check ordered site
+  ratios, allowed constituents, configurations and occupancies, and confirm
+  the resulting composition and property normalization. Update only
+  mappings supported by the source; retain reported phase labels, numeric
+  observations and missing endpoints. Do not infer site fractions from a
+  bulk composition. Verify that the intended workflow selects the mapped
+  rows on a covering database; record any comparator-specific phase IDs.
 - Record why each series is enabled, held, or excluded. Check row counts,
   order, shapes, units, conversions, flags, exact configurations and
   bibliographic links independently. Load the new records both with and

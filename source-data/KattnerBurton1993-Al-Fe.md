@@ -24,9 +24,11 @@ ordering events remain single values.
 
 `BCC_A2` represents both α- and δ-Fe; `FCC_A1` represents γ-Fe and (Al).
 `BCC_B2` and `BCC_D03` label ordered states of the bcc family, not fixed
-stoichiometries. `AL8FE5_D82` maps ε to Fe₅Al₈ using Stein et al. (2010);
-`AL13FE4` maps the historical FeAl₃ label to θ-Fe₄Al₁₃. `AL6FE` is
-metastable FeAl₆. These identifiers are for source comparison.
+stoichiometries. `CU5ZN8_D82` maps ε to Fe₅Al₈ using Stein et al. (2010);
+`AL2FE_AP19` and `AL5FE2_OC24` identify ζ and η; `AL13FE4_MC102` maps the
+historical FeAl₃ label to θ-Fe₄Al₁₃. `AL6FE` is metastable FeAl₆. The
+JSON phase list is for source comparison; the transcribed rows retain
+the chapter's labels and do not specify sublattice occupancies.
 The reported pure-Al melting temperature (660.452 °C) is a historical
 comparison distinct from the existing [ITS-90 fixed point](../datasets/1-unary/Al/evaluated/AL-FREEZING_T-FCC_A1-LIQUID-BIPM-ITS90.json).
 The Fe γ/δ point is also a historical value, distinct from

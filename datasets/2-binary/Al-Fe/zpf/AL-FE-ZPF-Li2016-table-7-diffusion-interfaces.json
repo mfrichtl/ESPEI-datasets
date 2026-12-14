@@ -1,15 +1,15 @@
 {
   "components": ["AL", "FE", "VA"],
-  "phases": ["BCC_B2", "AL2FE", "AL5FE2", "AL13FE4"],
+  "phases": ["BCC_B2", "AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102"],
   "output": "ZPF",
   "broadcast_conditions": false,
   "conditions": {"P": 101325, "T": [1123.15, 1123.15, 1123.15, 1073.15, 1073.15]},
   "values": [
-    [["BCC_B2", ["AL"], [0.509]], ["AL2FE", ["AL"], [0.655]]],
-    [["AL2FE", ["AL"], [0.668]], ["AL5FE2", ["AL"], [0.702]]],
-    [["AL5FE2", ["AL"], [0.729]], ["AL13FE4", ["AL"], [0.765]]],
-    [["BCC_B2", ["AL"], [0.517]], ["AL2FE", ["AL"], [0.656]]],
-    [["AL2FE", ["AL"], [0.669]], ["AL5FE2", ["AL"], [0.701]]]
+    [["BCC_B2", ["AL"], [0.509]], ["AL2FE_AP19", ["AL"], [0.655]]],
+    [["AL2FE_AP19", ["AL"], [0.668]], ["AL5FE2_OC24", ["AL"], [0.702]]],
+    [["AL5FE2_OC24", ["AL"], [0.729]], ["AL13FE4_MC102", ["AL"], [0.765]]],
+    [["BCC_B2", ["AL"], [0.517]], ["AL2FE_AP19", ["AL"], [0.656]]],
+    [["AL2FE_AP19", ["AL"], [0.669]], ["AL5FE2_OC24", ["AL"], [0.701]]]
   ],
   "bibtex": "LiScherfHeilmaierStein2016AlFe",
   "reference": "Li et al. (2016), Table 7, 800 and 850 °C diffusion-couple solid interfaces (DC)",

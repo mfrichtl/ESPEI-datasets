@@ -1,7 +1,7 @@
 {
   "disabled": true,
   "components": ["AL", "FE"],
-  "phases": ["BCC_B2", "AL2FE", "AL5FE2", "AL8FE5_D82", "AL13FE4", "FCC_A1", "LIQUID"],
+  "phases": ["BCC_B2", "AL2FE_AP19", "AL5FE2_OC24", "CU5ZN8_D82", "AL13FE4_MC102", "FCC_A1", "LIQUID"],
   "output": "DTA_EVENT_T",
   "conditions": {
     "P": 101325,

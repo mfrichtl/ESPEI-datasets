@@ -17,10 +17,18 @@ the Ti filings in the diffusion-couple setup are separate oxygen getters.
 | [Fig. 3 DTA](../datasets/2-binary/Al-Fe/zpf/AL-FE-ZPF-Li2016-fig-3-epsilon-region.json) | Seven liquidus, seven ε solidus and six ε solvus markers; one known endpoint each | 20 |
 | [Held DTA](../datasets/2-binary/Al-Fe/evaluated/AL-FE-DTA_EVENT_T-Li2016-held.json) | Unassigned liquidus points and invariant temperatures without measured endpoints | 16 |
 
-In these records FeAl is ordered `BCC_B2`, ε-Fe₅Al₈ is `AL8FE5_D82`,
-ζ-FeAl₂ is `AL2FE`, η-Fe₂Al₅ is `AL5FE2`, θ-Fe₄Al₁₃ is `AL13FE4`, and
-(Al) is `FCC_A1`. These are phase names, without a sublattice
-model assignment. Use \(x_\mathrm{Al}=(\mathrm{at.\%\,Al})/100\)
+In these records FeAl is ordered `BCC_B2` and (Al) is `FCC_A1`.
+The four Al-rich compounds use the LC-steels phase IDs:
+
+| Source phase | Dataset and LC-steels ID | Zienert–Fabrichnaya TDB ID |
+| --- | --- | --- |
+| ε-Fe₅Al₈ | `CU5ZN8_D82` | `AL8FE5_D82` |
+| ζ-FeAl₂ | `AL2FE_AP19` | `AL2FE` |
+| η-Fe₂Al₅ | `AL5FE2_OC24` | `AL5FE2` |
+| θ-Fe₄Al₁₃ | `AL13FE4_MC102` | `AL13FE4` |
+
+The phase IDs do not assign sublattice site fractions to these bulk
+compositions. Use \(x_\mathrm{Al}=(\mathrm{at.\%\,Al})/100\)
 and \(T/\mathrm K=t/{}^\circ\mathrm C+273.15\). Preparation,
 heat treatment and DTA used Ar; the pressure in JSON is nominal
 101325 Pa with no pressure correction.
@@ -199,14 +207,17 @@ conclusions; neither width is encoded as a measured tie line.
 The PDF hash, row counts and order, units, null endpoints, digitizing
 calibration and bibliography were checked. All five files load with
 `include_disabled=True`; the usual loader selects four.
-`espei --check-datasets datasets` passed.
+`espei --check-datasets datasets` passed. The LC-steels ID update changed
+only the phase lists and `ZPF` endpoint names; the observations and
+eligibility flags were verified against the original JSONs.
 
 The active ZPF records were checked with ESPEI's native `get_zpf_data`
 and `calculate_zpf_error` using the published
 [Zienert–Fabrichnaya TDB](https://orchid-project.org/data/databases/sgte-binary/AlFe-18Zie.tdb)
 from the SGTE/ORCHID archive (SHA-256
 `7be8d8a9158e1e624f9de2185cbfb13684569190b4c9b32b63b4fbd17a8f519a`),
-with `BCC_B2` mapped to `B2_BCC` in memory. The binary phase
+with the compound IDs mapped using the table above and `BCC_B2` mapped
+to `B2_BCC` in memory. The binary phase
 scope was `LIQUID`, `FCC_A1`, `A2_BCC`, `B2_BCC`, `AL2FE`,
 `AL5FE2`, `AL13FE4`, `AL8FE5_D82`. All 46 two-phase rows were
 selected and had finite target hyperplanes, two finite driving
