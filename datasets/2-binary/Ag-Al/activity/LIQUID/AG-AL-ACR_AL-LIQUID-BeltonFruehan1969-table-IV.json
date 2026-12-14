@@ -1,0 +1,19 @@
+{
+  "components": ["AG", "AL", "VA"],
+  "phases": ["LIQUID"],
+  "output": "ACR_AL",
+  "conditions": {"P": 101325, "T": 1613.15, "X_AL": [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90]},
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1613.15, "X_AL": 1.0}},
+  "values": [[[0.006, 0.031, 0.107, 0.258, 0.400, 0.548, 0.680, 0.800, 0.900]]],
+  "reference": "Belton & Fruehan (1969), Table IV",
+  "bibtex": "BeltonFruehan1969",
+  "comment": "Printed dimensionless Al activities relative to pure liquid Al. Both activity branches come from the same ion-current ratio series; pure endpoints are reference limits.",
+  "source": {
+    "locator": "Table IV, p. 115 (PDF p. 3), a_Al column",
+    "reported_temperature_C": 1340,
+    "pressure_basis": "101325 Pa nominal for model comparison; absolute experimental pressure not reported",
+    "activity_plus_minus": [0.001, null, null, null, 0.012, null, null, null, 0.005],
+    "raw_table": "source-data/BeltonFruehan1969-activity-tables.csv",
+    "audit": "source-data/BeltonFruehan1969-liquid-activities.md"
+  }
+}

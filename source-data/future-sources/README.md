@@ -15,6 +15,8 @@ cross-link the queues and track only the relevant scope in each.
 
 - [Ag (unary silver)](Ag.md)
 - [Ag–Al](Ag-Al.md)
+- [Ag–Al–Pb](Ag-Al-Pb.md)
+- [Ag–Pb](Ag-Pb.md)
 - [Ag–Si](Ag-Si.md)
 - [Ag–Sn](Ag-Sn.md)
 - [Ag–Zn](Ag-Zn.md)

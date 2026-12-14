@@ -1,0 +1,20 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["LIQUID"],
+  "output": "ACR_FE",
+  "conditions": {"P": 101325, "T": 1873.15, "X_AL": [0.10, 0.20, 0.30, 0.50, 0.60, 0.70, 0.80, 0.90]},
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1873.15, "X_AL": 0.0}},
+  "values": [[[0.862, 0.654, 0.445, 0.220, 0.136, 0.075, 0.037, 0.013]]],
+  "reference": "Belton & Fruehan (1969), Table II",
+  "bibtex": "BeltonFruehan1969",
+  "comment": "Printed dimensionless Fe activities relative to pure liquid Fe. Both activity branches come from the same ion-current ratio series. The Fe activity at X_AL=0.40 is held separately; pure endpoints are reference limits.",
+  "source": {
+    "locator": "Table II, p. 115 (PDF p. 3), a_Fe column",
+    "reported_temperature_C": 1600,
+    "pressure_basis": "101325 Pa nominal for model comparison; absolute experimental pressure not reported",
+    "activity_plus_minus": [0.006, null, null, 0.009, null, null, null, 0.001],
+    "normalization_bibtex": "WoolleyElliott1967",
+    "raw_table": "source-data/BeltonFruehan1969-activity-tables.csv",
+    "audit": "source-data/BeltonFruehan1969-liquid-activities.md"
+  }
+}
