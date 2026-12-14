@@ -194,7 +194,7 @@ outside the fit objective.
 Reference numbers below follow the published version. In the manuscript,
 published [20–22] were [25–27], [24–31] were [28–31, 20–22, 24] in
 that order, and [23] was [23]. Use the primary refinements for site
-assignments: Burkhardt [12] and Becker–Leineweber [17]
+assignments: Burkhardt [12] and [Becker–Leineweber](BeckerLeineweber2018-Al-Fe.md) [17]
 (`BeckerLeineweber2018AlFe`) for the parent channels and η″/η‴;
 Okamoto [18–19] (`OkamotoOkumuraHigashiInui2017AlFe`,
 `OkamotoHigashiInui2019AlFe`) and Becker [23]

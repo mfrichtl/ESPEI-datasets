@@ -1,5 +1,7 @@
 # Al–C–Fe — source checklist
 
+- [ ] [Van Alboom et al. (2017)](https://doi.org/10.1016/j.surfcoat.2017.05.091) — [Becker–Leineweber](../BeckerLeineweber2018-Al-Fe.md) [29], primary atom-probe assays and structure of Al-coated steel. Check substrate/bath chemistry and local C/Si assays before making an [Al–Fe](Al-Fe.md) comparison. Their [18] is the Springer study below; verify whether its Fig. 6(c) was from the pure-Al or Al–Si arm before using the retrospective η‴ identification.
+
 ## Open
 
 - [ ] [Springer et al. (2011)](https://doi.org/10.1016/j.actamat.2010.11.023) — [Han](../Han2016-Al-Fe.md) [24] and [Hamada](../Hamada2021-Al-Fe.md) [11], low-carbon-steel/pure-Al interdiffusion experiments. Recover measured layer chemistries and conditions, including any local C assay; distinguish interfaces and growth data from equilibrium ties. The Al–Si alloy couples belong in [Al–C–Fe–Si](Al-C-Fe-Si.md).

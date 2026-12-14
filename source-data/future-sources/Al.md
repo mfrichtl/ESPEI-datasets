@@ -64,6 +64,7 @@ determinations remain priorities.
 - [ ] [He et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102250) — third-generation unary Al and [C](C.md) assessment in [Al–C](Al-C.md). Recover published phase definitions and parameter functions; compare with SGTE in compatible Gibbs references. The [ORCHID TDB listing](https://data.orchid-project.org/systems/AL-C.md#calculated-phase-diagrams) provides a candidate transcription to verify.
 - [x] [He et al. (2021), Table 4 pure liquid Al](../He2021-liquid-aluminum.md) — the rendered pure-Al liquid-amorphous equation is archived as a disabled assessed-model input. Its published affine terms are kept separate from any new reference calibration.
 - [ ] [Kozyrev–Gordeev (2022)](https://doi.org/10.3390/met12081346) — secondary pressure/volume source guide and Tait EoS comparison. Section 3.1 largely uses evaluated thermochemistry; §3.3 lists primary liquid density sources. Keep modeled compression and the fitted melting curve separate from atmospheric calorimetry.
+- [ ] [Cooper (1962)](https://doi.org/10.1107/S0365110X62001474) — [Becker–Leineweber](../BeckerLeineweber2018-Al-Fe.md) [41], primary FCC-Al lattice measurement used in the Fig. 2 Biltz construction. Check temperature, wavelength scale and pressure before deriving a molar-volume comparison.
 
 ### Neutral atomic gas and vapor
 

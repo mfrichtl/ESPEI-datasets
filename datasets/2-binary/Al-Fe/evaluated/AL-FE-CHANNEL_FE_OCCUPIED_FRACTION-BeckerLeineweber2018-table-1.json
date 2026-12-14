@@ -1,0 +1,31 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["AL5FE2_OC24"],
+  "output": "CHANNEL_FE_OCCUPIED_FRACTION",
+  "conditions": {"T": -1, "P": -1, "X_AL": [0.706, 0.706, 0.706, 0.730, 0.730, 0.730]},
+  "values": [[[0, 0, 0.1379, 0, 0, 0.0170]]],
+  "bibtex": "BeckerLeineweber2018AlFe",
+  "reference": "Becker and Leineweber (2018), Table 1, channel occupancy refinements",
+  "comments": "Structural comparison only. Rows at the same composition are alternative refinements of the same pattern. Zero Fe is imposed by the Al-only model. ESPEI has no likelihood for this quantity, and the initial LC-steels CEF phase has no mapped channel sites.",
+  "source": {
+    "doi": "10.1016/j.intermet.2017.09.021",
+    "snapshot_sha256": "39555002991eeaf9b596fad3944720f98b237ad0f8a721172c6ec59c81084641",
+    "locator": "Article-in-press printed and PDF p. 4, Table 1; see section 3, p. 3.",
+    "audit": "source-data/BeckerLeineweber2018-Al-Fe.md#disordered-parent-eta",
+    "raw_table": "source-data/BeckerLeineweber2018-table-1.csv",
+    "table_1_data_rows": [1, 2, 3, 4, 5, 6],
+    "kind": "Alternative Rietveld refinements of ex-situ Co Kα1 powder XRD.",
+    "temperature": "Powder water-quenched from 750 °C (1023.15 K) after 24 h. Diffraction measurement temperature is not given; T = -1 indexes the archive only.",
+    "pressure": "Diffraction pressure is unreported; P = -1 indexes the archive only.",
+    "basis": "X_AL is the parent-η composition from Ref. [28] in at.% divided by 100. Values are α1, Fe atoms per occupied channel site, dimensionless; in the mixed fit α1 = α2 is constrained. δ values are total occupied fractions of the two distinct crystallographic site types, with multiplicities 1 and 2 per Al2Fe framework unit.",
+    "x_al_rietveld_at_pct": [73.9, 70.6, 70.6, 73.4, 73.0, 73.0],
+    "refine_x_al": [true, false, false, true, false, false],
+    "delta_Al2": [0.356, 0.214, 0.327, 0.274, 0.263, 0.277],
+    "delta_Al3": [0.233, 0.092, 0.210, 0.241, 0.218, 0.235],
+    "delta_Al2_reported_esd": [0.007, 0.009, 0.007, 0.007, 0.007, 0.007],
+    "delta_Al3_reported_esd": [0.004, 0.004, 0.003, 0.004, 0.003, 0.003],
+    "alpha_1_reported_esd": [null, null, 0.0006, null, null, 0.0007],
+    "Rwp": [11.19, 17.27, 11.05, 11.25, 11.34, 11.15]
+  }
+}

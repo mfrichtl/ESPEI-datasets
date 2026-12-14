@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["η″"],
+  "output": "CHANNEL_MODULATION_Q",
+  "conditions": {"T": -1, "P": -1, "X_AL": [0.685, 0.707]},
+  "values": [[[0.4756, 0.46084]]],
+  "bibtex": "BeckerLeineweber2018AlFe",
+  "reference": "Becker and Leineweber (2018), Table 3, η″ composite modulation",
+  "comments": "Comparison-only structural refinements. η″ is the source label pending an LC-steels model. Neither alloy nor parent-η compositions are η″ assays or ZPF endpoints.",
+  "source": {
+    "doi": "10.1016/j.intermet.2017.09.021",
+    "snapshot_sha256": "39555002991eeaf9b596fad3944720f98b237ad0f8a721172c6ec59c81084641",
+    "locator": "Article-in-press printed and PDF p. 7, Table 3; section 4.1.2.",
+    "audit": "source-data/BeckerLeineweber2018-Al-Fe.md#ordered-composites",
+    "raw_table": "source-data/BeckerLeineweber2018-tables-3-4.csv",
+    "kind": "Jana2006 Rietveld refinements of ex-situ powder XRD of multiphase specimens.",
+    "temperature": "Powder water-quenched from 250 °C (523.15 K) after 624 h. Diffraction measurement temperature is not given; T = -1 indexes the archive only.",
+    "pressure": "Diffraction pressure is unreported; P = -1 indexes the archive only.",
+    "basis": "X_AL is alloy at.% Al divided by 100. Modulation components q13 (values) and q23 (below) are dimensionless in framework and channel reciprocal-cell units, respectively, along c*. Phase quantities are Rietveld volume percentages, not mole fractions.",
+    "parent_eta_at_pct_Al": [70.6, 70.7],
+    "q_framework_reported_esd": [0.0003, 0.00013],
+    "q_channel": [0.6777, 0.68454],
+    "q_channel_reported_esd": [0.0004, 0.00019],
+    "phase_labels": [["η″", "ηₘ", "AL2FE_AP19"], ["η″", "ηₘ"]],
+    "phase_vol_pct": [[16.6, 36.02, 47.35], [58.1, 41.9]],
+    "phase_vol_pct_reported_esd": [[0.3, 0.19, 0.14], [0.2, 0.2]]
+  }
+}

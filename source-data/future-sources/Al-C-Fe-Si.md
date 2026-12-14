@@ -1,5 +1,8 @@
 # Al–C–Fe–Si — source checklist
 
+- [ ] [Maki, Suehiro & Ikematsu (2010)](https://doi.org/10.2355/isijinternational.50.1205) — [Becker–Leineweber](../BeckerLeineweber2018-Al-Fe.md) [19], primary aluminized steel-sheet reaction study. Verify bath and substrate chemistry, including the actual C/Si scope; separate transformation sequences from equilibrium interfaces.
+- [ ] [Cheng & Wang (2011)](https://doi.org/10.1016/j.intermet.2011.05.013) — Becker–Leineweber [20], primary Si-bearing aluminide layers on mild steel. Recover local phase assays; distinguish [Al–Fe–Si](Al-Fe-Si.md) phase identifications from quaternary equilibria.
+
 - [ ] [Springer et al. (2011)](https://doi.org/10.1016/j.actamat.2010.11.023) — [Han](../Han2016-Al-Fe.md) [24] and [Hamada](../Hamada2021-Al-Fe.md) [11], low-carbon steel interfaced with Al–5 wt.% Si. Verify local C and Si assays and phase identification before inferring quaternary constraints; compare the pure-Al arm in [Al–C–Fe](Al-C-Fe.md).
 
 - [ ] [Herrmann–Inden–Sauthoff (2004)](https://doi.org/10.1002/srin.200405965) — [Stein–Palm](../SteinPalm2007-Al-Fe.md) [56], microstructure and deformation with C and Si additions. Verify whether any specimens contain both additions and have paired assays; check the [Al–C–Fe](Al-C-Fe.md) arm separately before assigning quaternary constraints.
