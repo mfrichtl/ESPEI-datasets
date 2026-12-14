@@ -1,0 +1,50 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["CU5ZN8_D82", "AL2FE_AP19", "BCC_B2", "AL5FE2_OC24", "AL13FE4_MC102"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {
+    "P": 101325,
+    "T": [1423.15, 1408.15, 1403.15, 1273.15, 1173.15, 1073.15, 973.15, 873.15, 1408.15, 1403.15, 1373.15, 1273.15, 1173.15, 1073.15, 973.15, 873.15, 1418.15, 1403.15, 1373.15, 1273.15, 1173.15, 1073.15, 973.15, 873.15]
+  },
+  "values": [
+    [["CU5ZN8_D82", ["AL"], [null]], ["AL2FE_AP19", ["AL"], [0.651]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["AL2FE_AP19", ["AL"], [0.648]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["AL2FE_AP19", ["AL"], [0.647]]],
+    [["BCC_B2", ["AL"], [0.523]], ["AL2FE_AP19", ["AL"], [0.65]]],
+    [["BCC_B2", ["AL"], [0.518]], ["AL2FE_AP19", ["AL"], [0.652]]],
+    [["BCC_B2", ["AL"], [0.508]], ["AL2FE_AP19", ["AL"], [0.651]]],
+    [["BCC_B2", ["AL"], [0.503]], ["AL2FE_AP19", ["AL"], [0.648]]],
+    [["BCC_B2", ["AL"], [0.5]], ["AL2FE_AP19", ["AL"], [0.651]]],
+    [["AL2FE_AP19", ["AL"], [0.66]], ["AL5FE2_OC24", ["AL"], [0.688]]],
+    [["AL2FE_AP19", ["AL"], [0.659]], ["AL5FE2_OC24", ["AL"], [0.686]]],
+    [["AL2FE_AP19", ["AL"], [0.66]], ["AL5FE2_OC24", ["AL"], [0.686]]],
+    [["AL2FE_AP19", ["AL"], [0.666]], ["AL5FE2_OC24", ["AL"], [0.695]]],
+    [["AL2FE_AP19", ["AL"], [0.666]], ["AL5FE2_OC24", ["AL"], [0.7]]],
+    [["AL2FE_AP19", ["AL"], [0.665]], ["AL5FE2_OC24", ["AL"], [0.701]]],
+    [["AL2FE_AP19", ["AL"], [0.662]], ["AL5FE2_OC24", ["AL"], [0.705]]],
+    [["AL2FE_AP19", ["AL"], [0.658]], ["AL5FE2_OC24", ["AL"], [0.699]]],
+    [["AL5FE2_OC24", ["AL"], [0.715]], ["AL13FE4_MC102", ["AL"], [0.74]]],
+    [["AL5FE2_OC24", ["AL"], [0.715]], ["AL13FE4_MC102", ["AL"], [0.74]]],
+    [["AL5FE2_OC24", ["AL"], [0.714]], ["AL13FE4_MC102", ["AL"], [0.741]]],
+    [["AL5FE2_OC24", ["AL"], [0.718]], ["AL13FE4_MC102", ["AL"], [0.744]]],
+    [["AL5FE2_OC24", ["AL"], [0.725]], ["AL13FE4_MC102", ["AL"], [0.753]]],
+    [["AL5FE2_OC24", ["AL"], [0.726]], ["AL13FE4_MC102", ["AL"], [0.755]]],
+    [["AL5FE2_OC24", ["AL"], [0.724]], ["AL13FE4_MC102", ["AL"], [0.756]]],
+    [["AL5FE2_OC24", ["AL"], [0.725]], ["AL13FE4_MC102", ["AL"], [0.752]]]
+  ],
+  "bibtex": "HanOhnumaKainuma2016AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Han et al. (2016), Table 2, annealed solid–solid phase boundaries",
+  "comments": "WDS phase assays after quenching. For epsilon/zeta, only the zeta endpoint is resolved; Table 3's bracketed lamellar assays do not supply epsilon endpoints.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2016.01.215",
+    "snapshot_sha256": "0a14cfe8b4efddf8aea695858a89845b7280a3db671a168a5097e10573f02034",
+    "locator": "Accepted manuscript Table 2, PDF p. 14.",
+    "audit": "source-data/Han2016-Al-Fe.md#anneals-and-diffusion-couple",
+    "raw_table": "source-data/Han2016-table-2.csv",
+    "table_2_data_rows": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 16, 17, 18, 19, 23, 24, 25, 28, 29, 30, 31, 32],
+    "pressure": "Nominal 101325 Pa; absolute experimental pressure was not reported.",
+    "units_and_conversion": "Temperature in °C plus 273.15; compositions in at.% Al divided by 100 where used as mole fractions."
+  }
+}

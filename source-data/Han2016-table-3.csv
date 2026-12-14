@@ -1,0 +1,6 @@
+row,phases_as_printed,nominal_at_pct_al,anneal_degC,anneal_hours,phase_1_cell,phase_2_cell
+1,α′-FeAl / ε-Fe₃Al₈,56.0,1130,5,53.0,[60.1 *]
+2,α′-FeAl / ε-Fe₃Al₈,56.0,1150,3,52.8,[60.4 *]
+3,α′-FeAl / ε-Fe₃Al₈,56.0,1200,1,53.3,[60.1 *]
+4,ε-Fe₃Al₈ / ζ-FeAl₂,62.5,1130,5,[59.9 *],64.7
+5,ε-Fe₃Al₈ / ζ-FeAl₂,64.0,1150,3,[60.1 *],65.1

@@ -1,0 +1,40 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "LIQUID", "CU5ZN8_D82", "AL5FE2_OC24", "AL13FE4_MC102"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {
+    "P": 101325,
+    "T": [1562.35, 1539.45, 1503.25, 1491.75, 1473.25, 1444.45, 1431.75, 1429.75, 1426.75, 1423.45, 1419.35, 1419.25, 1409.65]
+  },
+  "values": [
+    [["BCC_B2", ["AL"], [0.48]], ["LIQUID", ["AL"], [null]]],
+    [["BCC_B2", ["AL"], [0.5]], ["LIQUID", ["AL"], [null]]],
+    [["BCC_B2", ["AL"], [0.52]], ["LIQUID", ["AL"], [null]]],
+    [["CU5ZN8_D82", ["AL"], [0.58]], ["LIQUID", ["AL"], [null]]],
+    [["CU5ZN8_D82", ["AL"], [0.6]], ["LIQUID", ["AL"], [null]]],
+    [["CU5ZN8_D82", ["AL"], [0.625]], ["LIQUID", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.695]], ["LIQUID", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.705]], ["LIQUID", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.71]], ["LIQUID", ["AL"], [null]]],
+    [["AL13FE4_MC102", ["AL"], [0.745]], ["LIQUID", ["AL"], [null]]],
+    [["AL13FE4_MC102", ["AL"], [0.75]], ["LIQUID", ["AL"], [null]]],
+    [["AL13FE4_MC102", ["AL"], [0.752]], ["LIQUID", ["AL"], [null]]],
+    [["AL13FE4_MC102", ["AL"], [0.755]], ["LIQUID", ["AL"], [null]]]
+  ],
+  "bibtex": "HanOhnumaKainuma2016AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Han et al. (2016), Table 4, DSC solidus on heating",
+  "comments": "The nominal specimen composition is assigned to the single solid immediately before melting; incipient liquid was not assayed. The 52 at.% Al B2 solidus lies close to the B2/epsilon/liquid invariant.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2016.01.215",
+    "snapshot_sha256": "0a14cfe8b4efddf8aea695858a89845b7280a3db671a168a5097e10573f02034",
+    "locator": "Accepted manuscript Table 4, PDF p. 16.",
+    "audit": "source-data/Han2016-Al-Fe.md#dsc-heating-boundaries",
+    "raw_table": "source-data/Han2016-table-4.csv",
+    "table_4_data_rows": [1, 3, 5, 18, 21, 25, 38, 39, 40, 46, 47, 48, 49],
+    "pressure": "Nominal 101325 Pa; absolute experimental pressure was not reported.",
+    "units_and_conversion": "Temperature in °C plus 273.15; compositions in at.% Al divided by 100 where used as mole fractions.",
+    "gas_as_flagged": ["Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "He", "He", "He", "He", "He", "He", "He"]
+  }
+}

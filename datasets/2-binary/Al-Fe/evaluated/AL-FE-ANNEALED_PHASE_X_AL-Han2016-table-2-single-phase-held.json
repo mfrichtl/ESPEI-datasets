@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["AL5FE2_OC24", "AL13FE4_MC102"],
+  "output": "ANNEALED_PHASE_X_AL",
+  "conditions": {
+    "P": 101325,
+    "T": [1403.15, 1373.15, 1408.15, 1373.15, 1273.15, 1418.15, 1403.15, 1273.15],
+    "X_AL": [-1]
+  },
+  "values": [
+    [[0.69], [0.686], [0.715], [0.715], [0.714], [0.74], [0.741], [0.756]]
+  ],
+  "bibtex": "HanOhnumaKainuma2016AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Han et al. (2016), Table 2, annealed single-phase assays",
+  "comments": "Observed phase compositions with no coexisting partner detected, not zero-phase-fraction boundaries. Conditions X_AL = -1 is a loader index only.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2016.01.215",
+    "snapshot_sha256": "0a14cfe8b4efddf8aea695858a89845b7280a3db671a168a5097e10573f02034",
+    "locator": "Accepted manuscript Table 2, PDF p. 14.",
+    "audit": "source-data/Han2016-Al-Fe.md#anneals-and-diffusion-couple",
+    "raw_table": "source-data/Han2016-table-2.csv",
+    "table_2_data_rows": [13, 14, 20, 21, 22, 26, 27, 33],
+    "pressure": "Nominal 101325 Pa; absolute experimental pressure was not reported.",
+    "units_and_conversion": "Temperature in °C plus 273.15; compositions in at.% Al divided by 100 where used as mole fractions.",
+    "observed_phase": ["AL5FE2_OC24", "AL5FE2_OC24", "AL5FE2_OC24", "AL5FE2_OC24", "AL5FE2_OC24", "AL13FE4_MC102", "AL13FE4_MC102", "AL13FE4_MC102"]
+  }
+}

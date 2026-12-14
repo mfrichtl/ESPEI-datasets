@@ -1,0 +1,37 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102", "LIQUID", "FCC_A1"],
+  "output": "EVALUATED_PHASE_DIAGRAM_T",
+  "conditions": {
+    "P": 101325,
+    "T": [1505.75, 1368.35, 1430.25, 1419.95, 1424.35, 927.85, 1433.15],
+    "X_AL": [-1]
+  },
+  "values": [
+    [[1505.75], [1368.35], [1430.25], [1419.95], [1424.35], [927.85], [1433.15]]
+  ],
+  "bibtex": "HanOhnumaKainuma2016AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Han et al. (2016), Table 5, invariant and congruent summary",
+  "comments": "Author-derived diagram summary overlapping the DSC and phase-composition observations. See the raw composition cells in printed order, including the inconsistent B2 peritectic labels. X_AL = -1 is a loader index only. The final temperature is approximate.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2016.01.215",
+    "snapshot_sha256": "0a14cfe8b4efddf8aea695858a89845b7280a3db671a168a5097e10573f02034",
+    "locator": "Accepted manuscript Table 5, PDF p. 17.",
+    "audit": "source-data/Han2016-Al-Fe.md#invariant-and-congruent-summary",
+    "raw_table": "source-data/Han2016-table-5.csv",
+    "table_5_data_rows": [1, 2, 3, 4, 5, 6, 7],
+    "pressure": "Nominal 101325 Pa; absolute experimental pressure was not reported.",
+    "units_and_conversion": "Temperature in °C plus 273.15; source compositions below are at.% Al in printed order, with unreported cells null.",
+    "rows": [
+      {"reaction": "L + α′ → ε", "t_C": "1232.6", "composition_phases": ["LIQUID", "BCC_B2", "CU5ZN8_D82"], "at_pct_al": [51.9, 58.9, 56.6], "qualification": "The printed liquid and B2 labels appear reversed relative to Fig. 8."},
+      {"reaction": "ε → α′ + ζ", "t_C": "1095.2", "composition_phases": ["CU5ZN8_D82", "BCC_B2", "AL2FE_AP19"], "at_pct_al": [60.7, 54.0, 64.3]},
+      {"reaction": "L → ε + η", "t_C": "1157.1", "composition_phases": ["LIQUID", "CU5ZN8_D82", "AL5FE2_OC24"], "at_pct_al": [67.7, 63.7, 68.3]},
+      {"reaction": "ε + η → ζ", "t_C": "1146.8", "composition_phases": ["CU5ZN8_D82", "AL5FE2_OC24", "AL2FE_AP19"], "at_pct_al": [64.1, 68.3, 65.4]},
+      {"reaction": "η + L → θ", "t_C": "1151.2", "composition_phases": ["AL5FE2_OC24", "LIQUID", "AL13FE4_MC102"], "at_pct_al": [71.4, 74.3, 73.8]},
+      {"reaction": "L → θ + (Al)", "t_C": "654.7", "composition_phases": ["LIQUID", "AL13FE4_MC102", "FCC_A1"], "at_pct_al": [null, 76.5, null]},
+      {"reaction": "L → η", "t_C": "~ 1160", "common_at_pct_al": 70.0}
+    ]
+  }
+}

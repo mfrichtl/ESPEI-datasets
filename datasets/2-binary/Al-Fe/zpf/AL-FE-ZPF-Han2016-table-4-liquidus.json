@@ -1,0 +1,45 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "LIQUID", "CU5ZN8_D82", "AL5FE2_OC24", "AL13FE4_MC102"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {
+    "P": 101325,
+    "T": [1614.45, 1596.65, 1576.65, 1568.15, 1558.15, 1541.85, 1515.35, 1499.45, 1485.65, 1473.25, 1443.25, 1433.45, 1431.35, 1428.65, 1417.15, 1405.55, 1357.25, 1270.65]
+  },
+  "values": [
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.48]]],
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.5]]],
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.52]]],
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.53]]],
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.54]]],
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.56]]],
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.58]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.6]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.625]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.64]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.665]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.674]]],
+    [["AL5FE2_OC24", ["AL"], [null]], ["LIQUID", ["AL"], [0.715]]],
+    [["AL5FE2_OC24", ["AL"], [null]], ["LIQUID", ["AL"], [0.727]]],
+    [["AL13FE4_MC102", ["AL"], [null]], ["LIQUID", ["AL"], [0.78]]],
+    [["AL13FE4_MC102", ["AL"], [null]], ["LIQUID", ["AL"], [0.815]]],
+    [["AL13FE4_MC102", ["AL"], [null]], ["LIQUID", ["AL"], [0.86]]],
+    [["AL13FE4_MC102", ["AL"], [null]], ["LIQUID", ["AL"], [0.903]]]
+  ],
+  "bibtex": "HanOhnumaKainuma2016AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Han et al. (2016), Table 4, DSC liquidus on heating",
+  "comments": "The nominal specimen composition is assigned to the final single liquid; the last solid was not assayed. Retain the B2, epsilon, eta and theta assignments printed in Table 4.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2016.01.215",
+    "snapshot_sha256": "0a14cfe8b4efddf8aea695858a89845b7280a3db671a168a5097e10573f02034",
+    "locator": "Accepted manuscript Table 4, PDF p. 16.",
+    "audit": "source-data/Han2016-Al-Fe.md#dsc-heating-boundaries",
+    "raw_table": "source-data/Han2016-table-4.csv",
+    "table_4_data_rows": [2, 4, 6, 9, 12, 15, 19, 22, 26, 30, 33, 36, 42, 44, 51, 53, 55, 57],
+    "pressure": "Nominal 101325 Pa; absolute experimental pressure was not reported.",
+    "units_and_conversion": "Temperature in °C plus 273.15; compositions in at.% Al divided by 100 where used as mole fractions.",
+    "gas_as_flagged": ["Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "He", "He", "Ar", "Ar", "Ar", "Ar"]
+  }
+}

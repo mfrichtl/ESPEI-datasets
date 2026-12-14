@@ -1,0 +1,31 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["AL13FE4_MC102", "LIQUID"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {
+    "P": 101325,
+    "T": [1373.15, 1273.15, 1173.15, 1073.15, 973.15]
+  },
+  "values": [
+    [["AL13FE4_MC102", ["AL"], [0.764]], ["LIQUID", ["AL"], [null]]],
+    [["AL13FE4_MC102", ["AL"], [0.767]], ["LIQUID", ["AL"], [null]]],
+    [["AL13FE4_MC102", ["AL"], [0.767]], ["LIQUID", ["AL"], [null]]],
+    [["AL13FE4_MC102", ["AL"], [0.765]], ["LIQUID", ["AL"], [0.968]]],
+    [["AL13FE4_MC102", ["AL"], [0.761]], ["LIQUID", ["AL"], [0.987]]]
+  ],
+  "bibtex": "HanOhnumaKainuma2016AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Han et al. (2016), Table 2, annealed theta/liquid phase boundaries",
+  "comments": "WDS theta endpoints. Preserve the author's undetermined liquid endpoints at 900–1100 °C. Calibrated area EDS estimates of the former liquid are reported at 700 and 800 °C.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2016.01.215",
+    "snapshot_sha256": "0a14cfe8b4efddf8aea695858a89845b7280a3db671a168a5097e10573f02034",
+    "locator": "Accepted manuscript Table 2, PDF p. 14.",
+    "audit": "source-data/Han2016-Al-Fe.md#anneals-and-diffusion-couple",
+    "raw_table": "source-data/Han2016-table-2.csv",
+    "table_2_data_rows": [34, 35, 36, 37, 38],
+    "pressure": "Nominal 101325 Pa; absolute experimental pressure was not reported.",
+    "units_and_conversion": "Temperature in °C plus 273.15; compositions in at.% Al divided by 100 where used as mole fractions."
+  }
+}

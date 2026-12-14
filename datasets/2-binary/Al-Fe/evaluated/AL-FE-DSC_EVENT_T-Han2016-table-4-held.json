@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102", "LIQUID", "FCC_A1"],
+  "output": "DSC_EVENT_T",
+  "conditions": {
+    "P": 101325,
+    "T": [1503.55, 1367.95, 1505.35, 1368.35, 1506.05, 1368.75, 1368.65, 1368.35, 1368.05, 1430.05, 1420.15, 1430.25, 1419.75, 1430.35, 1431.35, 1424.05, 1424.55, 1424.45, 928.15, 928.35, 926.95, 928.05],
+    "X_AL": [-1]
+  },
+  "values": [
+    [[1503.55], [1367.95], [1505.35], [1368.35], [1506.05], [1368.75], [1368.65], [1368.35], [1368.05], [1430.05], [1420.15], [1430.25], [1419.75], [1430.35], [1431.35], [1424.05], [1424.55], [1424.45], [928.15], [928.35], [926.95], [928.05]]
+  ],
+  "bibtex": "HanOhnumaKainuma2016AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Han et al. (2016), Table 4, invariant and unresolved DSC heating arrests",
+  "comments": "Specimen compositions are not invariant phase endpoints. The 53 and 74 at.% Al peritectic assignments lack a printed #; the 68.7 at.% Al reaction is unresolved. X_AL = -1 is a loader index only.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2016.01.215",
+    "snapshot_sha256": "0a14cfe8b4efddf8aea695858a89845b7280a3db671a168a5097e10573f02034",
+    "locator": "Accepted manuscript Table 4, PDF p. 16.",
+    "audit": "source-data/Han2016-Al-Fe.md#dsc-heating-boundaries",
+    "raw_table": "source-data/Han2016-table-4.csv",
+    "table_4_data_rows": [8, 10, 11, 13, 14, 16, 20, 23, 27, 29, 31, 32, 34, 35, 37, 41, 43, 45, 50, 52, 54, 56],
+    "pressure": "Nominal 101325 Pa; absolute experimental pressure was not reported.",
+    "units_and_conversion": "Temperature in °C plus 273.15; compositions in at.% Al divided by 100 where used as mole fractions.",
+    "gas_as_flagged": ["Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "Ar", "He", "He", "He", "He", "Ar", "Ar", "Ar", "Ar"]
+  }
+}

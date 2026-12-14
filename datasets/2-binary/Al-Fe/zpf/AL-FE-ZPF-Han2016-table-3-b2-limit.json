@@ -1,0 +1,29 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "CU5ZN8_D82"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {
+    "P": 101325,
+    "T": [1403.15, 1423.15, 1473.15]
+  },
+  "values": [
+    [["BCC_B2", ["AL"], [0.53]], ["CU5ZN8_D82", ["AL"], [null]]],
+    [["BCC_B2", ["AL"], [0.528]], ["CU5ZN8_D82", ["AL"], [null]]],
+    [["BCC_B2", ["AL"], [0.533]], ["CU5ZN8_D82", ["AL"], [null]]]
+  ],
+  "bibtex": "HanOhnumaKainuma2016AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Han et al. (2016), Table 3, annealed B2 endpoints in B2/epsilon alloys",
+  "comments": "Only the unbracketed WDS assays of primary B2 are used. The bracketed area assays of eutectoid lamellae formed during quenching cannot supply the epsilon endpoint.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2016.01.215",
+    "snapshot_sha256": "0a14cfe8b4efddf8aea695858a89845b7280a3db671a168a5097e10573f02034",
+    "locator": "Accepted manuscript Table 3, PDF p. 15.",
+    "audit": "source-data/Han2016-Al-Fe.md#anneals-and-diffusion-couple",
+    "raw_table": "source-data/Han2016-table-3.csv",
+    "table_3_data_rows": [1, 2, 3],
+    "pressure": "Nominal 101325 Pa; absolute experimental pressure was not reported.",
+    "units_and_conversion": "Temperature in °C plus 273.15; compositions in at.% Al divided by 100 where used as mole fractions."
+  }
+}
