@@ -1,5 +1,8 @@
 # C–Fe–Si — source checklist
 
+- [ ] [Chipman–Fulton–Gokcen–Caskey (1954)](https://doi.org/10.1016/0001-6160(54)90064-4) — [Woolley–Elliott](../WoolleyElliott1967-liquid-mixing.md) [27], primary graphite saturation, SiC and Ag/Fe distribution. Separate the carbon-bearing arms from the [Fe–Si](Fe-Si.md) binary and from literature-derived heats.
+- [ ] [Rein–Chipman (1963)](https://doi.org/10.1021/j100798a029) and d'Entremont–Chipman (1963), *J. Phys. Chem.* **67**, 499–501 — Woolley–Elliott [32–33], SiC thermochemistry and solubility inputs respectively. Trace the two inputs to the secondary Fig. 9 SiC anchor.
+
 - [ ] Leak–Leak (1958), *J. Iron Steel Inst.* **189**, p. 256 — [Smith (1962)](../Smith1962-ferrite-diffusivity.md#citation-and-overlap-audit) [35], silicon–iron carbon solubility and diffusion. Recover the Si assay, probe method and phase scope before comparing with binary ferrite.
 - [ ] [Smith (1948)](https://doi.org/10.1021/ja01188a028) — Smith (1962) [8], methane equilibration at 1000 °C. Recover the Fe–Si–C assays and graphite reference alongside the [Fe–Mn–C](C-Fe-Mn.md) runs; keep the [binary extrapolation](C-Fe.md#fcc-activities-and-solid-boundaries) separate.
 

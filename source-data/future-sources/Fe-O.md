@@ -1,5 +1,7 @@
 # Fe–O — source checklist
 
+- [ ] Tankins–Gokcen–Belton (1964), *Trans. AIME* **230**, 820–827 — [Woolley–Elliott](../WoolleyElliott1967-liquid-mixing.md) [41], primary oxygen activity and solubility lead. Compare the original H₂/H₂O reference to Floridis–Chipman [40]; the choice shifts Woolley–Elliott's inferred dilute Si activity in [Fe–Si](Fe-Si.md).
+
 - [ ] McKewan (1960), *Trans. TMS-AIME* **218**, 2–6 — [Darken–Ryba](../DarkenRyba1979-carbon-uptake.md#citation-and-overlap-audit) [1], primary hematite pellet reduction kinetics and preparation guide. Recover the reduction curves, oxide and gas conditions before using any rate; Darken–Ryba's approximate reduction duration is a preparation condition.
 
 - [ ] [Gorton–Bitsianes–Joseph (1965)](https://onetunnel.org/documents/institute-of-metals-division-thermal-expansion-coefficients-for-iron-and-its-oxides-from-x-ray-diffraction-measurements-at-elevated-temperatures) — [Onink](../Onink1993-lattice-volume.md#citation-leads) [4]. Primary oxide diffraction lead (wüstite, magnetite, hematite and goethite); verify oxide stoichiometry, temperature and atmosphere. Separate measured lengths from fitted expansions and the [metallic Fe](Fe.md) data; goethite contains H.

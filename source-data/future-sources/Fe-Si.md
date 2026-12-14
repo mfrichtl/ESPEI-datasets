@@ -1,6 +1,21 @@
 # Fe–Si — source checklist
 
-- [ ] Wooley–Elliott (1967), *Trans. AIME* **239**, 1872–1883 — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [67Woo], primary liquid Si-in-Fe solution calorimetry. Verify original increments, conditions and reference phases; separate [Al–Fe](Al-Fe.md) and [Cu–Fe](Cu-Fe.md) runs.
+- [x] [Woolley–Elliott (1967), Table VI and calorimetry audit](../WoolleyElliott1967-liquid-mixing.md) — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [67Woo]. Four enabled integral `HM_MIX` rows from runs 100/101/105; two held Si rows (misprinted composition and extrapolated endpoint). See [Al–Fe](Al-Fe.md) and [Cu–Fe](Cu-Fe.md) for separate runs.
+- [x] [Woolley–Elliott (1967), Fig. 6](../WoolleyElliott1967-liquid-mixing.md#digitized-solute-drops) — 42 identifiable Si-drop symbols archived; unresolved clusters and the Fe/Si branch crossing are excluded. Use as comparison evidence once a partial-molar workflow accounts for overlap with Table VI.
+
+## Liquid calorimetry and activities
+
+- [ ] Körber–Oelsen (1936), *Mitt. Kaiser-Wilhelm-Inst. Eisenforsch.* **18**, 109–130 — Woolley–Elliott [15], primary integral heat at 1600 °C. Check charge/reference and original values before reusing Fig. 8 or its dilute slope. Cross-check pure [Si](Si.md) calibration.
+- [ ] Gertman–Gel'd (1962), *Russ. J. Phys. Chem.* **36**, 788–792 — Woolley–Elliott [22], primary calorimetry; Fig. 8 labels 1525 °C, colder than Woolley–Elliott. Recover original temperature/branch and distinguish integral from derived partial values.
+- [ ] Chipman–Grant (1943), *Trans. ASM* **31**, 365–379 — Woolley–Elliott [23], primary dilute heat at 1600–1690 °C. Recover original baseline before use; the −29.6 kcal/g-atom quoted in 1967 was recalculated.
+- [ ] Schwerdtfeger–Engell (1964), *Arch. Eisenhüttenwes.* **35**, 533–540 — Woolley–Elliott [24], primary EMF 1458–1620 °C. Recover original SiO₂ baseline; changing it shifts the Fig. 9 activity curve.
+- [ ] Turkdogan–Grieveson–Beisler (1963), *Trans. AIME* **227**, 1258–1264 — Woolley–Elliott [25], primary Ag/Fe distribution and Si₃N₄ equilibrium; also corrects the Hsü vapor data. Separate the routes and follow [Ag–Si](Ag-Si.md) and [Fe–N–Si](Fe-N-Si.md) references.
+- [ ] Chipman–Baschwitz (1963), *Trans. AIME* **227**, 473–478 — Woolley–Elliott [26], primary Ag/Fe distribution at 1420 and 1530 °C plus evaluated [SiC](C-Fe-Si.md)/silica references. Verify the original [Ag–Si](Ag-Si.md) activity and reused [27] data.
+- [ ] [Chipman–Fulton–Gokcen–Caskey (1954)](https://doi.org/10.1016/0001-6160(54)90064-4) — Woolley–Elliott [27], primary Ag/Fe distribution near 1420 °C, with separate [C–Fe–Si](C-Fe-Si.md) arm. Distinguish measured distributions from properties evaluated using earlier calorimetry.
+- [ ] Ohtani (1955), *Sci. Rep. Res. Inst. Tohoku Univ.*, A **7**, 487–501, and Hsü–Polyakov–Samarin (1961), *Izv. Vyssh. Uchebn. Zaved., Chernaya Metall.*, no. 1, 12–20 — Woolley–Elliott [29–30], primary EMF and vapor pressures respectively. Keep original standard states and distinguish the [25] correction of the latter.
+- [ ] Ramstad–Richardson–Bowles (1961), *Trans. AIME* **221**, 1021–1028 — Woolley–Elliott [34], primary H₂/H₂O/SiO equilibrium at 1560 °C. Recover phase assay, gas data and standard state; see [Fe–O–Si](Fe-O-Si.md).
+- [ ] [Lacaze–Sundman (1991)](https://doi.org/10.1007/BF02664987) and [2025 hybrid Fe–Si update](https://doi.org/10.1007/s11663-024-03419-1) — secondary source guides and comparator assessments carrying Woolley–Elliott and legacy calorimetry/activity citations. Trace overlap before using their summary plots and curves.
+- [ ] [Lupis–Elliott (1966), Part I](https://doi.org/10.1016/0001-6160(66)90320-8) — Woolley–Elliott [21], method guide for Table VIII interaction coefficients. Check basis and derivative conventions for [Al–Fe](Al-Fe.md), [Cu–Fe](Cu-Fe.md) and Fe–Si; no new calorimetry.
 
 - [ ] [Vočadlo–Knight–Price–Wood (2002)](https://doi.org/10.1007/s002690100202) — [Wood §3.1](../Wood2004-cementite-volume.md#citation-and-overlap-audit), primary FeSi neutron series at 4–1173 K. Recover cryostat/furnace runs and their room-temperature offset; separate EOS parameters and late impurity peaks from FeSi observations.
 

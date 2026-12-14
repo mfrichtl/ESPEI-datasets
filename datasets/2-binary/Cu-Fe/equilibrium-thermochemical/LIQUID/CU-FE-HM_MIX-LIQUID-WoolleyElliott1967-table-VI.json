@@ -1,0 +1,20 @@
+{
+    "components": ["CU", "FE"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_CU": [0.06, 0.12, 0.15]},
+    "output": "HM_MIX",
+    "values": [[[2594.08, 4602.40, 5439.20]]],
+    "reference": "Woolley and Elliott (1967), Table VI, p. 1880, Fe-Cu block, rows 2-4",
+    "bibtex": "WoolleyElliott1967",
+    "disabled": true,
+    "comments": "Author-integrated apparent binary mixing enthalpy, based on run 102. About 0.5 wt pct Si was added to the Fe bath; residual dissolved Si and any Cu-Si calorimetric correction are not reported. The tabulation assumes pure liquid Cu and Fe at bath T and cannot be assigned to an assayed ternary composition.",
+    "source": {
+        "pdf_page": 9,
+        "kind": "integrated_from_solution_calorimetry",
+        "reference_phases": {"CU": "LIQUID", "FE": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Slightly above 1 atm as reported; 101325 Pa is nominal.",
+        "raw_units": "kcal per gram-atom of alloy",
+        "raw_values": [0.62, 1.10, 1.30]
+    }
+}

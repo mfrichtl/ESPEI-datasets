@@ -1,0 +1,19 @@
+{
+    "components": ["FE", "SI"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_SI": [0.10, 0.20, 0.30, 0.50]},
+    "output": "HM_MIX",
+    "values": [[[-12886.72, -24601.92, -33430.16, -37865.20]]],
+    "reference": "Woolley and Elliott (1967), Table VI, p. 1880, Fe-Si block, rows 2-4 and 6",
+    "bibtex": "WoolleyElliott1967",
+    "comments": "Author-integrated Si drop calorimetry (runs 100, 101 and 105), a single correlated series. Pure liquid Fe and Si at bath T, J/mol atoms. Rows 5 and 7 are separately archived: row 5 has an inconsistent printed composition, and row 7 lies beyond the plotted Si drops.",
+    "source": {
+        "pdf_page": 9,
+        "kind": "integrated_from_solution_calorimetry",
+        "reference_phases": {"FE": "LIQUID", "SI": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Slightly above 1 atm as reported; 101325 Pa is nominal.",
+        "raw_units": "kcal per gram-atom of alloy",
+        "raw_values": [-3.08, -5.88, -7.99, -9.05]
+    }
+}

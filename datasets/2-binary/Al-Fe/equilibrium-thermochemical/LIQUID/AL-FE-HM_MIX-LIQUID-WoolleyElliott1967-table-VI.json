@@ -1,0 +1,19 @@
+{
+    "components": ["AL", "FE"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_AL": [0.10, 0.20, 0.30, 0.35]},
+    "output": "HM_MIX",
+    "values": [[[-6108.64, -11506.00, -16024.72, -17865.68]]],
+    "reference": "Woolley and Elliott (1967), Table VI, p. 1880, Fe-Al block, rows 2-5",
+    "bibtex": "WoolleyElliott1967",
+    "comments": "Author-integrated Al drop calorimetry (runs 104 and 106), a single correlated series. Pure liquid Al and Fe at bath T, J/mol atoms. Do not combine with the partial molar data or Table V coefficients as independent targets.",
+    "source": {
+        "pdf_page": 9,
+        "kind": "integrated_from_solution_calorimetry",
+        "reference_phases": {"AL": "LIQUID", "FE": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Slightly above 1 atm as reported; 101325 Pa is nominal.",
+        "raw_units": "kcal per gram-atom of alloy",
+        "raw_values": [-1.46, -2.75, -3.83, -4.27]
+    }
+}

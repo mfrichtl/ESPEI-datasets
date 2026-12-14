@@ -1,0 +1,33 @@
+{
+    "components": ["CU", "FE"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_CU": [
+        0.0027, 0.0034, 0.0069, 0.0105, 0.0148, 0.0155, 0.0187, 0.0223, 0.0226, 0.0265, 0.0283, 0.0308,
+        0.0337, 0.0344, 0.0376, 0.0387, 0.0426, 0.0426, 0.0465, 0.0476, 0.0504, 0.0518, 0.0547, 0.0565,
+        0.0586, 0.0615, 0.0629, 0.0661, 0.0668, 0.0704, 0.0721, 0.0739, 0.0782, 0.0828, 0.0853, 0.0868,
+        0.0889, 0.0903, 0.0950, 0.0950, 0.0985, 0.1010, 0.1017, 0.1056, 0.1060, 0.1088, 0.1099, 0.1128,
+        0.1128, 0.1160, 0.1163, 0.1206, 0.1235, 0.1274, 0.1306, 0.1345, 0.1374, 0.1413, 0.1445, 0.1484
+    ]},
+    "output": "H_CU_PARTIAL_MIX",
+    "values": [[[
+        48100, 45800, 46300, 46800, 44700, 43100, 43200, 44900, 45800, 43200, 40400, 43100,
+        45600, 41000, 42800, 41000, 39200, 40600, 40400, 38200, 38600, 40400, 38900, 41000,
+        38900, 42600, 38300, 38000, 39400, 35400, 39800, 34800, 36500, 36200, 31900, 35500,
+        39800, 33900, 33600, 37400, 32400, 31000, 33300, 33100, 34800, 33400, 31600, 32400,
+        33600, 33000, 30900, 29700, 29400, 29100, 28800, 28100, 27200, 28100, 28400, 27300
+    ]]],
+    "reference": "Woolley and Elliott (1967), Fig. 5, p. 1878, Cu branch",
+    "bibtex": "WoolleyElliott1967",
+    "disabled": true,
+    "comments": "Digitized apparent partial molar enthalpy of Cu in the bath minus pure liquid Cu at bath T,P, in J/mol Cu. Custom output; bath received about 0.5 wt pct Si before the Cu drops, with no reported dissolved Si assay or heat correction. Run 102 overlaps Table VI; runs 99 and 102 are both held.",
+    "source": {
+        "pdf_page": 7,
+        "kind": "digitized_solute_drop",
+        "archive": "source-data/WoolleyElliott1967-drop-symbols.csv",
+        "archive_selection": {"figure": 5, "status": "read"},
+        "reference_phases": {"CU": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Slightly above 1 atm as reported; 101325 Pa is nominal.",
+        "raw_units": "kcal per gram-atom of solute"
+    }
+}

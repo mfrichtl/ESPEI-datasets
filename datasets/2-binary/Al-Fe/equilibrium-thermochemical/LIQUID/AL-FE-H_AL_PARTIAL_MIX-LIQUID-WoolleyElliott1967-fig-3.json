@@ -1,0 +1,31 @@
+{
+    "components": ["AL", "FE"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_AL": [
+        0.0144, 0.0354, 0.0563, 0.0616, 0.0773, 0.0996, 0.1284, 0.1310, 0.1467, 0.1638, 0.1677, 0.1834,
+        0.1939, 0.2017, 0.2162, 0.2227, 0.2502, 0.2594, 0.2738, 0.2869, 0.2948, 0.2961, 0.3079, 0.3183,
+        0.3341, 0.3511, 0.3629, 0.3786, 0.3943, 0.4061, 0.4192, 0.4297, 0.4467, 0.4585, 0.4677, 0.4795,
+        0.4873, 0.4978, 0.5135, 0.5227, 0.5319, 0.5345, 0.5424, 0.5633
+    ]},
+    "output": "H_AL_PARTIAL_MIX",
+    "values": [[[
+        -63400, -62900, -61100, -60800, -59600, -57700, -55900, -57100, -55400, -55700, -53700, -52800,
+        -52400, -51400, -50900, -50100, -47600, -46500, -46400, -46000, -43300, -45200, -43400, -42500,
+        -42500, -41900, -40300, -36500, -36200, -35100, -35100, -34700, -31600, -31200, -29400, -27800,
+        -26700, -25300, -24900, -24400, -23700, -24900, -23300, -25400
+    ]]],
+    "reference": "Woolley and Elliott (1967), Fig. 3, p. 1874, Al branch",
+    "bibtex": "WoolleyElliott1967",
+    "disabled": true,
+    "comments": "Digitized partial molar enthalpy of Al in homogeneous liquid minus pure liquid Al at bath T,P, in J/mol Al. Custom output; shares runs 104 and 106 with Table VI. Only assigned symbols on the Al branch.",
+    "source": {
+        "pdf_page": 3,
+        "kind": "digitized_solute_drop",
+        "archive": "source-data/WoolleyElliott1967-drop-symbols.csv",
+        "archive_selection": {"figure": 3, "status": "read"},
+        "reference_phases": {"AL": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Slightly above 1 atm as reported; 101325 Pa is nominal.",
+        "raw_units": "kcal per gram-atom of solute"
+    }
+}

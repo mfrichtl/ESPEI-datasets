@@ -1,0 +1,31 @@
+{
+    "components": ["FE", "SI"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_SI": [
+        0.0237, 0.0659, 0.0790, 0.1008, 0.1082, 0.1300, 0.1403, 0.1402, 0.1490, 0.1578, 0.1621, 0.1695,
+        0.1811, 0.2002, 0.2075, 0.2280, 0.2382, 0.2369, 0.2604, 0.2883, 0.3103, 0.3280, 0.3428, 0.3707,
+        0.3869, 0.3986, 0.4103, 0.4235, 0.4338, 0.4601, 0.4777, 0.4879, 0.5070, 0.5128, 0.5187, 0.5232,
+        0.5304, 0.5464, 0.5697, 0.5729, 0.5786, 0.5903
+    ]},
+    "output": "H_SI_PARTIAL_MIX",
+    "values": [[[
+        -130900, -129800, -127400, -126200, -124700, -123300, -119300, -121500, -120000, -117900, -118800, -116100,
+        -114600, -110100, -108900, -104000, -103500, -100400, -93800, -86200, -79300, -72600, -66900, -58400,
+        -54200, -51200, -47900, -44900, -43400, -37600, -34300, -31600, -27100, -26200, -24400, -22200,
+        -22900, -21100, -20200, -13500, -14400, -12900
+    ]]],
+    "reference": "Woolley and Elliott (1967), Fig. 6, p. 1878, Si branch",
+    "bibtex": "WoolleyElliott1967",
+    "disabled": true,
+    "comments": "Digitized partial molar enthalpy of Si in homogeneous liquid minus pure liquid Si at bath T,P, in J/mol Si. Custom output; shares runs 100, 101 and 105 with Table VI. Excludes merged or unassigned markers and the Fe/Si branch crossing. The last assigned Si marker is near 0.59, above the summary's stated upper limit of 0.58.",
+    "source": {
+        "pdf_page": 7,
+        "kind": "digitized_solute_drop",
+        "archive": "source-data/WoolleyElliott1967-drop-symbols.csv",
+        "archive_selection": {"figure": 6, "status": "read"},
+        "reference_phases": {"SI": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Slightly above 1 atm as reported; 101325 Pa is nominal.",
+        "raw_units": "kcal per gram-atom of solute"
+    }
+}

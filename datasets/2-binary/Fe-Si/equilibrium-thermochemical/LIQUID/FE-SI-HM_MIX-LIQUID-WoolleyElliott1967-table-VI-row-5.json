@@ -1,0 +1,20 @@
+{
+    "components": ["FE", "SI"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_SI": [0.60]},
+    "output": "HM_MIX",
+    "values": [[[-37865.20]]],
+    "reference": "Woolley and Elliott (1967), Table VI, p. 1880, Fe-Si block, row 5",
+    "bibtex": "WoolleyElliott1967",
+    "disabled": true,
+    "comments": "Printed x_Si is 0.60 but the integral and both partial enthalpies imply x_Si near 0.40. Retained as printed, without assigning a corrected composition. Pure liquid Fe and Si at bath T, J/mol atoms.",
+    "source": {
+        "pdf_page": 9,
+        "kind": "integrated_from_solution_calorimetry",
+        "reference_phases": {"FE": "LIQUID", "SI": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Slightly above 1 atm as reported; 101325 Pa is nominal.",
+        "raw_units": "kcal per gram-atom of alloy",
+        "raw_values": [-9.05]
+    }
+}

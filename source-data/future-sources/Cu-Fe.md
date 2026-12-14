@@ -1,13 +1,15 @@
 # Cu–Fe — source checklist
 
-- [ ] Wooley–Elliott (1967), *Trans. AIME* **239**, 1872–1883 — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [67Woo], primary liquid Cu-in-Fe solution calorimetry. Identify Cu runs and increment/reference conventions separately from [Al–Fe](Al-Fe.md) and [Fe–Si](Fe-Si.md).
+- [x] [Woolley–Elliott (1967), Table VI and calorimetry audit](../WoolleyElliott1967-liquid-mixing.md) — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [67Woo]. Three disabled apparent binary rows from run 102; includes a Si pre-addition ([Cu–Fe–Si](Cu-Fe-Si.md)). Run 99 cold/liquid drops are shown in Fig. 5 but not used in the published β reduction. See [Al–Fe](Al-Fe.md) and [Fe–Si](Fe-Si.md) for the other runs.
+- [x] [Woolley–Elliott (1967), Fig. 5](../WoolleyElliott1967-liquid-mixing.md#digitized-solute-drops) — 60 Cu-drop symbols archived from runs 99/102. Residual Si is unresolved for both runs; retain as comparison evidence only.
 
 ## Liquid thermodynamics
 
 - [ ] Frohberg–Weber (1964), *Arch. Eisenhüttenwes.* **35**, 877 — [Ogino](../Ogino1984-liquid-density.md) [35], potential primary density behind Fig. 5 and Table 4. Verify run states and pure-metal baselines.
 - [ ] [Watanabe–Saitō (1971)](https://doi.org/10.2320/jinstmet1952.35.6_554) — Ogino [36], primary bubble-pressure density. Recover Fe–Cu data before using the Fig. 5 excess volume; see [Co–Cu](Co-Cu.md), [Cu–Ni](Cu-Ni.md), and [Cu–Sn](Cu-Sn.md) for other binaries in the source.
 
-- [ ] [Morris–Zellars (1956)](https://doi.org/10.1007/BF03377824) — [Morris RI 6723 n. 8](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit), primary liquid activities and [unary Cu](Cu.md) vapor pressures. Recover original assay, temperature, measured species and activity standard state; the iron calorimetry report cites the furnace control and does not reproduce alloy results.
+- [ ] [Morris–Zellars (1956)](https://doi.org/10.1007/BF03377824) — [Morris RI 6723 n. 8](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit) and Woolley–Elliott [20], primary liquid activities and [unary Cu](Cu.md) vapor pressures. Recover original assay, temperature, measured species and activity standard state; Woolley–Elliott convert the 1550 °C result to 1600 °C using the same calorimetry and it is not independent.
+- [ ] Hultgren et al. (1963), *Selected Values of Thermodynamic Properties of Metals and Alloys* — Woolley–Elliott [7], secondary locator for Cu partitioning between liquid Fe and Pb or Ag. Recover the original measurements and their Pb–Cu/Ag–Cu calibration before evaluating those arms.
 
 ## Dilute diffusion and vacancies
 

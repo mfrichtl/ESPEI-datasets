@@ -1,0 +1,20 @@
+{
+    "components": ["FE", "SI"],
+    "phases": ["LIQUID"],
+    "conditions": {"P": 101325, "T": 1873.15, "X_SI": [0.60]},
+    "output": "HM_MIX",
+    "values": [[[-34141.44]]],
+    "reference": "Woolley and Elliott (1967), Table VI, p. 1880, Fe-Si block, row 7",
+    "bibtex": "WoolleyElliott1967",
+    "disabled": true,
+    "comments": "Authors' integral curve evaluated at x_Si = 0.60. The summary gives a measured upper limit of 0.58, the rightmost assigned Fig. 6 Si marker is near 0.59, and the abstract gives 0.6. Pure liquid Fe and Si at bath T, J/mol atoms.",
+    "source": {
+        "pdf_page": 9,
+        "kind": "integrated_from_solution_calorimetry",
+        "reference_phases": {"FE": "LIQUID", "SI": "LIQUID"},
+        "reference_temperature_K": 1873.15,
+        "pressure_note": "Slightly above 1 atm as reported; 101325 Pa is nominal.",
+        "raw_units": "kcal per gram-atom of alloy",
+        "raw_values": [-8.16]
+    }
+}
