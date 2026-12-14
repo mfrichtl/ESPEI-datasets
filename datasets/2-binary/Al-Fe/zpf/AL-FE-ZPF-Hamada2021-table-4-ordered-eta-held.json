@@ -1,0 +1,29 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE", "VA"],
+  "phases": ["AL2FE_AP19", "AL13FE4_MC102", "η′", "η″", "η‴", "ηₘ"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [573.15, 603.15, 523.15, 523.15, 603.15]},
+  "values": [
+    [["AL2FE_AP19", ["AL"], [0.6711]], ["η″", ["AL"], [0.7036]]],
+    [["η″", ["AL"], [0.7074]], ["ηₘ", ["AL"], [0.7085]]],
+    [["ηₘ", ["AL"], [0.7126]], ["η′", ["AL"], [0.7215]]],
+    [["η′", ["AL"], [0.7239]], ["η‴", ["AL"], [0.7298]]],
+    [["η‴", ["AL"], [0.7255]], ["AL13FE4_MC102", ["AL"], [0.7525]]]
+  ],
+  "bibtex": "HamadaHigashiNiitsuInui2021AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Hamada et al. (2021), Table 4, ordered-eta EDS tie lines",
+  "comments": "Disabled pending a model for each distinct ordered variant. The Greek labels are verbatim phase designations in source notation, not LC-steels model IDs or aliases of parent eta.",
+  "source": {
+    "doi": "10.1080/14686996.2021.1915691",
+    "snapshot_sha256": "e2956bfeefb03897de0fdd822c723f4395986e8851625feff4668feb6638e6ee",
+    "locator": "Accepted manuscript Table 4, p. 25 (PDF p. 26); published Table 4 and §3.3.",
+    "audit": "source-data/Hamada2021-Al-Fe.md#eds-tie-lines",
+    "raw_table": "source-data/Hamada2021-table-4.csv",
+    "table_4_data_rows": [1, 4, 5, 6, 8],
+    "units_and_conversion": "Reported phase at.% Al divided by 100; annealing °C plus 273.15. Nominal alloy composition is separate.",
+    "pressure": "Nominal 101325 Pa; absolute pressure of the Ar-backfilled anneals was not reported."
+  }
+}

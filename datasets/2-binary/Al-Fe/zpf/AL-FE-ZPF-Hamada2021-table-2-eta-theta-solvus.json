@@ -1,0 +1,33 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["AL5FE2_OC24", "AL13FE4_MC102"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1408.15, 1383.15, 1360.15, 1326.15, 1300.15, 1265.15, 1214.15, 1173.15]},
+  "values": [
+    [["AL5FE2_OC24", ["AL"], [0.714]], ["AL13FE4_MC102", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.715]], ["AL13FE4_MC102", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.716]], ["AL13FE4_MC102", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.718]], ["AL13FE4_MC102", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.720]], ["AL13FE4_MC102", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.722]], ["AL13FE4_MC102", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.724]], ["AL13FE4_MC102", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.726]], ["AL13FE4_MC102", ["AL"], [null]]]
+  ],
+  "bibtex": "HamadaHigashiNiitsuInui2021AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Hamada et al. (2021), Table 2, eta → eta + theta on heating",
+  "comments": "Endothermic solvus events assigned in §3.1 and plotted as squares in Fig. 2(b); the nominal bulk composition is the limiting eta composition. Incipient theta was not assayed.",
+  "source": {
+    "doi": "10.1080/14686996.2021.1915691",
+    "snapshot_sha256": "e2956bfeefb03897de0fdd822c723f4395986e8851625feff4668feb6638e6ee",
+    "locator": "Accepted manuscript Table 2, pp. 21–23 (PDF pp. 22–24); published Table 2, §3.1 and Figs. 2(b), 3(b).",
+    "audit": "source-data/Hamada2021-Al-Fe.md#dsc-boundaries-and-held-events",
+    "raw_table": "source-data/Hamada2021-table-2.csv",
+    "table_2_data_rows": [14, 19, 23, 27, 32, 37, 42, 47],
+    "temperature_selection": "single reported temperature",
+    "units_and_conversion": "Nominal at.% Al divided by 100; DSC °C plus 273.15.",
+    "heating_rate_K_per_min": 10,
+    "pressure": "Nominal 101325 Pa for DSC under flowing Ar; absolute pressure not reported."
+  }
+}

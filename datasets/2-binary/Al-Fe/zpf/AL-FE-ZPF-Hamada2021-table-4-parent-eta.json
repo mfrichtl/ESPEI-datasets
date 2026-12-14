@@ -1,0 +1,26 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1073.15, 1073.15, 1273.15]},
+  "values": [
+    [["AL2FE_AP19", ["AL"], [0.6659]], ["AL5FE2_OC24", ["AL"], [0.7027]]],
+    [["AL5FE2_OC24", ["AL"], [0.7220]], ["AL13FE4_MC102", ["AL"], [0.7521]]],
+    [["AL5FE2_OC24", ["AL"], [0.7232]], ["AL13FE4_MC102", ["AL"], [0.7449]]]
+  ],
+  "bibtex": "HamadaHigashiNiitsuInui2021AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Hamada et al. (2021), Table 4, parent-eta SEM-EDS tie lines",
+  "comments": "Bulk phase compositions measured after water quenching from the anneal. Quenching can induce partial ordering within eta; the measured phase compositions are assigned to the annealing temperature as in the source.",
+  "source": {
+    "doi": "10.1080/14686996.2021.1915691",
+    "snapshot_sha256": "e2956bfeefb03897de0fdd822c723f4395986e8851625feff4668feb6638e6ee",
+    "locator": "Accepted manuscript Table 4, p. 25 (PDF p. 26); published Table 4 and §3.3.",
+    "audit": "source-data/Hamada2021-Al-Fe.md#eds-tie-lines",
+    "raw_table": "source-data/Hamada2021-table-4.csv",
+    "table_4_data_rows": [2, 10, 11],
+    "units_and_conversion": "Reported phase at.% Al divided by 100; annealing °C plus 273.15. Nominal alloy composition is separate.",
+    "pressure": "Nominal 101325 Pa; absolute pressure of the Ar-backfilled anneals was not reported."
+  }
+}

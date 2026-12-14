@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE", "VA"],
+  "phases": ["AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102", "η‴"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1273.15, 523.15, 773.15]},
+  "values": [
+    [["AL2FE_AP19", ["AL"], [0.6600]], ["AL5FE2_OC24", ["AL"], [0.6886]]],
+    [["η‴", ["AL"], [0.7269]], ["AL13FE4_MC102", ["AL"], [0.7540]]],
+    [["AL5FE2_OC24", ["AL"], [0.7315]], ["AL13FE4_MC102", ["AL"], [0.7610]]]
+  ],
+  "bibtex": "HamadaHigashiNiitsuInui2021AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Hamada et al. (2021), Table 4, qualified SEM-EDS rows",
+  "comments": "Archive of the two assayed endpoints in each row. The 250 °C row includes possible η′ with no assay; it does not establish two- or three-phase equilibrium. The endpoints at 1000 °C (nominal 69.0 at.% Al) and 500 °C (nominal 73.0 at.% Al) do not bracket the nominal bulk composition. The source gives no independent bulk assay or error bounds to resolve these discrepancies.",
+  "source": {
+    "doi": "10.1080/14686996.2021.1915691",
+    "snapshot_sha256": "e2956bfeefb03897de0fdd822c723f4395986e8851625feff4668feb6638e6ee",
+    "locator": "Accepted manuscript Table 4, p. 25 (PDF p. 26); published Table 4 and Fig. 2(b).",
+    "audit": "source-data/Hamada2021-Al-Fe.md#eds-tie-lines",
+    "raw_table": "source-data/Hamada2021-table-4.csv",
+    "table_4_data_rows": [3, 7, 9],
+    "unassayed_possible_phase_in_row_7": "η′",
+    "units_and_conversion": "Reported phase at.% Al divided by 100; annealing °C plus 273.15. Nominal alloy composition is separate.",
+    "pressure": "Nominal 101325 Pa; absolute pressure of the Ar-backfilled anneals was not reported."
+  }
+}

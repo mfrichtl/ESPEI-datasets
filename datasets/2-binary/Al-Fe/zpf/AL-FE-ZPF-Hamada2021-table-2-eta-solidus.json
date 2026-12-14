@@ -1,0 +1,30 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["AL5FE2_OC24", "LIQUID"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1425.15, 1423.15, 1420.15, 1419.15, 1423.15]},
+  "values": [
+    [["AL5FE2_OC24", ["AL"], [0.700]], ["LIQUID", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.704]], ["LIQUID", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.708]], ["LIQUID", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.710]], ["LIQUID", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.712]], ["LIQUID", ["AL"], [null]]]
+  ],
+  "bibtex": "HamadaHigashiNiitsuInui2021AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "reference": "Hamada et al. (2021), Table 2, eta solidus on heating",
+  "comments": "Lower temperature of each listed eta melting interval where the assigned start is single-phase eta with no preceding theta solvus reported for that specimen. Nominal bulk Al is the composition of the disappearing single phase; incipient liquid was not assayed.",
+  "source": {
+    "doi": "10.1080/14686996.2021.1915691",
+    "snapshot_sha256": "e2956bfeefb03897de0fdd822c723f4395986e8851625feff4668feb6638e6ee",
+    "locator": "Accepted manuscript Table 2, p. 21 (PDF p. 22); published Table 2 and Fig. 2(b).",
+    "audit": "source-data/Hamada2021-Al-Fe.md#dsc-boundaries-and-held-events",
+    "raw_table": "source-data/Hamada2021-table-2.csv",
+    "table_2_data_rows": [2, 4, 7, 10, 12],
+    "temperature_selection": "lower interval endpoint",
+    "units_and_conversion": "Nominal at.% Al divided by 100; DSC °C plus 273.15.",
+    "heating_rate_K_per_min": 10,
+    "pressure": "Nominal 101325 Pa for DSC under flowing Ar; absolute pressure not reported."
+  }
+}

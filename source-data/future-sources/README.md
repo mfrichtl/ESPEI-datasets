@@ -32,6 +32,7 @@ cross-link the queues and track only the relevant scope in each.
 - [Al–Fe–Ni](Al-Fe-Ni.md)
 - [Al–Fe–O](Al-Fe-O.md)
 - [Al–Fe–Si](Al-Fe-Si.md)
+- [Al–Fe–Zn](Al-Fe-Zn.md)
 - [Al–Fe–Zr](Al-Fe-Zr.md)
 - [Al–Mg](Al-Mg.md)
 - [Al–Mg–Zn](Al-Mg-Zn.md)
