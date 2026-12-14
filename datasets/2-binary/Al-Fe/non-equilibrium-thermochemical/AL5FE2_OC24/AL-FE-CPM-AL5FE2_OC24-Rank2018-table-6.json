@@ -1,0 +1,43 @@
+{
+    "components": ["AL", "FE"],
+    "phases": ["AL5FE2_OC24"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [5, 2],
+        "sublattice_configurations": [["AL", "FE"]]
+    },
+    "conditions": {"P": 101325, "T": [
+        643, 663, 683, 703, 723, 743, 763, 783, 803, 823,
+        843, 863, 883, 903, 923, 943, 963, 983, 1003, 1023,
+        1043, 1063, 1083, 1103, 1123, 1143, 1163, 1183, 1203, 1223,
+        1243, 1263, 1283, 1303, 1323, 1343, 1363, 1370
+    ]},
+    "output": "CPM",
+    "values": [[
+        [27.21], [27.34], [27.49], [27.63], [27.75], [27.92], [28.05], [27.98], [28.24], [28.44],
+        [28.52], [28.63], [28.74], [28.83], [29.04], [29.12], [29.25], [29.28], [29.39], [29.56],
+        [29.67], [29.76], [29.94], [29.92], [30.13], [30.13], [30.18], [30.49], [30.40], [30.68],
+        [30.83], [30.99], [31.60], [31.83], [32.31], [32.71], [33.20], [33.30]
+    ]],
+    "reference": "Rank et al. (2018), Table 6, Al5Fe2 above the ordering anomaly",
+    "bibtex": "RankEtAl2018AlFe",
+    "comments": "Direct Cp input: pooled DSC averages for alloys #3 and #4 above the ordering window, assigned to disordered parent eta. Parent-phase Cp is not established by the held lower-temperature series.",
+    "source": {
+        "kind": "primary_dsc_averages",
+        "phase_as_reported": "Al5Fe2",
+        "specimen_ids": [3, 4],
+        "audit": "source-data/Rank2018-Al-Fe.md",
+        "transcription": "source-data/Rank2018-table-6.csv",
+        "specimen_assays": "source-data/Rank2018-table-3.csv",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "configuration_basis": "Nominal CEF comparison endmember only; no unique bulk composition or measured site fractions for the pooled averages.",
+        "uncertainty_coverage_factor": 2,
+        "expanded_uncertainty_J_per_mol_atoms_K": [
+            0.60, 0.60, 0.60, 0.64, 0.63, 0.64, 0.69, 0.45, 0.58, 0.59,
+            0.39, 0.33, 0.31, 0.24, 0.41, 0.28, 0.32, 0.37, 0.38, 0.25,
+            0.14, 0.11, 0.12, 0.15, 0.16, 0.06, 0.36, 0.13, 0.92, 0.45,
+            0.82, 0.91, null, null, null, null, null, null
+        ]
+    }
+}

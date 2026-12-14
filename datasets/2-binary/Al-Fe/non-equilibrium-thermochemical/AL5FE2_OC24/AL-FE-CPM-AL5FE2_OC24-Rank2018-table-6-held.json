@@ -1,0 +1,38 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": ["AL5FE2_OC24"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [5, 2],
+        "sublattice_configurations": [["AL", "FE"]]
+    },
+    "conditions": {"P": 101325, "T": [
+        223, 243, 263, 283, 303, 323, 343, 363, 383, 403,
+        423, 443, 463, 483, 503, 523, 543, 563, 583, 603, 623
+    ]},
+    "output": "CPM",
+    "values": [[
+        [20.14], [21.01], [21.77], [22.42], [22.87], [23.31], [23.71], [24.06], [24.36], [24.60],
+        [24.71], [24.99], [25.24], [25.41], [25.75], [26.12], [26.50], [26.80], [26.89], [26.92], [27.07]
+    ]],
+    "reference": "Rank et al. (2018), Table 6, Al5Fe2 through 623 K",
+    "bibtex": "RankEtAl2018AlFe",
+    "comments": "Held: through 503 K the pooled scans may include partial low-temperature order; from 523 through 623 K the authors omitted the order-disorder window from their fit. The phase tag indexes the reported eta family and does not assign the held rows to disordered eta or to any specific ordered phase.",
+    "source": {
+        "kind": "primary_dsc_averages",
+        "phase_as_reported": "Al5Fe2",
+        "specimen_ids": [3, 4],
+        "audit": "source-data/Rank2018-Al-Fe.md",
+        "transcription": "source-data/Rank2018-table-6.csv",
+        "specimen_assays": "source-data/Rank2018-table-3.csv",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "configuration_basis": "Nominal parent CEF index only; neither phase state nor site fractions are resolved in the pooled averages.",
+        "uncertainty_coverage_factor": 2,
+        "expanded_uncertainty_J_per_mol_atoms_K": [
+            0.71, 0.55, 0.48, 0.45, 0.38, 0.43, 0.33, 0.35, 0.28, 0.33,
+            0.40, 0.41, 0.43, 0.36, 0.38, 0.44, 0.44, 0.48, 0.72, 0.57, 0.54
+        ]
+    }
+}

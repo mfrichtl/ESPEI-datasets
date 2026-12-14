@@ -1,0 +1,49 @@
+{
+    "components": ["AL", "FE"],
+    "phases": ["AL13FE4_MC102"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [13, 4],
+        "sublattice_configurations": [["AL", "FE"]]
+    },
+    "conditions": {"P": 101325, "T": [
+        223, 243, 263, 283, 303, 323, 343, 363, 383, 403,
+        423, 443, 463, 483, 503, 523, 543, 563, 583, 603,
+        623, 643, 663, 683, 703, 723, 743, 763, 783, 803,
+        823, 843, 863, 883, 903, 923, 943, 963, 983, 1003,
+        1023, 1043, 1063, 1083, 1103, 1123, 1143, 1163, 1183, 1203,
+        1223, 1243, 1263, 1283, 1303, 1323, 1343, 1363, 1370
+    ]},
+    "output": "CPM",
+    "values": [[
+        [20.47], [21.11], [21.70], [22.30], [22.74], [23.15], [23.51], [23.82], [24.09], [24.31],
+        [24.63], [24.83], [25.03], [25.22], [25.37], [25.50], [25.65], [25.80], [25.96], [26.11],
+        [26.25], [26.36], [26.52], [26.67], [26.81], [26.96], [27.11], [27.23], [27.15], [27.36],
+        [27.53], [27.64], [27.77], [27.86], [28.01], [28.10], [28.25], [28.35], [28.63], [28.64],
+        [28.78], [28.89], [29.14], [29.35], [29.45], [29.58], [29.84], [30.03], [30.08], [30.29],
+        [30.41], [30.61], [30.80], [31.14], [31.24], [31.52], [31.75], [32.12], [32.29]
+    ]],
+    "reference": "Rank et al. (2018), Table 6, Al13Fe4",
+    "bibtex": "RankEtAl2018AlFe",
+    "comments": "Direct Cp input: pooled DSC averages for alloys #5 and #6. Alloy #5 picked up oxygen and nitrogen during annealing; XRD did not identify oxide or nitride peaks. Individual specimen contributions cannot be separated from Table 6.",
+    "source": {
+        "kind": "primary_dsc_averages",
+        "phase_as_reported": "Al13Fe4",
+        "specimen_ids": [5, 6],
+        "audit": "source-data/Rank2018-Al-Fe.md",
+        "transcription": "source-data/Rank2018-table-6.csv",
+        "specimen_assays": "source-data/Rank2018-table-3.csv",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "configuration_basis": "Nominal CEF comparison endmember only; no unique bulk composition or measured site fractions for the pooled averages.",
+        "uncertainty_coverage_factor": 2,
+        "expanded_uncertainty_J_per_mol_atoms_K": [
+            0.40, 0.31, 0.52, 0.52, 0.65, 0.63, 0.57, 0.64, 0.59, 0.57,
+            0.55, 0.59, 0.51, 0.52, 0.55, 0.56, 0.57, 0.58, 0.59, 0.56,
+            0.57, 0.58, 0.58, 0.57, 0.55, 0.58, 0.58, 0.64, 0.76, 0.74,
+            0.87, 0.82, 0.78, 0.76, 0.76, 0.80, 0.81, 0.86, 0.75, 0.91,
+            0.90, 1.07, 0.69, 0.43, 0.64, 0.55, 0.25, 0.17, 0.35, 0.16,
+            0.11, 0.01, 0.27, null, null, null, null, null, null
+        ]
+    }
+}
