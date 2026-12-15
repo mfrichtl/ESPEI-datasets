@@ -1,0 +1,33 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["AL5FE2_OC24"],
+  "output": "HM_FORM_SPECIMEN",
+  "conditions": {"T": 300, "P": -1, "X_AL": [0.71]},
+  "values": [[[-30500]]],
+  "bibtex": "GasiorDebskiMoser2012AlFe",
+  "reference": "Gąsior, Dębski and Moser (2012), Table 6, Al5Fe2 specimen mean",
+  "comments": "Archived formation enthalpy of the dropped specimen. The parent η lattice was identified, but the furnace-cooled alloy's 300 K ordering state, bulk composition and complete calorimetric reduction are unresolved.",
+  "source": {
+    "doi": "10.1016/j.intermet.2012.02.001",
+    "snapshot_sha256": "63ea7da47621b852efccb14210e3f7a0c290650750887842ec451d7cfe734284",
+    "locator": "Printed pp. 102–103 (PDF pp. 4–5), Tables 2, 4, 6 and Table 7 composition label; Eq. 1, printed pp. 100, 102 (PDF pp. 2, 4).",
+    "audit": "source-data/Gasior2012-Al-Fe.md",
+    "transcription": "source-data/Gasior2012-tables-5-6.csv",
+    "specimen_assays": "source-data/Gasior2012-tables-2-3.csv",
+    "phase_as_reported": "Al5Fe2",
+    "composition": "X_AL is the rounded specimen label from Table 7 (Al0.71Fe0.29); no measured bulk drop composition or site fractions are reported.",
+    "pressure": "Unreported; P = -1 is an archival index.",
+    "basis": "Per mole of specimen atoms. The Table 6 formation mean is in kJ/mol atoms; multiplying by 1000 gives the stored J/mol atoms.",
+    "reference_convention": "Pure FCC_A1 Al(s) and BCC_A2 Fe(s) at the 300 K drop temperature.",
+    "bath": {"solvent": "liquid Al", "T_K": 1271, "reported_plus_minus_K": 2},
+    "Fe_limiting_solution_as_cited": {"bibtex": "GasiorMoserDebski2009FeNi", "bath_T_K": 1273, "kJ_per_mol_Fe": -120},
+    "sample_numbers": [1, 2, 3, 4, 5, 6],
+    "dissolution_heat_effect_kJ_per_mol_atoms": [38.5, 40.0, 35.5, 36.8, 38.9, 39.1],
+    "formation_enthalpy_kJ_per_mol_atoms": [-30.9, -32.3, -27.8, -29.1, -31.2, -31.4],
+    "reported_dissolution_mean_kJ_per_mol_atoms": 38.1,
+    "reported_dissolution_SD_kJ_per_mol_atoms": 1.7,
+    "reported_formation_mean_kJ_per_mol_atoms": -30.5,
+    "reported_formation_SD_kJ_per_mol_atoms": 1.7
+  }
+}

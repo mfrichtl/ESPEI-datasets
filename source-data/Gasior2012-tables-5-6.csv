@@ -1,0 +1,16 @@
+table,specimen_as_printed,T_K,sample_or_statistic,dissolution_heat_effect_kJ_per_mol_atoms,formation_enthalpy_kJ_per_mol_atoms
+5,Al2Fe,298,1,32.0,-29.9
+5,Al2Fe,298,2,30.5,-28.5
+5,Al2Fe,298,3,29.6,-27.6
+5,Al2Fe,298,4,26.9,-24.8
+5,Al2Fe,298,5,30.2,-28.2
+5,Al2Fe,298,Average value,29.8,-27.8
+5,Al2Fe,298,Standard deviation,1.9,1.9
+6,Al5Fe2,300,1,38.5,-30.9
+6,Al5Fe2,300,2,40.0,-32.3
+6,Al5Fe2,300,3,35.5,-27.8
+6,Al5Fe2,300,4,36.8,-29.1
+6,Al5Fe2,300,5,38.9,-31.2
+6,Al5Fe2,300,6,39.1,-31.4
+6,Al5Fe2,300,Average value,38.1,-30.5
+6,Al5Fe2,300,Standard deviation,1.7,1.7
