@@ -1,0 +1,35 @@
+{
+    "components": ["AL", "FE"],
+    "phases": ["AL5FE2_OC24"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [5, 2],
+        "sublattice_configurations": [["AL", "FE"]]
+    },
+    "conditions": {"P": 101325, "T": [
+        1080, 1110, 1165, 1175, 1185, 1200, 1225, 1270,
+        1315, 1325, 1350, 1360, 1370, 1385, 1390
+    ]},
+    "output": "CPM",
+    "values": [[
+        [30.37], [30.56], [30.95], [30.8], [30.81], [31.0], [31.19], [31.71],
+        [32.43], [32.6], [33.12], [33.28], [33.52], [33.88], [34.06]
+    ]],
+    "reference": "Zienert, Leineweber & Fabrichnaya (2017), Table A.6, HT-η above 1073 K",
+    "bibtex": "ZienertLeineweberFabrichnaya2017AlFe",
+    "comments": "Direct Cp input for the disordered η parent. Extension beyond the 2016 paper's reported window; the common specimen does not constitute an independent specimen replicate.",
+    "source": {
+        "table": "A.6",
+        "printed_page": 857,
+        "pdf_page": 10,
+        "phase_as_reported": "HT-η (Fe2Al5)",
+        "nominal_al_at_pct": 71.7,
+        "configuration_basis": "AL:FE is the nominal model target (5/7 Al), not the specimen composition or a measured occupancy.",
+        "audit": "source-data/Zienert2017-Al-Fe.md",
+        "transcription": "source-data/Zienert2017-tables-A2-A7.csv",
+        "snapshot_sha256": "903fe03c4f0907aae1c725b44771618ed9110ac0c2517e7c7ddd90203859f3bf",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "row_uncertainty": null
+    }
+}

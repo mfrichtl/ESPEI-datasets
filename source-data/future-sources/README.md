@@ -194,6 +194,7 @@ cross-link the queues and track only the relevant scope in each.
 - [Ni (unary nickel)](Ni.md)
 - [Ni–Sb](Ni-Sb.md)
 - [Ni–Ti](Ni-Ti.md)
+- [O–P–Pu](O-P-Pu.md)
 - [O–Si](O-Si.md)
 - [O–Zr](O-Zr.md)
 - [Os (unary osmium)](Os.md)

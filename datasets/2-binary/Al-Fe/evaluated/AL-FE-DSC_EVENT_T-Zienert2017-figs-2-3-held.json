@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "output": "DSC_EVENT_T",
+    "conditions": {"P": 101325, "T": [1456, 1555, 556, 519, 837, 1028], "X_AL": [-1]},
+    "values": [[[1456], [1555], [556], [519], [837], [1028]]],
+    "reference": "Zienert, Leineweber & Fabrichnaya (2017), §3.1 and Figs. 2–3",
+    "bibtex": "ZienertLeineweberFabrichnaya2017AlFe",
+    "comments": "Fig. 2 reports B2→A2 heating signals, distinct from the tabulated Cp maxima. Fig. 3 reports weak exotherms with unresolved assignments. These are specimen signal temperatures; there are no measured phase compositions for ZPF endpoints.",
+    "source": {
+        "locators": ["Fig. 2", "Fig. 2", "Fig. 3(a)", "Fig. 3(a)", "Fig. 3(b)", "Fig. 3(b)"],
+        "printed_pages": [850, 850, 851, 851, 851, 851],
+        "pdf_pages": [3, 3, 4, 4, 4, 4],
+        "event_kind": ["endotherm", "endotherm", "exotherm", "exotherm", "exotherm", "exotherm"],
+        "authors_assignment": ["B2→A2", "B2→A2", null, null, null, null],
+        "audit": "source-data/Zienert2017-Al-Fe.md",
+        "snapshot_sha256": "903fe03c4f0907aae1c725b44771618ed9110ac0c2517e7c7ddd90203859f3bf",
+        "raw_units": "K",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "nominal_specimen_X_AL": [0.35, 0.40, 0.35, 0.40, 0.45, 0.45],
+        "composition_basis": "Nominal bulk specimen atomic fractions in row order; X_AL = -1 in conditions is a loader index only.",
+        "row_uncertainty": null
+    }
+}

@@ -1,5 +1,7 @@
 # O–Zr — source checklist
 
+- [ ] [Moriya–Navrotsky (2006)](https://doi.org/10.1016/j.jct.2005.05.002) — [Zienert et al. (2017)](../Zienert2017-Al-Fe.md) [29], primary zirconia drop calorimetry and transition energetics cited as a high-temperature calorimetry precedent. Recover direct enthalpies, reference phase and temperature, and separate derived Cp and transition properties.
+
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [ ] [Lu et al. atmospheric assessment](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 30, hcp specimen impurity effect: secondary guide. Any unary estimates already archived do not supply the parent alloy data.

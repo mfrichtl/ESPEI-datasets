@@ -1,5 +1,8 @@
 # Al–Fe–Si — source checklist
 
+- [ ] [Taylor (2004)](https://www.researchgate.net/publication/43457790_The_effect_of_iron_in_Al-Si_casting_alloys) — [Zienert et al. (2017)](../Zienert2017-Al-Fe.md) [1], secondary review of Fe-bearing phases in Al–Si castings. Trace original phase and solidification observations and separate multicomponent alloy conditions.
+- [ ] [Amirkhanyan et al. (2014)](https://doi.org/10.1016/j.jallcom.2014.01.234) — Zienert (2017) [36], τ₄ DFT thermochemistry comparison. Separate calculated Cp and the elemental additivity comparison from any measured Cp. See [Al–Fe–Mg–Si](Al-Fe-Mg-Si.md) for the A356 lead cited separately in [2].
+
 - [ ] [Cheng & Wang (2011)](https://doi.org/10.1016/j.intermet.2011.05.013) — [Becker–Leineweber](../BeckerLeineweber2018-Al-Fe.md) [20], primary phase assignments in aluminide layers with added Si. Check local chemistry for ternary phase identification; the mild-steel specimens are tracked in [Al–C–Fe–Si](Al-C-Fe-Si.md).
 
 - [ ] [Du et al. (2008)](https://doi.org/10.1016/j.intermet.2008.01.003) — [Han et al.](../Han2016-Al-Fe.md) [16], [Li et al.](../Li2016-Al-Fe.md) [31], and [Gąsior et al.](../Gasior2012-Al-Fe.md) [31], primary ternary experiments and a CALPHAD assessment. Recover original ternary rows, separating reused evidence and the [Al–Fe](Al-Fe.md) edge model used in Li Table 3.

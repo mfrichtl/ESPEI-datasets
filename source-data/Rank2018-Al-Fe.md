@@ -102,11 +102,12 @@ record did not yield a supplement; no run-level files were recovered.
 
 The [Al–Fe checklist](future-sources/Al-Fe.md) tracks:
 
-- Table 2 and Figs. 5–8: `ZienertLeineweberFabrichnaya2017AlFe` [26]
-  is the next independent ζ Cp lead. The publisher preview gives methods
-  and scope but the full original ζ scans and specimens were not recovered.
-  Compare the original before counting the Rank overlays. Check overlap
-  with `ZienertEtAl2016AlFe` [29], especially for η.
+- Table 2 and Figs. 5–8: [Zienert et al. (2017)](Zienert2017-Al-Fe.md) [26]
+  now has verified appendix averages. Compare ζ and θ as independent
+  specimen curves with η inclusions; the full paper does not tabulate
+  individual scans. For η, 15 extension points above 1073 K are enabled
+  and eight lower points are held pending a scan crosswalk with
+  `ZienertEtAl2016AlFe` [29]. Rank’s overlays reuse those sources.
 - `ChiEtAl2010AlFe` [28] has low-temperature PPMS and magnetic data.
   `TobitaEtAl2015AlFe` [27] is a thermoelectric comparison: verify the
   Cp method in the original Japanese paper and check the related English

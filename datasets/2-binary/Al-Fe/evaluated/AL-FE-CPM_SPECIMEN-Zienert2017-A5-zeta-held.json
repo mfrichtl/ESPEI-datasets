@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "output": "CPM_SPECIMEN",
+    "conditions": {"P": 101325, "X_AL": [0.671], "T": [
+        120, 130, 140, 150, 160, 170, 180, 195, 210, 230, 245, 270,
+        300, 335, 345, 380, 405, 430, 440, 450, 495, 510, 525, 550,
+        580, 590, 620, 630, 645, 655, 670, 680, 700, 710, 720, 740,
+        760, 770, 780, 790, 810, 820, 870, 915, 955, 965, 1020, 1045,
+        1055, 1070, 1080, 1115, 1130, 1140, 1150, 1170, 1180, 1195, 1220, 1275,
+        1290, 1310, 1320, 1330, 1350, 1370, 1385, 1405, 1410
+    ]},
+    "values": [[
+        [13.38], [14.52], [15.54], [16.45], [17.28], [17.99], [18.66], [19.53], [20.27], [21.15], [21.71], [22.45],
+        [23.18], [23.83], [23.84], [24.3], [24.59], [24.88], [25.08], [25.11], [25.49], [25.67], [25.79], [26.02],
+        [26.31], [26.36], [26.67], [26.58], [26.67], [26.75], [26.85], [26.87], [27.24], [27.36], [27.54], [27.65],
+        [27.78], [27.84], [27.96], [28.05], [28.2], [28.12], [28.49], [28.86], [29.17], [29.29], [29.83], [30.08],
+        [30.09], [30.28], [30.45], [30.84], [31.02], [31.06], [31.22], [31.52], [31.59], [31.91], [32.34], [33.56],
+        [34.01], [34.48], [34.48], [34.67], [35.54], [36.69], [37.72], [39.57], [40.17]
+    ]],
+    "reference": "Zienert, Leineweber & Fabrichnaya (2017), Table A.5, ζ-rich specimen",
+    "bibtex": "ZienertLeineweberFabrichnaya2017AlFe",
+    "comments": "Bulk specimen averages with η inclusions. The estimated inclusion correction was used in the authors' fit; no separate corrected experimental series or scan-specific phase fractions are reported.",
+    "source": {
+        "table": "A.5",
+        "printed_page": 857,
+        "pdf_page": 10,
+        "phase_as_reported": "ζ (FeAl2)",
+        "nominal_al_at_pct": 67.1,
+        "specimen_characterization": {
+            "locator": "Fig. 5(a), p. 853 (PDF p. 6) and §3.3, p. 852 (PDF p. 5)",
+            "state": "After Cp measurements; volume fractions estimated by greyscale analysis of the micrograph.",
+            "phase_ids": ["AL2FE_AP19", "AL5FE2_OC24"],
+            "reported_volume_pct": [90.4, 9.6],
+            "reported_atomic_pct_eta": 13.3
+        },
+        "audit": "source-data/Zienert2017-Al-Fe.md",
+        "transcription": "source-data/Zienert2017-tables-A2-A7.csv",
+        "snapshot_sha256": "903fe03c4f0907aae1c725b44771618ed9110ac0c2517e7c7ddd90203859f3bf",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "row_uncertainty": null
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "output": "CPM_SPECIMEN",
+    "conditions": {"P": 101325, "X_AL": [0.745], "T": [
+        120, 130, 140, 150, 160, 170, 180, 195, 225,
+        245, 275, 305, 340, 390, 430, 440, 450, 530,
+        540, 570, 580, 595, 605, 615, 675, 685, 740,
+        805, 815, 870, 880, 925, 935, 975, 1045, 1055,
+        1070, 1080, 1115, 1135, 1155, 1180, 1190, 1230, 1275,
+        1295, 1320, 1330, 1355, 1375, 1390
+    ]},
+    "values": [[
+        [12.9], [14.1], [15.17], [16.13], [16.97], [17.7], [18.35], [19.17], [20.58],
+        [21.29], [22.21], [22.93], [23.58], [24.31], [24.79], [25.02], [25.22], [25.94],
+        [25.88], [26.19], [26.09], [26.3], [26.31], [26.36], [26.89], [26.76], [27.15],
+        [27.5], [27.39], [27.71], [27.64], [27.84], [27.84], [28.16], [28.61], [28.77],
+        [28.89], [29.07], [29.37], [29.56], [29.71], [29.86], [29.92], [30.3], [30.88],
+        [31.06], [31.5], [31.59], [32.12], [32.46], [32.9]
+    ]],
+    "reference": "Zienert, Leineweber & Fabrichnaya (2017), Table A.7, θ-rich specimen",
+    "bibtex": "ZienertLeineweberFabrichnaya2017AlFe",
+    "comments": "Bulk specimen averages. The θ specimen contains η after annealing; the nominal 74.5 at.% Al label and local phase fractions do not establish the phase compositions or fractions during the Cp scans.",
+    "source": {
+        "table": "A.7",
+        "printed_page": 857,
+        "pdf_page": 10,
+        "phase_as_reported": "θ (Fe4Al13)",
+        "nominal_al_at_pct": 74.5,
+        "specimen_characterization": {
+            "locator": "Fig. 5(c), p. 853 (PDF p. 6) and §3.3, p. 852 (PDF p. 5)",
+            "state": "After annealing at 918 K; volume fractions estimated by EBSD mapping.",
+            "phase_ids": ["AL13FE4_MC102", "AL5FE2_OC24"],
+            "reported_volume_pct": [98.3, 1.7],
+            "reported_atomic_pct_eta": 1.8
+        },
+        "audit": "source-data/Zienert2017-Al-Fe.md",
+        "transcription": "source-data/Zienert2017-tables-A2-A7.csv",
+        "snapshot_sha256": "903fe03c4f0907aae1c725b44771618ed9110ac0c2517e7c7ddd90203859f3bf",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "row_uncertainty": null
+    }
+}

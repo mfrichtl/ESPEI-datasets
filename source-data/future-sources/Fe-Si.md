@@ -1,5 +1,8 @@
 # Fe–Si — source checklist
 
+- [ ] [Wolff et al. (1999)](https://doi.org/10.1016/S0966-9795(98)00105-8) — [Zienert et al. (2017)](../Zienert2017-Al-Fe.md) [20], primary FeSi defect measurements by positron annihilation and dilatometry. Verify actual composition and thermal history; separate the [Al–Fe](Al-Fe.md) specimens and check overlap with Kerl et al.
+- [ ] [Kerl–Wolff–Hehenkamp (1999)](https://doi.org/10.1016/S0966-9795(98)00118-6) — Zienert (2017) [28], primary length and diffraction data for vacancy concentration. Separate the FeSi and [Al–Fe](Al-Fe.md) branches, and identify shared runs before treating either measure as independent.
+
 - [x] [Woolley–Elliott (1967), Table VI and calorimetry audit](../WoolleyElliott1967-liquid-mixing.md) — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [67Woo]. Four enabled integral `HM_MIX` rows from runs 100/101/105; two held Si rows (misprinted composition and extrapolated endpoint). See [Al–Fe](Al-Fe.md) and [Cu–Fe](Cu-Fe.md) for separate runs.
 - [x] [Woolley–Elliott (1967), Fig. 6](../WoolleyElliott1967-liquid-mixing.md#digitized-solute-drops) — 42 identifiable Si-drop symbols archived; unresolved clusters and the Fe/Si branch crossing are excluded. Use as comparison evidence once a partial-molar workflow accounts for overlap with Table VI.
 

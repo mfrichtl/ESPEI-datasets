@@ -1,0 +1,31 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": ["AL5FE2_OC24"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [5, 2],
+        "sublattice_configurations": [["AL", "FE"]]
+    },
+    "conditions": {"P": 101325, "T": [645, 695, 770, 790, 900, 1020, 1050, 1070]},
+    "output": "CPM",
+    "values": [[[27.27], [27.52], [28.04], [28.13], [28.87], [29.59], [29.79], [29.9]]],
+    "reference": "Zienert, Leineweber & Fabrichnaya (2017), Table A.6, HT-η through 1073 K",
+    "bibtex": "ZienertLeineweberFabrichnaya2017AlFe",
+    "comments": "HT-η averages held because the common specimen and temperature coverage overlap the 2016 calorimetry; the individual scan lineage and averaging are unresolved.",
+    "source": {
+        "table": "A.6",
+        "printed_page": 857,
+        "pdf_page": 10,
+        "phase_as_reported": "HT-η (Fe2Al5)",
+        "nominal_al_at_pct": 71.7,
+        "configuration_basis": "AL:FE is the nominal model target (5/7 Al), not the specimen composition or a measured occupancy.",
+        "related_bibtex": "ZienertEtAl2016AlFe",
+        "audit": "source-data/Zienert2017-Al-Fe.md",
+        "transcription": "source-data/Zienert2017-tables-A2-A7.csv",
+        "snapshot_sha256": "903fe03c4f0907aae1c725b44771618ed9110ac0c2517e7c7ddd90203859f3bf",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "row_uncertainty": null
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "output": "CPM_SPECIMEN",
+    "conditions": {"P": 101325, "X_AL": [0.40], "T": [
+        115, 125, 135, 145, 155, 165, 175, 190, 200, 215, 230, 250,
+        285, 310, 345, 395, 440, 675, 720, 810, 840, 855, 865, 875,
+        915, 955, 970, 985, 1000, 1025, 1040, 1050, 1070, 1080, 1090, 1110,
+        1130, 1150, 1170, 1180, 1230, 1245, 1280, 1300, 1320, 1350, 1370, 1395,
+        1410, 1430, 1450, 1465, 1475, 1490, 1500, 1510, 1520, 1530, 1540, 1550,
+        1552, 1560, 1570, 1580, 1595, 1610, 1620
+    ]},
+    "values": [[
+        [13.62], [15.05], [16.23], [17.3], [18.28], [19.15], [19.89], [20.84], [21.42], [22.04], [22.71], [23.48],
+        [24.62], [25.29], [26.06], [26.96], [27.62], [30.63], [31.13], [31.86], [32.1], [32.24], [32.25], [32.32],
+        [32.58], [32.97], [33.22], [33.3], [33.53], [33.89], [34.23], [34.26], [34.74], [34.81], [35.08], [35.33],
+        [35.5], [35.75], [36.03], [36.19], [37.14], [37.37], [38.19], [38.73], [39.29], [40.32], [41.11], [42.29],
+        [43.14], [44.59], [46.36], [47.94], [49.21], [51.2], [53.05], [55.41], [58.14], [61.96], [67.46], [78.59],
+        [86.27], [48.9], [46.11], [45.36], [44.69], [44.47], [44.24]
+    ]],
+    "reference": "Zienert, Leineweber & Fabrichnaya (2017), Table A.3, 40.0 at.% Al bcc specimen",
+    "bibtex": "ZienertLeineweberFabrichnaya2017AlFe",
+    "comments": "Bulk specimen averages for coupled bcc ordering review. This series spans B2/A2. No fixed CEF configuration or supported coupled-order Cp input is assigned.",
+    "source": {
+        "table": "A.3",
+        "printed_page": 855,
+        "pdf_page": 8,
+        "phase_as_reported": "B2 (40.0 at.% Al)",
+        "nominal_al_at_pct": 40.0,
+        "coupled_phase_scope_for_review": ["BCC_A2", "BCC_B2", "BCC_D03"],
+        "scan_gap_bounding_tabulated_T_K": [[440, 675], [1552, 1560]],
+        "audit": "source-data/Zienert2017-Al-Fe.md",
+        "transcription": "source-data/Zienert2017-tables-A2-A7.csv",
+        "snapshot_sha256": "903fe03c4f0907aae1c725b44771618ed9110ac0c2517e7c7ddd90203859f3bf",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; no measurement pressure specified.",
+        "row_uncertainty": null
+    }
+}
