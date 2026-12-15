@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": [],
+  "output": "ACTIVITY_AL_SPECIMEN",
+  "conditions": {"P": 101325, "T": 1588.15, "X_AL": [0.505, 0.33]},
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1588.15, "X_AL": 1.0}},
+  "values": [[[0.167276051188, 0.062157221207]]],
+  "reference": "Coskun & Elliott (1968), Table I, alloys 5 and 6",
+  "bibtex": "CoskunElliott1968AlFe",
+  "comment": "Archive of dimensionless specimen activities calculated from the two measured Fe-corrected effective pressures. The source does not name the solid phase. Alloy 5 gives one activity for the two-phase specimen; the literature endpoints 5A/5B add no measurements. Alloy 6 is parenthesized in the source.",
+  "source": {
+    "locator": "Table I, p. 255 (PDF p. 3), alloys 5 and 6, footnote †; method and Fe correction on p. 254 (PDF p. 2).",
+    "snapshot_sha256": "963e728495c4dbf54d81e3c0d429c5910a751cc55fca25668d3b93d2044573dc",
+    "raw_table": "source-data/CoskunElliott1968-table-I.csv",
+    "audit": "source-data/CoskunElliott1968-Al-Fe.md",
+    "alloy_numbers": ["5", "6"],
+    "phases_as_reported": ["Sol + liq", "Sol"],
+    "reported_temperature_C": 1315,
+    "pressure_basis": "101325 Pa nominal, as for the homogeneous liquids; no pressure correction.",
+    "number_of_determinations": [3, 3],
+    "parenthesized": [false, true],
+    "effective_pressure_in_1e-6_atm": [18.3, 6.8],
+    "reported_effective_pressure_plus_minus_in_1e-6_atm": [0.4, 1.4],
+    "shared_pure_Al_effective_pressure_in_1e-6_atm": 109.4,
+    "assumed_gamma_Fe_used_in_vapor_correction": 0.68
+  }
+}

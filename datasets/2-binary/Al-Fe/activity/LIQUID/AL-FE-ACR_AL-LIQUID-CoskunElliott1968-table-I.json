@@ -1,0 +1,33 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["LIQUID"],
+  "output": "ACR_AL",
+  "conditions": {"P": 101325, "T": 1588.15, "X_AL": [0.899, 0.813, 0.685, 0.606]},
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1588.15, "X_AL": 1.0}},
+  "values": [[[0.803473491773, 0.643510054845, 0.346435100548, 0.212065813528]]],
+  "reference": "Coskun & Elliott (1968), Table I, alloys 1–4",
+  "bibtex": "CoskunElliott1968AlFe",
+  "comment": "Dimensionless Al activity from alloy-to-pure effective pressure ratios in matched hydrogen carrier gas. The extra digits make the conversion reproducible; all four activities share one calibration and use as-prepared bulk atomic fractions.",
+  "source": {
+    "locator": "Table I, p. 255 (PDF p. 3), alloys 1–4; activity equation and method on p. 254 (PDF p. 2).",
+    "snapshot_sha256": "963e728495c4dbf54d81e3c0d429c5910a751cc55fca25668d3b93d2044573dc",
+    "raw_table": "source-data/CoskunElliott1968-table-I.csv",
+    "audit": "source-data/CoskunElliott1968-Al-Fe.md",
+    "alloy_numbers": ["1", "2", "3", "4"],
+    "reported_temperature_C": 1315,
+    "estimated_temperature_plus_minus_C": 3,
+    "pressure_basis": "Carrier hydrogen near 1 atm in the discussion; 101325 Pa nominal for alloy and pure-liquid standard in the model, with no pressure correction. Table I effective pressures are Al vapor signals, not total pressures.",
+    "number_of_determinations": [5, 3, 3, 3],
+    "effective_pressure_in_1e-6_atm": [87.9, 70.4, 37.9, 23.2],
+    "reported_effective_pressure_plus_minus_in_1e-6_atm": [6, 3, 4, 0],
+    "shared_pure_Al_calibration": {
+      "alloy_number": "0",
+      "number_of_determinations": 6,
+      "effective_pressure_in_1e-6_atm": 109.4,
+      "table_standard_deviation_in_1e-6_atm": 6,
+      "text_standard_deviation_in_1e-6_atm": 5.7
+    },
+    "reported_gamma_Al": [0.89, 0.79, 0.51, 0.35],
+    "reported_log10_gamma_Al": [-0.049, -0.10, -0.30, -0.46]
+  }
+}

@@ -1,6 +1,6 @@
 # Ag–Al — source checklist
 
-- [ ] [Wilder–Elliott (1960)](https://doi.org/10.1149/1.2427788) — [Woolley–Elliott](../WoolleyElliott1967-liquid-mixing.md) [19] and Belton–Fruehan [8], primary liquid Ag–Al EMF at 700–980 °C. Separate original cell data, the Ag–Al extrapolation to 1340 °C in Belton–Fruehan Fig. 5, and the [Ag–Al–Fe](Ag-Al-Fe.md) partition recalibrations.
+- [ ] [Wilder–Elliott (1960)](https://doi.org/10.1149/1.2427788) — [Woolley–Elliott](../WoolleyElliott1967-liquid-mixing.md) [19], Belton–Fruehan [8] and [Coskun–Elliott](../CoskunElliott1968-Al-Fe.md) [7], primary liquid Ag–Al EMF at 700–980 °C. Separate original cell data, the Ag–Al extrapolation to 1340 °C in Belton–Fruehan Fig. 5, and the [Ag–Al–Fe](Ag-Al-Fe.md) partition recalibrations underlying the [Al–Fe](Al-Fe.md) comparison.
 
 - [ ] [Hartmann–Culbert–Huebener (1970)](https://doi.org/10.1103/PhysRevB.1.1486) — Ditmars [25], primary dilute Al–Ag lattice heat-capacity lead. Separate alloy compositions and any normal-state equations from the [pure Al](Al.md) reference.
 

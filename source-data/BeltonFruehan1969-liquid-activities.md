@@ -112,9 +112,10 @@ the phase-scope check for each new candidate.
 ## Citation and follow-up audit
 
 - [1] Gross–Levi–Dewing–Wilson: direct Al–Fe vapor-pressure study
-  at 1300 °C. [2] Coskun–Elliott: direct Al-rich measurements at
-  1315 °C. Recover actual data before using the extrapolations discussed
-  on p. 116. [3] Pehlke: phase-diagram-derived comparator, not direct
+  at 1300 °C. [2] [Coskun–Elliott](CoskunElliott1968-Al-Fe.md): four
+  direct Al-rich liquid measurements now available at 1315 °C.
+  Keep them at the reported temperature and treat extrapolations as
+  reuse. [3] Pehlke: phase-diagram-derived comparator, not direct
   activity data. See the [Al–Fe checklist](future-sources/Al-Fe.md).
 - [4] `ChipmanFloridis1955AlActivity` and [5] Vachet–Desré–Bonnier:
   primary partition measurements, with mutual solvent solubility and

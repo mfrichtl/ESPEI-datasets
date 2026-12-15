@@ -68,6 +68,7 @@ determinations remain priorities.
 
 ### Neutral atomic gas and vapor
 
+- [ ] Hultgren et al. (1963) and [Elliott et al., *Thermochemistry for Steelmaking*, vols. 1–2](https://catalog.hathitrust.org/Record/000770182) — [Coskun–Elliott](../CoskunElliott1968-Al-Fe.md) [4, 5], evaluated atomic Al pressure behind the 1315 °C AlH estimate. Verify the original tables, units and underlying experiments. The measured calibration combines Al and AlH in H₂ and does not independently resolve either species.
 - [x] [Wagman (1968), neutral Al row](../Wagman1968.md#neutral-monatomic-aluminum) — evaluated historical source; the five existing disabled `P207R02` records are unchanged.
 - [x] [NIST Handbook and ASD v5.12](../Al-gas-spectroscopy-and-thermochemistry.md#spectroscopic-inputs) — 28 Handbook levels crosswalked to 114 ASD bound levels; fixed-input alternatives, with estimates flagged and ionization limits and higher assignments archived outside the bound-level JSON.
 - [x] [Brown–Evenson (1999)](../Al-gas-spectroscopy-and-thermochemistry.md#spectroscopic-inputs) — Handbook note `BE99`; primary ground-term interval by laser magnetic resonance, archived as an alternate value for the same second level.
