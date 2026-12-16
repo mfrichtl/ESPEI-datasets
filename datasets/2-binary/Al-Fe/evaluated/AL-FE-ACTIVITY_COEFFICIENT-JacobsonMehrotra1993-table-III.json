@@ -1,0 +1,31 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_A2", "BCC_B2", "LIQUID"],
+  "output": "ACTIVITY_COEFFICIENT",
+  "conditions": {
+    "P": 101325, "T": 1573,
+    "X_AL": [0, 0.1, 0.2, 0.3, 0.4, 0.48, 0.52, 0.6, 0.7, 0.8, 0.9, 1, 0, 0.1, 0.2, 0.3, 0.4, 0.48, 0.52, 0.6, 0.7, 0.8, 0.9, 1]
+  },
+  "values": [[[
+    0.016, 0.037, 0.080, 0.158, 0.274, 0.411, 0.379, 0.520, 0.694, 0.850, 0.961, 1.000,
+    1.000, 0.956, 0.835, 0.666, 0.486, 0.354, 0.384, 0.256, 0.150, 0.082, 0.041, 0.019
+  ]]],
+  "reference": "Jacobson & Mehrotra (1993), Table III, activity coefficients",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Table III, p. 484 (PDF p. 4). The two infinite-dilution limits recur in Table VI, p. 485.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md",
+    "raw_table": "source-data/JacobsonMehrotra1993-table-III.csv",
+    "elements_in_block_order": ["AL", "FE"],
+    "standard_phases_in_block_order": ["LIQUID", "BCC_A2"],
+    "units": "dimensionless; gamma_i = a_i / x_i, with limiting values at x_i = 0",
+    "reported_gamma_plus_minus": [
+      null, 0.002, 0.004, 0.008, 0.002, 0.001, 0.001, 0.007, 0.004, 0.003, 0.001, null,
+      null, 0.001, 0.003, 0.004, 0.006, 0.006, 0.007, 0.008, 0.003, 0.001, 0.001, null
+    ],
+    "pressure_basis": "101325 Pa nominal; source pressure unreported.",
+    "overlap": "Same reduction as the Table III activities. Use the printed activity column for activity comparisons, rather than recomputing it from rounded coefficients."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2", "BCC_B2", "LIQUID"],
+  "output": "LN_GAMMA_QUADRATIC_SLOPE",
+  "conditions": {"P": 101325, "T": 1573, "X_AL": [-1, -1, -1, -1]},
+  "values": [[[-4.511, -4.462, -4.065, -4.092]]],
+  "reference": "Jacobson & Mehrotra (1993), Eqs. [9]–[12], Darken regressions",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Eqs. [9]–[12], pp. 485–486 (PDF pp. 5–6), also in abstract.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md#terminal-regressions-and-gross",
+    "equation_numbers": [9, 10, 11, 12],
+    "activity_elements": ["FE", "AL", "FE", "AL"],
+    "standard_phases": ["BCC_A2", "LIQUID", "BCC_A2", "LIQUID"],
+    "squared_mole_fraction_elements": ["AL", "FE", "AL", "FE"],
+    "open_x_Al_intervals": [[0, 0.4], [0, 0.4], [0.6, 1], [0.6, 1]],
+    "slope_plus_minus": [0.008, 0.029, 0.006, 0.026],
+    "intercepts": [0, 0.325, 0.099, 0.002],
+    "intercept_plus_minus": [null, 0.013, 0.003, 0.001],
+    "units": "dimensionless; ln(gamma) = slope * x_other^2 + intercept",
+    "conditions_basis": "Nominal P; X_AL placeholders. Do not sample the equations as new observations or extrapolate across the omitted composition interval."
+  }
+}

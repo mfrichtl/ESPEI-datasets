@@ -1,0 +1,34 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2", "BCC_B2", "LIQUID"],
+  "output": "NEGATIVE_PARTIAL_SOLUTION_ENTHALPY_COMPARISON",
+  "conditions": {
+    "P": -1, "T": -1,
+    "X_AL": [0.1, 0.2, 0.3, 0.4, 0.1, 0.2, 0.3, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
+  },
+  "values": [[[
+    58.241, 51.421, 43.974, 35.982,
+    0.293, 1.548, 4.058,
+    106.993, 88.872, 78.960, 70.563, 54.727, 42.852, 36.137,
+    -0.347, 2.912, 6.075, 10.770, 23.907, 38.112, 51.032,
+    96.232, 84.935, 73.638, 61.923, 51.045, 47.698, 45.606
+  ]]],
+  "reference": "Jacobson & Mehrotra (1993), Table IV, literature partial molar heats",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Table IV, p. 485 (PDF p. 5); Sec. III and Eq. [6], p. 484.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md#literature-comparisons",
+    "raw_table": "source-data/JacobsonMehrotra1993-table-IV.csv",
+    "units": "kJ/mol of component; printed negative of partial molar solution enthalpy",
+    "conditions_basis": "Bulk alloy mole fraction. T and P are indexing placeholders; each column has its own T, no pressure given.",
+    "columns_in_value_order": [
+      {"bibtex": "WoolleyElliott1967", "element": "AL", "temperature_K": 1873, "count": 4, "reference_basis": "Woolley–Elliott original uses liquid standards; Table IV's asterisk on this heading also points to its Radcliffe conversion note."},
+      {"bibtex": "WoolleyElliott1967", "element": "FE", "temperature_K": 1873, "count": 3, "reference_basis": "Woolley–Elliott original uses liquid standards; do not assume the Fe numbers satisfy Table IV's solid-reference footnote without tracing the values."},
+      {"bibtex": "RadcliffeAverbachCohen1961FeAl", "element": "AL", "temperature_K": 1173, "count": 7, "reference_basis": "Converted by the authors from solid to liquid Al by subtracting the 10.711 kJ/mol heat of fusion from the signed partial enthalpy."},
+      {"bibtex": "RadcliffeAverbachCohen1961FeAl", "element": "FE", "temperature_K": 1173, "count": 7, "reference_basis": "Pure solid Fe."},
+      {"bibtex": "EldridgeKomarek1964AlFe", "element": "AL", "temperature_K": 1173, "count": 7, "reference_basis": "Pure liquid Al."}
+    ]
+  }
+}

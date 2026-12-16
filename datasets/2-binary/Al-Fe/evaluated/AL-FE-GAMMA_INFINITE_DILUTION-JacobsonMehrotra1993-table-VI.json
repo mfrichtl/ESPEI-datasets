@@ -1,0 +1,18 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2", "LIQUID"],
+  "output": "GAMMA_INFINITE_DILUTION_COMPARISON",
+  "conditions": {"P": 101325, "T": [1573, 1673, 1873], "X_AL": [0, 1]},
+  "values": [[[0.016, 0.019], [0.027, 0.020], [0.024, 0.081]]],
+  "reference": "Jacobson & Mehrotra (1993), Table VI, limiting activity coefficients",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Table VI, p. 485 (PDF p. 5).",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md#literature-comparisons",
+    "units": "dimensionless, Al-in-Fe limit then Fe-in-Al limit",
+    "temperature_row_bibtex": ["JacobsonMehrotra1993AlFe", "IchiseYamauchiMori1977AlFe", "BeltonFruehan1969"],
+    "conditions_basis": "Nominal P. Present-work row repeats Table III and uses liquid Al and BCC Fe; comparison rows are as quoted and do not inherit these standards."
+  }
+}

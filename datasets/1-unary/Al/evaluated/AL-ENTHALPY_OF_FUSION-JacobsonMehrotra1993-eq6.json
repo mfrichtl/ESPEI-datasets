@@ -1,0 +1,18 @@
+{
+  "disabled": true,
+  "components": ["AL"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "output": "ENTHALPY_OF_FUSION_ADOPTED",
+  "conditions": {"P": -1, "T": -1, "X_AL": [1]},
+  "values": [[[10.711]]],
+  "reference": "Jacobson & Mehrotra (1993), Sec. III, adopted Al fusion heat",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Text below Eq. [6], p. 484 (PDF p. 4), ref. [20] JANAF.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md#literature-comparisons",
+    "units": "kJ/mol Al, melting from solid Al to liquid Al",
+    "conditions_basis": "No explicit fusion temperature or pressure given with the value. -1 placeholders only.",
+    "overlap": "Secondary handbook value used for a reference correction; same rounded value as 10.71104 kJ/mol in the archived McDonald (1967) Table V. Do not assume the evaluations are independent."
+  }
+}

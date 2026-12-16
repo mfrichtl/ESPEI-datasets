@@ -1,0 +1,20 @@
+{
+  "disabled": true,
+  "components": ["AL", "O"],
+  "phases": ["LIQUID", "CORUNDUM", "GAS"],
+  "output": "PARTIAL_PRESSURE_AL2O_CALCULATED",
+  "conditions": {"P": -1, "T": 1600, "X_AL": [-1]},
+  "values": [[[6.19e-5]]],
+  "reference": "Jacobson & Mehrotra (1993), Sec. II, calculated maximum Al₂O pressure",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Sec. II, Eq. [4], p. 482 (PDF p. 2); Sec. III, Eq. [7], p. 485.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md#alumina-cell-and-oxygen",
+    "reaction": "4 Al(l) + Al2O3(s) = 3 Al2O(g)",
+    "a_Al_relative_to_liquid_Al": 1,
+    "units": "atm Al2O partial pressure, as printed",
+    "conditions_basis": "Calculated maximum for unit Al activity; no total pressure or bulk composition reported. -1 placeholders only.",
+    "experimental_check": "Al2O+ signal implied pressures one to two orders of magnitude lower than expected using a calibration derived from the Fe activity. Numerical per-run signals and pressures are unavailable."
+  }
+}

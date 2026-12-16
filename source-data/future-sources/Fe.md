@@ -1,5 +1,7 @@
 # Fe — source checklist
 
+- [ ] [Gulbransen–Andrew (1961)](https://aimehq.org/doclibrary-assets/search/docs/Volume%20221/221-260.pdf) — [Jacobson–Mehrotra](../JacobsonMehrotra1993-Al-Fe.md) [5], primary vapor-pressure lead. Separate pure-Fe calibrations and observations from the [Al–Fe](Al-Fe.md) and [Al–Cr–Fe](Al-Cr-Fe.md) alloy data.
+
 - [x] [Stein–Palm (2007), Table 2](../SteinPalm2007-Al-Fe.md#melting-and-solvus-boundaries) — archived the zero-Al Fe specimen's Curie peak (770 °C) and melting onset (1535.4 °C) as disabled comparisons. References [14–16, 38] are unary source leads, including *Gmelin-Durrer*, a 1986 *Bull. Alloy Phase Diagrams* note, Dinsdale, and Swartzendruber. The relative melting maximum belongs to [Al–Fe](Al-Fe.md).
 
 - [ ] [Assael et al. (2006)](https://doi.org/10.1063/1.2149380) — [Leitner ref. 24](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), evaluated liquid Fe density/viscosity and guide to the accepted and rejected primary measurements. Trace evidence separately from [Al](Al.md#volume-sources-cited-by-leitner).

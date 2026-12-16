@@ -1,0 +1,23 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_A2", "BCC_B2"],
+  "output": "ACR_FE",
+  "conditions": {"P": 101325, "T": 1573, "X_AL": [0.1, 0.2, 0.3, 0.4]},
+  "reference_state": {"phases": ["BCC_A2"], "conditions": {"P": 101325, "T": 1573, "X_AL": 0}},
+  "values": [[[0.860, 0.668, 0.466, 0.292]]],
+  "reference": "Jacobson & Mehrotra (1993), Table III, solid branch",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Table III and Fig. 5, p. 484 (PDF p. 4); Sec. III starts on p. 483.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md",
+    "raw_table": "source-data/JacobsonMehrotra1993-table-III.csv",
+    "table_row_numbers_in_print_order": [2, 3, 4, 5],
+    "reported_phase": "Solid Fe (α field); the measurements do not resolve A2 from B2.",
+    "pressure_basis": "Knudsen cell; total pressure unreported. 101325 Pa is a nominal condensed-phase calculation condition without a pressure correction.",
+    "composition_basis": "Tabulated bulk mole fraction; distinct from the specimen assays in Table II.",
+    "units": "dimensionless, relative to pure BCC Fe at 1573 K",
+    "reported_activity_plus_minus": [0.001, 0.002, 0.003, 0.003],
+    "shared_evidence": "Both elements and both branches in Table III share the Fig. 2 ion-current series and successive integrations. The reported limits do not give a covariance matrix."
+  }
+}

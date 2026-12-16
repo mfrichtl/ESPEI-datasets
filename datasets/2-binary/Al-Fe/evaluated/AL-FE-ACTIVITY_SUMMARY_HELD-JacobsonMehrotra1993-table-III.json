@@ -1,0 +1,23 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_A2", "BCC_B2", "LIQUID"],
+  "output": "ACTIVITY_SUMMARY_HELD",
+  "conditions": {"P": 101325, "T": 1573, "X_AL": [0, 0.48, 0.52, 0.9, 1, 0, 0.48, 0.52, 0.9, 1]},
+  "values": [[[0.000, 0.197, 0.197, 0.865, 1.000, 1.000, 0.184, 0.184, 0.004, 0]]],
+  "reference": "Jacobson & Mehrotra (1993), Table III, held activities",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Table III and Fig. 5, p. 484 (PDF p. 4); Table V repeats the plateau Al activity at x_Al=0.5.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md",
+    "raw_table": "source-data/JacobsonMehrotra1993-table-III.csv",
+    "table_row_numbers_per_element": [1, 6, 7, 11, 12],
+    "elements_in_block_order": ["AL", "FE"],
+    "standard_phases_in_block_order": ["LIQUID", "BCC_A2"],
+    "units": "dimensionless, relative to the pure-element standards at 1573 K",
+    "reported_activity_plus_minus": [null, 0.001, 0.001, 0.001, null, null, 0.003, 0.004, null, null],
+    "pressure_basis": "101325 Pa nominal; source pressure unreported.",
+    "disposition": "Pure limits, dependent values on a solid–liquid plateau with no independently assayed phase endpoints, and an estimate beyond the most Al-rich measured alloy."
+  }
+}

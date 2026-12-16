@@ -1,5 +1,7 @@
 # Al–Ni — source checklist
 
+- [ ] [Desai (1987)](https://doi.org/10.1063/1.555788) — [Jacobson–Mehrotra](../JacobsonMehrotra1993-Al-Fe.md) [14], evaluated thermochemistry and guide to primary Al–Ni sources. Separate assessed properties from original solid and liquid activities.
+
 - [ ] [Porter & Maziasz (1993)](https://doi.org/10.1016/0956-716X(93)90175-R) — [Stein et al.](../Stein2010-Al-Fe.md) [17], primary nickel- and iron-aluminide expansion. Recover nickel-aluminide compositions and check whether comparison data include other alloying additions; separate the [Al–Fe](Al-Fe.md) series.
 
 - [ ] [Gwyer (1908)](https://doi.org/10.1002/zaac.19080570106) — [Li et al.](../Li2016-Al-Fe.md) [11], primary binary survey. Recover original Ni–Al alloys and events before comparing with modern boundaries; see [Al–Fe](Al-Fe.md) for the other binaries.

@@ -1,0 +1,21 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE", "O"],
+  "phases": [],
+  "output": "ALLOY_ASSAY_X_O",
+  "conditions": {"P": -1, "T": -1, "X_AL": [-1, -1, -1], "X_FE": [-1, -1, -1]},
+  "values": [[[0.000555, 0.000805, 0.000469]]],
+  "reference": "Jacobson & Mehrotra (1993), Table II, before-run oxygen",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Table II, p. 483 (PDF p. 3), Oxygen column and second footnote.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md",
+    "raw_table": "source-data/JacobsonMehrotra1993-table-II.csv",
+    "alloy_numbers": [1, 5, 10],
+    "reported_metal_only_x_Al": [0.097, 0.400, 0.656],
+    "reported_metal_only_x_Fe": [0.903, 0.600, 0.344],
+    "units": "printed bulk O mole fraction, inert gas fusion",
+    "conditions_basis": "Placeholders only. No assay temperature, assay pressure, dissolved-O/species assignment, or oxygen-corrected Al/Fe fractions were reported. Hold as impurity assays."
+  }
+}

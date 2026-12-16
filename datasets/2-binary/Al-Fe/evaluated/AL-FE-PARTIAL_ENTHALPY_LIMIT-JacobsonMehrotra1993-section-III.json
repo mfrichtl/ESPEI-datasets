@@ -1,0 +1,18 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2", "LIQUID"],
+  "output": "PARTIAL_AL_SOLUTION_ENTHALPY_LIMIT_COMPARISON",
+  "conditions": {"P": 101325, "T": [1573, 1873, 1673, 1873, 1873], "X_AL": [0]},
+  "values": [[[-54.08], [-64.22], [-51.88], [-58.08], [-54.09]]],
+  "reference": "Jacobson & Mehrotra (1993), Sec. III, limiting Al enthalpy comparisons",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Sec. III, pp. 484–485 (PDF pp. 4–5), paragraph before discussion of the Al₂O+ signal.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md#literature-comparisons",
+    "units": "kJ/mol Al at infinite dilution in Fe, as printed",
+    "temperature_row_bibtex": ["JacobsonMehrotra1993AlFe", "WoolleyElliott1967", "IchiseYamauchiMori1977AlFe", "BeltonFruehan1969", "ChipmanFloridis1955AlActivity"],
+    "reference_basis": "Present-work estimate relative to pure liquid Al and dependent on Table III gamma_Al at infinite dilution under an assumed zero limiting partial excess entropy. Woolley–Elliott is calorimetric; remaining rows are quoted activity-based estimates. Pressure nominal; no independent enthalpy observation from this paper."
+  }
+}

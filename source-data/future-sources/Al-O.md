@@ -1,5 +1,8 @@
 # Al–O — source checklist
 
+- [x] [Jacobson–Mehrotra (1993), Eq. [4] and Secs. II–III](../JacobsonMehrotra1993-Al-Fe.md#alumina-cell-and-oxygen) — archived the calculated Al₂O pressure at 1600 K and unit Al activity. The Al₂O⁺ signal did not verify the activity; no per-run absolute pressures are reported. See [Al–Fe–O](Al-Fe-O.md).
+- [ ] Chase et al., *JANAF Thermochemical Tables*, third ed. (1985; cited as 1986) — Jacobson–Mehrotra [20], evaluated input for \(4\,\mathrm{Al}+\mathrm{Al_2O_3}\rightleftharpoons3\,\mathrm{Al_2O}\). Trace the species functions and standards before using the pressure calculation independently.
+
 - [x] [Gross et al. (1961), effusion apparatus and results](../Gross1961-Al-Fe.md#methods-and-reference) — the 1300 °C Al–Fe study reports Be contamination of the alloy and condensate from the BeO cell but gives no gas species measurement, oxide pressure or quantitative Be correction. Keep the [Brewer–Searcy](Al.md#neutral-atomic-gas-and-vapor) and Porter–Schissel–Inghram species leads separate.
 
 - [ ] Dow Chemical (1967), *JANAF Thermochemical Tables*, AlO(g) — [Coskun–Elliott](../CoskunElliott1968-Al-Fe.md) [3], evaluated trace vapor in the carrier gas. Verify the calculation conditions and distinguish AlO from the [Al–H–O](Al-H-O.md) estimates; none was a separate condensate measurement.

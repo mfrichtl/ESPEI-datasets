@@ -86,6 +86,11 @@ It supplies no measured site fractions or phase-boundary observations.
 The 920 °C activities share the capillary calibration; all four 1300 °C
 activities share the effusion calibration.
 
+[Jacobson–Mehrotra (1993), Table V](JacobsonMehrotra1993-Al-Fe.md#terminal-regressions-and-gross)
+reuses the four 1300 °C rows and quotes 0.016 for row 7. This supports
+a decimal-place error but gives no erratum or corrected precision.
+Keep the original transcription and hold flag.
+
 ## Replots and dependent calculations
 
 [Coskun–Elliott Fig. 2](CoskunElliott1968-Al-Fe.md#citation-and-overlap-audit),

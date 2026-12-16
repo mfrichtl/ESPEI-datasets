@@ -1,0 +1,21 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2", "BCC_B2", "LIQUID"],
+  "output": "ALLOY_ASSAY_X_AL",
+  "conditions": {"P": -1, "T": -1, "X_AL": [0.097, 0.181, 0.262, 0.331, 0.400, 0.459, 0.516, 0.567, 0.620, 0.656, 0.095, 0.396, 0.652, 0.809]},
+  "values": [[[0.097, 0.181, 0.262, 0.331, 0.400, 0.459, 0.516, 0.567, 0.620, 0.656, 0.095, 0.396, 0.652, 0.809]]],
+  "reference": "Jacobson & Mehrotra (1993), Table II, metal assays",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Table II, p. 483 (PDF p. 3), both before- and after-run sections.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md",
+    "raw_table": "source-data/JacobsonMehrotra1993-table-II.csv",
+    "units": "printed bulk mole fractions, atomic emission; Al and Fe sum to one as printed",
+    "before_run_alloy_numbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "after_run_alloy_numbers": [1, 5, 10, 11],
+    "reported_x_Fe_in_value_order": [0.903, 0.819, 0.738, 0.669, 0.600, 0.541, 0.484, 0.433, 0.380, 0.344, 0.905, 0.604, 0.348, 0.191],
+    "conditions_basis": "Assay T and P not given. -1 placeholders only. These are bulk specimen compositions and do not identify equilibrium phase compositions."
+  }
+}

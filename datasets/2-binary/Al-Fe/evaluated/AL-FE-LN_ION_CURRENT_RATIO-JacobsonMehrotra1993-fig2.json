@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2", "BCC_B2", "LIQUID"],
+  "output": "LN_ION_CURRENT_RATIO",
+  "conditions": {
+    "P": -1,
+    "T": [
+      1686.7, 1639.7, 1608.4, 1586.1, 1562.6, 1527.3,
+      1651.6, 1624.9, 1612.8, 1577.0, 1556.7, 1545.6,
+      1662.9, 1628.1, 1591.0, 1578.8, 1571.6, 1552.6, 1548.5, 1526.2, 1514.9,
+      1643.0, 1619.1, 1578.8, 1556.7, 1529.6, 1503.9,
+      1639.1, 1602.7, 1575.8, 1566.8, 1513.3, 1483.3,
+      1591.7, 1560.0, 1553.0, 1535.4,
+      1635.5, 1612.9, 1597.6, 1578.6, 1554.4, 1547.8,
+      1623.1, 1582.9, 1578.2, 1564.3, 1534.0,
+      1595.0, 1588.8, 1575.3, 1562.9, 1555.8, 1511.2,
+      1596.5, 1554.1, 1528.2,
+      1585.8, 1566.8, 1552.7, 1547.8, 1536.4, 1522.5
+    ],
+    "X_AL": [-1]
+  },
+  "values": [[
+    [-1.100], [-1.146], [-1.146], [-1.238], [-0.962], [-1.077],
+    [0.492], [0.492], [0.446], [0.515], [0.631], [0.423],
+    [1.738], [1.623], [1.715], [1.738], [1.992], [1.877], [1.738], [2.085], [1.923],
+    [2.546], [2.685], [2.685], [2.708], [2.777], [2.869],
+    [3.331], [3.515], [3.492], [3.308], [3.538], [3.538],
+    [4.347], [4.521], [4.502], [4.463],
+    [4.541], [4.579], [4.695], [4.483], [4.772], [4.772],
+    [5.486], [5.583], [5.448], [5.641], [5.467],
+    [6.085], [6.046], [6.143], [6.104], [6.143], [6.143],
+    [6.452], [6.510], [6.510],
+    [8.170], [8.382], [8.286], [8.344], [8.344], [8.382]
+  ]],
+  "reference": "Jacobson & Mehrotra (1993), Fig. 2, digitized marker centers",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Fig. 2(a,b), p. 483 (PDF p. 3).",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md#digitized-ion-current-ratios",
+    "raw_coordinates": "source-data/JacobsonMehrotra1993-fig2-pixels.csv",
+    "units": "dimensionless natural log of I(Al+)/I(Fe+), digitized",
+    "series_alloy_numbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    "series_reported_x_Al": [0.097, 0.181, 0.262, 0.331, 0.400, 0.459, 0.516, 0.567, 0.620, 0.656, 0.809],
+    "series_counts": [6, 6, 9, 6, 6, 4, 6, 5, 6, 3, 6],
+    "conditions_basis": "Composition is specified per series; P and X_AL are indexing placeholders. No phase assignments across the temperature sweeps are inferred.",
+    "overlap": "Underlying observations for Table III; no per-run composition evolution, absolute currents or uncertainty bars recovered."
+  }
+}

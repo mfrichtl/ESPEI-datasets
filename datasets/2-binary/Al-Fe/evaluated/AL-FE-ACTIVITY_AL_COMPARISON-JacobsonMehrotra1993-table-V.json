@@ -1,0 +1,35 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2", "BCC_B2", "LIQUID"],
+  "output": "ACTIVITY_AL_COMPARISON",
+  "conditions": {
+    "P": 101325, "T": 1573,
+    "X_AL": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.21, 0.42, 0.64, 0.75, 0.102, 0.2, 0.305, 0.5, 0.6, 0.707, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.1, 0.2, 0.3, 0.4, 0.1, 0.2, 0.3, 0.33, 0.4]
+  },
+  "values": [[[
+    0.004, 0.016, 0.047, 0.110, 0.197, 0.312, 0.486,
+    0.016, 0.14, 0.38, 0.63,
+    0.004, 0.026, 0.083, 0.169, 0.372, 0.476,
+    0.01, 0.022, 0.038, 0.068, 0.208, 0.34, 0.427,
+    0.003, 0.016, 0.055, 0.115,
+    0.004, 0.017, 0.044, 0.054, 0.079
+  ]]],
+  "reference": "Jacobson & Mehrotra (1993), Table V, activity comparison as printed",
+  "bibtex": "JacobsonMehrotra1993AlFe",
+  "source": {
+    "locator": "Table V, p. 485 (PDF p. 5), including its two footnotes.",
+    "snapshot_sha256": "d493fab09d4ac183d0288772a7bfd285c9ee3c4f96e7b42b8505d48c07620864",
+    "audit": "source-data/JacobsonMehrotra1993-Al-Fe.md#literature-comparisons",
+    "raw_table": "source-data/JacobsonMehrotra1993-table-V.csv",
+    "units": "dimensionless, pure liquid Al standard; pressure nominal",
+    "columns_in_value_order": [
+      {"bibtex": "JacobsonMehrotra1993AlFe", "count": 7, "basis": "Reuses Table III and quotes the same plateau at x_Al=0.5."},
+      {"bibtex": "GrossEtAl1961AlFe", "count": 4, "basis": "Reuses 1300 °C assays; 0.016 at x_Al=0.21 differs from the primary printed 0.166."},
+      {"bibtex": "RadcliffeAverbachCohen1961FeAl", "count": 6, "basis": "Temperature extrapolation using own partial enthalpies after conversion of the Al standard."},
+      {"bibtex": "EldridgeKomarek1964AlFe", "count": 7, "basis": "Temperature extrapolation using own partial enthalpies."},
+      {"bibtex": "BeltonFruehan1969", "count": 4, "basis": "Temperature extrapolation from 1873 K using Woolley–Elliott partial enthalpies."},
+      {"bibtex": "IchiseYamauchiMori1977AlFe", "count": 5, "basis": "Temperature extrapolation from 1673 K using Woolley–Elliott partial enthalpies."}
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 # Cr — source checklist
 
+- [ ] [Gulbransen–Andrew (1961)](https://aimehq.org/doclibrary-assets/search/docs/Volume%20221/221-260.pdf) — [Jacobson–Mehrotra](../JacobsonMehrotra1993-Al-Fe.md) [5], primary vapor-pressure lead. Separate pure-Cr calibrations and observations from the [Al–Cr–Fe](Al-Cr-Fe.md) alloy data.
+
 - [ ] [Shimizu–Takahashi–Katsuki (1962)](https://doi.org/10.1143/jpsj.17.1740) — [Braun–Kohlhaas (1965)](../BraunKohlhaas1965-calorimetry.md) [26], model comparator for the electronic background and susceptibility of Cr. Trace the empirical \(C_p-C_v\) correction and source data; separate from their later [Ni–Cu](Cu-Ni.md) paper.
 - [ ] [Lange–Kohlhaas (1960), report 797](https://doi.org/10.1007/978-3-322-98934-5) — Braun [21], primary/secondary high-T Cp source for Cr, [Fe](Fe.md), and [Ni](Ni.md). Recover the Krauss/Martin data and the reduction from the same report.
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — vacancy model archived disabled; Tables 4 and 13 differ in the assumed formation enthalpy.
