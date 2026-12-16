@@ -106,18 +106,19 @@ supply measured equilibrium phase compositions.
   specimen. Table A.6 is labeled HT-η and starts at 645 K, above the
   ordering anomaly discussed in the two Zienert studies. Sections 3.3–3.4
   link the specimen and measurements through 1073 K to the
-  [2016 η paper](https://doi.org/10.1016/j.intermet.2016.07.002).
-  That publisher abstract confirms four compositions and that upper
-  temperature; it does not resolve which scans are reused or re-averaged,
-  and a full numerical crosswalk was not recovered. Hold the eight
-  overlapping-temperature values for that reason. The 15 extension
-  points are eligible in the mol-atom basis for direct parent-η Cp review
-  using the nominal `AL:FE` endmember with site ratios `[5, 2]` (71.43
-  at.% Al). This is a target mapping; the specimen label is 71.7 at.%
-  Al. The extension is additional temperature coverage on shared
+  [2016 η paper](Zienert2016-Al-Fe.md#crosswalk-to-2017-table-a6).
+  The nominal composition and preparation match S3, one of the specimens
+  in the 2016 pooled series. The five exact-temperature pairs differ in
+  Cp, and the full papers do not identify which scans were reused or
+  re-averaged. The eight overlapping-temperature values remain held.
+  The 15 extension points are eligible in the mol-atom basis for direct
+  parent-η Cp review at the nominal `AL:FE` endmember with site ratios
+  `[5, 2]` (71.43 at.% Al). The specimen label is 71.7 at.% Al.
+  The extension is additional temperature coverage on shared
   specimen lineage. Fig. A.9(b) also plots low-temperature data not
-  tabulated in A.6. Recover the 2016 original and distinguish specimen,
-  DSC method, and order state before extracting that part.
+  tabulated in A.6. The 2016 original now provides tabulated continuous
+  DSC averages of ordered η; match the specimen, DSC method, and order
+  state before extracting further points from the 2017 figure.
 
 For the specimen check, the atomic fraction of atoms in η,
 \(f_\eta\), follows from the volume fraction \(v_\eta\) and the two

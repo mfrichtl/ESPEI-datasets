@@ -1,0 +1,37 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "conditions": {"P": 101325, "T": [
+        225, 230, 235, 240, 245, 250, 255, 260, 265, 270, 275, 280, 285,
+        290, 295, 300, 305, 310, 315, 320, 330, 335, 340, 345, 350, 355,
+        360, 365, 370, 375, 380, 385, 390, 395, 400, 405, 410, 415, 420,
+        425, 430, 440, 445, 450
+    ], "X_AL": [-1]},
+    "output": "CPM_SPECIMEN",
+    "values": [[
+        [20.35], [20.58], [20.78], [20.96], [21.14], [21.31], [21.48], [21.63],
+        [21.77], [21.92], [22.06], [22.19], [22.32], [22.45], [22.57], [22.69],
+        [22.80], [22.91], [23.01], [23.11], [23.26], [23.35], [23.43], [23.53],
+        [23.62], [23.71], [23.79], [23.87], [23.96], [24.04], [24.11], [24.18],
+        [24.26], [24.33], [24.40], [24.47], [24.54], [24.60], [24.67], [24.75],
+        [24.81], [24.95], [25.00], [25.06]
+    ]],
+    "reference": "Zienert et al. (2016), Table 4, ordered η specimen averages",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Pooled continuous DSC averages. The measured series cannot be assigned to a particular later-resolved ordered η variant, a mixture with known fractions, or the disordered parent endmember.",
+    "source": {
+        "table": "4",
+        "printed_page": 21,
+        "pdf_page": 8,
+        "phase_as_reported": "Ordered η-AlFe",
+        "audit": "source-data/Zienert2016-Al-Fe.md",
+        "transcription": "source-data/Zienert2016-table-4.csv",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "raw_units": "J/(mol atoms K)",
+        "temperature_note": "225 and 230 K are printed in Table 4 below the 235 K lower limit in the methods and Table 3. Preserve as printed; the reason is unspecified.",
+        "composition_note": "The pooled series has no reported effective composition; X_AL is an indexing placeholder.",
+        "pressure_note": "101325 Pa is nominal; DSC under argon, absolute pressure unreported.",
+        "row_uncertainty": null
+    }
+}

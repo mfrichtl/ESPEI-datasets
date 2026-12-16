@@ -1,0 +1,6 @@
+specimen,nominal_Al_at_pct,EDX_Al_at_pct,EDX_plus_minus_at_pct,eta_to_eta_theta_onset_K,solidus_onset_K
+S1,71.17,70.5,0.5,,1420
+S2-I,71.67,71.3,0.6,1365,1425
+S2-II,71.67,70.5,0.5,,1418
+S3,71.7,,,,1419
+S4,72.17,71.4,0.4,,1417

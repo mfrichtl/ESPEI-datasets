@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "conditions": {"P": 101325, "T": [345.5, 600, 560, 540], "X_AL": [-1]},
+    "output": "DSC_EVENT_T",
+    "values": [[[345.5], [600], [560], [540]]],
+    "reference": "Zienert et al. (2016), §4.2.2 and Figs. 8–9, η-family DSC observations",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "First-heating exotherm of as-cast S3 and three temperatures annotated as maxima in the Cp anomaly. Heat-flow events and the Cp anomaly are distinct. This evidence does not assign the low-temperature variants or provide equilibrium endpoints.",
+    "source": {
+        "locators": ["§4.2.2 and Fig. 8", "Fig. 9", "Fig. 9", "Fig. 9"],
+        "printed_pages": [19, 20, 20, 20],
+        "pdf_pages": [6, 7, 7, 7],
+        "audit": "source-data/Zienert2016-Al-Fe.md",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "raw_units": "K",
+        "specimens": ["S3", "S1", "S2-I", "S4"],
+        "nominal_al_at_pct": [71.7, 71.17, 71.67, 72.17],
+        "event_kind": ["first-heating exotherm", "marked Cp anomaly maximum", "marked Cp anomaly maximum", "marked Cp anomaly maximum"],
+        "reported_heat_flow_transition_range_K": [523, 553],
+        "cp_anomaly_range_in_text_K": [455, 590],
+        "approximate_cp_anomaly_range_in_figure_K": [455, 610],
+        "row_uncertainty": null,
+        "pressure_note": "101325 Pa is nominal; DSC under argon, absolute pressure unreported. X_AL is an indexing placeholder."
+    }
+}

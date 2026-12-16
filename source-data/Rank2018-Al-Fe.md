@@ -106,8 +106,10 @@ The [Al–Fe checklist](future-sources/Al-Fe.md) tracks:
   now has verified appendix averages. Compare ζ and θ as independent
   specimen curves with η inclusions; the full paper does not tabulate
   individual scans. For η, 15 extension points above 1073 K are enabled
-  and eight lower points are held pending a scan crosswalk with
-  `ZienertEtAl2016AlFe` [29]. Rank’s overlays reuse those sources.
+  and eight lower points are held because the
+  [2016 source](Zienert2016-Al-Fe.md#crosswalk-to-2017-table-a6) [29]
+  links the specimen lineage without resolving scan reuse. Rank’s
+  overlays reuse those sources.
 - `ChiEtAl2010AlFe` [28] has low-temperature PPMS and magnetic data.
   `TobitaEtAl2015AlFe` [27] is a thermoelectric comparison: verify the
   Cp method in the original Japanese paper and check the related English

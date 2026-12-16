@@ -1,0 +1,42 @@
+{
+    "components": ["AL", "FE"],
+    "phases": ["AL5FE2_OC24"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [5, 2],
+        "sublattice_configurations": [["AL", "FE"]]
+    },
+    "conditions": {"P": 101325, "T": [
+        620, 630, 640, 650, 660, 670, 680, 690, 700, 710, 720, 730, 740,
+        760, 770, 780, 790, 800, 810, 820, 830, 840, 860, 880, 900, 920,
+        940, 960, 980, 1000, 1020, 1040, 1060, 1070
+    ]},
+    "output": "CPM",
+    "values": [[
+        [27.35], [27.29], [27.28], [27.32], [27.36], [27.40], [27.40], [27.44],
+        [27.50], [27.57], [27.62], [27.72], [27.80], [27.93], [28.00], [28.01],
+        [28.08], [28.16], [28.23], [28.3], [28.37], [28.44], [28.58], [28.72],
+        [28.84], [28.95], [29.08], [29.19], [29.32], [29.43], [29.55], [29.67],
+        [29.79], [29.84]
+    ]],
+    "reference": "Zienert et al. (2016), Table 4, disordered η above the Fig. 9 anomaly",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Pooled calorimetry at point temperatures. Direct Cp input for the disordered parent, above the approximate Fig. 9 transition interval through 610 K. Do not combine as independent evidence with the held overlapping 2017 Table A.6 series.",
+    "source": {
+        "table": "4",
+        "printed_page": 21,
+        "pdf_page": 8,
+        "phase_as_reported": "Disordered η-AlFe",
+        "specimens_as_reported": ["S1", "S2-I", "S2-II", "S3", "S4"],
+        "nominal_al_at_pct": [71.17, 71.67, 71.67, 71.7, 72.17],
+        "configuration_basis": "AL:FE denotes the nominal model target (5/7 Al); no effective assay, measured site fractions, or per-row specimen weights are given for the pooled data.",
+        "related_bibtex": "ZienertLeineweberFabrichnaya2017AlFe",
+        "audit": "source-data/Zienert2016-Al-Fe.md",
+        "transcription": "source-data/Zienert2016-table-4.csv",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; DSC under argon, absolute pressure unreported.",
+        "row_uncertainty": null,
+        "uncertainty_note": "The paper reports a general ±3% for Cp measurements; it does not give row uncertainties for Table 4."
+    }
+}

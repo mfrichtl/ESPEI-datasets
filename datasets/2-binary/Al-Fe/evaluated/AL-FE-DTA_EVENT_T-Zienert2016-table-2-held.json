@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": ["AL5FE2_OC24", "AL13FE4_MC102", "LIQUID"],
+    "conditions": {"P": 101325, "T": [1365, 1420, 1425, 1418, 1419, 1417], "X_AL": [-1]},
+    "output": "DTA_EVENT_T",
+    "values": [[[1365], [1420], [1425], [1418], [1419], [1417]]],
+    "reference": "Zienert et al. (2016), Table 2, DTA extrapolated onsets",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "One solid–solid onset and five solidus onsets. The authors could not distinguish η + θ → L + η from η → η + L for the solidus events; the η + θ identification after annealing S2-I at 1393 K contains no equilibrium phase assays.",
+    "source": {
+        "table": "2",
+        "printed_page": 18,
+        "pdf_page": 5,
+        "audit": "source-data/Zienert2016-Al-Fe.md",
+        "transcription": "source-data/Zienert2016-table-2.csv",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "raw_units": "K",
+        "specimens": ["S2-I", "S1", "S2-I", "S2-II", "S3", "S4"],
+        "nominal_al_at_pct": [71.67, 71.17, 71.67, 71.67, 71.7, 72.17],
+        "event_as_reported": ["η → η + θ", "solidus", "solidus", "solidus", "solidus", "solidus"],
+        "heating_rate_K_per_min": 5,
+        "row_uncertainty": null,
+        "reported_solidus_mean_and_plus_minus_K": [1420, 3],
+        "pressure_note": "101325 Pa is nominal; DTA under helium, absolute pressure unreported. X_AL is an indexing placeholder."
+    }
+}

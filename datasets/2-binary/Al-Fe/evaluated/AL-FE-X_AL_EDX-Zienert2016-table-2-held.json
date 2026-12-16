@@ -1,0 +1,28 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "conditions": {"T": -1, "P": -1, "X_AL": [0.7117, 0.7167, 0.7167, 0.7217]},
+    "output": "X_AL_EDX",
+    "values": [[[0.705, 0.713, 0.705, 0.714]]],
+    "reference": "Zienert et al. (2016), Table 2, specimen EDX",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Four specimen assays in printed order, with a blank EDX cell for S3. X_AL indexes the nominal specimen compositions; T and P are indexing placeholders. These are specimen characterizations with no measured equilibrium phase endpoints.",
+    "source": {
+        "table": "2",
+        "printed_page": 18,
+        "pdf_page": 5,
+        "audit": "source-data/Zienert2016-Al-Fe.md",
+        "transcription": "source-data/Zienert2016-table-2.csv",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "raw_units": "at.% Al",
+        "conversion": "Divide the printed EDX value and its plus/minus by 100 for atomic fractions; no normalization.",
+        "specimens": ["S1", "S2-I", "S2-II", "S3", "S4"],
+        "nominal_al_at_pct": [71.17, 71.67, 71.67, 71.7, 72.17],
+        "edx_al_at_pct": [70.5, 71.3, 70.5, null, 71.4],
+        "edx_plus_minus_at_pct": [0.5, 0.6, 0.5, null, 0.4],
+        "rows_for_values": ["S1", "S2-I", "S2-II", "S4"],
+        "plus_minus_in_atomic_fraction": [0.005, 0.006, 0.005, 0.004],
+        "uncertainty_note": "Coverage or statistical definition of the printed plus/minus is not specified in Table 2."
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": ["AL5FE2_OC24"],
+    "solver": {
+        "mode": "manual",
+        "sublattice_site_ratios": [5, 2],
+        "sublattice_configurations": [["AL", "FE"]]
+    },
+    "conditions": {"P": 101325, "T": [580, 590, 600, 610]},
+    "output": "CPM",
+    "values": [[[27.03], [27.11], [27.20], [27.29]]],
+    "reference": "Zienert et al. (2016), Table 4, disordered-labeled η in the Fig. 9 anomaly window",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Held because Fig. 9 traces the broader anomaly to approximately 610 K. Table 4 labels these pooled values disordered, but there is no per-run phase-state verification for this interval.",
+    "source": {
+        "table": "4",
+        "printed_page": 21,
+        "pdf_page": 8,
+        "phase_as_reported": "Disordered η-AlFe",
+        "configuration_basis": "AL:FE is a nominal parent model target, not a measured composition or phase-state determination.",
+        "audit": "source-data/Zienert2016-Al-Fe.md",
+        "transcription": "source-data/Zienert2016-table-4.csv",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "raw_units": "J/(mol atoms K)",
+        "pressure_note": "101325 Pa is nominal; DSC under argon, absolute pressure unreported.",
+        "row_uncertainty": null
+    }
+}
