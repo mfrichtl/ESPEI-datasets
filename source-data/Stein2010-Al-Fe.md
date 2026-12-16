@@ -141,13 +141,13 @@ a hypothesis, not a measured valence or electronic contribution.
 
 ## Companion paper and source leads
 
-[Vogel, Stein & Palm (2010)](https://doi.org/10.1007/s00339-010-5619-y)
-is the follow-up anticipated in §3.2 [23]. Its publisher abstract
-covers the same HIPPO instrument, temperature series (1080–1120 °C)
-and cubic ε assignment, with 8.9756(2) Å at 1120 °C versus 8.9757(2)
-here. These clues indicate probable reuse; the full paper and run IDs
-are needed to establish which specimen, scans and refinement inputs
-are shared. Do not use the two lattice values as independent evidence.
+[Vogel, Stein & Palm (2010)](Vogel2010-Al-Fe.md) is the follow-up
+anticipated in §3.2 [23]. The full text identifies the shared HIPPO
+experiment through the explicit cross-citation, specimen geometry,
+calibration, scan sequence and matching phase fractions. Its additional
+temperature-dependent metrics are archived alongside the Stein records.
+The two 1120 °C refinements are dependent, including 8.9756(2) Å versus
+8.9757(2) Å here. Exact histogram and refinement IDs remain unavailable.
 
 The [Al–Fe checklist](future-sources/Al-Fe.md) links the historical
 arrests and discarded structure assignments [1–8], expansion

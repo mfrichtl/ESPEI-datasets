@@ -1,0 +1,26 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19"],
+  "output": "PHASE_MASS_FRACTION",
+  "conditions": {"T": [1363.15, 1363.15, 1373.15, 1373.15, 1383.15, 1383.15], "P": -1, "X_AL": [-1]},
+  "values": [[[0.499], [0.501], [0.335], [0.665], [0.393], [0.607]]],
+  "bibtex": "VogelSteinPalm2010AlFe",
+  "reference": "Vogel, Stein and Palm (2010), Table 1, additional temperature rows",
+  "comments": "Correlated phase mass fractions of the refined two-phase assemblages; no phase compositions inferred. The authors flag the 1110 °C weight fractions as anomalous. Other temperature rows reuse the Stein et al. archive.",
+  "source": {
+    "doi": "10.1007/s00339-010-5619-y",
+    "snapshot_sha256": "6c38b43a5fc4858d4e3b4c6607ede79294840b863132338e5a60e153ddf3b6d0",
+    "locator": "Printed p. 609/PDF p. 3, Table 1, weight fraction columns, 1090–1110 °C.",
+    "audit": "source-data/Vogel2010-Al-Fe.md#cell-volumes-phase-fractions-and-expansion",
+    "units": "mass fraction",
+    "phase_labels_as_printed": ["B2", "FeAl2", "B2", "ε", "B2", "ε"],
+    "phase_by_row": ["BCC_B2", "AL2FE_AP19", "BCC_B2", "CU5ZN8_D82", "BCC_B2", "CU5ZN8_D82"],
+    "temperature_as_printed_degC": [1090, 1090, 1100, 1100, 1110, 1110],
+    "reported_wt_pct": [49.9, 50.1, 33.5, 66.5, 39.3, 60.7],
+    "reported_uncertainty_wt_pct": [0.3, null, 0.4, null, 0.4, null],
+    "pressure": "Vacuum <1e-5 Torr; P = -1 indexes the archive only.",
+    "specimen": "Nominal Fe–60 at.% Al as-cast cylinder.",
+    "reused_rows": "100, 1080 and 1120 °C: AL-FE-PHASE_MASS_FRACTION-Stein2010-table-1.json, with Vogel's printed uncertainties crosswalked in the audit."
+  }
+}

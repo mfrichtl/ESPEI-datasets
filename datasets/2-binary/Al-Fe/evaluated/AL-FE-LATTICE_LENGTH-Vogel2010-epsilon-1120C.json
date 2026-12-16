@@ -1,0 +1,23 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["CU5ZN8_D82"],
+  "output": "LATTICE_LENGTH",
+  "conditions": {"T": [1393.15], "P": -1, "X_AL": [-1]},
+  "values": [[[8.9756]]],
+  "bibtex": "VogelSteinPalm2010AlFe",
+  "reference": "Vogel, Stein and Palm (2010), abstract and §5, epsilon lattice parameter",
+  "comments": "Alternate published refinement of the shared 1120 °C HIPPO data. Dependent on the Table 1 conventional-cell volume (a cubed). Keep the 8.9757(2) angstrom Stein value separate; no averaging.",
+  "source": {
+    "doi": "10.1007/s00339-010-5619-y",
+    "snapshot_sha256": "6c38b43a5fc4858d4e3b4c6607ede79294840b863132338e5a60e153ddf3b6d0",
+    "locator": "Printed pp. 607 and 611/PDF pp. 1 and 5, abstract and §5.",
+    "audit": "source-data/Vogel2010-Al-Fe.md#cell-volumes-phase-fractions-and-expansion",
+    "units": "angstrom",
+    "temperature_as_printed_degC": [1120],
+    "axis_by_row": ["a"],
+    "reported_uncertainty": [0.0002],
+    "pressure": "Vacuum <1e-5 Torr; P = -1 indexes the archive only.",
+    "specimen": "Nominal Fe–60 at.% Al as-cast cylinder; B2 + ε at 1120 °C."
+  }
+}

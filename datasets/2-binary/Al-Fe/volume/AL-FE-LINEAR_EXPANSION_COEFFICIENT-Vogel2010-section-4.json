@@ -1,0 +1,25 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82"],
+  "output": "LINEAR_EXPANSION_COEFFICIENT",
+  "conditions": {"T": [1373.15, 1373.15], "P": -1, "X_AL": [-1]},
+  "values": [[[0.000031], [0.000020]]],
+  "bibtex": "VogelSteinPalm2010AlFe",
+  "reference": "Vogel, Stein and Palm (2010), §4, linear expansion from high-temperature runs",
+  "comments": "Reported lattice-series slopes normalized at 1100 °C. T indexes the reference temperature, not an independent point derivative. Linear expansion, not volumetric expansion; both series are from a changing multiphase specimen, with phase composition not fixed by assay.",
+  "source": {
+    "doi": "10.1007/s00339-010-5619-y",
+    "snapshot_sha256": "6c38b43a5fc4858d4e3b4c6607ede79294840b863132338e5a60e153ddf3b6d0",
+    "locator": "Printed p. 610/PDF p. 4, §4; see Table 1 and Fig. 3 for the parent data.",
+    "audit": "source-data/Vogel2010-Al-Fe.md#cell-volumes-phase-fractions-and-expansion",
+    "units": "K^-1, linear",
+    "phase_by_row": ["BCC_B2", "CU5ZN8_D82"],
+    "reference_temperature_as_printed_degC": 1100,
+    "available_high_temperature_range_degC_by_row": [[1080, 1120], [1100, 1120]],
+    "reported_coefficient_in_1e-6_per_degC": [31, 20],
+    "reported_uncertainty_in_1e-6_per_degC": [2, 2],
+    "pressure": "Vacuum <1e-5 Torr; P = -1 indexes the archive only.",
+    "shared_evidence": "Dependent on the Table 1/Fig. 3 high-temperature lattice refinements; separate from the 18.0e-6 K^-1 coefficient adopted to calibrate the 100 °C B2 length."
+  }
+}

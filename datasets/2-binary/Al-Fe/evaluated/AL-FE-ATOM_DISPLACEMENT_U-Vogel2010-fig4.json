@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19"],
+  "output": "ATOM_DISPLACEMENT_U",
+  "conditions": {
+    "P": -1,
+    "T": [
+      373.15, 1353.15, 1363.15, 1373.15, 1383.15, 1393.15,
+      373.15, 1353.15, 1363.15, 1373.15, 1383.15, 1393.15,
+      373.15, 1353.15, 1363.15,
+      373.15, 1353.15, 1363.15,
+      1373.15, 1383.15, 1393.15,
+      1373.15, 1383.15, 1393.15,
+      1373.15, 1383.15, 1393.15,
+      1373.15, 1383.15, 1393.15,
+      1373.15, 1383.15, 1393.15
+    ],
+    "X_AL": [-1]
+  },
+  "values": [
+    [
+      [0.01458], [0.02722], [0.02803], [0.02652], [0.03061], [0.02557],
+      [0.01391], [0.03264], [0.03145], [0.02971], [0.03336], [0.02791],
+      [0.00858], [0.01806], [0.02035],
+      [0.01392], [0.02403], [0.02313],
+      [0.05673], [0.04890], [0.05018],
+      [0.04241], [0.01878], [0.03783],
+      [0.10942], [0.06684], [0.09687],
+      [0.00936], [0.03600], [0.00768],
+      [0.01397], [0.01992], [0.01252]
+    ]
+  ],
+  "bibtex": "VogelSteinPalm2010AlFe",
+  "reference": "Vogel, Stein and Palm (2010), Fig. 4, digitized atomic displacements",
+  "comments": "Plotted refinement parameters, including the reported 1110 °C epsilon anomaly and the tied 100 °C Al values. No complete epsilon displacement tensors or evidence of vibrational thermodynamics inferred.",
+  "source": {
+    "doi": "10.1007/s00339-010-5619-y",
+    "snapshot_sha256": "6c38b43a5fc4858d4e3b4c6607ede79294840b863132338e5a60e153ddf3b6d0",
+    "locator": "Printed p. 610/PDF p. 4, Fig. 4a–b, marker centers and vertical error bars.",
+    "audit": "source-data/Vogel2010-Al-Fe.md#coordinates-and-displacements",
+    "raw_coordinates": "source-data/Vogel2010-fig4-vector.csv",
+    "units": "angstrom^2",
+    "series_in_row_order": [
+      {"panel": "a", "phase": "BCC_B2", "site": "Fe", "component": "Uiso", "count": 6},
+      {"panel": "a", "phase": "BCC_B2", "site": "Al", "component": "Uiso", "count": 6},
+      {"panel": "a", "phase": "AL2FE_AP19", "site": "Fe", "component": "Uiso", "count": 3},
+      {"panel": "a", "phase": "AL2FE_AP19", "site": "Al", "component": "Uiso", "count": 3},
+      {"panel": "b", "phase": "CU5ZN8_D82", "site": "Fe1", "component": "U11", "count": 3},
+      {"panel": "b", "phase": "CU5ZN8_D82", "site": "Fe2", "component": "U11", "count": 3},
+      {"panel": "b", "phase": "CU5ZN8_D82", "site": "Fe2", "component": "U22", "count": 3},
+      {"panel": "b", "phase": "CU5ZN8_D82", "site": "Al1", "component": "Uiso", "count": 3},
+      {"panel": "b", "phase": "CU5ZN8_D82", "site": "Al2", "component": "Uiso", "count": 3}
+    ],
+    "digitized_error_bar_half_width": [
+      0.00009, 0.00016, 0.00017, 0.00028, 0.00031, 0.00041,
+      0.00013, 0.00032, 0.00032, 0.00043, 0.00049, 0.00064,
+      0.00026, 0.00064, 0.00068,
+      0.00013, 0.00032, 0.00033,
+      0.00268, 0.00238, 0.00206,
+      0.00412, 0.00274, 0.00322,
+      0.00506, 0.00262, 0.00409,
+      0.00202, 0.00291, 0.00165,
+      0.00097, 0.00122, 0.00085
+    ],
+    "pressure": "Vacuum <1e-5 Torr; P = -1 indexes the archive only.",
+    "specimen": "Nominal Fe–60 at.% Al as-cast cylinder. High-temperature data are the long scans, 30 min/orientation."
+  }
+}

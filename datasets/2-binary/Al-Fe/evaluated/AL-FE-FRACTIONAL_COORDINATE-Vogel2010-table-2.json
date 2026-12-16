@@ -1,0 +1,31 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["CU5ZN8_D82"],
+  "output": "FRACTIONAL_COORDINATE",
+  "conditions": {"T": [1373.15, 1373.15, 1373.15, 1373.15, 1373.15, 1383.15, 1383.15, 1383.15, 1383.15, 1383.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15], "P": -1, "X_AL": [-1]},
+  "values": [
+    [
+      [0.8308], [0.1366], [0.3558], [0.3130], [0.0133],
+      [0.8334], [0.1188], [0.3601], [0.3149], [0.0216],
+      [0.8293], [0.1364], [0.3534], [0.3140], [0.0140]
+    ]
+  ],
+  "bibtex": "VogelSteinPalm2010AlFe",
+  "reference": "Vogel, Stein and Palm (2010), Table 2, epsilon fractional coordinates",
+  "comments": "Five printed coordinate parameters per temperature, in table order. Site labels identify orbits, not measured site populations. The 1120 °C values are from the shared HIPPO experiment and differ from the Stein et al. refinement.",
+  "source": {
+    "doi": "10.1007/s00339-010-5619-y",
+    "snapshot_sha256": "6c38b43a5fc4858d4e3b4c6607ede79294840b863132338e5a60e153ddf3b6d0",
+    "locator": "Printed p. 610/PDF p. 4, Table 2.",
+    "audit": "source-data/Vogel2010-Al-Fe.md#coordinates-and-displacements",
+    "units": "fraction of conventional cell edge",
+    "coordinate_layout_per_temperature": ["Fe1 (8c) x", "Al1 (8c) x", "Fe2 (12e) x", "Al2 (24g) x", "Al2 (24g) z"],
+    "temperature_blocks_as_printed_degC": [1100, 1110, 1120],
+    "reported_scale": 10000,
+    "reported_coordinates": [8308, 1366, 3558, 3130, 133, 8334, 1188, 3601, 3149, 216, 8293, 1364, 3534, 3140, 140],
+    "reported_uncertainty_in_scaled_units": [7, 7, 8, 6, 7, 5, 9, 7, 10, 8, 6, 5, 6, 5, 6],
+    "pressure": "Vacuum <1e-5 Torr; P = -1 indexes the archive only.",
+    "specimen": "Nominal Fe–60 at.% Al as-cast cylinder; B2 + ε."
+  }
+}
