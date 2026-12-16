@@ -1,0 +1,42 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "conditions": {"P": -1, "T": 0, "X_AL": [
+        -1, -1, -1, -1, -1, -1,
+        -1, -1, -1, -1, -1, -1,
+        -1, -1, -1, -1, -1, -1,
+        -1, -1, -1, -1, -1, -1,
+        -1, -1, -1, -1, -1, -1,
+        -1, -1, -1, -1, -1, -1
+    ]},
+    "output": "ELASTIC_STIFFNESS_TENSOR",
+    "values": [[[
+        236100000000, 56400000000, 93900000000, 0, 0, 700000000,
+        56400000000, 243900000000, 52200000000, 0, 0, 1500000000,
+        93900000000, 52200000000, 246700000000, 0, 0, 1500000000,
+        0, 0, 0, 56400000000, 9100000000, 0,
+        0, 0, 0, 9100000000, 85000000000, 0,
+        700000000, 1500000000, 1500000000, 0, 0, 108800000000
+    ]]],
+    "reference": "Zienert et al. (2016), §4.1.2, Eq. (8)",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Calculated crystal stiffnesses. The last axis indexes the 6×6 Voigt matrix in printed row-major order, not different compositions. No rotation, symmetry change, or mapping to a database phase is implied.",
+    "source": {
+        "printed_page": 17,
+        "pdf_page": 4,
+        "audit": "source-data/Zienert2016-Al-Fe.md#elasticity-thermal-expansion-and-calculated-heat-capacity",
+        "transcription": "source-data/Zienert2016-eq-8-GPa.csv",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "evidence_kind": "DFT_linear_elastic_response",
+        "method": "PBE/GGA stress–strain response in the linear elastic regime, using the Elastic tool.",
+        "structure": "Ordered nonmagnetic C2/m Fe2Al5 approximant from §3.1 and Table 1.",
+        "nominal_X_AL": 0.7142857142857143,
+        "voigt_indices": [1, 2, 3, 4, 5, 6],
+        "raw_units": "GPa",
+        "units": "Pa",
+        "conversion_factor_to_Pa": 1000000000,
+        "pressure_note": "No numeric pressure specified; P = -1 is an archival index.",
+        "row_uncertainty": null
+    }
+}

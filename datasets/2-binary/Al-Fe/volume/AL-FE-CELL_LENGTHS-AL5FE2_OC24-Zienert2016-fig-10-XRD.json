@@ -1,0 +1,27 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": ["AL5FE2_OC24"],
+    "conditions": {"P": -1, "T": -1, "X_AL": [-1, -1, -1]},
+    "output": "CELL_LENGTHS",
+    "values": [[[7.6610e-10, 6.4152e-10, 4.2196e-10]]],
+    "reference": "Zienert et al. (2016), §4.2.2 and Fig. 10, S2 quenched from 1273 K",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Orthorhombic parent η lattice lengths refined after quenching. The last axis indexes a, b and c rather than compositions. The 1273 K hold is not the diffraction measurement temperature.",
+    "source": {
+        "printed_pages": [19, 20],
+        "pdf_pages": [6, 7],
+        "audit": "source-data/Zienert2016-Al-Fe.md#elasticity-thermal-expansion-and-calculated-heat-capacity",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "evidence_kind": "powder_XRD_refined_cell",
+        "specimen": "Fig. 10 S2, §4.2.2 describes samples of S2-I composition",
+        "nominal_X_AL": 0.7167,
+        "space_group": "Orthorhombic η, indexed against Burkhardt et al. (Cmcm, #63).",
+        "hold_temperature_K": 1273,
+        "length_axes": ["a", "b", "c"],
+        "reported_lengths_angstrom": [7.6610, 6.4152, 4.2196],
+        "units": "m",
+        "condition_note": "Diffraction measurement temperature and pressure are not quantified; T = -1 and P = -1 are archival indices.",
+        "row_uncertainty": null
+    }
+}

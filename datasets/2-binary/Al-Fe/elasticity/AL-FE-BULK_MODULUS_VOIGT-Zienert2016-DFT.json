@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "conditions": {"P": -1, "T": 0, "X_AL": [0.7142857142857143]},
+    "output": "BULK_MODULUS_VOIGT",
+    "values": [[[125700000000]]],
+    "reference": "Zienert et al. (2016), §4.1.2, reported Voigt bulk modulus",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Reported as-printed Voigt average of the calculated 0 K stiffness tensor. Distinct from the isothermal curvature modulus in Fig. 4.",
+    "source": {
+        "printed_page": 17,
+        "pdf_page": 4,
+        "audit": "source-data/Zienert2016-Al-Fe.md#elasticity-thermal-expansion-and-calculated-heat-capacity",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "evidence_kind": "dependent_DFT_stiffness_reduction",
+        "shared_evidence": "Zienert2016 Eq. (8) elastic stiffness tensor.",
+        "structure": "Ordered nonmagnetic C2/m Fe2Al5 approximant from §3.1 and Table 1.",
+        "reported_GPa": 125.7,
+        "units": "Pa",
+        "conversion_factor_to_Pa": 1000000000,
+        "pressure_note": "No numeric pressure specified; P = -1 is an archival index.",
+        "row_uncertainty": null
+    }
+}

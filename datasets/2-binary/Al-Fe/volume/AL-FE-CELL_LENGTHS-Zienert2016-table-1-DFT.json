@@ -1,0 +1,33 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "conditions": {"P": -1, "T": 0, "X_AL": [-1, -1, -1]},
+    "output": "CELL_LENGTHS",
+    "values": [[[4.2093e-10, 7.3784e-10, 6.4773e-10]]],
+    "reference": "Zienert et al. (2016), §3.1 and Table 1",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Relaxed ordered monoclinic DFT cell. The last axis indexes a, b and c at one composition; the reported angle and fractional sites are in source metadata.",
+    "source": {
+        "printed_page": 16,
+        "pdf_page": 3,
+        "audit": "source-data/Zienert2016-Al-Fe.md#elasticity-thermal-expansion-and-calculated-heat-capacity",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "evidence_kind": "DFT_relaxed_structure",
+        "space_group": "C2/m, #12, unique axis b, cell choice 1 as reported",
+        "formula": "Fe2Al5",
+        "nominal_X_AL": 0.7142857142857143,
+        "formula_units_per_cell": 2,
+        "length_axes": ["a", "b", "c"],
+        "reported_lengths_angstrom": [4.2093, 7.3784, 6.4773],
+        "units": "m",
+        "reported_angle": {"symbol": "α", "degrees": 92.863},
+        "wyckoff_basis_fractional": [
+            {"atom": "Al (1)", "site": "2a", "xyz": [0.0000, 0.0000, 0.0000]},
+            {"atom": "Al (2)", "site": "8j", "xyz": [0.1825, 0.6561, 0.2550]},
+            {"atom": "Fe", "site": "4i", "xyz": [0.0000, 0.3383, 0.2412]}
+        ],
+        "pressure_note": "No numeric calculation pressure specified; P = -1 is an archival index.",
+        "row_uncertainty": null
+    }
+}

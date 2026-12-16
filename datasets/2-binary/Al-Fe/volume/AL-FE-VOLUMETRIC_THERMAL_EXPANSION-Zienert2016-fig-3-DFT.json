@@ -1,0 +1,37 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "conditions": {"P": -1, "X_AL": [0.7142857142857143], "T": [
+        2, 10, 20, 30, 40, 50, 60, 80, 100, 125, 150, 175, 200, 250, 298.15, 350,
+        400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600,
+        1700, 1800, 1900, 2000
+    ]},
+    "output": "VOLUMETRIC_THERMAL_EXPANSION",
+    "values": [[
+        [-1e-8], [-2.5e-7], [-7.3e-7], [-8.0e-7], [-2.6e-7], [8.5e-7], [2.40e-6],
+        [6.17e-6], [1.005e-5], [1.431e-5], [1.773e-5], [2.036e-5], [2.241e-5],
+        [2.522e-5], [2.692e-5], [2.815e-5], [2.899e-5], [3.012e-5], [3.090e-5],
+        [3.156e-5], [3.218e-5], [3.283e-5], [3.354e-5], [3.434e-5], [3.524e-5],
+        [3.627e-5], [3.744e-5], [3.877e-5], [4.028e-5], [4.200e-5], [4.397e-5],
+        [4.622e-5], [4.883e-5]
+    ]],
+    "reference": "Zienert et al. (2016), Fig. 3 and Eq. (6)",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "Samples of the calculated volumetric expansion coefficient αV. No factor of three, pressure adjustment, or integration into a volume model is applied. The negative low-temperature segment is present in the plotted path.",
+    "source": {
+        "printed_page": 18,
+        "pdf_page": 5,
+        "audit": "source-data/Zienert2016-Al-Fe.md#elasticity-thermal-expansion-and-calculated-heat-capacity",
+        "transcription": "source-data/Zienert2016-figs-2-4-DFT.csv",
+        "csv_column": "alpha_in_1e-6_per_K",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "evidence_kind": "digitized_DFT_QHA_curve",
+        "structure": "Ordered nonmagnetic C2/m Fe2Al5 approximant from §3.1 and Table 1.",
+        "raw_units": "10^-6 K^-1",
+        "units": "K^-1",
+        "conversion_factor_to_per_K": 1e-6,
+        "pressure_note": "No numeric calculation pressure specified; P = -1 is an archival index.",
+        "row_uncertainty": null
+    }
+}

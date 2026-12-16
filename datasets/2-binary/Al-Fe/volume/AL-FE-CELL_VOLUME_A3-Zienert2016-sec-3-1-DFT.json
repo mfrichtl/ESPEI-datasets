@@ -1,0 +1,25 @@
+{
+    "disabled": true,
+    "components": ["AL", "FE"],
+    "phases": [],
+    "conditions": {"P": -1, "T": 0, "X_AL": [0.7142857142857143]},
+    "output": "CELL_VOLUME_A3",
+    "values": [[[200.92]]],
+    "reference": "Zienert et al. (2016), §3.1, relaxed unit cell",
+    "bibtex": "ZienertEtAl2016AlFe",
+    "comments": "As-printed volume of the relaxed DFT cell. This is a unit-cell volume, not a molar volume or a volume for the disordered parent.",
+    "source": {
+        "printed_page": 16,
+        "pdf_page": 3,
+        "audit": "source-data/Zienert2016-Al-Fe.md#elasticity-thermal-expansion-and-calculated-heat-capacity",
+        "snapshot_sha256": "f3d9fbe79991b28e83cc82777c0f00d6c7cf46ccb9ac7e8ff68150f12fb11d6f",
+        "evidence_kind": "DFT_relaxed_structure",
+        "units": "angstrom^3/unit cell",
+        "structure": "Ordered nonmagnetic C2/m Fe2Al5 approximant from §3.1 and Table 1.",
+        "formula_units_per_cell": 2,
+        "atoms_per_cell": 14,
+        "shared_evidence": "Same relaxed cell as the §3.1 and Table 1 DFT geometry record.",
+        "pressure_note": "No numeric calculation pressure specified; P = -1 is an archival index.",
+        "row_uncertainty": null
+    }
+}

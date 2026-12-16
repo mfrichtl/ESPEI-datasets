@@ -92,6 +92,72 @@ values; S3 has no assay in the table. The authors' pooled
   parent η; it does not determine parent channel occupancies or choose
   between the `5:2` and `8:4:3` CEF descriptions.
 
+## Elasticity, thermal expansion and calculated heat capacity
+
+Sections 3–4.1 describe a nonmagnetic, fully occupied monoclinic
+\(C2/m\) approximant at ordered Fe₂Al₅ composition. The authors used
+PBE/GGA with PAW in Quantum ESPRESSO, Phonopy finite displacements, and
+the quasi-harmonic approximation (QHA) over nine volumes spanning
+−1% to +5% of the relaxed volume. The linear-elastic tensor uses
+stress response to small strains. The Fig. 2–4 calculations share the
+same structure and thermophysical model. They give no disordered-parent
+or variant-specific property model, and continue above the paper's
+approximately 1431 K melting temperature. No numerical calculation
+pressure is specified. Keep these records disabled; there is no
+identified ordered-phase mapping or approved fitting use.
+
+| Source (printed/PDF) | Archived evidence |
+| --- | --- |
+| §3.1, Table 1 (16/3) | [Relaxed cell](../datasets/2-binary/Al-Fe/volume/AL-FE-CELL_LENGTHS-Zienert2016-table-1-DFT.json): lengths, printed angle, and all three Wyckoff entries, with [reported volume](../datasets/2-binary/Al-Fe/volume/AL-FE-CELL_VOLUME_A3-Zienert2016-sec-3-1-DFT.json) of 200.92 Å³ per conventional cell (two Fe₂Al₅ formula units). The prose labels the angle \(\alpha\) while Table 1 specifies unique axis \(b\); preserve both as printed rather than standardizing the cell or rotating the tensor. |
+| Eq. (8), §4.1.2 (17/4) | [Full 6×6 Voigt stiffness tensor](../datasets/2-binary/Al-Fe/elasticity/AL-FE-ELASTIC_STIFFNESS_TENSOR-Zienert2016-eq-8-DFT.json) at 0 K, including all 13 independent components, from the [GPa transcription](Zienert2016-eq-8-GPa.csv). The Pa dataset follows printed Voigt order. |
+| §4.1.2 (17/4) | Reported [Voigt bulk modulus](../datasets/2-binary/Al-Fe/elasticity/AL-FE-BULK_MODULUS_VOIGT-Zienert2016-DFT.json) 125.7 GPa and [Voigt shear modulus](../datasets/2-binary/Al-Fe/elasticity/AL-FE-SHEAR_MODULUS_VOIGT-Zienert2016-DFT.json) 85.0 GPa at 0 K. They are reductions of Eq. (8), not independent evidence. |
+| Fig. 2 left (17/4) | Calculated [fixed-volume \(C_V\)](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CVM_DFT-Zienert2016-fig-2-fixed-volume.json), [phonon-only \(C_p\)](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CPM_DFT-Zienert2016-fig-2-phonons.json) and [phonon-plus-electron \(C_p\)](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CPM_DFT-Zienert2016-fig-2-phonons-electrons.json) in J/(mol atoms·K). Fig. 2 right and Fig. 13 replot the total curve. |
+| Figs. 3–4 (18/5) | [Volumetric expansion](../datasets/2-binary/Al-Fe/volume/AL-FE-VOLUMETRIC_THERMAL_EXPANSION-Zienert2016-fig-3-DFT.json) in K⁻¹ and [isothermal bulk modulus](../datasets/2-binary/Al-Fe/elasticity/AL-FE-BULK_MODULUS_ISOTHERMAL-Zienert2016-fig-4-DFT.json) in Pa. The negative low-temperature expansion is visible on the published path. |
+| §4.2.2, Fig. 10 (19–20/6–7) | [Measured orthorhombic cell lengths](../datasets/2-binary/Al-Fe/volume/AL-FE-CELL_LENGTHS-AL5FE2_OC24-Zienert2016-fig-10-XRD.json) match the parent structure after quenching from 1273 K. The diffraction measurement temperature was not reported, so 1273 K appears only as preparation metadata. This measured cell and the DFT cell are separate records. |
+
+The authors calculate volumetric expansivity and isothermal bulk modulus
+from the equilibrium volume \(V_{\min}(T)\) and Helmholtz free energy \(F\):
+
+$$
+\alpha_V(T)=\frac{1}{V_{\min}(T)}
+\left(\frac{\partial V_{\min}}{\partial T}\right)_P,
+\qquad
+B_T(T)=V_{\min}(T)
+\left.\left(\frac{\partial^2 F}{\partial V^2}\right)_T\right|_{V=V_{\min}(T)}.
+$$
+
+\(T\) is temperature in K, \(P\) is the calculation pressure, and \(F\)
+and \(V\) use the same cell basis. No factor of three is needed for
+\(\alpha_V\). The Fig. 4 curvature modulus near 2 K is about 123.98 GPa,
+distinct from the 125.7 GPa Voigt average at 0 K. Do not replace one
+with the other or infer a pressure derivative.
+
+### Reproducing the digitization
+
+[Curve samples and raw coordinates](Zienert2016-figs-2-4-DFT.csv)
+come from the PDF vector strokes (`pdftocairo -f N -l N -svg` at PDF
+pages 4 and 5). The CSV stores SVG page points with positive \(x\)
+to the right and positive \(y\) down, after applying the path transforms.
+For Fig. 2 left only, use the long-dashed, dotted and solid black
+paths respectively for \(C_V\), phonon \(C_p\) and total \(C_p\).
+For each panel use affine calibration between these tick centers:
+
+| Panel | \(x\) at 0 / 2000 K (pt) | \(y\) at labeled ordinate values (pt) |
+| --- | --- | --- |
+| Fig. 2 left | 132.269500 / 285.675714 | 687.328125 / 558.203125 at 0 / 30 J/(mol atoms·K) |
+| Fig. 3 | 88.374979 / 249.437442 | 227.503906 / 69.597656 at 0 / 50 in \(10^{-6}\ \mathrm{K^{-1}}\) |
+| Fig. 4 | 90.624979 / 249.542911 | 461.593750 / 302.683594 at 80 / 130 GPa |
+
+Interpolate linearly along each stroke at the 33 sampled temperatures
+in the CSV. At 2 K, take the initial endpoint of Fig. 4: its calibrated
+temperature is about 2.016 K. The other paths start just below 2 K.
+The lower bound of the plotted temperature axis is 0 K; the strokes
+do not supply an exact 0 K value. The last samples are at the 2000 K
+axis boundary. These are plotted-curve values rounded to two decimals
+in the plot's units, not author-supplied numerical grids or uncertainty
+estimates. Convert GPa to Pa by \(10^9\) and the plotted expansion to
+K⁻¹ by \(10^{-6}\). No fit was performed.
+
 ## Crosswalk to 2017 Table A.6
 
 [Zienert et al. (2017)](Zienert2017-Al-Fe.md), §§2.1 and 3.3–3.4,
@@ -158,7 +224,15 @@ cycle caveats.
 Checked all 82 Cp pairs and the Table 2 entries against the PDF and
 verified the JSON split, mol-atom basis, nominal endmember mapping,
 and five exact-temperature pairs shared with 2017. The default loader
-returns only the parent Cp record; including disabled data returns all
-six records. `espei --check-datasets datasets` passed. All 34 enabled
-temperature and Cp values reached libreCalphad's direct-fit preparation
-unchanged. No fit was run.
+returns only the parent Cp record; including disabled data returned all
+six original records. `espei --check-datasets datasets` passed. All 34
+enabled temperature and Cp values reached libreCalphad's direct-fit
+preparation unchanged. No fit was run.
+
+For the property archive, checked every Eq. (8) entry against the PDF
+and recomputed the two Voigt reductions (125.744 and 84.987 GPa, which
+round to the reported values). Checked both cell records and the relaxed
+cell volume against the source, and reproduced all 165 digitized values
+from the five PDF vector paths. The inclusive loader returns 17 records;
+the default selection still contains only the original 34 parent-η Cp
+values.

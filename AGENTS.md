@@ -14,6 +14,18 @@ existing records, or revise an approved assessment's input selection.
   overlap, and eligibility checks to each system. Track evidence that cannot
   yet be verified or extracted in the affected system's checklist, with the
   specific blocker.
+- Inventory all reported material properties during ingestion, including
+  elastic tensors and moduli, volume, thermal expansion, and other measured
+  or calculated properties that future models may use. Archive verifiable
+  numerical evidence as validated datasets even when the current assessment
+  cannot use it. Keep measured, calculated, and derived results distinct;
+  archive unsupported or comparison-only records with `disabled: true`.
+  Prefer tables or supplementary numbers and use reproducible digitization
+  for distinct plotted evidence. Link replots and dependent reductions
+  without counting them as independent observations. If you are unsure what
+  a new property represents, whether to include it, or how to record its
+  units, basis, or state, ask the user for input. Continue ingesting the
+  properties you can verify.
 - Confirm the edition and citation against the paper and publisher metadata.
   Inspect the rendered pages, captions, axes, legends, table headings, and
   footnotes; OCR is a locator, not evidence. Prefer primary tables to plots
