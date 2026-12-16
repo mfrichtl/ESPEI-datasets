@@ -179,7 +179,12 @@ does not validate its ordered solid description.
   partition and calorimetry evidence, see the
   [Chipman–Floridis audit](ChipmanFloridis1955-Al-partition.md) and the
   [Ag–Al](future-sources/Ag-Al.md) checklist.
-- [9] Gross–Levi–Dewing–Wilson is the direct 1300 °C effusion lead.
+- [9] [Gross–Levi–Dewing–Wilson](Gross1961-Al-Fe.md#replots-and-dependent-calculations)
+  supplies the four open triangles at 1300 °C (two liquids and two
+  solids). All four match Gross Table I's coefficient column, including
+  the 0.21 Al row whose printed activity disagrees with its coefficient.
+  These triangles reuse Gross's effusion data; the 1315 °C transpiration
+  observations are separate.
   [10] `EldridgeKomarek1964AlFe` and [11] `RadcliffeAverbachCohen1961FeAl`
   are the original solid datasets behind the long extrapolations.
   Coskun's [10] agrees with the AIME index byline; Woolley–Elliott's

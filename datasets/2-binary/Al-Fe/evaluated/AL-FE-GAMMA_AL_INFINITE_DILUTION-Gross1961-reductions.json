@@ -1,0 +1,28 @@
+{
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2"],
+  "output": "GAMMA_AL_INFINITE_DILUTION",
+  "conditions": {"P": -1, "T": 1193.15, "X_AL": [0, 0]},
+  "values": [[[0.0058, 0.0080]]],
+  "disabled": true,
+  "reference": "Gross et al. (1961), p. 410, limiting coefficient comparisons",
+  "bibtex": "GrossEtAl1961AlFe",
+  "source": {
+    "locator": "Discussion of Fig. 1, pp. 409–411 (PDF pp. 7–9).",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "audit": "source-data/Gross1961-Al-Fe.md",
+    "pressure_basis": "Unreported; -1 is an archival unknown.",
+    "units": "Dimensionless Raoultian Al activity coefficient with pure liquid Al as standard.",
+    "reduction_in_row_order": ["Chipman–Floridis transformed with the Hansen–Anderko diagram and assumed constant partial heat", "Extrapolation of the present 920 °C alloy data"],
+    "adopted_distribution_coefficient_at_infinite_dilution": 2.4,
+    "adopted_partial_heat_magnitudes_kcal_per_mol_Al": {
+      "0_to_40_at_pct_Al": 14,
+      "50_to_75_at_pct_Al": 7.5,
+      "liquid_for_Al_rich_temperature_reduction": 7.5,
+      "historical_epsilon_and_zeta_for_temperature_reduction": 10,
+      "liquid_iron_for_Chipman_reduction": 14,
+      "solid_iron_for_Chipman_reduction": 16.5
+    },
+    "hold_reason": "Dependent extrapolations and approximate heat assumptions; no new limiting-dilution or calorimetric observation."
+  }
+}

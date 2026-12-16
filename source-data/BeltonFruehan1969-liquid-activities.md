@@ -111,8 +111,10 @@ the phase-scope check for each new candidate.
 
 ## Citation and follow-up audit
 
-- [1] Gross–Levi–Dewing–Wilson: direct Al–Fe vapor-pressure study
-  at 1300 °C. [2] [Coskun–Elliott](CoskunElliott1968-Al-Fe.md): four
+- [1] [Gross–Levi–Dewing–Wilson](Gross1961-Al-Fe.md): two independent
+  liquid effusion activities at 1300 °C. The paper and discussion end on
+  p. 412; Campbell's appendix explains the citation through p. 416.
+  [2] [Coskun–Elliott](CoskunElliott1968-Al-Fe.md): four
   direct Al-rich liquid measurements now available at 1315 °C.
   Keep them at the reported temperature and treat extrapolations as
   reuse. [3] Pehlke: phase-diagram-derived comparator, not direct

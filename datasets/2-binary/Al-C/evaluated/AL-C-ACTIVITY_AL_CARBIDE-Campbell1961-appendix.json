@@ -1,0 +1,25 @@
+{
+  "components": ["AL", "C"],
+  "phases": ["AL4C3"],
+  "output": "ACTIVITY_AL_CARBIDE",
+  "conditions": {"P": -1, "T": 1193.15, "X_AL": [0.5714285714285714]},
+  "values": [[[0.023]]],
+  "disabled": true,
+  "reference": "Campbell (1961), Appendix, adopted activity at 920 °C",
+  "bibtex": "Campbell1961Al4C3",
+  "source": {
+    "locator": "Appendix pp. 413–415 (PDF pp. 11–13), Results.",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "audit": "source-data/Campbell1961-Al-C.md",
+    "reported_temperature_C": 920,
+    "pressure_basis": "Evacuated capillary apparatus, pressure unreported; -1 is an archival unknown.",
+    "composition_basis": "Stoichiometric carbide composition for indexing; the experiment uses carbide with residual graphite and separate reagents.",
+    "phase_label_basis": "Formula label for archive only; no shared phase model.",
+    "activity_basis": "Dimensionless, relative to pure liquid Al at 920 °C, with graphite present.",
+    "Al_Pb_mass_ratio": {
+      "pure_Al": {"reported_runs": 13, "mean": 1.92, "printed_plus_minus": 0.004, "reported_single_run_mean_deviation": 0.138},
+      "carbide": {"reported_successful_runs": 40, "total_copper_mean": 0.182, "total_copper_plus_minus": 0.0067, "hot_end_mean": 0.142, "hot_end_plus_minus": 0.0072, "adopted": 0.155}
+    },
+    "hold_reason": "Activity for the carbide–graphite equilibrium with no covering shared model. Its formation Gibbs reduction uses this same observation."
+  }
+}

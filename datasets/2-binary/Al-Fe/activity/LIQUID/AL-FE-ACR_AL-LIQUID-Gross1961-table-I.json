@@ -1,0 +1,25 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["LIQUID"],
+  "output": "ACR_AL",
+  "conditions": {"P": 101325, "T": 1573.15, "X_AL": [0.64, 0.75]},
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1573.15, "X_AL": 1.0}},
+  "values": [[[0.38, 0.63]]],
+  "reference": "Gross et al. (1961), Table I, 1300 °C liquid alloys",
+  "bibtex": "GrossEtAl1961AlFe",
+  "source": {
+    "locator": "Table I, p. 408 (PDF p. 6); methods and effusion limitations, pp. 405–407; liquid Al standard, p. 409.",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "raw_table": "source-data/Gross1961-table-I.csv",
+    "audit": "source-data/Gross1961-Al-Fe.md",
+    "table_row_numbers_in_print_order": [9, 10],
+    "reported_temperature_C": 1300,
+    "pressure_basis": "Evacuated effusion apparatus; total pressure unreported. 101325 Pa is nominal for condensed-phase model and standard, without correction.",
+    "composition_basis": "Analyzed bulk atomic fraction Al.",
+    "reported_phase": "liq.",
+    "reported_gamma_Al": [0.59, 0.84],
+    "reported_activity_uncertainties": [null, null],
+    "method": "Salt-free effusion in BeO with 0.5 mm aperture, reduced against a shared pure liquid Al calibration. The paper gives no individual pressure or gas-speciation data.",
+    "overlap": "Both liquid rows are replotted in Coskun–Elliott Fig. 2 and reused in the Gross discussion's 1600 °C extrapolation."
+  }
+}

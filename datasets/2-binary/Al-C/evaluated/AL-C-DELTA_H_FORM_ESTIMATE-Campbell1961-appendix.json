@@ -1,0 +1,25 @@
+{
+  "components": ["AL", "C"],
+  "phases": ["AL4C3"],
+  "output": "DELTA_H_FORM_ESTIMATE",
+  "conditions": {"P": -1, "T": -1, "X_AL": [0.5714285714285714]},
+  "values": [[[-150624.0]]],
+  "disabled": true,
+  "reference": "Campbell (1961), Appendix, derived standard enthalpy of formation",
+  "bibtex": "Campbell1961Al4C3",
+  "source": {
+    "locator": "Appendix p. 416 (PDF p. 14).",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "audit": "source-data/Campbell1961-Al-C.md",
+    "composition_basis": "Stoichiometric Al4C3; formula phase label for archive only.",
+    "units": "J per mole of Al4C3 formula units, not per mole of atoms.",
+    "reported_kcal_per_mol_formula": -36,
+    "reported_plus_minus_kcal_per_mol_formula": 3,
+    "converted_plus_minus_J_per_mol_formula": 12552,
+    "reference_basis": "Standard formation from standard elemental Al and C. The enthalpy value has no explicit temperature or pressure on p. 416; -1 entries are archival unknowns. 920 °C is the Gibbs measurement temperature.",
+    "adopted_carbide_entropy_cal_per_mol_formula_K": 31.3,
+    "adopted_entropy_plus_minus_cal_per_mol_formula_K": 2.5,
+    "older_estimates_kcal_per_mol_formula_as_quoted": [-21, -40, -47, -31],
+    "hold_reason": "Estimate derived from the 920 °C Gibbs result and assumed thermal functions, not new formation calorimetry."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "components": ["AL", "C"],
+  "phases": ["AL4C3"],
+  "output": "DELTA_G_FORM",
+  "conditions": {"P": -1, "T": 1193.15, "X_AL": [0.5714285714285714]},
+  "values": [[[-149787.2]]],
+  "disabled": true,
+  "reference": "Campbell (1961), Appendix, ΔG of carbide formation at 920 °C",
+  "bibtex": "Campbell1961Al4C3",
+  "source": {
+    "locator": "Appendix pp. 415–416 (PDF pp. 13–14); abstract conflict on p. 403 (PDF p. 1).",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "audit": "source-data/Campbell1961-Al-C.md",
+    "activity_record": "datasets/2-binary/Al-C/evaluated/AL-C-ACTIVITY_AL_CARBIDE-Campbell1961-appendix.json",
+    "pressure_basis": "Evacuated capillary apparatus, pressure unreported; -1 is an archival unknown.",
+    "composition_basis": "Stoichiometric Al4C3; formula phase label for archive only.",
+    "units": "J per mole of Al4C3 formula units, not per mole of atoms.",
+    "reference_reaction": "4 Al(l) + 3 C(graphite) -> Al4C3(s) at 920 °C.",
+    "reported_cal_per_mol_formula": -35800,
+    "reported_systematic_change_cal_per_mol_formula": [-1200, 2300],
+    "abstract_as_printed": "ΔG_1192 = 35.8 kcal; disagrees in sign and temperature subscript with the appendix's ΔG_1193 = −35.8 kcal.",
+    "hold_reason": "Derived from the same adopted carbide activity, with no implemented phase or comparison adapter."
+  }
+}

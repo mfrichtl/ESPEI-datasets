@@ -1,0 +1,26 @@
+{
+  "components": ["AL", "FE"],
+  "phases": ["BCC_A2"],
+  "output": "ACTIVITY_AL_SPECIMEN",
+  "conditions": {"P": -1, "T": 1573.15, "X_AL": [0.21]},
+  "values": [[[0.166]]],
+  "disabled": true,
+  "reference": "Gross et al. (1961), Table I, held α activity at 1300 °C",
+  "bibtex": "GrossEtAl1961AlFe",
+  "source": {
+    "locator": "Table I, p. 408 (PDF p. 6); liquid Al standard, p. 409.",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "raw_table": "source-data/Gross1961-table-I.csv",
+    "audit": "source-data/Gross1961-Al-Fe.md",
+    "table_row_numbers_in_print_order": [7],
+    "reported_temperature_C": 1300,
+    "pressure_basis": "Evacuated effusion apparatus, no numerical total pressure; -1 is an archival unknown.",
+    "composition_basis": "Analyzed bulk atomic fraction Al.",
+    "activity_basis": "Dimensionless; pure liquid Al at the measurement temperature.",
+    "reported_phase": "α",
+    "reported_activity_as_printed": "0.16₆",
+    "reported_gamma_Al": [0.08],
+    "reported_activity_uncertainties": [null],
+    "hold_reason": "Printed a(Al) = 0.166 is incompatible with the printed x(Al) and gamma(Al). Coskun–Elliott Fig. 2 is consistent with the coefficient column, but does not independently establish a corrected activity."
+  }
+}

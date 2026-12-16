@@ -1,0 +1,24 @@
+{
+  "components": ["AL", "C"],
+  "phases": ["AL4C3"],
+  "output": "CPM_ESTIMATE",
+  "conditions": {"P": -1, "T": 1200, "X_AL": [0.5714285714285714]},
+  "values": [[[28.0328]]],
+  "disabled": true,
+  "reference": "Campbell (1961), Appendix, extrapolated carbide heat capacity",
+  "bibtex": "Campbell1961Al4C3",
+  "source": {
+    "locator": "Appendix p. 416 (PDF p. 14).",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "audit": "source-data/Campbell1961-Al-C.md",
+    "composition_basis": "Stoichiometric Al4C3; formula phase label for archive only.",
+    "pressure_basis": "No pressure specified for the estimate; -1 is an archival unknown.",
+    "units": "J per mole of atoms per K.",
+    "reported_atomic_heat_cal_per_mol_atoms_K": 6.7,
+    "join_temperature_K": 650,
+    "formula_units": "Cp in cal per mole of Al4C3 formula units per K; T in K.",
+    "low_branch_constant_and_linear_coefficient": [24.08, 0.0316],
+    "high_branch_constant_and_linear_coefficient": [41.70, 0.0045],
+    "hold_reason": "The 1200 K atomic heat is the rounded value of an extrapolation used to derive standard formation enthalpy, not a measured Cp."
+  }
+}

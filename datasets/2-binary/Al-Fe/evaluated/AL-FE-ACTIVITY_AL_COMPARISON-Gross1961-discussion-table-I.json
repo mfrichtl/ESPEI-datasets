@@ -1,0 +1,23 @@
+{
+  "components": ["AL", "FE"],
+  "phases": ["LIQUID"],
+  "output": "ACTIVITY_AL_COMPARISON",
+  "conditions": {"P": -1, "T": 1873.15, "X_AL": [0.64, 0.64, 0.75, 0.75]},
+  "values": [[[0.50, 0.41, 0.69, 0.65]]],
+  "disabled": true,
+  "reference": "Pehlke discussion in Gross et al. (1961), Discussion Table I",
+  "bibtex": "GrossEtAl1961AlFe",
+  "source": {
+    "locator": "Discussion Table I, p. 412 (PDF p. 10), read across each row.",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "audit": "source-data/Gross1961-Al-Fe.md",
+    "reported_temperature_C": 1600,
+    "pressure_basis": "Unreported; -1 is an archival unknown.",
+    "units": "Dimensionless Al activity relative to pure liquid Al.",
+    "column_in_row_order": ["Estimated from phase diagram", "Extrapolated from experimental data", "Estimated from phase diagram", "Extrapolated from experimental data"],
+    "reported_fusion_heat_kcal_per_mol": 6.5,
+    "reported_fusion_heat_plus_minus_kcal_per_mol": 0.2,
+    "fusion_heat_basis": "Pehlke's inverse phase-diagram estimate; either FeAl3 or Fe2Al5 as written, with the molar normalization and temperature unresolved.",
+    "hold_reason": "Phase-diagram reductions and regular-solution extrapolations of the same 1300 °C liquid alloy data, with no new 1600 °C observations."
+  }
+}

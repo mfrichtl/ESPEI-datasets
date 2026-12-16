@@ -1,5 +1,7 @@
 # Al–O — source checklist
 
+- [x] [Gross et al. (1961), effusion apparatus and results](../Gross1961-Al-Fe.md#methods-and-reference) — the 1300 °C Al–Fe study reports Be contamination of the alloy and condensate from the BeO cell but gives no gas species measurement, oxide pressure or quantitative Be correction. Keep the [Brewer–Searcy](Al.md#neutral-atomic-gas-and-vapor) and Porter–Schissel–Inghram species leads separate.
+
 - [ ] Dow Chemical (1967), *JANAF Thermochemical Tables*, AlO(g) — [Coskun–Elliott](../CoskunElliott1968-Al-Fe.md) [3], evaluated trace vapor in the carrier gas. Verify the calculation conditions and distinguish AlO from the [Al–H–O](Al-H-O.md) estimates; none was a separate condensate measurement.
 - [ ] [McDonald–Stull (1961), AZ-80](https://doi.org/10.1021/je60011a039) — [McDonald Al ref. 12](../McDonald1967-aluminum-drop-calorimetry.md#citation-and-overlap-audit), Ditmars–Douglas [54]. Recover the alumina apparatus check separately from [AZ-80 alloy](Al-Mg-Zn.md) drops.
 - [ ] [McDonald–Stull (1961), BN](https://doi.org/10.1021/j100827a518) — McDonald Al [13], Ditmars–Douglas [55]. Recover the alumina comparison and check whether the same runs were used for AZ-80; the [BN](B-N.md) calorimetry is a separate material.

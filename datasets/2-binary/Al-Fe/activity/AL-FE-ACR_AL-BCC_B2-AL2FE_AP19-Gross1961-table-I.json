@@ -1,0 +1,25 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "AL2FE_AP19"],
+  "output": "ACR_AL",
+  "conditions": {"P": 101325, "T": 1193.15, "X_AL": [0.60]},
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1193.15, "X_AL": 1.0}},
+  "values": [[[0.15]]],
+  "reference": "Gross et al. (1961), Table I, 920 °C α + ζ alloy",
+  "bibtex": "GrossEtAl1961AlFe",
+  "comment": "One bulk-normalized equilibrium activity across the two-phase field. Evaluate only with both phases present in a covering equilibrium model; neither tie-line composition was measured.",
+  "source": {
+    "locator": "Table I, p. 408 (PDF p. 6); phase interpretation and liquid Al standard, p. 409.",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "raw_table": "source-data/Gross1961-table-I.csv",
+    "audit": "source-data/Gross1961-Al-Fe.md",
+    "table_row_numbers_in_print_order": [4],
+    "reported_temperature_C": 920,
+    "pressure_basis": "Evacuated capillary apparatus; total pressure unreported. 101325 Pa is nominal for condensed-phase model and standard, without correction.",
+    "composition_basis": "Analyzed bulk atomic fraction Al, not either phase endpoint.",
+    "reported_phase": "α + ζ",
+    "reported_gamma_Al": [0.25],
+    "reported_activity_uncertainties": [null],
+    "method": "AlF3-assisted capillary measurement with Pb vapor normalization and shared pure liquid Al calibration."
+  }
+}

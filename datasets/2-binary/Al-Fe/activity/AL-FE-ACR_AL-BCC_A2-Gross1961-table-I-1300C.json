@@ -1,0 +1,25 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_A2"],
+  "output": "ACR_AL",
+  "conditions": {"P": 101325, "T": 1573.15, "X_AL": [0.42]},
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1573.15, "X_AL": 1.0}},
+  "values": [[[0.145]]],
+  "reference": "Gross et al. (1961), Table I, 1300 °C α alloy at x(Al) = 0.42",
+  "bibtex": "GrossEtAl1961AlFe",
+  "source": {
+    "locator": "Table I, p. 408 (PDF p. 6); methods, pp. 405–407; liquid Al standard, p. 409.",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "raw_table": "source-data/Gross1961-table-I.csv",
+    "audit": "source-data/Gross1961-Al-Fe.md",
+    "table_row_numbers_in_print_order": [8],
+    "reported_temperature_C": 1300,
+    "pressure_basis": "Evacuated effusion apparatus; total pressure unreported. 101325 Pa is nominal for condensed-phase model and standard, without correction.",
+    "composition_basis": "Analyzed bulk atomic fraction Al.",
+    "reported_phase": "α",
+    "reported_activity_as_printed": "0.14₅",
+    "reported_gamma_Al": [0.34],
+    "reported_activity_uncertainties": [null],
+    "method": "Salt-free effusion, sharing the pure liquid Al reference calibration with the 1300 °C liquid series. A2 assignment supported by both comparators; ordering is not resolved in the source."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "components": ["AL", "FE"],
+  "phases": ["AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102"],
+  "output": "ACTIVITY_AL_SPECIMEN",
+  "conditions": {"P": -1, "T": 1193.15, "X_AL": [0.70, 0.75]},
+  "values": [[[0.23, 0.24]]],
+  "disabled": true,
+  "reference": "Gross et al. (1961), Table I, held Al-rich alloy activities at 920 °C",
+  "bibtex": "GrossEtAl1961AlFe",
+  "source": {
+    "locator": "Table I, p. 408 (PDF p. 6); phase discussion and liquid Al standard, p. 409.",
+    "snapshot_sha256": "7ffa89921a80e05bf77ca07be78cd8d92787a54c2e0fadda97a7dc0826ed1d60",
+    "raw_table": "source-data/Gross1961-table-I.csv",
+    "audit": "source-data/Gross1961-Al-Fe.md",
+    "table_row_numbers_in_print_order": [5, 6],
+    "reported_temperature_C": 920,
+    "pressure_basis": "Evacuated apparatus, no numerical total pressure; -1 is an archival unknown.",
+    "composition_basis": "Analyzed bulk atomic fraction Al.",
+    "activity_basis": "Dimensionless; pure liquid Al at each measurement temperature.",
+    "reported_phase_in_row_order": ["ζ + η", "θ"],
+    "reported_gamma_Al": [0.34, 0.32],
+    "reported_activity_uncertainties": [null, null],
+    "hold_reason_in_row_order": [
+      "ζ + η in the source and Zienert–Fabrichnaya; Rank et al. place the bulk assay inside single-phase η. No independent phase verification for the specimen.",
+      "Source labels θ; both modern comparators place the bulk assay inside η + θ. The actual specimen assemblage is unresolved."
+    ]
+  }
+}
