@@ -1,6 +1,7 @@
 # Cu–Zn — source checklist
 
-- [ ] [von Heidenstam, Johansson & Westman (1968)](https://doi.org/10.3891/acta.chem.scand.22-0653) and [Gourdon et al. (2007)](https://doi.org/10.1021/ic0616380) — [Zienert–Fabrichnaya (2018)](../ZienertFabrichnaya2018-Al-Fe.md) [41–42], primary γ-brass site refinements. Compare the Cu₅Zn₈ composition series, Wyckoff occupancies and assay basis. The first article also covers [Cd–Cu](Cd-Cu.md) and [Al–Cu](Al-Cu.md).
+- [ ] [von Heidenstam, Johansson & Westman (1968)](https://doi.org/10.3891/acta.chem.scand.22-0653) and [Gourdon et al. (2007)](https://doi.org/10.1021/ic0616380) — [Zienert–Fabrichnaya (2018)](../ZienertFabrichnaya2018-Al-Fe.md) [41–42], primary γ-brass site refinements. Compare the Cu₅Zn₈ composition series, Wyckoff occupancies and assay basis. Gourdon is also [Stein et al.](../Stein2010-Al-Fe.md) [27], the analogue used to free only `24g` in ε. The first article also covers [Cd–Cu](Cd-Cu.md) and [Al–Cu](Al-Cu.md).
+- [ ] [Brandon et al. (1974)](https://doi.org/10.1107/S0567740874004997) — [Stein et al.](../Stein2010-Al-Fe.md) [25], primary γ-brass refinements and 26-atom cluster description. Compare orbit multiplicities and independent occupancies in Cu₅Zn₈, [Cu₅Cd₈](Cd-Cu.md) and [Fe₃Zn₁₀](Fe-Zn.md).
 
 - [ ] [Blair–Downie (1970)](https://doi.org/10.1179/030634570790444095) — [Downie–Martin [1]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). Primary formation calorimetry for Cu–Zn and [Ag–Zn](Ag-Zn.md). Verify temperatures, phases, reference corrections and reductions for the Cu–Zn series.
 

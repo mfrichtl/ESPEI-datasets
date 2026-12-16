@@ -1,0 +1,22 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["CU5ZN8_D82"],
+  "output": "INTERATOMIC_DISTANCE",
+  "conditions": {"T": [1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15], "P": -1, "X_AL": [-1]},
+  "values": [[[4.336], [2.719], [2.798], [2.460], [2.719], [2.633], [2.609], [2.648], [2.770], [2.798], [2.609], [3.485], [2.501], [2.460], [2.648], [2.770], [2.501], [2.634]]],
+  "bibtex": "SteinVogelEumannPalm2010AlFe",
+  "reference": "Stein et al. (2010), Table 3, epsilon neighbour distances",
+  "comments": "Derived from the Table 1–2 structure refinement. Reciprocal pairs and split distances are transcribed in printed order. ESPEI does not fit these distances.",
+  "source": {
+    "doi": "10.1016/j.intermet.2009.07.006",
+    "snapshot_sha256": "6f5a2d9d443480fffa95a2d7f1bac22b8827be0071f12aee5ab27cbd861bd867",
+    "locator": "Printed p. 154/PDF p. 5, Table 3.",
+    "audit": "source-data/Stein2010-Al-Fe.md#epsilon-refinement",
+    "units": "angstrom",
+    "pressure": "Vacuum <0.001 Pa; P = -1 indexes the archive only.",
+    "from_site": ["Fe1", "Fe1", "Fe1", "Fe1", "Fe2", "Fe2", "Fe2", "Fe2", "Fe2", "Al1", "Al1", "Al1", "Al1", "Al2", "Al2", "Al2", "Al2", "Al2"],
+    "to_site": ["Fe1", "Fe2", "Al1", "Al2", "Fe1", "Fe2", "Al1", "Al2", "Al2", "Fe1", "Fe2", "Al1", "Al2", "Fe1", "Fe2", "Fe2", "Al1", "Al2"],
+    "reported_standard_deviation": [0.009, 0.006, 0.007, 0.007, 0.006, 0.008, 0.006, 0.005, 0.006, 0.007, 0.006, 0.008, 0.006, 0.007, 0.005, 0.006, 0.006, 0.007]
+  }
+}

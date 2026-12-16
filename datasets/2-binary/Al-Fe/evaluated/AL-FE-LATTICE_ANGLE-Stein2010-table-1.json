@@ -1,0 +1,22 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["AL2FE_AP19"],
+  "output": "LATTICE_ANGLE",
+  "conditions": {"T": [-1, -1, -1, 373.15, 373.15, 373.15, 1353.15, 1353.15, 1353.15], "P": -1, "X_AL": [-1]},
+  "values": [[[91.56], [73.39], [96.86], [91.583], [73.502], [96.886], [91.513], [73.446], [97.058]]],
+  "bibtex": "SteinVogelEumannPalm2010AlFe",
+  "reference": "Stein et al. (2010), Table 1, triclinic FeAl2 lattice angles",
+  "comments": "Structural archive. Retain the paper's cell setting and pair these angles with its lattice lengths. ESPEI does not fit lattice angles.",
+  "source": {
+    "doi": "10.1016/j.intermet.2009.07.006",
+    "snapshot_sha256": "6f5a2d9d443480fffa95a2d7f1bac22b8827be0071f12aee5ab27cbd861bd867",
+    "locator": "Printed p. 153/PDF p. 4, Table 1.",
+    "audit": "source-data/Stein2010-Al-Fe.md#cell-metrics-and-phase-fractions",
+    "units": "degree",
+    "axes_in_each_temperature_block": ["alpha", "beta", "gamma"],
+    "temperature": "XRD at unquantified RT (T = -1 for indexing); neutron diffraction at 100 and 1080 °C.",
+    "pressure": "P = -1 only indexes the archive. In-situ neutron diffraction under vacuum <0.001 Pa; ex-situ XRD pressure unreported.",
+    "reported_standard_deviation": [0.02, 0.02, 0.02, 0.004, 0.004, 0.004, 0.007, 0.007, 0.007]
+  }
+}

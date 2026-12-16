@@ -1,0 +1,21 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19"],
+  "output": "DIFFRACTION_TRANSITION_BOUND_T",
+  "conditions": {"T": [1363.15, 1373.15], "P": -1, "X_AL": [-1]},
+  "values": [[[1363.15], [1373.15]]],
+  "bibtex": "SteinVogelEumannPalm2010AlFe",
+  "reference": "Stein et al. (2010), section 3.2, in-situ neutron diffraction bounds of epsilon formation",
+  "comments": "Phase-identification bounds from stepped temperatures on one specimen with Al loss. A bracket, not two equilibrium transition points; the authors' DTA events are already archived under Stein–Palm (2007).",
+  "source": {
+    "doi": "10.1016/j.intermet.2009.07.006",
+    "snapshot_sha256": "6f5a2d9d443480fffa95a2d7f1bac22b8827be0071f12aee5ab27cbd861bd867",
+    "locator": "Printed pp. 152–153/PDF pp. 3–4, sections 3.2 and 4.",
+    "audit": "source-data/Stein2010-Al-Fe.md#specimens-and-thermal-evidence",
+    "units": "K",
+    "reported_temperature_C": [1090, 1100],
+    "bound_by_row": ["lower: FeAl + FeAl2", "upper: epsilon present"],
+    "pressure": "Vacuum <0.001 Pa; P = -1 indexes the archive only."
+  }
+}

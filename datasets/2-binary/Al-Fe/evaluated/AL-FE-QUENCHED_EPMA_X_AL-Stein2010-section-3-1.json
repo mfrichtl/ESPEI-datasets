@@ -1,0 +1,22 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "AL2FE_AP19"],
+  "output": "QUENCHED_EPMA_X_AL",
+  "conditions": {"T": [-1, -1, -1], "P": -1, "X_AL": [-1]},
+  "values": [[[0.529], [0.645], [0.609]]],
+  "bibtex": "SteinVogelEumannPalm2010AlFe",
+  "reference": "Stein et al. (2010), section 3.1, EPMA of the decomposed quenched specimen",
+  "comments": "The first two assays are individual quench products and the third is a broadened-beam average of the lamellar region. No retained epsilon was detected by XRD. None of these assays is an in-situ high-temperature tie endpoint.",
+  "source": {
+    "doi": "10.1016/j.intermet.2009.07.006",
+    "snapshot_sha256": "6f5a2d9d443480fffa95a2d7f1bac22b8827be0071f12aee5ab27cbd861bd867",
+    "locator": "Printed pp. 151–152/PDF pp. 2–3, section 3.1 and Fig. 4.",
+    "audit": "source-data/Stein2010-Al-Fe.md#specimens-and-thermal-evidence",
+    "basis": "Reported at.% Al divided by 100; T and P are unreported for EPMA and use archival indices.",
+    "preparation": "Nominal Fe-60 at.% Al, held 100 h at 1150 °C in Ar-backfilled quartz, then iced-brine quenched.",
+    "assayed_region": ["FeAl (BCC_B2)", "FeAl2 (AL2FE_AP19)", "B2 + FeAl2 lamellar eutectoid (5 µm beam)"],
+    "reported_at_pct_al": [52.9, 64.5, 60.9],
+    "reported_plus_minus_at_pct_al": [0.2, 0.2, 0.1]
+  }
+}

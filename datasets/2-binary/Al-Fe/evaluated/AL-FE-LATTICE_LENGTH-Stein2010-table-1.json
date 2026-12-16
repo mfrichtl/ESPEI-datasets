@@ -1,0 +1,27 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19"],
+  "output": "LATTICE_LENGTH",
+  "conditions": {"T": [-1, -1, -1, -1, 373.15, 373.15, 373.15, 373.15, 1353.15, 1353.15, 1353.15, 1353.15, 1393.15, 1393.15], "P": -1, "X_AL": [-1]},
+  "values": [[[2.9097], [4.862], [6.446], [8.791], [2.9136], [4.8652], [6.4424], [8.7973], [2.9681], [4.9548], [6.5661], [8.925], [2.9720], [8.9757]]],
+  "bibtex": "SteinVogelEumannPalm2010AlFe",
+  "reference": "Stein et al. (2010), Table 1, lattice lengths",
+  "comments": "Structural archive. B2 at 100 °C is a calibration input calculated from the room-temperature XRD value, not an independent measurement. ESPEI does not fit lattice lengths.",
+  "source": {
+    "doi": "10.1016/j.intermet.2009.07.006",
+    "snapshot_sha256": "6f5a2d9d443480fffa95a2d7f1bac22b8827be0071f12aee5ab27cbd861bd867",
+    "locator": "Printed p. 153/PDF p. 4, Table 1 and note a; measurement details in section 2.",
+    "audit": "source-data/Stein2010-Al-Fe.md#cell-metrics-and-phase-fractions",
+    "units": "angstrom",
+    "temperature_as_printed": ["RT", "RT", "RT", "RT", 100, 100, 100, 100, 1080, 1080, 1080, 1080, 1120, 1120],
+    "temperature": "Numeric source temperatures are in °C; RT is unquantified, so T = -1 only indexes the archive.",
+    "pressure": "P = -1 only indexes the archive. In-situ neutron diffraction under vacuum <0.001 Pa; ex-situ XRD pressure unreported.",
+    "phase_by_row": ["BCC_B2", "AL2FE_AP19", "AL2FE_AP19", "AL2FE_AP19", "BCC_B2", "AL2FE_AP19", "AL2FE_AP19", "AL2FE_AP19", "BCC_B2", "AL2FE_AP19", "AL2FE_AP19", "AL2FE_AP19", "BCC_B2", "CU5ZN8_D82"],
+    "axis_by_row": ["a", "a", "b", "c", "a", "a", "b", "c", "a", "a", "b", "c", "a", "a"],
+    "reported_standard_deviation": [0.0003, 0.001, 0.002, 0.002, null, 0.0002, 0.0003, 0.0005, 0.0001, 0.0003, 0.0006, 0.001, 0.0001, 0.0002],
+    "calibration_row": 5,
+    "adopted_linear_expansion_per_K": 0.0000180,
+    "adopted_expansion_source_references": [17, 18]
+  }
+}

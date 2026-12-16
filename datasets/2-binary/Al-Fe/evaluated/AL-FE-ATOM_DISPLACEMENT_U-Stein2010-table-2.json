@@ -1,0 +1,22 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["CU5ZN8_D82"],
+  "output": "ATOM_DISPLACEMENT_U",
+  "conditions": {"T": [1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15, 1393.15], "P": -1, "X_AL": [-1]},
+  "values": [[[0.047], [0.081], [0.0256], [0.037], [0.104], [-0.064], [0.0131]]],
+  "bibtex": "SteinVogelEumannPalm2010AlFe",
+  "reference": "Stein et al. (2010), Table 2, epsilon atomic displacement parameters",
+  "comments": "Retain the printed Fe1 off-diagonal 0.081 without inferring a correction: under the stated equal-component convention it exceeds the diagonal and gives a non-positive-definite tensor. No physical inference from that tensor until clarified. No native ESPEI likelihood.",
+  "source": {
+    "doi": "10.1016/j.intermet.2009.07.006",
+    "snapshot_sha256": "6f5a2d9d443480fffa95a2d7f1bac22b8827be0071f12aee5ab27cbd861bd867",
+    "locator": "Printed p. 154/PDF p. 5, Table 2 and footnotes a and b.",
+    "audit": "source-data/Stein2010-Al-Fe.md#epsilon-refinement",
+    "units": "angstrom^2",
+    "pressure": "Vacuum <0.001 Pa; P = -1 indexes the archive only.",
+    "site_by_row": ["Fe1 (8c)", "Fe1 (8c)", "Al1 (8c)", "Fe2 (12e)", "Fe2 (12e)", "Fe2 (12e)", "Al2 (24g)"],
+    "component_by_row": ["U11=U22=U33", "U12=U23=U13", "Uiso", "U11", "U22=U33", "U23", "Uiso"],
+    "reported_standard_deviation": [0.002, null, 0.0006, 0.003, 0.004, 0.004, 0.0009]
+  }
+}
