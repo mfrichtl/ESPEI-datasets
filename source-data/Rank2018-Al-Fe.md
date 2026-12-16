@@ -88,17 +88,67 @@ individual CEF endmember properties.
   pooled θ series eligible with this caveat. Seek independent θ Cp or
   specimen-specific scans before interpreting differences as intrinsic.
 
+## Individual plotted DSC series
+
+The [Cp CSV](Rank2018-plotted-cp.csv) separates the plotted series by alloy,
+DSC device, and measurement label (M1, M2, etc.). Join its alloy numbers
+to the specimen assays in [Table 3](Rank2018-table-3.csv). M labels restart
+by device and specimen. They do not imply a match to the heating-cycle
+numbers in Fig. 7.
+
+| Figure (printed/PDF page) | Digitized coverage | Held archive |
+| --- | --- | --- |
+| 5 (78/6), ζ | All 19 labeled series, 1,437 markers. Includes 50 markers from alloy #1 DSC 204 F1 M4, explicitly excluded by Rank before averaging and fitting. | [ζ Cp](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CPM_PLOT_TRACE-AL2FE_AP19-Rank2018-fig-5-held.json) |
+| 6(a) (79/7), η | All 14 labeled series, 1,199 markers. Includes the order–disorder anomaly; no reassignment of ordered phase or cycle. | [η Cp](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CPM_PLOT_TRACE-AL5FE2_OC24-Rank2018-fig-6a-held.json) |
+| 8 (80/8), θ | 40 isolated high-temperature markers from two DSC 404 C M3 series: #5 (17, about 983–1235 K) and #6 (23, about 987–1369 K). Dense overlapping marks and the other 12 legend series were not assigned. | [θ Cp](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CPM_PLOT_TRACE-AL13FE4_MC102-Rank2018-fig-8-held.json) |
+| 7 (80/8), η | [DSC-signal CSV](Rank2018-plotted-dsc.csv): 380 samples from cycles 1 and 2 for each of alloys #3 and #4 on the DSC 404 F1. This is the plotted voltage in µV, with exothermic down, not Cp or calibrated heat flow. | [η signal](../datasets/2-binary/Al-Fe/evaluated/AL-FE-DSC_SIGNAL_TRACE-AL5FE2_OC24-Rank2018-fig-7-held.json) |
+
+For Figs. 5 and 6(a), the PDF retains separate vector markers even when
+they overlap on screen. The extraction cross-checks contiguous path
+blocks against the legend color, shape, and fill. It reads crossbars,
+triangle centers, and circle centers individually. The axes are linear:
+223/1323 K and 18/36 J/(mol atoms·K) at their labeled major ticks. For
+Fig. 8 the corresponding native image coordinates are x = 113/990 and
+y = 744/43 pixels, measured from the top left. This panel is rasterized;
+retain only markers with identifiable centers and allow about 1–2 pixels
+of reading error (roughly 1–3 K and 0.03–0.05 J/(mol atoms·K)),
+separate from calorimetric uncertainty. In Fig. 7, calibrate each panel
+separately using 480/660 K and 215/270 µV and sample each vector stroke's
+center every 2 K within the chart. The first-cycle local maxima land
+at the annotated 594 K (#3) and 582 K (#4); cycle 2 lacks these local
+maxima. The sampling grid does not imply an original acquisition interval.
+
+The CSVs preserve the readout coordinates (SVG points or native image
+pixels), SVG path indices when applicable, plotted labels and units.
+The [extractor](generate_rank2018_scans.py) checks the PDF hash and
+reproduces the CSVs and archival JSON with Poppler 26.12.0 (`pdftocairo`
+and `pdfimages`):
+
+```sh
+python source-data/generate_rank2018_scans.py /path/to/Rank2018.pdf
+```
+
+These are **figure readouts**. Rank reports an original export interval
+of at most 0.6 K; the Cp plots use a much sparser set of markers and
+cannot reconstruct the raw files or every input to the Table 6 averages.
+The plotted points have no per-marker experimental uncertainty. Do not
+transfer Table 6 uncertainties to individual runs, fill gaps, use the
+signal voltage to infer transition enthalpy, or count the Cp readouts
+alongside Table 6. All four records are disabled. They preserve the
+related measurements for run-to-run review; the Table 6 selection is
+unchanged. The fit, uncertainty bands, Neumann–Kopp and literature
+overlays were not digitized here.
+
 ## Overlap and follow-up
 
-Table 6 is the only calorimetry taken from this paper. Figures 5, 6(a) and
-8 include the same experimental scans; Table 5 and Fig. 9 are regressions
-of those scans, and the Neumann–Kopp curves use elemental SGTE functions
-(`Dinsdale1991`, [22]). These curves are not additional observations.
+Table 5 and Fig. 9 are regressions of the same scans, and the Neumann–Kopp
+curves use elemental SGTE functions (`Dinsdale1991`, [22]).
 Rank, Franke & Seifert (2019) use these measurements in their assessment,
 so that model can be a comparison but cannot independently validate a fit
 to Rank's Cp. Appendix A (82/10) points to the article DOI but does not
 name the supplement files. The public publisher preview and KITopen
-record did not yield a supplement; no run-level files were recovered.
+record did not yield a supplement; the original run-level files remain
+unrecovered.
 
 The [Al–Fe checklist](future-sources/Al-Fe.md) tracks:
 
@@ -141,8 +191,9 @@ Checked the transcription against the PDF table and confirmed that the
 four dataset files account for each of the 177 Table 6 cells once, with
 aligned uncertainty and temperature columns. The default loader returns
 the three active records (156 observations); the inclusive loader also
-returns the held η series. `espei --check-datasets datasets` is a structure
-check. For each active phase, the libreCalphad direct-fit preparation
+returns the held η series and the four figure archives.
+`espei --check-datasets datasets` is a structure check. For each active
+phase, the libreCalphad direct-fit preparation
 returned the exact selected JSON temperature and Cp arrays, with all eight
 eligible sub-298.15 K values at their reported temperatures and no
 synthetic points. No fit or ESPEI parameter selection was run.

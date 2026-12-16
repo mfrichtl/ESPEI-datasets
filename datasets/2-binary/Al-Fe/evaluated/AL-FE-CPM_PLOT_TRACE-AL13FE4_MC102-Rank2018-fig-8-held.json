@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "output": "CPM_PLOT_TRACE",
+  "conditions": {"T": [983.1, 995.6, 1006.9, 1019.5, 1030.8, 1043.3, 1054.6, 1067.1, 1079.7, 1092.2, 1103.5, 1116.0, 1127.3, 1139.9, 1151.2, 1162.5, 1235.2, 986.9, 999.4, 1013.2, 1025.7, 1039.5, 1053.3, 1065.9, 1079.7, 1092.2, 1106.0, 1118.6, 1132.4, 1144.9, 1158.7, 1171.2, 1236.5, 1290.4, 1304.2, 1316.7, 1329.3, 1343.1, 1355.6, 1369.4], "P": -1, "X_AL": [-1]},
+  "values": [[[28.35], [28.3], [28.43], [28.68], [28.53], [28.66], [28.86], [28.96], [29.12], [29.35], [29.38], [29.53], [29.43], [29.73], [29.73], [29.71], [30.27], [28.89], [28.99], [29.07], [29.14], [29.3], [29.3], [29.38], [29.45], [29.61], [29.68], [29.79], [29.86], [29.99], [30.07], [30.07], [30.53], [31.15], [31.25], [31.51], [31.58], [31.81], [31.97], [32.2]]],
+  "bibtex": "RankEtAl2018AlFe",
+  "reference": "Rank et al. (2018), Figure 8, digitized DSC series",
+  "comments": "Shares the Table 6 measurements, except the run the authors discarded. Archive only.",
+  "source": {
+    "doi": "10.1016/j.intermet.2017.12.015",
+    "snapshot_sha256": "28ef21456fad7427a381f1919fc74eed78b8f62f7e5e81f25dfc285c95589875",
+    "locator": "Printed p. 80/PDF p. 8, Fig. 8 (isolated 404C M3 marks).",
+    "audit": "source-data/Rank2018-Al-Fe.md#individual-plotted-dsc-series",
+    "raw_csv": "source-data/Rank2018-plotted-cp.csv",
+    "units": "J/(mol atoms K)",
+    "pressure_composition": "Pressure unreported. P and X_AL placeholders index the archive only; bulk alloy assays are in Table 3.",
+    "trace_blocks_in_row_order": [
+      {
+        "alloy": 5,
+        "device": "404C",
+        "trace": "M3",
+        "nominal_Al_at_pct": 76.0,
+        "source_status": "shown_partial",
+        "count": 17
+      },
+      {
+        "alloy": 6,
+        "device": "404C",
+        "trace": "M3",
+        "nominal_Al_at_pct": 75.5,
+        "source_status": "shown_partial",
+        "count": 23
+      }
+    ]
+  }
+}
