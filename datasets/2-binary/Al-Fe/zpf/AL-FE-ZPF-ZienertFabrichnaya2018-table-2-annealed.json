@@ -1,0 +1,41 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1426, 1393, 1418, 1418, 1393, 1393, 1273, 1273, 1173, 1173, 1073, 1418, 1393, 1393, 1273, 1173, 1173, 1073]},
+  "values": [
+    [["BCC_B2", ["AL"], [0.518]], ["CU5ZN8_D82", ["AL"], [null]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["AL2FE_AP19", ["AL"], [0.648]]],
+    [["AL2FE_AP19", ["AL"], [0.657]], ["AL5FE2_OC24", ["AL"], [null]]],
+    [["AL2FE_AP19", ["AL"], [0.660]], ["AL5FE2_OC24", ["AL"], [0.685]]],
+    [["AL2FE_AP19", ["AL"], [0.664]], ["AL5FE2_OC24", ["AL"], [0.690]]],
+    [["AL2FE_AP19", ["AL"], [0.663]], ["AL5FE2_OC24", ["AL"], [0.690]]],
+    [["AL2FE_AP19", ["AL"], [0.662]], ["AL5FE2_OC24", ["AL"], [null]]],
+    [["AL2FE_AP19", ["AL"], [0.665]], ["AL5FE2_OC24", ["AL"], [0.695]]],
+    [["AL2FE_AP19", ["AL"], [0.666]], ["AL5FE2_OC24", ["AL"], [0.697]]],
+    [["AL2FE_AP19", ["AL"], [0.664]], ["AL5FE2_OC24", ["AL"], [0.697]]],
+    [["AL2FE_AP19", ["AL"], [0.669]], ["AL5FE2_OC24", ["AL"], [0.705]]],
+    [["AL5FE2_OC24", ["AL"], [0.719]], ["AL13FE4_MC102", ["AL"], [0.739]]],
+    [["AL5FE2_OC24", ["AL"], [0.715]], ["AL13FE4_MC102", ["AL"], [0.740]]],
+    [["AL5FE2_OC24", ["AL"], [0.717]], ["AL13FE4_MC102", ["AL"], [0.742]]],
+    [["AL5FE2_OC24", ["AL"], [0.726]], ["AL13FE4_MC102", ["AL"], [0.749]]],
+    [["AL5FE2_OC24", ["AL"], [0.726]], ["AL13FE4_MC102", ["AL"], [0.754]]],
+    [["AL5FE2_OC24", ["AL"], [0.722]], ["AL13FE4_MC102", ["AL"], [0.755]]],
+    [["AL5FE2_OC24", ["AL"], [0.729]], ["AL13FE4_MC102", ["AL"], [0.758]]]
+  ],
+  "bibtex": "ZienertFabrichnaya2018AlFe",
+  "reference": "Zienert and Fabrichnaya (2018), Table 2, annealed solid boundaries",
+  "comments": "Phase assays after quenching: EDS for the unbracketed B2 result at 1426 K, WDS for the other enabled assays. Former-ε regions contain B2 + ζ after quenching and do not supply direct ε endpoints. The two unassayed η endpoints remain null.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2018.01.316",
+    "snapshot_sha256": "697f6641baf35a2529fb6a9d0cc010441e6ef8fa3ef1674b1194b12b2d723233",
+    "locator": "Table 2, printed p. 804/PDF p. 10; §§2.1–2.2 and 3.1.2.",
+    "audit": "source-data/ZienertFabrichnaya2018-Al-Fe.md#annealed-phase-assays",
+    "raw_table": "source-data/ZienertFabrichnaya2018-table-2-assays.csv",
+    "table_2_data_rows": [1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21],
+    "units_and_conversion": "Annealing temperatures retained in K; phase assay at.% Al divided by 100.",
+    "pressure": "Nominal 101325 Pa; annealed under Ar, absolute pressure not reported.",
+    "row_uncertainty": null
+  }
+}

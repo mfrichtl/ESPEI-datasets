@@ -1,0 +1,26 @@
+{
+  "components": ["AL", "FE"],
+  "phases": ["CU5ZN8_D82"],
+  "conditions": {
+    "P": 101325,
+    "T": [1395, 1400, 1405, 1410, 1415, 1420, 1425, 1430, 1435, 1440, 1445, 1450, 1455],
+    "X_AL": [0.609]
+  },
+  "output": "CPM",
+  "values": [[[40.9], [41.2], [41.3], [41.6], [41.8], [41.9], [42.1], [42.3], [42.6], [42.7], [43.0], [43.1], [43.4]]],
+  "reference": "Zienert and Fabrichnaya (2018), Table 3, nominal 60.9 at.% Al ε specimen",
+  "bibtex": "ZienertFabrichnaya2018AlFe",
+  "comments": "Enabled for direct Cp fitting at the reported specimen composition. No site fractions or endmember assignment are inferred. The plotted scan traces and their tabulated mean share evidence.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2018.01.316",
+    "snapshot_sha256": "697f6641baf35a2529fb6a9d0cc010441e6ef8fa3ef1674b1194b12b2d723233",
+    "locator": "Table 3 and Fig. 10, printed p. 805/PDF p. 11; §§2.3 and 3.2.1.",
+    "audit": "source-data/ZienertFabrichnaya2018-Al-Fe.md#epsilon-heat-capacity",
+    "phase_as_reported": "ε (Fe5Al8); single-phase assignment based on DTA of this specimen composition.",
+    "nominal_al_at_pct": 60.9,
+    "raw_units": "J/(mol atoms K)",
+    "pressure_note": "Nominal 101325 Pa; DSC under flowing Ar, absolute pressure unreported.",
+    "row_uncertainty": null,
+    "figure_band": "Fig. 10 labels the plotted envelope mean Cp ±3%; not a reported row uncertainty."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102", "LIQUID"],
+  "output": "DTA_EVENT_T",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1368.95, 1507.06, 1550.71, 1369.20, 1378.19, 1462.80, 1492.95, 1368.73, 1471.80,
+      1498.64, 1369.78, 1412.41, 1442.85, 1479.49, 1369.10, 1423.86, 1429.59, 1456.98,
+      1420.33, 1420.85, 1430.2, 1444.86, 1420.97, 1431.01, 1419.67, 1430.02, 1442.42,
+      1430.2, 1424.64, 1430.54, 1424.46, 1425.31, 1402.99
+    ],
+    "X_AL": [-1]
+  },
+  "values": [[
+    [1368.95], [1507.06], [1550.71], [1369.20], [1378.19], [1462.80], [1492.95],
+    [1368.73], [1471.80], [1498.64], [1369.78], [1412.41], [1442.85], [1479.49],
+    [1369.10], [1423.86], [1429.59], [1456.98], [1420.33], [1420.85], [1430.2],
+    [1444.86], [1420.97], [1431.01], [1419.67], [1430.02], [1442.42], [1430.2],
+    [1424.64], [1430.54], [1424.46], [1425.31], [1402.99]
+  ]],
+  "bibtex": "ZienertFabrichnaya2018AlFe",
+  "reference": "Zienert and Fabrichnaya (2018), Figs. 6–7, finite-rate DTA annotations",
+  "comments": "Finite-rate annotations, including the ε calorimetry specimen and the separate 0.2 K/min scan. These are thermal events and may share evidence with the zero-rate extrapolation. X_AL = -1 is an archival index.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2018.01.316",
+    "snapshot_sha256": "697f6641baf35a2529fb6a9d0cc010441e6ef8fa3ef1674b1194b12b2d723233",
+    "locator": "Figs. 6–7, printed pp. 802–803/PDF pp. 8–9, ordered by specimen trace and onset number.",
+    "audit": "source-data/ZienertFabrichnaya2018-Al-Fe.md#dta-boundaries-and-held-events",
+    "raw_table": "source-data/ZienertFabrichnaya2018-figs-6-7-onsets.csv",
+    "units": "K",
+    "pressure": "Nominal 101325 Pa; flowing Ar, absolute pressure not reported.",
+    "row_uncertainty": null
+  }
+}

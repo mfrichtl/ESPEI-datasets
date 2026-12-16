@@ -1,0 +1,24 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "AL2FE_AP19"],
+  "output": "ANNEALED_PHASE_X_AL",
+  "conditions": {"P": 101325, "T": [1426, 1435, 1435, 1393, 1273, 1173], "X_AL": [-1]},
+  "values": [[[0.582], [0.586], [0.634], [0.601], [0.653], [0.654]]],
+  "bibtex": "ZienertFabrichnaya2018AlFe",
+  "reference": "Zienert and Fabrichnaya (2018), Table 2, former-ε and unresolved ζ assays",
+  "comments": "Former-ε regions are bracketed B2 + ζ quench products. The additional unbracketed ζ results are held because their reported two-phase field conflicts with the DTA limits. X_AL = -1 is an archival index; the assays are in values.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2018.01.316",
+    "snapshot_sha256": "697f6641baf35a2529fb6a9d0cc010441e6ef8fa3ef1674b1194b12b2d723233",
+    "locator": "Table 2, printed p. 804/PDF p. 10.",
+    "audit": "source-data/ZienertFabrichnaya2018-Al-Fe.md#annealed-phase-assays",
+    "raw_table": "source-data/ZienertFabrichnaya2018-table-2-assays.csv",
+    "table_2_data_rows": [1, 2, 2, 3, 4, 5],
+    "phase_columns": [2, 1, 2, 1, 2, 2],
+    "phase_tags": ["[B2 + ζ]", "[B2 + ζ]", "ζ", "[B2 + ζ]", "ζ", "ζ"],
+    "units_and_conversion": "Annealing temperatures retained in K; phase or aggregate assay at.% Al divided by 100.",
+    "pressure": "Nominal 101325 Pa; annealed under Ar, absolute pressure not reported.",
+    "row_uncertainty": null
+  }
+}

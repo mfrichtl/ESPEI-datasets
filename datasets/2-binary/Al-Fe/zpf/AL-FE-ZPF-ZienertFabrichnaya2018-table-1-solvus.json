@@ -1,0 +1,22 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["CU5ZN8_D82", "AL2FE_AP19"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1412]},
+  "values": [[["CU5ZN8_D82", ["AL"], [0.630]], ["AL2FE_AP19", ["AL"], [null]]]],
+  "bibtex": "ZienertFabrichnaya2018AlFe",
+  "reference": "Zienert and Fabrichnaya (2018), Table 1, ε + ζ → ε solvus",
+  "comments": "On heating the nominal 63.0 at.% Al specimen enters single-phase ε. The coexisting ζ composition is not measured.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2018.01.316",
+    "snapshot_sha256": "697f6641baf35a2529fb6a9d0cc010441e6ef8fa3ef1674b1194b12b2d723233",
+    "locator": "Table 1, printed p. 800/PDF p. 6; Fig. 6, printed p. 802/PDF p. 8.",
+    "audit": "source-data/ZienertFabrichnaya2018-Al-Fe.md#dta-boundaries-and-held-events",
+    "raw_table": "source-data/ZienertFabrichnaya2018-table-1-DTA.csv",
+    "table_1_data_rows": [30],
+    "units_and_conversion": "Temperature retained in K; nominal at.% Al divided by 100.",
+    "pressure": "Nominal 101325 Pa; flowing Ar, absolute pressure not reported.",
+    "row_uncertainty": null
+  }
+}

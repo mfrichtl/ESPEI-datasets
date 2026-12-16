@@ -1,0 +1,28 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL2FE_AP19", "AL5FE2_OC24", "AL13FE4_MC102", "FCC_A1", "LIQUID"],
+  "output": "EVALUATED_PHASE_DIAGRAM_T",
+  "conditions": {
+    "P": 101325,
+    "T": [1507.07, 1430.27, 1422.28, 1369.17, 1425.24, 1505.03, 1429.18, 1418.59, 1369.58, 1432.88, 1422.56, 922.59],
+    "X_AL": [-1]
+  },
+  "values": [[
+    [1507.07], [1430.27], [1422.28], [1369.17], [1425.24], [1505.03], [1429.18],
+    [1418.59], [1369.58], [1432.88], [1422.56], [922.59]
+  ]],
+  "reference": "Zienert and Fabrichnaya (2018), Table 5, this-work rows",
+  "bibtex": "ZienertFabrichnaya2018AlFe",
+  "comments": "Separate experimental summaries (first five) from calculated temperatures (last seven). The summaries are based on DTA, not additional measurements; literature rows in Table 5 have separate primary sources. X_AL = -1 is an archival index.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2018.01.316",
+    "snapshot_sha256": "697f6641baf35a2529fb6a9d0cc010441e6ef8fa3ef1674b1194b12b2d723233",
+    "locator": "Table 5, printed p. 808/PDF p. 14, measured/calculated blocks labeled this work.",
+    "audit": "source-data/ZienertFabrichnaya2018-Al-Fe.md#model-and-comparison-evidence",
+    "reaction_order": ["L + B2 → ε", "L → ε + η", "ε + η → ζ", "ε → B2 + ζ", "L + η → θ", "L + B2 → ε", "L → ε + η", "ε + η → ζ", "ε → B2 + ζ", "L → η", "L + η → θ", "L → θ + fcc"],
+    "blocks": {"experimental_summary_rows": [1, 5], "calculated_rows": [6, 12]},
+    "units": "K",
+    "pressure_note": "101325 Pa is nominal; no numerical pressure specified."
+  }
+}

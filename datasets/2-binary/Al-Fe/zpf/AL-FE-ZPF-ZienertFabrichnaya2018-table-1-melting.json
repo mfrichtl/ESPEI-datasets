@@ -1,0 +1,34 @@
+{
+  "components": ["AL", "FE", "VA"],
+  "phases": ["BCC_B2", "CU5ZN8_D82", "AL5FE2_OC24", "AL13FE4_MC102", "LIQUID"],
+  "output": "ZPF",
+  "broadcast_conditions": false,
+  "conditions": {"P": 101325, "T": [1551, 1498, 1479, 1457, 1457, 1445, 1442, 1472, 1443, 1430, 1406]},
+  "values": [
+    [["BCC_B2", ["AL"], [null]], ["LIQUID", ["AL"], [0.560]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.616]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.630]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.659]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.659]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.665]]],
+    [["CU5ZN8_D82", ["AL"], [null]], ["LIQUID", ["AL"], [0.680]]],
+    [["CU5ZN8_D82", ["AL"], [0.616]], ["LIQUID", ["AL"], [null]]],
+    [["CU5ZN8_D82", ["AL"], [0.630]], ["LIQUID", ["AL"], [null]]],
+    [["AL5FE2_OC24", ["AL"], [0.700]], ["LIQUID", ["AL"], [null]]],
+    [["AL13FE4_MC102", ["AL"], [0.753]], ["LIQUID", ["AL"], [null]]]
+  ],
+  "bibtex": "ZienertFabrichnaya2018AlFe",
+  "reference": "Zienert and Fabrichnaya (2018), Table 1, assigned liquidus and solidus",
+  "comments": "Zero-heating-rate extrapolations for assigned single-phase limits. Nominal bulk Al is on the single-phase side only; the opposite endpoint is not measured. The 65.9 at.% Al rows are the separately labeled 1-IV and 2-IV.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2018.01.316",
+    "snapshot_sha256": "697f6641baf35a2529fb6a9d0cc010441e6ef8fa3ef1674b1194b12b2d723233",
+    "locator": "Table 1, printed p. 800/PDF p. 6; §§2.1 and 3.1.1.",
+    "audit": "source-data/ZienertFabrichnaya2018-Al-Fe.md#dta-boundaries-and-held-events",
+    "raw_table": "source-data/ZienertFabrichnaya2018-table-1-DTA.csv",
+    "table_1_data_rows": [1, 4, 5, 6, 7, 8, 9, 10, 11, 18, 37],
+    "units_and_conversion": "Temperatures retained as printed in K; bulk at.% Al divided by 100.",
+    "pressure": "Nominal 101325 Pa; flowing Ar, absolute pressure not reported.",
+    "row_uncertainty": null
+  }
+}
