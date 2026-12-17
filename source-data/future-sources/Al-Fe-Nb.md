@@ -1,3 +1,5 @@
 # Al–Fe–Nb — source checklist
 
 - [ ] [Stein, He, Prymak, Voß & Wossack (2015)](https://doi.org/10.1016/j.intermet.2014.12.008) — [Rank](../Rank2018-Al-Fe.md) [2], primary ternary equilibria. Trace assay and arrest assignments and distinguish the [Al–Fe](Al-Fe.md) binary edge.
+- [ ] [Illeková, Gachon & Kuntz (2002), *Thermophysics 2002*, 71–76](https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.623.5884) — primary Cp of multiphase bulk and ribbon Al₉₀Fe₇Nb₃ materials, including different thermal histories and a bulk assay. Recover the original Figs. 1–4 and Table 1; separate measured Cp, regressions and the weighted constituent estimate. Joubert replots only the [Al–Fe](Al-Fe.md) and [Al–Nb](Al-Nb.md) binaries.
+- [ ] [Illeková et al. (2004)](https://doi.org/10.1016/j.msea.2003.10.262) — Illeková 2002 [5] under its pre-publication title; primary ternary crystallization and microstructure lead. Verify the specimen and thermal-history overlap before treating any reported thermal values as independent.

@@ -130,7 +130,8 @@ python source-data/generate_rank2018_scans.py /path/to/Rank2018.pdf
 
 These are **figure readouts**. Rank reports an original export interval
 of at most 0.6 K; the Cp plots use a much sparser set of markers and
-cannot reconstruct the raw files or every input to the Table 6 averages.
+cannot reconstruct the raw files. Use the publisher workbook below for
+the numerical inputs to the Table 6 averages.
 The plotted points have no per-marker experimental uncertainty. Do not
 transfer Table 6 uncertainties to individual runs, fill gaps, use the
 signal voltage to infer transition enthalpy, or count the Cp readouts
@@ -139,16 +140,59 @@ related measurements for run-to-run review; the Table 6 selection is
 unchanged. The fit, uncertainty bands, Neumann–Kopp and literature
 overlays were not digitized here.
 
+## Appendix A individual run values
+
+The [publisher workbook](https://ars.els-cdn.com/content/image/1-s2.0-S0966979517308774-mmc1.xlsx)
+has SHA-256 `047ddf18d3f4b55c7189f4cb75dc22cc1c2026c28420b867bbddded49b365344`.
+It gives 116 temperature rows per sheet (223–1363 K in 10 K steps,
+then 1370 K) with one column per specimen/device/M label. The
+[transcription](Rank2018-appendix-a-cp.csv) preserves the cell addresses
+and values, including the literal `--` at `Al5Fe2!M77` (alloy #4, DSC
+404 C M1, 973 K), which is absent from the numerical record. Empty cells
+remain absent. Use [Table 3](Rank2018-table-3.csv) for the bulk assays.
+
+| Worksheet | Labeled runs | Numeric Cp cells | Held archive |
+| --- | ---: | ---: | --- |
+| `Al2Fe` | 18 | 679 | [ζ Cp](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CPM_INTERPOLATED_RUN-AL2FE_AP19-Rank2018-appendix-a-held.json) |
+| `Al5Fe2` | 14 | 558 | [η Cp](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CPM_INTERPOLATED_RUN-AL5FE2_OC24-Rank2018-appendix-a-held.json) |
+| `Al13Fe4` | 14 | 559 | [θ Cp](../datasets/2-binary/Al-Fe/evaluated/AL-FE-CPM_INTERPOLATED_RUN-AL13FE4_MC102-Rank2018-appendix-a-held.json) |
+
+At the 59 Table 6 temperatures per phase, the unweighted mean of all
+numeric run values at that temperature reproduces every printed Cp
+to its 0.01 J/(mol atoms·K) precision. Twice the sample standard
+deviation of the same values reproduces all 161 printed expanded
+uncertainties. The 16 blanks are exactly the single-run rows. No
+published uncertainty was assigned to individual cells. The authors’
+excluded ζ alloy #1 DSC 204 F1 M4 does not appear in the workbook and
+remains in the Fig. 5 archive only.
+
+Both θ DSC 404 C M3 columns cover the published 10 K grid from 803 K,
+through 1263 K for alloy #5 and through 1370 K for #6 (47 and 58
+values). The other 12 θ run columns are also present. At 1003 K,
+the #5 and #6 values differ by 0.64 J/(mol atoms·K); at 1203 K
+they differ by 0.12. Only #6 contributes above 1263 K. These contrasts
+can guide specimen/device review but cannot by themselves isolate the
+effect of alloy #5's elevated O and N.
+
+These are the **interpolated run values**, not the original exports at
+intervals of at most 0.6 K mentioned in §3.2.4. The workbook adds neither
+scan time nor the Fig. 7 cycle mapping, and its η rows do not resolve
+the sample state through the ordering region. Keep the workbook and
+figure archives disabled alongside the unchanged Table 6 selection.
+To replay the workbook extraction:
+
+```sh
+python source-data/generate_al_fe_cp_supplements.py --rank /path/to/mmc1.xlsx
+```
+
 ## Overlap and follow-up
 
 Table 5 and Fig. 9 are regressions of the same scans, and the Neumann–Kopp
 curves use elemental SGTE functions (`Dinsdale1991`, [22]).
 Rank, Franke & Seifert (2019) use these measurements in their assessment,
 so that model can be a comparison but cannot independently validate a fit
-to Rank's Cp. Appendix A (82/10) points to the article DOI but does not
-name the supplement files. The public publisher preview and KITopen
-record did not yield a supplement; the original run-level files remain
-unrecovered.
+to Rank's Cp. The original instrument files and their time/cycle
+metadata remain unrecovered.
 
 The [Al–Fe checklist](future-sources/Al-Fe.md) tracks:
 
@@ -164,8 +208,9 @@ The [Al–Fe checklist](future-sources/Al-Fe.md) tracks:
   `TobitaEtAl2015AlFe` [27] is a thermoelectric comparison: verify the
   Cp method in the original Japanese paper and check the related English
   edition before assigning direct-calorimetry status. Illeková, Gachon &
-  Kuntz [32] is the step-DSC θ lead; only the abbreviated proceedings
-  citation is verified here.
+  Kuntz [32] is the step-DSC θ lead; the [Joubert workbook audit](Joubert2023-Illekova2002-cp.md)
+  recovers the readout behind the same `[Ill02]` overlay and documents
+  the unresolved binary series assignment.
 - `SaadiHarmelinLegendre1993AlCuFe` [53] is the possible independent
   θ enthalpy-increment check discussed in §§3.2.3–3.2.4. Recover the
   original drop and solution-calorimetry rows, basis and reference before
@@ -191,7 +236,8 @@ Checked the transcription against the PDF table and confirmed that the
 four dataset files account for each of the 177 Table 6 cells once, with
 aligned uncertainty and temperature columns. The default loader returns
 the three active records (156 observations); the inclusive loader also
-returns the held η series and the four figure archives.
+returns the held η series, the four figure archives, and the three
+Appendix A archives.
 `espei --check-datasets datasets` is a structure check. For each active
 phase, the libreCalphad direct-fit preparation
 returned the exact selected JSON temperature and Cp arrays, with all eight
