@@ -1,0 +1,56 @@
+{
+  "components": [
+    "AL",
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      0.765,
+      0.765
+    ],
+    "X_FE": [
+      0.213,
+      0.213
+    ],
+    "X_NI": [
+      0.022,
+      0.022
+    ]
+  },
+  "output": "CORE_SUSCEPTIBILITY_ESTIMATE",
+  "values": [
+    [
+      [
+        -6.6e-05,
+        -7.8e-05
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), §III.B (p. 5)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Secondary range from literature ionic core values, not a measured subtraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "§III.B (p. 5)",
+    "raw_units": "emu/mol as printed",
+    "bulk_atomic_fractions": {
+      "AL": 0.765,
+      "FE": 0.213,
+      "NI": 0.022
+    },
+    "composition_basis": "§II reported bulk composition, no site fractions",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "temperature_note": "No single T specified for these quantities; T=-1 indexes the archive.",
+    "dependence": "Selwood [29], different ionization states"
+  },
+  "disabled": true
+}

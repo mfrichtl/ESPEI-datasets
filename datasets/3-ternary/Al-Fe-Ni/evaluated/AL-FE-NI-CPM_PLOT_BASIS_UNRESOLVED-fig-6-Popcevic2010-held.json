@@ -1,0 +1,249 @@
+{
+  "components": [
+    "AL",
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": [
+      3.185,
+      3.347,
+      3.526,
+      3.697,
+      3.883,
+      4.061,
+      4.252,
+      4.415,
+      4.667,
+      4.942,
+      5.254,
+      5.548,
+      5.812,
+      6.122,
+      6.417,
+      6.759,
+      7.108,
+      7.376,
+      7.761,
+      8.149,
+      8.566,
+      9.007,
+      105.84,
+      111.08,
+      116.33,
+      122.2,
+      127.45,
+      133.74,
+      140.03,
+      147.38,
+      154.72,
+      163.11,
+      171.5,
+      179.9,
+      188.81,
+      198.57,
+      208.74,
+      219.44,
+      230.77,
+      242.52,
+      255.21,
+      268.11,
+      282.27,
+      296.75
+    ],
+    "P": -1,
+    "X_AL": [
+      0.765
+    ],
+    "X_FE": [
+      0.213
+    ],
+    "X_NI": [
+      0.022
+    ]
+  },
+  "output": "CPM_PLOT_BASIS_UNRESOLVED",
+  "values": [
+    [
+      [
+        0.0034655
+      ],
+      [
+        0.003691
+      ],
+      [
+        0.0038892
+      ],
+      [
+        0.0040777
+      ],
+      [
+        0.0044828
+      ],
+      [
+        0.0047177
+      ],
+      [
+        0.0049833
+      ],
+      [
+        0.0051936
+      ],
+      [
+        0.0055936
+      ],
+      [
+        0.0060326
+      ],
+      [
+        0.0065285
+      ],
+      [
+        0.0070977
+      ],
+      [
+        0.0075636
+      ],
+      [
+        0.0082826
+      ],
+      [
+        0.0090031
+      ],
+      [
+        0.0096907
+      ],
+      [
+        0.0107148
+      ],
+      [
+        0.0114983
+      ],
+      [
+        0.0125542
+      ],
+      [
+        0.0137211
+      ],
+      [
+        0.0151787
+      ],
+      [
+        0.0168222
+      ],
+      [
+        11.065
+      ],
+      [
+        11.804
+      ],
+      [
+        12.567
+      ],
+      [
+        13.317
+      ],
+      [
+        14.044
+      ],
+      [
+        14.77
+      ],
+      [
+        15.496
+      ],
+      [
+        16.102
+      ],
+      [
+        16.828
+      ],
+      [
+        17.458
+      ],
+      [
+        18.039
+      ],
+      [
+        18.644
+      ],
+      [
+        19.153
+      ],
+      [
+        19.952
+      ],
+      [
+        20.448
+      ],
+      [
+        20.932
+      ],
+      [
+        21.429
+      ],
+      [
+        21.913
+      ],
+      [
+        22.324
+      ],
+      [
+        22.651
+      ],
+      [
+        23.087
+      ],
+      [
+        23.269
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), Fig. 6 and §III.D (pp. 7–8)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Ni-bearing specimen measured by PPMS. No conversion to mol atoms pending confirmation of the caption/sample basis. Main and inset cover disjoint temperature slices.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "Fig. 6 and §III.D (pp. 7–8)",
+    "raw_units": "J/(mol of caption's Al0.765Fe0.235Ni0.022 K)",
+    "bulk_atomic_fractions": {
+      "AL": 0.765,
+      "FE": 0.213,
+      "NI": 0.022
+    },
+    "composition_basis": "§II reported bulk composition, no site fractions",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "caption_formula": "Al0.765Fe0.235Ni0.022",
+    "composition_sum_caption": 1.022,
+    "conversion": "Only convert ordinate scale: T=sqrt(T²), C=(C/T)*T/1000, or inset 10³ mJ = 1 J.",
+    "transcription": "source-data/Popcevic2010-figure-readouts.csv",
+    "calibration": "source-data/Popcevic2010-figure-calibration.csv",
+    "data_row_ranges": [
+      {
+        "panel": "6-main",
+        "series": "ternary",
+        "role": "marker center",
+        "inclusive_csv_data_rows": [
+          15596,
+          15617
+        ]
+      },
+      {
+        "panel": "6-inset",
+        "series": "ternary",
+        "role": "marker center",
+        "inclusive_csv_data_rows": [
+          15639,
+          15660
+        ]
+      }
+    ]
+  },
+  "disabled": true
+}

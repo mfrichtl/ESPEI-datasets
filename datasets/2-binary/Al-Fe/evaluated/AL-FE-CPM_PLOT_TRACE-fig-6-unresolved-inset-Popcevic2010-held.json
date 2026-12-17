@@ -1,0 +1,117 @@
+{
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": [
+      28.85,
+      34.09,
+      39.34,
+      44.58,
+      49.83,
+      55.07,
+      60.31,
+      65.56,
+      70.8,
+      76.05,
+      81.29,
+      86.54,
+      91.78,
+      97.03,
+      102.27
+    ],
+    "P": -1,
+    "X_AL": [
+      0.765
+    ],
+    "X_FE": [
+      0.235
+    ]
+  },
+  "output": "CPM_PLOT_TRACE",
+  "values": [
+    [
+      [
+        0.787
+      ],
+      [
+        1.029
+      ],
+      [
+        1.513
+      ],
+      [
+        2.24
+      ],
+      [
+        2.966
+      ],
+      [
+        3.753
+      ],
+      [
+        4.6
+      ],
+      [
+        5.508
+      ],
+      [
+        6.356
+      ],
+      [
+        7.324
+      ],
+      [
+        8.293
+      ],
+      [
+        9.262
+      ],
+      [
+        10.048
+      ],
+      [
+        10.714
+      ],
+      [
+        11.138
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), Fig. 6 inset (p. 7)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Sampled color band where individual marker centers cannot be assigned; comparison only.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "Fig. 6 inset (p. 7)",
+    "raw_units": "J/(mol atoms K)",
+    "bulk_atomic_fractions": {
+      "AL": 0.765,
+      "FE": 0.235
+    },
+    "composition_basis": "Fig. 6 molar-reduction composition, no site fractions",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "dependent_on": "datasets/2-binary/Al-Fe/non-equilibrium-thermochemical/AL13FE4_MC102/AL-FE-CPM-AL13FE4_MC102-fig-6-Popcevic2010.json",
+    "transcription": "source-data/Popcevic2010-figure-readouts.csv",
+    "calibration": "source-data/Popcevic2010-figure-calibration.csv",
+    "data_row_ranges": [
+      {
+        "panel": "6-inset",
+        "series": "binary",
+        "role": "unresolved band readout",
+        "inclusive_csv_data_rows": [
+          15661,
+          15675
+        ]
+      }
+    ]
+  },
+  "disabled": true
+}

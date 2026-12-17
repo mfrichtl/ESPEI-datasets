@@ -1,0 +1,80 @@
+{
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 300,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411
+    ],
+    "X_FE": [
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882
+    ]
+  },
+  "output": "THERMAL_CONDUCTIVITY_REDUCTION",
+  "values": [
+    [
+      [
+        2.8,
+        8.3,
+        1.3,
+        0.42,
+        0.65,
+        0.28
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), §III.G (p. 10)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Text anchors calculated from the same electrical and heat transport data.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "§III.G (p. 10)",
+    "raw_units": [
+      "W/(m K)",
+      "W/(m K)",
+      "W/(m K)",
+      "fraction of total",
+      "fraction of total",
+      "fraction of total"
+    ],
+    "bulk_atomic_fractions": {
+      "AL": 0.7647058823529411,
+      "FE": 0.23529411764705882
+    },
+    "composition_basis": "nominal 13:4 phase indexing (no independent assay reported for binary physical-property specimens)",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "directions_in_order": [
+      "a*",
+      "b",
+      "c",
+      "a*",
+      "b",
+      "c"
+    ],
+    "dependent_on": [
+      "Fig. 5",
+      "Fig. 9"
+    ],
+    "equation": "kappa_el=pi²*k_B²*T/(3*e²*rho); kappa_ph=kappa_total-kappa_el."
+  },
+  "disabled": true
+}

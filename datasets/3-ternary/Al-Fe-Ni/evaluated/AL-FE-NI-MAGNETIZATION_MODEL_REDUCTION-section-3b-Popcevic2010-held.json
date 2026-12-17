@@ -1,0 +1,86 @@
+{
+  "components": [
+    "AL",
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 5,
+    "P": -1,
+    "X_AL": [
+      0.765,
+      0.765,
+      0.765,
+      0.765,
+      0.765
+    ],
+    "X_FE": [
+      0.213,
+      0.213,
+      0.213,
+      0.213,
+      0.213
+    ],
+    "X_NI": [
+      0.022,
+      0.022,
+      0.022,
+      0.022,
+      0.022
+    ]
+  },
+  "output": "MAGNETIZATION_MODEL_REDUCTION",
+  "values": [
+    [
+      [
+        204,
+        1.2,
+        5e-05,
+        0.00036,
+        4e-05
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), §III.B (p. 6)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Eq. 1 a* fit and dependent estimated ferromagnetic fraction assuming magnetite. Langevin moment is called unphysical by the authors; no bulk ordering temperature.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "§III.B (p. 6)",
+    "raw_units": [
+      "mu_B (effective)",
+      "emu/mol as printed",
+      "mu_B per Fe or Fe+Ni atom as printed",
+      "emu/mol as printed",
+      "fraction of Fe or Fe+Ni atoms"
+    ],
+    "bulk_atomic_fractions": {
+      "AL": 0.765,
+      "FE": 0.213,
+      "NI": 0.022
+    },
+    "composition_basis": "§II reported bulk composition, no site fractions",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "fields_in_order": [
+      "effective mu",
+      "M0",
+      "M0 in Bohr magnetons as quoted",
+      "linear k",
+      "estimated FM fraction"
+    ],
+    "dependent_on": "Fig. 4 a* field sweep and quoted magnetite moment",
+    "other_directions_k": {
+      "b": 0.00014
+    },
+    "equation": "M = M0*(coth(x) - 1/x) + k*H, x=mu*H/(k_B*T)",
+    "assumed_magnetite_moment_mu_B_per_Fe": 1.33,
+    "k_molar_and_field_normalization_unresolved": true
+  },
+  "disabled": true
+}

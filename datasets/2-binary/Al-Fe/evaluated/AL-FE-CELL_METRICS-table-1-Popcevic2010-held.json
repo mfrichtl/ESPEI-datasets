@@ -1,0 +1,98 @@
+{
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411
+    ],
+    "X_FE": [
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882
+    ]
+  },
+  "output": "CELL_METRICS",
+  "values": [
+    [
+      [
+        15.488,
+        8.0866,
+        12.4769,
+        107.669,
+        1489.0,
+        3.842,
+        35.67
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), Table I and §II (p. 3)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Single-crystal XRD with Ag Kα. Calculated density, rather than an independent measurement. Comparison-only pending a declared volume normalization and reference state.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "Table I and §II (p. 3)",
+    "raw_units": [
+      "Å",
+      "Å",
+      "Å",
+      "degree",
+      "Å³",
+      "g/cm³",
+      "cm⁻¹"
+    ],
+    "bulk_atomic_fractions": {
+      "AL": 0.7647058823529411,
+      "FE": 0.23529411764705882
+    },
+    "composition_basis": "nominal 13:4 phase indexing (no independent assay reported for binary physical-property specimens)",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "temperature_note": "No single T specified for these quantities; T=-1 indexes the archive.",
+    "transcription": "source-data/Popcevic2010-table-1.csv",
+    "fields_in_order": [
+      "a",
+      "b",
+      "c",
+      "beta",
+      "cell volume",
+      "calculated density",
+      "absorption coefficient"
+    ],
+    "e_s_d_in_order": [
+      0.001,
+      0.0005,
+      0.0008,
+      0.004,
+      0.3,
+      null,
+      null
+    ],
+    "space_group": "C2/m",
+    "pearson_as_printed": "mC102",
+    "reference_bibtex": "PopcevicEtAl2010AlFeNi",
+    "atoms_per_conventional_cell": {
+      "AL": 78,
+      "FE": 24
+    }
+  },
+  "disabled": true
+}

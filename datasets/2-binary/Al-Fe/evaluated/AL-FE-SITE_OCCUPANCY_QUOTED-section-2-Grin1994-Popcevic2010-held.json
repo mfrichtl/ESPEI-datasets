@@ -1,0 +1,52 @@
+{
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411
+    ],
+    "X_FE": [
+      0.23529411764705882
+    ]
+  },
+  "output": "SITE_OCCUPANCY_QUOTED",
+  "values": [
+    [
+      [
+        0.92
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), §II (pp. 2–3)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Popčević's quotation of Grin's Al(2), corresponding to Popčević Al(15). Not a second measurement.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "§II (pp. 2–3)",
+    "raw_units": "site fraction",
+    "bulk_atomic_fractions": {
+      "AL": 0.7647058823529411,
+      "FE": 0.23529411764705882
+    },
+    "composition_basis": "nominal 13:4 phase indexing (no independent assay reported for binary physical-property specimens)",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "temperature_note": "No single T specified for these quantities; T=-1 indexes the archive.",
+    "reference_bibtex": "GrinEtAl1994AlFe",
+    "site": "Al(2)",
+    "equivalent_site_this_work": "Al(15)",
+    "reported_uncertainty": [
+      0.02
+    ]
+  },
+  "disabled": true
+}

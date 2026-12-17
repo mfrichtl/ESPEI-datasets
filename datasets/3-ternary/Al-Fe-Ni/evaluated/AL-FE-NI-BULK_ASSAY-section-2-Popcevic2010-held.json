@@ -1,0 +1,64 @@
+{
+  "components": [
+    "AL",
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      0.765,
+      0.765,
+      0.765
+    ],
+    "X_FE": [
+      0.213,
+      0.213,
+      0.213
+    ],
+    "X_NI": [
+      0.022,
+      0.022,
+      0.022
+    ]
+  },
+  "output": "BULK_ASSAY",
+  "values": [
+    [
+      [
+        76.5,
+        21.3,
+        2.2
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), §II (p. 3)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Reported bulk assay of the ternary single crystal; no analytical method, uncertainty, or site partition printed.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "§II (p. 3)",
+    "raw_units": "at.%",
+    "bulk_atomic_fractions": {
+      "AL": 0.765,
+      "FE": 0.213,
+      "NI": 0.022
+    },
+    "composition_basis": "§II reported bulk composition, no site fractions",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "temperature_note": "No single T specified for these quantities; T=-1 indexes the archive.",
+    "elements_in_order": [
+      "AL",
+      "FE",
+      "NI"
+    ]
+  },
+  "disabled": true
+}

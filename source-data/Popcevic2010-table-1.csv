@@ -1,0 +1,19 @@
+property,printed_unit,refined_model,original_model_ref_18
+a,Å,15.488(1),15.492(2)
+b,Å,8.0866(5),8.078(2)
+c,Å,12.4769(8),12.471(1)
+beta,degree,107.669(4),107.69(1)
+cell volume,Å³,1489.0(3),1486.9(9)
+calculated density,g/cm³,3.842,3.844
+absorption coefficient,cm⁻¹,35.67,414.53
+radiation,,Ag Kα,Mo Kα
+wavelength,Å,0.56087,0.71073
+diffractometer,,Rigaku R-Axis,Siemens R3m/V
+mode of refinement,,F(hkl),F(hkl)
+cutoff,,F(hkl) > 4σ(F),F(hkl) > 4σ(F)
+2theta_max,degree,122.40,27.4
+sin(theta)/lambda_max,Å⁻¹,1.562,0.7
+N(hkl) measured,count,61229,1892
+N(hkl) unique used for refinement,count,13788,1127
+N parameters refined,count,137,137
+R(F),fraction,0.041,0.053

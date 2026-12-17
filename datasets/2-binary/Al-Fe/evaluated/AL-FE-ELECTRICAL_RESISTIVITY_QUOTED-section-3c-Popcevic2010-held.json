@@ -1,0 +1,76 @@
+{
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": [
+      2,
+      2,
+      2,
+      300,
+      300,
+      300
+    ],
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411
+    ],
+    "X_FE": [
+      0.23529411764705882
+    ]
+  },
+  "output": "ELECTRICAL_RESISTIVITY_QUOTED",
+  "values": [
+    [
+      [
+        11
+      ],
+      [
+        2.5
+      ],
+      [
+        14
+      ],
+      [
+        268
+      ],
+      [
+        88
+      ],
+      [
+        576
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), §III.C (pp. 6–7)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Numeric text anchors from the same traces as Fig. 5. For Ni-bearing RT, the text gives only a qualitative comparison to the binary.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "§III.C (pp. 6–7)",
+    "raw_units": "µΩ cm",
+    "bulk_atomic_fractions": {
+      "AL": 0.7647058823529411,
+      "FE": 0.23529411764705882
+    },
+    "composition_basis": "nominal 13:4 phase indexing (no independent assay reported for binary physical-property specimens)",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "directions_in_order": [
+      "a*",
+      "b",
+      "c",
+      "a*",
+      "b",
+      "c"
+    ],
+    "dependent_on": "Fig. 5"
+  },
+  "disabled": true
+}

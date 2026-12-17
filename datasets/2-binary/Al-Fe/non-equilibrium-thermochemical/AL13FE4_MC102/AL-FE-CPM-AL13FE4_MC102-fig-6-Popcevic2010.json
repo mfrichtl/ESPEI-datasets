@@ -1,0 +1,252 @@
+{
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": [
+      3.32,
+      3.673,
+      3.86,
+      4.061,
+      4.252,
+      4.474,
+      4.723,
+      4.96,
+      5.212,
+      5.492,
+      5.766,
+      6.057,
+      6.369,
+      6.7,
+      7.059,
+      7.304,
+      7.675,
+      8.062,
+      8.472,
+      8.909,
+      9.358,
+      9.836,
+      107.52,
+      113.29,
+      119.06,
+      125.35,
+      131.12,
+      137.41,
+      144.76,
+      154.2,
+      162.59,
+      170.98,
+      179.9,
+      188.81,
+      198.78,
+      209.27,
+      219.76,
+      231.29,
+      243.15,
+      255.42,
+      268.53,
+      282.17,
+      296.85
+    ],
+    "P": 101325
+  },
+  "output": "CPM",
+  "values": [
+    [
+      [
+        0.0056148
+      ],
+      [
+        0.0061579
+      ],
+      [
+        0.0064151
+      ],
+      [
+        0.0067481
+      ],
+      [
+        0.007253
+      ],
+      [
+        0.0078955
+      ],
+      [
+        0.0080575
+      ],
+      [
+        0.0085344
+      ],
+      [
+        0.0094651
+      ],
+      [
+        0.0099739
+      ],
+      [
+        0.0110654
+      ],
+      [
+        0.0117127
+      ],
+      [
+        0.0126444
+      ],
+      [
+        0.0136949
+      ],
+      [
+        0.0148438
+      ],
+      [
+        0.0156825
+      ],
+      [
+        0.0168738
+      ],
+      [
+        0.0184945
+      ],
+      [
+        0.0201842
+      ],
+      [
+        0.0221408
+      ],
+      [
+        0.0241511
+      ],
+      [
+        0.0264691
+      ],
+      [
+        12.47
+      ],
+      [
+        13.257
+      ],
+      [
+        14.044
+      ],
+      [
+        14.77
+      ],
+      [
+        15.496
+      ],
+      [
+        16.162
+      ],
+      [
+        16.828
+      ],
+      [
+        18.16
+      ],
+      [
+        18.886
+      ],
+      [
+        19.552
+      ],
+      [
+        20.218
+      ],
+      [
+        20.763
+      ],
+      [
+        21.489
+      ],
+      [
+        22.034
+      ],
+      [
+        22.458
+      ],
+      [
+        23.063
+      ],
+      [
+        23.668
+      ],
+      [
+        24.092
+      ],
+      [
+        24.395
+      ],
+      [
+        24.939
+      ],
+      [
+        25.061
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), Fig. 6 and §III.D (pp. 7–8)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Distinct binary PPMS markers. Main panel supplies resolved low-T data; inset supplies only resolved higher-T markers. No repeat points or fitted lines. AL:FE 13:4 indexes the nominal control; it does not replace the source-reduction composition.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "Fig. 6 and §III.D (pp. 7–8)",
+    "raw_units": "main: mJ/(mol atoms K²) vs K²; inset: 10³ mJ/(mol atoms K) vs K",
+    "bulk_atomic_fractions": {
+      "AL": 0.765,
+      "FE": 0.235
+    },
+    "composition_basis": "Fig. 6 molar-reduction composition, no site fractions",
+    "pressure_note": "Unreported; nominal 101325 Pa for direct-Cp indexing only.",
+    "normalized_units": "J/(mol atoms K)",
+    "molar_basis": "Fig. 6 Al0.765Fe0.235, one mol atoms; no formula-unit scaling.",
+    "conversion": "Main: T=sqrt(T²), Cp=(C/T)*T/1000. Inset: Cp=axis reading in J/(mol atoms K).",
+    "method": "Quantum Design PPMS thermal-relaxation calorimetry",
+    "reported_temperature_range_K": [
+      2,
+      300
+    ],
+    "reported_measurement_uncertainty": null,
+    "transcription": "source-data/Popcevic2010-figure-readouts.csv",
+    "calibration": "source-data/Popcevic2010-figure-calibration.csv",
+    "data_row_ranges": [
+      {
+        "panel": "6-main",
+        "series": "binary",
+        "role": "marker center",
+        "inclusive_csv_data_rows": [
+          15574,
+          15595
+        ]
+      },
+      {
+        "panel": "6-inset",
+        "series": "binary",
+        "role": "marker center",
+        "inclusive_csv_data_rows": [
+          15618,
+          15638
+        ]
+      }
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      13,
+      4
+    ],
+    "sublattice_configurations": [
+      [
+        "AL",
+        "FE"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "components": [
+    "AL",
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      -1
+    ],
+    "X_FE": [
+      -1
+    ],
+    "X_NI": [
+      0.089
+    ]
+  },
+  "output": "SOLUBILITY_QUOTED",
+  "values": [
+    [
+      [
+        8.9
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), §II (p. 3)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Cited maximum Ni solubility, no equilibrium partners or temperature specified in this quotation.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "§II (p. 3)",
+    "raw_units": "at.% Ni",
+    "bulk_atomic_fractions": {
+      "AL": null,
+      "FE": null,
+      "NI": 0.089
+    },
+    "composition_basis": "Only bulk X_NI is specified for the quoted maximum. Al and Fe fractions are unreported. X_AL and X_FE use -1 only to index this disabled record. No temperature or tie line assigned.",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "temperature_note": "No single T specified for these quantities; T=-1 indexes the archive.",
+    "reference_bibtex": "ZhangEtAl2008AlFeNi"
+  },
+  "disabled": true
+}

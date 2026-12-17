@@ -1,0 +1,54 @@
+{
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411
+    ],
+    "X_FE": [
+      0.23529411764705882
+    ]
+  },
+  "output": "BAND_STRUCTURE_SUMMARY",
+  "values": [
+    [
+      [
+        6
+      ]
+    ]
+  ],
+  "reference": "Popčević et al. (2010), §IV and Fig. 11 (pp. 10–11)",
+  "bibtex": "PopcevicEtAl2010AlFeNi",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Count of calculated bands crossing the Fermi energy in the 102-atom refined structure. No band-energy or mesh table or usable calculated transport presented.",
+  "source": {
+    "doi": "10.1103/PhysRevB.81.184203",
+    "snapshot_sha256": "a9e6c1dbb60be82b87e956f4c1337f773f02f8162b32320c7c560d9b0f5ce1b2",
+    "audit": "source-data/Popcevic2010-Al-Fe-Ni.md",
+    "locator": "§IV and Fig. 11 (pp. 10–11)",
+    "raw_units": "number of bands",
+    "bulk_atomic_fractions": {
+      "AL": 0.7647058823529411,
+      "FE": 0.23529411764705882
+    },
+    "composition_basis": "nominal 13:4 phase indexing (no independent assay reported for binary physical-property specimens)",
+    "pressure_note": "Unreported; P=-1 is an archival index only.",
+    "temperature_note": "No single T specified for these quantities; T=-1 indexes the archive.",
+    "calculation": {
+      "code": "ABINIT",
+      "xc": "LDA",
+      "pseudopotentials": "Troullier–Martins",
+      "plane_wave_cutoff_eV": 220,
+      "full_Brillouin_zone_k_points": 168
+    },
+    "dependent_on": "Tables I and II refined structure."
+  },
+  "disabled": true
+}

@@ -17,6 +17,7 @@ determinations remain priorities.
 
 ### Primary calorimetry and melting
 
+- [x] [Popčević et al. (2010), §III.D](../Popcevic2010-Al-Fe-Ni.md#heat-capacity) — 99.998%-pure Al PPMS control, derived Sommerfeld coefficient and Debye temperature. Held as a dependent reduction; no measured Cp curve printed. [Mizutani (2001)](https://doi.org/10.1017/CBO9780511612626), p. 43, is a separate secondary comparison; trace the original Al measurements before reuse.
 - [x] [Downie–Martin (1980)](../DownieMartin1980-low-temperature-calorimetry.md) — Ditmars [21], Gabriel [27], and Takahashi [2]. 68 enabled Table 1 adiabatic FCC \(C_p\) points, 7.152–294.155 K on IPTS-68. Table 2 and the low-\(T\) regression are dependent; the conflicting 298.15 K entropy values are both disabled. Calibration deviations are archived separately for [Cu](Cu.md) and [Al–O](Al-O.md).
 - [x] [Takahashi–Azumi–Sekine (1989)](../Takahashi1989-aluminum-calorimetry.md) — 189 enabled laser-flash FCC \(C_p\) rows from five series (81.49–874.04 K) on one specimen and calibration; 18 smoothed rows archived disabled. Eq. (1) and Fig. 1 share Table 1. See [Al–O](Al-O.md) and [C](C.md) for calibration and addenda.
 - [x] [Lafaye, Oishi & Harvey (2023), Fig. 13](../Lafaye2023-Al-Fe-Mn.md#appendix-controls-and-citation-trail) — 24 held 3D-Cp readouts from two 3N aluminium powder control runs. Takahashi and Pochapsky overlays reuse published measurements; Wallace, *Thermodynamics of Crystals* (1998), is a secondary comparison with no new measurement here.
