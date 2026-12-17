@@ -1,0 +1,121 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [
+      0.24509803921568626,
+      0.24509803921568626,
+      0.2549019607843137,
+      0.2647058823529412,
+      0.27450980392156865,
+      0.27450980392156865,
+      0.28431372549019607,
+      0.28431372549019607
+    ]
+  },
+  "output": "LATTICE_C_DFT",
+  "values": [
+    [
+      [
+        12.442,
+        12.414,
+        12.409,
+        12.394,
+        12.398,
+        12.388,
+        12.389,
+        12.374
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), Fig. 5(c) (printed p. 8, PDF p. 9)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Source comparison only; some symbols overlap and individual configurations are not labeled.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "Fig. 5(c) (printed p. 8, PDF p. 9)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "digitized_static_dft",
+    "units": "Å",
+    "marker_data_rows": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "cell_atom_counts_AL_FE": [
+      [
+        77,
+        25
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        76,
+        26
+      ],
+      [
+        75,
+        27
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        73,
+        29
+      ],
+      [
+        73,
+        29
+      ]
+    ],
+    "series_in_row_order": [
+      "c",
+      "c",
+      "c",
+      "c",
+      "c",
+      "c",
+      "c",
+      "c"
+    ],
+    "y_calibration_px_and_value": [
+      [
+        411,
+        12.36
+      ],
+      [
+        333.5,
+        12.44
+      ]
+    ],
+    "x_note": "Bulk Fe fraction from defect count identified by marker column; see audit for horizontal calibration.",
+    "method": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "reference_note": "Relaxed cells only; no thermal expansion or compressibility inferred.",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index.",
+    "transcription": "source-data/Fang2019-figure-markers.csv"
+  }
+}

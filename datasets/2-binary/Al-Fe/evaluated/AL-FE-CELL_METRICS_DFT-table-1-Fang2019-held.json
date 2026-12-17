@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882,
+      0.23529411764705882
+    ]
+  },
+  "output": "CELL_METRICS_DFT",
+  "values": [
+    [
+      [
+        15.426,
+        8.022,
+        12.425,
+        107.68
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), Table 1 (printed p. 3, PDF p. 4)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Relaxed cell geometry; pressure derivatives and thermal expansion were not reported.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "Table 1 (printed p. 3, PDF p. 4)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "static_dft",
+    "units": [
+      "Å",
+      "Å",
+      "Å",
+      "degree"
+    ],
+    "columns": [
+      "a",
+      "b",
+      "c",
+      "beta"
+    ],
+    "cell_atom_counts_AL_FE": [
+      78,
+      24
+    ],
+    "method": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "derived_volume_A3_cell": 1464.9383206446412,
+    "derived_molar_volume_m3_mol_atoms": 8.649083109451023e-06,
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index.",
+    "transcription": "source-data/Fang2019-table-1.csv"
+  }
+}

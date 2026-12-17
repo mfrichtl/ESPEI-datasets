@@ -1,0 +1,40 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_AL": [
+      1.0
+    ]
+  },
+  "output": "LATTICE_A_DFT",
+  "values": [
+    [
+      [
+        4.039
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), §3.1 (printed p. 3, PDF p. 4)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Relaxed unary DFT control, not a pressure or volume fit target.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "§3.1 (printed p. 3, PDF p. 4)",
+    "phase_as_reported": "α-Al",
+    "kind": "static_dft",
+    "units": "Å",
+    "conventional_cubic_cell_atoms": 4,
+    "source_of_value": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index."
+  }
+}

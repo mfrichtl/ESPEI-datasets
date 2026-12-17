@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [
+      0.23529411764705882
+    ]
+  },
+  "output": "EF_FORM_DFT",
+  "values": [
+    [
+      [
+        -0.33
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), Table 1, Eq. (1) (printed pp. 2–3, PDF pp. 3–4)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Static electronic formation energy; no selected T=0 fitting path.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "Table 1, Eq. (1) (printed pp. 2–3, PDF pp. 3–4)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "static_dft",
+    "units": "eV/atom",
+    "cell_atom_counts_AL_FE": [
+      78,
+      24
+    ],
+    "reference_phases_as_reported": {
+      "AL": "FCC_A1",
+      "FE": "BCC_A2"
+    },
+    "balanced_reaction": "13 FCC_A1 Al + 4 BCC_A2 Fe → Al13Fe4",
+    "formation_energy_J_mol_atoms": -31840.159600692306,
+    "method": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "ground_state": "nonmagnetic",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index.",
+    "transcription": "source-data/Fang2019-table-1.csv"
+  }
+}

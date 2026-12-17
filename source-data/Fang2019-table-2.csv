@@ -1,0 +1,15 @@
+antisite,atom_as_printed,d_Fe_star_Fe_A,local_moment_muB,total_moment_muB_cell
+Al9,Fe* (Al9),,2.21,
+Al9,Fe_9 (Fe3),2.48,1.23,
+Al9,Fe_22 (Fe5),2.47,0.76,
+Al9,Fe_23 (Fe),2.47,0.76,
+Al9,Fe_2 (Fe1),2.90,0.49,
+Al9,Mtotal,,,5.58
+Al7,Fe* (Al7),,1.82,
+Al7,Fe_5 (Fe2),2.56,0.67,
+Al7,Fe_6 (Fe2),2.56,0.67,
+Al7,Mtotal,,,2.86
+Al5,Fe* (Al5),,2.26,
+Al5,Fe9 (Fe3),2.52,0.78,
+Al5,Fe13 (Fe4),2.47,0.84,
+Al5,Mtotal,,,5.10

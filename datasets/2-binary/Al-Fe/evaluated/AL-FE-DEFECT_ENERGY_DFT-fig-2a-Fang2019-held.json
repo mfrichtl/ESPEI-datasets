@@ -1,0 +1,377 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [
+      0.22549019607843138,
+      0.22549019607843138,
+      0.22549019607843138,
+      0.22549019607843138,
+      0.22772277227722773,
+      0.22772277227722773,
+      0.22772277227722773,
+      0.2376237623762376,
+      0.2376237623762376,
+      0.2376237623762376,
+      0.2376237623762376,
+      0.2376237623762376,
+      0.2376237623762376,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.2549019607843137,
+      0.2549019607843137,
+      0.2549019607843137,
+      0.2647058823529412,
+      0.27450980392156865,
+      0.27450980392156865,
+      0.27450980392156865,
+      0.28431372549019607,
+      0.28431372549019607,
+      0.29411764705882354,
+      0.29411764705882354,
+      0.30392156862745096,
+      0.30392156862745096,
+      0.3137254901960784,
+      0.3137254901960784,
+      0.3137254901960784,
+      0.3235294117647059,
+      0.3235294117647059,
+      0.3333333333333333
+    ]
+  },
+  "output": "DEFECT_ENERGY_DFT",
+  "values": [
+    [
+      [
+        2.59,
+        2.48,
+        2.05,
+        1.93,
+        2.1,
+        2.0,
+        1.74,
+        2.35,
+        2.06,
+        1.99,
+        1.78,
+        1.64,
+        1.03,
+        1.87,
+        1.41,
+        1.29,
+        0.87,
+        0.73,
+        0.55,
+        0.4,
+        0.33,
+        0.5,
+        0.35,
+        0.19,
+        0.69,
+        0.89,
+        0.65,
+        0.5,
+        1.07,
+        0.98,
+        1.97,
+        1.64,
+        2.11,
+        1.76,
+        2.73,
+        2.44,
+        2.26,
+        3.07,
+        2.75,
+        3.37
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), §3.2 and Fig. 2(a) (printed p. 5, PDF p. 6)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Source comparison only; some symbols overlap and individual configurations are not labeled.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "§3.2 and Fig. 2(a) (printed p. 5, PDF p. 6)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "digitized_static_dft",
+    "units": "eV/cell",
+    "marker_data_rows": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "cell_atom_counts_AL_FE": [
+      [
+        79,
+        23
+      ],
+      [
+        79,
+        23
+      ],
+      [
+        79,
+        23
+      ],
+      [
+        79,
+        23
+      ],
+      [
+        78,
+        23
+      ],
+      [
+        78,
+        23
+      ],
+      [
+        78,
+        23
+      ],
+      [
+        77,
+        24
+      ],
+      [
+        77,
+        24
+      ],
+      [
+        77,
+        24
+      ],
+      [
+        77,
+        24
+      ],
+      [
+        77,
+        24
+      ],
+      [
+        77,
+        24
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        77,
+        25
+      ],
+      [
+        76,
+        26
+      ],
+      [
+        76,
+        26
+      ],
+      [
+        76,
+        26
+      ],
+      [
+        75,
+        27
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        73,
+        29
+      ],
+      [
+        73,
+        29
+      ],
+      [
+        72,
+        30
+      ],
+      [
+        72,
+        30
+      ],
+      [
+        71,
+        31
+      ],
+      [
+        71,
+        31
+      ],
+      [
+        70,
+        32
+      ],
+      [
+        70,
+        32
+      ],
+      [
+        70,
+        32
+      ],
+      [
+        69,
+        33
+      ],
+      [
+        69,
+        33
+      ],
+      [
+        68,
+        34
+      ]
+    ],
+    "series_in_row_order": [
+      "Al at Fe sites",
+      "Al at Fe sites",
+      "Al at Fe sites",
+      "Al at Fe sites",
+      "Fe vacancy",
+      "Fe vacancy",
+      "Fe vacancy",
+      "Al vacancy",
+      "Al vacancy",
+      "Al vacancy",
+      "Al vacancy",
+      "Al vacancy",
+      "Al vacancy",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites",
+      "Fe at Al sites"
+    ],
+    "y_calibration_px_and_value": [
+      [
+        433.5,
+        0
+      ],
+      [
+        10.5,
+        4
+      ]
+    ],
+    "x_note": "Bulk Fe fraction from defect count identified by marker column; see audit for horizontal calibration.",
+    "method": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "reference_note": "Fig. 2(a): relative to perfect θ, FCC Al and BCC Fe; Eqs. (2–3).",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index.",
+    "transcription": "source-data/Fang2019-figure-markers.csv"
+  }
+}

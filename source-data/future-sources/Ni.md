@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Trace the Ni heat-capacity decomposition and reference state separately from [Fe](Fe.md) and [Co](Co.md).
+
 - [ ] [Shang et al. (2010)](https://doi.org/10.1016/j.commatsci.2009.12.006) — [Lafaye](../Lafaye2022-Al-Fe-TM.md) [74], calculated Ni thermodynamics from phonons and Debye models. Check magnetic and vibrational treatments separately from [Ni₃Al](Al-Ni.md).
 
 - [ ] White, *Chem. Metall. Eng.* **25**, 17 (1921) — [Awbery–Griffiths ref. 16](../AwberyGriffiths-drop-calorimetry.md#citation-and-overlap-audit), pp. 382–383, primary Ni fusion calorimetry and a molten-pour cross-check. Keep the Monel alloy runs and the critique of Wüst separate from the unary Ni data.

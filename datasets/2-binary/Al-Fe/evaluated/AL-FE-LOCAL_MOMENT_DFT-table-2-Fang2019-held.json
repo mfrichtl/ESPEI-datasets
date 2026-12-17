@@ -1,0 +1,91 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626
+    ]
+  },
+  "output": "LOCAL_MOMENT_DFT",
+  "values": [
+    [
+      [
+        2.21,
+        1.23,
+        0.76,
+        0.76,
+        0.49,
+        1.82,
+        0.67,
+        0.67,
+        2.26,
+        0.78,
+        0.84
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), Table 2 (printed p. 6, PDF p. 7)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison evidence for a dilute defect cell; no local geometry or magnetic fit selected.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "Table 2 (printed p. 6, PDF p. 7)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "static_dft",
+    "units": "μB per Fe sphere (radius 1.01 Å)",
+    "Fe_antisite": [
+      "Al9",
+      "Al9",
+      "Al9",
+      "Al9",
+      "Al9",
+      "Al7",
+      "Al7",
+      "Al7",
+      "Al5",
+      "Al5",
+      "Al5"
+    ],
+    "atom_as_printed": [
+      "Fe* (Al9)",
+      "Fe_9 (Fe3)",
+      "Fe_22 (Fe5)",
+      "Fe_23 (Fe)",
+      "Fe_2 (Fe1)",
+      "Fe* (Al7)",
+      "Fe_5 (Fe2)",
+      "Fe_6 (Fe2)",
+      "Fe* (Al5)",
+      "Fe9 (Fe3)",
+      "Fe13 (Fe4)"
+    ],
+    "cell_atom_counts_AL_FE": [
+      77,
+      25
+    ],
+    "method": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index.",
+    "transcription": "source-data/Fang2019-table-2.csv"
+  }
+}

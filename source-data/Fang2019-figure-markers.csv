@@ -1,0 +1,104 @@
+panel,series,n_Al,n_Fe,x_px,y_px,note
+2a,Al at Fe sites,79,23,183,160,
+2a,Al at Fe sites,79,23,183,171,
+2a,Al at Fe sites,79,23,183,217,
+2a,Al at Fe sites,79,23,183,229,
+2a,Fe vacancy,78,23,192,211,
+2a,Fe vacancy,78,23,192,222,
+2a,Fe vacancy,78,23,192,249,overlapping neighbors not resolved
+2a,Al vacancy,77,24,225,185,
+2a,Al vacancy,77,24,225,216,
+2a,Al vacancy,77,24,225,223,
+2a,Al vacancy,77,24,225,245,
+2a,Al vacancy,77,24,225,260,
+2a,Al vacancy,77,24,225,325,overlapping neighbors not resolved
+2a,Fe at Al sites,77,25,253,236,
+2a,Fe at Al sites,77,25,253,284,
+2a,Fe at Al sites,77,25,253,297,
+2a,Fe at Al sites,77,25,253,342,
+2a,Fe at Al sites,77,25,253,356,
+2a,Fe at Al sites,77,25,253,375,overlapping neighbors not resolved
+2a,Fe at Al sites,77,25,253,391,
+2a,Fe at Al sites,77,25,253,399,overlapping neighbors not resolved
+2a,Fe at Al sites,76,26,288,381,
+2a,Fe at Al sites,76,26,288,396,
+2a,Fe at Al sites,76,26,288,413,on guide
+2a,Fe at Al sites,75,27,322,361,
+2a,Fe at Al sites,75,27,322,378,
+2a,Fe at Al sites,75,27,322,384,overlapping neighbors not resolved
+2a,Fe at Al sites,74,28,356,339,
+2a,Fe at Al sites,74,28,356,365,
+2a,Fe at Al sites,74,28,356,381,on guide
+2a,Fe at Al sites,73,29,391,320,
+2a,Fe at Al sites,73,29,391,330,
+2a,Fe at Al sites,72,30,426,225,
+2a,Fe at Al sites,72,30,426,260,overlapping neighbors not resolved
+2a,Fe at Al sites,71,31,460,210,
+2a,Fe at Al sites,71,31,460,247,on guide
+2a,Fe at Al sites,70,32,495,145,
+2a,Fe at Al sites,70,32,495,175,
+2a,Fe at Al sites,70,32,495,195,on guide
+2a,Fe at Al sites,69,33,529,109,
+2a,Fe at Al sites,69,33,529,143,on guide
+2a,Fe at Al sites,68,34,565,77,on guide
+2b,FM,77,25,253,931,Table 2 more precise; assignment unresolved
+2b,FM,77,25,253,935,Table 2 more precise; assignment unresolved
+2b,Fe at Al7,77,25,253,955,replot of Table 2 Al7 total
+2b,FM,76,26,288,888,
+2b,FM,76,26,288,910,
+2b,Fe at Al7,76,26,288,919,
+2b,FM,75,27,322,828,
+2b,Fe at Al7,75,27,322,866,
+2b,AFR and Fe at Al7,75,27,322,981,caption AFR; text FRM
+2b,FM,74,28,356,778,
+2b,Fe at Al7,74,28,356,817,
+2b,AFR and Fe at Al7,74,28,356,928,caption AFR; text FRM
+2b,AFR and Fe at Al7,74,28,356,951,caption AFR; text FRM
+2b,FM,73,29,391,744,
+2b,Fe at Al7,73,29,391,766,
+2b,Fe at Al7,73,29,391,820,
+2b,FM,72,30,426,727,overlapping neighbors not resolved
+2b,Fe at Al7,72,30,426,737,
+2b,Fe at Al7,71,31,460,685,
+2b,Fe at Al7,71,31,460,737,
+2b,FM,70,32,495,646,
+2b,FM,70,32,495,654,
+2b,Fe at Al7,70,32,495,689,
+2b,Fe at Al7,69,33,529,621,
+2b,Fe at Al7,69,33,529,637,
+2b,Fe at Al7,68,34,564,603,
+5a,a,78,24,160,111,Table 1 more precise
+5a,a,77,25,250,59,
+5a,a,77,25,250,102,overlapping neighbors not resolved
+5a,a,76,26,338,86,
+5a,a,75,27,428,74,
+5a,a,74,28,517,75,overlapping neighbors not resolved
+5a,a,73,29,606,40,
+5a,a,73,29,606,68,
+5b,b,78,24,160,189,Table 1 more precise
+5b,b,77,25,249,203,
+5b,b,77,25,249,216,
+5b,b,77,25,249,233,
+5b,b,76,26,337,208,
+5b,b,75,27,427,220,
+5b,b,74,28,516,223,
+5b,b,74,28,516,242,
+5b,b,73,29,606,253,
+5b,b,73,29,606,275,
+5c,c,78,24,160,348,Table 1 more precise
+5c,c,77,25,249,332,
+5c,c,77,25,249,359,overlapping neighbors not resolved
+5c,c,76,26,338,364,
+5c,c,75,27,428,378,
+5c,c,74,28,517,374,
+5c,c,74,28,517,384,
+5c,c,73,29,606,383,
+5c,c,73,29,606,397,
+5d,cell volume,78,24,160,471,volume derived from Table 1 cell metrics
+5d,cell volume,77,25,250,488,overlapping neighbors not resolved
+5d,cell volume,77,25,250,507,
+5d,cell volume,76,26,338,496,
+5d,cell volume,75,27,427,513,
+5d,cell volume,74,28,517,527,
+5d,cell volume,74,28,517,537,
+5d,cell volume,73,29,606,562,overlapping neighbors not resolved

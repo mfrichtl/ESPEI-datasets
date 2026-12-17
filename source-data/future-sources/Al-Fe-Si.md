@@ -1,5 +1,7 @@
 # Al–Fe–Si — source checklist
 
+- [ ] [Chen et al. (2014)](https://doi.org/10.1016/S1003-6326(14)63310-0) — [Fang](../Fang2019-Al-Fe.md) [46], assessment and primary-source guide. Verify θ and the Al-rich ternary models separately from the [Al–Mn–Si](Al-Mn-Si.md) and [Al–Fe–Mn–Si](Al-Fe-Mn-Si.md) descriptions.
+
 - [ ] [Marker et al. (2011)](https://doi.org/10.1016/j.intermet.2011.05.003) — [Lafaye 2022](../Lafaye2022-Al-Fe-TM.md) [70], primary phase equilibria and structures. Check the measured θ field against Fang's calculated Si substitutions.
 - [ ] [Mathew et al. (2019)](https://doi.org/10.1007/s11837-019-03444-5) — Lafaye [7], Fe intermetallics and properties in Al–7Si. Check other alloying additions and cooling history.
 

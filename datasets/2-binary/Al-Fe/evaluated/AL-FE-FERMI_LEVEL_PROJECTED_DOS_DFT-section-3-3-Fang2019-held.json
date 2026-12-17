@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626
+    ]
+  },
+  "output": "FERMI_LEVEL_PROJECTED_DOS_DFT",
+  "values": [
+    [
+      [
+        3.7,
+        2.8,
+        1.5,
+        1.5,
+        1.6
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), §3.3 and Fig. 4(b) (printed pp. 6–7, PDF pp. 7–8)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Projected Fe 3d states in the non-spin-polarized solution; unsupported for Cp fitting or DOS integration.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "§3.3 and Fig. 4(b) (printed pp. 6–7, PDF pp. 7–8)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "static_dft",
+    "units": "states/eV at the Fermi level",
+    "Fe_antisite": "Al9",
+    "atom_as_printed": [
+      "Fe_25",
+      "Fe9",
+      "Fe_22",
+      "Fe_23",
+      "Fe2"
+    ],
+    "method": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index."
+  }
+}

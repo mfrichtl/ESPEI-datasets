@@ -1,0 +1,117 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [
+      0.24509803921568626,
+      0.24509803921568626,
+      0.24509803921568626,
+      0.2647058823529412,
+      0.2647058823529412,
+      0.2647058823529412,
+      0.28431372549019607
+    ]
+  },
+  "output": "DEFECT_ENERGY_DFT",
+  "values": [
+    [
+      [
+        0.156,
+        0.181,
+        0.188,
+        0.451,
+        0.472,
+        0.531,
+        0.901
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), §3.2, Eq. (2) (printed pp. 2, 4–6, PDF pp. 3, 5–7)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Dilute and multiple substitutions relative to perfect θ and elemental reservoirs; no native site-resolved mapping.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "§3.2, Eq. (2) (printed pp. 2, 4–6, PDF pp. 3, 5–7)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "static_dft",
+    "units": "eV per 102-atom cell",
+    "order_of_Al_sites": [
+      "Al9",
+      "Al7",
+      "Al5"
+    ],
+    "multiplicities": [
+      4,
+      2,
+      4
+    ],
+    "Fe_antisite_counts": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "magnetic_order_as_reported": [
+      null,
+      null,
+      null,
+      "FRM",
+      "FM",
+      "FM",
+      "FM"
+    ],
+    "theta_reference_atom_counts_AL_FE": [
+      78,
+      24
+    ],
+    "elemental_reference_phases": {
+      "AL": "FCC_A1",
+      "FE": "BCC_A2"
+    },
+    "method": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index.",
+    "transcription": "source-data/Fang2019-defect-energies.csv"
+  }
+}

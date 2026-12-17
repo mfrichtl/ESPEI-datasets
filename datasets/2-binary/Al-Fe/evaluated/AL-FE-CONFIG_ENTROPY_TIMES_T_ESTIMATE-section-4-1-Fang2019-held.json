@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": [
+      1000,
+      1400
+    ],
+    "P": 0,
+    "X_FE": [
+      0.24509803921568626
+    ]
+  },
+  "output": "CONFIG_ENTROPY_TIMES_T_ESTIMATE",
+  "values": [
+    [
+      [
+        0.12
+      ],
+      [
+        0.168
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), §4.1 (printed p. 8, PDF p. 9)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "S=k_B ln(4) for one Fe on Al9 in a cell; illustrative multiplicity estimate only.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "§4.1 (printed p. 8, PDF p. 9)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "dependent_estimate",
+    "units": "eV per cell",
+    "Fe_antisite": "Al9",
+    "multiplicity": 4
+  }
+}

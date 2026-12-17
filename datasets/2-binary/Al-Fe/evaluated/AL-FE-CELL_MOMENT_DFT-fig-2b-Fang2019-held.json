@@ -1,0 +1,241 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [
+      0.2549019607843137,
+      0.2549019607843137,
+      0.2549019607843137,
+      0.2647058823529412,
+      0.2647058823529412,
+      0.2647058823529412,
+      0.27450980392156865,
+      0.27450980392156865,
+      0.27450980392156865,
+      0.27450980392156865,
+      0.28431372549019607,
+      0.28431372549019607,
+      0.28431372549019607,
+      0.29411764705882354,
+      0.29411764705882354,
+      0.30392156862745096,
+      0.30392156862745096,
+      0.3137254901960784,
+      0.3137254901960784,
+      0.3137254901960784,
+      0.3235294117647059,
+      0.3235294117647059,
+      0.3333333333333333
+    ]
+  },
+  "output": "CELL_MOMENT_DFT",
+  "values": [
+    [
+      [
+        10.0,
+        7.7,
+        6.7,
+        16.4,
+        12.4,
+        0.1,
+        21.8,
+        17.6,
+        5.8,
+        3.3,
+        25.4,
+        23.0,
+        17.3,
+        27.2,
+        26.1,
+        31.7,
+        26.1,
+        35.8,
+        35.0,
+        31.2,
+        38.5,
+        36.8,
+        40.4
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), Fig. 2(b) (printed p. 5, PDF p. 6)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Source comparison only; some symbols overlap and individual configurations are not labeled.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "Fig. 2(b) (printed p. 5, PDF p. 6)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "digitized_static_dft",
+    "units": "μB/cell",
+    "marker_data_rows": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "cell_atom_counts_AL_FE": [
+      [
+        76,
+        26
+      ],
+      [
+        76,
+        26
+      ],
+      [
+        76,
+        26
+      ],
+      [
+        75,
+        27
+      ],
+      [
+        75,
+        27
+      ],
+      [
+        75,
+        27
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        74,
+        28
+      ],
+      [
+        73,
+        29
+      ],
+      [
+        73,
+        29
+      ],
+      [
+        73,
+        29
+      ],
+      [
+        72,
+        30
+      ],
+      [
+        72,
+        30
+      ],
+      [
+        71,
+        31
+      ],
+      [
+        71,
+        31
+      ],
+      [
+        70,
+        32
+      ],
+      [
+        70,
+        32
+      ],
+      [
+        70,
+        32
+      ],
+      [
+        69,
+        33
+      ],
+      [
+        69,
+        33
+      ],
+      [
+        68,
+        34
+      ]
+    ],
+    "series_in_row_order": [
+      "FM",
+      "FM",
+      "Fe at Al7",
+      "FM",
+      "Fe at Al7",
+      "AFR and Fe at Al7",
+      "FM",
+      "Fe at Al7",
+      "AFR and Fe at Al7",
+      "AFR and Fe at Al7",
+      "FM",
+      "Fe at Al7",
+      "Fe at Al7",
+      "FM",
+      "Fe at Al7",
+      "Fe at Al7",
+      "Fe at Al7",
+      "FM",
+      "FM",
+      "Fe at Al7",
+      "Fe at Al7",
+      "Fe at Al7",
+      "Fe at Al7"
+    ],
+    "y_calibration_px_and_value": [
+      [
+        982,
+        0
+      ],
+      [
+        560,
+        45
+      ]
+    ],
+    "x_note": "Bulk Fe fraction from defect count identified by marker column; see audit for horizontal calibration.",
+    "method": "Relaxed static spin-polarized VASP PAW/PBE-GGA, 550/700 eV wave/augmentation cutoffs, 4×8×6 k mesh; no zero-point correction reported.",
+    "reference_note": "Fig. 2(b): moment of the entire cell.",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index.",
+    "transcription": "source-data/Fang2019-figure-markers.csv"
+  }
+}

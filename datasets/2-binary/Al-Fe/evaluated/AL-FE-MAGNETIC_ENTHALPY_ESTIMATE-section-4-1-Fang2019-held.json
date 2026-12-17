@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_FE": [
+      0.24509803921568626,
+      0.24509803921568626
+    ]
+  },
+  "output": "MAGNETIC_ENTHALPY_ESTIMATE",
+  "values": [
+    [
+      [
+        -0.234,
+        -0.123
+      ]
+    ]
+  ],
+  "reference": "Fang, Dinsdale, Que and Fan (2019), §4.1 (printed p. 9, PDF p. 10)",
+  "bibtex": "FangEtAl2019AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Moment-linear estimates scaled from BCC Fe, conditional on the authors' model; not formation or calorimetric observations.",
+  "source": {
+    "doi": "10.1088/2515-7639/aaf5d7",
+    "snapshot_sha256": "60400ddbd31aa37a9bc33a9a2c8e5ad6eccd111e8c1d984ccc2213ed18f01dc4",
+    "audit": "source-data/Fang2019-Al-Fe.md",
+    "locator": "§4.1 (printed p. 9, PDF p. 10)",
+    "phase_as_reported": "θ-Al13Fe4 (C2/m, mC102 for stoichiometric cell)",
+    "kind": "dependent_estimate",
+    "units": "eV per cell",
+    "Fe_antisite": [
+      "Al9",
+      "Al7"
+    ],
+    "dependency": "Fang2019 Table 2 plus the printed BCC Fe comparator in §4.1.",
+    "pressure_note": "Numeric pressure unreported; P=-1 is an archival index.",
+    "temperature_note": "No single established temperature; T=-1 is an archival index."
+  }
+}

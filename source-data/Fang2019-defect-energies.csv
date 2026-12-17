@@ -1,0 +1,8 @@
+section,Al9_Fe,Al7_Fe,Al5_Fe,magnetic_order_as_reported,Er_eV_cell
+3.2 (iv),1,0,0,,0.156
+3.2 (iv),0,1,0,,0.181
+3.2 (iv),0,0,1,,0.188
+3.2 Case I,0,2,1,FRM,0.451
+3.2 Case II,3,0,0,FM,0.472
+3.2,1,2,0,FM,0.531
+3.2,0,2,3,FM,0.901

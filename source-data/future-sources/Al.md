@@ -1,5 +1,7 @@
 # Al — source checklist
 
+- [ ] Arblaster (2018), *Selected Values of the Crystallographic Properties of the Elements*, ASM International — [Fang](../Fang2019-Al-Fe.md) [33], evaluated 0 K FCC Al lattice parameter. Trace the underlying measurements and extrapolation separately from those for [BCC Fe](Fe.md).
+
 ## First FCC and liquid thermochemistry fit
 
 The [unary assessment setup](https://github.com/mfrichtl/librecalphad-databases/blob/main/librecalphad_databases/LC-steels_validation/AL/README.md)

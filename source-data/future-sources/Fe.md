@@ -1,5 +1,9 @@
 # Fe — source checklist
 
+- [ ] Arblaster (2018), *Selected Values of the Crystallographic Properties of the Elements*, ASM International — [Fang](../Fang2019-Al-Fe.md) [33], evaluated 0 K BCC Fe lattice parameter. Trace the measurements and extrapolation; separate [FCC Al](Al.md).
+- [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — Fang [41], evaluated magnetic thermodynamics. Trace the source of the BCC Fe magnetic enthalpy used for θ-cluster scaling, with separate [Co](Co.md) and [Ni](Ni.md) comparisons.
+- [ ] [Fang et al. (2000)](https://doi.org/10.1016/S0039-6028(99)01057-2) — Fang [42], Fe(001) defect/electronic-structure comparison. Distinguish surface values from the bulk Fe reference.
+
 - [ ] [Gulbransen–Andrew (1961)](https://aimehq.org/doclibrary-assets/search/docs/Volume%20221/221-260.pdf) — [Jacobson–Mehrotra](../JacobsonMehrotra1993-Al-Fe.md) [5], primary vapor-pressure lead. Separate pure-Fe calibrations and observations from the [Al–Fe](Al-Fe.md) and [Al–Cr–Fe](Al-Cr-Fe.md) alloy data.
 
 - [x] [Stein–Palm (2007), Table 2](../SteinPalm2007-Al-Fe.md#melting-and-solvus-boundaries) — archived the zero-Al Fe specimen's Curie peak (770 °C) and melting onset (1535.4 °C) as disabled comparisons. References [14–16, 38] are unary source leads, including *Gmelin-Durrer*, a 1986 *Bull. Alloy Phase Diagrams* note, Dinsdale, and Swartzendruber. The relative melting maximum belongs to [Al–Fe](Al-Fe.md).

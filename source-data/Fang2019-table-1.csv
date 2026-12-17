@@ -1,0 +1,20 @@
+group,a_A,b_A,c_A,beta_deg,Ef_eV_atom,method_as_printed,references_as_printed
+this work,15.426,8.022,12.425,107.68,-0.330,DFT-PBE-GGA,This work
+experiment,,,,,-0.291,Direct reaction calorimetry,[35]
+experiment,,,,,-0.272,Solution calorimetry,[36]
+experiment,,,,,-0.289,Direct reaction calorimetry,[37]
+assessment,,,,,-0.225,CALPHAD assessment,[19]
+assessment,,,,,-0.296,CALPHAD assessment,[16]
+assessment,,,,,-0.310,CALPHAD,[38]
+experiment,15.489,8.083,12.476,107.72,,Powder XRD,[1]
+experiment,15.49,8.08,12.48,107.40,,Powder XRD,"[4, 36]"
+experiment,15.509,8.066,12.469,107.72,,Powder XRD,"[24, 37]"
+experiment,15.492,8.078,12.471,107.69,,Powder XRD,[2]
+experiment,15.488,8.0866,12.4766,107.669,,Single crystal,[13]
+experiment,15.503,8.063,12.464,107.71,,Powder XRD,[39]
+experiment,15.423,8.0535,12.408,107.86,,Single crystal,[14]
+theory,15.069,7.864,12.083,,-0.059,Atomist. EAM,[34]
+theory,,,,,-0.320,DFT,[40]
+theory,,,,,-0.347,DFT,[17]
+theory,15.419,8.021,12.420,107.71,-0.330,PBE-GGA,[20]
+theory,15.307,7.956,12.332,107.75,-0.345,PBEsol,
