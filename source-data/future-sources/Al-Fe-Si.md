@@ -1,5 +1,7 @@
 # Al–Fe–Si — source checklist
 
+- [ ] [Fang et al. (2020)](https://doi.org/10.1016/j.intermet.2020.106939) — [Lafaye](../Lafaye2023-Al-Fe-Mn.md) [3], primary DFT for θ Si substitution. Check Al-site assignments, defects, energies and calculated volumes against the original evidence and separate them from the Mn-on-Fe calculations.
+
 - [ ] [Taylor (2004)](https://www.researchgate.net/publication/43457790_The_effect_of_iron_in_Al-Si_casting_alloys) — [Zienert et al. (2017)](../Zienert2017-Al-Fe.md) [1], secondary review of Fe-bearing phases in Al–Si castings. Trace original phase and solidification observations and separate multicomponent alloy conditions.
 - [ ] [Amirkhanyan et al. (2014)](https://doi.org/10.1016/j.jallcom.2014.01.234) — [Zienert (2016)](../Zienert2016-Al-Fe.md) [1] and Zienert (2017) [36], τ₄ DFT thermophysical comparison. Verify the reported structure, elastic/phonon calculation and Cp basis before quantitative comparison. Separate calculated Cp and elemental additivity from any measured Cp. See [Al–Fe–Mg–Si](Al-Fe-Mg-Si.md) for the A356 lead in Zienert (2017) [2].
 

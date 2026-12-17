@@ -1,0 +1,113 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "O"
+  ],
+  "phases": [],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      650.0,
+      680.0,
+      710.0,
+      740.0,
+      770.0,
+      800.0,
+      830.0,
+      860.0,
+      890.0,
+      920.0,
+      950.0,
+      980.0,
+      1040.0,
+      1070.0,
+      1130.0,
+      1190.0,
+      1250.0,
+      1280.0
+    ],
+    "X_AL": [
+      0.4
+    ]
+  },
+  "output": "CPM_APPARATUS_CHECK",
+  "values": [
+    [
+      [
+        23.09
+      ],
+      [
+        23.45
+      ],
+      [
+        23.76
+      ],
+      [
+        23.98
+      ],
+      [
+        24.09
+      ],
+      [
+        24.23
+      ],
+      [
+        24.58
+      ],
+      [
+        24.61
+      ],
+      [
+        24.58
+      ],
+      [
+        24.9
+      ],
+      [
+        24.94
+      ],
+      [
+        25.32
+      ],
+      [
+        25.46
+      ],
+      [
+        25.68
+      ],
+      [
+        25.57
+      ],
+      [
+        25.81
+      ],
+      [
+        26.22
+      ],
+      [
+        26.42
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), Appendix Fig. 14 (manuscript/PDF p. 32), §2.2 (p. 5)",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Independent run plotted as an apparatus check on the 3D-Cp procedure. Archived for method review with the two runs, uncertainty bands and literature overlays kept distinct.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "Appendix Fig. 14 (manuscript/PDF p. 32), §2.2 (p. 5)",
+    "kind": "digitized_apparatus_control_measurement",
+    "run": 2,
+    "transcription": "source-data/Lafaye2023-figs-13-14-controls.csv",
+    "specimen": "Solid Al2O3; polymorph not explicitly assigned in caption.",
+    "raw_units": "J/(mol atoms K)",
+    "conversion": "None (for Al2O3, multiply by 5 for formula-mole Cp).",
+    "pressure_note": "Ambient-pressure experiment; 101325 Pa is an indexing assumption, not a measured pressure.",
+    "reported_shaded_relative_error_percent": 5,
+    "row_uncertainty": null,
+    "authors_validated_above_K": 600
+  }
+}

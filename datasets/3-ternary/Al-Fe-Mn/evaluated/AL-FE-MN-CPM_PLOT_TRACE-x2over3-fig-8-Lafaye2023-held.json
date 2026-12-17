@@ -1,0 +1,408 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE",
+    "MN"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      600.3,
+      607.4,
+      613.3,
+      618.1,
+      624.7,
+      630.8,
+      635.5,
+      641.2,
+      647.7,
+      652.2,
+      656.8,
+      661.6,
+      665.9,
+      671.3,
+      676.3,
+      682.2,
+      687.9,
+      693.1,
+      698.5,
+      702.8,
+      708.3,
+      713.2,
+      718.5,
+      723.9,
+      729.6,
+      735.1,
+      740.7,
+      745.3,
+      750.3,
+      758.9,
+      764.3,
+      770.3,
+      776.3,
+      781.4,
+      787.1,
+      793.3,
+      798.9,
+      804.8,
+      810.0,
+      815.4,
+      820.1,
+      824.8,
+      830.4,
+      836.7,
+      842.9,
+      849.1,
+      855.2,
+      861.4,
+      867.7,
+      874.0,
+      879.2,
+      884.5,
+      900.5,
+      905.7,
+      912.6,
+      918.8,
+      924.2,
+      929.8,
+      936.9,
+      956.3,
+      961.5,
+      968.6,
+      975.2,
+      982.3,
+      989.1,
+      995.2,
+      1008.9,
+      1015.9,
+      1021.6,
+      1028.1,
+      1035.3,
+      1042.2,
+      1048.9,
+      1055.6,
+      1060.7,
+      1067.2,
+      1074.0,
+      1081.1,
+      1087.9,
+      1101.9,
+      1109.4,
+      1116.9,
+      1124.9,
+      1131.7
+    ],
+    "X_AL": [
+      0.7647058823529411
+    ],
+    "X_MN": [
+      0.0392156862745098
+    ]
+  },
+  "output": "CPM_PLOT_TRACE",
+  "values": [
+    [
+      [
+        27.15
+      ],
+      [
+        27.23
+      ],
+      [
+        27.29
+      ],
+      [
+        27.35
+      ],
+      [
+        27.42
+      ],
+      [
+        27.48
+      ],
+      [
+        27.54
+      ],
+      [
+        27.61
+      ],
+      [
+        27.69
+      ],
+      [
+        27.75
+      ],
+      [
+        27.81
+      ],
+      [
+        27.88
+      ],
+      [
+        27.95
+      ],
+      [
+        28.03
+      ],
+      [
+        28.1
+      ],
+      [
+        28.19
+      ],
+      [
+        28.26
+      ],
+      [
+        28.33
+      ],
+      [
+        28.4
+      ],
+      [
+        28.45
+      ],
+      [
+        28.53
+      ],
+      [
+        28.6
+      ],
+      [
+        28.66
+      ],
+      [
+        28.74
+      ],
+      [
+        28.81
+      ],
+      [
+        28.88
+      ],
+      [
+        28.95
+      ],
+      [
+        29.01
+      ],
+      [
+        29.07
+      ],
+      [
+        29.25
+      ],
+      [
+        29.32
+      ],
+      [
+        29.39
+      ],
+      [
+        29.47
+      ],
+      [
+        29.53
+      ],
+      [
+        29.61
+      ],
+      [
+        29.69
+      ],
+      [
+        29.76
+      ],
+      [
+        29.84
+      ],
+      [
+        29.91
+      ],
+      [
+        29.98
+      ],
+      [
+        30.03
+      ],
+      [
+        30.09
+      ],
+      [
+        30.17
+      ],
+      [
+        30.24
+      ],
+      [
+        30.32
+      ],
+      [
+        30.39
+      ],
+      [
+        30.46
+      ],
+      [
+        30.52
+      ],
+      [
+        30.58
+      ],
+      [
+        30.65
+      ],
+      [
+        30.7
+      ],
+      [
+        30.75
+      ],
+      [
+        30.98
+      ],
+      [
+        31.02
+      ],
+      [
+        31.09
+      ],
+      [
+        31.14
+      ],
+      [
+        31.19
+      ],
+      [
+        31.24
+      ],
+      [
+        31.3
+      ],
+      [
+        31.38
+      ],
+      [
+        31.42
+      ],
+      [
+        31.46
+      ],
+      [
+        31.51
+      ],
+      [
+        31.55
+      ],
+      [
+        31.6
+      ],
+      [
+        31.65
+      ],
+      [
+        31.68
+      ],
+      [
+        31.73
+      ],
+      [
+        31.77
+      ],
+      [
+        31.82
+      ],
+      [
+        31.87
+      ],
+      [
+        31.92
+      ],
+      [
+        31.97
+      ],
+      [
+        32.03
+      ],
+      [
+        32.07
+      ],
+      [
+        32.13
+      ],
+      [
+        32.18
+      ],
+      [
+        32.23
+      ],
+      [
+        32.28
+      ],
+      [
+        32.31
+      ],
+      [
+        32.36
+      ],
+      [
+        32.4
+      ],
+      [
+        32.44
+      ],
+      [
+        32.48
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), Fig. 8 (manuscript/PDF p. 26), §2.2 (p. 5); binary series also in Fig. 7",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Bulk Cp of a nominal Mn-substituted θ specimen. Held pending a supported Mn-bearing θ model and assessment of residual Al; no Cp correction or site fractions reported.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "Fig. 8 (manuscript/PDF p. 26), §2.2 (p. 5); binary series also in Fig. 7",
+    "kind": "digitized_triplicate_average_Cp",
+    "transcription": "source-data/Lafaye2023-figs-7-8-cp.csv",
+    "phase_as_reported": "Al13Fe4-xMnx (C2/m, θ structure)",
+    "x_Mn_per_formula_as_reported": "2/3",
+    "nominal_bulk_atomic_fractions": {
+      "AL": 0.7647058823529411,
+      "FE": 0.19607843137254902,
+      "MN": 0.0392156862745098
+    },
+    "configuration_basis": "Nominal target only; no site fractions or separate powder assay.",
+    "raw_units": "J/(mol atoms K)",
+    "conversion": "None; plotted mol-atom basis.",
+    "pressure_note": "Ambient-pressure experiment; 101325 Pa is an indexing assumption, not a measured pressure.",
+    "acquisition_window_K": [
+      473,
+      1150
+    ],
+    "reported_reliable_window_K": [
+      600,
+      1150
+    ],
+    "heating_rate_K_per_min": 5,
+    "mass_mg": {
+      "nominal": 410,
+      "plus_minus": 20
+    },
+    "calibration": "Setaram cylindrical sapphire standard; Al powder and solid alumina validation (Figs. 13–14).",
+    "number_of_averaged_runs": 3,
+    "reported_maximum_run_deviation_percent": 5,
+    "reported_maximum_fit_deviation_percent": 3,
+    "reported_accuracy_note": "The authors report approximately 5% relative error; no pointwise uncertainty or coverage factor is given.",
+    "row_uncertainty": null,
+    "theta_phase_wt_percent": 97.2,
+    "phase_fraction_note": "Table 2 covers the ternary synthesis samples only; the remainder is identified as Al. §2.2 gives no separate phase fraction or correction for the measured Cp powders.",
+    "overlap": "Use Fig. 8 only. Fig. 7 is the same binary experiment; the solid lines are published fits."
+  }
+}

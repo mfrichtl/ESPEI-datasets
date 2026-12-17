@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 920,
+    "P": 101325,
+    "X_AL": [
+      0.7647058823529411
+    ]
+  },
+  "output": "HM_FORM_QUOTED",
+  "values": [
+    [
+      [
+        -26800
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), §3.1 (manuscript/PDF p. 8), Figs. 4–5, cited source [22]",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Rounded binary DSC anchor reused from Lafaye et al. (2022); no new binary enthalpy measurement in 2023.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "§3.1 (manuscript/PDF p. 8), Figs. 4–5, cited source [22]",
+    "kind": "dependent_literature_quotation",
+    "primary_bibtex": "LafayeEtAl2022AlFeTM",
+    "primary_table": "Table 3",
+    "primary_doi": "10.1016/j.jallcom.2022.165779",
+    "raw_kJ_per_mol_atoms": -26.8,
+    "stored_units": "J/mol atoms",
+    "reference_phases_as_reported": {
+      "AL": "FCC_A1",
+      "FE": "BCC_A2"
+    },
+    "pressure_note": "Ambient-pressure experiment; 101325 Pa is an indexing assumption, not a measured pressure."
+  }
+}

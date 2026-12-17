@@ -1,0 +1,164 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      610.0,
+      630.0,
+      650.0,
+      670.0,
+      690.0,
+      710.0,
+      730.0,
+      750.0,
+      770.0,
+      790.0,
+      810.0,
+      830.0,
+      850.0,
+      870.0,
+      890.0,
+      910.0,
+      930.0,
+      950.0,
+      970.0,
+      990.0,
+      1010.0,
+      1030.0,
+      1050.0,
+      1070.0,
+      1090.0,
+      1110.0,
+      1130.0,
+      1150.0,
+      1170.0,
+      1190.0,
+      1210.0
+    ],
+    "X_AL": [
+      0.7647058823529411
+    ]
+  },
+  "output": "CPM_MODEL_TRACE",
+  "values": [
+    [
+      [
+        26.96
+      ],
+      [
+        27.23
+      ],
+      [
+        27.49
+      ],
+      [
+        27.75
+      ],
+      [
+        28.01
+      ],
+      [
+        28.25
+      ],
+      [
+        28.49
+      ],
+      [
+        28.72
+      ],
+      [
+        28.96
+      ],
+      [
+        29.19
+      ],
+      [
+        29.42
+      ],
+      [
+        29.64
+      ],
+      [
+        29.87
+      ],
+      [
+        30.08
+      ],
+      [
+        30.29
+      ],
+      [
+        30.5
+      ],
+      [
+        30.71
+      ],
+      [
+        30.91
+      ],
+      [
+        31.11
+      ],
+      [
+        31.31
+      ],
+      [
+        31.5
+      ],
+      [
+        31.69
+      ],
+      [
+        31.88
+      ],
+      [
+        32.07
+      ],
+      [
+        32.23
+      ],
+      [
+        32.43
+      ],
+      [
+        32.61
+      ],
+      [
+        32.79
+      ],
+      [
+        32.96
+      ],
+      [
+        33.13
+      ],
+      [
+        33.31
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), Fig. 8 (manuscript/PDF p. 26), §2.2 (p. 5)",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Published Maier–Kelley fit of the same digitized specimen mean; dependent model curve, excluded from fitting.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "Fig. 8 (manuscript/PDF p. 26), §2.2 (p. 5)",
+    "kind": "digitized_dependent_model_curve",
+    "series_as_reported": "solid Maier-Kelley line",
+    "transcription": "source-data/Lafaye2023-fig-8-cp-models.csv",
+    "raw_units": "J/(mol atoms K)",
+    "pressure_note": "Ambient-pressure experiment; 101325 Pa is an indexing assumption, not a measured pressure.",
+    "x_Mn_per_formula_as_reported": "0",
+    "note": "The manuscript abstract's binary fit is malformed as printed; see audit. No correction has been assumed for these plotted values."
+  }
+}

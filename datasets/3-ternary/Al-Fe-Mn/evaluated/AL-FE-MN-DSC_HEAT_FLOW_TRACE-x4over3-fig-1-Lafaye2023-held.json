@@ -1,0 +1,252 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE",
+    "MN"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      420.0,
+      440.0,
+      460.1,
+      480.1,
+      500.1,
+      520.1,
+      540.1,
+      560.1,
+      580.2,
+      600.2,
+      620.2,
+      640.2,
+      660.2,
+      680.2,
+      700.3,
+      720.3,
+      740.3,
+      759.7,
+      779.7,
+      799.7,
+      819.8,
+      839.8,
+      859.8,
+      879.8,
+      907.7,
+      908.9,
+      910.1,
+      910.7,
+      912.0,
+      913.2,
+      913.8,
+      915.0,
+      916.2,
+      916.8,
+      927.7,
+      932.0,
+      933.2,
+      933.8,
+      935.0,
+      936.2,
+      939.9,
+      959.9,
+      979.9,
+      999.9,
+      1019.9,
+      1039.9,
+      1060.0,
+      1080.0,
+      1100.0,
+      1120.0,
+      1140.0
+    ],
+    "X_AL": [
+      0.7647058823529411
+    ],
+    "X_MN": [
+      0.0784313725490196
+    ]
+  },
+  "output": "DSC_HEAT_FLOW_TRACE",
+  "values": [
+    [
+      [
+        -7.9
+      ],
+      [
+        -7.9
+      ],
+      [
+        -6.4
+      ],
+      [
+        -6.4
+      ],
+      [
+        -6.4
+      ],
+      [
+        -6.4
+      ],
+      [
+        -6.4
+      ],
+      [
+        -6.4
+      ],
+      [
+        -6.4
+      ],
+      [
+        -7.1
+      ],
+      [
+        -7.9
+      ],
+      [
+        -7.9
+      ],
+      [
+        -7.9
+      ],
+      [
+        -7.9
+      ],
+      [
+        -7.9
+      ],
+      [
+        -7.9
+      ],
+      [
+        -8.6
+      ],
+      [
+        -8.6
+      ],
+      [
+        -9.3
+      ],
+      [
+        -9.3
+      ],
+      [
+        -9.3
+      ],
+      [
+        -10.0
+      ],
+      [
+        -10.0
+      ],
+      [
+        -10.0
+      ],
+      [
+        -6.4
+      ],
+      [
+        -5.7
+      ],
+      [
+        -5.0
+      ],
+      [
+        -5.0
+      ],
+      [
+        -4.3
+      ],
+      [
+        -3.6
+      ],
+      [
+        -2.9
+      ],
+      [
+        -1.4
+      ],
+      [
+        0.0
+      ],
+      [
+        2.9
+      ],
+      [
+        477.1
+      ],
+      [
+        -10.0
+      ],
+      [
+        -10.0
+      ],
+      [
+        -10.0
+      ],
+      [
+        -10.0
+      ],
+      [
+        -10.7
+      ],
+      [
+        -10.7
+      ],
+      [
+        -11.4
+      ],
+      [
+        -12.9
+      ],
+      [
+        -12.9
+      ],
+      [
+        -13.6
+      ],
+      [
+        -15.0
+      ],
+      [
+        -15.7
+      ],
+      [
+        -16.4
+      ],
+      [
+        -16.4
+      ],
+      [
+        -17.9
+      ],
+      [
+        -17.9
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), Fig. 1 (manuscript/PDF p. 20), §3.1 (p. 7)",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Sampled synthesis heat-flow trace illustrating the exotherm integrated for formation heats. Run ID and run-specific mass/baseline are unavailable, so the trace cannot reconstruct Table 3.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "Fig. 1 (manuscript/PDF p. 20), §3.1 (p. 7)",
+    "kind": "digitized_dsc_signal",
+    "transcription": "source-data/Lafaye2023-fig-1-dsc.csv",
+    "raw_units": "mW",
+    "pressure_note": "Ambient-pressure experiment; 101325 Pa is an indexing assumption, not a measured pressure.",
+    "heating_rate_K_per_min": 5,
+    "nominal_x": "4/3",
+    "reported_peak_start_K": 918,
+    "reported_peak_span_K": 12,
+    "reported_onset_K": 920,
+    "reported_temperature_plus_minus_K": 1,
+    "use": "Process signal, not ZPF or independent enthalpy evidence."
+  }
+}

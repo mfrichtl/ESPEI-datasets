@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE",
+    "MN"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411
+    ],
+    "X_MN": [
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196
+    ]
+  },
+  "output": "RIETVELD_CELL_AND_PHASE_FRACTIONS",
+  "values": [
+    [
+      [
+        15.5448,
+        8.0578,
+        12.4763,
+        107.6952,
+        97.2,
+        2.8,
+        1488.804,
+        15.6227,
+        8.0297,
+        12.4874,
+        107.664,
+        98.1,
+        1.9,
+        1492.633
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), Table 2 (manuscript/PDF p. 17), XRD labels in Figs. 2–3 (p. 21)",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Lattice parameters and Rietveld mass fractions of the recovered synthesis specimens. No independent assay, site occupancies, measurement temperature or pressure reported.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "Table 2 (manuscript/PDF p. 17), XRD labels in Figs. 2–3 (p. 21)",
+    "kind": "measured_structure_and_derived_volume",
+    "phase_as_reported": "Al13Fe4-xMnx (C2/m, θ structure)",
+    "transcription": "source-data/Lafaye2023-table-2-xrd.csv",
+    "sample_ids": [
+      1,
+      2
+    ],
+    "conditions_note": "XRD after synthesis; T and P = -1 are archival indices.",
+    "columns_per_sample": [
+      "a",
+      "b",
+      "c",
+      "beta",
+      "theta",
+      "residual Al",
+      "derived conventional cell volume"
+    ],
+    "units": [
+      "angstrom",
+      "angstrom",
+      "angstrom",
+      "degree",
+      "wt%",
+      "wt%",
+      "angstrom^3"
+    ],
+    "reported_parenthesized_last_digit_uncertainties": [
+      [
+        0.0006,
+        0.0001,
+        0.0002,
+        0.0003,
+        0.5,
+        0.1,
+        null
+      ],
+      [
+        0.0007,
+        0.0004,
+        0.0003,
+        0.0001,
+        0.4,
+        0.1,
+        null
+      ]
+    ],
+    "volume_conversion": "a*b*c*sin(beta); conventional cell, nominally 102 sites. No thermal expansion series or pressure dependence.",
+    "composition_note": "Nominal weighed bulk, not refined elemental site occupancies."
+  }
+}

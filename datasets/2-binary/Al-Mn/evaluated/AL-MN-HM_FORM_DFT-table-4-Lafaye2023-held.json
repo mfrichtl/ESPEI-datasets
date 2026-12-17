@@ -1,0 +1,85 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "MN"
+  ],
+  "phases": [],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411
+    ]
+  },
+  "output": "HM_FORM_DFT",
+  "values": [
+    [
+      [
+        -21849.0
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), §2.3 (manuscript/PDF p. 6), Table 4 (p. 18), Figs. 4 and 6",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Static DFT for the ordered configurations in the source structure. No active T=0/ordering fit path selected. Al13Fe4 result matches the 2022 binary calculation; the all-Mn state is a hypothetical θ endmember.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "§2.3 (manuscript/PDF p. 6), Table 4 (p. 18), Figs. 4 and 6",
+    "phase_as_reported": "Al13Fe4-xMnx (C2/m, θ structure)",
+    "ordered_reported_site_labels": [
+      "Fe(1)",
+      "Fe(2)",
+      "Fe(3)",
+      "Fe(4)",
+      "Fe(5)"
+    ],
+    "conventional_cell_sites": [
+      78,
+      4,
+      4,
+      4,
+      4,
+      8
+    ],
+    "Fe_site_configurations": [
+      [
+        "Mn",
+        "Mn",
+        "Mn",
+        "Mn",
+        "Mn"
+      ]
+    ],
+    "nominal_bulk_atomic_fractions": [
+      {
+        "AL": 0.7647058823529411,
+        "MN": 0.23529411764705882
+      }
+    ],
+    "pressure_note": "No numeric source pressure. P = -1 is an archival index.",
+    "mapping": "Reported five transition-metal site labels are archival; no mapping to a five-site CEF.",
+    "kind": "static_dft",
+    "transcription": "source-data/Lafaye2023-table-4-dft.csv",
+    "total_energy_eV_as_printed": [
+      -531.091
+    ],
+    "total_energy_note": "Table column is labeled eV without explicit cell normalization. Differences at identical composition are consistent with 102 atoms per calculation cell.",
+    "reference_phases_as_reported": {
+      "AL": "FCC_A1",
+      "MN": "A12 (alpha-Mn, as reported)"
+    },
+    "units": "J/mol atoms (reported kJ/mol atoms multiplied by 1000)",
+    "method": "VASP spin-polarized PAW/PBE; 6x11x7 k mesh; 600 eV cutoff; lattice and positions relaxed to 1 meV/angstrom; Bloechl corrections; all θ endmembers reported nonmagnetic. No zero-point correction reported.",
+    "formation_hf_kJ_per_mol_atoms_as_printed": [
+      -21.849
+    ],
+    "dependent_mix_H_J_per_mol_atoms": [
+      0.0
+    ],
+    "mix_reference": "Fig. 6 reduction: subtract (1-x/4)Hf(Al13Fe4) + (x/4)Hf(Al13Mn4) from each Table 4 Hf."
+  }
+}

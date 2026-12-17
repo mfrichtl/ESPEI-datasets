@@ -1,0 +1,86 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      550.0,
+      570.0,
+      650.0,
+      690.0,
+      710.0,
+      730.0,
+      750.0,
+      810.0,
+      830.0,
+      850.0,
+      870.0
+    ],
+    "X_AL": [
+      1.0
+    ]
+  },
+  "output": "CPM_APPARATUS_CHECK",
+  "values": [
+    [
+      [
+        28.96
+      ],
+      [
+        29.02
+      ],
+      [
+        29.42
+      ],
+      [
+        29.7
+      ],
+      [
+        29.94
+      ],
+      [
+        30.3
+      ],
+      [
+        30.55
+      ],
+      [
+        31.74
+      ],
+      [
+        32.23
+      ],
+      [
+        32.65
+      ],
+      [
+        32.99
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), Appendix Fig. 13 (manuscript/PDF p. 31), §2.2 (p. 5)",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Independent run plotted as an apparatus check on the 3D-Cp procedure. Archived for method review with the two runs, uncertainty bands and literature overlays kept distinct.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "Appendix Fig. 13 (manuscript/PDF p. 31), §2.2 (p. 5)",
+    "kind": "digitized_apparatus_control_measurement",
+    "run": 1,
+    "transcription": "source-data/Lafaye2023-figs-13-14-controls.csv",
+    "specimen": "3N elemental Al powder",
+    "raw_units": "J/(mol atoms K)",
+    "conversion": "None (for Al2O3, multiply by 5 for formula-mole Cp).",
+    "pressure_note": "Ambient-pressure experiment; 101325 Pa is an indexing assumption, not a measured pressure.",
+    "reported_shaded_relative_error_percent": 5,
+    "row_uncertainty": null,
+    "authors_validated_above_K": 600
+  }
+}

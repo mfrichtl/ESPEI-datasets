@@ -1,0 +1,128 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      577.5,
+      598.0,
+      619.7,
+      640.5,
+      662.8,
+      842.9,
+      860.4,
+      879.6,
+      898.9,
+      917.8,
+      938.2,
+      959.9,
+      980.4,
+      1003.1,
+      1039.0,
+      1060.4,
+      1083.6,
+      1121.9,
+      1140.5,
+      1177.0,
+      1200.0,
+      1221.7
+    ],
+    "X_AL": [
+      0.7647058823529411
+    ]
+  },
+  "output": "CPM_MODEL_TRACE",
+  "values": [
+    [
+      [
+        27.97
+      ],
+      [
+        28.26
+      ],
+      [
+        28.47
+      ],
+      [
+        28.69
+      ],
+      [
+        28.9
+      ],
+      [
+        31.58
+      ],
+      [
+        31.93
+      ],
+      [
+        32.29
+      ],
+      [
+        32.7
+      ],
+      [
+        33.11
+      ],
+      [
+        33.38
+      ],
+      [
+        33.1
+      ],
+      [
+        32.89
+      ],
+      [
+        32.75
+      ],
+      [
+        32.6
+      ],
+      [
+        32.53
+      ],
+      [
+        32.49
+      ],
+      [
+        32.49
+      ],
+      [
+        32.49
+      ],
+      [
+        32.52
+      ],
+      [
+        32.53
+      ],
+      [
+        32.56
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), Fig. 8 (manuscript/PDF p. 26), §2.2 (p. 5)",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Published binary elemental Neumann–Kopp comparison; elemental functions are not specified.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "Fig. 8 (manuscript/PDF p. 26), §2.2 (p. 5)",
+    "kind": "digitized_dependent_model_curve",
+    "series_as_reported": "dashed NKR line",
+    "transcription": "source-data/Lafaye2023-fig-8-cp-models.csv",
+    "raw_units": "J/(mol atoms K)",
+    "pressure_note": "Ambient-pressure experiment; 101325 Pa is an indexing assumption, not a measured pressure.",
+    "x_Mn_per_formula_as_reported": "0",
+    "note": "The manuscript abstract's binary fit is malformed as printed; see audit. No correction has been assumed for these plotted values."
+  }
+}

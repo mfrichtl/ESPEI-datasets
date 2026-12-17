@@ -1,5 +1,8 @@
 # Al–O — source checklist
 
+- [x] [Lafaye, Oishi & Harvey (2023), Fig. 14](../Lafaye2023-Al-Fe-Mn.md#appendix-controls-and-citation-trail) — 33 held alumina apparatus Cp readouts from two runs, on a mol-atom basis. The calibration sapphire and solid alumina check are distinct roles; the plotted Barin curve is a handbook comparison.
+- [ ] Barin, *Thermochemical Data of Pure Substances*, third ed. (1995) — Lafaye Fig. 14, evaluated alumina comparison; verify which phase and original datasets it uses before treating agreement as independent.
+
 - [x] [Jacobson–Mehrotra (1993), Eq. [4] and Secs. II–III](../JacobsonMehrotra1993-Al-Fe.md#alumina-cell-and-oxygen) — archived the calculated Al₂O pressure at 1600 K and unit Al activity. The Al₂O⁺ signal did not verify the activity; no per-run absolute pressures are reported. See [Al–Fe–O](Al-Fe-O.md).
 - [ ] Chase et al., *JANAF Thermochemical Tables*, third ed. (1985; cited as 1986) — Jacobson–Mehrotra [20], evaluated input for \(4\,\mathrm{Al}+\mathrm{Al_2O_3}\rightleftharpoons3\,\mathrm{Al_2O}\). Trace the species functions and standards before using the pressure calculation independently.
 

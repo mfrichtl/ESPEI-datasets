@@ -1,0 +1,99 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE",
+    "MN"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 920,
+    "P": 101325,
+    "X_AL": [
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411
+    ],
+    "X_MN": [
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196
+    ]
+  },
+  "output": "HM_FORM_SPECIMEN",
+  "values": [
+    [
+      [
+        -23380.0,
+        -24640.0,
+        -23580.0,
+        -24570.0,
+        -24040.0,
+        -22720.0,
+        -22650.0,
+        -22670.0,
+        -23010.0,
+        -22760.0
+      ]
+    ]
+  ],
+  "reference": "Lafaye, Oishi and Harvey (2023), Table 3 (manuscript/PDF p. 17), §3.1 (pp. 7–8), Figs. 1, 4–5",
+  "bibtex": "LafayeOishiHarvey2023AlFeMn",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Four DSC replicates and their printed mean at each nominal charge composition. The mean summarizes those same runs. No established Mn-bearing θ model or recovered-phase Fe/Mn assay.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2023.169054",
+    "snapshot_sha256": "669d58918e469dda14f66b3cdb387988af2d8f9cf385d6b2f3c8323dad486c7e",
+    "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
+    "locator": "Table 3 (manuscript/PDF p. 17), §3.1 (pp. 7–8), Figs. 1, 4–5",
+    "kind": "primary_dsc_formation_enthalpy",
+    "phase_as_reported": "Al13Fe4-xMnx (C2/m, θ structure)",
+    "transcription": "source-data/Lafaye2023-table-3-heats.csv",
+    "reported_units": "kJ/mol atoms",
+    "stored_units": "J/mol atoms",
+    "conversion": "multiply by 1000",
+    "columns_per_composition": [
+      "run 1",
+      "run 2",
+      "run 3",
+      "run 4",
+      "published mean (dependent)"
+    ],
+    "reference_phases_as_reported": {
+      "AL": "FCC_A1",
+      "FE": "BCC_A2",
+      "MN": "A12 (alpha-Mn, as reported)"
+    },
+    "reaction": "13 Al(fcc) + (4-x) Fe(bcc) + x Mn(A12) -> Al13Fe(4-x)Mn(x)(θ); divide the formula reaction by 17 for a mol-atom basis.",
+    "chemistry_note": "Nominal weighed proportions. Authors subtract remaining Al mass to reduce the integrated peak; no measured phase composition.",
+    "pressure_note": "Ambient-pressure experiment; 101325 Pa is an indexing assumption, not a measured pressure.",
+    "reported_onset_K": 920,
+    "onset_plus_minus_K": 1,
+    "integration_K": [
+      910,
+      930
+    ],
+    "heating_rate_K_per_min": 5,
+    "Cp_based_formation_enthalpy_change_over_integration_J_per_mol_atoms": [
+      40.3,
+      37.6
+    ],
+    "uncertainty_note": "Authors cite 5% relative error and about 0.5 kJ/mol-at maximum deviation from the three-composition Fig. 5 regression, not independent row standard deviations."
+  }
+}
