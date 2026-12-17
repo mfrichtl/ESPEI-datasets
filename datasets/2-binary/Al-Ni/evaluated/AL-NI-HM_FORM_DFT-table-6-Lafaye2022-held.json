@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "NI"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411
+    ]
+  },
+  "output": "HM_FORM_DFT",
+  "values": [
+    [
+      [
+        -31081
+      ]
+    ]
+  ],
+  "reference": "Lafaye et al. (2022), Table 6 (p. 27), §3.2 (pp. 7–8), Fig. 10",
+  "bibtex": "LafayeEtAl2022AlFeTM",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Static θ structure; no supported ordered 0 K fit. The all-TM configuration is a structural endpoint, not evidence of stability. Table 6 Fe:Ni:Fe:Ni:Fe energy and enthalpy differences conflict; preserve both.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2022.165779",
+    "snapshot_sha256": "c057d6e8e6f377c0e7b33070be17682bfdc2e8aafa0ed6469a5e830c0cac45e8",
+    "audit": "source-data/Lafaye2022-Al-Fe-TM.md",
+    "locator": "Table 6 (p. 27), §3.2 (pp. 7–8), Fig. 10",
+    "phase_as_reported": "Al13Fe4-xTMx (C2/m)",
+    "pressure_note": "Pressure not specified; -1 is an archive index.",
+    "transcription": "source-data/Lafaye2022-tables-4-7-dft.csv",
+    "ordered_site_labels": [
+      "Fe(1)",
+      "Fe(2)",
+      "Fe(3)",
+      "Fe(4)",
+      "Fe(5)"
+    ],
+    "conventional_cell_sites": [
+      78,
+      4,
+      4,
+      4,
+      4,
+      8
+    ],
+    "Fe_site_configurations": [
+      [
+        "Ni",
+        "Ni",
+        "Ni",
+        "Ni",
+        "Ni"
+      ]
+    ],
+    "x_TM_per_formula": [
+      "4"
+    ],
+    "TM": "Ni",
+    "units": "J/mol atoms; printed kJ/mol atoms × 1000",
+    "method": "VASP PAW PBE, 600 eV, 6×11×7, spin polarization stated for Co, Cr, Fe and Ni, relaxed lattice/coordinates, force threshold 1 meV/Å, tetrahedron with Blöchl corrections. No ZPE reported.",
+    "reference_phases_as_reported": {
+      "AL": "FCC_A1",
+      "NI": "FCC_A1"
+    },
+    "total_energy_eV_as_printed": [
+      -456.291
+    ],
+    "energy_basis": "eV as labeled. Differences consistent with the 102-site calculation cell except as noted in audit.",
+    "dependent_mix_H_J_per_mol_atoms": [
+      0.0
+    ],
+    "mix_reference": "Subtract (1-x/4) Hf(Al13Fe4) + (x/4) Hf(Al13Ni4) from tabulated Hf.",
+    "mapping": "Structure label for retrieval only; no new constituents or site mapping in the binary model."
+  }
+}

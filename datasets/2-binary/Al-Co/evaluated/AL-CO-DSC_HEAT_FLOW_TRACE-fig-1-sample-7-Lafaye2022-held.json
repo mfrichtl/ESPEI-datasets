@@ -1,0 +1,158 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CO"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": [
+      916.4,
+      917.1,
+      918.2,
+      919.2,
+      920.5,
+      921.2,
+      922.6,
+      924.0,
+      925.3,
+      927.1,
+      928.8,
+      931.2,
+      932.5,
+      932.9,
+      932.9,
+      932.2,
+      932.2,
+      931.5,
+      930.5,
+      929.5,
+      928.1,
+      926.7,
+      925.0
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.7647058823529411
+    ]
+  },
+  "output": "DSC_HEAT_FLOW_TRACE",
+  "values": [
+    [
+      [
+        242
+      ],
+      [
+        423
+      ],
+      [
+        604
+      ],
+      [
+        785
+      ],
+      [
+        966
+      ],
+      [
+        1147
+      ],
+      [
+        1328
+      ],
+      [
+        1509
+      ],
+      [
+        1691
+      ],
+      [
+        1872
+      ],
+      [
+        2053
+      ],
+      [
+        2204
+      ],
+      [
+        2053
+      ],
+      [
+        1872
+      ],
+      [
+        1691
+      ],
+      [
+        1509
+      ],
+      [
+        1328
+      ],
+      [
+        1147
+      ],
+      [
+        966
+      ],
+      [
+        785
+      ],
+      [
+        604
+      ],
+      [
+        423
+      ],
+      [
+        242
+      ]
+    ]
+  ],
+  "reference": "Lafaye et al. (2022), Fig. 1 (p. 29), §4.1.3 (pp. 9–10)",
+  "bibtex": "LafayeEtAl2022AlFeTM",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Dependent graphical peak only. The two sides overlap in T; retained in traversal order. Not a raw time series, equilibrium arrest or additional heat.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2022.165779",
+    "snapshot_sha256": "c057d6e8e6f377c0e7b33070be17682bfdc2e8aafa0ed6469a5e830c0cac45e8",
+    "audit": "source-data/Lafaye2022-Al-Fe-TM.md",
+    "locator": "Fig. 1 (p. 29), §4.1.3 (pp. 9–10)",
+    "phase_as_reported": "Al13Co4 (monoclinic isotype of Al13Fe4)",
+    "pressure_note": "Atmospheric Ar; 101325 Pa nominal.",
+    "transcription": "source-data/Lafaye2022-fig-1-dsc.csv",
+    "sample_number": 7,
+    "nominal_x_Co_per_formula": "4",
+    "units": "mW",
+    "branch": [
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "apex",
+      "right",
+      "right",
+      "right",
+      "right",
+      "right",
+      "right",
+      "right",
+      "right",
+      "right",
+      "right",
+      "right"
+    ],
+    "method": "3N powder synthesis, 5 K/min, run number not identified.",
+    "mapping": "Structure label for retrieval only; no new constituents or site mapping in the binary model."
+  }
+}

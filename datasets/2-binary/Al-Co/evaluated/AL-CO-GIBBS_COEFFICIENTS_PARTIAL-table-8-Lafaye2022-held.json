@@ -1,0 +1,86 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CO"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411
+    ]
+  },
+  "output": "GIBBS_COEFFICIENTS_PARTIAL",
+  "values": [
+    [
+      [
+        -4260200.0,
+        7057.0,
+        -1251.0,
+        -3.48,
+        0.001224,
+        -2.6045e-07
+      ]
+    ]
+  ],
+  "reference": "Lafaye et al. (2022), Appendix Table 8 (p. 47), §4.1.3 (pp. 10–11)",
+  "bibtex": "LafayeEtAl2022AlFeTM",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Printed parameter expressions cut off at the right edge. Last coefficient has no verified power. Incomplete assessed functions fitted to these data; not evaluable.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2022.165779",
+    "snapshot_sha256": "c057d6e8e6f377c0e7b33070be17682bfdc2e8aafa0ed6469a5e830c0cac45e8",
+    "audit": "source-data/Lafaye2022-Al-Fe-TM.md",
+    "locator": "Appendix Table 8 (p. 47), §4.1.3 (pp. 10–11)",
+    "phase_as_reported": "Al13Co4 (monoclinic isotype of Al13Fe4)",
+    "pressure_note": "Pressure not specified; -1 is an archive index.",
+    "transcription": "source-data/Lafaye2022-table-8-visible-coefficients.csv",
+    "ordered_site_labels": [
+      "Fe(1)",
+      "Fe(2)",
+      "Fe(3)",
+      "Fe(4)",
+      "Fe(5)"
+    ],
+    "conventional_cell_sites": [
+      78,
+      4,
+      4,
+      4,
+      4,
+      8
+    ],
+    "Fe_site_configurations": [
+      [
+        "Co",
+        "Co",
+        "Co",
+        "Co",
+        "Co"
+      ]
+    ],
+    "x_TM_per_formula": [
+      "4"
+    ],
+    "columns": [
+      "1",
+      "T",
+      "T ln(T)",
+      "T2",
+      "T3",
+      "unknown trailing factor"
+    ],
+    "units": "Table header J/mol, T in K; 102-site model, powers of K implicit.",
+    "temperature_note": "No single numerical temperature; -1 is an archive index, not an evaluation temperature.",
+    "mapping": "Structure label for retrieval only; no new constituents or site mapping in the binary model."
+  }
+}

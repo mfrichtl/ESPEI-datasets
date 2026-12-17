@@ -1,6 +1,9 @@
 # Al–Cr–Fe — source checklist
 
-- [ ] [Lafaye et al. (2022)](https://doi.org/10.1016/j.jallcom.2022.165779) — Lafaye 2023 [22], θ Cr-site DFT and model calculations. Verify cell scaling, reference phases and calculated partial ordering against [Pang et al. (2021)](https://doi.org/10.3390/ma14040768), whose single-substitution configurations and modeled solidification are separate evidence.
+- [x] [Lafaye et al. (2022)](../Lafaye2022-Al-Fe-TM.md) — held 30 ternary θ configurations and 1315 K calculated site fractions and entropy. See [Al–Cr](Al-Cr.md) and [Al–Fe](Al-Fe.md).
+- [ ] [Pang et al. (2021)](https://doi.org/10.3390/ma14040768) — Lafaye [12], compare single-atom substitution with the Fe(5) group energy; separate modeled solidification.
+- [ ] [Bauer & Gille (2011)](https://doi.org/10.1002/zaac.201100290) — Lafaye [44], primary crystal growth and phase assays; distinguish growth conditions from equilibrium.
+- [ ] [Pavlyuchkov et al. (2014)](https://doi.org/10.1016/j.calphad.2013.12.007) — Lafaye [61], primary Al-rich sections behind the shaded range. Verify the 1315 K limit.
 
 - [ ] [Gulbransen–Andrew (1961)](https://aimehq.org/doclibrary-assets/search/docs/Volume%20221/221-260.pdf) — [Jacobson–Mehrotra](../JacobsonMehrotra1993-Al-Fe.md) [5], primary vapor-pressure lead. Identify the ternary specimens, evaporation conditions and phase states separately from the [Al–Fe](Al-Fe.md) result.
 

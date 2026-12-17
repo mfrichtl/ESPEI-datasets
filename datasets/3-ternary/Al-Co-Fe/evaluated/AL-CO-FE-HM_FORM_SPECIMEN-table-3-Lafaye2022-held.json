@@ -1,0 +1,205 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CO",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": 920,
+    "P": 101325,
+    "X_AL": [
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411
+    ],
+    "X_CO": [
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.11764705882352941,
+      0.11764705882352941,
+      0.11764705882352941,
+      0.11764705882352941,
+      0.1568627450980392,
+      0.1568627450980392,
+      0.1568627450980392,
+      0.1568627450980392,
+      0.19607843137254902,
+      0.19607843137254902,
+      0.19607843137254902,
+      0.19607843137254902
+    ]
+  },
+  "output": "HM_FORM_SPECIMEN",
+  "values": [
+    [
+      [
+        -28140,
+        -27270,
+        -27860,
+        -27760,
+        -29550,
+        -28750,
+        -29280,
+        -29190,
+        -28710,
+        -28000,
+        -28560,
+        -28420,
+        -30160,
+        -29910,
+        -29360,
+        -29810,
+        -31030,
+        -31070,
+        -30890,
+        -31000
+      ]
+    ]
+  ],
+  "reference": "Lafaye et al. (2022), Table 3 (p. 24), §§3.1 and 4.1 (pp. 6–7, 9–11)",
+  "bibtex": "LafayeEtAl2022AlFeTM",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Reported formation heats retained with printed Co (bcc) reference, inconsistent with ordinary elemental Co and unresolved in the experimental reduction. No supported Co substitution mapping. Means are dependent.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2022.165779",
+    "snapshot_sha256": "c057d6e8e6f377c0e7b33070be17682bfdc2e8aafa0ed6469a5e830c0cac45e8",
+    "audit": "source-data/Lafaye2022-Al-Fe-TM.md",
+    "locator": "Table 3 (p. 24), §§3.1 and 4.1 (pp. 6–7, 9–11)",
+    "phase_as_reported": "Al13Fe4-xTMx (C2/m)",
+    "pressure_note": "Atmospheric Ar; 101325 Pa nominal.",
+    "sample_numbers": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "nominal_x_Co_per_formula": [
+      "2/3",
+      "4/3",
+      "6/3",
+      "8/3",
+      "10/3"
+    ],
+    "nominal_bulk_atomic_fractions": [
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.19607843137254902,
+        "CO": 0.0392156862745098
+      },
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.1568627450980392,
+        "CO": 0.0784313725490196
+      },
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.11764705882352941,
+        "CO": 0.11764705882352941
+      },
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.0784313725490196,
+        "CO": 0.1568627450980392
+      },
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.0392156862745098,
+        "CO": 0.19607843137254902
+      }
+    ],
+    "composition_basis": "Nominal charge, not a phase assay.",
+    "transcription": "source-data/Lafaye2022-table-3-dsc.csv",
+    "method": "In situ DSC synthesis from 3N powders, 5 K/min. Nonisothermal peak 909–931 K, reported at 920 ± 1 K.",
+    "reaction": "13 Al(fcc) + (4-x) Fe(bcc) + x Co(bcc as printed) -> Al13Fe4-xCox",
+    "reference_phases_as_reported": {
+      "AL": "FCC_A1",
+      "CO": "BCC_A2",
+      "FE": "BCC_A2"
+    },
+    "normalization": "kJ/mol atoms × 1000 = J/mol atoms; reaction on 17 atoms divided by 17. No further scaling of Table 3.",
+    "columns_per_sample": [
+      "run 1",
+      "run 2",
+      "run 3",
+      "printed mean (dependent)"
+    ],
+    "runs_and_mean_kJ_per_mol_atoms_as_printed": [
+      [
+        "-28.14",
+        "-27.27",
+        "-27.86",
+        "-27.76"
+      ],
+      [
+        "-29.55",
+        "-28.75",
+        "-29.28",
+        "-29.19"
+      ],
+      [
+        "-28.71",
+        "-28.00",
+        "-28.56",
+        "-28.42"
+      ],
+      [
+        "-30.16",
+        "-29.91",
+        "-29.36",
+        "-29.81"
+      ],
+      [
+        "-31.03",
+        "-31.07",
+        "-30.89",
+        "-31.00"
+      ]
+    ],
+    "reported_dependent_mean_J_per_mol_atoms": [
+      -27760,
+      -29190,
+      -28420,
+      -29810,
+      -31000
+    ],
+    "authors_assumed_interval_J_per_mol_atoms": 500,
+    "interval_note": "± range assumed in §4.1.3; no confidence level, not a run standard deviation or fit weight.",
+    "residual_Al": "Only #2 has a reported correction: 2.9 wt% Al removed by authors. No new corrections.",
+    "post_DSC_phase_wt_pct": [
+      97.1,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "mapping": "Structure label for retrieval only; no new constituents or site mapping in the binary model."
+  }
+}

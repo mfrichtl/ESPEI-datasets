@@ -1,5 +1,7 @@
 # Al–Fe–Zn — source checklist
 
+- [ ] [Lee et al. (2021)](https://doi.org/10.1016/j.jallcom.2020.157163) — [Lafaye](../Lafaye2022-Al-Fe-TM.md) [50], primary 450 °C phase diagram. Verify θ endpoints and whether Zn site assignment is measured or inferred.
+
 - [ ] [Kato et al. (2000)](https://doi.org/10.1016/S1359-6454(00)00037-9) — [Okamoto (2019)](../Okamoto2019-Al-Fe.md) [14], primary Fe/Zn–Al interface microscopy and phase assignments during galvannealing. Check as-dipped versus annealed compositions, including steel impurities. The Zn-rich ζ is distinct from the Al–Fe ζ phase.
 - [ ] [Okamoto et al. (2015)](https://doi.org/10.1016/j.jallcom.2015.04.119) — Okamoto (2019) [27], primary Γ₂ SXRD/STEM structure. Verify Al/Zn/Fe site occupancies and specimen state; distinguish Γ₂ from [Fe–Zn](Fe-Zn.md) Γ/Γ₁.
 

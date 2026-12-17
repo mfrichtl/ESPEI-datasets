@@ -1,5 +1,9 @@
 # Al–Ni — source checklist
 
+- [x] [Lafaye et al. (2022), Table 6](../Lafaye2022-Al-Fe-TM.md) — hypothetical θ-Al₁₃Ni₄ DFT endpoint against fcc Al and Ni. Held separately from [Al–Fe–Ni](Al-Fe-Ni.md).
+- [ ] [Dupin, Ansara & Sundman (2001)](https://doi.org/10.1016/S0364-5916(01)00049-9) — Lafaye [72], assessed fcc + Al₃Ni reference. Check the temperature and normalization of the −45.2 kJ/mol-atom comparison against the [Al–Cr–Ni](Al-Cr-Ni.md) description.
+- [ ] [Shang et al. (2010)](https://doi.org/10.1016/j.commatsci.2009.12.006) — Lafaye [74], phonon versus Debye thermodynamics of Ni₃Al. Verify the elemental reference and separate pure [Ni](Ni.md) calculations.
+
 - [ ] [Desai (1987)](https://doi.org/10.1063/1.555788) — [Jacobson–Mehrotra](../JacobsonMehrotra1993-Al-Fe.md) [14], evaluated thermochemistry and guide to primary Al–Ni sources. Separate assessed properties from original solid and liquid activities.
 
 - [ ] [Porter & Maziasz (1993)](https://doi.org/10.1016/0956-716X(93)90175-R) — [Stein et al.](../Stein2010-Al-Fe.md) [17], primary nickel- and iron-aluminide expansion. Recover nickel-aluminide compositions and check whether comparison data include other alloying additions; separate the [Al–Fe](Al-Fe.md) series.

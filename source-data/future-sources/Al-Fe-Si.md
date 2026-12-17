@@ -1,5 +1,8 @@
 # Al–Fe–Si — source checklist
 
+- [ ] [Marker et al. (2011)](https://doi.org/10.1016/j.intermet.2011.05.003) — [Lafaye 2022](../Lafaye2022-Al-Fe-TM.md) [70], primary phase equilibria and structures. Check the measured θ field against Fang's calculated Si substitutions.
+- [ ] [Mathew et al. (2019)](https://doi.org/10.1007/s11837-019-03444-5) — Lafaye [7], Fe intermetallics and properties in Al–7Si. Check other alloying additions and cooling history.
+
 - [ ] [Fang et al. (2020)](https://doi.org/10.1016/j.intermet.2020.106939) — [Lafaye](../Lafaye2023-Al-Fe-Mn.md) [3], primary DFT for θ Si substitution. Check Al-site assignments, defects, energies and calculated volumes against the original evidence and separate them from the Mn-on-Fe calculations.
 
 - [ ] [Taylor (2004)](https://www.researchgate.net/publication/43457790_The_effect_of_iron_in_Al-Si_casting_alloys) — [Zienert et al. (2017)](../Zienert2017-Al-Fe.md) [1], secondary review of Fe-bearing phases in Al–Si castings. Trace original phase and solidification observations and separate multicomponent alloy conditions.

@@ -34,6 +34,7 @@
     "kind": "dependent_literature_quotation",
     "primary_bibtex": "LafayeEtAl2022AlFeTM",
     "primary_table": "Table 3",
+    "primary_dataset": "datasets/2-binary/Al-Fe/non-equilibrium-thermochemical/AL13FE4_MC102/AL-FE-HM_FORM-AL13FE4_MC102-Lafaye2022.json",
     "primary_doi": "10.1016/j.jallcom.2022.165779",
     "raw_kJ_per_mol_atoms": -26.8,
     "stored_units": "J/mol atoms",

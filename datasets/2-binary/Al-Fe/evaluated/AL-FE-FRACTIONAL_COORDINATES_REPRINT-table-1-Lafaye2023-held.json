@@ -150,6 +150,11 @@
     "audit": "source-data/Lafaye2023-Al-Fe-Mn.md",
     "locator": "Table 1 (manuscript/PDF p. 17), cited source [49]",
     "kind": "dependent_structure_reprint",
+    "identical_reprint": {
+      "bibtex": "LafayeEtAl2022AlFeTM",
+      "snapshot_sha256": "c057d6e8e6f377c0e7b33070be17682bfdc2e8aafa0ed6469a5e830c0cac45e8",
+      "locator": "Table 1 (p. 23), §2, cited source [21]. Same 20 positions; not a refinement of the DSC product."
+    },
     "transcription": "source-data/Lafaye2023-table-1-grin-coordinates.csv",
     "site_labels": [
       "Fe(1)",

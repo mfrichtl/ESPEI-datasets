@@ -168,15 +168,12 @@ reprints 20 fractional positions from Grin et al. [49]
 
 The 2023 binary formation quote (−26.8 kJ/mol atoms) and the binary
 marker in Figs. 4–5 are the **same** 2022 DSC experiment [22], now
-archived as a disabled citation. The [2022 repository entry](https://publications.polymtl.ca/10365/)
-and indexed Table 3 identify three DSC repeats (−26.71, −26.84,
-−26.73; mean −26.76 kJ/mol atoms, 920 K, fcc Al and bcc Fe).
-The indexed refinement assigns 99.9 wt% θ to the binary sample and
-attributes the explicit 2.9 wt% Al subtraction to sample #2 (Co-bearing).
-The 2022 PDF page images could not be retrieved from PolyPublie,
-ScienceDirect, or SSRN in this batch. Those indexed details remain a
-lead, not a primary 2022 record. Verify the rendered Tables 2–3,
-the residual Al and DSC reference reduction before using the 2022 anchor.
+archived as a disabled citation. [Verified 2022 Tables 2–3](Lafaye2022-Al-Fe-TM.md#formation-calorimetry)
+give three DSC repeats (−26.71, −26.84, −26.73; mean −26.76 kJ/mol
+atoms, 920 K, fcc Al and bcc Fe). Only the Co-bearing sample #2 had
+the 2.9 wt% Al subtraction. The 99.9 wt% θ refinement applies to the
+2022 binary DSC product; it does not establish the assay of the 2023
+Cp powder.
 
 ## DFT and calculated ordering
 

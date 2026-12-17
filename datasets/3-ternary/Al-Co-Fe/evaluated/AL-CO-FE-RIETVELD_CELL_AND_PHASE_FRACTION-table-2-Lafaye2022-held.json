@@ -1,0 +1,222 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CO",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_AL": [
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411,
+      0.7647058823529411
+    ],
+    "X_CO": [
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0392156862745098,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.0784313725490196,
+      0.11764705882352941,
+      0.11764705882352941,
+      0.11764705882352941,
+      0.11764705882352941,
+      0.11764705882352941,
+      0.11764705882352941,
+      0.1568627450980392,
+      0.1568627450980392,
+      0.1568627450980392,
+      0.1568627450980392,
+      0.1568627450980392,
+      0.1568627450980392,
+      0.19607843137254902,
+      0.19607843137254902,
+      0.19607843137254902,
+      0.19607843137254902,
+      0.19607843137254902,
+      0.19607843137254902
+    ]
+  },
+  "output": "RIETVELD_CELL_AND_PHASE_FRACTION",
+  "values": [
+    [
+      [
+        97.1,
+        15.4682,
+        8.0869,
+        12.4636,
+        107.722,
+        1485.083,
+        100.0,
+        15.4194,
+        8.1024,
+        12.4486,
+        107.8168,
+        1480.665,
+        100.0,
+        15.3615,
+        8.125,
+        12.4259,
+        107.8446,
+        1476.292,
+        100.0,
+        15.3176,
+        8.1291,
+        12.4142,
+        107.8964,
+        1471.0,
+        100.0,
+        15.23,
+        8.1528,
+        12.3972,
+        107.9934,
+        1464.04
+      ]
+    ]
+  ],
+  "reference": "Lafaye et al. (2022), Table 2 (p. 24), §3.1 (pp. 6–7), Figs. 18–24 (pp. 48–51)",
+  "bibtex": "LafayeEtAl2022AlFeTM",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Room-temperature powder XRD after DSC. Archive of C2/m phase fractions and cell refinements; volume derived as abc sin(beta). No equilibrium compositions or expansion coefficients.",
+  "source": {
+    "doi": "10.1016/j.jallcom.2022.165779",
+    "snapshot_sha256": "c057d6e8e6f377c0e7b33070be17682bfdc2e8aafa0ed6469a5e830c0cac45e8",
+    "audit": "source-data/Lafaye2022-Al-Fe-TM.md",
+    "locator": "Table 2 (p. 24), §3.1 (pp. 6–7), Figs. 18–24 (pp. 48–51)",
+    "phase_as_reported": "Al13Fe4-xTMx (C2/m)",
+    "pressure_note": "Pressure not specified; -1 is an archive index.",
+    "sample_numbers": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "nominal_x_Co_per_formula": [
+      "2/3",
+      "4/3",
+      "6/3",
+      "8/3",
+      "10/3"
+    ],
+    "nominal_bulk_atomic_fractions": [
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.19607843137254902,
+        "CO": 0.0392156862745098
+      },
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.1568627450980392,
+        "CO": 0.0784313725490196
+      },
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.11764705882352941,
+        "CO": 0.11764705882352941
+      },
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.0784313725490196,
+        "CO": 0.1568627450980392
+      },
+      {
+        "AL": 0.7647058823529411,
+        "FE": 0.0392156862745098,
+        "CO": 0.19607843137254902
+      }
+    ],
+    "composition_basis": "Nominal charge, not a phase assay.",
+    "transcription": "source-data/Lafaye2022-table-2-xrd.csv",
+    "method": "Cu Kα XRD, Rietveld refinement at room temperature; numerical temperature not stated.",
+    "columns_per_sample": [
+      "phase wt%",
+      "a (Å)",
+      "b (Å)",
+      "c (Å)",
+      "monoclinic angle (degrees)",
+      "derived conventional volume (Å³)"
+    ],
+    "lattice_parameters_with_last_digit_uncertainties": [
+      [
+        "15.4682(7)",
+        "8.0869(4)",
+        "12.4636(3)",
+        "107.722(1)"
+      ],
+      [
+        "15.4194(4)",
+        "8.1024(2)",
+        "12.4486(3)",
+        "107.8168(4)"
+      ],
+      [
+        "15.3615(5)",
+        "8.1250(3)",
+        "12.4259(4)",
+        "107.8446(6)"
+      ],
+      [
+        "15.3176(4)",
+        "8.1291(2)",
+        "12.4142(5)",
+        "107.8964(8)"
+      ],
+      [
+        "15.2300(5)",
+        "8.1528(2)",
+        "12.3972(4)",
+        "107.9934(6)"
+      ]
+    ],
+    "figure_phase_percent_as_printed": [
+      "97(2)",
+      "100.0",
+      "100.0",
+      null,
+      null
+    ],
+    "figure_note": "Hollisterite, syn; captions only for Figs. 22–24 in this edition. Lattice units and beta inferred from conventional monoclinic notation; damaged table glyphs.",
+    "temperature_note": "No single numerical temperature; -1 is an archive index, not an evaluation temperature.",
+    "mapping": "Structure label for retrieval only; no new constituents or site mapping in the binary model."
+  }
+}
