@@ -175,7 +175,6 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [ ] [Black (1955), Part II](https://doi.org/10.1107/S0365110X55000637) — Li [10] and [Zienert–Fabrichnaya (2018)](../ZienertFabrichnaya2018-Al-Fe.md) [37], continuation of the primary θ refinement. Trace which measurements are shared with Part I and reconcile formula/cell contents with Grin et al.
 - [ ] [Grin et al. (1994)](https://doi.org/10.1524/zkri.1994.209.6.479) — Zienert (2016) [16], Hamada [31], Lafaye [49] and Popčević [18], primary Fe₄Al₁₃ refinement. Lafaye Table 1 reprints the coordinates and Popčević quotes Al(2) occupancy 0.92 ± 0.02 and renames the equivalent position Al(15). Verify the primary assay, trial constraints and full structural data.
 - [ ] [Sundman et al. (2009)](https://doi.org/10.1016/j.actamat.2009.02.046) — Li [32] and Zienert (2016) [30], four-sublattice chemical and magnetic-order comparator; [SGTE file index](https://data.orchid-project.org/systems/AL-FE.html). Audit B2, D0₃ and B32 branch mapping and engine support. Trace compound thermal functions separately from direct calorimetry.
-- [ ] Seiersten (1998), COST 507, EUR 18499 vol. 2, pp. 34–39 — Li [30], binary model comparison. Match the published version and assess ε/η reaction spacings separately from the historical measurements.
 - [ ] [Du et al. (2008)](https://doi.org/10.1016/j.intermet.2008.01.003) — Li [31] and Gąsior [31], binary-edge model benchmark with congruent θ in Li Table 3. Distinguish the assessed binary from experiments in [Al–Fe–Si](Al-Fe-Si.md).
 - [ ] [Jacobs & Schmid-Fetzer (2009)](https://doi.org/10.1016/j.calphad.2008.07.010) — Li [33] and Zienert (2016) [19], Gibbs and thermochemical model comparator. Locate both ε eutectoid alternatives and distinguish model predictions from legacy arrests selected for optimization and elemental additivity estimates for compound Cp.
 - [ ] [Darken (1967)](https://aimehq.org/themes/custom/aime/doclibrary/transactions/vol239.html), *Trans. AIME* **239**, 80–89 — Coskun–Elliott [6] plotting convention and Jacobson–Mehrotra [21] terminal regression model. Trace input sources if using the formalism for comparison.
@@ -231,3 +230,7 @@ Recover original runs and specimen metadata before using replotted or reduced da
 
 - [x] [Li, Scherf, Heilmaier & Stein (2016)](../Li2016-Al-Fe.md) — 46 enabled annealed, diffusion-interface and DTA boundary rows; 16 held DTA temperatures. The digitized ε markers are distinct from extrapolated boundaries. θ formation remains tentative in this source.
 - [x] [Kattner–Burton (1993)](../KattnerBurton1993-Al-Fe.md) — inspected the supplied diagram and transcribed 15 evaluated Table 1 entries as a disabled comparison. Figure overlays and Table 4 are source leads and a historical model, respectively; no primary observations were recovered from them.
+
+## COST 507
+
+- [x] [Volume 2 (1998)](../COST507-1998.md), p. [34](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=50) — Archived model terms and Table I invariants for comparison only. Seiersten, Li [30]; compare ε/η reaction spacing separately from measurements.

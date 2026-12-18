@@ -41,3 +41,7 @@
 - [x] [Chase et al. (1982)](../Chase1982-carbon-liquid-proxy.md) — graphite Cp rows archived as a disabled liquid proxy, not independent liquid data.
 - [x] [Korobenko et al. (1999)](../Korobenko1999-carbon.md) — confined high-temperature carbon calorimetry audit; preserve its pressure caveats.
 - [x] [Ivanov et al. (2026)](../Ivanov2026-carbon.md) — hot graphite and liquid-carbon volume comparisons already archived, with no pointwise temperatures in the volume plot. Preserve the elevated pressures and phase assignments.
+
+## COST 507
+
+- [x] [Volume 2 (1998)](../COST507-1998.md), p. [373](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=389) — Archived assessed functions for comparison only. No C–Fe binary chapter.

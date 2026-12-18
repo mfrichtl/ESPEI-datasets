@@ -1,0 +1,66 @@
+{
+  "disabled": true,
+  "components": ["CU", "MG"],
+  "phases": ["LIQUID", "FCC_A1", "LAVES_C15", "CUMG2", "HCP_A3"],
+  "output": "EVALUATED_PHASE_DIAGRAM_T",
+  "conditions": {
+    "P": 101325,
+    "T": [998.6, 825.5, 759.7, 841.0, 1073.5],
+    "X_MG": [-1]
+  },
+  "values": [
+    [
+      [998.6],
+      [825.5],
+      [759.7],
+      [841.0],
+      [1073.5]
+    ]
+  ],
+  "bibtex": "CoughanowrEtAl1998COST507CuMg",
+  "reference": "COST 507, Vol. 2 (July 1998), Cu-Mg, pp. 174",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Assessed model only; unsupported custom output, no independent measurements. P is an indexing placeholder (Pa), X=-1 when present means no single bulk composition. Calculated invariant temperatures in K, not ZPF.",
+  "source": {
+    "url": "https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf",
+    "sha256": "85fd53a1a176b694e496f1f0a90f2ce588af79a162b24743af4633eda2fc3d92",
+    "printed_pages": "174",
+    "pdf_pages": [190],
+    "locator": "Table I, printed row order",
+    "phase_map": {
+      "Liquid": "LIQUID",
+      "fcc-A1": "FCC_A1",
+      "Laves-C15": "LAVES_C15",
+      "CuMg2": "CUMG2",
+      "hcp-A3": "HCP_A3"
+    },
+    "composition": "Bulk mole fraction Mg in reaction order; congruent rows have only two phases. No site fractions inferred.",
+    "rows": [
+      {
+        "reaction": "Liquid = fcc-A1 + Laves-C15",
+        "type": "Eutectic",
+        "x": [0.209, 0.069, 0.313]
+      },
+      {
+        "reaction": "Liquid = Laves-C15 + CuMg2",
+        "type": "Eutectic",
+        "x": [0.595, 0.356, 0.667]
+      },
+      {
+        "reaction": "Liquid = CuMg2 + hcp-A3",
+        "type": "Eutectic",
+        "x": [0.839, 0.667, 1.0]
+      },
+      {
+        "reaction": "CuMg2 = Liquid",
+        "type": "Congruent",
+        "x": [0.666, 0.666]
+      },
+      {
+        "reaction": "Laves-C15 = Liquid",
+        "type": "Congruent",
+        "x": [0.333, 0.333]
+      }
+    ]
+  }
+}

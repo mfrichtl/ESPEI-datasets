@@ -7,3 +7,7 @@
 - [ ] McDonald–Oetting–Prophet (1963), *Thermodynamic Studies at Low and High Temperatures*, N64-18824 — [Nb–Ti–B assessment](https://doi.org/10.2320/matertrans.mc200820) ref. 34; locate the Dow report and check overlap with the empty crucible in McDonald (1967).
 - [ ] [Shomate (1954)](https://doi.org/10.1021/j150514a018) — McDonald [20], smoothing method for Table II. Recover the implementation or coefficients before reconstructing the author's smoothing; the method adds no crucible data.
 - [ ] [NIST-JANAF TiB₂](https://webbook.nist.gov/cgi/cbook.cgi?ID=C12045635&Mask=2&Units=SI) — evaluated solid and liquid properties. Trace primary input reuse, reference temperatures and mole-of-formula basis before comparison.
+
+## COST 507
+
+- [ ] [Volume 2 (1998)](../COST507-1998.md), p. [129](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=145) — Check printed models, references and inherited terms before comparison; no independent observations implied.

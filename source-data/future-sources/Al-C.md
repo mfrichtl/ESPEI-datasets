@@ -8,3 +8,7 @@
 - [ ] [King–Armstrong (1964)](https://doi.org/10.6028/jres.068A.066) and Mah (1964), U.S. Bureau of Mines RI 6415 — Furukawa et al. refs. 25–27, independent primary combustion calorimetry. Resolve the alumina product corrections and the shared specimen between King–Armstrong and Furukawa before comparing formation values.
 
 - [ ] [He et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102250) — assessment of Al–C including revised unary [Al](Al.md#source-guides-and-model-comparisons) and [C](C.md). Trace primary Al₄C₃ formation and heat capacity inputs and identify evaluated or calculated values. Use the assessment as a model comparison.
+
+## COST 507
+
+- [ ] [Volume 2 (1998)](../COST507-1998.md), p. [18](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=34) (revised) — Check printed models, references and inherited terms before comparison; no independent observations implied.

@@ -1,0 +1,93 @@
+{
+  "disabled": true,
+  "components": ["AL", "FE"],
+  "phases": ["CU5ZN8_D82", "BCC_B2", "AL2FE_AP19", "AL5FE2_OC24", "LIQUID", "AL13FE4_MC102", "FCC_A1"],
+  "output": "EVALUATED_PHASE_DIAGRAM_T",
+  "conditions": {
+    "P": 101325,
+    "T": [1368.2, 1434.5, 1430.0, 1424.4, 927.1, 1495.5, 1428.1],
+    "X_FE": [-1]
+  },
+  "values": [
+    [
+      [1368.2],
+      [1434.5],
+      [1430.0],
+      [1424.4],
+      [927.1],
+      [1495.5],
+      [1428.1]
+    ]
+  ],
+  "bibtex": "Seiersten1998COST507AlFe",
+  "reference": "COST 507, Vol. 2 (July 1998), Al-Fe, pp. 38",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Assessed model only; unsupported custom output, no independent measurements. P is an indexing placeholder (Pa), X=-1 when present means no single bulk composition. Calculated invariant temperatures in K, not ZPF.",
+  "source": {
+    "url": "https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf",
+    "sha256": "85fd53a1a176b694e496f1f0a90f2ce588af79a162b24743af4633eda2fc3d92",
+    "printed_pages": "38",
+    "pdf_pages": [54],
+    "locator": "Table I, printed row order",
+    "phase_map": {
+      "Al5Fe4": "CU5ZN8_D82",
+      "bcc-B2": "BCC_B2",
+      "Al2Fe": "AL2FE_AP19",
+      "Al5Fe2": "AL5FE2_OC24",
+      "Liquid": "LIQUID",
+      "Al13Fe4": "AL13FE4_MC102",
+      "fcc-A1": "FCC_A1"
+    },
+    "composition": "Bulk mole fraction Fe in reaction order; congruent rows have only two phases. No site fractions inferred.",
+    "rows": [
+      {
+        "reaction": "Al5Fe4 = bcc-B2 + Al2Fe",
+        "type": "Eutectoid",
+        "x": [0.403, 0.462, 0.333]
+      },
+      {
+        "reaction": "Al5Fe2 = Liquid",
+        "type": "Congruent",
+        "x": [0.286, 0.286]
+      },
+      {
+        "reaction": "Liquid = Al5Fe2 + Al5Fe4",
+        "type": "Eutectic",
+        "x": [0.316, 0.286, 0.365]
+      },
+      {
+        "reaction": "Liquid + Al5Fe2 = Al13Fe4",
+        "type": "Peritectic",
+        "x": [0.242, 0.286, 0.247]
+      },
+      {
+        "reaction": "Liquid = fcc-A1 + Al13Fe4",
+        "type": "Eutectic",
+        "x": [0.009, 0.0, 0.237]
+      },
+      {
+        "reaction": "Liquid + bcc-B2 = Al5Fe4",
+        "type": "Peritectic",
+        "x": [0.405, 0.483, 0.425]
+      },
+      {
+        "reaction": "Al5Fe2 + Al5Fe4 = Al2Fe",
+        "type": "Peritectoid",
+        "x": [0.286, 0.366, 0.333]
+      }
+    ],
+    "table_II_p39_pdf55_as_printed": [
+      "(Al) Cu cF4 Fm-3m M4",
+      "(Fe) Cu cF4 Fm-3m M4",
+      "(Fe) W cI2 Im-3m M2",
+      "AlFe CsCl cP2 Pm-3m M1:1 M2:1",
+      "AlFe3 BiF3 cF16 Fm-3m Al4 Fe1:4 Fe2:8 (not considered)",
+      "Al2Fe Al2Fe aP18 P1",
+      "Al3Fe mC102 C2/m (designated Al13Fe4)",
+      "Al5Fe2 oC* Cmcm",
+      "epsilon cI16? (designated Al5Fe4)",
+      "Al6Fe Al6Fe oC28 Cmc2_1 Al1:4 Al2:4 Al3:8 Al4:8 Fe4 (metastable)",
+      "Al9Fe2 Al9Co2 mP22 P2_1/c (metastable)"
+    ]
+  }
+}

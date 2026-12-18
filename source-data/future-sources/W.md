@@ -69,3 +69,7 @@
 - [ ] A.P. Miiller, A. Cezairliyan, Int. J. Thermophys. 11 (1990) 619. — Lu atmospheric [226], Fig. 28. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 28. Source guide or evaluated comparison; trace reused inputs.
 - [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 28. Source guide or evaluated comparison; trace reused inputs.
+
+## COST 507
+
+- [ ] [Volume 2 (1998)](../COST507-1998.md), p. [389](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=405) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.

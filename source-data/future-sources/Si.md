@@ -8,3 +8,7 @@
 - [ ] [Hallstedt (2007)](https://doi.org/10.1016/j.calphad.2006.10.006) — Bigdeli [82], assessed Si solid/liquid volume; trace primary inputs and melt volume separately from [Al](Al.md).
 
 - [ ] [Desai (1986)](https://doi.org/10.1063/1.555761), §3 and the elemental Si tables — evaluated solid, liquid and gas thermochemistry and vapor pressure; trace the primary pressure sources and shared thermal functions before treating it as an independent validation. Distinct from the paper's [Fe](Fe.md#vapor-pressure) scope.
+
+## COST 507
+
+- [ ] [Volume 2 (1998)](../COST507-1998.md), p. [384](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=400) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.

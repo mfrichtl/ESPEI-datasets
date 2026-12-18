@@ -15,3 +15,7 @@
 - [x] [Kramer–Nölting (1972)](../KramerNoelting1972-calorimetry.md) — Kraftmakher [69]. Figure 2 gives 55 enabled white-Sn \(C_p\) markers; Table 1 reductions disabled. See [Al](Al.md) for the other metals and apparatus/review leads.
 - [ ] Lazarus, *Solid State Phys.* **10**, 116 (1960) as cited by Kramer–Nölting Table 1 [8] — secondary locator for Sn self-diffusion. Check the page and identify the original rates and directions.
 - [ ] [Balzer–Sigvaldason (1979)](https://doi.org/10.1002/pssb.2220920116) — Kraftmakher [205], primary dilatometry. Verify the \(\le 0.3\times10^{-4}\) bound and calibration separately from expansivity-only estimates.
+
+## COST 507
+
+- [ ] [Volume 2 (1998)](../COST507-1998.md), p. [386](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=402) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.

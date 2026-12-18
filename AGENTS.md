@@ -46,6 +46,11 @@ existing records, or revise an approved assessment's input selection.
 
 ## Track follow-up sources by system
 
+- At system intake and handoff, check the [COST 507 Volume 2 index](source-data/COST507-1998.md)
+  for the system, its lower-order edges and unary references. Follow the
+  printed locator and system checklist. Keep printed assessments and the
+  distinct frozen 1999 electronic release separate from observations.
+
 - During every ingestion or audit, scan the introduction, discussion,
   table and figure citations, and bibliography for useful primary **and
   secondary** leads. Capture reviews, handbooks, compilations, assessments,

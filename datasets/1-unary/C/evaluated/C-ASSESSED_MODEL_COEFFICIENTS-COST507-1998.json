@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "components": ["C"],
+  "phases": ["GRAPHITE_A9", "DIAMOND_A4", "LIQUID"],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "conditions": {
+    "P": 101325,
+    "T": [298.15],
+    "X_C": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  },
+  "values": [
+    [
+      [
+        -17368.441,
+        170.73,
+        -24.3,
+        -0.0004723,
+        2562600.0,
+        -264300000.0,
+        12000000000.0,
+        -16359.441,
+        175.61,
+        -24.31,
+        -0.0004723,
+        2698000.0,
+        -261000000.0,
+        11100000000.0,
+        117369.0,
+        -24.63
+      ]
+    ]
+  ],
+  "bibtex": "AnsaraEtAl1998COST507",
+  "reference": "COST 507, Vol. 2 (July 1998), C, pp. 373-374",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Assessed model only; unsupported custom output, no independent measurements. P is an indexing placeholder (Pa), X=-1 when present means no single bulk composition. T=298.15 K is an indexing placeholder, not an evaluation.",
+  "source": {
+    "url": "https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf",
+    "sha256": "85fd53a1a176b694e496f1f0a90f2ce588af79a162b24743af4633eda2fc3d92",
+    "printed_pages": "373-374",
+    "pdf_pages": [389, 390],
+    "reference_basis": "Appendix I, relative to graphite enthalpy at 298.15 K per mol C. GHSERC=graphite.",
+    "convention": "Rows: printed page, source phase, parameter or open T interval (K), printed expression in ASCII, number of explicit numeric prefactors in values[0][0] (row order; omit exponents and implicit units). T in K; G and L in J/mol of the printed formula, Tc in K, beta and g dimensionless. No evaluation or extrapolation. Binary ranges unspecified unless shown.",
+    "phase_map": {
+      "Liquid": "LIQUID"
+    },
+    "rows": [
+      [373, "GRAPHITE_A9", "298.15:6000", "-17368.441+170.73*T-24.3*T*ln(T)-4.723E-04*T^2+2562600*T^-1-2.643E+08*T^-2+1.2E+10*T^-3", 7],
+      [373, "DIAMOND_A4", "298.15:6000", "-16359.441+175.61*T-24.31*T*ln(T)-4.723E-04*T^2+2698000*T^-1-2.61E+08*T^-2+1.11E+10*T^-3", 7],
+      [374, "Liquid", "298.15:6000", "117369-24.63*T+GHSERC", 2]
+    ]
+  }
+}

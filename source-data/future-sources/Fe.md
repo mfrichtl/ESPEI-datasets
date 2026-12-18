@@ -347,3 +347,7 @@
 - [ ] L. Kaufman, E.V. Clougherty, R.J. Weiss, Acta Metall. 11 (1963) 323. — Lu pressure [29], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions.
 - [ ] G.C. Kennedy, R.C. Newton, Solids Under Pressure, McGraw-Hill, New York, 1962. — Lu pressure [30], Figs. 1–4 and model discussion. Potential primary evidence; check conditions, reduction and reuse before use.
 - [ ] P.C. Johnson, B.A. Stein, R.S. Davis, J. Appl. Phys. 33 (1962) 557. — Lu pressure [31], Figs. 1–4 and model discussion. Potential primary evidence; check conditions, reduction and reuse before use.
+
+## COST 507
+
+- [x] [Volume 2 (1998)](../COST507-1998.md), p. [376](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=392); magnetic [395](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=411) — Archived assessed functions for comparison only. No C–Fe binary chapter.

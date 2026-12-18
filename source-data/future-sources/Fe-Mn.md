@@ -16,3 +16,7 @@
 - [ ] [Lu et al. atmospheric assessment](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 10, fcc Fe extrapolations: secondary guide. Any unary estimates already archived do not supply the parent alloy data.
 - [ ] [Cheng et al. (1990)](https://doi.org/10.1016/0956-716X%2890%2990192-J) — Lu atmospheric [124], Fig. 10, source guide for an extrapolated [FCC Fe](Fe.md) comparison. The paper is identified as Fe–C and Fe–N; no primary Fe–Mn evidence has been verified.
 - [ ] C.-M. Li, F. Sommer, E.J. Mittemeijer, Mater. Sci. Eng. 325A (2002) 307. — Lu atmospheric [125], Fig. 10, fcc Fe extrapolations. Source guide or evaluated comparison; trace reused inputs.
+
+## COST 507
+
+- [x] [Volume 2 (1998)](../COST507-1998.md), p. [197](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=213) — Archived model terms and Table I invariants for comparison only.

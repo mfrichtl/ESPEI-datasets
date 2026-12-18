@@ -1,0 +1,61 @@
+{
+  "disabled": true,
+  "components": ["FE", "MN"],
+  "phases": ["CUB_A13", "FCC_A1", "CBCC_A12", "BCC_A2", "LIQUID"],
+  "output": "EVALUATED_PHASE_DIAGRAM_T",
+  "conditions": {
+    "P": 101325,
+    "T": [973.2, 521.3, 1746.8, 1507.2],
+    "X_MN": [-1]
+  },
+  "values": [
+    [
+      [973.2],
+      [521.3],
+      [1746.8],
+      [1507.2]
+    ]
+  ],
+  "bibtex": "SGTE1998COST507FeMn",
+  "reference": "COST 507, Vol. 2 (July 1998), Fe-Mn, pp. 199",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Assessed model only; unsupported custom output, no independent measurements. P is an indexing placeholder (Pa), X=-1 when present means no single bulk composition. Calculated invariant temperatures in K, not ZPF.",
+  "source": {
+    "url": "https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf",
+    "sha256": "85fd53a1a176b694e496f1f0a90f2ce588af79a162b24743af4633eda2fc3d92",
+    "printed_pages": "199",
+    "pdf_pages": [215],
+    "locator": "Table I, printed row order",
+    "phase_map": {
+      "cub-A13": "CUB_A13",
+      "fcc-A1": "FCC_A1",
+      "cbcc-A12": "CBCC_A12",
+      "bcc-A2": "BCC_A2",
+      "Liquid": "LIQUID"
+    },
+    "composition": "Bulk mole fraction Mn in reaction order; congruent rows have only two phases. No site fractions inferred.",
+    "rows": [
+      {
+        "reaction": "cub-A13 = fcc-A1 + cbcc-A12",
+        "type": "Eutectoid",
+        "x": [0.681, 0.606, 0.69]
+      },
+      {
+        "reaction": "fcc-A1 = bcc-A2 + cbcc-A12",
+        "type": "Eutectoid",
+        "x": [0.436, 0.033, 0.659]
+      },
+      {
+        "reaction": "Liquid + bcc-A2 = fcc-A1",
+        "type": "Peritectic",
+        "x": [0.1, 0.129, 0.129]
+      },
+      {
+        "reaction": "Liquid + bcc-A2 = fcc-A1",
+        "type": "Peritectic",
+        "x": [0.867, 0.877, 0.875]
+      }
+    ],
+    "table_II_p199_pdf215_as_printed": ["(Fe) Cu cF4 Pm-3m", "(Fe) W cI2 Im-3m", "alpha-Mn alpha-Mn c58 I-43m cbcc-A12", "beta-Mn beta-Mn cP20 P4_132 cub-A13", "gamma-Mn Cu cF4 Fm-3m", "delta-Mn W cI2 Im-3m"]
+  }
+}

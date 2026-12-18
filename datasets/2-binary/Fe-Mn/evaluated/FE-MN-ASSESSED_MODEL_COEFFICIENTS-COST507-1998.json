@@ -1,0 +1,72 @@
+{
+  "disabled": true,
+  "components": ["FE", "MN"],
+  "phases": ["BCC_A2", "CBCC_A12", "CUB_A13", "FCC_A1", "LIQUID", "HCP_A3"],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "conditions": {
+    "P": 101325,
+    "T": [298.15],
+    "X_MN": [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]
+  },
+  "values": [
+    [
+      [
+        -2759.0,
+        1.237,
+        123.0,
+        0.0,
+        -10184.0,
+        -11518.0,
+        2.819,
+        -7762.0,
+        3.865,
+        -259.0,
+        -2282.0,
+        -2068.0,
+        0.0,
+        -3950.0,
+        0.489,
+        1145.0,
+        -5582.0,
+        3.865,
+        273.0
+      ]
+    ]
+  ],
+  "bibtex": "SGTE1998COST507FeMn",
+  "reference": "COST 507, Vol. 2 (July 1998), Fe-Mn, pp. 197-199",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Assessed model only; unsupported custom output, no independent measurements. P is an indexing placeholder (Pa), X=-1 when present means no single bulk composition. T=298.15 K is an indexing placeholder, not an evaluation.",
+  "source": {
+    "url": "https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf",
+    "sha256": "85fd53a1a176b694e496f1f0a90f2ce588af79a162b24743af4633eda2fc3d92",
+    "printed_pages": "197-199",
+    "pdf_pages": [213, 215],
+    "reference_basis": "Fe,Mn order; substitutional Redlich-Kister, per mole of atoms, vacancy interstitial for solids. Magnetic interaction terms separate from unary functions.",
+    "convention": "Rows: printed page, source phase, parameter or open T interval (K), printed expression in ASCII, number of explicit numeric prefactors in values[0][0] (row order; omit exponents and implicit units). T in K; G and L in J/mol of the printed formula, Tc in K, beta and g dimensionless. No evaluation or extrapolation. Binary ranges unspecified unless shown.",
+    "phase_map": {
+      "Liquid": "LIQUID",
+      "fcc-A1": "FCC_A1",
+      "bcc-A2": "BCC_A2",
+      "cbcc-A12": "CBCC_A12",
+      "cub-A13": "CUB_A13",
+      "hcp-A3": "HCP_A3"
+    },
+    "rows": [
+      [198, "bcc-A2", "L0", "-2759+1.237*T", 2],
+      [198, "bcc-A2", "Tc0", "123", 1],
+      [198, "bcc-A2", "beta0", "0", 1],
+      [198, "cbcc-A12", "L0", "-10184", 1],
+      [198, "cub-A13", "L0", "-11518+2.819*T", 2],
+      [198, "fcc-A1", "L0", "-7762+3.865*T", 2],
+      [198, "fcc-A1", "L1", "-259", 1],
+      [198, "fcc-A1", "Tc0", "-2282", 1],
+      [198, "fcc-A1", "Tc1", "-2068", 1],
+      [198, "fcc-A1", "beta0", "0", 1],
+      [198, "Liquid", "L0", "-3950+0.489*T", 2],
+      [198, "Liquid", "L1", "1145", 1],
+      [198, "hcp-A3", "L0", "-5582+3.865*T", 2],
+      [198, "hcp-A3", "L1", "273", 1]
+    ]
+  }
+}
