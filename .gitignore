@@ -2,3 +2,4 @@
 *.csv
 *.tar
 .DS_Store
+.mp_api_key
