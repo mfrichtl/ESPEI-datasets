@@ -1,5 +1,9 @@
 # Fe — source checklist
 
+- [x] [Hill et al.](../Hill2008-Fe-Ga.md) — Table I and Fig.6/text pure Fe reductions, held.
+- [ ] Hill [11] [Rayne–Chandrasekhar](https://doi.org/10.1103/PhysRev.122.1714), [Adams et al.](https://doi.org/10.1063/1.2365714) and [Weiss–Tauer](https://doi.org/10.1103/PhysRev.102.1490): check primary elastic and thermodynamic reductions. Hill [21] Minkiewicz et al., Phys. Rev. 162, 528 (1967), recover phonon dispersion and force constants.
+- [ ] Hill [10,12] Hatherly and Mahesh–Dayal spin waves; [13–16] Duyckaerts, Keesom–Kurrelmeyer (check existing rows), Dixon and Shinozaki–Arrott low-T calorimetry. Trace Stearns and AIP handbook [17–18] overlap. Seek original PPMS points and numerical DOS: Figs.1–2,6 traces overlap.
+
 - [x] [Mihalkovič & Widom (2012)](../MihalkovicWidom2012-Al-Fe.md) — Table I, held FM BCC and AFMD FCC DFT energies and moments.
 - [ ] [Mihalkovič & Widom (2004)](https://doi.org/10.1103/PhysRevB.70.144107) — 2012 [12]; check Fe reference and computational overlap with the alloy database.
 

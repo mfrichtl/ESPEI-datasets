@@ -1,0 +1,23 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 101325, "T": [-1, -2, -3, -4, -5], "X_FE": [1.0]},
+    "output": "DEBYE_TEMPERATURE",
+    "values": [[[470.2], [464], [463], [478], [477]]],
+    "reference": "Hill et al. (2008), pure alpha-Fe, Table I and IV.B",
+    "bibtex": "HillEtAl2008FeGa",
+    "comments": "Unsupported derived estimates in K, not CPM or independent targets. Negative T indexes methods, not sample temperatures. Pressure nominal.",
+    "source": {
+        "audit": "source-data/Hill2008-Fe-Ga.md",
+        "edition": "https://arxiv.org/pdf/0708.1432v1",
+        "snapshot_sha256": "082f103e0aba84f8e5b532a76fcb4f41175bb009701c87e4334b645b49aea38c",
+        "rows": [
+            {"locator": "p.4 Table I, 0.0 at.% Ga", "method": "Slow-cooled PPMS Cp/T versus T^2, Eq.2 neglecting spin waves below 10 K", "theta_K": "470.2(8)", "gamma_mJ_molFe_K2": "4.89(1)", "beta_mJ_molFe_K4": "0.0187(1)"},
+            {"locator": "pp.9–10 Fig.6c", "method": "Calculated Cv slope through 10 K, room-temperature neutron dispersion force constants [21]", "beta_J_molFe_K4": 0.0000194},
+            {"locator": "pp.9–10 Fig.6b", "method": "Zero-energy extrapolation of the same phonon DOS", "approx_g_over_E2_meV_minus3": 0.000047},
+            {"locator": "p.11 first paragraph", "method": "Anisotropic sound-velocity average, extrapolated 0 K elastic constants quoted from [11]", "C11_C12_C44_GPa": [243.1, 138.1, 121.9]},
+            {"locator": "p.11 first paragraph", "method": "de Launay formula, same [11] inputs as preceding row"}
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "disabled": true,
+    "components": ["FE", "GA"],
+    "phases": ["FE_GA_QUENCHED"],
+    "conditions": {"P": 101325, "T": [-1, -2], "X_GA": [0.187]},
+    "output": "DEBYE_TEMPERATURE",
+    "values": [[[386], [396]]],
+    "reference": "Hill et al. (2008), quenched Fe81.3Ga18.7 elastic estimates",
+    "bibtex": "HillEtAl2008FeGa",
+    "comments": "K; unsupported, dependent calculations on Clark et al. [1] elasticity extrapolated to 0 K. T indexes methods, P nominal. Source-only specimen label, order unresolved.",
+    "source": {
+        "audit": "source-data/Hill2008-Fe-Ga.md",
+        "locator": "arXiv:0708.1432v1 p.11 second paragraph",
+        "methods": ["de Launay", "anisotropic velocity average Eqs. 9,4,5"]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "disabled": true,
+    "components": ["FE", "GA"],
+    "phases": ["FE_GA_SLOW_COOLED"],
+    "conditions": {"P": 101325, "T": [-1], "X_GA": [0.09, 0.154, 0.175, 0.194]},
+    "output": "DEBYE_TEMPERATURE",
+    "values": [[[413, 388, 322, 334]]],
+    "reference": "Hill et al. (2008), slow-cooled Fe–Ga Table I",
+    "bibtex": "HillEtAl2008FeGa",
+    "comments": "K; dependent Cp/T reductions, not CPM. Source-only sample label, ordering not assigned. T is a placeholder, P nominal. Bulk atomic fractions.",
+    "source": {
+        "audit": "source-data/Hill2008-Fe-Ga.md",
+        "locator": "arXiv:0708.1432v1 p.4 Table I, slow-cooled PPMS, Eq.2, per mol atoms",
+        "columns": ["at.% Ga", "gamma mJ/mol/K^2", "beta mJ/mol/K^4", "theta K"],
+        "rows": [
+            ["9.0", "5.03(1)", "0.0276(2)", "413(3)"],
+            ["15.4", "4.46(1)", "0.0332(1)", "388(3)"],
+            ["17.5", "4.69(1)", "0.0582(3)", "322"],
+            ["19.4", "5.21(1)", "0.0521(2)", "334(4)"]
+        ]
+    }
+}

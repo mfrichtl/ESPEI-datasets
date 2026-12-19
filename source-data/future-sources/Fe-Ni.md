@@ -1,5 +1,7 @@
 # Fe–Ni — source checklist
 
+- [ ] [Hill](../Hill2008-Fe-Ga.md) [9] Berger, Physica B+C 91, 31 (1977): check permalloy electronic heat capacity and magnetostriction lineage.
+
 - [ ] [Gąsior, Moser & Dębski (2009)](https://doi.org/10.1016/j.jallcom.2009.07.160) — [Gąsior's Al–Fe paper](../Gasior2012-Al-Fe.md) [34], primary FeNi₃-region calorimetry and the original limiting Fe dissolution in liquid Al. Full text not recovered; verify the Fe heat's reference, temperature, and uncertainty, and keep the compound heats separate from that calibration.
 
 - [ ] [Hirano–Cohen–Averbach (1961)](https://doi.org/10.1016/0001-6160(61)90138-9) — [Smith (1962)](../Smith1962-ferrite-diffusivity.md#citation-and-overlap-audit) [33], primary Ni tracer diffusion in iron. Separate ferrite, austenite, and the magnetic crossover; recover measured diffusivities independently of the fitted slopes.
