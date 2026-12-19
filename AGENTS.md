@@ -46,6 +46,8 @@ existing records, or revise an approved assessment's input selection.
 
 ## Track follow-up sources by system
 
+- For **every future assessment**, including unary systems, check [Materials Project](source-data/MaterialsProject.md) at intake and handoff for the system, lower-order edges and unary references. Reuse verified release snapshots; use the discovery and reviewed plan workflow for gaps. Record missing phases, failed properties, task IDs, corrections and reference choices. Verify structural mappings and magnetic states; keep mixed-scheme duplicates and unsupported properties out of objectives. Read the ignored key locally; never log or stage it.
+
 - At system intake and handoff, check the [COST 507 Volume 2 index](source-data/COST507-1998.md)
   for the system, its lower-order edges and unary references. Follow the
   printed locator and system checklist. Keep printed assessments and the

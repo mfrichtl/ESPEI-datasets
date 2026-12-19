@@ -1,0 +1,1504 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "MP_985579"
+  ],
+  "output": "MP_FORMATION_ENERGY_DFT",
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [0.6666666666666666, 0.6666666666666666]
+  },
+  "values": [
+    [
+      [-0.1413375566666666, -0.0901761194827581]
+    ]
+  ],
+  "reference": "Materials Project 2026.09.28, mp-aaacebyx",
+  "bibtex": "JainEtAl2013MaterialsProject",
+  "author": "Materials Project (API transcription)",
+  "comments": "Comparison only, unsupported custom output. T=0 static limit; P=-1 unreported. Repeated compositions index dependent schemes, not replicates. No ZPE, thermal or LC-steels reference correction added. See source for linked property data.",
+  "source": {
+    "release": "2026.09.28",
+    "url": "https://materialsproject.org/materials/mp-985579",
+    "audit": "source-data/MaterialsProject.md",
+    "units": "eV/atom",
+    "scheme_order": [
+      "GGA_GGA+U",
+      "GGA_GGA+U_R2SCAN"
+    ],
+    "property_units": {
+      "thermo": "eV/atom; energy_per_atom includes corrections; entries energy and correction in eV/cell",
+      "structure": "lattice and xyz Å; abc fractional; cell volume Å³; density g/cm³",
+      "magnetism": "μB per source cell; normalized_formula_units per reduced formula; magmoms as supplied",
+      "elasticity": "C, K, G in GPa; compliance in TPa^-1; Young in Pa; Debye in K; longitudinal/transverse m/s; Clarke/Cahill W/(m K); Snyder fields as supplied",
+      "eos": "source energies eV, volumes Å³; normalization and B0 units require review, see MaterialsProject.md",
+      "electronic_dos": "energies and efermi in eV; spin channels in states/eV per DOS cell",
+      "phonons": "frequency THz; density per THz as supplied, no renormalization or truncation",
+      "tasks": "VASP inputs as supplied; output energy eV/cell, energy_per_atom eV/atom, moment μB"
+    },
+    "snapshot_sha256": "66dc21a8c3cf8ef5151ac488cd5ab873ab3cd8befa59be28b0e040e301936c02",
+    "snapshot": {
+      "phase": "MP_985579",
+      "thermo": {
+        "GGA_GGA+U": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:10:44.217000",
+            "license": "BY-C"
+          },
+          "nsites": 3,
+          "composition": {
+            "Al": 1.0,
+            "Fe": 2.0
+          },
+          "material_id": "mp-aaacebyx",
+          "last_updated": "2026-09-25T17:10:44.218000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaaddixm",
+              "last_updated": "2026-09-25T17:10:44.217000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U",
+          "uncorrected_energy_per_atom": -7.0365436400000005,
+          "energy_per_atom": -7.0365436400000005,
+          "formation_energy_per_atom": -0.1413375566666666,
+          "energy_above_hull": 0.1002202316666656,
+          "is_stable": false,
+          "decomposes_to": [
+            {
+              "material_id": "mp-aaacpigg",
+              "formula": "Al1 Fe3",
+              "amount": 0.6666666666666665
+            },
+            {
+              "material_id": "mp-aaaaadyg",
+              "formula": "Al1 Fe1",
+              "amount": 0.3333333333333335
+            }
+          ],
+          "energy_type": "GGA",
+          "entries": {
+            "GGA": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -21.10963092,
+              "composition": {
+                "Al": 1.0,
+                "Fe": 2.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaacebyx",
+                "suffix": "GGA",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE Al 04Jan2001",
+                    "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  },
+                  {
+                    "titel": "PAW_PBE Fe_pv 06Sep2000",
+                    "hash": "5963411539032ec3298fa675a32c5e64",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "GGA"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:59:09.464308+00:00",
+                "task_id": "aaaddixm",
+                "material_id": "mp-aaacebyx",
+                "oxidation_states": {},
+                "license": "BY-C",
+                "run_type": "GGA"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [2.067461, -3.580948, 0.0],
+                    [2.067461, 3.580948, 0.0],
+                    [0.0, 0.0, 2.552202]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 4.134922437631086,
+                  "b": 4.134922437631086,
+                  "c": 2.552202,
+                  "alpha": 90.0,
+                  "beta": 90.0,
+                  "gamma": 120.00000700217221,
+                  "volume": 37.79030358178945
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0, 0.0, 0.0],
+                    "properties": {
+                      "magmom": -0.048
+                    },
+                    "label": "Al",
+                    "xyz": [0.0, 0.0, 0.0]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.666667, 0.333333, 0.5],
+                    "properties": {
+                      "magmom": 2.271
+                    },
+                    "label": "Fe",
+                    "xyz": [2.067461, -1.1936517206319999, 1.276101]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.333333, 0.666667, 0.5],
+                    "properties": {
+                      "magmom": 2.271
+                    },
+                    "label": "Fe",
+                    "xyz": [2.067461, 1.1936517206319999, 1.276101]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:10:44.265000",
+            "license": "BY-C"
+          },
+          "nsites": 3,
+          "composition": {
+            "Al": 1.0,
+            "Fe": 2.0
+          },
+          "material_id": "mp-aaacebyx",
+          "last_updated": "2026-09-25T17:10:44.266000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaaddixm",
+              "last_updated": "2026-09-25T17:10:44.265000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U_R2SCAN",
+          "uncorrected_energy_per_atom": -7.0365436400000005,
+          "energy_per_atom": -11.943134656149425,
+          "formation_energy_per_atom": -0.0901761194827581,
+          "energy_above_hull": 0.10022023166666649,
+          "is_stable": false,
+          "decomposes_to": [
+            {
+              "material_id": "mp-aaacpigg",
+              "formula": "Al1 Fe3",
+              "amount": 0.7816091954022988
+            },
+            {
+              "material_id": "mp-aaacrdez",
+              "formula": "Al12 Fe7",
+              "amount": 0.21839080459770122
+            }
+          ],
+          "energy_type": "GGA",
+          "entries": {
+            "GGA": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -21.10963092,
+              "composition": {
+                "Al": 1.0,
+                "Fe": 2.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaacebyx",
+                "suffix": "GGA",
+                "separator": "-"
+              },
+              "correction": -14.719773048448276,
+              "energy_adjustments": [
+                {
+                  "@module": "pymatgen.core.entries",
+                  "@class": "ConstantEnergyAdjustment",
+                  "@version": null,
+                  "value": -14.719773048448276,
+                  "uncertainty": 0.0,
+                  "name": "MP GGA(+U)/r2SCAN mixing adjustment",
+                  "cls": {
+                    "@module": "pymatgen.analysis.compatibility.mixing_scheme",
+                    "@class": "MaterialsProjectDFTMixingScheme",
+                    "@version": null,
+                    "structure_matcher": {
+                      "version": "1.0",
+                      "@module": "pymatgen.core.structure_matcher",
+                      "@class": "StructureMatcher",
+                      "comparator": {
+                        "version": "1.0",
+                        "@module": "pymatgen.core.structure_matcher",
+                        "@class": "SpeciesComparator"
+                      },
+                      "stol": 0.3,
+                      "ltol": 0.2,
+                      "angle_tol": 5,
+                      "primitive_cell": true,
+                      "scale": true,
+                      "attempt_supercell": false,
+                      "allow_subset": false,
+                      "supercell_size": "num_sites",
+                      "ignored_species": []
+                    },
+                    "run_type_1": "GGA(+U)",
+                    "run_type_2": "r2SCAN",
+                    "compat_1": {
+                      "@module": "pymatgen.analysis.compatibility",
+                      "@class": "MaterialsProject2020Compatibility",
+                      "@version": null
+                    },
+                    "compat_2": null,
+                    "fuzzy_matching": false,
+                    "check_potcar": true
+                  },
+                  "description": "Place GGA(+U) energy onto the r2SCAN hull"
+                }
+              ],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE Al 04Jan2001",
+                    "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  },
+                  {
+                    "titel": "PAW_PBE Fe_pv 06Sep2000",
+                    "hash": "5963411539032ec3298fa675a32c5e64",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "GGA"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:59:09.464308+00:00",
+                "task_id": "aaaddixm",
+                "material_id": "mp-aaacebyx",
+                "oxidation_states": {},
+                "license": "BY-C",
+                "run_type": "GGA"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [2.067461, -3.580948, 0.0],
+                    [2.067461, 3.580948, 0.0],
+                    [0.0, 0.0, 2.552202]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 4.134922437631086,
+                  "b": 4.134922437631086,
+                  "c": 2.552202,
+                  "alpha": 90.0,
+                  "beta": 90.0,
+                  "gamma": 120.00000700217221,
+                  "volume": 37.79030358178945
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0, 0.0, 0.0],
+                    "properties": {
+                      "magmom": -0.048
+                    },
+                    "label": "Al",
+                    "xyz": [0.0, 0.0, 0.0]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.666667, 0.333333, 0.5],
+                    "properties": {
+                      "magmom": 2.271
+                    },
+                    "label": "Fe",
+                    "xyz": [2.067461, -1.1936517206319999, 1.276101]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.333333, 0.666667, 0.5],
+                    "properties": {
+                      "magmom": 2.271
+                    },
+                    "label": "Fe",
+                    "xyz": [2.067461, 1.1936517206319999, 1.276101]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "phonons": [],
+      "summary": {
+        "phonon_IDs": null,
+        "theoretical": true,
+        "dos": {
+          "task_id": "aaaduumz",
+          "total": {
+            "1": {
+              "band_gap": 0.0,
+              "cbm": 6.90029227,
+              "vbm": 6.90029227,
+              "efermi": 6.90029227,
+              "spin_polarization": 0.35677842826549105
+            },
+            "-1": {
+              "band_gap": 0.0,
+              "cbm": 6.90029227,
+              "vbm": 6.90029227,
+              "efermi": 6.90029227,
+              "spin_polarization": 0.35677842826549105
+            }
+          },
+          "elemental": {
+            "Al": {
+              "total": {
+                "1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                },
+                "-1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                }
+              },
+              "s": {
+                "1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                },
+                "-1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                }
+              },
+              "p": {
+                "1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                },
+                "-1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                }
+              },
+              "d": {
+                "1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                },
+                "-1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                }
+              }
+            },
+            "Fe": {
+              "total": {
+                "1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                },
+                "-1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                }
+              },
+              "s": {
+                "1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                },
+                "-1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                }
+              },
+              "p": {
+                "1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                },
+                "-1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                }
+              },
+              "d": {
+                "1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                },
+                "-1": {
+                  "band_gap": 0.0,
+                  "cbm": 6.90029227,
+                  "vbm": 6.90029227,
+                  "efermi": 6.90029227,
+                  "spin_polarization": null
+                }
+              }
+            }
+          },
+          "orbital": {
+            "s": {
+              "1": {
+                "band_gap": 0.0,
+                "cbm": 6.90029227,
+                "vbm": 6.90029227,
+                "efermi": 6.90029227,
+                "spin_polarization": null
+              },
+              "-1": {
+                "band_gap": 0.0,
+                "cbm": 6.90029227,
+                "vbm": 6.90029227,
+                "efermi": 6.90029227,
+                "spin_polarization": null
+              }
+            },
+            "p": {
+              "1": {
+                "band_gap": 0.0,
+                "cbm": 6.90029227,
+                "vbm": 6.90029227,
+                "efermi": 6.90029227,
+                "spin_polarization": null
+              },
+              "-1": {
+                "band_gap": 0.0,
+                "cbm": 6.90029227,
+                "vbm": 6.90029227,
+                "efermi": 6.90029227,
+                "spin_polarization": null
+              }
+            },
+            "d": {
+              "1": {
+                "band_gap": 0.0,
+                "cbm": 6.90029227,
+                "vbm": 6.90029227,
+                "efermi": 6.90029227,
+                "spin_polarization": null
+              },
+              "-1": {
+                "band_gap": 0.0,
+                "cbm": 6.90029227,
+                "vbm": 6.90029227,
+                "efermi": 6.90029227,
+                "spin_polarization": null
+              }
+            }
+          },
+          "magnetic_ordering": "FM"
+        },
+        "band_gap": 0.0,
+        "efermi": 6.90802327,
+        "is_metal": true,
+        "builder_meta": {
+          "emmet_version": "0.87.3rc1",
+          "pymatgen_version": "2026.9.23",
+          "run_id": "af744faf-5605-43db-b301-50d8e2ef4dda",
+          "batch_id": "jmunro_static_calculations",
+          "database_version": "2026.09.28",
+          "build_date": "2026-09-25T19:10:45.469000",
+          "license": "BY-C"
+        },
+        "nsites": 3,
+        "composition": {
+          "Al": 1.0,
+          "Fe": 2.0
+        },
+        "formula_pretty": "AlFe2",
+        "chemsys": "Al-Fe",
+        "volume": 37.79030358178945,
+        "density": 6.093348974934168,
+        "symmetry": {
+          "crystal_system": "Hexagonal",
+          "symbol": "P6/mmm",
+          "hall": "-P 6 2",
+          "number": 191,
+          "point_group": "6/mmm",
+          "symprec": 0.1,
+          "angle_tolerance": 5.0,
+          "version": "2.7.0"
+        },
+        "material_id": "mp-aaacebyx",
+        "deprecated": false,
+        "origins": [
+          {
+            "name": "structure",
+            "task_id": "aaaddixm",
+            "last_updated": "2020-05-02T04:57:01.760000"
+          },
+          {
+            "name": "setyawan_curtarolo",
+            "task_id": "aaadnqip",
+            "last_updated": "2021-02-23T08:54:40.302000"
+          },
+          {
+            "name": "hinuma",
+            "task_id": "aaaettqu",
+            "last_updated": "2021-07-23T02:09:52.924000"
+          },
+          {
+            "name": "latimer_munro",
+            "task_id": "aaafsigi",
+            "last_updated": "2022-06-22T18:34:16.398000"
+          },
+          {
+            "name": "dos",
+            "task_id": "aaaduumz",
+            "last_updated": "2020-07-20T18:51:45.295000"
+          },
+          {
+            "name": "electronic_structure",
+            "task_id": "aaafsigi",
+            "last_updated": "2022-06-22T18:34:16.398000"
+          },
+          {
+            "name": "magnetism",
+            "task_id": "aaaddixm",
+            "last_updated": "2020-05-02T04:57:01.760000"
+          },
+          {
+            "name": "energy",
+            "task_id": "aaaddixm",
+            "last_updated": "2026-09-25T17:10:44.265000"
+          }
+        ],
+        "warnings": [],
+        "structure": {
+          "@module": "pymatgen.core.structure",
+          "@class": "Structure",
+          "charge": 0.0,
+          "lattice": {
+            "matrix": [
+              [2.067461, -3.580948, 0.0],
+              [2.067461, 3.580948, 0.0],
+              [0.0, 0.0, 2.552202]
+            ],
+            "pbc": [
+              true,
+              true,
+              true
+            ],
+            "a": 4.134922437631086,
+            "b": 4.134922437631086,
+            "c": 2.552202,
+            "alpha": 90.0,
+            "beta": 90.0,
+            "gamma": 120.00000700217221,
+            "volume": 37.79030358178945
+          },
+          "properties": {},
+          "sites": [
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.0, 0.0, 0.0],
+              "properties": {
+                "magmom": -0.048
+              },
+              "label": "Al",
+              "xyz": [0.0, 0.0, 0.0]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.666667, 0.333333, 0.5],
+              "properties": {
+                "magmom": 2.271
+              },
+              "label": "Fe",
+              "xyz": [2.067461, -1.1936517206319999, 1.276101]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.333333, 0.666667, 0.5],
+              "properties": {
+                "magmom": 2.271
+              },
+              "label": "Fe",
+              "xyz": [2.067461, 1.1936517206319999, 1.276101]
+            }
+          ]
+        },
+        "task_ids": [
+          "aaaftcwg",
+          "aaaddixm",
+          "aaadnqip",
+          "aaafetnp",
+          "aaafpihw",
+          "aaaftcym",
+          "aaaftdfa",
+          "aaaftcxg",
+          "aaaettqu",
+          "aaackmca",
+          "aaacecbu",
+          "aaadxxub",
+          "aaafetja",
+          "aaaftcxm",
+          "aaacebyx",
+          "aaaftczk",
+          "aaacecca",
+          "aaaduumz",
+          "aaafetme",
+          "aaaftcwv",
+          "aaaftdcj",
+          "aaaftcwl",
+          "aaafsigi",
+          "aaafeths",
+          "aaaftdci",
+          "aaafetik",
+          "aaaftcxb",
+          "aaacecai",
+          "aaafflbj",
+          "aaafetnd"
+        ],
+        "has_props": {
+          "materials": true,
+          "thermo": true,
+          "xas": true,
+          "grain_boundaries": false,
+          "electronic_structure": true,
+          "bandstructure": true,
+          "dos": true,
+          "magnetism": true,
+          "elasticity": true,
+          "dielectric": false,
+          "piezoelectric": false,
+          "surface_properties": false,
+          "oxi_states": true,
+          "provenance": true,
+          "charge_density": true,
+          "eos": false,
+          "phonon": false,
+          "absorption": false,
+          "insertion_electrodes": false,
+          "substrates": true,
+          "chemenv": true
+        }
+      },
+      "magnetism": {
+        "builder_meta": {
+          "emmet_version": "0.87.0rc6",
+          "pymatgen_version": "2026.5.18",
+          "run_id": "991e960c-2909-4a8b-9156-7fb189f3a4bd",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2026-05-31T03:16:37.525000",
+          "license": null
+        },
+        "nsites": 3,
+        "composition": {
+          "Al": 1.0,
+          "Fe": 2.0
+        },
+        "material_id": "mp-aaacebyx",
+        "last_updated": "2026-05-31T03:16:37.525000",
+        "origins": [
+          {
+            "name": "magnetism",
+            "task_id": "aaaddixm",
+            "last_updated": "2020-05-02T04:57:01.760000"
+          }
+        ],
+        "warnings": [],
+        "ordering": "FM",
+        "is_magnetic": true,
+        "num_magnetic_sites": 2,
+        "magmoms": [0.0, 2.3, 2.3],
+        "total_magnetization": 4.477797,
+        "total_magnetization_normalized_formula_units": 4.477797
+      },
+      "elasticity": {
+        "builder_meta": {
+          "emmet_version": "0.84.6rc5",
+          "pymatgen_version": "2024.11.13",
+          "run_id": "594815f4-e1b1-4ff4-9598-f5e9f2d2cc26",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2025-03-20T19:30:25.855000",
+          "license": null
+        },
+        "material_id": "mp-aaacebyx",
+        "last_updated": "2025-03-20T19:30:25.855000",
+        "origins": [],
+        "warnings": [],
+        "structure": {
+          "@module": "pymatgen.core.structure",
+          "@class": "Structure",
+          "charge": 0.0,
+          "lattice": {
+            "matrix": [
+              [2.07207726, -3.5889436100000003, -0.0],
+              [2.07207726, 3.5889436100000003, -0.0],
+              [-0.0, -0.0, 2.55366861]
+            ],
+            "pbc": [
+              true,
+              true,
+              true
+            ],
+            "a": 4.144154969009839,
+            "b": 4.144154969009839,
+            "c": 2.55366861,
+            "alpha": 90.0,
+            "beta": 90.0,
+            "gamma": 120.00000716822889,
+            "volume": 37.98106279138871
+          },
+          "properties": {},
+          "sites": [
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.0, -0.0, 0.0],
+              "properties": {
+                "magmom": -0.047
+              },
+              "label": "Al",
+              "xyz": [0.0, 0.0, 0.0]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.666667, 0.333333, 0.5],
+              "properties": {
+                "magmom": 2.296
+              },
+              "label": "Fe",
+              "xyz": [2.07207726, -1.1963169292957403, 1.276834305]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.333333, 0.666667, 0.5],
+              "properties": {
+                "magmom": 2.296
+              },
+              "label": "Fe",
+              "xyz": [2.07207726, 1.1963169292957403, 1.276834305]
+            }
+          ]
+        },
+        "elastic_tensor": {
+          "raw": [
+            [287.61274417239883, 119.7618796295813, 37.32833718972758, 2.2204460492503123e-15, 4.3576253716537394e-15, 9.992007221626407e-16],
+            [119.7618796295813, 288.3206622560338, 37.62795820466482, 2.428612866367529e-15, 3.7192471324942744e-15, 1.85523068648719e-15],
+            [37.32833718972758, 37.62795820466482, 366.26297703038546, 1.637578961322106e-15, 2.6784130469081905e-15, 1.5820678100908473e-15],
+            [2.2204460492503123e-15, 2.428612866367529e-15, 1.637578961322106e-15, 13.583727227757064, 0.0, -4.662882308028385e-31],
+            [4.3576253716537394e-15, 3.7192471324942744e-15, 2.6784130469081905e-15, 0.0, 13.588291550407959, -3.999817514987567e-16],
+            [9.992007221626407e-16, 1.85523068648719e-15, 1.5820678100908473e-15, -4.662882308028385e-31, -3.999817514987567e-16, 83.36270332469118]
+          ],
+          "ieee_format": [
+            [288.0, 120.0, 37.0, -0.0, 0.0, -0.0],
+            [120.0, 288.0, 37.0, -0.0, 0.0, -0.0],
+            [37.0, 37.0, 366.0, -0.0, -0.0, -0.0],
+            [-0.0, -0.0, -0.0, 14.0, -0.0, 0.0],
+            [0.0, 0.0, -0.0, -0.0, 14.0, 0.0],
+            [-0.0, -0.0, -0.0, 0.0, 0.0, 84.0]
+          ]
+        },
+        "compliance_tensor": {
+          "raw": [
+            [4.227196381589324, -1.7227543639957692, -0.253835327413158, -3.523835997914523e-16, -8.340498936412198e-16, -7.510867453994857e-18],
+            [-1.7227543639957692, 4.217587458291223, -0.257715506972906, -4.4137919233217264e-16, -5.511261905567996e-16, -6.832188300114726e-17],
+            [-0.253835327413158, -0.257715506972906, 2.782625116195848, -2.478884804633449e-16, -3.965467235243199e-16, -4.403105127488373e-17],
+            [-3.523835997914524e-16, -4.4137919233217264e-16, -2.478884804633449e-16, 73.61749711497403, 2.8267731351156726e-31, 4.305295966818641e-31],
+            [-8.340498936412198e-16, -5.511261905567995e-16, -3.965467235243199e-16, 2.8267731351156726e-31, 73.59276891361498, 3.53104727099132e-16],
+            [-7.510867453994851e-18, -6.832188300114726e-17, -4.403105127488373e-17, 4.305295966818641e-31, 3.531047270991319e-16, 11.995772211285887]
+          ],
+          "ieee_format": [
+            [4.0, -2.0, -0.0, 0.0, -0.0, 0.0],
+            [-2.0, 4.0, -0.0, 0.0, 0.0, 0.0],
+            [-0.0, -0.0, 3.0, 0.0, 0.0, -0.0],
+            [0.0, 0.0, 0.0, 72.0, 0.0, -0.0],
+            [-0.0, 0.0, 0.0, 0.0, 72.0, -0.0],
+            [0.0, 0.0, -0.0, -0.0, -0.0, 12.0]
+          ]
+        },
+        "bulk_modulus": {
+          "voigt": 147.959,
+          "reuss": 147.955,
+          "vrh": 147.957
+        },
+        "shear_modulus": {
+          "voigt": 71.939,
+          "reuss": 28.224,
+          "vrh": 50.081
+        },
+        "sound_velocity": {
+          "transverse": 2874.143576468533,
+          "longitudinal": 5951.40097272629,
+          "snyder_acoustic": 74.54309022521377,
+          "snyder_optical": 0.367459001894953,
+          "snyder_total": 74.91054922710873
+        },
+        "thermal_conductivity": {
+          "clarke": 1.043465745798682,
+          "cahill": 1.199020387676762
+        },
+        "young_modulus": null,
+        "universal_anisotropy": 7.744,
+        "homogeneous_poisson": 0.34800000000000003,
+        "debye_temperature": 412.6682108265617,
+        "fitting_method": "finite_difference",
+        "state": "successful"
+      },
+      "provenance": {
+        "builder_meta": {
+          "emmet_version": "0.84.3rc4",
+          "pymatgen_version": "2024.11.13",
+          "run_id": "59db3533-439c-4ab4-b4b8-ed0df1d0905c",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2024-11-22T01:05:36.804000",
+          "license": null
+        },
+        "material_id": "mp-aaacebyx",
+        "last_updated": "2024-11-22T01:05:36.804000",
+        "origins": [],
+        "warnings": [],
+        "references": [
+          "@article{Jain2013,\nauthor = {Jain, Anubhav and Ong, Shyue Ping and Hautier, Geoffroy and Chen, Wei and Richards, William Davidson and Dacek, Stephen and Cholia, Shreyas and Gunter, Dan and Skinner, David and Ceder, Gerbrand and Persson, Kristin a.},\ndoi = {10.1063/1.4812323},\nissn = {2166532X},\njournal = {APL Materials},\nnumber = {1},\npages = {011002},\ntitle = {{The Materials Project: A materials genome approach to accelerating materials innovation}},\nurl = {http://link.aip.org/link/AMPADS/v1/i1/p011002/s1\\&Agg=doi},\nvolume = {1},\nyear = {2013}\n}\n\n@misc{MaterialsProject,\ntitle = {{Materials Project}},\nurl = {http://www.materialsproject.org}\n}"
+        ],
+        "theoretical": true,
+        "database_IDs": {}
+      },
+      "tasks": {
+        "aaaddixm": {
+          "nsites": 3,
+          "composition": {
+            "Al": 1.0,
+            "Fe": 2.0
+          },
+          "formula_pretty": "AlFe2",
+          "batch_id": "jmunro_static_calculations",
+          "calc_type": "GGA Static",
+          "completed_at": "2019-09-25T19:57:06",
+          "run_type": "GGA",
+          "task_id": "aaaddixm",
+          "task_type": "Static",
+          "meta": {
+            "count": {
+              "total": 15
+            }
+          },
+          "meta_pagination_token": "CKC3UhoOWgxovxig2CXW2cQLEd8iDloMaL8YoNgl1tnECxHf",
+          "input": {
+            "incar": {
+              "ISTART": 1,
+              "PREC": "accurate",
+              "ALGO": "Normal",
+              "ADDGRID": true,
+              "ISPIN": 2,
+              "ICHARG": 0,
+              "NELM": 100,
+              "IBRION": -1,
+              "EDIFF": 0.00015,
+              "NSW": 0,
+              "ISIF": 3,
+              "ENCUT": 520.0,
+              "MAGMOM": [0.6, 5.0, 5.0],
+              "LREAL": "Auto",
+              "ISMEAR": -5,
+              "SIGMA": 0.05,
+              "LWAVE": false,
+              "LCHARG": true,
+              "LVHAR": true,
+              "LORBIT": 11,
+              "LELF": true,
+              "LASPH": true,
+              "LAECHG": true,
+              "KPOINT_BSE": [-1, 0, 0, 0]
+            },
+            "kpoints": {
+              "@module": "pymatgen.io.vasp.inputs",
+              "@class": "Kpoints",
+              "comment": "Kpoints from vasprun.xml",
+              "nkpoints": 0,
+              "generation_style": "Gamma",
+              "kpoints": [
+                [7, 7, 11]
+              ],
+              "usershift": [0.0, 0.0, 0.0],
+              "kpts_weights": null,
+              "coord_type": null,
+              "labels": null,
+              "tet_number": 0,
+              "tet_weight": 0.0,
+              "tet_connections": null
+            },
+            "nkpoints": 48,
+            "potcar_spec": [
+              {
+                "titel": "PAW_PBE Al 04Jan2001",
+                "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                "summary_stats": null
+              },
+              {
+                "titel": "PAW_PBE Fe_pv 06Sep2000",
+                "hash": "5963411539032ec3298fa675a32c5e64",
+                "summary_stats": null
+              }
+            ],
+            "is_hubbard": false,
+            "hubbards": null
+          },
+          "output": {
+            "energy": -21.10963092,
+            "energy_per_atom": -7.0365436400000005,
+            "efermi": 6.94117326,
+            "bandgap": 0.0,
+            "is_metal": true,
+            "structure": {
+              "@module": "pymatgen.core.structure",
+              "@class": "Structure",
+              "charge": 0.0,
+              "lattice": {
+                "matrix": [
+                  [2.067461, -3.580948, 0.0],
+                  [2.067461, 3.580948, 0.0],
+                  [0.0, 0.0, 2.552202]
+                ],
+                "pbc": [
+                  true,
+                  true,
+                  true
+                ],
+                "a": 4.134922437631086,
+                "b": 4.134922437631086,
+                "c": 2.552202,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 120.00000700217224,
+                "volume": 37.79030358178945
+              },
+              "properties": {},
+              "sites": [
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.0, 0.0, 0.0],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [0.0, 0.0, 0.0]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.666667, 0.333333, 0.5],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [2.067461, -1.1936517206319999, 1.276101]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.333333, 0.666667, 0.5],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [2.067461, 1.1936517206319999, 1.276101]
+                }
+              ]
+            }
+          },
+          "outcar": {
+            "is_stopped": false,
+            "total_magnetization": 4.477797,
+            "magnetization": [
+              {
+                "s": -0.015,
+                "p": -0.033,
+                "d": 0.0,
+                "tot": -0.048
+              },
+              {
+                "s": 0.009,
+                "p": 0.004,
+                "d": 2.258,
+                "tot": 2.271
+              },
+              {
+                "s": 0.009,
+                "p": 0.004,
+                "d": 2.258,
+                "tot": 2.271
+              }
+            ]
+          }
+        },
+        "aaaduumz": {
+          "nsites": 3,
+          "composition": {
+            "Al": 1.0,
+            "Fe": 2.0
+          },
+          "formula_pretty": "AlFe2",
+          "batch_id": "jmunro-dos-calculations",
+          "calc_type": "GGA NSCF Uniform",
+          "completed_at": "2019-12-19T20:10:52",
+          "run_type": "GGA",
+          "task_id": "aaaduumz",
+          "task_type": "NSCF Uniform",
+          "meta": {
+            "count": {
+              "total": 15
+            }
+          },
+          "meta_pagination_token": "CNfMTRoOWgxovxi4yUKTBAMLIGQiDloMaL8YuMlCkwQDCyBk",
+          "input": {
+            "incar": {
+              "ISTART": 1,
+              "PREC": "accurate",
+              "ALGO": "Normal",
+              "ADDGRID": true,
+              "ISPIN": 2,
+              "ICHARG": 11,
+              "NELM": 100,
+              "IBRION": -1,
+              "EDIFF": 0.00015,
+              "NSW": 0,
+              "ISIF": 3,
+              "ISYM": 1,
+              "ENCUT": 520.0,
+              "NBANDS": 39,
+              "NEDOS": 2001,
+              "LREAL": "Auto",
+              "ISMEAR": -5,
+              "SIGMA": 0.05,
+              "LWAVE": false,
+              "LCHARG": false,
+              "LVHAR": true,
+              "LORBIT": 11,
+              "LELF": true,
+              "LASPH": true,
+              "LAECHG": true,
+              "KPOINT_BSE": [-1, 0, 0, 0]
+            },
+            "kpoints": {
+              "@module": "pymatgen.io.vasp.inputs",
+              "@class": "Kpoints",
+              "comment": "Kpoints from vasprun.xml",
+              "nkpoints": 0,
+              "generation_style": "Gamma",
+              "kpoints": [
+                [12, 12, 20]
+              ],
+              "usershift": [0.0, 0.0, 0.0],
+              "kpts_weights": null,
+              "coord_type": null,
+              "labels": null,
+              "tet_number": 0,
+              "tet_weight": 0.0,
+              "tet_connections": null
+            },
+            "nkpoints": 209,
+            "potcar_spec": [
+              {
+                "titel": "PAW_PBE Al 04Jan2001",
+                "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                "summary_stats": null
+              },
+              {
+                "titel": "PAW_PBE Fe_pv 06Sep2000",
+                "hash": "5963411539032ec3298fa675a32c5e64",
+                "summary_stats": null
+              }
+            ],
+            "is_hubbard": false,
+            "hubbards": null
+          },
+          "output": {
+            "energy": -21.02396047,
+            "energy_per_atom": -7.007986823333333,
+            "efermi": 6.90029227,
+            "bandgap": 0.0,
+            "is_metal": true,
+            "structure": {
+              "@module": "pymatgen.core.structure",
+              "@class": "Structure",
+              "charge": 0.0,
+              "lattice": {
+                "matrix": [
+                  [2.067461, -3.580948, 0.0],
+                  [2.067461, 3.580948, 0.0],
+                  [0.0, 0.0, 2.552202]
+                ],
+                "pbc": [
+                  true,
+                  true,
+                  true
+                ],
+                "a": 4.134922437631086,
+                "b": 4.134922437631086,
+                "c": 2.552202,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 120.00000700217224,
+                "volume": 37.79030358178945
+              },
+              "properties": {},
+              "sites": [
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.0, 0.0, 0.0],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [0.0, 0.0, 0.0]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.666667, 0.333333, 0.5],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [2.067461, -1.1936517206319999, 1.276101]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.333333, 0.666667, 0.5],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [2.067461, 1.1936517206319999, 1.276101]
+                }
+              ]
+            }
+          },
+          "outcar": {
+            "is_stopped": false,
+            "total_magnetization": 4.4775451,
+            "magnetization": [
+              {
+                "s": -0.015,
+                "p": -0.033,
+                "d": 0.0,
+                "tot": -0.048
+              },
+              {
+                "s": 0.008,
+                "p": 0.004,
+                "d": 2.265,
+                "tot": 2.277
+              },
+              {
+                "s": 0.008,
+                "p": 0.004,
+                "d": 2.265,
+                "tot": 2.277
+              }
+            ]
+          }
+        }
+      },
+      "reference_ids": {
+        "GGA_GGA+U": {
+          "Al": "mp-aaaaaafe",
+          "Fe": "mp-aaaaaaan"
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "Al": "mp-aaaaaafe",
+          "Fe": "mp-aaaaaaan"
+        }
+      },
+      "electronic_dos": {
+        "source": "s3://materialsproject-parsed/core/electronic-structure/total-dos/run_type=GGA/part-00002-7d1131f9-6879-4ece-aa51-92d9f650c04c-c000.zstd.parquet",
+        "checkpoint": 3,
+        "row_group": 35,
+        "identifier": "aaaduumz",
+        "partition": "GGA",
+        "row_sha256": "41127087b26b6eca7fb5988639a038f1806d74394e3f6421b0eb2bf87df119aa",
+        "data": {
+          "identifier": "aaaduumz",
+          "structure": {
+            "@module": "pymatgen.core.structure",
+            "@class": "Structure",
+            "charge": 0.0,
+            "lattice": {
+              "matrix": [
+                [2.067461, -3.580948, 0.0],
+                [2.067461, 3.580948, 0.0],
+                [0.0, 0.0, 2.552202]
+              ],
+              "pbc": [
+                true,
+                true,
+                true
+              ],
+              "a": 4.134922437631086,
+              "b": 4.134922437631086,
+              "c": 2.552202,
+              "alpha": 90.0,
+              "beta": 90.0,
+              "gamma": 120.00000700217224,
+              "volume": 37.79030358178945
+            },
+            "sites": [
+              {
+                "label": "Al",
+                "name": null,
+                "properties": {
+                  "magmom": null,
+                  "charge": null,
+                  "velocities": null,
+                  "selective_dynamics": null,
+                  "coordination_no": null,
+                  "forces": null
+                },
+                "species": [
+                  {
+                    "element": "Al",
+                    "oxidation_state": null,
+                    "spin": null,
+                    "occu": 1.0
+                  }
+                ],
+                "abc": [0.0, 0.0, 0.0],
+                "xyz": [0.0, 0.0, 0.0]
+              },
+              {
+                "label": "Fe",
+                "name": null,
+                "properties": {
+                  "magmom": null,
+                  "charge": null,
+                  "velocities": null,
+                  "selective_dynamics": null,
+                  "coordination_no": null,
+                  "forces": null
+                },
+                "species": [
+                  {
+                    "element": "Fe",
+                    "oxidation_state": null,
+                    "spin": null,
+                    "occu": 1.0
+                  }
+                ],
+                "abc": [0.666667, 0.333333, 0.5],
+                "xyz": [2.067461, -1.1936517206319999, 1.276101]
+              },
+              {
+                "label": "Fe",
+                "name": null,
+                "properties": {
+                  "magmom": null,
+                  "charge": null,
+                  "velocities": null,
+                  "selective_dynamics": null,
+                  "coordination_no": null,
+                  "forces": null
+                },
+                "species": [
+                  {
+                    "element": "Fe",
+                    "oxidation_state": null,
+                    "spin": null,
+                    "occu": 1.0
+                  }
+                ],
+                "abc": [0.333333, 0.666667, 0.5],
+                "xyz": [2.067461, 1.1936517206319999, 1.276101]
+              }
+            ],
+            "properties": {
+              "magmom": null,
+              "charge": null,
+              "velocities": null,
+              "selective_dynamics": null
+            }
+          },
+          "spin_up_densities": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 2.5695, 12.0804, 7.0232, 8.3785, 17.0593, 13.888, 0.8969, 9.2273, 8.6719, 14.9321, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0001, 0.0172, 0.0386, 0.0437, 0.0552, 0.0659, 0.0698, 0.075, 0.0816, 0.0883, 0.0954, 0.1004, 0.1046, 0.1093, 0.1137, 0.1188, 0.1244, 0.1302, 0.1355, 0.1395, 0.1438, 0.1486, 0.1534, 0.1584, 0.1637, 0.169, 0.1745, 0.1801, 0.1859, 0.192, 0.1984, 0.2053, 0.2125, 0.2199, 0.2277, 0.2369, 0.2471, 0.2629, 0.2836, 0.3148, 0.3678, 0.3417, 0.3353, 0.3483, 0.3458, 0.3248, 0.2958, 0.273, 0.2589, 0.2511, 0.2446, 0.2371, 0.231, 0.2244, 0.2202, 0.2163, 0.212, 0.2094, 0.2073, 0.2043, 0.2013, 0.1992, 0.1968, 0.1956, 0.195, 0.1963, 0.2092, 0.2281, 0.2621, 0.2818, 0.2912, 0.3072, 0.3213, 0.3381, 0.358, 0.3907, 0.4459, 0.4572, 0.4612, 0.4657, 0.4693, 0.4756, 0.4857, 0.5016, 0.4976, 0.4986, 0.5019, 0.5138, 0.6039, 0.6733, 0.631, 0.557, 0.4895, 0.4196, 0.4006, 0.3862, 0.3774, 0.3913, 0.4087, 0.4446, 0.505, 0.5542, 0.6121, 0.6807, 0.9564, 1.376, 2.1997, 1.9699, 1.4406, 2.2144, 3.1893, 1.9691, 1.5318, 1.5417, 1.6619, 1.7964, 2.1195, 2.3362, 2.4641, 2.475, 2.5359, 2.2731, 1.6561, 2.1214, 3.2342, 3.2085, 2.4347, 2.8588, 3.562, 3.7161, 4.1974, 3.7012, 3.1667, 3.3335, 3.1787, 3.6419, 2.3089, 1.4052, 1.6223, 1.0933, 0.9189, 0.9255, 0.9991, 1.0301, 1.0458, 1.0801, 1.2452, 1.9784, 3.1191, 4.1784, 4.167, 6.0802, 3.629, 3.0559, 3.1809, 3.9226, 3.5922, 2.3276, 2.2896, 2.3869, 3.0549, 3.3198, 3.4237, 2.8897, 2.6646, 3.1149, 3.0018, 3.1037, 2.5912, 1.8075, 1.466, 0.8603, 0.8545, 0.8161, 0.7882, 0.8018, 0.9563, 1.1784, 1.4819, 2.9639, 2.3084, 1.7474, 1.5189, 1.2295, 1.0141, 0.804, 0.7372, 0.6816, 0.6342, 0.6038, 0.5823, 0.5679, 0.5748, 0.7186, 0.7101, 0.7062, 0.7263, 0.8126, 0.738, 0.6586, 0.5459, 0.503, 0.4796, 0.4594, 0.4392, 0.4202, 0.4099, 0.3892, 0.3688, 0.3522, 0.341, 0.3318, 0.3229, 0.3148, 0.3084, 0.3025, 0.2969, 0.309, 0.282, 0.2788, 0.276, 0.2735, 0.2749, 0.2935, 0.314, 0.3192, 0.3155, 0.3316, 0.3118, 0.3007, 0.2835, 0.2815, 0.2781, 0.2702, 0.2603, 0.3313, 0.339, 0.3573, 0.319, 0.3353, 0.353, 0.4063, 0.4335, 0.4766, 0.4876, 0.4698, 0.5229, 0.5703, 0.6446, 0.6769, 0.7004, 0.7303, 0.7634, 0.782, 0.8138, 0.8042, 0.7928, 0.7645, 0.7292, 0.6889, 0.6463, 0.6141, 0.5886, 0.5645, 0.5253, 0.5098, 0.4938, 0.4839, 0.4792, 0.4824, 0.4855, 0.4904, 0.4899, 0.4999, 0.517, 0.5444, 0.5613, 0.56, 0.5625, 0.5607, 0.5558, 0.5474, 0.5564, 0.5629, 0.5807, 0.5887, 0.5938, 0.5962, 0.6142, 0.6278, 0.6239, 0.6113, 0.6027, 0.5934, 0.5894, 0.5831, 0.5652, 0.5555, 0.549, 0.5475, 0.5704, 0.5473, 0.532, 0.5165, 0.5317, 0.5098, 0.4919, 0.4808, 0.487, 0.5033, 0.479, 0.4732, 0.4735, 0.4802, 0.5038, 0.5252, 0.4988, 0.5063, 0.5181, 0.5372, 0.5643, 0.5995, 0.6003, 0.5879, 0.5708, 0.6411, 0.6017, 0.5924, 0.5789, 0.5991, 0.5914, 0.5979, 0.6243, 0.6408, 0.5232, 0.5183, 0.5152, 0.5176, 0.5116, 0.5082, 0.5488, 0.6505, 0.6682, 0.7132, 0.6491, 0.6159, 0.6001, 0.603, 0.6048, 0.6064, 0.6032, 0.6098, 0.6797, 0.6614, 0.6686, 0.6687, 0.6453, 0.6413, 0.6458, 0.6286, 0.6218, 0.6324, 0.6336, 0.6294, 0.6385, 0.648, 0.6333, 0.6244, 0.6421, 0.6297, 0.6177, 0.5847, 0.5574, 0.5114, 0.4845, 0.477, 0.4741, 0.486, 0.5002, 0.5012, 0.4919, 0.4831, 0.4758, 0.4739, 0.471, 0.4733, 0.4776, 0.4859, 0.498, 0.5001, 0.4989, 0.5009, 0.5253, 0.5121, 0.509, 0.5077, 0.5081, 0.5185, 0.534, 0.5489, 0.5676, 0.588, 0.6057, 0.6203, 0.6632, 0.6781, 0.7132, 0.7109, 0.7293, 0.7552, 0.7869, 0.8643, 0.7746, 0.7365, 0.7024, 0.6897, 0.6919, 0.6834, 0.6817, 0.5983, 0.5756, 0.5777, 0.5691, 0.5519, 0.5134, 0.515, 0.5197, 0.5237, 0.5313, 0.5457, 0.5646, 0.581, 0.5937, 0.5701, 0.5636, 0.5906, 0.5987, 0.6084, 0.629, 0.649, 0.6782, 0.7246, 0.7673, 0.7792, 0.7709, 0.7737, 0.7831, 0.7802, 0.7362, 0.7084, 0.6634, 0.6574, 0.6545, 0.6548, 0.6621, 0.6588, 0.6385, 0.6351, 0.6463, 0.6501, 0.6691, 0.6987, 0.7354, 0.7552, 0.7794, 0.7859, 0.7986, 0.7947, 0.8068, 0.8144, 0.8011, 0.7754, 0.725, 0.7116, 0.7145, 0.6715, 0.6324, 0.6088, 0.579, 0.5651, 0.5659, 0.6056, 0.6353, 0.6441, 0.6591, 0.6855, 0.7152, 0.7575, 0.8068, 0.848, 0.8829, 0.8975, 0.8834, 0.8398, 0.8069, 0.7933, 0.7576, 0.7421, 0.7048, 0.7028, 0.6733, 0.6513, 0.6409, 0.6378, 0.6356, 0.6463, 0.6611, 0.654, 0.6502, 0.647, 0.6689, 0.707, 0.7221, 0.7324, 0.706, 0.7269, 0.7329, 0.7265, 0.7403, 0.7874, 0.7999, 0.8116, 0.8243, 0.8048, 0.7813, 0.7444, 0.7155, 0.6885, 0.6711, 0.6674, 0.6669, 0.6628, 0.6539, 0.6379, 0.6382, 0.6521, 0.6734, 0.6837, 0.6848, 0.6869, 0.6819, 0.6695, 0.6468, 0.6432, 0.6433, 0.6287, 0.6343, 0.6319, 0.6374, 0.6251, 0.5756, 0.5116, 0.5264, 0.6252, 0.6584, 0.6357, 0.6685, 0.6996, 0.7451, 0.7359, 0.7467, 0.7452, 0.7301, 0.731, 0.7404, 0.7718, 0.8166, 0.8879, 0.9183, 0.9155, 0.9241, 0.9428, 0.9667, 0.992, 1.0132, 1.0234, 0.9847, 0.9177, 0.9263, 0.9084, 0.8586, 0.8426, 0.7877, 0.7313, 0.6911, 0.6714, 0.6551, 0.6482, 0.6366, 0.6204, 0.6363, 0.6558, 0.6708, 0.7197, 0.7367, 0.72, 0.7315, 0.7497, 0.7569, 0.772, 0.8138, 0.8408, 0.8553, 0.8638, 0.8763, 0.8934, 0.9009, 0.8949, 0.9011, 0.8919, 0.8937, 0.8718, 0.786, 0.7609, 0.7756, 0.8058, 0.7962, 0.7932, 0.7951, 0.7541, 0.7322, 0.7196, 0.7152, 0.7145, 0.7207, 0.7155, 0.7012, 0.6972, 0.7262, 0.7427, 0.7568, 0.7715, 0.7817, 0.7822, 0.793, 0.7942, 0.7921, 0.8007, 0.7981, 0.7934, 0.7839, 0.7667, 0.7554, 0.7495, 0.741, 0.7355, 0.7384, 0.7435, 0.7389, 0.7479, 0.7988, 0.8281, 0.7839, 0.7551, 0.7373, 0.7285, 0.7357, 0.7348, 0.7393, 0.7347, 0.743, 0.7666, 0.792, 0.8259, 0.8679, 0.9364, 0.9747, 0.9818, 0.9779, 0.9472, 0.8649, 0.814, 0.7654, 0.7236, 0.7262, 0.7404, 0.7537, 0.7636, 0.7836, 0.8066, 0.8247, 0.8243, 0.8325, 0.8212, 0.8271, 0.8404, 0.8733, 0.8802, 0.8926, 0.8796, 0.8959, 0.8976, 0.9343, 0.9695, 1.0007, 1.0178, 1.0581, 1.0744, 1.0159, 0.9809, 0.9501, 0.9155, 0.8815, 0.8621, 0.8512, 0.8441, 0.8406, 0.8256, 0.8629, 0.914, 0.8882, 0.8925, 0.9182, 0.9242, 0.9287, 0.9121, 0.9105, 0.8977, 0.8776, 0.8702, 0.8711, 0.8638, 0.8427, 0.8493, 0.8716, 0.9243, 0.9506, 0.8849, 0.8399, 0.8048, 0.7856, 0.7844, 0.7988, 0.8099, 0.8161, 0.8221, 0.8278, 0.8286, 0.8265, 0.8175, 0.801, 0.7793, 0.7397, 0.7164, 0.7095, 0.7069, 0.6977, 0.7052, 0.7165, 0.7219, 0.7198, 0.726, 0.713, 0.7449, 0.7758, 0.7991, 0.8195, 0.8429, 0.86, 0.8462, 0.8596, 0.8577, 0.8108, 0.7656, 0.7383, 0.7108, 0.6927, 0.6672, 0.6589, 0.6748, 0.6942, 0.7412, 0.7436, 0.7891, 0.8012, 0.8146, 0.8189, 0.8224, 0.8143, 0.7823, 0.769, 0.7487, 0.7405, 0.7396, 0.7499, 0.7748, 0.7987, 0.8139, 0.8321, 0.8772, 0.9298, 0.9333, 0.9363, 0.9071, 0.8616, 0.8735, 0.9217, 0.9737, 0.9998, 1.0017, 0.9924, 0.9899, 0.9862, 0.9796, 0.9603, 0.9395, 0.9065, 0.8964, 0.9178, 0.944, 0.973, 1.0205, 1.0623, 1.0931, 1.102, 1.0701, 1.0334, 1.0033, 0.998, 0.9854, 0.942, 0.939, 0.9792, 0.9693, 0.9845, 0.9755, 0.9737, 0.9763, 0.9827, 1.007, 1.0413, 1.0695, 1.1364, 1.1363, 1.0491, 1.0056, 0.9949, 1.0334, 1.0179, 0.9979, 0.9577, 0.9454, 0.9312, 0.9438, 0.9598, 0.96, 0.9956, 0.9016, 0.8474, 0.8195, 0.8322, 0.8645, 0.9026, 0.9, 0.9089, 0.9167, 0.9261, 0.9536, 0.9753, 1.0626, 1.0105, 1.0021, 0.9497, 0.9169, 0.922, 0.9506, 0.9979, 0.9956, 1.0214, 1.0245, 1.033, 1.007, 1.0005, 0.9964, 0.9592, 0.9596, 0.9538, 0.931, 0.944, 0.9637, 1.1003, 1.0425, 0.996, 0.9482, 0.9184, 0.9017, 0.878, 0.9089, 0.9527, 1.0187, 1.0467, 1.0398, 1.0325, 0.9866, 1.0056, 1.0248, 1.0281, 1.0369, 1.0308, 1.0113, 1.0172, 0.989, 0.8801, 0.8787, 0.8414, 0.8301, 0.8212, 0.8193, 0.8131, 0.7948, 0.7948, 0.7931, 0.8, 0.8256, 0.843, 0.8536, 0.8714, 0.8775, 0.9736, 0.8437, 0.8459, 0.8298, 0.7806, 0.6978, 0.6664, 0.6585, 0.6648, 0.6497, 0.6266, 0.587, 0.572, 0.5672, 0.5455, 0.5121, 0.4749, 0.4625, 0.4564, 0.4602, 0.4749, 0.4885, 0.5013, 0.5039, 0.5006, 0.4982, 0.4977, 0.4989, 0.5013, 0.5002, 0.4929, 0.4835, 0.4714, 0.4692, 0.4436, 0.431, 0.4245, 0.382, 0.3577, 0.3326, 0.3192, 0.3053, 0.2957, 0.2887, 0.2804, 0.2739, 0.2716, 0.285, 0.2735, 0.2617, 0.2501, 0.2407, 0.2331, 0.2251, 0.2099, 0.2002, 0.1934, 0.1878, 0.1945, 0.1761, 0.1599, 0.1387, 0.1143, 0.0995, 0.0652, 0.0498, 0.0407, 0.0348, 0.0293, 0.0243, 0.0198, 0.0157, 0.012, 0.0089, 0.0062, 0.004, 0.0024, 0.0013, 0.0006, 0.0003, 0.0001, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "spin_down_densities": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 30.5825, 15.8802, 15.2831, 7.2787, 19.8867, 14.9551, 14.5524, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0077, 0.036, 0.0402, 0.0516, 0.0635, 0.0692, 0.0735, 0.08, 0.0867, 0.0938, 0.1, 0.1038, 0.1085, 0.1131, 0.1179, 0.1235, 0.1292, 0.135, 0.1391, 0.1433, 0.148, 0.1527, 0.1577, 0.1629, 0.1683, 0.1738, 0.1794, 0.1853, 0.1913, 0.1977, 0.2046, 0.2117, 0.2193, 0.2272, 0.2366, 0.2472, 0.264, 0.2863, 0.3479, 0.3393, 0.3286, 0.3199, 0.3348, 0.3266, 0.3065, 0.2801, 0.259, 0.245, 0.2366, 0.2304, 0.2236, 0.2167, 0.2102, 0.2051, 0.2012, 0.1975, 0.1932, 0.1899, 0.1875, 0.1849, 0.1811, 0.1786, 0.1765, 0.1739, 0.1718, 0.1705, 0.1692, 0.1679, 0.1697, 0.1818, 0.2002, 0.2337, 0.2458, 0.2524, 0.265, 0.2754, 0.2881, 0.3034, 0.3195, 0.3586, 0.3761, 0.3837, 0.3875, 0.3842, 0.3831, 0.3825, 0.3827, 0.386, 0.3859, 0.3831, 0.3806, 0.3811, 0.3822, 0.3844, 0.3861, 0.3876, 0.3897, 0.3922, 0.3972, 0.402, 0.4077, 0.4232, 0.4352, 0.4385, 0.4416, 0.444, 0.4457, 0.4516, 0.478, 0.4031, 0.421, 0.439, 0.4566, 0.4741, 0.4924, 0.5122, 0.5358, 0.5696, 0.6353, 0.6542, 0.672, 0.6956, 0.7313, 0.8034, 1.0999, 0.9435, 0.7906, 0.6914, 0.6866, 0.7075, 0.7268, 0.8036, 1.5062, 2.0207, 2.2605, 1.9571, 1.8576, 1.7156, 1.5418, 1.4094, 1.1918, 1.1003, 1.1058, 1.2048, 1.2733, 1.3942, 1.395, 1.3813, 1.7239, 1.9095, 1.9417, 1.8206, 1.8355, 2.0331, 2.5622, 2.3267, 2.2068, 2.1134, 3.3944, 3.8233, 3.0657, 2.5527, 2.4789, 2.515, 2.7366, 3.3321, 2.8249, 1.7009, 0.7773, 0.7008, 0.7492, 0.8071, 0.7905, 0.7399, 0.7342, 0.7491, 0.7748, 0.8073, 0.8685, 1.0256, 1.5488, 1.2761, 2.1262, 0.8116, 1.1522, 1.3057, 1.358, 1.4994, 1.6455, 2.1369, 2.0924, 2.4683, 2.6581, 3.1576, 3.17, 3.4465, 3.606, 3.2631, 1.7243, 2.1076, 3.2835, 2.656, 2.6455, 2.7166, 1.9723, 2.1426, 2.4379, 2.5401, 2.4365, 2.3385, 1.9445, 1.8515, 1.6856, 1.9536, 2.0438, 1.7759, 2.3421, 2.5437, 2.6315, 2.9597, 2.3342, 1.7654, 1.332, 1.1829, 0.9718, 0.864, 0.8187, 0.8135, 0.8255, 0.8791, 0.9534, 0.7848, 0.636, 0.5919, 0.5107, 0.4785, 0.4549, 0.4383, 0.4218, 0.4033, 0.3817, 0.3748, 0.3684, 0.3639, 0.3786, 0.3621, 0.3906, 0.3546, 0.3584, 0.3663, 0.3868, 0.3477, 0.351, 0.3866, 0.4423, 0.4781, 0.5183, 0.6028, 0.5766, 0.5184, 0.5462, 0.573, 0.6199, 0.626, 0.6444, 0.6723, 0.7198, 0.7465, 0.8134, 0.8625, 0.8796, 0.8738, 0.8535, 0.8111, 0.7537, 0.7164, 0.6888, 0.6874, 0.6819, 0.6749, 0.6582, 0.6503, 0.6404, 0.6276, 0.6162, 0.6129, 0.6199, 0.5884, 0.5762, 0.5724, 0.5709, 0.5697, 0.5706, 0.5702, 0.5899, 0.6321, 0.6417, 0.6484, 0.6451, 0.649, 0.6556, 0.6426, 0.6355, 0.6446, 0.6408, 0.6285, 0.6027, 0.599, 0.5866, 0.581, 0.5641, 0.5476, 0.5307, 0.5202, 0.5156, 0.5121, 0.5081, 0.5327, 0.5488, 0.5598, 0.549, 0.5486, 0.5689, 0.5875, 0.6116, 0.6352, 0.6775, 0.699, 0.6753, 0.6507, 0.6372, 0.6307, 0.6272, 0.5992, 0.6054, 0.6741, 0.7206, 0.78, 0.7101, 0.5919, 0.553, 0.5299, 0.5066, 0.5023, 0.5086, 0.5168, 0.5226, 0.592, 0.6968, 0.6672, 0.6284, 0.6256, 0.6148, 0.5961, 0.599, 0.6091, 0.6148, 0.6164, 0.6722, 0.648, 0.623, 0.6176, 0.6337, 0.67, 0.6826, 0.6651, 0.6522, 0.6664, 0.6704, 0.6637, 0.6533, 0.6404, 0.6282, 0.6239, 0.5869, 0.5822, 0.5636, 0.535, 0.5176, 0.5071, 0.4997, 0.4953, 0.5013, 0.5139, 0.5195, 0.5162, 0.5146, 0.5047, 0.5041, 0.5052, 0.5044, 0.5076, 0.5111, 0.5194, 0.5542, 0.5272, 0.5145, 0.4972, 0.5264, 0.5249, 0.5308, 0.5349, 0.5422, 0.5557, 0.5639, 0.5752, 0.593, 0.6247, 0.6743, 0.7063, 0.7145, 0.743, 0.7479, 0.754, 0.7687, 0.8594, 0.8023, 0.7637, 0.7355, 0.7172, 0.7039, 0.7142, 0.656, 0.6394, 0.6319, 0.6028, 0.5847, 0.5406, 0.5426, 0.5346, 0.5298, 0.535, 0.5468, 0.5547, 0.5655, 0.5761, 0.585, 0.6051, 0.6185, 0.6071, 0.5877, 0.5831, 0.607, 0.6576, 0.6799, 0.7209, 0.7744, 0.8036, 0.8225, 0.8079, 0.7907, 0.7855, 0.7875, 0.7722, 0.7266, 0.7029, 0.6658, 0.6424, 0.6508, 0.6613, 0.6764, 0.6976, 0.6889, 0.6684, 0.6849, 0.6596, 0.669, 0.6863, 0.7127, 0.7412, 0.7626, 0.7746, 0.7652, 0.7767, 0.7952, 0.811, 0.8148, 0.7831, 0.7205, 0.6745, 0.6273, 0.6233, 0.6137, 0.6094, 0.61, 0.6127, 0.6308, 0.6456, 0.6368, 0.6471, 0.6983, 0.7509, 0.8133, 0.8729, 0.8944, 0.8935, 0.8813, 0.8655, 0.8339, 0.7451, 0.7314, 0.7484, 0.7485, 0.7409, 0.7198, 0.7318, 0.6817, 0.6818, 0.6706, 0.6527, 0.655, 0.6591, 0.6613, 0.6708, 0.6665, 0.6659, 0.6888, 0.7093, 0.7198, 0.7333, 0.7658, 0.7869, 0.8303, 0.8374, 0.851, 0.859, 0.8554, 0.81, 0.7722, 0.7453, 0.7218, 0.695, 0.6851, 0.6759, 0.6701, 0.6772, 0.6746, 0.6567, 0.6737, 0.6904, 0.7008, 0.7175, 0.6992, 0.7, 0.6712, 0.6151, 0.5972, 0.6058, 0.6068, 0.5799, 0.569, 0.5501, 0.5126, 0.4878, 0.4975, 0.5111, 0.5248, 0.5981, 0.6038, 0.6437, 0.6894, 0.7495, 0.8003, 0.807, 0.7974, 0.7903, 0.79, 0.7818, 0.7924, 0.8044, 0.822, 0.8544, 0.8876, 0.9262, 0.9332, 1.0331, 1.0465, 1.0679, 1.0185, 0.9833, 0.9649, 0.9574, 0.9332, 0.9076, 0.8763, 0.8789, 0.8291, 0.7525, 0.6885, 0.6648, 0.6511, 0.6434, 0.6338, 0.6328, 0.6583, 0.6981, 0.7229, 0.7392, 0.7494, 0.7464, 0.7367, 0.7267, 0.7315, 0.7376, 0.7438, 0.7634, 0.7892, 0.8233, 0.8499, 0.824, 0.8303, 0.8303, 0.8015, 0.849, 0.8199, 0.808, 0.7973, 0.7781, 0.7534, 0.7481, 0.7377, 0.7361, 0.7498, 0.7479, 0.7425, 0.7262, 0.7205, 0.7051, 0.6941, 0.7147, 0.7437, 0.7611, 0.7669, 0.7823, 0.7858, 0.8052, 0.8091, 0.8384, 0.8269, 0.8077, 0.8071, 0.7741, 0.7366, 0.71, 0.6912, 0.7033, 0.7291, 0.7427, 0.7769, 0.7998, 0.8086, 0.8115, 0.8258, 0.8467, 0.8283, 0.818, 0.7831, 0.7383, 0.7109, 0.7138, 0.6999, 0.7156, 0.7335, 0.7558, 0.7924, 0.8219, 0.8544, 0.8994, 0.9274, 0.9441, 0.976, 0.9719, 0.9486, 0.8861, 0.8372, 0.8036, 0.7858, 0.7641, 0.7517, 0.7577, 0.768, 0.7744, 0.8084, 0.8124, 0.811, 0.8027, 0.798, 0.7958, 0.8041, 0.7984, 0.8192, 0.8022, 0.8122, 0.8452, 0.8836, 0.9051, 0.9399, 0.9717, 1.0155, 1.0419, 1.0456, 1.0266, 1.0099, 0.9834, 0.9459, 0.9075, 0.88, 0.8606, 0.85, 0.8481, 0.8529, 0.8856, 0.88, 0.8415, 0.847, 0.9197, 0.9682, 0.9573, 0.9594, 0.9594, 0.963, 0.9422, 0.891, 0.8765, 0.8756, 0.8574, 0.844, 0.8511, 0.8449, 0.8415, 0.8342, 0.8643, 0.8566, 0.8294, 0.8109, 0.813, 0.7975, 0.7926, 0.7996, 0.8077, 0.8054, 0.8123, 0.8211, 0.8274, 0.7743, 0.7394, 0.7019, 0.6767, 0.6788, 0.6826, 0.6906, 0.692, 0.6936, 0.7003, 0.7174, 0.7366, 0.761, 0.7897, 0.822, 0.8551, 0.9211, 0.9011, 0.8472, 0.8111, 0.7725, 0.7299, 0.7199, 0.7077, 0.6835, 0.6762, 0.6522, 0.6629, 0.6736, 0.6868, 0.69, 0.7023, 0.7395, 0.7989, 0.8255, 0.8215, 0.8132, 0.8137, 0.8138, 0.8253, 0.8208, 0.8231, 0.8484, 0.883, 0.868, 0.852, 0.8264, 0.8137, 0.817, 0.8244, 0.8252, 0.7931, 0.8021, 0.8513, 0.8441, 0.876, 0.9249, 0.9517, 0.961, 0.9745, 1.007, 1.0395, 1.0379, 1.0216, 0.9867, 0.9592, 0.9437, 0.9484, 0.9731, 0.9786, 0.9961, 1.0451, 1.0114, 0.9643, 0.9381, 0.9417, 0.9503, 0.9574, 0.9666, 0.9813, 0.9906, 1.0074, 1.0197, 1.0422, 1.021, 0.977, 0.9654, 0.9709, 0.9943, 0.9987, 1.0084, 1.0426, 1.0541, 1.0471, 1.03, 1.0343, 1.0832, 1.0949, 1.075, 1.0427, 1.007, 0.9644, 0.9537, 0.9759, 0.9578, 0.9049, 0.8587, 0.8593, 0.8673, 0.8775, 0.8789, 0.8964, 0.9202, 0.9446, 0.9356, 0.9347, 0.9193, 0.9407, 1.0372, 1.0527, 1.0373, 1.0359, 1.0309, 1.0237, 1.0119, 0.9714, 0.9795, 0.9721, 0.9529, 0.9293, 0.929, 0.9425, 0.9729, 0.9503, 0.9591, 1.0047, 1.0072, 1.0082, 1.0222, 1.049, 1.0906, 1.057, 0.9759, 0.8663, 0.7961, 0.7926, 0.8551, 0.9709, 0.9972, 1.0265, 1.0369, 1.0599, 0.9989, 1.0441, 1.045, 1.0311, 1.0194, 1.0216, 1.0322, 1.0311, 1.0246, 0.9926, 0.963, 0.9285, 0.8937, 0.8928, 0.85, 0.8128, 0.7979, 0.7905, 0.7744, 0.7689, 0.7855, 0.7956, 0.8159, 0.8604, 0.9154, 0.9173, 0.936, 0.9187, 0.8729, 0.8062, 0.7758, 0.7657, 0.7325, 0.6825, 0.6426, 0.6047, 0.5743, 0.5409, 0.5115, 0.4886, 0.4821, 0.5203, 0.5452, 0.5159, 0.5029, 0.4917, 0.4991, 0.5, 0.5051, 0.5191, 0.5306, 0.5393, 0.5547, 0.6075, 0.5012, 0.4868, 0.4751, 0.4653, 0.4226, 0.393, 0.3774, 0.3625, 0.3486, 0.3381, 0.3303, 0.3156, 0.3015, 0.2936, 0.2853, 0.2773, 0.2756, 0.274, 0.274, 0.2721, 0.2717, 0.2733, 0.2752, 0.2749, 0.2607, 0.2361, 0.2245, 0.223, 0.187, 0.1686, 0.1364, 0.1127, 0.0934, 0.0762, 0.0615, 0.0499, 0.0415, 0.0349, 0.0291, 0.0232, 0.0179, 0.0132, 0.0092, 0.0059, 0.0032, 0.0013, 0.0004, 0.0001, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "energies": [-52.5111, -52.457, -52.4028, -52.3486, -52.2945, -52.2403, -52.1861, -52.132, -52.0778, -52.0236, -51.9695, -51.9153, -51.8612, -51.807, -51.7528, -51.6987, -51.6445, -51.5903, -51.5362, -51.482, -51.4278, -51.3737, -51.3195, -51.2653, -51.2112, -51.157, -51.1028, -51.0487, -50.9945, -50.9404, -50.8862, -50.832, -50.7779, -50.7237, -50.6695, -50.6154, -50.5612, -50.507, -50.4529, -50.3987, -50.3445, -50.2904, -50.2362, -50.182, -50.1279, -50.0737, -50.0196, -49.9654, -49.9112, -49.8571, -49.8029, -49.7487, -49.6946, -49.6404, -49.5862, -49.5321, -49.4779, -49.4237, -49.3696, -49.3154, -49.2612, -49.2071, -49.1529, -49.0988, -49.0446, -48.9904, -48.9363, -48.8821, -48.8279, -48.7738, -48.7196, -48.6654, -48.6113, -48.5571, -48.5029, -48.4488, -48.3946, -48.3405, -48.2863, -48.2321, -48.178, -48.1238, -48.0696, -48.0155, -47.9613, -47.9071, -47.853, -47.7988, -47.7446, -47.6905, -47.6363, -47.5821, -47.528, -47.4738, -47.4197, -47.3655, -47.3113, -47.2572, -47.203, -47.1488, -47.0947, -47.0405, -46.9863, -46.9322, -46.878, -46.8238, -46.7697, -46.7155, -46.6613, -46.6072, -46.553, -46.4989, -46.4447, -46.3905, -46.3364, -46.2822, -46.228, -46.1739, -46.1197, -46.0655, -46.0114, -45.9572, -45.903, -45.8489, -45.7947, -45.7405, -45.6864, -45.6322, -45.5781, -45.5239, -45.4697, -45.4156, -45.3614, -45.3072, -45.2531, -45.1989, -45.1447, -45.0906, -45.0364, -44.9822, -44.9281, -44.8739, -44.8197, -44.7656, -44.7114, -44.6573, -44.6031, -44.5489, -44.4948, -44.4406, -44.3864, -44.3323, -44.2781, -44.2239, -44.1698, -44.1156, -44.0614, -44.0073, -43.9531, -43.899, -43.8448, -43.7906, -43.7365, -43.6823, -43.6281, -43.574, -43.5198, -43.4656, -43.4115, -43.3573, -43.3031, -43.249, -43.1948, -43.1406, -43.0865, -43.0323, -42.9782, -42.924, -42.8698, -42.8157, -42.7615, -42.7073, -42.6532, -42.599, -42.5448, -42.4907, -42.4365, -42.3823, -42.3282, -42.274, -42.2198, -42.1657, -42.1115, -42.0574, -42.0032, -41.949, -41.8949, -41.8407, -41.7865, -41.7324, -41.6782, -41.624, -41.5699, -41.5157, -41.4615, -41.4074, -41.3532, -41.299, -41.2449, -41.1907, -41.1366, -41.0824, -41.0282, -40.9741, -40.9199, -40.8657, -40.8116, -40.7574, -40.7032, -40.6491, -40.5949, -40.5407, -40.4866, -40.4324, -40.3783, -40.3241, -40.2699, -40.2158, -40.1616, -40.1074, -40.0533, -39.9991, -39.9449, -39.8908, -39.8366, -39.7824, -39.7283, -39.6741, -39.6199, -39.5658, -39.5116, -39.4575, -39.4033, -39.3491, -39.295, -39.2408, -39.1866, -39.1325, -39.0783, -39.0241, -38.97, -38.9158, -38.8616, -38.8075, -38.7533, -38.6991, -38.645, -38.5908, -38.5367, -38.4825, -38.4283, -38.3742, -38.32, -38.2658, -38.2117, -38.1575, -38.1033, -38.0492, -37.995, -37.9408, -37.8867, -37.8325, -37.7783, -37.7242, -37.67, -37.6159, -37.5617, -37.5075, -37.4534, -37.3992, -37.345, -37.2909, -37.2367, -37.1825, -37.1284, -37.0742, -37.02, -36.9659, -36.9117, -36.8576, -36.8034, -36.7492, -36.6951, -36.6409, -36.5867, -36.5326, -36.4784, -36.4242, -36.3701, -36.3159, -36.2617, -36.2076, -36.1534, -36.0992, -36.0451, -35.9909, -35.9368, -35.8826, -35.8284, -35.7743, -35.7201, -35.6659, -35.6118, -35.5576, -35.5034, -35.4493, -35.3951, -35.3409, -35.2868, -35.2326, -35.1784, -35.1243, -35.0701, -35.016, -34.9618, -34.9076, -34.8535, -34.7993, -34.7451, -34.691, -34.6368, -34.5826, -34.5285, -34.4743, -34.4201, -34.366, -34.3118, -34.2576, -34.2035, -34.1493, -34.0952, -34.041, -33.9868, -33.9327, -33.8785, -33.8243, -33.7702, -33.716, -33.6618, -33.6077, -33.5535, -33.4993, -33.4452, -33.391, -33.3369, -33.2827, -33.2285, -33.1744, -33.1202, -33.066, -33.0119, -32.9577, -32.9035, -32.8494, -32.7952, -32.741, -32.6869, -32.6327, -32.5785, -32.5244, -32.4702, -32.4161, -32.3619, -32.3077, -32.2536, -32.1994, -32.1452, -32.0911, -32.0369, -31.9827, -31.9286, -31.8744, -31.8202, -31.7661, -31.7119, -31.6577, -31.6036, -31.5494, -31.4953, -31.4411, -31.3869, -31.3328, -31.2786, -31.2244, -31.1703, -31.1161, -31.0619, -31.0078, -30.9536, -30.8994, -30.8453, -30.7911, -30.7369, -30.6828, -30.6286, -30.5745, -30.5203, -30.4661, -30.412, -30.3578, -30.3036, -30.2495, -30.1953, -30.1411, -30.087, -30.0328, -29.9786, -29.9245, -29.8703, -29.8161, -29.762, -29.7078, -29.6537, -29.5995, -29.5453, -29.4912, -29.437, -29.3828, -29.3287, -29.2745, -29.2203, -29.1662, -29.112, -29.0578, -29.0037, -28.9495, -28.8954, -28.8412, -28.787, -28.7329, -28.6787, -28.6245, -28.5704, -28.5162, -28.462, -28.4079, -28.3537, -28.2995, -28.2454, -28.1912, -28.137, -28.0829, -28.0287, -27.9746, -27.9204, -27.8662, -27.8121, -27.7579, -27.7037, -27.6496, -27.5954, -27.5412, -27.4871, -27.4329, -27.3787, -27.3246, -27.2704, -27.2162, -27.1621, -27.1079, -27.0538, -26.9996, -26.9454, -26.8913, -26.8371, -26.7829, -26.7288, -26.6746, -26.6204, -26.5663, -26.5121, -26.4579, -26.4038, -26.3496, -26.2954, -26.2413, -26.1871, -26.133, -26.0788, -26.0246, -25.9705, -25.9163, -25.8621, -25.808, -25.7538, -25.6996, -25.6455, -25.5913, -25.5371, -25.483, -25.4288, -25.3747, -25.3205, -25.2663, -25.2122, -25.158, -25.1038, -25.0497, -24.9955, -24.9413, -24.8872, -24.833, -24.7788, -24.7247, -24.6705, -24.6163, -24.5622, -24.508, -24.4539, -24.3997, -24.3455, -24.2914, -24.2372, -24.183, -24.1289, -24.0747, -24.0205, -23.9664, -23.9122, -23.858, -23.8039, -23.7497, -23.6955, -23.6414, -23.5872, -23.5331, -23.4789, -23.4247, -23.3706, -23.3164, -23.2622, -23.2081, -23.1539, -23.0997, -23.0456, -22.9914, -22.9372, -22.8831, -22.8289, -22.7747, -22.7206, -22.6664, -22.6123, -22.5581, -22.5039, -22.4498, -22.3956, -22.3414, -22.2873, -22.2331, -22.1789, -22.1248, -22.0706, -22.0164, -21.9623, -21.9081, -21.854, -21.7998, -21.7456, -21.6915, -21.6373, -21.5831, -21.529, -21.4748, -21.4206, -21.3665, -21.3123, -21.2581, -21.204, -21.1498, -21.0956, -21.0415, -20.9873, -20.9332, -20.879, -20.8248, -20.7707, -20.7165, -20.6623, -20.6082, -20.554, -20.4998, -20.4457, -20.3915, -20.3373, -20.2832, -20.229, -20.1748, -20.1207, -20.0665, -20.0124, -19.9582, -19.904, -19.8499, -19.7957, -19.7415, -19.6874, -19.6332, -19.579, -19.5249, -19.4707, -19.4165, -19.3624, -19.3082, -19.254, -19.1999, -19.1457, -19.0916, -19.0374, -18.9832, -18.9291, -18.8749, -18.8207, -18.7666, -18.7124, -18.6582, -18.6041, -18.5499, -18.4957, -18.4416, -18.3874, -18.3333, -18.2791, -18.2249, -18.1708, -18.1166, -18.0624, -18.0083, -17.9541, -17.8999, -17.8458, -17.7916, -17.7374, -17.6833, -17.6291, -17.5749, -17.5208, -17.4666, -17.4125, -17.3583, -17.3041, -17.25, -17.1958, -17.1416, -17.0875, -17.0333, -16.9791, -16.925, -16.8708, -16.8166, -16.7625, -16.7083, -16.6541, -16.6, -16.5458, -16.4917, -16.4375, -16.3833, -16.3292, -16.275, -16.2208, -16.1667, -16.1125, -16.0583, -16.0042, -15.95, -15.8958, -15.8417, -15.7875, -15.7333, -15.6792, -15.625, -15.5709, -15.5167, -15.4625, -15.4084, -15.3542, -15.3, -15.2459, -15.1917, -15.1375, -15.0834, -15.0292, -14.975, -14.9209, -14.8667, -14.8126, -14.7584, -14.7042, -14.6501, -14.5959, -14.5417, -14.4876, -14.4334, -14.3792, -14.3251, -14.2709, -14.2167, -14.1626, -14.1084, -14.0542, -14.0001, -13.9459, -13.8918, -13.8376, -13.7834, -13.7293, -13.6751, -13.6209, -13.5668, -13.5126, -13.4584, -13.4043, -13.3501, -13.2959, -13.2418, -13.1876, -13.1334, -13.0793, -13.0251, -12.971, -12.9168, -12.8626, -12.8085, -12.7543, -12.7001, -12.646, -12.5918, -12.5376, -12.4835, -12.4293, -12.3751, -12.321, -12.2668, -12.2126, -12.1585, -12.1043, -12.0502, -11.996, -11.9418, -11.8877, -11.8335, -11.7793, -11.7252, -11.671, -11.6168, -11.5627, -11.5085, -11.4543, -11.4002, -11.346, -11.2918, -11.2377, -11.1835, -11.1294, -11.0752, -11.021, -10.9669, -10.9127, -10.8585, -10.8044, -10.7502, -10.696, -10.6419, -10.5877, -10.5335, -10.4794, -10.4252, -10.3711, -10.3169, -10.2627, -10.2086, -10.1544, -10.1002, -10.0461, -9.9919, -9.9377, -9.8836, -9.8294, -9.7752, -9.7211, -9.6669, -9.6127, -9.5586, -9.5044, -9.4503, -9.3961, -9.3419, -9.2878, -9.2336, -9.1794, -9.1253, -9.0711, -9.0169, -8.9628, -8.9086, -8.8544, -8.8003, -8.7461, -8.6919, -8.6378, -8.5836, -8.5295, -8.4753, -8.4211, -8.367, -8.3128, -8.2586, -8.2045, -8.1503, -8.0961, -8.042, -7.9878, -7.9336, -7.8795, -7.8253, -7.7711, -7.717, -7.6628, -7.6087, -7.5545, -7.5003, -7.4462, -7.392, -7.3378, -7.2837, -7.2295, -7.1753, -7.1212, -7.067, -7.0128, -6.9587, -6.9045, -6.8504, -6.7962, -6.742, -6.6879, -6.6337, -6.5795, -6.5254, -6.4712, -6.417, -6.3629, -6.3087, -6.2545, -6.2004, -6.1462, -6.092, -6.0379, -5.9837, -5.9296, -5.8754, -5.8212, -5.7671, -5.7129, -5.6587, -5.6046, -5.5504, -5.4962, -5.4421, -5.3879, -5.3337, -5.2796, -5.2254, -5.1712, -5.1171, -5.0629, -5.0088, -4.9546, -4.9004, -4.8463, -4.7921, -4.7379, -4.6838, -4.6296, -4.5754, -4.5213, -4.4671, -4.4129, -4.3588, -4.3046, -4.2504, -4.1963, -4.1421, -4.088, -4.0338, -3.9796, -3.9255, -3.8713, -3.8171, -3.763, -3.7088, -3.6546, -3.6005, -3.5463, -3.4921, -3.438, -3.3838, -3.3297, -3.2755, -3.2213, -3.1672, -3.113, -3.0588, -3.0047, -2.9505, -2.8963, -2.8422, -2.788, -2.7338, -2.6797, -2.6255, -2.5713, -2.5172, -2.463, -2.4089, -2.3547, -2.3005, -2.2464, -2.1922, -2.138, -2.0839, -2.0297, -1.9755, -1.9214, -1.8672, -1.813, -1.7589, -1.7047, -1.6505, -1.5964, -1.5422, -1.4881, -1.4339, -1.3797, -1.3256, -1.2714, -1.2172, -1.1631, -1.1089, -1.0547, -1.0006, -0.9464, -0.8922, -0.8381, -0.7839, -0.7297, -0.6756, -0.6214, -0.5673, -0.5131, -0.4589, -0.4048, -0.3506, -0.2964, -0.2423, -0.1881, -0.1339, -0.0798, -0.0256, 0.0286, 0.0827, 0.1369, 0.191, 0.2452, 0.2994, 0.3535, 0.4077, 0.4619, 0.516, 0.5702, 0.6244, 0.6785, 0.7327, 0.7869, 0.841, 0.8952, 0.9494, 1.0035, 1.0577, 1.1118, 1.166, 1.2202, 1.2743, 1.3285, 1.3827, 1.4368, 1.491, 1.5452, 1.5993, 1.6535, 1.7077, 1.7618, 1.816, 1.8702, 1.9243, 1.9785, 2.0326, 2.0868, 2.141, 2.1951, 2.2493, 2.3035, 2.3576, 2.4118, 2.466, 2.5201, 2.5743, 2.6285, 2.6826, 2.7368, 2.791, 2.8451, 2.8993, 2.9534, 3.0076, 3.0618, 3.1159, 3.1701, 3.2243, 3.2784, 3.3326, 3.3868, 3.4409, 3.4951, 3.5493, 3.6034, 3.6576, 3.7117, 3.7659, 3.8201, 3.8742, 3.9284, 3.9826, 4.0367, 4.0909, 4.1451, 4.1992, 4.2534, 4.3076, 4.3617, 4.4159, 4.4701, 4.5242, 4.5784, 4.6325, 4.6867, 4.7409, 4.795, 4.8492, 4.9034, 4.9575, 5.0117, 5.0659, 5.12, 5.1742, 5.2284, 5.2825, 5.3367, 5.3909, 5.445, 5.4992, 5.5533, 5.6075, 5.6617, 5.7158, 5.77, 5.8242, 5.8783, 5.9325, 5.9867, 6.0408, 6.095, 6.1492, 6.2033, 6.2575, 6.3117, 6.3658, 6.42, 6.4741, 6.5283, 6.5825, 6.6366, 6.6908, 6.745, 6.7991, 6.8533, 6.9075, 6.9616, 7.0158, 7.07, 7.1241, 7.1783, 7.2325, 7.2866, 7.3408, 7.3949, 7.4491, 7.5033, 7.5574, 7.6116, 7.6658, 7.7199, 7.7741, 7.8283, 7.8824, 7.9366, 7.9908, 8.0449, 8.0991, 8.1532, 8.2074, 8.2616, 8.3157, 8.3699, 8.4241, 8.4782, 8.5324, 8.5866, 8.6407, 8.6949, 8.7491, 8.8032, 8.8574, 8.9116, 8.9657, 9.0199, 9.074, 9.1282, 9.1824, 9.2365, 9.2907, 9.3449, 9.399, 9.4532, 9.5074, 9.5615, 9.6157, 9.6699, 9.724, 9.7782, 9.8324, 9.8865, 9.9407, 9.9948, 10.049, 10.1032, 10.1573, 10.2115, 10.2657, 10.3198, 10.374, 10.4282, 10.4823, 10.5365, 10.5907, 10.6448, 10.699, 10.7532, 10.8073, 10.8615, 10.9156, 10.9698, 11.024, 11.0781, 11.1323, 11.1865, 11.2406, 11.2948, 11.349, 11.4031, 11.4573, 11.5115, 11.5656, 11.6198, 11.6739, 11.7281, 11.7823, 11.8364, 11.8906, 11.9448, 11.9989, 12.0531, 12.1073, 12.1614, 12.2156, 12.2698, 12.3239, 12.3781, 12.4323, 12.4864, 12.5406, 12.5947, 12.6489, 12.7031, 12.7572, 12.8114, 12.8656, 12.9197, 12.9739, 13.0281, 13.0822, 13.1364, 13.1906, 13.2447, 13.2989, 13.3531, 13.4072, 13.4614, 13.5155, 13.5697, 13.6239, 13.678, 13.7322, 13.7864, 13.8405, 13.8947, 13.9489, 14.003, 14.0572, 14.1114, 14.1655, 14.2197, 14.2739, 14.328, 14.3822, 14.4363, 14.4905, 14.5447, 14.5988, 14.653, 14.7072, 14.7613, 14.8155, 14.8697, 14.9238, 14.978, 15.0322, 15.0863, 15.1405, 15.1946, 15.2488, 15.303, 15.3571, 15.4113, 15.4655, 15.5196, 15.5738, 15.628, 15.6821, 15.7363, 15.7905, 15.8446, 15.8988, 15.953, 16.0071, 16.0613, 16.1154, 16.1696, 16.2238, 16.2779, 16.3321, 16.3863, 16.4404, 16.4946, 16.5488, 16.6029, 16.6571, 16.7113, 16.7654, 16.8196, 16.8738, 16.9279, 16.9821, 17.0362, 17.0904, 17.1446, 17.1987, 17.2529, 17.3071, 17.3612, 17.4154, 17.4696, 17.5237, 17.5779, 17.6321, 17.6862, 17.7404, 17.7946, 17.8487, 17.9029, 17.957, 18.0112, 18.0654, 18.1195, 18.1737, 18.2279, 18.282, 18.3362, 18.3904, 18.4445, 18.4987, 18.5529, 18.607, 18.6612, 18.7153, 18.7695, 18.8237, 18.8778, 18.932, 18.9862, 19.0403, 19.0945, 19.1487, 19.2028, 19.257, 19.3112, 19.3653, 19.4195, 19.4737, 19.5278, 19.582, 19.6361, 19.6903, 19.7445, 19.7986, 19.8528, 19.907, 19.9611, 20.0153, 20.0695, 20.1236, 20.1778, 20.232, 20.2861, 20.3403, 20.3945, 20.4486, 20.5028, 20.5569, 20.6111, 20.6653, 20.7194, 20.7736, 20.8278, 20.8819, 20.9361, 20.9903, 21.0444, 21.0986, 21.1528, 21.2069, 21.2611, 21.3153, 21.3694, 21.4236, 21.4777, 21.5319, 21.5861, 21.6402, 21.6944, 21.7486, 21.8027, 21.8569, 21.9111, 21.9652, 22.0194, 22.0736, 22.1277, 22.1819, 22.2361, 22.2902, 22.3444, 22.3985, 22.4527, 22.5069, 22.561, 22.6152, 22.6694, 22.7235, 22.7777, 22.8319, 22.886, 22.9402, 22.9944, 23.0485, 23.1027, 23.1568, 23.211, 23.2652, 23.3193, 23.3735, 23.4277, 23.4818, 23.536, 23.5902, 23.6443, 23.6985, 23.7527, 23.8068, 23.861, 23.9152, 23.9693, 24.0235, 24.0776, 24.1318, 24.186, 24.2401, 24.2943, 24.3485, 24.4026, 24.4568, 24.511, 24.5651, 24.6193, 24.6735, 24.7276, 24.7818, 24.836, 24.8901, 24.9443, 24.9984, 25.0526, 25.1068, 25.1609, 25.2151, 25.2693, 25.3234, 25.3776, 25.4318, 25.4859, 25.5401, 25.5943, 25.6484, 25.7026, 25.7568, 25.8109, 25.8651, 25.9192, 25.9734, 26.0276, 26.0817, 26.1359, 26.1901, 26.2442, 26.2984, 26.3526, 26.4067, 26.4609, 26.5151, 26.5692, 26.6234, 26.6775, 26.7317, 26.7859, 26.84, 26.8942, 26.9484, 27.0025, 27.0567, 27.1109, 27.165, 27.2192, 27.2734, 27.3275, 27.3817, 27.4359, 27.49, 27.5442, 27.5983, 27.6525, 27.7067, 27.7608, 27.815, 27.8692, 27.9233, 27.9775, 28.0317, 28.0858, 28.14, 28.1942, 28.2483, 28.3025, 28.3567, 28.4108, 28.465, 28.5191, 28.5733, 28.6275, 28.6816, 28.7358, 28.79, 28.8441, 28.8983, 28.9525, 29.0066, 29.0608, 29.115, 29.1691, 29.2233, 29.2775, 29.3316, 29.3858, 29.4399, 29.4941, 29.5483, 29.6024, 29.6566, 29.7108, 29.7649, 29.8191, 29.8733, 29.9274, 29.9816, 30.0358, 30.0899, 30.1441, 30.1982, 30.2524, 30.3066, 30.3607, 30.4149, 30.4691, 30.5232, 30.5774, 30.6316, 30.6857, 30.7399, 30.7941, 30.8482, 30.9024, 30.9566, 31.0107, 31.0649, 31.119, 31.1732, 31.2274, 31.2815, 31.3357, 31.3899, 31.444, 31.4982, 31.5524, 31.6065, 31.6607, 31.7149, 31.769, 31.8232, 31.8774, 31.9315, 31.9857, 32.0398, 32.094, 32.1482, 32.2023, 32.2565, 32.3107, 32.3648, 32.419, 32.4732, 32.5273, 32.5815, 32.6357, 32.6898, 32.744, 32.7982, 32.8523, 32.9065, 32.9606, 33.0148, 33.069, 33.1231, 33.1773, 33.2315, 33.2856, 33.3398, 33.394, 33.4481, 33.5023, 33.5565, 33.6106, 33.6648, 33.7189, 33.7731, 33.8273, 33.8814, 33.9356, 33.9898, 34.0439, 34.0981, 34.1523, 34.2064, 34.2606, 34.3148, 34.3689, 34.4231, 34.4773, 34.5314, 34.5856, 34.6397, 34.6939, 34.7481, 34.8022, 34.8564, 34.9106, 34.9647, 35.0189, 35.0731, 35.1272, 35.1814, 35.2356, 35.2897, 35.3439, 35.3981, 35.4522, 35.5064, 35.5605, 35.6147, 35.6689, 35.723, 35.7772, 35.8314, 35.8855, 35.9397, 35.9939, 36.048, 36.1022, 36.1564, 36.2105, 36.2647, 36.3189, 36.373, 36.4272, 36.4813, 36.5355, 36.5897, 36.6438, 36.698, 36.7522, 36.8063, 36.8605, 36.9147, 36.9688, 37.023, 37.0772, 37.1313, 37.1855, 37.2396, 37.2938, 37.348, 37.4021, 37.4563, 37.5105, 37.5646, 37.6188, 37.673, 37.7271, 37.7813, 37.8355, 37.8896, 37.9438, 37.998, 38.0521, 38.1063, 38.1604, 38.2146, 38.2688, 38.3229, 38.3771, 38.4313, 38.4854, 38.5396, 38.5938, 38.6479, 38.7021, 38.7563, 38.8104, 38.8646, 38.9188, 38.9729, 39.0271, 39.0812, 39.1354, 39.1896, 39.2437, 39.2979, 39.3521, 39.4062, 39.4604, 39.5146, 39.5687, 39.6229, 39.6771, 39.7312, 39.7854, 39.8396, 39.8937, 39.9479, 40.002, 40.0562, 40.1104, 40.1645, 40.2187, 40.2729, 40.327, 40.3812, 40.4354, 40.4895, 40.5437, 40.5979, 40.652, 40.7062, 40.7604, 40.8145, 40.8687, 40.9228, 40.977, 41.0312, 41.0853, 41.1395, 41.1937, 41.2478, 41.302, 41.3562, 41.4103, 41.4645, 41.5187, 41.5728, 41.627, 41.6811, 41.7353, 41.7895, 41.8436, 41.8978, 41.952, 42.0061, 42.0603, 42.1145, 42.1686, 42.2228, 42.277, 42.3311, 42.3853, 42.4395, 42.4936, 42.5478, 42.6019, 42.6561, 42.7103, 42.7644, 42.8186, 42.8728, 42.9269, 42.9811, 43.0353, 43.0894, 43.1436, 43.1978, 43.2519, 43.3061, 43.3603, 43.4144, 43.4686, 43.5227, 43.5769, 43.6311, 43.6852, 43.7394, 43.7936, 43.8477, 43.9019, 43.9561, 44.0102, 44.0644, 44.1186, 44.1727, 44.2269, 44.2811, 44.3352, 44.3894, 44.4435, 44.4977, 44.5519, 44.606, 44.6602, 44.7144, 44.7685, 44.8227, 44.8769, 44.931, 44.9852, 45.0394, 45.0935, 45.1477, 45.2018, 45.256, 45.3102, 45.3643, 45.4185, 45.4727, 45.5268, 45.581, 45.6352, 45.6893, 45.7435, 45.7977, 45.8518, 45.906, 45.9602, 46.0143, 46.0685, 46.1226, 46.1768, 46.231, 46.2851, 46.3393, 46.3935, 46.4476, 46.5018, 46.556, 46.6101, 46.6643, 46.7185, 46.7726, 46.8268, 46.881, 46.9351, 46.9893, 47.0434, 47.0976, 47.1518, 47.2059, 47.2601, 47.3143, 47.3684, 47.4226, 47.4768, 47.5309, 47.5851, 47.6393, 47.6934, 47.7476, 47.8018, 47.8559, 47.9101, 47.9642, 48.0184, 48.0726, 48.1267, 48.1809, 48.2351, 48.2892, 48.3434, 48.3976, 48.4517, 48.5059, 48.5601, 48.6142, 48.6684, 48.7225, 48.7767, 48.8309, 48.885, 48.9392, 48.9934, 49.0475, 49.1017, 49.1559, 49.21, 49.2642, 49.3184, 49.3725, 49.4267, 49.4809, 49.535, 49.5892, 49.6433, 49.6975, 49.7517, 49.8058, 49.86, 49.9142, 49.9683, 50.0225, 50.0767, 50.1308, 50.185, 50.2392, 50.2933, 50.3475, 50.4017, 50.4558, 50.51, 50.5641, 50.6183, 50.6725, 50.7266, 50.7808, 50.835, 50.8891, 50.9433, 50.9975, 51.0516, 51.1058, 51.16, 51.2141, 51.2683, 51.3225, 51.3766, 51.4308, 51.4849, 51.5391, 51.5933, 51.6474, 51.7016, 51.7558, 51.8099, 51.8641, 51.9183, 51.9724, 52.0266, 52.0808, 52.1349, 52.1891, 52.2432, 52.2974, 52.3516, 52.4057, 52.4599, 52.5141, 52.5682, 52.6224, 52.6766, 52.7307, 52.7849, 52.8391, 52.8932, 52.9474, 53.0016, 53.0557, 53.1099, 53.164, 53.2182, 53.2724, 53.3265, 53.3807, 53.4349, 53.489, 53.5432, 53.5974, 53.6515, 53.7057, 53.7599, 53.814, 53.8682, 53.9224, 53.9765, 54.0307, 54.0848, 54.139, 54.1932, 54.2473, 54.3015, 54.3557, 54.4098, 54.464, 54.5182, 54.5723, 54.6265, 54.6807, 54.7348, 54.789, 54.8432, 54.8973, 54.9515, 55.0056, 55.0598, 55.114, 55.1681, 55.2223, 55.2765, 55.3306, 55.3848, 55.439, 55.4931, 55.5473, 55.6015, 55.6556, 55.7098, 55.7639, 55.8181],
+          "efermi": 6.90029227
+        }
+      }
+    }
+  }
+}

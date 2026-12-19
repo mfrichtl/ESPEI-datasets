@@ -1,0 +1,1843 @@
+{
+  "disabled": true,
+  "components": [
+    "C"
+  ],
+  "phases": [
+    "MP_2516584"
+  ],
+  "output": "MP_FORMATION_ENERGY_DFT",
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_C": [1.0, 1.0, 1.0]
+  },
+  "values": [
+    [
+      [0.0, 0.002317152499999864, 0.002317152499999864]
+    ]
+  ],
+  "reference": "Materials Project 2026.09.28, mp-aaafnets",
+  "bibtex": "JainEtAl2013MaterialsProject",
+  "author": "Materials Project (API transcription)",
+  "comments": "Comparison only, unsupported custom output. T=0 static limit; P=-1 unreported. Repeated compositions index dependent schemes, not replicates. No ZPE, thermal or LC-steels reference correction added. See source for linked property data.",
+  "source": {
+    "release": "2026.09.28",
+    "url": "https://materialsproject.org/materials/mp-2516584",
+    "audit": "source-data/MaterialsProject.md",
+    "units": "eV/atom",
+    "scheme_order": [
+      "GGA_GGA+U",
+      "GGA_GGA+U_R2SCAN",
+      "r2SCAN"
+    ],
+    "property_units": {
+      "thermo": "eV/atom; energy_per_atom includes corrections; entries energy and correction in eV/cell",
+      "structure": "lattice and xyz Å; abc fractional; cell volume Å³; density g/cm³",
+      "magnetism": "μB per source cell; normalized_formula_units per reduced formula; magmoms as supplied",
+      "elasticity": "C, K, G in GPa; compliance in TPa^-1; Young in Pa; Debye in K; longitudinal/transverse m/s; Clarke/Cahill W/(m K); Snyder fields as supplied",
+      "eos": "source energies eV, volumes Å³; normalization and B0 units require review, see MaterialsProject.md",
+      "electronic_dos": "energies and efermi in eV; spin channels in states/eV per DOS cell",
+      "phonons": "frequency THz; density per THz as supplied, no renormalization or truncation",
+      "tasks": "VASP inputs as supplied; output energy eV/cell, energy_per_atom eV/atom, moment μB"
+    },
+    "snapshot_sha256": "e35064f3206b222430fc4d722a27c5d2a162585af644cf74b3a4cea3f986399e",
+    "snapshot": {
+      "phase": "MP_2516584",
+      "thermo": {
+        "r2SCAN": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:41:06.683000",
+            "license": "BY-C"
+          },
+          "nsites": 4,
+          "composition": {
+            "C": 4.0
+          },
+          "material_id": "mp-aaafnets",
+          "last_updated": "2026-09-25T17:41:06.684000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaahilwy",
+              "last_updated": "2026-09-25T17:41:06.683000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "r2SCAN",
+          "uncorrected_energy_per_atom": -9.9449180375,
+          "energy_per_atom": -9.9449180375,
+          "formation_energy_per_atom": 0.002317152499999864,
+          "energy_above_hull": 0.002317152499999864,
+          "is_stable": false,
+          "decomposes_to": [
+            {
+              "material_id": "mp-aaahilqv",
+              "formula": "C2",
+              "amount": 1.0
+            }
+          ],
+          "energy_type": "r2SCAN",
+          "entries": {
+            "r2SCAN": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -39.77967215,
+              "composition": {
+                "C": 4.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaafnets",
+                "suffix": "r2SCAN",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE C 08Apr2002",
+                    "hash": "b0bbe18b2ddb76f88d2a9ec498fc54e2",
+                    "summary_stats": {
+                      "keywords": {
+                        "header": [
+                          "copyr",
+                          "dexc",
+                          "eatom",
+                          "eaug",
+                          "enmax",
+                          "enmin",
+                          "icore",
+                          "iunscr",
+                          "lcor",
+                          "lexch",
+                          "lpaw",
+                          "lultra",
+                          "ndata",
+                          "orbitaldescriptions",
+                          "orbitals",
+                          "pomass",
+                          "raug",
+                          "rcore",
+                          "rdep",
+                          "rdept",
+                          "rmax",
+                          "rpacor",
+                          "rrkj",
+                          "rwigs",
+                          "sha256",
+                          "step",
+                          "titel",
+                          "vrhfin",
+                          "zval",
+                          "nentries"
+                        ],
+                        "data": [
+                          "localpart",
+                          "gradientcorrectionsusedforxc",
+                          "corecharge-density(partial)",
+                          "kineticenergydensity(partial)",
+                          "atomicpseudocharge-density",
+                          "nonlocalpart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "nonlocalpart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "pawradialsets",
+                          "(5e20.12)",
+                          "augmentationcharges(nonsperical)",
+                          "uccopanciesinatom",
+                          "grid",
+                          "aepotential",
+                          "corecharge-density",
+                          "kineticenergy-density",
+                          "mkineticenergy-densitypseudized",
+                          "localpseudopotentialcore",
+                          "pspotentialvalenceonly",
+                          "corecharge-density(pseudized)",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "endofdataset"
+                        ]
+                      },
+                      "stats": {
+                        "header": {
+                          "MEAN": 21.94674493902439,
+                          "ABSMEAN": 21.94674493902439,
+                          "VAR": 5952.980070808864,
+                          "MIN": 0.0,
+                          "MAX": 644.873
+                        },
+                        "data": {
+                          "MEAN": 88.56566669109267,
+                          "ABSMEAN": 111.60721363976258,
+                          "VAR": 1749764.404481735,
+                          "MIN": -1781.0705,
+                          "MAX": 38332.8804076
+                        }
+                      }
+                    },
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "r2SCAN"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:58:51.147877+00:00",
+                "task_id": "aaahilwy",
+                "material_id": "mp-aaafnets",
+                "oxidation_states": {
+                  "C": 0.0
+                },
+                "license": "BY-C",
+                "run_type": "R2SCAN"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [7.203240214085505, -1.228134331420671, -0.2771869938399785],
+                    [7.203240214085505, 1.228134331420671, -0.2771869938399784],
+                    [7.075555259312331, 1e-16, 1.8461676495489903]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 7.312442556860652,
+                  "b": 7.312442556860652,
+                  "c": 7.312442630053492,
+                  "alpha": 19.337445164125448,
+                  "beta": 19.337445164125448,
+                  "gamma": 19.33745079325598,
+                  "volume": 37.48177786494673
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.9186004094339992, 0.9186004094339992, 0.9186004094401099],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "C",
+                    "xyz": [19.733406778041218, 7.175984176567072e-17, 1.1866421867084205]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.2519415342654838, 0.2519415342654838, 0.251941534267246],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "C",
+                    "xyz": [5.412217030262899, 4.387972407717939e-17, 0.3254564771289652]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.7480584657345162, 0.7480584657345162, 0.748058465732754],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "C",
+                    "xyz": [16.06981865722044, 5.612027592282062e-17, 0.9663371847400682]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0813995905660008, 0.0813995905660008, 0.0813995905598901],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "C",
+                    "xyz": [1.7486289094421248, 6.816582304967741e-18, 0.10515147516061282]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "GGA_GGA+U": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:41:06.633000",
+            "license": "BY-C"
+          },
+          "nsites": 4,
+          "composition": {
+            "C": 4.0
+          },
+          "material_id": "mp-aaafnets",
+          "last_updated": "2026-09-25T17:41:06.634000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaafnets",
+              "last_updated": "2026-09-25T17:41:06.633000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U",
+          "uncorrected_energy_per_atom": -9.2286654925,
+          "energy_per_atom": -9.2286654925,
+          "formation_energy_per_atom": 0.0,
+          "energy_above_hull": 0.0,
+          "is_stable": true,
+          "decomposes_to": null,
+          "energy_type": "GGA",
+          "entries": {
+            "GGA": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -36.91466197,
+              "composition": {
+                "C": 4.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaafnets",
+                "suffix": "GGA",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE C 08Apr2002",
+                    "hash": "c0a8167dbb174fe492a3db7f5006c0f8",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "GGA"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:58:51.147967+00:00",
+                "task_id": "aaafnets",
+                "material_id": "mp-aaafnets",
+                "oxidation_states": {
+                  "C": 0.0
+                },
+                "license": "BY-C",
+                "run_type": "GGA"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [8.31041718, -1.23318845, -0.21353164],
+                    [8.31041718, 1.23318845, -0.21353164],
+                    [8.18220679, 0.0, 1.9185612]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 8.404128938809402,
+                  "b": 8.404128938809402,
+                  "c": 8.40412904663342,
+                  "alpha": 16.875637706198876,
+                  "beta": 16.875637706198876,
+                  "gamma": 16.875642673623815,
+                  "volume": 43.633176859178064
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.91282692, 0.91282692, 0.91282692],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "C",
+                    "xyz": [22.640883659587757, -1.6375078747344675e-17, 1.3614794525000065]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.24614994, 0.24614994, 0.24614994],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "C",
+                    "xyz": [6.105267090890032, -1.7750276493472937e-17, 0.36713212351812485]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.75385006, 0.75385006, 0.75385006],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "C",
+                    "xyz": [18.69777405910997, -3.776087473778489e-17, 1.1243657964818752]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.08717308, 0.08717308, 0.08717308],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "C",
+                    "xyz": [2.162157490412242, -7.388488888029343e-19, 0.1300184674999936]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:41:06.838000",
+            "license": "BY-C"
+          },
+          "nsites": 4,
+          "composition": {
+            "C": 4.0
+          },
+          "material_id": "mp-aaafnets",
+          "last_updated": "2026-09-25T17:41:06.839000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaahilwy",
+              "last_updated": "2026-09-25T17:41:06.838000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U_R2SCAN",
+          "uncorrected_energy_per_atom": -9.9449180375,
+          "energy_per_atom": -9.9449180375,
+          "formation_energy_per_atom": 0.002317152499999864,
+          "energy_above_hull": 0.002317152499999864,
+          "is_stable": false,
+          "decomposes_to": [
+            {
+              "material_id": "mp-aaahilqv",
+              "formula": "C2",
+              "amount": 1.0
+            }
+          ],
+          "energy_type": "r2SCAN",
+          "entries": {
+            "r2SCAN": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -39.77967215,
+              "composition": {
+                "C": 4.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaafnets",
+                "suffix": "r2SCAN",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE C 08Apr2002",
+                    "hash": "b0bbe18b2ddb76f88d2a9ec498fc54e2",
+                    "summary_stats": {
+                      "keywords": {
+                        "header": [
+                          "copyr",
+                          "dexc",
+                          "eatom",
+                          "eaug",
+                          "enmax",
+                          "enmin",
+                          "icore",
+                          "iunscr",
+                          "lcor",
+                          "lexch",
+                          "lpaw",
+                          "lultra",
+                          "ndata",
+                          "orbitaldescriptions",
+                          "orbitals",
+                          "pomass",
+                          "raug",
+                          "rcore",
+                          "rdep",
+                          "rdept",
+                          "rmax",
+                          "rpacor",
+                          "rrkj",
+                          "rwigs",
+                          "sha256",
+                          "step",
+                          "titel",
+                          "vrhfin",
+                          "zval",
+                          "nentries"
+                        ],
+                        "data": [
+                          "localpart",
+                          "gradientcorrectionsusedforxc",
+                          "corecharge-density(partial)",
+                          "kineticenergydensity(partial)",
+                          "atomicpseudocharge-density",
+                          "nonlocalpart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "nonlocalpart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "pawradialsets",
+                          "(5e20.12)",
+                          "augmentationcharges(nonsperical)",
+                          "uccopanciesinatom",
+                          "grid",
+                          "aepotential",
+                          "corecharge-density",
+                          "kineticenergy-density",
+                          "mkineticenergy-densitypseudized",
+                          "localpseudopotentialcore",
+                          "pspotentialvalenceonly",
+                          "corecharge-density(pseudized)",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "endofdataset"
+                        ]
+                      },
+                      "stats": {
+                        "header": {
+                          "MEAN": 21.94674493902439,
+                          "ABSMEAN": 21.94674493902439,
+                          "VAR": 5952.980070808864,
+                          "MIN": 0.0,
+                          "MAX": 644.873
+                        },
+                        "data": {
+                          "MEAN": 88.56566669109267,
+                          "ABSMEAN": 111.60721363976258,
+                          "VAR": 1749764.404481735,
+                          "MIN": -1781.0705,
+                          "MAX": 38332.8804076
+                        }
+                      }
+                    },
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "r2SCAN"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:58:51.147877+00:00",
+                "task_id": "aaahilwy",
+                "material_id": "mp-aaafnets",
+                "oxidation_states": {
+                  "C": 0.0
+                },
+                "license": "BY-C",
+                "run_type": "R2SCAN"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [7.203240214085505, -1.228134331420671, -0.2771869938399785],
+                    [7.203240214085505, 1.228134331420671, -0.2771869938399784],
+                    [7.075555259312331, 1e-16, 1.8461676495489903]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 7.312442556860652,
+                  "b": 7.312442556860652,
+                  "c": 7.312442630053492,
+                  "alpha": 19.337445164125448,
+                  "beta": 19.337445164125448,
+                  "gamma": 19.33745079325598,
+                  "volume": 37.48177786494673
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.9186004094339992, 0.9186004094339992, 0.9186004094401099],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "C",
+                    "xyz": [19.733406778041218, 7.175984176567072e-17, 1.1866421867084205]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.2519415342654838, 0.2519415342654838, 0.251941534267246],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "C",
+                    "xyz": [5.412217030262899, 4.387972407717939e-17, 0.3254564771289652]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.7480584657345162, 0.7480584657345162, 0.748058465732754],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "C",
+                    "xyz": [16.06981865722044, 5.612027592282062e-17, 0.9663371847400682]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0813995905660008, 0.0813995905660008, 0.0813995905598901],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "C",
+                    "xyz": [1.7486289094421248, 6.816582304967741e-18, 0.10515147516061282]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "phonons": [
+        {
+          "identifier": "aaahilwy",
+          "phonon_method": "pheasy",
+          "last_updated": "2026-05-19T21:13:53.995000",
+          "sum_rules_breaking": null,
+          "structure": {
+            "@module": "pymatgen.core.structure",
+            "@class": "Structure",
+            "charge": 0.0,
+            "lattice": {
+              "matrix": [
+                [1.5e-15, -1.420196642392734, -7.412952960013588],
+                [-1.2299263706814691, 0.7100983211963692, -7.412952960013629],
+                [1.2299263706814718, 0.7100983211963661, -7.412952960013629]
+              ],
+              "pbc": [
+                true,
+                true,
+                true
+              ],
+              "a": 7.5477698752967965,
+              "b": 7.5477698752968365,
+              "c": 7.5477698752968365,
+              "alpha": 18.75659864416304,
+              "beta": 18.756598644163063,
+              "gamma": 18.756598644163084,
+              "volume": 38.84544436039529
+            },
+            "properties": {},
+            "sites": [
+              {
+                "species": [
+                  {
+                    "element": "C",
+                    "occu": 1.0
+                  }
+                ],
+                "abc": [0.9204337642396285, 0.9204337642396285, 0.9204337642396285],
+                "properties": {},
+                "label": "C",
+                "xyz": [3.774758283725532e-15, 1.3322676295501878e-15, -20.469396591349888]
+              },
+              {
+                "species": [
+                  {
+                    "element": "C",
+                    "occu": 1.0
+                  }
+                ],
+                "abc": [0.253757369873771, 0.253757369873771, 0.253757369873771],
+                "properties": {},
+                "label": "C",
+                "xyz": [1.0547118733938987e-15, 3.608224830031759e-16, -5.643274338393121]
+              },
+              {
+                "species": [
+                  {
+                    "element": "C",
+                    "occu": 1.0
+                  }
+                ],
+                "abc": [0.746242630126229, 0.746242630126229, 0.746242630126229],
+                "properties": {},
+                "label": "C",
+                "xyz": [3.1086244689504383e-15, 9.992007221626409e-16, -16.595584541647725]
+              },
+              {
+                "species": [
+                  {
+                    "element": "C",
+                    "occu": 1.0
+                  }
+                ],
+                "abc": [0.0795662357603786, 0.0795662357603786, 0.0795662357603786],
+                "properties": {},
+                "label": "C",
+                "xyz": [3.469446951953614e-16, 1.0408340855860843e-16, -1.7694622886911195]
+              }
+            ]
+          },
+          "total_dft_energy": null,
+          "volume_per_formula_unit": null,
+          "formula_units": 4,
+          "supercell_matrix": [
+            [2.0, 0.0, 0.0],
+            [0.0, 2.0, 0.0],
+            [0.0, 0.0, 2.0]
+          ],
+          "primitive_matrix": [
+            [-0.0, -1.0, 0.0],
+            [-1.0, 0.0, 0.0],
+            [0.0, 0.0, -1.0]
+          ],
+          "code": "vasp",
+          "phonon_dos": {
+            "source": "s3://materialsproject-parsed/phonon/electronic-structure/dos/phonon_method=pheasy/part-00000-72162376-25f1-4dc6-bb4d-35c0bdb8ef8a-c000.zstd.parquet",
+            "checkpoint": 29,
+            "row_group": 2,
+            "identifier": "aaahilwy",
+            "partition": "pheasy",
+            "row_sha256": "ce6460b9abeef4869ccd8bd6103f6c5e6a900ae3b1cc433c271db5d66892e0af",
+            "data": {
+              "identifier": null,
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [1.5e-15, -1.420196642392734, -7.412952960013588],
+                    [-1.2299263706814691, 0.7100983211963692, -7.412952960013629],
+                    [1.2299263706814718, 0.7100983211963661, -7.412952960013629]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 7.5477698752967965,
+                  "b": 7.5477698752968365,
+                  "c": 7.5477698752968365,
+                  "alpha": 18.75659864416304,
+                  "beta": 18.756598644163063,
+                  "gamma": 18.756598644163084,
+                  "volume": 38.84544436039529
+                },
+                "sites": [
+                  {
+                    "label": "C",
+                    "name": null,
+                    "properties": {
+                      "magmom": null,
+                      "charge": null,
+                      "velocities": null,
+                      "selective_dynamics": null,
+                      "coordination_no": null,
+                      "forces": null
+                    },
+                    "species": [
+                      {
+                        "element": "C",
+                        "oxidation_state": null,
+                        "spin": null,
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.9204337642396285, 0.9204337642396285, 0.9204337642396285],
+                    "xyz": [3.774758283725532e-15, 1.3322676295501878e-15, -20.469396591349888]
+                  },
+                  {
+                    "label": "C",
+                    "name": null,
+                    "properties": {
+                      "magmom": null,
+                      "charge": null,
+                      "velocities": null,
+                      "selective_dynamics": null,
+                      "coordination_no": null,
+                      "forces": null
+                    },
+                    "species": [
+                      {
+                        "element": "C",
+                        "oxidation_state": null,
+                        "spin": null,
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.253757369873771, 0.253757369873771, 0.253757369873771],
+                    "xyz": [1.0547118733938987e-15, 3.608224830031759e-16, -5.643274338393121]
+                  },
+                  {
+                    "label": "C",
+                    "name": null,
+                    "properties": {
+                      "magmom": null,
+                      "charge": null,
+                      "velocities": null,
+                      "selective_dynamics": null,
+                      "coordination_no": null,
+                      "forces": null
+                    },
+                    "species": [
+                      {
+                        "element": "C",
+                        "oxidation_state": null,
+                        "spin": null,
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.746242630126229, 0.746242630126229, 0.746242630126229],
+                    "xyz": [3.1086244689504383e-15, 9.992007221626409e-16, -16.595584541647725]
+                  },
+                  {
+                    "label": "C",
+                    "name": null,
+                    "properties": {
+                      "magmom": null,
+                      "charge": null,
+                      "velocities": null,
+                      "selective_dynamics": null,
+                      "coordination_no": null,
+                      "forces": null
+                    },
+                    "species": [
+                      {
+                        "element": "C",
+                        "oxidation_state": null,
+                        "spin": null,
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0795662357603786, 0.0795662357603786, 0.0795662357603786],
+                    "xyz": [3.469446951953614e-16, 1.0408340855860843e-16, -1.7694622886911195]
+                  }
+                ],
+                "properties": {
+                  "magmom": null,
+                  "charge": null,
+                  "velocities": null,
+                  "selective_dynamics": null
+                }
+              },
+              "run_type": null,
+              "frequencies": [-6.8826627177, -6.5838964382, -6.2851301588, -5.9863638794, -5.6875975999, -5.3888313205, -5.0900650411, -4.7912987616, -4.4925324822, -4.1937662027, -3.8949999233, -3.5962336439, -3.2974673644, -2.998701085, -2.6999348056, -2.4011685261, -2.1024022467, -1.8036359673, -1.5048696878, -1.2061034084, -0.907337129, -0.6085708495, -0.3098045701, -0.0110382906, 0.2877279888, 0.5864942682, 0.8852605477, 1.1840268271, 1.4827931065, 1.781559386, 2.0803256654, 2.3790919448, 2.6778582243, 2.9766245037, 3.2753907831, 3.5741570626, 3.872923342, 4.1716896215, 4.4704559009, 4.7692221803, 5.0679884598, 5.3667547392, 5.6655210186, 5.9642872981, 6.2630535775, 6.5618198569, 6.8605861364, 7.1593524158, 7.4581186953, 7.7568849747, 8.0556512541, 8.3544175336, 8.653183813, 8.9519500924, 9.2507163719, 9.5494826513, 9.8482489307, 10.1470152102, 10.4457814896, 10.744547769, 11.0433140485, 11.3420803279, 11.6408466074, 11.9396128868, 12.2383791662, 12.5371454457, 12.8359117251, 13.1346780045, 13.433444284, 13.7322105634, 14.0309768428, 14.3297431223, 14.6285094017, 14.9272756812, 15.2260419606, 15.52480824, 15.8235745195, 16.1223407989, 16.4211070783, 16.7198733578, 17.0186396372, 17.3174059166, 17.6161721961, 17.9149384755, 18.2137047549, 18.5124710344, 18.8112373138, 19.1100035933, 19.4087698727, 19.7075361521, 20.0063024316, 20.305068711, 20.6038349904, 20.9026012699, 21.2013675493, 21.5001338287, 21.7989001082, 22.0976663876, 22.3964326671, 22.6951989465, 22.9939652259, 23.2927315054, 23.5914977848, 23.8902640642, 24.1890303437, 24.4877966231, 24.7865629025, 25.085329182, 25.3840954614, 25.6828617408, 25.9816280203, 26.2803942997, 26.5791605792, 26.8779268586, 27.176693138, 27.4754594175, 27.7742256969, 28.0729919763, 28.3717582558, 28.6705245352, 28.9692908146, 29.2680570941, 29.5668233735, 29.8655896529, 30.1643559324, 30.4631222118, 30.7618884913, 31.0606547707, 31.3594210501, 31.6581873296, 31.956953609, 32.2557198884, 32.5544861679, 32.8532524473, 33.1520187267, 33.4507850062, 33.7495512856, 34.0483175651, 34.3470838445, 34.6458501239, 34.9446164034, 35.2433826828, 35.5421489622, 35.8409152417, 36.1396815211, 36.4384478005, 36.73721408, 37.0359803594, 37.3347466388, 37.6335129183, 37.9322791977, 38.2310454772, 38.5298117566, 38.828578036, 39.1273443155, 39.4261105949, 39.7248768743, 40.0236431538, 40.3224094332, 40.6211757126, 40.9199419921, 41.2187082715, 41.517474551, 41.8162408304, 42.1150071098, 42.4137733893, 42.7125396687, 43.0113059481, 43.3100722276, 43.608838507, 43.9076047864, 44.2063710659, 44.5051373453, 44.8039036247, 45.1026699042, 45.4014361836, 45.7002024631, 45.9989687425, 46.2977350219, 46.5965013014, 46.8952675808, 47.1940338602, 47.4928001397, 47.7915664191, 48.0903326985, 48.389098978, 48.6878652574, 48.9866315369, 49.2853978163, 49.5841640957, 49.8829303752, 50.1816966546, 50.480462934, 50.7792292135, 51.0779954929, 51.3767617723, 51.6755280518, 51.9742943312, 52.2730606106, 52.5718268901, 52.8705931695],
+              "densities": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4.47818e-05, 0.000356385, 0.0009115687, 0.0017549867, 0.0029110961, 0.0043491593, 0.006114921, 0.0080266266, 0.0099730663, 0.0120830315, 0.0158403456, 0.0213463213, 0.0290680489, 0.0365071482, 0.0412027264, 0.0464057017, 0.0543914518, 0.063517245, 0.0692417503, 0.0739108148, 0.0785801172, 0.0855357792, 0.0938369888, 0.1009097789, 0.1063601096, 0.1112236124, 0.1185984561, 0.1260409019, 0.1319266993, 0.1376463105, 0.1433304916, 0.1531052013, 0.160945221, 0.1671956262, 0.173306584, 0.1807523392, 0.1909669187, 0.1993523978, 0.2069545745, 0.2145274258, 0.2282232775, 0.2378110757, 0.2465777728, 0.2547204362, 0.2700815469, 0.2826995323, 0.2947581782, 0.3072198767, 0.3306268164, 0.35272957, 0.3768162351, 0.4210141945, 0.5156766706, 0.5040375517, 0.3653943353, 0.3254166217, 0.280078508, 0.2356249147, 0.212090797, 0.1847279588, 0.1377426488, 0.1427199809, 0.147427671, 0.2272090472, 0.2692119483, 0.3371823888, 0.3658407391, 0.464176529, 0.662336001, 0.9268104219, 0.6512091043, 0.4352726961, 0.4763346709, 0.4550060346, 0.3025475506, 0.3354267501, 0.3724338733, 0.6291441166, 0.3815484181, 0.3769976086, 0.373868769, 0.3955300835, 0.4806414175, 0.2068471375, 0.0824730514, 0.0794527276, 0.3936767313, 0.4117953088, 0.3422904323, 0.3094992164, 0.2922136944, 0.2786354077, 0.2705689083, 0.1158169363, 0.1122451643, 0.1127417512, 0.109346241, 0.1059510568, 0.1051422754, 0.1061288062, 0.0648072016, 0.0668053219, 0.0683599282, 0.0694784977, 0.0705970662, 0.071715634, 0.0728342008, 0.0773360529, 0.0822530404, 0.0844172366, 0.0863209292, 0.0882246182, 0.0901283036, 0.0917698798, 0.0998931951, 0.1037052112, 0.107482048, 0.1112588709, 0.1136377242, 0.11622301, 0.1267445968, 0.1365399409, 0.1393817706, 0.1417713722, 0.1611845364, 0.1671617893, 0.1725859184, 0.1918751981, 0.2252140488, 0.3009914006, 0.1487322152, 0.1370118328, 0.1610496305, 0.1979123115, 0.1575656338, 0.1626981863, 0.1588196613, 0.1943951455, 0.1292513919, 0.1194646261, 0.387963391, 0.1488032465, 0.161439905, 0.2246070153, 0.1984579355, 0.1980932825, 0.2094499115, 0.2103696682, 0.4380218885, 0.473575548, 0.5661042925, 0.6723276768, 0.8647421323, 1.9150208873, 0.6130123356, 0.626305211, 0.5320049469, 0.5020453293, 0.4780504913, 0.4889128539, 0.4674319337, 0.4764473861, 0.4807827947, 0.5114273301, 0.5280155623, 0.5990245863, 0.3379631123, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+              "projected_densities": [
+                [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.11701e-05, 8.88975e-05, 0.0002273878, 0.0004377835, 0.0007261581, 0.0010849065, 0.0015254983, 0.0020024951, 0.0024880864, 0.0030143961, 0.0039516183, 0.0053244075, 0.0072505237, 0.009106474, 0.0102794542, 0.0115795028, 0.0135735815, 0.0158533155, 0.0172817795, 0.0184470496, 0.0196122625, 0.0213473946, 0.0234178873, 0.0251821326, 0.0265418726, 0.0277550543, 0.0295938266, 0.0314487334, 0.0329156477, 0.0343410555, 0.0357578448, 0.0381934745, 0.0401462103, 0.0417024947, 0.0432236258, 0.0450771151, 0.047618379, 0.0497039781, 0.0515943574, 0.0534769532, 0.0568816837, 0.0592614989, 0.0614352358, 0.063452392, 0.0672611613, 0.0703830863, 0.0733629662, 0.0764399008, 0.0822248589, 0.0876727125, 0.0936001183, 0.104495082, 0.1278269642, 0.1247863426, 0.0905141938, 0.0804762405, 0.069213682, 0.0581892002, 0.0521502007, 0.045432962, 0.0345026427, 0.0357517821, 0.0369334714, 0.057787566, 0.0682772263, 0.0852980052, 0.0923870729, 0.1171640053, 0.1670100058, 0.2339076205, 0.1640047671, 0.1095689991, 0.1199044975, 0.1144867661, 0.0760003957, 0.0842032602, 0.0934902277, 0.1580988414, 0.0957545353, 0.0945970446, 0.0938013933, 0.0992050368, 0.1205971621, 0.0518947402, 0.0206698287, 0.0199123024, 0.0987113359, 0.1032013577, 0.0857697067, 0.0775494348, 0.0732130666, 0.0698016634, 0.0677730222, 0.0289745157, 0.0280784354, 0.0282009574, 0.0273480143, 0.0264951772, 0.026288352, 0.0265317657, 0.0161865247, 0.0166848889, 0.0170724712, 0.017351, 0.0176294561, 0.0179078395, 0.0181861503, 0.0193090259, 0.0205358445, 0.0210752398, 0.0215492205, 0.0220230459, 0.0224967162, 0.0229048939, 0.0249310652, 0.0258810479, 0.0268218856, 0.0277624157, 0.0283539916, 0.0289959283, 0.0316202031, 0.0340641236, 0.0347716668, 0.0353648103, 0.0402123306, 0.0417095576, 0.0430664813, 0.0479045517, 0.056343958, 0.0758579071, 0.0370159043, 0.0340603817, 0.039895105, 0.0490580891, 0.0389367041, 0.040226382, 0.0392911226, 0.0481052429, 0.0321459428, 0.0298735364, 0.0976390188, 0.0374345289, 0.0406029059, 0.0567392846, 0.0498957463, 0.0497183954, 0.0524810781, 0.0526416534, 0.1093794812, 0.1182586694, 0.1414110804, 0.1679731639, 0.2160465486, 0.4786260424, 0.1531632434, 0.1565810659, 0.1330164907, 0.1255460286, 0.1195059015, 0.1222120442, 0.1168395386, 0.1190946648, 0.1201690137, 0.1278226953, 0.1319623277, 0.1496778718, 0.0845936975, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.12208e-05, 8.9295e-05, 0.0002283966, 0.0004397098, 0.00072939, 0.0010896732, 0.0015319622, 0.0020108183, 0.0024984467, 0.0030271197, 0.0039685545, 0.0053487531, 0.0072835008, 0.0091471001, 0.010321909, 0.011623348, 0.0136221443, 0.015905307, 0.0173390956, 0.0185083578, 0.0196777962, 0.021420495, 0.0235006071, 0.0252727569, 0.0266381822, 0.0278567519, 0.0297054015, 0.0315717175, 0.0330477019, 0.0344820997, 0.035907401, 0.0383591261, 0.0403264002, 0.0418953184, 0.0434296662, 0.0452990545, 0.0478650803, 0.0499722208, 0.0518829298, 0.0537867596, 0.0572299551, 0.0596440389, 0.0618536506, 0.0639078261, 0.0677796122, 0.0709666798, 0.0740161229, 0.0771700375, 0.0830885493, 0.0886920725, 0.0948079992, 0.1060120153, 0.1300113711, 0.1272324333, 0.0921829739, 0.0822320703, 0.070825572, 0.0596232572, 0.0538951978, 0.0469310174, 0.0343686817, 0.0356082084, 0.0367803641, 0.0558169577, 0.0663287479, 0.0832931892, 0.0905332967, 0.1149242592, 0.1641579947, 0.2294975905, 0.1615997851, 0.108067349, 0.1182628379, 0.1130162512, 0.0752733797, 0.0835101148, 0.092726709, 0.156473217, 0.0950196738, 0.0939017597, 0.0931329912, 0.0985600049, 0.1197235467, 0.0515288285, 0.020566697, 0.0198140614, 0.0981270297, 0.1026962967, 0.0853755094, 0.0772001734, 0.0728937806, 0.0695160404, 0.0675114319, 0.0289339524, 0.0280441468, 0.0281699182, 0.0273251062, 0.0264803512, 0.0262827857, 0.0265326374, 0.0162170761, 0.0167177721, 0.0171074929, 0.0173882489, 0.017669077, 0.0179499775, 0.0182309501, 0.0193590005, 0.0205906757, 0.0211333785, 0.0216112441, 0.0220892632, 0.0225674356, 0.022980046, 0.0250155323, 0.0259715577, 0.0269191383, 0.0278670197, 0.0284648705, 0.0291155767, 0.0317520953, 0.0342058469, 0.0349192185, 0.0355208758, 0.0403799376, 0.041871337, 0.0432264779, 0.0480330474, 0.0562630664, 0.0746377932, 0.0373502033, 0.0344455347, 0.0406297103, 0.0498980667, 0.0398461128, 0.0411227111, 0.0401187081, 0.0490923299, 0.0324797531, 0.0298587767, 0.0963426766, 0.0369670943, 0.0401170467, 0.055564223, 0.0493332215, 0.0493282458, 0.0522438776, 0.0525431808, 0.109631463, 0.1185291046, 0.1416410659, 0.1681906745, 0.2163245175, 0.4788844013, 0.1533429244, 0.1565715396, 0.1329859828, 0.125476636, 0.1195193441, 0.1222443828, 0.1168764282, 0.1191290283, 0.1202223836, 0.1278909697, 0.1320454534, 0.1498344214, 0.0843878586, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.12208e-05, 8.9295e-05, 0.0002283966, 0.0004397098, 0.00072939, 0.0010896732, 0.0015319622, 0.0020108183, 0.0024984467, 0.0030271197, 0.0039685545, 0.0053487531, 0.0072835008, 0.0091471001, 0.010321909, 0.011623348, 0.0136221443, 0.015905307, 0.0173390956, 0.0185083578, 0.0196777962, 0.021420495, 0.0235006071, 0.0252727569, 0.0266381822, 0.0278567519, 0.0297054015, 0.0315717175, 0.0330477019, 0.0344820997, 0.035907401, 0.0383591261, 0.0403264002, 0.0418953184, 0.0434296662, 0.0452990545, 0.0478650803, 0.0499722208, 0.0518829298, 0.0537867596, 0.0572299551, 0.0596440389, 0.0618536506, 0.0639078261, 0.0677796122, 0.0709666798, 0.0740161229, 0.0771700375, 0.0830885493, 0.0886920725, 0.0948079992, 0.1060120153, 0.1300113711, 0.1272324333, 0.0921829739, 0.0822320703, 0.070825572, 0.0596232572, 0.0538951978, 0.0469310174, 0.0343686817, 0.0356082084, 0.0367803641, 0.0558169577, 0.0663287479, 0.0832931892, 0.0905332967, 0.1149242592, 0.1641579947, 0.2294975905, 0.1615997851, 0.108067349, 0.1182628379, 0.1130162512, 0.0752733797, 0.0835101148, 0.092726709, 0.156473217, 0.0950196738, 0.0939017597, 0.0931329912, 0.0985600049, 0.1197235467, 0.0515288285, 0.020566697, 0.0198140614, 0.0981270297, 0.1026962967, 0.0853755094, 0.0772001734, 0.0728937806, 0.0695160404, 0.0675114319, 0.0289339524, 0.0280441468, 0.0281699182, 0.0273251062, 0.0264803512, 0.0262827857, 0.0265326374, 0.0162170761, 0.0167177721, 0.0171074929, 0.0173882489, 0.017669077, 0.0179499775, 0.0182309501, 0.0193590005, 0.0205906757, 0.0211333785, 0.0216112441, 0.0220892632, 0.0225674356, 0.022980046, 0.0250155323, 0.0259715577, 0.0269191383, 0.0278670197, 0.0284648705, 0.0291155767, 0.0317520953, 0.0342058469, 0.0349192185, 0.0355208758, 0.0403799376, 0.041871337, 0.0432264779, 0.0480330474, 0.0562630664, 0.0746377932, 0.0373502033, 0.0344455347, 0.0406297103, 0.0498980667, 0.0398461128, 0.0411227111, 0.0401187081, 0.0490923299, 0.0324797531, 0.0298587767, 0.0963426766, 0.0369670943, 0.0401170467, 0.055564223, 0.0493332215, 0.0493282458, 0.0522438776, 0.0525431808, 0.109631463, 0.1185291046, 0.1416410659, 0.1681906745, 0.2163245175, 0.4788844013, 0.1533429244, 0.1565715396, 0.1329859828, 0.125476636, 0.1195193441, 0.1222443828, 0.1168764282, 0.1191290283, 0.1202223836, 0.1278909697, 0.1320454534, 0.1498344214, 0.0843878586, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.11701e-05, 8.88975e-05, 0.0002273878, 0.0004377835, 0.0007261581, 0.0010849065, 0.0015254983, 0.0020024951, 0.0024880864, 0.0030143961, 0.0039516183, 0.0053244075, 0.0072505237, 0.009106474, 0.0102794542, 0.0115795028, 0.0135735815, 0.0158533155, 0.0172817795, 0.0184470496, 0.0196122625, 0.0213473946, 0.0234178873, 0.0251821326, 0.0265418726, 0.0277550543, 0.0295938266, 0.0314487334, 0.0329156477, 0.0343410555, 0.0357578448, 0.0381934745, 0.0401462103, 0.0417024947, 0.0432236258, 0.0450771151, 0.047618379, 0.0497039781, 0.0515943574, 0.0534769532, 0.0568816837, 0.0592614989, 0.0614352358, 0.063452392, 0.0672611613, 0.0703830863, 0.0733629662, 0.0764399008, 0.0822248589, 0.0876727125, 0.0936001183, 0.104495082, 0.1278269642, 0.1247863426, 0.0905141938, 0.0804762405, 0.069213682, 0.0581892002, 0.0521502007, 0.045432962, 0.0345026427, 0.0357517821, 0.0369334714, 0.057787566, 0.0682772263, 0.0852980052, 0.0923870729, 0.1171640053, 0.1670100058, 0.2339076205, 0.1640047671, 0.1095689991, 0.1199044975, 0.1144867661, 0.0760003957, 0.0842032602, 0.0934902277, 0.1580988414, 0.0957545353, 0.0945970446, 0.0938013933, 0.0992050368, 0.1205971621, 0.0518947402, 0.0206698287, 0.0199123024, 0.0987113359, 0.1032013577, 0.0857697067, 0.0775494348, 0.0732130666, 0.0698016634, 0.0677730222, 0.0289745157, 0.0280784354, 0.0282009574, 0.0273480143, 0.0264951772, 0.026288352, 0.0265317657, 0.0161865247, 0.0166848889, 0.0170724712, 0.017351, 0.0176294561, 0.0179078395, 0.0181861503, 0.0193090259, 0.0205358445, 0.0210752398, 0.0215492205, 0.0220230459, 0.0224967162, 0.0229048939, 0.0249310652, 0.0258810479, 0.0268218856, 0.0277624157, 0.0283539916, 0.0289959283, 0.0316202031, 0.0340641236, 0.0347716668, 0.0353648103, 0.0402123306, 0.0417095576, 0.0430664813, 0.0479045517, 0.056343958, 0.0758579071, 0.0370159043, 0.0340603817, 0.039895105, 0.0490580891, 0.0389367041, 0.040226382, 0.0392911226, 0.0481052429, 0.0321459428, 0.0298735364, 0.0976390188, 0.0374345289, 0.0406029059, 0.0567392846, 0.0498957463, 0.0497183954, 0.0524810781, 0.0526416534, 0.1093794812, 0.1182586694, 0.1414110804, 0.1679731639, 0.2160465486, 0.4786260424, 0.1531632434, 0.1565810659, 0.1330164907, 0.1255460286, 0.1195059015, 0.1222120442, 0.1168395386, 0.1190946648, 0.1201690137, 0.1278226953, 0.1319623277, 0.1496778718, 0.0845936975, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+              ]
+            }
+          }
+        }
+      ],
+      "summary": {
+        "phonon_IDs": {
+          "pheasy": [
+            "aaahilwy"
+          ]
+        },
+        "theoretical": false,
+        "dos": null,
+        "band_gap": 1.4276000000000004,
+        "efermi": 3.51486996,
+        "is_metal": false,
+        "builder_meta": {
+          "emmet_version": "0.87.3rc1",
+          "pymatgen_version": "2026.9.23",
+          "run_id": "af744faf-5605-43db-b301-50d8e2ef4dda",
+          "batch_id": "princeton_2025",
+          "database_version": "2026.09.28",
+          "build_date": "2026-09-25T19:10:48.344000",
+          "license": "BY-C"
+        },
+        "nsites": 4,
+        "composition": {
+          "C": 4.0
+        },
+        "formula_pretty": "C",
+        "chemsys": "C",
+        "volume": 37.48177786494673,
+        "density": 2.128419486070265,
+        "symmetry": {
+          "crystal_system": "Trigonal",
+          "symbol": "R-3m",
+          "hall": "-R 3 2\"",
+          "number": 166,
+          "point_group": "-3m",
+          "symprec": 0.1,
+          "angle_tolerance": 5.0,
+          "version": "2.7.0"
+        },
+        "material_id": "mp-aaafnets",
+        "deprecated": false,
+        "origins": [
+          {
+            "name": "structure",
+            "task_id": "aaahilwy",
+            "last_updated": "2025-03-26T02:27:34.404000"
+          },
+          {
+            "name": "electronic_structure",
+            "task_id": "aaahilwy",
+            "last_updated": "2025-03-26T02:27:34.404000"
+          },
+          {
+            "name": "magnetism",
+            "task_id": "aaahilwy",
+            "last_updated": "2025-03-26T02:27:34.404000"
+          },
+          {
+            "name": "energy",
+            "task_id": "aaahilwy",
+            "last_updated": "2026-09-25T17:41:06.838000"
+          }
+        ],
+        "warnings": [],
+        "structure": {
+          "@module": "pymatgen.core.structure",
+          "@class": "Structure",
+          "charge": 0.0,
+          "lattice": {
+            "matrix": [
+              [7.203240214085505, -1.228134331420671, -0.2771869938399785],
+              [7.203240214085505, 1.228134331420671, -0.2771869938399784],
+              [7.075555259312331, 1e-16, 1.8461676495489903]
+            ],
+            "pbc": [
+              true,
+              true,
+              true
+            ],
+            "a": 7.312442556860652,
+            "b": 7.312442556860652,
+            "c": 7.312442630053492,
+            "alpha": 19.337445164125448,
+            "beta": 19.337445164125448,
+            "gamma": 19.33745079325598,
+            "volume": 37.48177786494673
+          },
+          "properties": {},
+          "sites": [
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.9186004094339992, 0.9186004094339992, 0.9186004094401099],
+              "properties": {
+                "magmom": 0.0
+              },
+              "label": "C",
+              "xyz": [19.733406778041218, 7.175984176567072e-17, 1.1866421867084205]
+            },
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.2519415342654838, 0.2519415342654838, 0.251941534267246],
+              "properties": {
+                "magmom": -0.0
+              },
+              "label": "C",
+              "xyz": [5.412217030262899, 4.387972407717939e-17, 0.3254564771289652]
+            },
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.7480584657345162, 0.7480584657345162, 0.748058465732754],
+              "properties": {
+                "magmom": -0.0
+              },
+              "label": "C",
+              "xyz": [16.06981865722044, 5.612027592282062e-17, 0.9663371847400682]
+            },
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.0813995905660008, 0.0813995905660008, 0.0813995905598901],
+              "properties": {
+                "magmom": 0.0
+              },
+              "label": "C",
+              "xyz": [1.7486289094421248, 6.816582304967741e-18, 0.10515147516061282]
+            }
+          ]
+        },
+        "task_ids": [
+          "aaafnets",
+          "aaafnmwt",
+          "aaaftooh",
+          "aaafnneo",
+          "aaafnnku",
+          "aaafnnju",
+          "aaahilwy",
+          "aaafnnda",
+          "aaafnnbh",
+          "aaafnveo",
+          "aaahilvz",
+          "aaafnmvw",
+          "aaafnmub",
+          "aaafnnbo",
+          "aaafnmxy",
+          "aaafnngd",
+          "aaafnnbt",
+          "aaafgaii",
+          "aaafnvfi",
+          "aaafnvhg",
+          "aaafnngm",
+          "aaafnnlb",
+          "aaahilza",
+          "aaafnmyh"
+        ],
+        "has_props": {
+          "materials": true,
+          "thermo": true,
+          "xas": false,
+          "grain_boundaries": false,
+          "electronic_structure": true,
+          "bandstructure": false,
+          "dos": false,
+          "magnetism": true,
+          "elasticity": false,
+          "dielectric": false,
+          "piezoelectric": false,
+          "surface_properties": false,
+          "oxi_states": true,
+          "provenance": true,
+          "charge_density": true,
+          "eos": false,
+          "phonon": true,
+          "absorption": false,
+          "insertion_electrodes": false,
+          "substrates": false,
+          "chemenv": true
+        }
+      },
+      "magnetism": {
+        "builder_meta": {
+          "emmet_version": "0.87.0rc6",
+          "pymatgen_version": "2026.5.18",
+          "run_id": "991e960c-2909-4a8b-9156-7fb189f3a4bd",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2026-05-31T03:21:13.223000",
+          "license": null
+        },
+        "nsites": 4,
+        "composition": {
+          "C": 4.0
+        },
+        "material_id": "mp-aaafnets",
+        "last_updated": "2026-05-31T03:21:13.223000",
+        "origins": [
+          {
+            "name": "magnetism",
+            "task_id": "aaahilwy",
+            "last_updated": "2025-03-26T02:27:34.404000"
+          }
+        ],
+        "warnings": [],
+        "ordering": "NM",
+        "is_magnetic": false,
+        "num_magnetic_sites": 0,
+        "magmoms": [0.0, 0.0, 0.0, 0.0],
+        "total_magnetization": 0.0,
+        "total_magnetization_normalized_formula_units": 0.0
+      },
+      "elasticity": {
+        "builder_meta": {
+          "emmet_version": "0.84.7rc1",
+          "pymatgen_version": "2025.3.10",
+          "run_id": "ce1ee90e-9925-48bb-88cd-50d1b06e8edc",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2025-04-07T22:34:07.596000",
+          "license": null
+        },
+        "material_id": "mp-aaafnets",
+        "last_updated": "2025-04-07T22:34:07.596000",
+        "origins": [],
+        "warnings": [
+          "Elastic tensor has negative eigenvalue(s), indicating that the structure is mechanically unstable.",
+          "Negative modulus: reuss shear modulus is -0.904, indicating that the structure is mechanically unstable."
+        ],
+        "structure": {
+          "@module": "pymatgen.core.structure",
+          "@class": "Structure",
+          "charge": 0.0,
+          "lattice": {
+            "matrix": [
+              [8.31041718, -1.23318845, -0.21353164],
+              [8.31041718, 1.23318845, -0.21353164],
+              [8.18220679, 0.0, 1.9185612]
+            ],
+            "pbc": [
+              true,
+              true,
+              true
+            ],
+            "a": 8.404128938809402,
+            "b": 8.404128938809402,
+            "c": 8.40412904663342,
+            "alpha": 16.875637706198876,
+            "beta": 16.875637706198876,
+            "gamma": 16.875642673623815,
+            "volume": 43.633176859178064
+          },
+          "properties": {},
+          "sites": [
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.91282692, 0.91282692, 0.91282692],
+              "properties": {
+                "magmom": 0.0
+              },
+              "label": "C",
+              "xyz": [22.640883659587757, -1.6375078747344675e-17, 1.3614794525000065]
+            },
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.24614994, 0.24614994, 0.24614994],
+              "properties": {
+                "magmom": 0.0
+              },
+              "label": "C",
+              "xyz": [6.105267090890032, -1.7750276493472937e-17, 0.36713212351812485]
+            },
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.75385006, 0.75385006, 0.75385006],
+              "properties": {
+                "magmom": 0.0
+              },
+              "label": "C",
+              "xyz": [18.69777405910997, -3.776087473778489e-17, 1.1243657964818752]
+            },
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.08717308, 0.08717308, 0.08717308],
+              "properties": {
+                "magmom": 0.0
+              },
+              "label": "C",
+              "xyz": [2.162157490412242, -7.388488888029343e-19, 0.1300184674999936]
+            }
+          ]
+        },
+        "elastic_tensor": {
+          "raw": [
+            [3.5338879520391098, 0.16442283179324702, 1.628593102305767, 4.607425552194399e-15, 0.244809551408726, -3.6637359812630166e-15],
+            [0.16442283179324702, 858.0048056553298, 145.26041589601272, 1.332267629550187e-15, -9.65835229937704, 1.4169037078732529e-14],
+            [1.628593102305767, 145.26041589601272, 852.01601048531, -2.2204460492503143e-15, -50.47084502234114, -5.551115123125754e-17],
+            [4.607425552194399e-15, 1.332267629550187e-15, -2.2204460492503143e-15, 356.6810831067164, -2.728733453179661e-14, -20.66509174769688],
+            [0.244809551408726, -9.65835229937704, -50.47084502234114, -2.728733453179661e-14, 2.6794145381501018, 1.5571995634511351e-15],
+            [-3.6637359812630166e-15, 1.4169037078732529e-14, -5.551115123125754e-17, -20.66509174769688, 1.5571995634511351e-15, 0.8559210672669431]
+          ],
+          "ieee_format": [
+            [859.0, 145.0, -1.0, 0.0, 0.0, 0.0],
+            [145.0, 859.0, -1.0, -0.0, 0.0, 0.0],
+            [-1.0, -1.0, 4.0, -0.0, -0.0, -0.0],
+            [0.0, -0.0, -0.0, -0.0, -0.0, 0.0],
+            [0.0, 0.0, -0.0, -0.0, -0.0, 0.0],
+            [0.0, 0.0, -0.0, 0.0, 0.0, 357.0]
+          ]
+        },
+        "compliance_tensor": {
+          "raw": [
+            [256.1364128927076, 0.389309666278838, 16.05207271662307, -1.301212267155769e-13, 280.3661446345111, -2.5607057616468867e-12],
+            [0.389309666278838, 1.195597246462803, -0.41966830155438906, 2.404330255102415e-15, -3.630950336455037, 4.650240654161235e-14],
+            [16.05207271662307, -0.41966830155438906, -8.962862548757375, -2.2701967557468753e-14, -171.808522020985, -1.604572885275275e-13],
+            [-1.301212267155769e-13, 2.404330255102416e-15, -2.2701967557468753e-14, -7.029854355744352, -3.800227479323231e-13, -169.7266147429645],
+            [280.3661446345111, -3.63095033645504, -171.80852202098498, -3.800227479323232e-13, -2901.7632342309284, -2.646836588284187e-12],
+            [-2.5607057616468867e-12, 4.6502406541612346e-14, -1.604572885275274e-13, -169.7266147429645, -2.646836588284187e-12, -2929.494507823994]
+          ],
+          "ieee_format": [
+            [1.0, -0.0, 0.0, 0.0, 0.0, -0.0],
+            [-0.0, 1.0, 0.0, -0.0, -0.0, -0.0],
+            [0.0, 0.0, 279.0, -0.0, -0.0, -0.0],
+            [0.0, -0.0, -0.0, -2980.0, 0.0, -0.0],
+            [0.0, -0.0, -0.0, 0.0, -2980.0, 0.0],
+            [-0.0, -0.0, -0.0, -0.0, 0.0, 4.0]
+          ]
+        },
+        "bulk_modulus": {
+          "voigt": 223.074,
+          "reuss": 3.566,
+          "vrh": 113.32
+        },
+        "shear_modulus": {
+          "voigt": 176.477,
+          "reuss": -0.904,
+          "vrh": 87.786
+        },
+        "sound_velocity": {
+          "transverse": 6929.275333163273,
+          "longitudinal": 11224.989246802148,
+          "snyder_acoustic": 191.52832954141627,
+          "snyder_optical": 1.04995454352353,
+          "snyder_total": 192.5782840849398
+        },
+        "thermal_conductivity": {
+          "clarke": 2.612873991439651,
+          "cahill": 2.839011286793238
+        },
+        "young_modulus": null,
+        "universal_anisotropy": -919.097,
+        "homogeneous_poisson": 0.192,
+        "debye_temperature": 1026.0698095011078,
+        "fitting_method": "finite_difference",
+        "state": "failed"
+      },
+      "provenance": {
+        "builder_meta": {
+          "emmet_version": "0.84.7rc1",
+          "pymatgen_version": "2025.3.10",
+          "run_id": "ce1ee90e-9925-48bb-88cd-50d1b06e8edc",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2025-04-07T22:55:55.031000",
+          "license": null
+        },
+        "material_id": "mp-aaafnets",
+        "last_updated": "2025-04-07T22:55:55.031000",
+        "origins": [],
+        "warnings": [],
+        "references": [
+          "@article{Nixon1966,\n    author = \"Nixon, D.E. and Parry, G.S. and Ubbelohde, A.R.\",\n    title = \"Order-disorder transformations in graphite nitrates\",\n    journal = \"Proceedings of the Royal Society of London, Series A: Mathematical and Physical Sciences (76,1906-)\",\n    year = \"1966\",\n    volume = \"291\",\n    pages = \"324-339\",\n    ASTM_id = \"PRLAAZ\"\n}\n",
+          "@article{Jain2013,\nauthor = {Jain, Anubhav and Ong, Shyue Ping and Hautier, Geoffroy and Chen, Wei and Richards, William Davidson and Dacek, Stephen and Cholia, Shreyas and Gunter, Dan and Skinner, David and Ceder, Gerbrand and Persson, Kristin a.},\ndoi = {10.1063/1.4812323},\nissn = {2166532X},\njournal = {APL Materials},\nnumber = {1},\npages = {011002},\ntitle = {{The Materials Project: A materials genome approach to accelerating materials innovation}},\nurl = {http://link.aip.org/link/AMPADS/v1/i1/p011002/s1\\&Agg=doi},\nvolume = {1},\nyear = {2013}\n}\n\n@misc{MaterialsProject,\ntitle = {{Materials Project}},\nurl = {http://www.materialsproject.org}\n}"
+        ],
+        "theoretical": false,
+        "database_IDs": {
+          "icsd": [
+            "icsd-28417"
+          ]
+        }
+      },
+      "tasks": {
+        "aaafnets": {
+          "nsites": 4,
+          "composition": {
+            "C": 4.0
+          },
+          "formula_pretty": "C",
+          "batch_id": "mjwen-elastic-tasks-2022",
+          "calc_type": "GGA Structure Optimization",
+          "completed_at": "2022-05-20T16:39:26",
+          "run_type": "GGA",
+          "task_id": "aaafnets",
+          "task_type": "Structure Optimization",
+          "meta": {
+            "count": {
+              "total": 15
+            }
+          },
+          "meta_pagination_token": "CJ3jchoOWgxovx1/YsuKIBwLum0iDloMaL8df2LLiiAcC7pt",
+          "input": {
+            "incar": {
+              "ISTART": 1,
+              "PREC": "accurate",
+              "ALGO": "Fast",
+              "ISPIN": 2,
+              "NELM": 100,
+              "IBRION": 2,
+              "EDIFF": 1e-06,
+              "NSW": 99,
+              "ISIF": 3,
+              "ENCUT": 700.0,
+              "MAGMOM": [0.0, 0.0, 0.0, 0.0],
+              "LREAL": false,
+              "ISMEAR": -5,
+              "SIGMA": 0.05,
+              "LWAVE": false,
+              "LORBIT": 11,
+              "LASPH": true,
+              "LAECHG": false,
+              "KPOINT_BSE": [-1, 0, 0, 0]
+            },
+            "kpoints": {
+              "@module": "pymatgen.io.vasp.inputs",
+              "@class": "Kpoints",
+              "comment": "Kpoints from vasprun.xml",
+              "nkpoints": 0,
+              "generation_style": "Gamma",
+              "kpoints": [
+                [12, 12, 12]
+              ],
+              "usershift": [0.0, 0.0, 0.0],
+              "kpts_weights": null,
+              "coord_type": null,
+              "labels": null,
+              "tet_number": 0,
+              "tet_weight": 0.0,
+              "tet_connections": null
+            },
+            "nkpoints": 189,
+            "potcar_spec": [
+              {
+                "titel": "PAW_PBE C 08Apr2002",
+                "hash": "c0a8167dbb174fe492a3db7f5006c0f8",
+                "summary_stats": null
+              }
+            ],
+            "is_hubbard": false,
+            "hubbards": null
+          },
+          "output": {
+            "energy": -36.91466197,
+            "energy_per_atom": -9.2286654925,
+            "efermi": 2.98250318,
+            "bandgap": 0.18199999999999994,
+            "is_metal": false,
+            "structure": {
+              "@module": "pymatgen.core.structure",
+              "@class": "Structure",
+              "charge": 0.0,
+              "lattice": {
+                "matrix": [
+                  [8.31041718, -1.23318845, -0.21353164],
+                  [8.31041718, 1.23318845, -0.21353164],
+                  [8.18220679, 0.0, 1.9185612]
+                ],
+                "pbc": [
+                  true,
+                  true,
+                  true
+                ],
+                "a": 8.404128938809402,
+                "b": 8.404128938809402,
+                "c": 8.40412904663342,
+                "alpha": 16.875637706198876,
+                "beta": 16.875637706198876,
+                "gamma": 16.875642673623815,
+                "volume": 43.633176859178064
+              },
+              "properties": {},
+              "sites": [
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.91282692, 0.91282692, 0.91282692],
+                  "properties": {},
+                  "label": "C",
+                  "xyz": [22.640883659587757, 0.0, 1.3614794525000065]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.24614994, 0.24614994, 0.24614994],
+                  "properties": {},
+                  "label": "C",
+                  "xyz": [6.105267090890031, 0.0, 0.36713212351812485]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.75385006, 0.75385006, 0.75385006],
+                  "properties": {},
+                  "label": "C",
+                  "xyz": [18.697774059109967, 0.0, 1.1243657964818752]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.08717308, 0.08717308, 0.08717308],
+                  "properties": {},
+                  "label": "C",
+                  "xyz": [2.162157490412242, 0.0, 0.13001846749999363]
+                }
+              ]
+            }
+          },
+          "outcar": {
+            "is_stopped": false,
+            "total_magnetization": -0.0,
+            "magnetization": [
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              }
+            ]
+          }
+        },
+        "aaahilwy": {
+          "nsites": 4,
+          "composition": {
+            "C": 4.0
+          },
+          "formula_pretty": "C",
+          "batch_id": "princeton_2025",
+          "calc_type": "r2SCAN Static",
+          "completed_at": "2025-03-25T17:05:30",
+          "run_type": "r2SCAN",
+          "task_id": "aaahilwy",
+          "task_type": "Static",
+          "meta": {
+            "count": {
+              "total": 2
+            }
+          },
+          "meta_pagination_token": "CM/rAhoOWgxovxEzasSl1lUKTjkiDloMaL8RM2rEpdZVCk45",
+          "input": {
+            "incar": {
+              "PREC": "Accurate",
+              "ALGO": "Fast",
+              "ISPIN": 2,
+              "NELM": 200,
+              "EDIFF": 1e-05,
+              "NSW": 0,
+              "ENCUT": 680.0,
+              "ENAUG": 1360.0,
+              "MAGMOM": [0.0, 0.0, 0.0, 0.0],
+              "LREAL": false,
+              "ISMEAR": -5,
+              "SIGMA": 0.05,
+              "KSPACING": 0.32081761,
+              "LWAVE": false,
+              "LCHARG": true,
+              "LVTOT": false,
+              "LORBIT": 11,
+              "LELF": false,
+              "LASPH": true,
+              "LAECHG": true,
+              "METAGGA": "R2scan",
+              "LMIXTAU": true
+            },
+            "kpoints": {
+              "@module": "pymatgen.io.vasp.inputs",
+              "@class": "Kpoints",
+              "comment": "Kpoints from vasprun.xml",
+              "nkpoints": 0,
+              "generation_style": "Gamma",
+              "kpoints": [
+                [10, 10, 10]
+              ],
+              "usershift": [0.0, 0.0, 0.0],
+              "kpts_weights": null,
+              "coord_type": null,
+              "labels": null,
+              "tet_number": 0,
+              "tet_weight": 0.0,
+              "tet_connections": null
+            },
+            "nkpoints": 116,
+            "potcar_spec": [
+              {
+                "titel": "PAW_PBE C 08Apr2002",
+                "hash": "b0bbe18b2ddb76f88d2a9ec498fc54e2",
+                "summary_stats": {
+                  "keywords": {
+                    "header": [
+                      "copyr",
+                      "dexc",
+                      "eatom",
+                      "eaug",
+                      "enmax",
+                      "enmin",
+                      "icore",
+                      "iunscr",
+                      "lcor",
+                      "lexch",
+                      "lpaw",
+                      "lultra",
+                      "ndata",
+                      "orbitaldescriptions",
+                      "orbitals",
+                      "pomass",
+                      "raug",
+                      "rcore",
+                      "rdep",
+                      "rdept",
+                      "rmax",
+                      "rpacor",
+                      "rrkj",
+                      "rwigs",
+                      "sha256",
+                      "step",
+                      "titel",
+                      "vrhfin",
+                      "zval",
+                      "nentries"
+                    ],
+                    "data": [
+                      "localpart",
+                      "gradientcorrectionsusedforxc",
+                      "corecharge-density(partial)",
+                      "kineticenergydensity(partial)",
+                      "atomicpseudocharge-density",
+                      "nonlocalpart",
+                      "reciprocalspacepart",
+                      "realspacepart",
+                      "reciprocalspacepart",
+                      "realspacepart",
+                      "nonlocalpart",
+                      "reciprocalspacepart",
+                      "realspacepart",
+                      "reciprocalspacepart",
+                      "realspacepart",
+                      "pawradialsets",
+                      "(5e20.12)",
+                      "augmentationcharges(nonsperical)",
+                      "uccopanciesinatom",
+                      "grid",
+                      "aepotential",
+                      "corecharge-density",
+                      "kineticenergy-density",
+                      "mkineticenergy-densitypseudized",
+                      "localpseudopotentialcore",
+                      "pspotentialvalenceonly",
+                      "corecharge-density(pseudized)",
+                      "pseudowavefunction",
+                      "aewavefunction",
+                      "pseudowavefunction",
+                      "aewavefunction",
+                      "pseudowavefunction",
+                      "aewavefunction",
+                      "pseudowavefunction",
+                      "aewavefunction",
+                      "endofdataset"
+                    ]
+                  },
+                  "stats": {
+                    "header": {
+                      "MEAN": 21.94674493902439,
+                      "ABSMEAN": 21.94674493902439,
+                      "VAR": 5952.980070808864,
+                      "MIN": 0.0,
+                      "MAX": 644.873
+                    },
+                    "data": {
+                      "MEAN": 88.56566669109267,
+                      "ABSMEAN": 111.60721363976258,
+                      "VAR": 1749764.404481735,
+                      "MIN": -1781.0705,
+                      "MAX": 38332.8804076
+                    }
+                  }
+                }
+              }
+            ],
+            "is_hubbard": false,
+            "hubbards": null
+          },
+          "output": {
+            "energy": -39.77967215,
+            "energy_per_atom": -9.9449180375,
+            "efermi": 3.51486996,
+            "bandgap": 1.4276000000000004,
+            "is_metal": false,
+            "structure": {
+              "@module": "pymatgen.core.structure",
+              "@class": "Structure",
+              "charge": 0.0,
+              "lattice": {
+                "matrix": [
+                  [7.203240214085505, -1.228134331420671, -0.2771869938399785],
+                  [7.203240214085505, 1.228134331420671, -0.2771869938399784],
+                  [7.075555259312331, 1e-16, 1.8461676495489903]
+                ],
+                "pbc": [
+                  true,
+                  true,
+                  true
+                ],
+                "a": 7.312442556860652,
+                "b": 7.312442556860652,
+                "c": 7.312442630053492,
+                "alpha": 19.337445164125448,
+                "beta": 19.337445164125448,
+                "gamma": 19.33745079325598,
+                "volume": 37.48177786494673
+              },
+              "properties": {},
+              "sites": [
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.9186004094339992, 0.9186004094339992, 0.9186004094401099],
+                  "properties": {
+                    "magmom": 0.0
+                  },
+                  "label": "C",
+                  "xyz": [19.733406778041214, 9.186004094401098e-17, 1.1866421867084207]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.2519415342654838, 0.2519415342654838, 0.251941534267246],
+                  "properties": {
+                    "magmom": -0.0
+                  },
+                  "label": "C",
+                  "xyz": [5.412217030262899, 2.51941534267246e-17, 0.3254564771289652]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.7480584657345162, 0.7480584657345162, 0.748058465732754],
+                  "properties": {
+                    "magmom": -0.0
+                  },
+                  "label": "C",
+                  "xyz": [16.06981865722044, 7.480584657327541e-17, 0.9663371847400682]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.0813995905660008, 0.0813995905660008, 0.0813995905598901],
+                  "properties": {
+                    "magmom": 0.0
+                  },
+                  "label": "C",
+                  "xyz": [1.7486289094421248, 8.13995905598901e-18, 0.10515147516061282]
+                }
+              ]
+            }
+          },
+          "outcar": {
+            "is_stopped": false,
+            "total_magnetization": -0.0,
+            "magnetization": [
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "reference_ids": {
+        "r2SCAN": {
+          "C": "mp-aaahilqv"
+        },
+        "GGA_GGA+U": {
+          "C": "mp-aaafnets"
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "C": "mp-aaahilqv"
+        }
+      }
+    }
+  }
+}

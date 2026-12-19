@@ -238,6 +238,10 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [x] [Li, Scherf, Heilmaier & Stein (2016)](../Li2016-Al-Fe.md) — 46 enabled annealed, diffusion-interface and DTA boundary rows; 16 held DTA temperatures. The digitized ε markers are distinct from extrapolated boundaries. θ formation remains tentative in this source.
 - [x] [Kattner–Burton (1993)](../KattnerBurton1993-Al-Fe.md) — inspected the supplied diagram and transcribed 15 evaluated Table 1 entries as a disabled comparison. Figure overlays and Table 4 are source leads and a historical model, respectively; no primary observations were recovered from them.
 
+## Materials Project
+
+- [x] [2026.09.28 DFT inventory](../MaterialsProject.md) — all 14 binary materials held. ε links to Vogel/Stein and Al₁₂Fe₇ to Chumak; check shared structural inputs. No exact η or ζ. Follow up `AlFe-cryst` via Rzyman above, not as additional calorimetry.
+
 ## COST 507
 
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [34](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=50) — Archived model terms and Table I invariants for comparison only. Seiersten, Li [30]; compare ε/η reaction spacing separately from measurements.

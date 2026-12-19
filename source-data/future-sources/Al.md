@@ -289,6 +289,11 @@ determinations remain priorities.
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 3. Source guide or evaluated comparison; trace reused inputs.
 - [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 3. Source guide or evaluated comparison; trace reused inputs.
 
+## Materials Project
+
+- [x] [2026.09.28 DFT screen](../MaterialsProject.md) — FCC, BCC and HCP held. Check FCC EOS units and failed elasticity before comparisons.
+- [ ] [MPContribs thermochemistry](https://contribs.materialsproject.org/projects/experimental_thermo/) — trace Al-fcc and Al-cr to Kubaschewski and JANAF; check overlap with existing unary evaluations.
+
 ## COST 507
 
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [371](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=387) — Archived assessed functions for comparison only.

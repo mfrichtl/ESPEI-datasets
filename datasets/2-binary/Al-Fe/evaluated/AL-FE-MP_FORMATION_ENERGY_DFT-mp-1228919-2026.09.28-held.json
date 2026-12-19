@@ -1,0 +1,861 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "MP_1228919"
+  ],
+  "output": "MP_FORMATION_ENERGY_DFT",
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [0.75, 0.75]
+  },
+  "values": [
+    [
+      [-0.08600655999999951, -0.0653978449999979]
+    ]
+  ],
+  "reference": "Materials Project 2026.09.28, mp-aaacrxyd",
+  "bibtex": "JainEtAl2013MaterialsProject",
+  "author": "Materials Project (API transcription)",
+  "comments": "Comparison only, unsupported custom output. T=0 static limit; P=-1 unreported. Repeated compositions index dependent schemes, not replicates. No ZPE, thermal or LC-steels reference correction added. See source for linked property data.",
+  "source": {
+    "release": "2026.09.28",
+    "url": "https://materialsproject.org/materials/mp-1228919",
+    "audit": "source-data/MaterialsProject.md",
+    "units": "eV/atom",
+    "scheme_order": [
+      "GGA_GGA+U",
+      "GGA_GGA+U_R2SCAN"
+    ],
+    "property_units": {
+      "thermo": "eV/atom; energy_per_atom includes corrections; entries energy and correction in eV/cell",
+      "structure": "lattice and xyz Å; abc fractional; cell volume Å³; density g/cm³",
+      "magnetism": "μB per source cell; normalized_formula_units per reduced formula; magmoms as supplied",
+      "elasticity": "C, K, G in GPa; compliance in TPa^-1; Young in Pa; Debye in K; longitudinal/transverse m/s; Clarke/Cahill W/(m K); Snyder fields as supplied",
+      "eos": "source energies eV, volumes Å³; normalization and B0 units require review, see MaterialsProject.md",
+      "electronic_dos": "energies and efermi in eV; spin channels in states/eV per DOS cell",
+      "phonons": "frequency THz; density per THz as supplied, no renormalization or truncation",
+      "tasks": "VASP inputs as supplied; output energy eV/cell, energy_per_atom eV/atom, moment μB"
+    },
+    "snapshot_sha256": "ea0cea515819a3d7ca023d5ac95892d350fbaa0944cfe3d1948b6748d1c2d1bf",
+    "snapshot": {
+      "phase": "MP_1228919",
+      "thermo": {
+        "GGA_GGA+U": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:10:44.228000",
+            "license": "BY-C"
+          },
+          "nsites": 4,
+          "composition": {
+            "Al": 1.0,
+            "Fe": 3.0
+          },
+          "material_id": "mp-aaacrxyd",
+          "last_updated": "2026-09-25T17:10:44.229000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaaegadp",
+              "last_updated": "2026-09-25T17:10:44.228000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U",
+          "uncorrected_energy_per_atom": -7.374916425,
+          "energy_per_atom": -7.374916425,
+          "formation_energy_per_atom": -0.08600655999999951,
+          "energy_above_hull": 0.11288661499999986,
+          "is_stable": false,
+          "decomposes_to": [
+            {
+              "material_id": "mp-aaacpigg",
+              "formula": "Al1 Fe3",
+              "amount": 1.0
+            }
+          ],
+          "energy_type": "GGA",
+          "entries": {
+            "GGA": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -29.4996657,
+              "composition": {
+                "Al": 1.0,
+                "Fe": 3.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaacrxyd",
+                "suffix": "GGA",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE Al 04Jan2001",
+                    "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  },
+                  {
+                    "titel": "PAW_PBE Fe_pv 06Sep2000",
+                    "hash": "5963411539032ec3298fa675a32c5e64",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "GGA"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:59:13.799216+00:00",
+                "task_id": "aaaegadp",
+                "material_id": "mp-aaacrxyd",
+                "oxidation_states": {},
+                "license": "BY-C",
+                "run_type": "GGA"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [-1.525042, -1.44411, 1.44411],
+                    [-1.525042, 1.44411, -1.44411],
+                    [0.0, -5.513188, -5.513188]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 2.5488547400673895,
+                  "b": 2.5488547400673895,
+                  "c": 7.7968252415126,
+                  "alpha": 90.0,
+                  "beta": 90.0,
+                  "gamma": 106.50002773293872,
+                  "volume": 48.567402085535015
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0, 0.0, 0.0],
+                    "properties": {
+                      "magmom": -0.052
+                    },
+                    "label": "Al",
+                    "xyz": [0.0, 0.0, 0.0]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.5, 0.5, 0.251141],
+                    "properties": {
+                      "magmom": 2.108
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.525042, -1.384587547508, -1.384587547508]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0, 0.0, 0.5],
+                    "properties": {
+                      "magmom": 2.472
+                    },
+                    "label": "Fe",
+                    "xyz": [0.0, -2.756594, -2.756594]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.5, 0.5, 0.748859],
+                    "properties": {
+                      "magmom": 2.108
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.525042, -4.128600452492001, -4.128600452492001]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:10:44.264000",
+            "license": "BY-C"
+          },
+          "nsites": 4,
+          "composition": {
+            "Al": 1.0,
+            "Fe": 3.0
+          },
+          "material_id": "mp-aaacrxyd",
+          "last_updated": "2026-09-25T17:10:44.265000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaaegadp",
+              "last_updated": "2026-09-25T17:10:44.265000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U_R2SCAN",
+          "uncorrected_energy_per_atom": -7.374916425,
+          "energy_per_atom": -12.558463907499998,
+          "formation_energy_per_atom": -0.0653978449999979,
+          "energy_above_hull": 0.11288661500000075,
+          "is_stable": false,
+          "decomposes_to": [
+            {
+              "material_id": "mp-aaacpigg",
+              "formula": "Al1 Fe3",
+              "amount": 1.0
+            }
+          ],
+          "energy_type": "GGA",
+          "entries": {
+            "GGA": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -29.4996657,
+              "composition": {
+                "Al": 1.0,
+                "Fe": 3.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaacrxyd",
+                "suffix": "GGA",
+                "separator": "-"
+              },
+              "correction": -20.734189929999996,
+              "energy_adjustments": [
+                {
+                  "@module": "pymatgen.core.entries",
+                  "@class": "ConstantEnergyAdjustment",
+                  "@version": null,
+                  "value": -20.734189929999996,
+                  "uncertainty": 0.0,
+                  "name": "MP GGA(+U)/r2SCAN mixing adjustment",
+                  "cls": {
+                    "@module": "pymatgen.analysis.compatibility.mixing_scheme",
+                    "@class": "MaterialsProjectDFTMixingScheme",
+                    "@version": null,
+                    "structure_matcher": {
+                      "version": "1.0",
+                      "@module": "pymatgen.core.structure_matcher",
+                      "@class": "StructureMatcher",
+                      "comparator": {
+                        "version": "1.0",
+                        "@module": "pymatgen.core.structure_matcher",
+                        "@class": "SpeciesComparator"
+                      },
+                      "stol": 0.3,
+                      "ltol": 0.2,
+                      "angle_tol": 5,
+                      "primitive_cell": true,
+                      "scale": true,
+                      "attempt_supercell": false,
+                      "allow_subset": false,
+                      "supercell_size": "num_sites",
+                      "ignored_species": []
+                    },
+                    "run_type_1": "GGA(+U)",
+                    "run_type_2": "r2SCAN",
+                    "compat_1": {
+                      "@module": "pymatgen.analysis.compatibility",
+                      "@class": "MaterialsProject2020Compatibility",
+                      "@version": null
+                    },
+                    "compat_2": null,
+                    "fuzzy_matching": false,
+                    "check_potcar": true
+                  },
+                  "description": "Place GGA(+U) energy onto the r2SCAN hull"
+                }
+              ],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE Al 04Jan2001",
+                    "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  },
+                  {
+                    "titel": "PAW_PBE Fe_pv 06Sep2000",
+                    "hash": "5963411539032ec3298fa675a32c5e64",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "GGA"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:59:13.799216+00:00",
+                "task_id": "aaaegadp",
+                "material_id": "mp-aaacrxyd",
+                "oxidation_states": {},
+                "license": "BY-C",
+                "run_type": "GGA"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [-1.525042, -1.44411, 1.44411],
+                    [-1.525042, 1.44411, -1.44411],
+                    [0.0, -5.513188, -5.513188]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 2.5488547400673895,
+                  "b": 2.5488547400673895,
+                  "c": 7.7968252415126,
+                  "alpha": 90.0,
+                  "beta": 90.0,
+                  "gamma": 106.50002773293872,
+                  "volume": 48.567402085535015
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0, 0.0, 0.0],
+                    "properties": {
+                      "magmom": -0.052
+                    },
+                    "label": "Al",
+                    "xyz": [0.0, 0.0, 0.0]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.5, 0.5, 0.251141],
+                    "properties": {
+                      "magmom": 2.108
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.525042, -1.384587547508, -1.384587547508]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0, 0.0, 0.5],
+                    "properties": {
+                      "magmom": 2.472
+                    },
+                    "label": "Fe",
+                    "xyz": [0.0, -2.756594, -2.756594]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.5, 0.5, 0.748859],
+                    "properties": {
+                      "magmom": 2.108
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.525042, -4.128600452492001, -4.128600452492001]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "phonons": [],
+      "summary": {
+        "phonon_IDs": null,
+        "theoretical": true,
+        "dos": null,
+        "band_gap": 0.0,
+        "efermi": 6.46475959,
+        "is_metal": true,
+        "builder_meta": {
+          "emmet_version": "0.87.3rc1",
+          "pymatgen_version": "2026.9.23",
+          "run_id": "af744faf-5605-43db-b301-50d8e2ef4dda",
+          "batch_id": "vasp6-statics-jan2021",
+          "database_version": "2026.09.28",
+          "build_date": "2026-09-25T19:11:06.383000",
+          "license": "BY-C"
+        },
+        "nsites": 4,
+        "composition": {
+          "Al": 1.0,
+          "Fe": 3.0
+        },
+        "formula_pretty": "AlFe3",
+        "chemsys": "Al-Fe",
+        "volume": 48.567402085535015,
+        "density": 6.650598920805483,
+        "symmetry": {
+          "crystal_system": "Orthorhombic",
+          "symbol": "Cmmm",
+          "hall": "-C 2 2",
+          "number": 65,
+          "point_group": "mmm",
+          "symprec": 0.1,
+          "angle_tolerance": 5.0,
+          "version": "2.7.0"
+        },
+        "material_id": "mp-aaacrxyd",
+        "deprecated": false,
+        "origins": [
+          {
+            "name": "structure",
+            "task_id": "aaaegadp",
+            "last_updated": "2021-02-09T18:05:47.642000"
+          },
+          {
+            "name": "electronic_structure",
+            "task_id": "aaaegadp",
+            "last_updated": "2021-02-09T18:05:47.642000"
+          },
+          {
+            "name": "magnetism",
+            "task_id": "aaaegadp",
+            "last_updated": "2021-02-09T18:05:47.642000"
+          },
+          {
+            "name": "energy",
+            "task_id": "aaaegadp",
+            "last_updated": "2026-09-25T17:10:44.265000"
+          }
+        ],
+        "warnings": [],
+        "structure": {
+          "@module": "pymatgen.core.structure",
+          "@class": "Structure",
+          "charge": 0.0,
+          "lattice": {
+            "matrix": [
+              [-1.525042, -1.44411, 1.44411],
+              [-1.525042, 1.44411, -1.44411],
+              [0.0, -5.513188, -5.513188]
+            ],
+            "pbc": [
+              true,
+              true,
+              true
+            ],
+            "a": 2.5488547400673895,
+            "b": 2.5488547400673895,
+            "c": 7.7968252415126,
+            "alpha": 90.0,
+            "beta": 90.0,
+            "gamma": 106.50002773293872,
+            "volume": 48.567402085535015
+          },
+          "properties": {},
+          "sites": [
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.0, 0.0, 0.0],
+              "properties": {
+                "magmom": -0.052
+              },
+              "label": "Al",
+              "xyz": [0.0, 0.0, 0.0]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.5, 0.5, 0.251141],
+              "properties": {
+                "magmom": 2.108
+              },
+              "label": "Fe",
+              "xyz": [-1.525042, -1.384587547508, -1.384587547508]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.0, 0.0, 0.5],
+              "properties": {
+                "magmom": 2.472
+              },
+              "label": "Fe",
+              "xyz": [0.0, -2.756594, -2.756594]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.5, 0.5, 0.748859],
+              "properties": {
+                "magmom": 2.108
+              },
+              "label": "Fe",
+              "xyz": [-1.525042, -4.128600452492001, -4.128600452492001]
+            }
+          ]
+        },
+        "task_ids": [
+          "aaaegadp",
+          "aaacrxyd"
+        ],
+        "has_props": {
+          "materials": true,
+          "thermo": true,
+          "xas": false,
+          "grain_boundaries": false,
+          "electronic_structure": true,
+          "bandstructure": false,
+          "dos": false,
+          "magnetism": true,
+          "elasticity": false,
+          "dielectric": false,
+          "piezoelectric": false,
+          "surface_properties": false,
+          "oxi_states": true,
+          "provenance": true,
+          "charge_density": true,
+          "eos": false,
+          "phonon": false,
+          "absorption": false,
+          "insertion_electrodes": false,
+          "substrates": false,
+          "chemenv": true
+        }
+      },
+      "magnetism": {
+        "builder_meta": {
+          "emmet_version": "0.87.0rc6",
+          "pymatgen_version": "2026.5.18",
+          "run_id": "991e960c-2909-4a8b-9156-7fb189f3a4bd",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2026-05-31T03:18:29.586000",
+          "license": null
+        },
+        "nsites": 4,
+        "composition": {
+          "Al": 1.0,
+          "Fe": 3.0
+        },
+        "material_id": "mp-aaacrxyd",
+        "last_updated": "2026-05-31T03:18:29.586000",
+        "origins": [
+          {
+            "name": "magnetism",
+            "task_id": "aaaegadp",
+            "last_updated": "2021-02-09T18:05:47.642000"
+          }
+        ],
+        "warnings": [],
+        "ordering": "FM",
+        "is_magnetic": true,
+        "num_magnetic_sites": 3,
+        "magmoms": [0.0, 2.1, 2.5, 2.1],
+        "total_magnetization": 6.4903131,
+        "total_magnetization_normalized_formula_units": 6.4903131
+      },
+      "provenance": {
+        "builder_meta": {
+          "emmet_version": "0.84.3rc4",
+          "pymatgen_version": "2024.11.13",
+          "run_id": "59db3533-439c-4ab4-b4b8-ed0df1d0905c",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2024-11-22T01:06:09.925000",
+          "license": null
+        },
+        "material_id": "mp-aaacrxyd",
+        "last_updated": "2024-11-22T01:06:09.925000",
+        "origins": [],
+        "warnings": [],
+        "references": [
+          "@article{Jain2013,\nauthor = {Jain, Anubhav and Ong, Shyue Ping and Hautier, Geoffroy and Chen, Wei and Richards, William Davidson and Dacek, Stephen and Cholia, Shreyas and Gunter, Dan and Skinner, David and Ceder, Gerbrand and Persson, Kristin a.},\ndoi = {10.1063/1.4812323},\nissn = {2166532X},\njournal = {APL Materials},\nnumber = {1},\npages = {011002},\ntitle = {{The Materials Project: A materials genome approach to accelerating materials innovation}},\nurl = {http://link.aip.org/link/AMPADS/v1/i1/p011002/s1\\&Agg=doi},\nvolume = {1},\nyear = {2013}\n}\n\n@misc{MaterialsProject,\ntitle = {{Materials Project}},\nurl = {http://www.materialsproject.org}\n}"
+        ],
+        "theoretical": true,
+        "database_IDs": {}
+      },
+      "tasks": {
+        "aaaegadp": {
+          "nsites": 4,
+          "composition": {
+            "Al": 1.0,
+            "Fe": 3.0
+          },
+          "formula_pretty": "AlFe3",
+          "batch_id": "vasp6-statics-jan2021",
+          "calc_type": "GGA Static",
+          "completed_at": "2021-01-23T07:00:34",
+          "run_type": "GGA",
+          "task_id": "aaaegadp",
+          "task_type": "Static",
+          "meta": {
+            "count": {
+              "total": 15
+            }
+          },
+          "meta_pagination_token": "CMHtRBoOWgxovxbZGwsTr/0K07kiDloMaL8W2RsLE6/9CtO5",
+          "input": {
+            "incar": {
+              "PREC": "Accurate",
+              "ALGO": "Normal",
+              "ISPIN": 2,
+              "NELM": 100,
+              "IBRION": -1,
+              "EDIFF": 1e-05,
+              "NSW": 0,
+              "ISIF": 3,
+              "ENCUT": 520.0,
+              "MAGMOM": [0.6, 5.0, 5.0, 5.0],
+              "LREAL": "Auto",
+              "ISMEAR": -5,
+              "SIGMA": 0.05,
+              "LWAVE": false,
+              "LCHARG": true,
+              "LVHAR": true,
+              "LASPH": true,
+              "LAECHG": true
+            },
+            "kpoints": {
+              "@module": "pymatgen.io.vasp.inputs",
+              "@class": "Kpoints",
+              "comment": "Kpoints from vasprun.xml",
+              "nkpoints": 0,
+              "generation_style": "Gamma",
+              "kpoints": [
+                [11, 11, 3]
+              ],
+              "usershift": [0.0, 0.0, 0.0],
+              "kpts_weights": null,
+              "coord_type": null,
+              "labels": null,
+              "tet_number": 0,
+              "tet_weight": 0.0,
+              "tet_connections": null
+            },
+            "nkpoints": 72,
+            "potcar_spec": [
+              {
+                "titel": "PAW_PBE Al 04Jan2001",
+                "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                "summary_stats": null
+              },
+              {
+                "titel": "PAW_PBE Fe_pv 06Sep2000",
+                "hash": "5963411539032ec3298fa675a32c5e64",
+                "summary_stats": null
+              }
+            ],
+            "is_hubbard": false,
+            "hubbards": null
+          },
+          "output": {
+            "energy": -29.4996657,
+            "energy_per_atom": -7.374916425,
+            "efermi": 6.46475959,
+            "bandgap": 0.0,
+            "is_metal": true,
+            "structure": {
+              "@module": "pymatgen.core.structure",
+              "@class": "Structure",
+              "charge": 0.0,
+              "lattice": {
+                "matrix": [
+                  [-1.525042, -1.44411, 1.44411],
+                  [-1.525042, 1.44411, -1.44411],
+                  [0.0, -5.513188, -5.513188]
+                ],
+                "pbc": [
+                  true,
+                  true,
+                  true
+                ],
+                "a": 2.5488547400673895,
+                "b": 2.5488547400673895,
+                "c": 7.7968252415126,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 106.50002773293873,
+                "volume": 48.567402085535015
+              },
+              "properties": {},
+              "sites": [
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.0, 0.0, 0.0],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [0.0, 0.0, 0.0]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.5, 0.5, 0.251141],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.525042, -1.384587547508, -1.384587547508]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.0, 0.0, 0.5],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [0.0, -2.756594, -2.756594]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.5, 0.5, 0.748859],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.525042, -4.128600452492001, -4.128600452492001]
+                }
+              ]
+            }
+          },
+          "outcar": {
+            "is_stopped": false,
+            "total_magnetization": 6.4903131,
+            "magnetization": [
+              {
+                "s": -0.012,
+                "p": -0.041,
+                "d": 0.0,
+                "tot": -0.052
+              },
+              {
+                "s": 0.001,
+                "p": -0.02,
+                "d": 2.127,
+                "tot": 2.108
+              },
+              {
+                "s": 0.001,
+                "p": -0.037,
+                "d": 2.508,
+                "tot": 2.472
+              },
+              {
+                "s": 0.001,
+                "p": -0.02,
+                "d": 2.127,
+                "tot": 2.108
+              }
+            ]
+          }
+        }
+      },
+      "reference_ids": {
+        "GGA_GGA+U": {
+          "Al": "mp-aaaaaafe",
+          "Fe": "mp-aaaaaaan"
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "Al": "mp-aaaaaafe",
+          "Fe": "mp-aaaaaaan"
+        }
+      }
+    }
+  }
+}

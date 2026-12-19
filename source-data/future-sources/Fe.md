@@ -351,6 +351,11 @@
 - [ ] G.C. Kennedy, R.C. Newton, Solids Under Pressure, McGraw-Hill, New York, 1962. — Lu pressure [30], Figs. 1–4 and model discussion. Potential primary evidence; check conditions, reduction and reuse before use.
 - [ ] P.C. Johnson, B.A. Stein, R.S. Davis, J. Appl. Phys. 33 (1962) 557. — Lu pressure [31], Figs. 1–4 and model discussion. Potential primary evidence; check conditions, reduction and reuse before use.
 
+## Materials Project
+
+- [x] [2026.09.28 DFT screen](../MaterialsProject.md) — BCC, FCC and HCP held. Recheck HCP energy spread and magnetic states; FCC elasticity failed.
+- [ ] [MPContribs thermochemistry](https://contribs.materialsproject.org/projects/experimental_thermo/) — verify Fe-bcc and Fe-cr against Kubaschewski and JANAF; distinguish evaluated functions from experiments.
+
 ## COST 507
 
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [376](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=392); magnetic [395](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=411) — Archived assessed functions for comparison only. No C–Fe binary chapter.

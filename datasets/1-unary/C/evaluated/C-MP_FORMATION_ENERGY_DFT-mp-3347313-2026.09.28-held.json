@@ -1,0 +1,933 @@
+{
+  "disabled": true,
+  "components": [
+    "C"
+  ],
+  "phases": [
+    "MP_3347313"
+  ],
+  "output": "MP_FORMATION_ENERGY_DFT",
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_C": [1.0, 1.0]
+  },
+  "values": [
+    [
+      [0.0, 0.0]
+    ]
+  ],
+  "reference": "Materials Project 2026.09.28, mp-aaahilqv",
+  "bibtex": "JainEtAl2013MaterialsProject",
+  "author": "Materials Project (API transcription)",
+  "comments": "Comparison only, unsupported custom output. T=0 static limit; P=-1 unreported. Repeated compositions index dependent schemes, not replicates. No ZPE, thermal or LC-steels reference correction added. See source for linked property data.",
+  "source": {
+    "release": "2026.09.28",
+    "url": "https://materialsproject.org/materials/mp-3347313",
+    "audit": "source-data/MaterialsProject.md",
+    "units": "eV/atom",
+    "scheme_order": [
+      "GGA_GGA+U_R2SCAN",
+      "r2SCAN"
+    ],
+    "property_units": {
+      "thermo": "eV/atom; energy_per_atom includes corrections; entries energy and correction in eV/cell",
+      "structure": "lattice and xyz Å; abc fractional; cell volume Å³; density g/cm³",
+      "magnetism": "μB per source cell; normalized_formula_units per reduced formula; magmoms as supplied",
+      "elasticity": "C, K, G in GPa; compliance in TPa^-1; Young in Pa; Debye in K; longitudinal/transverse m/s; Clarke/Cahill W/(m K); Snyder fields as supplied",
+      "eos": "source energies eV, volumes Å³; normalization and B0 units require review, see MaterialsProject.md",
+      "electronic_dos": "energies and efermi in eV; spin channels in states/eV per DOS cell",
+      "phonons": "frequency THz; density per THz as supplied, no renormalization or truncation",
+      "tasks": "VASP inputs as supplied; output energy eV/cell, energy_per_atom eV/atom, moment μB"
+    },
+    "snapshot_sha256": "7c6334f280743acef8c7b122289060eb36da77568a8c529b65b032b7a25372da",
+    "snapshot": {
+      "phase": "MP_3347313",
+      "thermo": {
+        "r2SCAN": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:41:06.684000",
+            "license": "BY-C"
+          },
+          "nsites": 2,
+          "composition": {
+            "C": 2.0
+          },
+          "material_id": "mp-aaahilqv",
+          "last_updated": "2026-09-25T17:41:06.685000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaahilvc",
+              "last_updated": "2026-09-25T17:41:06.684000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "r2SCAN",
+          "uncorrected_energy_per_atom": -9.94723519,
+          "energy_per_atom": -9.94723519,
+          "formation_energy_per_atom": 0.0,
+          "energy_above_hull": 0.0,
+          "is_stable": true,
+          "decomposes_to": null,
+          "energy_type": "r2SCAN",
+          "entries": {
+            "r2SCAN": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -19.89447038,
+              "composition": {
+                "C": 2.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaahilqv",
+                "suffix": "r2SCAN",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE C 08Apr2002",
+                    "hash": "b0bbe18b2ddb76f88d2a9ec498fc54e2",
+                    "summary_stats": {
+                      "keywords": {
+                        "header": [
+                          "copyr",
+                          "dexc",
+                          "eatom",
+                          "eaug",
+                          "enmax",
+                          "enmin",
+                          "icore",
+                          "iunscr",
+                          "lcor",
+                          "lexch",
+                          "lpaw",
+                          "lultra",
+                          "ndata",
+                          "orbitaldescriptions",
+                          "orbitals",
+                          "pomass",
+                          "raug",
+                          "rcore",
+                          "rdep",
+                          "rdept",
+                          "rmax",
+                          "rpacor",
+                          "rrkj",
+                          "rwigs",
+                          "sha256",
+                          "step",
+                          "titel",
+                          "vrhfin",
+                          "zval",
+                          "nentries"
+                        ],
+                        "data": [
+                          "localpart",
+                          "gradientcorrectionsusedforxc",
+                          "corecharge-density(partial)",
+                          "kineticenergydensity(partial)",
+                          "atomicpseudocharge-density",
+                          "nonlocalpart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "nonlocalpart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "pawradialsets",
+                          "(5e20.12)",
+                          "augmentationcharges(nonsperical)",
+                          "uccopanciesinatom",
+                          "grid",
+                          "aepotential",
+                          "corecharge-density",
+                          "kineticenergy-density",
+                          "mkineticenergy-densitypseudized",
+                          "localpseudopotentialcore",
+                          "pspotentialvalenceonly",
+                          "corecharge-density(pseudized)",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "endofdataset"
+                        ]
+                      },
+                      "stats": {
+                        "header": {
+                          "MEAN": 21.94674493902439,
+                          "ABSMEAN": 21.94674493902439,
+                          "VAR": 5952.980070808864,
+                          "MIN": 0.0,
+                          "MAX": 644.873
+                        },
+                        "data": {
+                          "MEAN": 88.56566669109267,
+                          "ABSMEAN": 111.60721363976258,
+                          "VAR": 1749764.404481735,
+                          "MIN": -1781.0705,
+                          "MAX": 38332.8804076
+                        }
+                      }
+                    },
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "r2SCAN"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:58:02.721530+00:00",
+                "task_id": "aaahilvc",
+                "material_id": "mp-aaahilqv",
+                "oxidation_states": {
+                  "C": 0.0
+                },
+                "license": "BY-C",
+                "run_type": "R2SCAN"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [1.228182496311825, 2.1109006426671915, 0.2654440877496775],
+                    [-1.228182496311825, 2.1109006426671915, 0.2654440877496775],
+                    [0.0, 0.7168688539205561, 3.6252036287936775]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 2.4565818388933773,
+                  "b": 2.4565818388933773,
+                  "c": 3.695402860844839,
+                  "alpha": 74.17539139191173,
+                  "beta": 74.17539139191173,
+                  "gamma": 59.9941600876285,
+                  "volume": 18.329778941942045
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.8333307692110452, 0.8333307692110452, 4.21416443785e-05],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "C",
+                    "xyz": [1.0440390759739944e-16, 3.5181871225961885, 0.44255822369605013]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.1666692307889477, 0.1666692307889477, 0.9999578583556215],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "C",
+                    "xyz": [-9.626414637258066e-18, 1.4204830166587203, 3.7135335805969785]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:41:06.833000",
+            "license": "BY-C"
+          },
+          "nsites": 2,
+          "composition": {
+            "C": 2.0
+          },
+          "material_id": "mp-aaahilqv",
+          "last_updated": "2026-09-25T17:41:06.833000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaahilvc",
+              "last_updated": "2026-09-25T17:41:06.833000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U_R2SCAN",
+          "uncorrected_energy_per_atom": -9.94723519,
+          "energy_per_atom": -9.94723519,
+          "formation_energy_per_atom": 0.0,
+          "energy_above_hull": 0.0,
+          "is_stable": true,
+          "decomposes_to": null,
+          "energy_type": "r2SCAN",
+          "entries": {
+            "r2SCAN": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -19.89447038,
+              "composition": {
+                "C": 2.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaahilqv",
+                "suffix": "r2SCAN",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE C 08Apr2002",
+                    "hash": "b0bbe18b2ddb76f88d2a9ec498fc54e2",
+                    "summary_stats": {
+                      "keywords": {
+                        "header": [
+                          "copyr",
+                          "dexc",
+                          "eatom",
+                          "eaug",
+                          "enmax",
+                          "enmin",
+                          "icore",
+                          "iunscr",
+                          "lcor",
+                          "lexch",
+                          "lpaw",
+                          "lultra",
+                          "ndata",
+                          "orbitaldescriptions",
+                          "orbitals",
+                          "pomass",
+                          "raug",
+                          "rcore",
+                          "rdep",
+                          "rdept",
+                          "rmax",
+                          "rpacor",
+                          "rrkj",
+                          "rwigs",
+                          "sha256",
+                          "step",
+                          "titel",
+                          "vrhfin",
+                          "zval",
+                          "nentries"
+                        ],
+                        "data": [
+                          "localpart",
+                          "gradientcorrectionsusedforxc",
+                          "corecharge-density(partial)",
+                          "kineticenergydensity(partial)",
+                          "atomicpseudocharge-density",
+                          "nonlocalpart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "nonlocalpart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "reciprocalspacepart",
+                          "realspacepart",
+                          "pawradialsets",
+                          "(5e20.12)",
+                          "augmentationcharges(nonsperical)",
+                          "uccopanciesinatom",
+                          "grid",
+                          "aepotential",
+                          "corecharge-density",
+                          "kineticenergy-density",
+                          "mkineticenergy-densitypseudized",
+                          "localpseudopotentialcore",
+                          "pspotentialvalenceonly",
+                          "corecharge-density(pseudized)",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "pseudowavefunction",
+                          "aewavefunction",
+                          "endofdataset"
+                        ]
+                      },
+                      "stats": {
+                        "header": {
+                          "MEAN": 21.94674493902439,
+                          "ABSMEAN": 21.94674493902439,
+                          "VAR": 5952.980070808864,
+                          "MIN": 0.0,
+                          "MAX": 644.873
+                        },
+                        "data": {
+                          "MEAN": 88.56566669109267,
+                          "ABSMEAN": 111.60721363976258,
+                          "VAR": 1749764.404481735,
+                          "MIN": -1781.0705,
+                          "MAX": 38332.8804076
+                        }
+                      }
+                    },
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "r2SCAN"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:58:02.721530+00:00",
+                "task_id": "aaahilvc",
+                "material_id": "mp-aaahilqv",
+                "oxidation_states": {
+                  "C": 0.0
+                },
+                "license": "BY-C",
+                "run_type": "R2SCAN"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [1.228182496311825, 2.1109006426671915, 0.2654440877496775],
+                    [-1.228182496311825, 2.1109006426671915, 0.2654440877496775],
+                    [0.0, 0.7168688539205561, 3.6252036287936775]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 2.4565818388933773,
+                  "b": 2.4565818388933773,
+                  "c": 3.695402860844839,
+                  "alpha": 74.17539139191173,
+                  "beta": 74.17539139191173,
+                  "gamma": 59.9941600876285,
+                  "volume": 18.329778941942045
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.8333307692110452, 0.8333307692110452, 4.21416443785e-05],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "C",
+                    "xyz": [1.0440390759739944e-16, 3.5181871225961885, 0.44255822369605013]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "C",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.1666692307889477, 0.1666692307889477, 0.9999578583556215],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "C",
+                    "xyz": [-9.626414637258066e-18, 1.4204830166587203, 3.7135335805969785]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "phonons": [],
+      "summary": {
+        "phonon_IDs": null,
+        "theoretical": true,
+        "dos": null,
+        "band_gap": 1.3761999999999994,
+        "efermi": 3.78118992,
+        "is_metal": false,
+        "builder_meta": {
+          "emmet_version": "0.87.3rc1",
+          "pymatgen_version": "2026.9.23",
+          "run_id": "af744faf-5605-43db-b301-50d8e2ef4dda",
+          "batch_id": "princeton_2025",
+          "database_version": "2026.09.28",
+          "build_date": "2026-09-25T19:10:48.396000",
+          "license": "BY-C"
+        },
+        "nsites": 2,
+        "composition": {
+          "C": 2.0
+        },
+        "formula_pretty": "C",
+        "chemsys": "C",
+        "volume": 18.329778941942045,
+        "density": 2.176156805627503,
+        "symmetry": {
+          "crystal_system": "Monoclinic",
+          "symbol": "C2/m",
+          "hall": "-C 2y",
+          "number": 12,
+          "point_group": "2/m",
+          "symprec": 0.1,
+          "angle_tolerance": 5.0,
+          "version": "2.7.0"
+        },
+        "material_id": "mp-aaahilqv",
+        "deprecated": false,
+        "origins": [
+          {
+            "name": "structure",
+            "task_id": "aaahilvc",
+            "last_updated": "2025-03-26T04:03:47.061000"
+          },
+          {
+            "name": "electronic_structure",
+            "task_id": "aaahilvc",
+            "last_updated": "2025-03-26T04:03:47.061000"
+          },
+          {
+            "name": "magnetism",
+            "task_id": "aaahilvc",
+            "last_updated": "2025-03-26T04:03:47.061000"
+          },
+          {
+            "name": "energy",
+            "task_id": "aaahilvc",
+            "last_updated": "2026-09-25T17:41:06.833000"
+          }
+        ],
+        "warnings": [],
+        "structure": {
+          "@module": "pymatgen.core.structure",
+          "@class": "Structure",
+          "charge": 0.0,
+          "lattice": {
+            "matrix": [
+              [1.228182496311825, 2.1109006426671915, 0.2654440877496775],
+              [-1.228182496311825, 2.1109006426671915, 0.2654440877496775],
+              [0.0, 0.7168688539205561, 3.6252036287936775]
+            ],
+            "pbc": [
+              true,
+              true,
+              true
+            ],
+            "a": 2.4565818388933773,
+            "b": 2.4565818388933773,
+            "c": 3.695402860844839,
+            "alpha": 74.17539139191173,
+            "beta": 74.17539139191173,
+            "gamma": 59.9941600876285,
+            "volume": 18.329778941942045
+          },
+          "properties": {},
+          "sites": [
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.8333307692110452, 0.8333307692110452, 4.21416443785e-05],
+              "properties": {
+                "magmom": -0.0
+              },
+              "label": "C",
+              "xyz": [1.0440390759739944e-16, 3.5181871225961885, 0.44255822369605013]
+            },
+            {
+              "species": [
+                {
+                  "element": "C",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.1666692307889477, 0.1666692307889477, 0.9999578583556215],
+              "properties": {
+                "magmom": -0.0
+              },
+              "label": "C",
+              "xyz": [-9.626414637258066e-18, 1.4204830166587203, 3.7135335805969785]
+            }
+          ]
+        },
+        "task_ids": [
+          "aaahilqv",
+          "aaahilvc"
+        ],
+        "has_props": {
+          "materials": true,
+          "thermo": true,
+          "xas": false,
+          "grain_boundaries": false,
+          "electronic_structure": true,
+          "bandstructure": false,
+          "dos": false,
+          "magnetism": true,
+          "elasticity": false,
+          "dielectric": false,
+          "piezoelectric": false,
+          "surface_properties": false,
+          "oxi_states": true,
+          "provenance": true,
+          "charge_density": false,
+          "eos": false,
+          "phonon": false,
+          "absorption": false,
+          "insertion_electrodes": false,
+          "substrates": false,
+          "chemenv": true
+        }
+      },
+      "magnetism": {
+        "builder_meta": {
+          "emmet_version": "0.87.0rc6",
+          "pymatgen_version": "2026.5.18",
+          "run_id": "991e960c-2909-4a8b-9156-7fb189f3a4bd",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2026-05-31T03:21:12.455000",
+          "license": null
+        },
+        "nsites": 2,
+        "composition": {
+          "C": 2.0
+        },
+        "material_id": "mp-aaahilqv",
+        "last_updated": "2026-05-31T03:21:12.455000",
+        "origins": [
+          {
+            "name": "magnetism",
+            "task_id": "aaahilvc",
+            "last_updated": "2025-03-26T04:03:47.061000"
+          }
+        ],
+        "warnings": [],
+        "ordering": "NM",
+        "is_magnetic": false,
+        "num_magnetic_sites": 0,
+        "magmoms": [0.0, 0.0],
+        "total_magnetization": 0.0,
+        "total_magnetization_normalized_formula_units": 0.0
+      },
+      "provenance": {
+        "builder_meta": {
+          "emmet_version": "0.84.7rc1",
+          "pymatgen_version": "2025.3.10",
+          "run_id": "ce1ee90e-9925-48bb-88cd-50d1b06e8edc",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2025-04-07T22:55:55.051000",
+          "license": null
+        },
+        "material_id": "mp-aaahilqv",
+        "last_updated": "2025-04-07T22:55:55.051000",
+        "origins": [],
+        "warnings": [],
+        "references": [
+          "@article{Jain2013,\nauthor = {Jain, Anubhav and Ong, Shyue Ping and Hautier, Geoffroy and Chen, Wei and Richards, William Davidson and Dacek, Stephen and Cholia, Shreyas and Gunter, Dan and Skinner, David and Ceder, Gerbrand and Persson, Kristin a.},\ndoi = {10.1063/1.4812323},\nissn = {2166532X},\njournal = {APL Materials},\nnumber = {1},\npages = {011002},\ntitle = {{The Materials Project: A materials genome approach to accelerating materials innovation}},\nurl = {http://link.aip.org/link/AMPADS/v1/i1/p011002/s1\\&Agg=doi},\nvolume = {1},\nyear = {2013}\n}\n\n@misc{MaterialsProject,\ntitle = {{Materials Project}},\nurl = {http://www.materialsproject.org}\n}"
+        ],
+        "theoretical": true,
+        "database_IDs": {}
+      },
+      "tasks": {
+        "aaahilvc": {
+          "nsites": 2,
+          "composition": {
+            "C": 2.0
+          },
+          "formula_pretty": "C",
+          "batch_id": "princeton_2025",
+          "calc_type": "r2SCAN Static",
+          "completed_at": "2025-03-25T17:05:53",
+          "run_type": "r2SCAN",
+          "task_id": "aaahilvc",
+          "task_type": "Static",
+          "meta": {
+            "count": {
+              "total": 2
+            }
+          },
+          "meta_pagination_token": "CLvwAhoOWgxovxEzasSl1lUKTfgiDloMaL8RM2rEpdZVCk34",
+          "input": {
+            "incar": {
+              "PREC": "Accurate",
+              "ALGO": "Fast",
+              "ISPIN": 2,
+              "NELM": 200,
+              "EDIFF": 1e-05,
+              "NSW": 0,
+              "ENCUT": 680.0,
+              "ENAUG": 1360.0,
+              "MAGMOM": [0.0, 0.0],
+              "LREAL": false,
+              "ISMEAR": -5,
+              "SIGMA": 0.05,
+              "KSPACING": 0.30499498,
+              "LWAVE": false,
+              "LCHARG": true,
+              "LVTOT": false,
+              "LORBIT": 11,
+              "LELF": false,
+              "LASPH": true,
+              "LAECHG": true,
+              "METAGGA": "R2scan",
+              "LMIXTAU": true
+            },
+            "kpoints": {
+              "@module": "pymatgen.io.vasp.inputs",
+              "@class": "Kpoints",
+              "comment": "Kpoints from vasprun.xml",
+              "nkpoints": 0,
+              "generation_style": "Gamma",
+              "kpoints": [
+                [10, 10, 6]
+              ],
+              "usershift": [0.0, 0.0, 0.0],
+              "kpts_weights": null,
+              "coord_type": null,
+              "labels": null,
+              "tet_number": 0,
+              "tet_weight": 0.0,
+              "tet_connections": null
+            },
+            "nkpoints": 172,
+            "potcar_spec": [
+              {
+                "titel": "PAW_PBE C 08Apr2002",
+                "hash": "b0bbe18b2ddb76f88d2a9ec498fc54e2",
+                "summary_stats": {
+                  "keywords": {
+                    "header": [
+                      "copyr",
+                      "dexc",
+                      "eatom",
+                      "eaug",
+                      "enmax",
+                      "enmin",
+                      "icore",
+                      "iunscr",
+                      "lcor",
+                      "lexch",
+                      "lpaw",
+                      "lultra",
+                      "ndata",
+                      "orbitaldescriptions",
+                      "orbitals",
+                      "pomass",
+                      "raug",
+                      "rcore",
+                      "rdep",
+                      "rdept",
+                      "rmax",
+                      "rpacor",
+                      "rrkj",
+                      "rwigs",
+                      "sha256",
+                      "step",
+                      "titel",
+                      "vrhfin",
+                      "zval",
+                      "nentries"
+                    ],
+                    "data": [
+                      "localpart",
+                      "gradientcorrectionsusedforxc",
+                      "corecharge-density(partial)",
+                      "kineticenergydensity(partial)",
+                      "atomicpseudocharge-density",
+                      "nonlocalpart",
+                      "reciprocalspacepart",
+                      "realspacepart",
+                      "reciprocalspacepart",
+                      "realspacepart",
+                      "nonlocalpart",
+                      "reciprocalspacepart",
+                      "realspacepart",
+                      "reciprocalspacepart",
+                      "realspacepart",
+                      "pawradialsets",
+                      "(5e20.12)",
+                      "augmentationcharges(nonsperical)",
+                      "uccopanciesinatom",
+                      "grid",
+                      "aepotential",
+                      "corecharge-density",
+                      "kineticenergy-density",
+                      "mkineticenergy-densitypseudized",
+                      "localpseudopotentialcore",
+                      "pspotentialvalenceonly",
+                      "corecharge-density(pseudized)",
+                      "pseudowavefunction",
+                      "aewavefunction",
+                      "pseudowavefunction",
+                      "aewavefunction",
+                      "pseudowavefunction",
+                      "aewavefunction",
+                      "pseudowavefunction",
+                      "aewavefunction",
+                      "endofdataset"
+                    ]
+                  },
+                  "stats": {
+                    "header": {
+                      "MEAN": 21.94674493902439,
+                      "ABSMEAN": 21.94674493902439,
+                      "VAR": 5952.980070808864,
+                      "MIN": 0.0,
+                      "MAX": 644.873
+                    },
+                    "data": {
+                      "MEAN": 88.56566669109267,
+                      "ABSMEAN": 111.60721363976258,
+                      "VAR": 1749764.404481735,
+                      "MIN": -1781.0705,
+                      "MAX": 38332.8804076
+                    }
+                  }
+                }
+              }
+            ],
+            "is_hubbard": false,
+            "hubbards": null
+          },
+          "output": {
+            "energy": -19.89447038,
+            "energy_per_atom": -9.94723519,
+            "efermi": 3.78118992,
+            "bandgap": 1.3761999999999994,
+            "is_metal": false,
+            "structure": {
+              "@module": "pymatgen.core.structure",
+              "@class": "Structure",
+              "charge": 0.0,
+              "lattice": {
+                "matrix": [
+                  [1.228182496311825, 2.1109006426671915, 0.2654440877496775],
+                  [-1.228182496311825, 2.1109006426671915, 0.2654440877496775],
+                  [0.0, 0.7168688539205561, 3.6252036287936775]
+                ],
+                "pbc": [
+                  true,
+                  true,
+                  true
+                ],
+                "a": 2.4565818388933773,
+                "b": 2.4565818388933773,
+                "c": 3.695402860844839,
+                "alpha": 74.17539139191173,
+                "beta": 74.17539139191173,
+                "gamma": 59.9941600876285,
+                "volume": 18.32977894194205
+              },
+              "properties": {},
+              "sites": [
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.8333307692110452, 0.8333307692110452, 4.21416443785e-05],
+                  "properties": {
+                    "magmom": -0.0
+                  },
+                  "label": "C",
+                  "xyz": [0.0, 3.5181871225961885, 0.44255822369605013]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "C",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.1666692307889477, 0.1666692307889477, 0.9999578583556215],
+                  "properties": {
+                    "magmom": -0.0
+                  },
+                  "label": "C",
+                  "xyz": [0.0, 1.4204830166587203, 3.7135335805969785]
+                }
+              ]
+            }
+          },
+          "outcar": {
+            "is_stopped": false,
+            "total_magnetization": 0.0,
+            "magnetization": [
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              }
+            ]
+          }
+        }
+      },
+      "reference_ids": {
+        "r2SCAN": {
+          "C": "mp-aaahilqv"
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "C": "mp-aaahilqv"
+        }
+      }
+    }
+  }
+}

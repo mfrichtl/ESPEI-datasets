@@ -1,0 +1,5517 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL13FE4_MC102"
+  ],
+  "output": "MP_FORMATION_ENERGY_DFT",
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [0.23529411764705882, 0.23529411764705882, 0.23529411764705882]
+  },
+  "values": [
+    [
+      [-0.32674975529411765, -0.23065488215686245, -0.23065488215686245]
+    ]
+  ],
+  "reference": "Materials Project 2026.09.28, mp-aaacqllk",
+  "bibtex": "JainEtAl2013MaterialsProject",
+  "author": "Materials Project (API transcription)",
+  "comments": "Comparison only, unsupported custom output. T=0 static limit; P=-1 unreported. Repeated compositions index dependent schemes, not replicates. No ZPE, thermal or LC-steels reference correction added. See source for linked property data.",
+  "source": {
+    "release": "2026.09.28",
+    "url": "https://materialsproject.org/materials/mp-1202900",
+    "audit": "source-data/MaterialsProject.md",
+    "units": "eV/atom",
+    "scheme_order": [
+      "GGA_GGA+U",
+      "GGA_GGA+U_R2SCAN",
+      "r2SCAN"
+    ],
+    "property_units": {
+      "thermo": "eV/atom; energy_per_atom includes corrections; entries energy and correction in eV/cell",
+      "structure": "lattice and xyz Å; abc fractional; cell volume Å³; density g/cm³",
+      "magnetism": "μB per source cell; normalized_formula_units per reduced formula; magmoms as supplied",
+      "elasticity": "C, K, G in GPa; compliance in TPa^-1; Young in Pa; Debye in K; longitudinal/transverse m/s; Clarke/Cahill W/(m K); Snyder fields as supplied",
+      "eos": "source energies eV, volumes Å³; normalization and B0 units require review, see MaterialsProject.md",
+      "electronic_dos": "energies and efermi in eV; spin channels in states/eV per DOS cell",
+      "phonons": "frequency THz; density per THz as supplied, no renormalization or truncation",
+      "tasks": "VASP inputs as supplied; output energy eV/cell, energy_per_atom eV/atom, moment μB"
+    },
+    "snapshot_sha256": "171d85e68eb38670bed3d681b634e85c676e4c8e9fd98c0029f7089551918a71",
+    "snapshot": {
+      "phase": "AL13FE4_MC102",
+      "thermo": {
+        "r2SCAN": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:10:44.259000",
+            "license": "BY-C"
+          },
+          "nsites": 51,
+          "composition": {
+            "Al": 39.0,
+            "Fe": 12.0
+          },
+          "material_id": "mp-aaacqllk",
+          "last_updated": "2026-09-25T17:10:44.261000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaagiyvc",
+              "last_updated": "2026-09-25T17:10:44.259000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "r2SCAN",
+          "uncorrected_energy_per_atom": -8.770115638039217,
+          "energy_per_atom": -8.770115638039217,
+          "formation_energy_per_atom": -0.23065488215686245,
+          "energy_above_hull": 0.0,
+          "is_stable": true,
+          "decomposes_to": null,
+          "energy_type": "r2SCAN",
+          "entries": {
+            "r2SCAN": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -447.27589754,
+              "composition": {
+                "Al": 39.0,
+                "Fe": 12.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaacqllk",
+                "suffix": "r2SCAN",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE Al 04Jan2001",
+                    "hash": "9aafba2c552fad8414179cae2e888e67",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  },
+                  {
+                    "titel": "PAW_PBE Fe_pv 02Aug2007",
+                    "hash": "2d3450a683a1e71b26273cd6ebc44f17",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "r2SCAN"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:57:57.743458+00:00",
+                "task_id": "aaagiyvc",
+                "material_id": "mp-aaacqllk",
+                "oxidation_states": {},
+                "license": "BY-C",
+                "run_type": "R2SCAN"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [0.0, -7.98717534, 0.0],
+                    [-7.28884423, 3.99358718, 2.32674657],
+                    [0.00994426, 0.0, -12.30140845]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 7.98717534,
+                  "b": 8.63074379033878,
+                  "c": 12.301412469388968,
+                  "alpha": 105.68038140437022,
+                  "beta": 90.0,
+                  "gamma": 117.56253483840044,
+                  "volume": 715.9696964337121
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.06598421, 0.13196743, 0.17337218],
+                    "properties": {
+                      "magmom": -0.01
+                    },
+                    "label": "Al",
+                    "xyz": [-0.9601659826687421, -4.0183158340904536e-06, -1.8256672349427059]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.93401591, 0.86803281, 0.8266283],
+                    "properties": {
+                      "magmom": -0.01
+                    },
+                    "label": "Al",
+                    "xyz": [-6.318735731880627, -3.993584141684284, -8.148999991314174]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.32524327, 0.65048655, 0.2816241],
+                    "properties": {
+                      "magmom": 0.003
+                    },
+                    "label": "Al",
+                    "xyz": [-4.738494593387441, -2.7880253265892954e-07, -1.9508557344200115]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.67475675, 0.34951351, 0.7183761],
+                    "properties": {
+                      "magmom": 0.003
+                    },
+                    "label": "Al",
+                    "xyz": [-2.5404058119543618, -3.9935878013257438, -8.023808466256884]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.23695407, 0.47390814, 0.53734146],
+                    "properties": {
+                      "magmom": -0.003
+                    },
+                    "label": "Al",
+                    "xyz": [-3.448899148602012, -2.3221498855848662e-07, -5.507392637339258]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.76304544, 0.52609087, 0.46265773],
+                    "properties": {
+                      "magmom": -0.003
+                    },
+                    "label": "Al",
+                    "xyz": [-3.82999361349705, -3.993587967720403, -4.4672615819990025]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0739699, 0.1479398, 0.57980956],
+                    "properties": {
+                      "magmom": -0.004
+                    },
+                    "label": "Al",
+                    "xyz": [-1.0725443806022283, -7.249050200467961e-08, -6.788255798558295]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.92602985, 0.8520597, 0.42018919],
+                    "properties": {
+                      "magmom": -0.004
+                    },
+                    "label": "Al",
+                    "xyz": [-6.206351957405981, -3.993588087509254, -3.1863918680544265]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.24013244, 0.48026489, 0.95601795],
+                    "properties": {
+                      "magmom": -0.026
+                    },
+                    "label": "Al",
+                    "xyz": [-3.4910690812886176, -1.9539391949775325e-07, -10.64291260298275]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.75986766, 0.51973532, 0.04398212],
+                    "properties": {
+                      "magmom": -0.026
+                    },
+                    "label": "Al",
+                    "xyz": [-3.787832418672572, -3.9935879246703063, 0.6682503505009384]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.47940001, 0.95880002, 0.82909008],
+                    "properties": {
+                      "magmom": -0.01
+                    },
+                    "label": "Al",
+                    "xyz": [-6.980299306181943, -4.698120099270682e-07, -7.968091058072244]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.52059993, 0.04119986, 0.17091019],
+                    "properties": {
+                      "magmom": -0.01
+                    },
+                    "label": "Al",
+                    "xyz": [-0.29859978647179836, -3.9935876901879324, -2.0065744225176254]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.50000013, 2.5e-07, 0.49999981],
+                    "properties": {
+                      "magmom": -0.002
+                    },
+                    "label": "Al",
+                    "xyz": [0.004970305899533099, -3.993587709935999, -6.150701306045752]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.30576208, 0.61152316, 0.77171953],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-4.449622876623969, -4.293234018574561e-06, -8.070377732366468]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.69423912, 0.38847923, 0.22828137],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-2.8292945047639066, -3.9935839067030297, -1.9042896579768356]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.08526736, 0.17053572, 0.78652901],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-1.2351868497579128, 3.910025167204231e-06, -9.278621208211653]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.91473202, 0.82946305, 0.21347191],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-6.0437041458149645, -3.9935920300886885, -0.6960548509824009]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.96796465, 0.37060316, 0.11111818],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-2.70016371631312, -6.251267353828243, -0.5046104870394599]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.40263851, 0.37060316, 0.11111818],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-2.70016371631312, -1.7359083493628547, -0.5046104870394599]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.03203575, 0.62939795, 0.88888205],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-4.578744342016795, 2.257680431839876, -9.470051639595791]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.59736219, 0.62939795, 0.88888205],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-4.578744342016795, -2.2576809687781134, -9.470051639595791]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.15491479, 0.73639918, 0.10944139],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-5.36641060048281, 1.7035427341212341, 0.3671310264900672]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.58148439, 0.73639918, 0.10944139],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-5.36641060048281, -1.7035434557924294, 0.3671310264900672]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.8450846, 0.26360005, 0.89055878],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-1.9124837554166083, -5.697129097006405, -10.341796789324363]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.41851545, 0.26360005, 0.89055878],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-1.9124837554166083, -2.2900465013216444, -10.341796789324363]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.95753677, 0.35568297, 0.33514991],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-2.5891849457497464, -6.227563127350927, -3.2952318044358266]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.39814521, 0.35568297, 0.33514991],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-2.5891849457497464, -1.7596046539147971, -3.2952318044358266]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.04246362, 0.64431766, 0.66485061],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-4.689719611051102, 2.233974368312468, -6.679435006446228]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.60185505, 0.64431766, 0.66485061],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-4.689719611051102, -2.233983066790868, -6.679435006446228]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.25859126, 0.98561225, 0.33112418],
+                    "properties": {
+                      "magmom": -0.005
+                    },
+                    "label": "Al",
+                    "xyz": [-7.18068137649161, 1.8707147110394264, -1.7800238638138386]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.72702099, 0.98561225, 0.33112418],
+                    "properties": {
+                      "magmom": -0.005
+                    },
+                    "label": "Al",
+                    "xyz": [-7.18068137649161, -1.8707156769394317, -1.7800238638138386]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.74140813, 0.01438755, 0.66887636],
+                    "properties": {
+                      "magmom": -0.005
+                    },
+                    "label": "Al",
+                    "xyz": [-0.0982171303696429, -5.864298797579906, -8.194645124296038]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.27297942, 0.01438755, 0.66887636],
+                    "properties": {
+                      "magmom": -0.005
+                    },
+                    "label": "Al",
+                    "xyz": [-0.0982171303696429, -2.122876556519894, -8.194645124296038]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.14380853, 0.72477047, 0.4777108],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-5.27798857793388, 1.7458101129369246, -4.190158466666472]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.58096194, 0.72477047, 0.4777108],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-5.27798857793388, -1.7458108232119853, -4.190158466666472]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.85619098, 0.27522901, 0.52228819],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-2.0009076119108227, -5.739396435886342, -5.78449219881921]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.41903802, 0.27522901, 0.52228819],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-2.0009076119108227, -2.247779093966335, -5.78449219881921]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.75104484, 0.99999964, 0.99999946],
+                    "properties": {
+                      "magmom": -0.028
+                    },
+                    "label": "Al",
+                    "xyz": [-7.278897351385977, -2.0051410829736316, -9.974656074868202]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.2489548, 0.99999964, 0.99999946],
+                    "properties": {
+                      "magmom": -0.028
+                    },
+                    "label": "Al",
+                    "xyz": [-7.278897351385977, 2.005140102973983, -9.974656074868202]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.08457494, 0.16914989, 0.38199386],
+                    "properties": {
+                      "magmom": 0.353
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.2291085534693909, -4.294756946324875e-08, -4.30549357087874]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.91542478, 0.83084956, 0.61800564],
+                    "properties": {
+                      "magmom": 0.353
+                    },
+                    "label": "Fe",
+                    "xyz": [-6.049787412638412, -3.9935880771162853, -5.669163438127649]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.40206854, 0.80413807, 0.62372475],
+                    "properties": {
+                      "magmom": 0.102
+                    },
+                    "label": "Fe",
+                    "xyz": [-5.855034650560401, 3.559624139415165e-06, -5.801667413945218]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.59793159, 0.19586219, 0.37627537],
+                    "properties": {
+                      "magmom": 0.102
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.4238672133457875, -3.9935917196242663, -4.172995337269688]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.09082924, 0.18165749, 0.98786],
+                    "properties": {
+                      "magmom": 0.915
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.3142496111391828, -4.042663963444009e-06, -11.729398409644691]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.90917059, 0.81834219, 0.01213991],
+                    "properties": {
+                      "magmom": 0.915
+                    },
+                    "label": "Fe",
+                    "xyz": [-5.964648027325646, -3.9935840374641267, 1.7547368922125486]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.40331744, 0.80663488, 0.98552375],
+                    "properties": {
+                      "magmom": 0.984
+                    },
+                    "label": "Fe",
+                    "xyz": [-5.869635686398567, -3.952510913750072e-07, -10.246495245643326]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.59668252, 0.19336503, 0.01447605],
+                    "properties": {
+                      "magmom": 0.984
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.4092636295943037, -3.9935878046847413, 0.2718356165178246]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.02496836, 0.6387717, 0.27691777],
+                    "properties": {
+                      "magmom": -0.091
+                    },
+                    "label": "Fe",
+                    "xyz": [-4.653153677528791, 2.351563802794564, -1.9202187338450876]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.61380334, 0.6387717, 0.27691777],
+                    "properties": {
+                      "magmom": -0.091
+                    },
+                    "label": "Fe",
+                    "xyz": [-4.653153677528791, -2.3515644287908297, -1.9202187338450876]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.97502914, 0.3612286, 0.72308238],
+                    "properties": {
+                      "magmom": -0.091
+                    },
+                    "label": "Fe",
+                    "xyz": [-2.6257484776328393, -6.34513079678006, -8.05444429334221]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.38619947, 0.3612286, 0.72308238],
+                    "properties": {
+                      "magmom": -0.091
+                    },
+                    "label": "Fe",
+                    "xyz": [-2.6257484776328393, -1.6420449770957215, -8.05444429334221]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "GGA_GGA+U": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:10:44.224000",
+            "license": "BY-C"
+          },
+          "nsites": 51,
+          "composition": {
+            "Al": 39.0,
+            "Fe": 12.0
+          },
+          "material_id": "mp-aaacqllk",
+          "last_updated": "2026-09-25T17:10:44.227000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaaedjoa",
+              "last_updated": "2026-09-25T17:10:44.226000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U",
+          "uncorrected_energy_per_atom": -5.183959792352941,
+          "energy_per_atom": -5.183959792352941,
+          "formation_energy_per_atom": -0.32674975529411765,
+          "energy_above_hull": 0.0,
+          "is_stable": true,
+          "decomposes_to": null,
+          "energy_type": "GGA",
+          "entries": {
+            "GGA": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -264.38194941,
+              "composition": {
+                "Al": 39.0,
+                "Fe": 12.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaacqllk",
+                "suffix": "GGA",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE Al 04Jan2001",
+                    "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  },
+                  {
+                    "titel": "PAW_PBE Fe_pv 06Sep2000",
+                    "hash": "5963411539032ec3298fa675a32c5e64",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "GGA"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:57:57.743627+00:00",
+                "task_id": "aaaedjoa",
+                "material_id": "mp-aaacqllk",
+                "oxidation_states": {},
+                "license": "BY-C",
+                "run_type": "GGA"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [0.0, -8.039575, 0.0],
+                    [-7.349756, 4.019787, 2.348348],
+                    [0.001718, 0.0, -12.441743]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 8.039575,
+                  "b": 8.700134430800997,
+                  "c": 12.441743118613768,
+                  "alpha": 105.66650042847996,
+                  "beta": 90.0,
+                  "gamma": 117.51865188543324,
+                  "volume": 735.1366541650245
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.065863, 0.131725, 0.173372],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-0.9678487560040001, -4.0856499999639075e-06, -1.847713727096]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.934137, 0.868275, 0.826628],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-6.380189243996001, -4.01978391435, -8.245681272904001]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.322905, 0.64581, 0.281501],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-4.746062303642, -3.229049998962076e-07, -1.985776474363]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.677095, 0.35419, 0.718499],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-2.601975696358, -4.019787677095, -8.107618525637001]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.237425, 0.47485, 0.534396],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-3.489113544272, -2.374249997755277e-07, -5.533704644428]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.762575, 0.52515, 0.465604],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-3.8589244557280002, -4.019787762575, -4.559690355572]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.073833, 0.147666, 0.580435],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-1.0843118821659998, -7.38329999817064e-08, -6.874851942437001]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.926167, 0.852334, 0.419565],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-6.2637261178340005, -4.019787926166999, -3.218543057563]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.2409, 0.4818, 0.961666],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-3.539460298612, -2.408999998139065e-07, -10.833367157438001]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.7591, 0.5182, 0.038334],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-3.8085777013880002, -4.0197877591, 0.739972157438]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.479179, 0.958358, 0.829529],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-7.042272329826001, -4.791789997613344e-07, -8.070228536463]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.520821, 0.041642, 0.170471],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-0.305765670174, -4.019787520821, -2.023166463537]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.5, 0.0, 0.5],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [0.000859, -4.0197875, -6.2208715]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.304748, 0.609495, 0.772768],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-4.478311917796001, -4.324535000038287e-06, -8.183274490364001]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.695252, 0.390505, 0.227232],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-2.869726082204, -4.019783675465, -1.910120509636]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.086965, 0.173931, 0.788458],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-1.276995839992, 3.932822000101673e-06, -9.401341286306]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.913035, 0.826069, 0.211542],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-6.071042160008001, -4.019791932822, -0.692053713694]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.967846, 0.37114, 0.11062],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-2.7275983966800004, -6.289166758269999, -0.5047397339399999]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.403294, 0.37114, 0.11062],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-2.7275983966800004, -1.7504086128699996, -0.5047397339399999]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.032154, 0.62886, 0.88938],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-4.6204396033199995, 2.26937875827, -9.58865526606]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.596706, 0.62886, 0.88938],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-4.6204396033199995, -2.26937938713, -9.58865526606]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.155764, 0.735526, 0.109709],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-5.4057481515940005, 1.704381492662, 0.362299828261]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.579762, 0.735526, 0.109709],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-5.4057481515940005, -1.7043822281879994, 0.362299828261]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.844236, 0.264474, 0.890291],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-1.9422898484059998, -5.724169492662, -10.455694828261]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.420238, 0.264474, 0.890291],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-1.9422898484059998, -2.315405771812, -10.455694828261]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.958072, 0.356414, 0.334262],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-2.618981672868, -6.269783335582, -3.321817794594]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.398341, 0.356414, 0.334262],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-2.618981672868, -1.7697839812569995, -3.321817794594]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.041928, 0.643586, 0.665738],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-4.729056327132, 2.249995335582, -6.771577205406001]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.601659, 0.643586, 0.665738],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-4.729056327132, -2.250004018743, -6.771577205406001]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.258558, 0.983799, 0.329907],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-7.230115822818, 1.8759659979630001, -1.7943156938490004]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.725241, 0.983799, 0.329907],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-7.230115822818, -1.8759669817620002, -1.7943156938490004]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.741442, 0.016201, 0.670093],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-0.117922177182, -5.895753997963, -8.299079306151]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.274759, 0.016201, 0.670093],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-0.117922177182, -2.1438210182379995, -8.299079306151]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.143671, 0.7266, 0.478095],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-5.33951134239, 1.7657234543750002, -4.2420254627850005]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.582929, 0.7266, 0.478095],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-5.33951134239, -1.765724180975, -4.2420254627850005]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.856329, 0.2734, 0.521905],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-2.00852665761, -5.7855114543749995, -5.851369537215]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.417071, 0.2734, 0.521905],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Al",
+                    "xyz": [-2.00852665761, -2.2540638190249997, -5.851369537215]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.749848, 0.0, 0.0],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [0.0, -6.028459234599999, 0.0]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.250152, 0.0, 0.0],
+                    "properties": {
+                      "magmom": 0.0
+                    },
+                    "label": "Al",
+                    "xyz": [0.0, -2.0111157653999996, 0.0]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.085486, 0.170972, 0.383035],
+                    "properties": {
+                      "magmom": 0.001
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.255944428702, -8.548599989415142e-08, -4.364121275749]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.914514, 0.829028, 0.616965],
+                    "properties": {
+                      "magmom": 0.001
+                    },
+                    "label": "Fe",
+                    "xyz": [-6.092093571298, -4.0197879145140005, -5.729273724251]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.40148, 0.802961, 0.623398],
+                    "properties": {
+                      "magmom": 0.001
+                    },
+                    "label": "Fe",
+                    "xyz": [-5.900496429752001, 3.6183070004855482e-06, -5.870525844286]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.59852, 0.197039, 0.376602],
+                    "properties": {
+                      "magmom": 0.001
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.4475415702480001, -4.019791618307, -4.222869155714]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.090678, 0.181355, 0.987867],
+                    "properties": {
+                      "magmom": -0.001
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.331217843874, -4.110464999887793e-06, -11.864902680641002]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.909322, 0.818645, 0.012133],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Fe",
+                    "xyz": [-6.016820156125999, -4.019783889534999, 1.771507680641]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.402193, 0.804386, 0.985274],
+                    "properties": {
+                      "magmom": 0.001
+                    },
+                    "label": "Fe",
+                    "xyz": [-5.910348129084, -4.021929997352897e-07, -10.369547638254]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.597807, 0.195614, 0.014726],
+                    "properties": {
+                      "magmom": 0.001
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.437689870916, -4.0197875978069995, 0.27615263825400005]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.026157, 0.639816, 0.277846],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Fe",
+                    "xyz": [-4.7020141454680005, 2.3616328759170004, -1.9543779016099998]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.613659, 0.639816, 0.277846],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Fe",
+                    "xyz": [-4.7020141454680005, -2.3616335157329984, -1.9543779016099998]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.973843, 0.360184, 0.722154],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Fe",
+                    "xyz": [-2.6460238545320003, -6.381420875917, -8.13901709839]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.386341, 0.360184, 0.722154],
+                    "properties": {
+                      "magmom": -0.0
+                    },
+                    "label": "Fe",
+                    "xyz": [-2.6460238545320003, -1.6581544842669995, -8.13901709839]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "builder_meta": {
+            "emmet_version": "0.87.3rc1",
+            "pymatgen_version": "2026.9.23",
+            "run_id": "1ea0d330-4aa4-4884-9bdb-5ed3e19dc533",
+            "batch_id": null,
+            "database_version": "2026.09.28",
+            "build_date": "2026-09-25T17:10:44.274000",
+            "license": "BY-C"
+          },
+          "nsites": 51,
+          "composition": {
+            "Al": 39.0,
+            "Fe": 12.0
+          },
+          "material_id": "mp-aaacqllk",
+          "last_updated": "2026-09-25T17:10:44.275000",
+          "origins": [
+            {
+              "name": "energy",
+              "task_id": "aaagiyvc",
+              "last_updated": "2026-09-25T17:10:44.274000"
+            }
+          ],
+          "warnings": [],
+          "thermo_type": "GGA_GGA+U_R2SCAN",
+          "uncorrected_energy_per_atom": -8.770115638039217,
+          "energy_per_atom": -8.770115638039217,
+          "formation_energy_per_atom": -0.23065488215686245,
+          "energy_above_hull": 0.0,
+          "is_stable": true,
+          "decomposes_to": null,
+          "energy_type": "r2SCAN",
+          "entries": {
+            "r2SCAN": {
+              "@module": "pymatgen.core.entries",
+              "@class": "ComputedStructureEntry",
+              "energy": -447.27589754,
+              "composition": {
+                "Al": 39.0,
+                "Fe": 12.0
+              },
+              "entry_id": {
+                "identifier": "mp-aaacqllk",
+                "suffix": "r2SCAN",
+                "separator": "-"
+              },
+              "correction": 0.0,
+              "energy_adjustments": [],
+              "parameters": {
+                "potcar_spec": [
+                  {
+                    "titel": "PAW_PBE Al 04Jan2001",
+                    "hash": "9aafba2c552fad8414179cae2e888e67",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  },
+                  {
+                    "titel": "PAW_PBE Fe_pv 02Aug2007",
+                    "hash": "2d3450a683a1e71b26273cd6ebc44f17",
+                    "summary_stats": null,
+                    "@module": "emmet.core.vasp.calculation",
+                    "@class": "PotcarSpec",
+                    "@version": null
+                  }
+                ],
+                "run_type": "r2SCAN"
+              },
+              "data": {
+                "oxide_type": "None",
+                "aspherical": true,
+                "last_updated": "2026-05-29 04:57:57.743458+00:00",
+                "task_id": "aaagiyvc",
+                "material_id": "mp-aaacqllk",
+                "oxidation_states": {},
+                "license": "BY-C",
+                "run_type": "R2SCAN"
+              },
+              "structure": {
+                "@module": "pymatgen.core.structure",
+                "@class": "Structure",
+                "charge": 0.0,
+                "lattice": {
+                  "matrix": [
+                    [0.0, -7.98717534, 0.0],
+                    [-7.28884423, 3.99358718, 2.32674657],
+                    [0.00994426, 0.0, -12.30140845]
+                  ],
+                  "pbc": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "a": 7.98717534,
+                  "b": 8.63074379033878,
+                  "c": 12.301412469388968,
+                  "alpha": 105.68038140437022,
+                  "beta": 90.0,
+                  "gamma": 117.56253483840044,
+                  "volume": 715.9696964337121
+                },
+                "properties": {},
+                "sites": [
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.06598421, 0.13196743, 0.17337218],
+                    "properties": {
+                      "magmom": -0.01
+                    },
+                    "label": "Al",
+                    "xyz": [-0.9601659826687421, -4.0183158340904536e-06, -1.8256672349427059]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.93401591, 0.86803281, 0.8266283],
+                    "properties": {
+                      "magmom": -0.01
+                    },
+                    "label": "Al",
+                    "xyz": [-6.318735731880627, -3.993584141684284, -8.148999991314174]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.32524327, 0.65048655, 0.2816241],
+                    "properties": {
+                      "magmom": 0.003
+                    },
+                    "label": "Al",
+                    "xyz": [-4.738494593387441, -2.7880253265892954e-07, -1.9508557344200115]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.67475675, 0.34951351, 0.7183761],
+                    "properties": {
+                      "magmom": 0.003
+                    },
+                    "label": "Al",
+                    "xyz": [-2.5404058119543618, -3.9935878013257438, -8.023808466256884]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.23695407, 0.47390814, 0.53734146],
+                    "properties": {
+                      "magmom": -0.003
+                    },
+                    "label": "Al",
+                    "xyz": [-3.448899148602012, -2.3221498855848662e-07, -5.507392637339258]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.76304544, 0.52609087, 0.46265773],
+                    "properties": {
+                      "magmom": -0.003
+                    },
+                    "label": "Al",
+                    "xyz": [-3.82999361349705, -3.993587967720403, -4.4672615819990025]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.0739699, 0.1479398, 0.57980956],
+                    "properties": {
+                      "magmom": -0.004
+                    },
+                    "label": "Al",
+                    "xyz": [-1.0725443806022283, -7.249050200467961e-08, -6.788255798558295]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.92602985, 0.8520597, 0.42018919],
+                    "properties": {
+                      "magmom": -0.004
+                    },
+                    "label": "Al",
+                    "xyz": [-6.206351957405981, -3.993588087509254, -3.1863918680544265]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.24013244, 0.48026489, 0.95601795],
+                    "properties": {
+                      "magmom": -0.026
+                    },
+                    "label": "Al",
+                    "xyz": [-3.4910690812886176, -1.9539391949775325e-07, -10.64291260298275]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.75986766, 0.51973532, 0.04398212],
+                    "properties": {
+                      "magmom": -0.026
+                    },
+                    "label": "Al",
+                    "xyz": [-3.787832418672572, -3.9935879246703063, 0.6682503505009384]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.47940001, 0.95880002, 0.82909008],
+                    "properties": {
+                      "magmom": -0.01
+                    },
+                    "label": "Al",
+                    "xyz": [-6.980299306181943, -4.698120099270682e-07, -7.968091058072244]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.52059993, 0.04119986, 0.17091019],
+                    "properties": {
+                      "magmom": -0.01
+                    },
+                    "label": "Al",
+                    "xyz": [-0.29859978647179836, -3.9935876901879324, -2.0065744225176254]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.50000013, 2.5e-07, 0.49999981],
+                    "properties": {
+                      "magmom": -0.002
+                    },
+                    "label": "Al",
+                    "xyz": [0.004970305899533099, -3.993587709935999, -6.150701306045752]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.30576208, 0.61152316, 0.77171953],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-4.449622876623969, -4.293234018574561e-06, -8.070377732366468]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.69423912, 0.38847923, 0.22828137],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-2.8292945047639066, -3.9935839067030297, -1.9042896579768356]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.08526736, 0.17053572, 0.78652901],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-1.2351868497579128, 3.910025167204231e-06, -9.278621208211653]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.91473202, 0.82946305, 0.21347191],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-6.0437041458149645, -3.9935920300886885, -0.6960548509824009]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.96796465, 0.37060316, 0.11111818],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-2.70016371631312, -6.251267353828243, -0.5046104870394599]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.40263851, 0.37060316, 0.11111818],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-2.70016371631312, -1.7359083493628547, -0.5046104870394599]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.03203575, 0.62939795, 0.88888205],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-4.578744342016795, 2.257680431839876, -9.470051639595791]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.59736219, 0.62939795, 0.88888205],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-4.578744342016795, -2.2576809687781134, -9.470051639595791]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.15491479, 0.73639918, 0.10944139],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-5.36641060048281, 1.7035427341212341, 0.3671310264900672]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.58148439, 0.73639918, 0.10944139],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-5.36641060048281, -1.7035434557924294, 0.3671310264900672]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.8450846, 0.26360005, 0.89055878],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-1.9124837554166083, -5.697129097006405, -10.341796789324363]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.41851545, 0.26360005, 0.89055878],
+                    "properties": {
+                      "magmom": -0.015
+                    },
+                    "label": "Al",
+                    "xyz": [-1.9124837554166083, -2.2900465013216444, -10.341796789324363]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.95753677, 0.35568297, 0.33514991],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-2.5891849457497464, -6.227563127350927, -3.2952318044358266]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.39814521, 0.35568297, 0.33514991],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-2.5891849457497464, -1.7596046539147971, -3.2952318044358266]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.04246362, 0.64431766, 0.66485061],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-4.689719611051102, 2.233974368312468, -6.679435006446228]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.60185505, 0.64431766, 0.66485061],
+                    "properties": {
+                      "magmom": -0.007
+                    },
+                    "label": "Al",
+                    "xyz": [-4.689719611051102, -2.233983066790868, -6.679435006446228]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.25859126, 0.98561225, 0.33112418],
+                    "properties": {
+                      "magmom": -0.005
+                    },
+                    "label": "Al",
+                    "xyz": [-7.18068137649161, 1.8707147110394264, -1.7800238638138386]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.72702099, 0.98561225, 0.33112418],
+                    "properties": {
+                      "magmom": -0.005
+                    },
+                    "label": "Al",
+                    "xyz": [-7.18068137649161, -1.8707156769394317, -1.7800238638138386]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.74140813, 0.01438755, 0.66887636],
+                    "properties": {
+                      "magmom": -0.005
+                    },
+                    "label": "Al",
+                    "xyz": [-0.0982171303696429, -5.864298797579906, -8.194645124296038]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.27297942, 0.01438755, 0.66887636],
+                    "properties": {
+                      "magmom": -0.005
+                    },
+                    "label": "Al",
+                    "xyz": [-0.0982171303696429, -2.122876556519894, -8.194645124296038]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.14380853, 0.72477047, 0.4777108],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-5.27798857793388, 1.7458101129369246, -4.190158466666472]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.58096194, 0.72477047, 0.4777108],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-5.27798857793388, -1.7458108232119853, -4.190158466666472]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.85619098, 0.27522901, 0.52228819],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-2.0009076119108227, -5.739396435886342, -5.78449219881921]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.41903802, 0.27522901, 0.52228819],
+                    "properties": {
+                      "magmom": -0.008
+                    },
+                    "label": "Al",
+                    "xyz": [-2.0009076119108227, -2.247779093966335, -5.78449219881921]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.75104484, 0.99999964, 0.99999946],
+                    "properties": {
+                      "magmom": -0.028
+                    },
+                    "label": "Al",
+                    "xyz": [-7.278897351385977, -2.0051410829736316, -9.974656074868202]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Al",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.2489548, 0.99999964, 0.99999946],
+                    "properties": {
+                      "magmom": -0.028
+                    },
+                    "label": "Al",
+                    "xyz": [-7.278897351385977, 2.005140102973983, -9.974656074868202]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.08457494, 0.16914989, 0.38199386],
+                    "properties": {
+                      "magmom": 0.353
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.2291085534693909, -4.294756946324875e-08, -4.30549357087874]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.91542478, 0.83084956, 0.61800564],
+                    "properties": {
+                      "magmom": 0.353
+                    },
+                    "label": "Fe",
+                    "xyz": [-6.049787412638412, -3.9935880771162853, -5.669163438127649]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.40206854, 0.80413807, 0.62372475],
+                    "properties": {
+                      "magmom": 0.102
+                    },
+                    "label": "Fe",
+                    "xyz": [-5.855034650560401, 3.559624139415165e-06, -5.801667413945218]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.59793159, 0.19586219, 0.37627537],
+                    "properties": {
+                      "magmom": 0.102
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.4238672133457875, -3.9935917196242663, -4.172995337269688]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.09082924, 0.18165749, 0.98786],
+                    "properties": {
+                      "magmom": 0.915
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.3142496111391828, -4.042663963444009e-06, -11.729398409644691]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.90917059, 0.81834219, 0.01213991],
+                    "properties": {
+                      "magmom": 0.915
+                    },
+                    "label": "Fe",
+                    "xyz": [-5.964648027325646, -3.9935840374641267, 1.7547368922125486]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.40331744, 0.80663488, 0.98552375],
+                    "properties": {
+                      "magmom": 0.984
+                    },
+                    "label": "Fe",
+                    "xyz": [-5.869635686398567, -3.952510913750072e-07, -10.246495245643326]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.59668252, 0.19336503, 0.01447605],
+                    "properties": {
+                      "magmom": 0.984
+                    },
+                    "label": "Fe",
+                    "xyz": [-1.4092636295943037, -3.9935878046847413, 0.2718356165178246]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.02496836, 0.6387717, 0.27691777],
+                    "properties": {
+                      "magmom": -0.091
+                    },
+                    "label": "Fe",
+                    "xyz": [-4.653153677528791, 2.351563802794564, -1.9202187338450876]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.61380334, 0.6387717, 0.27691777],
+                    "properties": {
+                      "magmom": -0.091
+                    },
+                    "label": "Fe",
+                    "xyz": [-4.653153677528791, -2.3515644287908297, -1.9202187338450876]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.97502914, 0.3612286, 0.72308238],
+                    "properties": {
+                      "magmom": -0.091
+                    },
+                    "label": "Fe",
+                    "xyz": [-2.6257484776328393, -6.34513079678006, -8.05444429334221]
+                  },
+                  {
+                    "species": [
+                      {
+                        "element": "Fe",
+                        "occu": 1.0
+                      }
+                    ],
+                    "abc": [0.38619947, 0.3612286, 0.72308238],
+                    "properties": {
+                      "magmom": -0.091
+                    },
+                    "label": "Fe",
+                    "xyz": [-2.6257484776328393, -1.6420449770957215, -8.05444429334221]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "phonons": [],
+      "summary": {
+        "phonon_IDs": null,
+        "theoretical": false,
+        "dos": null,
+        "band_gap": 0.0,
+        "efermi": 8.93799873,
+        "is_metal": true,
+        "builder_meta": {
+          "emmet_version": "0.87.3rc1",
+          "pymatgen_version": "2026.9.23",
+          "run_id": "af744faf-5605-43db-b301-50d8e2ef4dda",
+          "batch_id": "r2scan-bryli-2023",
+          "database_version": "2026.09.28",
+          "build_date": "2026-09-25T19:11:06.383000",
+          "license": "BY-C"
+        },
+        "nsites": 51,
+        "composition": {
+          "Al": 39.0,
+          "Fe": 12.0
+        },
+        "formula_pretty": "Al13Fe4",
+        "chemsys": "Al-Fe",
+        "volume": 715.9696964337121,
+        "density": 3.994785989271129,
+        "symmetry": {
+          "crystal_system": "Monoclinic",
+          "symbol": "C2/m",
+          "hall": "-C 2y",
+          "number": 12,
+          "point_group": "2/m",
+          "symprec": 0.1,
+          "angle_tolerance": 5.0,
+          "version": "2.7.0"
+        },
+        "material_id": "mp-aaacqllk",
+        "deprecated": false,
+        "origins": [
+          {
+            "name": "structure",
+            "task_id": "aaagiyvc",
+            "last_updated": "2023-03-13T19:16:35.022000"
+          },
+          {
+            "name": "electronic_structure",
+            "task_id": "aaagiyvc",
+            "last_updated": "2023-03-13T19:16:35.022000"
+          },
+          {
+            "name": "magnetism",
+            "task_id": "aaagiyvc",
+            "last_updated": "2023-03-13T19:16:35.022000"
+          },
+          {
+            "name": "energy",
+            "task_id": "aaagiyvc",
+            "last_updated": "2026-09-25T17:10:44.274000"
+          }
+        ],
+        "warnings": [],
+        "structure": {
+          "@module": "pymatgen.core.structure",
+          "@class": "Structure",
+          "charge": 0.0,
+          "lattice": {
+            "matrix": [
+              [0.0, -7.98717534, 0.0],
+              [-7.28884423, 3.99358718, 2.32674657],
+              [0.00994426, 0.0, -12.30140845]
+            ],
+            "pbc": [
+              true,
+              true,
+              true
+            ],
+            "a": 7.98717534,
+            "b": 8.63074379033878,
+            "c": 12.301412469388968,
+            "alpha": 105.68038140437022,
+            "beta": 90.0,
+            "gamma": 117.56253483840044,
+            "volume": 715.9696964337121
+          },
+          "properties": {},
+          "sites": [
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.06598421, 0.13196743, 0.17337218],
+              "properties": {
+                "magmom": -0.01
+              },
+              "label": "Al",
+              "xyz": [-0.9601659826687421, -4.0183158340904536e-06, -1.8256672349427059]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.93401591, 0.86803281, 0.8266283],
+              "properties": {
+                "magmom": -0.01
+              },
+              "label": "Al",
+              "xyz": [-6.318735731880627, -3.993584141684284, -8.148999991314174]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.32524327, 0.65048655, 0.2816241],
+              "properties": {
+                "magmom": 0.003
+              },
+              "label": "Al",
+              "xyz": [-4.738494593387441, -2.7880253265892954e-07, -1.9508557344200115]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.67475675, 0.34951351, 0.7183761],
+              "properties": {
+                "magmom": 0.003
+              },
+              "label": "Al",
+              "xyz": [-2.5404058119543618, -3.9935878013257438, -8.023808466256884]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.23695407, 0.47390814, 0.53734146],
+              "properties": {
+                "magmom": -0.003
+              },
+              "label": "Al",
+              "xyz": [-3.448899148602012, -2.3221498855848662e-07, -5.507392637339258]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.76304544, 0.52609087, 0.46265773],
+              "properties": {
+                "magmom": -0.003
+              },
+              "label": "Al",
+              "xyz": [-3.82999361349705, -3.993587967720403, -4.4672615819990025]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.0739699, 0.1479398, 0.57980956],
+              "properties": {
+                "magmom": -0.004
+              },
+              "label": "Al",
+              "xyz": [-1.0725443806022283, -7.249050200467961e-08, -6.788255798558295]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.92602985, 0.8520597, 0.42018919],
+              "properties": {
+                "magmom": -0.004
+              },
+              "label": "Al",
+              "xyz": [-6.206351957405981, -3.993588087509254, -3.1863918680544265]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.24013244, 0.48026489, 0.95601795],
+              "properties": {
+                "magmom": -0.026
+              },
+              "label": "Al",
+              "xyz": [-3.4910690812886176, -1.9539391949775325e-07, -10.64291260298275]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.75986766, 0.51973532, 0.04398212],
+              "properties": {
+                "magmom": -0.026
+              },
+              "label": "Al",
+              "xyz": [-3.787832418672572, -3.9935879246703063, 0.6682503505009384]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.47940001, 0.95880002, 0.82909008],
+              "properties": {
+                "magmom": -0.01
+              },
+              "label": "Al",
+              "xyz": [-6.980299306181943, -4.698120099270682e-07, -7.968091058072244]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.52059993, 0.04119986, 0.17091019],
+              "properties": {
+                "magmom": -0.01
+              },
+              "label": "Al",
+              "xyz": [-0.29859978647179836, -3.9935876901879324, -2.0065744225176254]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.50000013, 2.5e-07, 0.49999981],
+              "properties": {
+                "magmom": -0.002
+              },
+              "label": "Al",
+              "xyz": [0.004970305899533099, -3.993587709935999, -6.150701306045752]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.30576208, 0.61152316, 0.77171953],
+              "properties": {
+                "magmom": -0.007
+              },
+              "label": "Al",
+              "xyz": [-4.449622876623969, -4.293234018574561e-06, -8.070377732366468]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.69423912, 0.38847923, 0.22828137],
+              "properties": {
+                "magmom": -0.007
+              },
+              "label": "Al",
+              "xyz": [-2.8292945047639066, -3.9935839067030297, -1.9042896579768356]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.08526736, 0.17053572, 0.78652901],
+              "properties": {
+                "magmom": -0.008
+              },
+              "label": "Al",
+              "xyz": [-1.2351868497579128, 3.910025167204231e-06, -9.278621208211653]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.91473202, 0.82946305, 0.21347191],
+              "properties": {
+                "magmom": -0.008
+              },
+              "label": "Al",
+              "xyz": [-6.0437041458149645, -3.9935920300886885, -0.6960548509824009]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.96796465, 0.37060316, 0.11111818],
+              "properties": {
+                "magmom": -0.015
+              },
+              "label": "Al",
+              "xyz": [-2.70016371631312, -6.251267353828243, -0.5046104870394599]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.40263851, 0.37060316, 0.11111818],
+              "properties": {
+                "magmom": -0.015
+              },
+              "label": "Al",
+              "xyz": [-2.70016371631312, -1.7359083493628547, -0.5046104870394599]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.03203575, 0.62939795, 0.88888205],
+              "properties": {
+                "magmom": -0.015
+              },
+              "label": "Al",
+              "xyz": [-4.578744342016795, 2.257680431839876, -9.470051639595791]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.59736219, 0.62939795, 0.88888205],
+              "properties": {
+                "magmom": -0.015
+              },
+              "label": "Al",
+              "xyz": [-4.578744342016795, -2.2576809687781134, -9.470051639595791]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.15491479, 0.73639918, 0.10944139],
+              "properties": {
+                "magmom": -0.015
+              },
+              "label": "Al",
+              "xyz": [-5.36641060048281, 1.7035427341212341, 0.3671310264900672]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.58148439, 0.73639918, 0.10944139],
+              "properties": {
+                "magmom": -0.015
+              },
+              "label": "Al",
+              "xyz": [-5.36641060048281, -1.7035434557924294, 0.3671310264900672]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.8450846, 0.26360005, 0.89055878],
+              "properties": {
+                "magmom": -0.015
+              },
+              "label": "Al",
+              "xyz": [-1.9124837554166083, -5.697129097006405, -10.341796789324363]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.41851545, 0.26360005, 0.89055878],
+              "properties": {
+                "magmom": -0.015
+              },
+              "label": "Al",
+              "xyz": [-1.9124837554166083, -2.2900465013216444, -10.341796789324363]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.95753677, 0.35568297, 0.33514991],
+              "properties": {
+                "magmom": -0.007
+              },
+              "label": "Al",
+              "xyz": [-2.5891849457497464, -6.227563127350927, -3.2952318044358266]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.39814521, 0.35568297, 0.33514991],
+              "properties": {
+                "magmom": -0.007
+              },
+              "label": "Al",
+              "xyz": [-2.5891849457497464, -1.7596046539147971, -3.2952318044358266]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.04246362, 0.64431766, 0.66485061],
+              "properties": {
+                "magmom": -0.007
+              },
+              "label": "Al",
+              "xyz": [-4.689719611051102, 2.233974368312468, -6.679435006446228]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.60185505, 0.64431766, 0.66485061],
+              "properties": {
+                "magmom": -0.007
+              },
+              "label": "Al",
+              "xyz": [-4.689719611051102, -2.233983066790868, -6.679435006446228]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.25859126, 0.98561225, 0.33112418],
+              "properties": {
+                "magmom": -0.005
+              },
+              "label": "Al",
+              "xyz": [-7.18068137649161, 1.8707147110394264, -1.7800238638138386]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.72702099, 0.98561225, 0.33112418],
+              "properties": {
+                "magmom": -0.005
+              },
+              "label": "Al",
+              "xyz": [-7.18068137649161, -1.8707156769394317, -1.7800238638138386]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.74140813, 0.01438755, 0.66887636],
+              "properties": {
+                "magmom": -0.005
+              },
+              "label": "Al",
+              "xyz": [-0.0982171303696429, -5.864298797579906, -8.194645124296038]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.27297942, 0.01438755, 0.66887636],
+              "properties": {
+                "magmom": -0.005
+              },
+              "label": "Al",
+              "xyz": [-0.0982171303696429, -2.122876556519894, -8.194645124296038]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.14380853, 0.72477047, 0.4777108],
+              "properties": {
+                "magmom": -0.008
+              },
+              "label": "Al",
+              "xyz": [-5.27798857793388, 1.7458101129369246, -4.190158466666472]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.58096194, 0.72477047, 0.4777108],
+              "properties": {
+                "magmom": -0.008
+              },
+              "label": "Al",
+              "xyz": [-5.27798857793388, -1.7458108232119853, -4.190158466666472]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.85619098, 0.27522901, 0.52228819],
+              "properties": {
+                "magmom": -0.008
+              },
+              "label": "Al",
+              "xyz": [-2.0009076119108227, -5.739396435886342, -5.78449219881921]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.41903802, 0.27522901, 0.52228819],
+              "properties": {
+                "magmom": -0.008
+              },
+              "label": "Al",
+              "xyz": [-2.0009076119108227, -2.247779093966335, -5.78449219881921]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.75104484, 0.99999964, 0.99999946],
+              "properties": {
+                "magmom": -0.028
+              },
+              "label": "Al",
+              "xyz": [-7.278897351385977, -2.0051410829736316, -9.974656074868202]
+            },
+            {
+              "species": [
+                {
+                  "element": "Al",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.2489548, 0.99999964, 0.99999946],
+              "properties": {
+                "magmom": -0.028
+              },
+              "label": "Al",
+              "xyz": [-7.278897351385977, 2.005140102973983, -9.974656074868202]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.08457494, 0.16914989, 0.38199386],
+              "properties": {
+                "magmom": 0.353
+              },
+              "label": "Fe",
+              "xyz": [-1.2291085534693909, -4.294756946324875e-08, -4.30549357087874]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.91542478, 0.83084956, 0.61800564],
+              "properties": {
+                "magmom": 0.353
+              },
+              "label": "Fe",
+              "xyz": [-6.049787412638412, -3.9935880771162853, -5.669163438127649]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.40206854, 0.80413807, 0.62372475],
+              "properties": {
+                "magmom": 0.102
+              },
+              "label": "Fe",
+              "xyz": [-5.855034650560401, 3.559624139415165e-06, -5.801667413945218]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.59793159, 0.19586219, 0.37627537],
+              "properties": {
+                "magmom": 0.102
+              },
+              "label": "Fe",
+              "xyz": [-1.4238672133457875, -3.9935917196242663, -4.172995337269688]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.09082924, 0.18165749, 0.98786],
+              "properties": {
+                "magmom": 0.915
+              },
+              "label": "Fe",
+              "xyz": [-1.3142496111391828, -4.042663963444009e-06, -11.729398409644691]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.90917059, 0.81834219, 0.01213991],
+              "properties": {
+                "magmom": 0.915
+              },
+              "label": "Fe",
+              "xyz": [-5.964648027325646, -3.9935840374641267, 1.7547368922125486]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.40331744, 0.80663488, 0.98552375],
+              "properties": {
+                "magmom": 0.984
+              },
+              "label": "Fe",
+              "xyz": [-5.869635686398567, -3.952510913750072e-07, -10.246495245643326]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.59668252, 0.19336503, 0.01447605],
+              "properties": {
+                "magmom": 0.984
+              },
+              "label": "Fe",
+              "xyz": [-1.4092636295943037, -3.9935878046847413, 0.2718356165178246]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.02496836, 0.6387717, 0.27691777],
+              "properties": {
+                "magmom": -0.091
+              },
+              "label": "Fe",
+              "xyz": [-4.653153677528791, 2.351563802794564, -1.9202187338450876]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.61380334, 0.6387717, 0.27691777],
+              "properties": {
+                "magmom": -0.091
+              },
+              "label": "Fe",
+              "xyz": [-4.653153677528791, -2.3515644287908297, -1.9202187338450876]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.97502914, 0.3612286, 0.72308238],
+              "properties": {
+                "magmom": -0.091
+              },
+              "label": "Fe",
+              "xyz": [-2.6257484776328393, -6.34513079678006, -8.05444429334221]
+            },
+            {
+              "species": [
+                {
+                  "element": "Fe",
+                  "occu": 1.0
+                }
+              ],
+              "abc": [0.38619947, 0.3612286, 0.72308238],
+              "properties": {
+                "magmom": -0.091
+              },
+              "label": "Fe",
+              "xyz": [-2.6257484776328393, -1.6420449770957215, -8.05444429334221]
+            }
+          ]
+        },
+        "task_ids": [
+          "aaaedjoa",
+          "aaaganva",
+          "aaacqllk",
+          "aaaeitof",
+          "aaagiyvc"
+        ],
+        "has_props": {
+          "materials": true,
+          "thermo": true,
+          "xas": false,
+          "grain_boundaries": false,
+          "electronic_structure": true,
+          "bandstructure": false,
+          "dos": false,
+          "magnetism": true,
+          "elasticity": false,
+          "dielectric": false,
+          "piezoelectric": false,
+          "surface_properties": false,
+          "oxi_states": true,
+          "provenance": true,
+          "charge_density": true,
+          "eos": false,
+          "phonon": false,
+          "absorption": false,
+          "insertion_electrodes": false,
+          "substrates": false,
+          "chemenv": true
+        }
+      },
+      "magnetism": {
+        "builder_meta": {
+          "emmet_version": "0.87.0rc6",
+          "pymatgen_version": "2026.5.18",
+          "run_id": "991e960c-2909-4a8b-9156-7fb189f3a4bd",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2026-05-31T03:19:44.999000",
+          "license": null
+        },
+        "nsites": 51,
+        "composition": {
+          "Al": 39.0,
+          "Fe": 12.0
+        },
+        "material_id": "mp-aaacqllk",
+        "last_updated": "2026-05-31T03:19:44.999000",
+        "origins": [
+          {
+            "name": "magnetism",
+            "task_id": "aaagiyvc",
+            "last_updated": "2023-03-13T19:16:35.022000"
+          }
+        ],
+        "warnings": [],
+        "ordering": "FiM",
+        "is_magnetic": true,
+        "num_magnetic_sites": 12,
+        "magmoms": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.4, 0.4, 0.1, 0.1, 0.9, 0.9, 1.0, 1.0, -0.1, -0.1, -0.1, -0.1],
+        "total_magnetization": 3.2949892,
+        "total_magnetization_normalized_formula_units": 1.0983297333333333
+      },
+      "provenance": {
+        "builder_meta": {
+          "emmet_version": "0.84.3rc4",
+          "pymatgen_version": "2024.11.13",
+          "run_id": "59db3533-439c-4ab4-b4b8-ed0df1d0905c",
+          "batch_id": null,
+          "database_version": "2026.09.28",
+          "build_date": "2024-11-22T01:04:36.023000",
+          "license": null
+        },
+        "material_id": "mp-aaacqllk",
+        "last_updated": "2024-11-22T01:04:36.023000",
+        "origins": [],
+        "warnings": [],
+        "references": [
+          "@article{Sugiyama2012,\n    author = \"Sugiyama, Kazumasa and Obata, Tatsuo and Hiraga, Kenji\",\n    title = \"The crystalline structure of O-Al Fe Pd\",\n    journal = \"Materials Transactions, JPN\",\n    year = \"2012\",\n    volume = \"53\",\n    pages = \"1357-1362\",\n    ASTM_id = \"MTARCE\"\n}\n",
+          "@misc{sd_0261719,\n    freeform = \"Barlock J.G., Mondolfo L.F.:<i>Structure of Some Aluminium-Iron-Magnesium-Manganese-Silicon Alloys</i>. Zeitschrift für Metallkunde<b>66</b>(1975) 605-611\"\n}\n",
+          "@misc{sd_0456766,\n    freeform = \"Van Der Kraan A.M., Buschow K.H.J.:<i>The <sup>57</sup>Fe Mössbauer isomer shift in intermetallic compounds of iron</i>. Physica B+C: Physics of Condensed Matter and Atomic, Molecular and Plasma Physics, Optics<b>138</b>(1986) 55-62\"\n}\n",
+          "@misc{sd_1201136,\n    freeform = \"Stein F., Sauthoff G., Palm M.:<i>Phases and phase equilibria in the Fe-Al-Zr system</i>. Zeitschrift für Metallkunde<b>95</b>(2004) 469-485\"\n}\n",
+          "@misc{sd_0261951,\n    freeform = \"Griger A., Stefaniay V., Turmezey T.:<i>Crystallographic Data and Chemical Compositions of Aluminium-Rich Al-Fe Intermetallic Phases</i>. Zeitschrift für Metallkunde<b>77</b>(1986) 30-35\"\n}\n",
+          "@misc{sd_1823950,\n    freeform = \"Chen H.L., Du Y., Xu H., Xiong W.:<i>Experimental investigation and thermodynamic modeling of the ternary Al-Cu-Fe system</i>. Journal of Materials Research<b>24</b>(2009) 3154-3164\"\n}\n",
+          "@article{Jain2013,\nauthor = {Jain, Anubhav and Ong, Shyue Ping and Hautier, Geoffroy and Chen, Wei and Richards, William Davidson and Dacek, Stephen and Cholia, Shreyas and Gunter, Dan and Skinner, David and Ceder, Gerbrand and Persson, Kristin a.},\ndoi = {10.1063/1.4812323},\nissn = {2166532X},\njournal = {APL Materials},\nnumber = {1},\npages = {011002},\ntitle = {{The Materials Project: A materials genome approach to accelerating materials innovation}},\nurl = {http://link.aip.org/link/AMPADS/v1/i1/p011002/s1\\&Agg=doi},\nvolume = {1},\nyear = {2013}\n}\n\n@misc{MaterialsProject,\ntitle = {{Materials Project}},\nurl = {http://www.materialsproject.org}\n}"
+        ],
+        "theoretical": false,
+        "database_IDs": {
+          "icsd": [
+            "icsd-290494"
+          ],
+          "pauling": [
+            "pf-20483",
+            "pf-1556",
+            "pf-8556",
+            "pf-13326",
+            "pf-32966"
+          ]
+        }
+      },
+      "tasks": {
+        "aaaedjoa": {
+          "nsites": 51,
+          "composition": {
+            "Al": 39.0,
+            "Fe": 12.0
+          },
+          "formula_pretty": "Al13Fe4",
+          "batch_id": "vasp6-statics-jan2021",
+          "calc_type": "GGA Static",
+          "completed_at": "2021-01-24T10:40:06",
+          "run_type": "GGA",
+          "task_id": "aaaedjoa",
+          "task_type": "Static",
+          "meta": {
+            "count": {
+              "total": 15
+            }
+          },
+          "meta_pagination_token": "CJOyRRoOWgxovxawYsuKIBwK9aUiDloMaL8WsGLLiiAcCvWl",
+          "input": {
+            "incar": {
+              "PREC": "Accurate",
+              "ALGO": "Normal",
+              "ISPIN": 2,
+              "NELM": 100,
+              "IBRION": -1,
+              "EDIFF": 1e-05,
+              "NSW": 0,
+              "ISIF": 3,
+              "ISYM": 0,
+              "SYMPREC": 1e-06,
+              "ENCUT": 520.0,
+              "MAGMOM": [0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0],
+              "LREAL": "Auto",
+              "ISMEAR": -5,
+              "SIGMA": 0.05,
+              "LWAVE": false,
+              "LCHARG": true,
+              "LVHAR": true,
+              "LASPH": true,
+              "LAECHG": true
+            },
+            "kpoints": {
+              "@module": "pymatgen.io.vasp.inputs",
+              "@class": "Kpoints",
+              "comment": "Kpoints from vasprun.xml",
+              "nkpoints": 0,
+              "generation_style": "Gamma",
+              "kpoints": [
+                [3, 3, 2]
+              ],
+              "usershift": [0.0, 0.0, 0.0],
+              "kpts_weights": null,
+              "coord_type": null,
+              "labels": null,
+              "tet_number": 0,
+              "tet_weight": 0.0,
+              "tet_connections": null
+            },
+            "nkpoints": 10,
+            "potcar_spec": [
+              {
+                "titel": "PAW_PBE Al 04Jan2001",
+                "hash": "a6fd9a46aec185f4ad2acd0cbe4ae2fa",
+                "summary_stats": null
+              },
+              {
+                "titel": "PAW_PBE Fe_pv 06Sep2000",
+                "hash": "5963411539032ec3298fa675a32c5e64",
+                "summary_stats": null
+              }
+            ],
+            "is_hubbard": false,
+            "hubbards": null
+          },
+          "output": {
+            "energy": -264.38194941,
+            "energy_per_atom": -5.183959792352941,
+            "efermi": 7.81269185,
+            "bandgap": 0.0,
+            "is_metal": true,
+            "structure": {
+              "@module": "pymatgen.core.structure",
+              "@class": "Structure",
+              "charge": 0.0,
+              "lattice": {
+                "matrix": [
+                  [0.0, -8.039575, 0.0],
+                  [-7.349756, 4.019787, 2.348348],
+                  [0.001718, 0.0, -12.441743]
+                ],
+                "pbc": [
+                  true,
+                  true,
+                  true
+                ],
+                "a": 8.039575,
+                "b": 8.700134430800997,
+                "c": 12.441743118613768,
+                "alpha": 105.66650042847996,
+                "beta": 90.0,
+                "gamma": 117.51865188543324,
+                "volume": 735.1366541650245
+              },
+              "properties": {},
+              "sites": [
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.065863, 0.131725, 0.173372],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-0.9678487560040001, -4.085649999985286e-06, -1.847713727096]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.934137, 0.868275, 0.826628],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-6.380189243996001, -4.019783914349999, -8.245681272904001]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.322905, 0.64581, 0.281501],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.746062303642, -3.229050000719269e-07, -1.985776474363]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.677095, 0.35419, 0.718499],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.601975696358, -4.019787677095, -8.107618525637001]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.237425, 0.47485, 0.534396],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-3.489113544272, -2.3742499988266275e-07, -5.533704644428001]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.762575, 0.52515, 0.465604],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-3.8589244557280002, -4.019787762575, -4.559690355572]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.073833, 0.147666, 0.580435],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-1.0843118821659998, -7.38329999361298e-08, -6.874851942437001]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.926167, 0.852334, 0.419565],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-6.2637261178340005, -4.019787926166999, -3.2185430575630005]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.2409, 0.4818, 0.961666],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-3.539460298612, -2.408999997260963e-07, -10.833367157438]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.7591, 0.5182, 0.038334],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-3.8085777013880002, -4.0197877591, 0.739972157438]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.479179, 0.958358, 0.829529],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-7.042272329826001, -4.791789995906015e-07, -8.070228536462999]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.520821, 0.041642, 0.170471],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-0.305765670174, -4.019787520821, -2.0231664635370006]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.5, 0.0, 0.5],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [0.000859, -4.0197875, -6.2208715]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.304748, 0.609495, 0.772768],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.478311917796001, -4.324534999877727e-06, -8.183274490364]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.695252, 0.390505, 0.227232],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.869726082204, -4.019783675465, -1.910120509636]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.086965, 0.173931, 0.788458],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-1.276995839992, 3.932822000063396e-06, -9.401341286306002]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.913035, 0.826069, 0.211542],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-6.071042160008001, -4.019791932822, -0.6920537136940001]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.967846, 0.37114, 0.11062],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.7275983966800004, -6.289166758269999, -0.5047397339399999]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.403294, 0.37114, 0.11062],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.7275983966800004, -1.7504086128699996, -0.5047397339399999]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.032154, 0.62886, 0.88938],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.6204396033199995, 2.26937875827, -9.58865526606]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.596706, 0.62886, 0.88938],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.6204396033199995, -2.26937938713, -9.58865526606]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.155764, 0.735526, 0.109709],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-5.4057481515940005, 1.704381492662, 0.36229982826099993]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.579762, 0.735526, 0.109709],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-5.4057481515940005, -1.7043822281879994, 0.36229982826099993]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.844236, 0.264474, 0.890291],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-1.9422898484059998, -5.724169492662, -10.455694828261002]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.420238, 0.264474, 0.890291],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-1.9422898484059998, -2.315405771812, -10.455694828261002]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.958072, 0.356414, 0.334262],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.618981672868, -6.269783335582, -3.3218177945940006]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.398341, 0.356414, 0.334262],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.618981672868, -1.7697839812569995, -3.3218177945940006]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.041928, 0.643586, 0.665738],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.729056327132, 2.249995335582, -6.771577205406002]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.601659, 0.643586, 0.665738],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.729056327132, -2.250004018743, -6.771577205406002]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.258558, 0.983799, 0.329907],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-7.230115822818, 1.8759659979630001, -1.7943156938490006]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.725241, 0.983799, 0.329907],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-7.230115822818, -1.8759669817620002, -1.7943156938490006]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.741442, 0.016201, 0.670093],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-0.117922177182, -5.895753997963, -8.299079306151]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.274759, 0.016201, 0.670093],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-0.117922177182, -2.1438210182379995, -8.299079306151]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.143671, 0.7266, 0.478095],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-5.33951134239, 1.7657234543750002, -4.242025462785]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.582929, 0.7266, 0.478095],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-5.33951134239, -1.765724180975, -4.242025462785]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.856329, 0.2734, 0.521905],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.00852665761, -5.7855114543749995, -5.851369537215]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.417071, 0.2734, 0.521905],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.00852665761, -2.2540638190249997, -5.851369537215]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.749848, 0.0, 0.0],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [0.0, -6.028459234599999, 0.0]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.250152, 0.0, 0.0],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [0.0, -2.0111157653999996, 0.0]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.085486, 0.170972, 0.383035],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.255944428702, -8.548599994551154e-08, -4.364121275749]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.914514, 0.829028, 0.616965],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-6.092093571298, -4.019787914514, -5.729273724251]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.40148, 0.802961, 0.623398],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-5.900496429752001, 3.618307000685661e-06, -5.870525844286001]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.59852, 0.197039, 0.376602],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.4475415702480001, -4.019791618307, -4.222869155714]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.090678, 0.181355, 0.987867],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.331217843874, -4.110464999929064e-06, -11.864902680641]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.909322, 0.818645, 0.012133],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-6.016820156125999, -4.019783889534999, 1.771507680641]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.402193, 0.804386, 0.985274],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-5.910348129084, -4.021929997932716e-07, -10.369547638254]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.597807, 0.195614, 0.014726],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.437689870916, -4.0197875978069995, 0.27615263825400005]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.026157, 0.639816, 0.277846],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-4.7020141454680005, 2.3616328759170004, -1.9543779016099998]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.613659, 0.639816, 0.277846],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-4.7020141454680005, -2.3616335157329984, -1.9543779016099998]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.973843, 0.360184, 0.722154],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-2.6460238545320003, -6.381420875917, -8.139017098390001]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.386341, 0.360184, 0.722154],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-2.6460238545320003, -1.6581544842669995, -8.139017098390001]
+                }
+              ]
+            }
+          },
+          "outcar": {
+            "is_stopped": false,
+            "total_magnetization": 0.004732,
+            "magnetization": [
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": 0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": 0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": 0.0,
+                "tot": -0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.0,
+                "tot": 0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.001,
+                "tot": 0.001
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.001,
+                "tot": 0.001
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.001,
+                "tot": 0.001
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.001,
+                "tot": 0.001
+              },
+              {
+                "s": -0.0,
+                "p": 0.0,
+                "d": -0.001,
+                "tot": -0.001
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": -0.0,
+                "tot": -0.0
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.001,
+                "tot": 0.001
+              },
+              {
+                "s": 0.0,
+                "p": 0.0,
+                "d": 0.001,
+                "tot": 0.001
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": -0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": -0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": -0.0,
+                "tot": -0.0
+              },
+              {
+                "s": -0.0,
+                "p": -0.0,
+                "d": -0.0,
+                "tot": -0.0
+              }
+            ]
+          }
+        },
+        "aaagiyvc": {
+          "nsites": 51,
+          "composition": {
+            "Al": 39.0,
+            "Fe": 12.0
+          },
+          "formula_pretty": "Al13Fe4",
+          "batch_id": "r2scan-bryli-2023",
+          "calc_type": "r2SCAN Structure Optimization",
+          "completed_at": "2022-11-21T14:19:18",
+          "run_type": "r2SCAN",
+          "task_id": "aaagiyvc",
+          "task_type": "Structure Optimization",
+          "meta": {
+            "count": {
+              "total": 15
+            }
+          },
+          "meta_pagination_token": "CIXvFxoOWgxovxUQ8Iy+ORoKujoiDloMaL8VEPCMvjkaCro6",
+          "input": {
+            "incar": {
+              "PREC": "Accurate",
+              "ALGO": "All",
+              "ISPIN": 2,
+              "ICHARG": 1,
+              "NELM": 200,
+              "IBRION": 2,
+              "EDIFF": 1e-05,
+              "EDIFFG": -0.02,
+              "NSW": 99,
+              "ISIF": 3,
+              "ENCUT": 680.0,
+              "ENAUG": 1360.0,
+              "MAGMOM": [0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0],
+              "LREAL": "Auto",
+              "ISMEAR": 2,
+              "SIGMA": 0.2,
+              "KSPACING": 0.22,
+              "LMAXMIX": 4,
+              "LWAVE": false,
+              "LCHARG": true,
+              "LVTOT": true,
+              "LORBIT": 11,
+              "LELF": true,
+              "LASPH": true,
+              "LAECHG": true,
+              "METAGGA": "R2scan",
+              "LMIXTAU": true
+            },
+            "kpoints": {
+              "@module": "pymatgen.io.vasp.inputs",
+              "@class": "Kpoints",
+              "comment": "Kpoints from vasprun.xml",
+              "nkpoints": 0,
+              "generation_style": "Gamma",
+              "kpoints": [
+                [5, 4, 3]
+              ],
+              "usershift": [0.0, 0.0, 0.0],
+              "kpts_weights": null,
+              "coord_type": null,
+              "labels": null,
+              "tet_number": 0,
+              "tet_weight": 0.0,
+              "tet_connections": null
+            },
+            "nkpoints": 31,
+            "potcar_spec": [
+              {
+                "titel": "PAW_PBE Al 04Jan2001",
+                "hash": "9aafba2c552fad8414179cae2e888e67",
+                "summary_stats": null
+              },
+              {
+                "titel": "PAW_PBE Fe_pv 02Aug2007",
+                "hash": "2d3450a683a1e71b26273cd6ebc44f17",
+                "summary_stats": null
+              }
+            ],
+            "is_hubbard": false,
+            "hubbards": null
+          },
+          "output": {
+            "energy": -447.27589754,
+            "energy_per_atom": -8.770115638039217,
+            "efermi": 8.93799873,
+            "bandgap": 0.0,
+            "is_metal": true,
+            "structure": {
+              "@module": "pymatgen.core.structure",
+              "@class": "Structure",
+              "charge": 0.0,
+              "lattice": {
+                "matrix": [
+                  [0.0, -7.98717534, 0.0],
+                  [-7.28884423, 3.99358718, 2.32674657],
+                  [0.00994426, 0.0, -12.30140845]
+                ],
+                "pbc": [
+                  true,
+                  true,
+                  true
+                ],
+                "a": 7.98717534,
+                "b": 8.63074379033878,
+                "c": 12.301412469388968,
+                "alpha": 105.68038140437022,
+                "beta": 90.0,
+                "gamma": 117.56253483840044,
+                "volume": 715.9696964337121
+              },
+              "properties": {},
+              "sites": [
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.06598421, 0.13196743, 0.17337218],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-0.9601659826687421, -4.018315834075636e-06, -1.8256672349427059]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.93401591, 0.86803281, 0.8266283],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-6.318735731880627, -3.993584141684284, -8.148999991314174]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.32524327, 0.65048655, 0.2816241],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.738494593387441, -2.788025326161403e-07, -1.9508557344200115]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.67475675, 0.34951351, 0.7183761],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.5404058119543618, -3.9935878013257433, -8.023808466256883]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.23695407, 0.47390814, 0.53734146],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-3.448899148602012, -2.3221498857139977e-07, -5.507392637339258]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.76304544, 0.52609087, 0.46265773],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-3.82999361349705, -3.993587967720403, -4.4672615819990025]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.0739699, 0.1479398, 0.57980956],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-1.0725443806022283, -7.24905020454969e-08, -6.788255798558295]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.92602985, 0.8520597, 0.42018919],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-6.206351957405981, -3.993588087509254, -3.186391868054427]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.24013244, 0.48026489, 0.95601795],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-3.4910690812886176, -1.9539391948875107e-07, -10.64291260298275]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.75986766, 0.51973532, 0.04398212],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-3.787832418672572, -3.9935879246703063, 0.6682503505009384]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.47940001, 0.95880002, 0.82909008],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-6.980299306181943, -4.69812009740167e-07, -7.968091058072244]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.52059993, 0.04119986, 0.17091019],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-0.29859978647179836, -3.9935876901879324, -2.0065744225176254]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.50000013, 2.5e-07, 0.49999981],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [0.0049703058995331, -3.993587709935999, -6.150701306045752]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.30576208, 0.61152316, 0.77171953],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.449622876623969, -4.293234018515335e-06, -8.070377732366468]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.69423912, 0.38847923, 0.22828137],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.8292945047639066, -3.9935839067030297, -1.9042896579768356]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.08526736, 0.17053572, 0.78652901],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-1.2351868497579128, 3.910025167197517e-06, -9.278621208211653]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.91473202, 0.82946305, 0.21347191],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-6.0437041458149645, -3.9935920300886885, -0.6960548509824009]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.96796465, 0.37060316, 0.11111818],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.70016371631312, -6.251267353828243, -0.5046104870394598]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.40263851, 0.37060316, 0.11111818],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.70016371631312, -1.7359083493628547, -0.5046104870394598]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.03203575, 0.62939795, 0.88888205],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.578744342016795, 2.257680431839876, -9.470051639595791]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.59736219, 0.62939795, 0.88888205],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.578744342016795, -2.2576809687781134, -9.470051639595791]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.15491479, 0.73639918, 0.10944139],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-5.36641060048281, 1.7035427341212341, 0.3671310264900671]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.58148439, 0.73639918, 0.10944139],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-5.36641060048281, -1.7035434557924294, 0.3671310264900671]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.8450846, 0.26360005, 0.89055878],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-1.9124837554166083, -5.697129097006405, -10.341796789324363]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.41851545, 0.26360005, 0.89055878],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-1.9124837554166083, -2.2900465013216444, -10.341796789324363]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.95753677, 0.35568297, 0.33514991],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.5891849457497464, -6.227563127350927, -3.295231804435826]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.39814521, 0.35568297, 0.33514991],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.5891849457497464, -1.7596046539147971, -3.295231804435826]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.04246362, 0.64431766, 0.66485061],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.689719611051102, 2.233974368312468, -6.679435006446229]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.60185505, 0.64431766, 0.66485061],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-4.689719611051102, -2.233983066790868, -6.679435006446229]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.25859126, 0.98561225, 0.33112418],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-7.18068137649161, 1.8707147110394264, -1.780023863813839]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.72702099, 0.98561225, 0.33112418],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-7.18068137649161, -1.8707156769394317, -1.780023863813839]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.74140813, 0.01438755, 0.66887636],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-0.0982171303696429, -5.864298797579906, -8.194645124296038]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.27297942, 0.01438755, 0.66887636],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-0.0982171303696429, -2.122876556519894, -8.194645124296038]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.14380853, 0.72477047, 0.4777108],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-5.27798857793388, 1.7458101129369246, -4.190158466666472]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.58096194, 0.72477047, 0.4777108],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-5.27798857793388, -1.7458108232119853, -4.190158466666472]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.85619098, 0.27522901, 0.52228819],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.0009076119108227, -5.739396435886342, -5.78449219881921]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.41903802, 0.27522901, 0.52228819],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-2.0009076119108227, -2.247779093966335, -5.78449219881921]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.75104484, 0.99999964, 0.99999946],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-7.278897351385977, -2.0051410829736316, -9.974656074868202]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Al",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.2489548, 0.99999964, 0.99999946],
+                  "properties": {},
+                  "label": "Al",
+                  "xyz": [-7.278897351385977, 2.005140102973983, -9.974656074868202]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.08457494, 0.16914989, 0.38199386],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.2291085534693909, -4.2947569500739746e-08, -4.30549357087874]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.91542478, 0.83084956, 0.61800564],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-6.049787412638412, -3.9935880771162853, -5.669163438127649]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.40206854, 0.80413807, 0.62372475],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-5.855034650560401, 3.5596241394486583e-06, -5.801667413945218]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.59793159, 0.19586219, 0.37627537],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.4238672133457875, -3.9935917196242663, -4.172995337269688]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.09082924, 0.18165749, 0.98786],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.3142496111391828, -4.042663963477189e-06, -11.72939840964469]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.90917059, 0.81834219, 0.01213991],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-5.964648027325646, -3.9935840374641267, 1.7547368922125486]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.40331744, 0.80663488, 0.98552375],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-5.869635686398567, -3.952510914118079e-07, -10.246495245643327]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.59668252, 0.19336503, 0.01447605],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-1.4092636295943037, -3.9935878046847413, 0.2718356165178246]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.02496836, 0.6387717, 0.27691777],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-4.653153677528791, 2.351563802794564, -1.9202187338450873]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.61380334, 0.6387717, 0.27691777],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-4.653153677528791, -2.3515644287908297, -1.9202187338450873]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.97502914, 0.3612286, 0.72308238],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-2.6257484776328393, -6.34513079678006, -8.05444429334221]
+                },
+                {
+                  "species": [
+                    {
+                      "element": "Fe",
+                      "occu": 1
+                    }
+                  ],
+                  "abc": [0.38619947, 0.3612286, 0.72308238],
+                  "properties": {},
+                  "label": "Fe",
+                  "xyz": [-2.6257484776328393, -1.6420449770957215, -8.05444429334221]
+                }
+              ]
+            }
+          },
+          "outcar": {
+            "is_stopped": false,
+            "total_magnetization": 3.2949892,
+            "magnetization": [
+              {
+                "s": -0.003,
+                "p": -0.007,
+                "d": 0.0,
+                "tot": -0.01
+              },
+              {
+                "s": -0.003,
+                "p": -0.007,
+                "d": 0.0,
+                "tot": -0.01
+              },
+              {
+                "s": 0.001,
+                "p": 0.002,
+                "d": 0.0,
+                "tot": 0.003
+              },
+              {
+                "s": 0.001,
+                "p": 0.002,
+                "d": 0.0,
+                "tot": 0.003
+              },
+              {
+                "s": -0.001,
+                "p": -0.002,
+                "d": 0.0,
+                "tot": -0.003
+              },
+              {
+                "s": -0.001,
+                "p": -0.002,
+                "d": 0.0,
+                "tot": -0.003
+              },
+              {
+                "s": -0.001,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.004
+              },
+              {
+                "s": -0.001,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.004
+              },
+              {
+                "s": -0.012,
+                "p": -0.014,
+                "d": 0.0,
+                "tot": -0.026
+              },
+              {
+                "s": -0.012,
+                "p": -0.014,
+                "d": 0.0,
+                "tot": -0.026
+              },
+              {
+                "s": -0.003,
+                "p": -0.007,
+                "d": 0.0,
+                "tot": -0.01
+              },
+              {
+                "s": -0.003,
+                "p": -0.007,
+                "d": 0.0,
+                "tot": -0.01
+              },
+              {
+                "s": -0.001,
+                "p": -0.001,
+                "d": 0.0,
+                "tot": -0.002
+              },
+              {
+                "s": -0.002,
+                "p": -0.005,
+                "d": 0.0,
+                "tot": -0.007
+              },
+              {
+                "s": -0.002,
+                "p": -0.005,
+                "d": 0.0,
+                "tot": -0.007
+              },
+              {
+                "s": -0.002,
+                "p": -0.005,
+                "d": 0.0,
+                "tot": -0.008
+              },
+              {
+                "s": -0.002,
+                "p": -0.005,
+                "d": 0.0,
+                "tot": -0.008
+              },
+              {
+                "s": -0.007,
+                "p": -0.008,
+                "d": 0.0,
+                "tot": -0.015
+              },
+              {
+                "s": -0.007,
+                "p": -0.008,
+                "d": 0.0,
+                "tot": -0.015
+              },
+              {
+                "s": -0.007,
+                "p": -0.008,
+                "d": 0.0,
+                "tot": -0.015
+              },
+              {
+                "s": -0.007,
+                "p": -0.008,
+                "d": 0.0,
+                "tot": -0.015
+              },
+              {
+                "s": -0.007,
+                "p": -0.008,
+                "d": 0.0,
+                "tot": -0.015
+              },
+              {
+                "s": -0.007,
+                "p": -0.008,
+                "d": 0.0,
+                "tot": -0.015
+              },
+              {
+                "s": -0.007,
+                "p": -0.008,
+                "d": 0.0,
+                "tot": -0.015
+              },
+              {
+                "s": -0.007,
+                "p": -0.008,
+                "d": 0.0,
+                "tot": -0.015
+              },
+              {
+                "s": -0.003,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.007
+              },
+              {
+                "s": -0.003,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.007
+              },
+              {
+                "s": -0.003,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.007
+              },
+              {
+                "s": -0.003,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.007
+              },
+              {
+                "s": -0.003,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.005
+              },
+              {
+                "s": -0.003,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.005
+              },
+              {
+                "s": -0.003,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.005
+              },
+              {
+                "s": -0.003,
+                "p": -0.003,
+                "d": 0.0,
+                "tot": -0.005
+              },
+              {
+                "s": -0.003,
+                "p": -0.005,
+                "d": 0.0,
+                "tot": -0.008
+              },
+              {
+                "s": -0.003,
+                "p": -0.005,
+                "d": 0.0,
+                "tot": -0.008
+              },
+              {
+                "s": -0.003,
+                "p": -0.005,
+                "d": 0.0,
+                "tot": -0.008
+              },
+              {
+                "s": -0.003,
+                "p": -0.005,
+                "d": 0.0,
+                "tot": -0.008
+              },
+              {
+                "s": -0.013,
+                "p": -0.015,
+                "d": 0.0,
+                "tot": -0.028
+              },
+              {
+                "s": -0.013,
+                "p": -0.015,
+                "d": 0.0,
+                "tot": -0.028
+              },
+              {
+                "s": 0.002,
+                "p": 0.001,
+                "d": 0.351,
+                "tot": 0.353
+              },
+              {
+                "s": 0.002,
+                "p": 0.001,
+                "d": 0.351,
+                "tot": 0.353
+              },
+              {
+                "s": -0.001,
+                "p": -0.002,
+                "d": 0.105,
+                "tot": 0.102
+              },
+              {
+                "s": -0.001,
+                "p": -0.002,
+                "d": 0.105,
+                "tot": 0.102
+              },
+              {
+                "s": 0.005,
+                "p": 0.003,
+                "d": 0.906,
+                "tot": 0.915
+              },
+              {
+                "s": 0.005,
+                "p": 0.003,
+                "d": 0.906,
+                "tot": 0.915
+              },
+              {
+                "s": 0.006,
+                "p": 0.008,
+                "d": 0.97,
+                "tot": 0.984
+              },
+              {
+                "s": 0.006,
+                "p": 0.008,
+                "d": 0.97,
+                "tot": 0.984
+              },
+              {
+                "s": -0.003,
+                "p": -0.006,
+                "d": -0.082,
+                "tot": -0.091
+              },
+              {
+                "s": -0.003,
+                "p": -0.006,
+                "d": -0.082,
+                "tot": -0.091
+              },
+              {
+                "s": -0.003,
+                "p": -0.006,
+                "d": -0.082,
+                "tot": -0.091
+              },
+              {
+                "s": -0.003,
+                "p": -0.006,
+                "d": -0.082,
+                "tot": -0.091
+              }
+            ]
+          }
+        }
+      },
+      "reference_ids": {
+        "r2SCAN": {
+          "Al": "mp-aaaaaafe",
+          "Fe": "mp-aaaaaaan"
+        },
+        "GGA_GGA+U": {
+          "Al": "mp-aaaaaafe",
+          "Fe": "mp-aaaaaaan"
+        },
+        "GGA_GGA+U_R2SCAN": {
+          "Al": "mp-aaaaaafe",
+          "Fe": "mp-aaaaaaan"
+        }
+      }
+    }
+  }
+}

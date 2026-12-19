@@ -1,0 +1,32 @@
+{
+  "release": "2026.09.28",
+  "systems": ["Al", "C", "Fe", "Al-Fe"],
+  "checkpoints": {"electronic": 3, "phonon": 29},
+  "materials": {
+    "mp-aaaaaafe": ["Al", 225, 1, "FCC_A1"],
+    "mp-aaacevps": ["Al", 229, 1, "BCC_A2"],
+    "mp-aaafupsa": ["Al", 194, 2, "HCP_A3"],
+    "mp-aaaaaabw": ["C", 194, 4, "GRAPHITE_A9"],
+    "mp-aaaaaaco": ["C", 227, 2, "DIAMOND_A4"],
+    "mp-aaabgire": ["C", 67, 16, "MP_568286"],
+    "mp-aaafnets": ["C", 166, 4, "MP_2516584"],
+    "mp-aaahilqv": ["C", 12, 2, "MP_3347313"],
+    "mp-aaaaaaan": ["Fe", 229, 2, "BCC_A2"],
+    "mp-aaaaaafu": ["Fe", 225, 1, "FCC_A1"],
+    "mp-aaaaaafg": ["Fe", 194, 2, "HCP_A3"],
+    "mp-aaacrdez": ["Al12Fe7", 2, 19, "MP_1214901"],
+    "mp-aaacqllk": ["Al13Fe4", 12, 51, "AL13FE4_MC102"],
+    "mp-aaaceaxt": ["Al3Fe", 194, 8, "MP_984873"],
+    "mp-aaabglfd": ["Al6Fe", 63, 14, "MP_570001"],
+    "mp-aaacpxep": ["Al8Fe5", 217, 26, "CU5ZN8_D82"],
+    "mp-aaacpuzq": ["Al9Fe2", 14, 22, "AL9FE2"],
+    "mp-aaaaadyg": ["AlFe", 221, 2, "BCC_B2"],
+    "mp-aaacebyw": ["AlFe", 191, 2, "MP_985578"],
+    "mp-aaaabudk": ["AlFe2", 227, 6, "ALFE2_CF24"],
+    "mp-aaacebyx": ["AlFe2", 191, 3, "MP_985579"],
+    "mp-aaaaaczq": ["AlFe3", 225, 4, "BCC_D03"],
+    "mp-aaacpigg": ["AlFe3", 221, 4, "MP_1183162"],
+    "mp-aaacrxyd": ["AlFe3", 65, 4, "MP_1228919"],
+    "mp-aaacrxzk": ["AlFe4", 69, 5, "MP_1228952"]
+  }
+}
