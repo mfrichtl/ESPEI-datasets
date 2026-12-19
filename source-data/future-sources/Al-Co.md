@@ -1,5 +1,7 @@
 # Al–Co — source checklist
 
+- [ ] [Mihalkovič & Widom (2007)](https://doi.org/10.1103/PhysRevB.75.014207) — [Al–Fe study](../MihalkovicWidom2012-Al-Fe.md) [17]; check Al9Co2 and competing DFT prototypes against the shared alloy database.
+
 - [ ] [Gille & Bauer (2008)](https://doi.org/10.1002/crat.200800340) and [Hudd & Taylor (1962)](https://doi.org/10.1107/S0365110X62001103) — [Fang](../Fang2019-Al-Fe.md) [3, 10] and [Popčević](../Popcevic2010-Al-Fe-Ni.md) [25, 20], primary crystal growth and structure of Al₁₃Co₄. Distinguish polymorphs and companion [Al–Fe](Al-Fe.md) evidence.
 - [ ] [Grin et al. (1994)](https://doi.org/10.1016/0925-8388(94)90043-4) — Popčević [19], primary orthorhombic refinement. Separate from [Al–Co–Ni](Al-Co-Ni.md) approximants.
 - [ ] [Dolinšek et al. (2009)](https://doi.org/10.1103/PhysRevB.79.184201) — Popčević [14], primary orthorhombic single-crystal anisotropy and calculations. Check the specimen and overlap with the companion [Croatica Chemica Acta paper](https://hrcak.srce.hr/en/clanak/79721).

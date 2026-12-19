@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL5FE2_OC24"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_FE": [-1, -1]
+  },
+  "output": "QUOTED_CHANNEL_GEOMETRY",
+  "values": [
+    [
+      [2.8, 0.75]
+    ]
+  ],
+  "reference": "Mihalkovič and Widom (2012), Sec. II.C, p. 014113-4",
+  "bibtex": "MihalkovicWidom2012AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison only; no selected fit path for this custom output. Geometry constraints and refinement description; no single temperature.",
+  "source": {
+    "doi": "10.1103/PhysRevB.85.014113",
+    "snapshot_sha256": "3a3d64da4363c8b491cb1bb95b8488be1e8ab41248f3544a535c88444b40e271",
+    "audit": "source-data/MihalkovicWidom2012-Al-Fe.md",
+    "locator": "Sec. II.C, p. 014113-4",
+    "units": "Å",
+    "method": "Structural description in the paper; verify underlying refinement separately.",
+    "conditions_note": "P=-1: pressure not reported; T=0: static limit; T=-1: no unique temperature. X=-1: composition not assigned. Negative indices are placeholders only.",
+    "phase_order": [
+      "AL5FE2_OC24",
+      "AL5FE2_OC24"
+    ],
+    "assignments": [
+      "minimum favorable separation, up to 1.5 Al/repeat/channel",
+      "8f displacement from 4b"
+    ]
+  }
+}

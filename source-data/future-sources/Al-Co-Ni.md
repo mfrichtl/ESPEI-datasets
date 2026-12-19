@@ -1,5 +1,7 @@
 # Al–Co–Ni — source checklist
 
+- [ ] [Gu et al. (2006)](https://doi.org/10.1080/14786430500263405) — [Al–Fe study](../MihalkovicWidom2012-Al-Fe.md) [7]; check calculated decagonal ordering and puckering. Citation is not a primary binary η refinement.
+
 - [ ] [Smontara et al. (2008)](https://doi.org/10.1103/PhysRevB.78.104204) — [Popčević](../Popcevic2010-Al-Fe-Ni.md) [12], primary Y-phase anisotropic properties. Recover specimen assay, growth, and measured/derived transport separately; see [Al–Co](Al-Co.md).
 - [ ] [Komelj et al. (2009)](https://doi.org/10.1016/j.ssc.2009.01.013) — Popčević [13], Hall comparison and Fermi-surface calculation. Trace shared data and structure with Smontara et al.
 - [ ] [Zhang, Gramlich & Steurer (1995)](https://doi.org/10.1524/zkri.1995.210.7.498) — Popčević [21], primary Y-phase refinement. Separate this approximant from decagonal material and verify Al deficiency and Co/Ni site partition.

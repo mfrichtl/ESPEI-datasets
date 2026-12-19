@@ -1,5 +1,7 @@
 # Al–Cu — source checklist
 
+- [ ] [Wolverton & Ozoliņš (2001)](https://doi.org/10.1103/PhysRevLett.86.5518) — [Al–Fe study](../MihalkovicWidom2012-Al-Fe.md) [8], θ/θ′ vibrational stabilization; separate calculated and measured evidence.
+
 - [ ] [von Heidenstam, Johansson & Westman (1968)](https://doi.org/10.3891/acta.chem.scand.22-0653) — [Zienert–Fabrichnaya (2018)](../ZienertFabrichnaya2018-Al-Fe.md) [41], primary Cu₉Al₄ structure and site occupations. Recover the original refinement and separate it from the [Cu–Zn](Cu-Zn.md) and [Cd–Cu](Cd-Cu.md) results.
 
 - [ ] [Gwyer (1908)](https://doi.org/10.1002/zaac.19080570106) — [Li et al.](../Li2016-Al-Fe.md) [11], primary binary survey. Isolate Al–Cu runs and compare with later thermal studies for overlap; see [Al–Fe](Al-Fe.md) for the other binaries.

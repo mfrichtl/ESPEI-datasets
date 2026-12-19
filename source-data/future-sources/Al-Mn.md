@@ -1,5 +1,7 @@
 # Al–Mn — source checklist
 
+- [ ] [Alloy Database](https://alloy.phys.cmu.edu/) — [Al–Fe study](../MihalkovicWidom2012-Al-Fe.md) [3], II.A. Recover original Al6Mn and AlMn3 stability calculations; no numerical Al–Mn results in the paper.
+
 - [x] [Lafaye, Oishi & Harvey (2023), Tables 4–5](../Lafaye2023-Al-Fe-Mn.md#dft-and-calculated-ordering) — held all-Mn Al₁₃Mn₄ endpoint of the hypothetical monoclinic θ structure. It is a DFT energy relative to fcc Al and A12 Mn and an assessed Gibbs expression, not an observation of stable binary Al₁₃Mn₄.
 
 - [ ] [Desai (1987)](https://doi.org/10.1063/1.555788) — [Jacobson–Mehrotra](../JacobsonMehrotra1993-Al-Fe.md) [14], evaluated thermochemistry and guide to primary Al–Mn sources. Trace calorimetric and activity inputs separately from recommended functions.

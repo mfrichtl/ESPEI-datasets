@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL11FE4_AP15",
+    "AL5FE2_HP28",
+    "AL2FE_AP19",
+    "AL2FE_TI6",
+    "AL2FE_AP18"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [0.26667, 0.28572, 0.31575, 0.33332, 0.33336, 0.34208, 0.3684]
+  },
+  "output": "H_FORM_GRAPH_DFT",
+  "values": [
+    [
+      [-0.3174, -0.33518, -0.34026, -0.36661, -0.27226, -0.33641, -0.32902]
+    ]
+  ],
+  "reference": "Mihalkovič and Widom (2012), Fig. 3 p. 014113-3, nonredundant structure labels",
+  "bibtex": "MihalkovicWidom2012AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison only; no selected fit path for this custom output. Graphical marker centers, not raw energies. Al–Fe substitutions, not additional elements. Table I ζ may overlap; do not pool.",
+  "source": {
+    "doi": "10.1103/PhysRevB.85.014113",
+    "snapshot_sha256": "3a3d64da4363c8b491cb1bb95b8488be1e8ab41248f3544a535c88444b40e271",
+    "audit": "source-data/MihalkovicWidom2012-Al-Fe.md",
+    "locator": "Fig. 3 p. 014113-3, nonredundant structure labels",
+    "units": "eV/atom",
+    "method": "VASP PAW PW91 GGA, cutoff 267.9 eV, spin polarization considered, cell and positions relaxed. Static energies exclude phonon and thermal corrections. Formation relative to cF4 Al and FM cI2 Fe at matching bulk composition (Eq. 1); instability above authors’ same-composition hull including hypothetical tI6.",
+    "conditions_note": "P=-1: pressure not reported; T=0: static limit; T=-1: no unique temperature. X=-1: composition not assigned. Negative indices are placeholders only.",
+    "phase_order": [
+      "AL11FE4_AP15",
+      "AL5FE2_HP28",
+      "AL2FE_AP19",
+      "AL2FE_TI6",
+      "AL2FE_AP18",
+      "AL2FE_AP19",
+      "AL2FE_AP19"
+    ],
+    "assignments": [
+      "5: Al11Mn4 prototype",
+      "7: Al5Co2 hP28 (II.A says hP24)",
+      "8: FA",
+      "9: MoSi2 prototype",
+      "10: AFA",
+      "11: FFFA",
+      "12: FF"
+    ]
+  }
+}

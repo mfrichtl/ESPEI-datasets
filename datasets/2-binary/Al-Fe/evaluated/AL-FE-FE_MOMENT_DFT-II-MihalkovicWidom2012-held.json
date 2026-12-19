@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL2FE_AP18",
+    "AL2FE_AP19",
+    "AL5FE2_OC24"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [0.3333333333333333, 0.3684210526315789, 0.3684210526315789, 0.3684210526315789, 0.3684210526315789, -1]
+  },
+  "output": "FE_MOMENT_DFT",
+  "values": [
+    [
+      [1, 1.1, 0.9, 0.8, 1.8, 2.2]
+    ]
+  ],
+  "reference": "Mihalkovič and Widom (2012), Sec. II.B, p. 014113-4; Sec. II.C, p. 014113-4",
+  "bibtex": "MihalkovicWidom2012AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison only; no selected fit path for this custom output. Site labels refer to source cells; substitution composition not specified.",
+  "source": {
+    "doi": "10.1103/PhysRevB.85.014113",
+    "snapshot_sha256": "3a3d64da4363c8b491cb1bb95b8488be1e8ab41248f3544a535c88444b40e271",
+    "audit": "source-data/MihalkovicWidom2012-Al-Fe.md",
+    "locator": "Sec. II.B, p. 014113-4; Sec. II.C, p. 014113-4",
+    "units": "μB per indicated Fe",
+    "method": "VASP PAW PW91 GGA, cutoff 267.9 eV, spin polarization considered, cell and positions relaxed. Static energies exclude phonon and thermal corrections. Formation relative to cF4 Al and FM cI2 Fe at matching bulk composition (Eq. 1); instability above authors’ same-composition hull including hypothetical tI6.",
+    "conditions_note": "P=-1: pressure not reported; T=0: static limit; T=-1: no unique temperature. X=-1: composition not assigned. Negative indices are placeholders only.",
+    "phase_order": [
+      "AL2FE_AP18",
+      "AL2FE_AP19",
+      "AL2FE_AP19",
+      "AL2FE_AP19",
+      "AL2FE_AP19",
+      "AL5FE2_OC24"
+    ],
+    "assignments": [
+      "AFA Fe average",
+      "FM FF Fe1",
+      "FM FF Fe2",
+      "FM FF Fe3",
+      "FM FF Fe4",
+      "Fe replacing channel Al"
+    ]
+  }
+}

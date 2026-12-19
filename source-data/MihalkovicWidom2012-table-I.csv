@@ -1,0 +1,13 @@
+name,at_pct_Fe,Pearson,group,stability,Hfor_meV_atom,above_hull_meV_atom,mean_abs_muB_Fe,phase,X_Fe_index,assignment
+Al,0,cF4,Fm-3m,S,0,0,0,FCC_A1,0,elemental reference
+Al6Fe,14,oC28,Cmc21,M,-205,5.8,0,AL6FE,0.14285714285714285,Al6Fe
+Al9Fe2,18,mP22,D8d,M,-258,9.5,0,AL9FE2,0.18181818181818182,Al9Fe2
+Al3Fe,23–26,mC102,C2/m,S,-347,0,0,AL13FE4_MC102,0.23529411764705882,Al13Fe4 per I.A; Fang 2019 Table 1 [17] repeats this value
+Al5Fe2,27–30,oC24,Cmcm,S?,-349,1.5,0,AL5FE2_OC24,0.2727272727272727,"optimal oP44, Al32Fe12, II.C; not exact 5:2"
+Al2Fe,33–34,aP18(19),P1(-1),S?,-337,29.1,1.07,AL2FE_AP19,-1,family index only; no specific cell identified in Table I; see Fig. 3 and II.B
+ε-Al8Fe5,35–42,cI52,I-43m,HT,-286,74.6,1.55,CU5ZN8_D82,0.38461538461538464,nominal 8:5; no site assignment
+AlFe,45–77,cP2,Pm-3m,S,-346,0,0.68,BCC_B2,0.5,B2
+AlFe2,67,cF24,Fd-3m,M,-116,131.1,1.59,ALFE2_CF24,0.6666666666666666,"Fe-rich AB2, not FeAl2"
+AlFe3,66–77,cF16,Fm-3m,S,-198,0,1.96,BCC_D03,0.75,D03
+Fe,55–100,cI2,Im-3m,S,0,0,2.18,BCC_A2,1,ferromagnetic reference
+Fe,98–100,cF4,Fm-3m,HT,80,80.2,1.9,FCC_A1,1,modulated AFM; Fig. 3 AFMD

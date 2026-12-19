@@ -1,0 +1,40 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL2FE_AP18"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_FE": [-1]
+  },
+  "output": "LAYER_SPACING_QUOTED",
+  "values": [
+    [
+      [2]
+    ]
+  ],
+  "reference": "Mihalkovič and Widom (2012), Fig. 1 caption p. 014113-2",
+  "bibtex": "MihalkovicWidom2012AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison only; no selected fit path for this custom output. Structural illustration; no thermal expansion series.",
+  "source": {
+    "doi": "10.1103/PhysRevB.85.014113",
+    "snapshot_sha256": "3a3d64da4363c8b491cb1bb95b8488be1e8ab41248f3544a535c88444b40e271",
+    "audit": "source-data/MihalkovicWidom2012-Al-Fe.md",
+    "locator": "Fig. 1 caption p. 014113-2",
+    "units": "Å",
+    "method": "Structural description in the paper; verify underlying refinement separately.",
+    "conditions_note": "P=-1: pressure not reported; T=0: static limit; T=-1: no unique temperature. X=-1: composition not assigned. Negative indices are placeholders only.",
+    "phase_order": [
+      "AL2FE_AP18"
+    ],
+    "assignments": [
+      "aP18 vertical layering along pseudo-fivefold axis"
+    ]
+  }
+}

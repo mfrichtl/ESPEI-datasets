@@ -1,5 +1,7 @@
 # C — source checklist
 
+- [ ] [Kresse et al. (1995)](https://doi.org/10.1209/0295-5075/32/9/005) — [Mihalkovič–Widom](../MihalkovicWidom2012-Al-Fe.md) [22]; inspect diamond and graphite phonon dispersions and experimental overlays separately.
+
 - [ ] [He et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102250) — [Al–C](Al-C.md) assessment revising the unary [Al](Al.md#source-guides-and-model-comparisons) and C references. Trace the graphite/liquid reference and evidence overlap with the installed He–Selleby (2022) model before comparing the two.
 
 ## Open

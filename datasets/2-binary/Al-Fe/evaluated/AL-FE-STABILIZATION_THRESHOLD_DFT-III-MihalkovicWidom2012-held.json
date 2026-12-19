@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL2FE_AP19",
+    "AL5FE2_OC24"
+  ],
+  "conditions": {
+    "T": -1,
+    "P": -1,
+    "X_FE": [0.34210526315789475, 0.2727272727272727]
+  },
+  "output": "STABILIZATION_THRESHOLD_DFT",
+  "values": [
+    [
+      [380, 320]
+    ]
+  ],
+  "reference": "Mihalkovič and Widom (2012), Sec. III, pp. 014113-4–5; Eq. (2)",
+  "bibtex": "MihalkovicWidom2012AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison only; no selected fit path for this custom output. Reported stable above threshold; no measured transition or ZPF. Harmonic DFPT including zero point, minimum 8 Å supercell edge. Channel diffusion not represented.",
+  "source": {
+    "doi": "10.1103/PhysRevB.85.014113",
+    "snapshot_sha256": "3a3d64da4363c8b491cb1bb95b8488be1e8ab41248f3544a535c88444b40e271",
+    "audit": "source-data/MihalkovicWidom2012-Al-Fe.md",
+    "locator": "Sec. III, pp. 014113-4–5; Eq. (2)",
+    "units": "K",
+    "method": "VASP PAW PW91 GGA, cutoff 267.9 eV, spin polarization considered, cell and positions relaxed. Static energies exclude phonon and thermal corrections. Formation relative to cF4 Al and FM cI2 Fe at matching bulk composition (Eq. 1); instability above authors’ same-composition hull including hypothetical tI6.",
+    "conditions_note": "P=-1: pressure not reported; T=0: static limit; T=-1: no unique temperature. X=-1: composition not assigned. Negative indices are placeholders only.",
+    "phase_order": [
+      "AL2FE_AP19",
+      "AL5FE2_OC24"
+    ],
+    "assignments": [
+      "aP19/FFFA vs tI6, slight composition mismatch, small admixture neglected",
+      "oP44 vs weighted mC102+tI6"
+    ]
+  }
+}

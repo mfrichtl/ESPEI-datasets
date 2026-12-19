@@ -1,0 +1,40 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL5FE2_OC24"
+  ],
+  "conditions": {
+    "T": 1300,
+    "P": -1,
+    "X_FE": [0.2727272727272727]
+  },
+  "output": "CHANNEL_MD_DURATION",
+  "values": [
+    [
+      [15]
+    ]
+  ],
+  "reference": "Mihalkovič and Widom (2012), Fig. 2 p. 014113-2; Sec. III p. 014113-5",
+  "bibtex": "MihalkovicWidom2012AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison only; no selected fit path for this custom output. Duration of simulation evidence only; no diffusion coefficient reported.",
+  "source": {
+    "doi": "10.1103/PhysRevB.85.014113",
+    "snapshot_sha256": "3a3d64da4363c8b491cb1bb95b8488be1e8ab41248f3544a535c88444b40e271",
+    "audit": "source-data/MihalkovicWidom2012-Al-Fe.md",
+    "locator": "Fig. 2 p. 014113-2; Sec. III p. 014113-5",
+    "units": "ps",
+    "method": "VASP molecular dynamics in the optimized oP44 cell; no harmonic approximation for this trajectory.",
+    "conditions_note": "P=-1: pressure not reported; T=0: static limit; T=-1: no unique temperature. X=-1: composition not assigned. Negative indices are placeholders only.",
+    "phase_order": [
+      "AL5FE2_OC24"
+    ],
+    "assignments": [
+      "oP44 VASP MD; liquid-like channel Al motion restores average oC24"
+    ]
+  }
+}

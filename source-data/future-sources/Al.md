@@ -1,5 +1,7 @@
 # Al — source checklist
 
+- [x] [Mihalkovič & Widom (2012)](../MihalkovicWidom2012-Al-Fe.md) — Table I, held cF4 DFT reference zeros; no independent Al measurement.
+
 - [ ] Arblaster (2018), *Selected Values of the Crystallographic Properties of the Elements*, ASM International — [Fang](../Fang2019-Al-Fe.md) [33], evaluated 0 K FCC Al lattice parameter. Trace the underlying measurements and extrapolation separately from those for [BCC Fe](Fe.md).
 
 ## First FCC and liquid thermochemistry fit

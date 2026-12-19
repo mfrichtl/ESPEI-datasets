@@ -1,0 +1,66 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL6FE",
+    "AL9FE2",
+    "AL13FE4_MC102",
+    "AL5FE2_OC24",
+    "AL2FE_AP19",
+    "CU5ZN8_D82",
+    "BCC_B2",
+    "ALFE2_CF24",
+    "BCC_D03"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [0.14285714285714285, 0.18181818181818182, 0.23529411764705882, 0.2727272727272727, -1, 0.38461538461538464, 0.5, 0.6666666666666666, 0.75]
+  },
+  "output": "H_FORM_DFT",
+  "values": [
+    [
+      [-205, -258, -347, -349, -337, -286, -346, -116, -198]
+    ]
+  ],
+  "reference": "Mihalkovič and Widom (2012), Table I, p. 014113-2; Secs. I–II",
+  "bibtex": "MihalkovicWidom2012AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison only; no selected fit path for this custom output. Related outputs, not independent. Composition ranges are assessed, not calculated state points.",
+  "source": {
+    "doi": "10.1103/PhysRevB.85.014113",
+    "snapshot_sha256": "3a3d64da4363c8b491cb1bb95b8488be1e8ab41248f3544a535c88444b40e271",
+    "audit": "source-data/MihalkovicWidom2012-Al-Fe.md",
+    "locator": "Table I, p. 014113-2; Secs. I–II",
+    "units": "meV/atom",
+    "method": "VASP PAW PW91 GGA, cutoff 267.9 eV, spin polarization considered, cell and positions relaxed. Static energies exclude phonon and thermal corrections. Formation relative to cF4 Al and FM cI2 Fe at matching bulk composition (Eq. 1); instability above authors’ same-composition hull including hypothetical tI6.",
+    "conditions_note": "P=-1: pressure not reported; T=0: static limit; T=-1: no unique temperature. X=-1: composition not assigned. Negative indices are placeholders only.",
+    "transcription": "source-data/MihalkovicWidom2012-table-I.csv",
+    "row_order_1based": [2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "phase_order": [
+      "AL6FE",
+      "AL9FE2",
+      "AL13FE4_MC102",
+      "AL5FE2_OC24",
+      "AL2FE_AP19",
+      "CU5ZN8_D82",
+      "BCC_B2",
+      "ALFE2_CF24",
+      "BCC_D03"
+    ],
+    "assignments": [
+      "Al6Fe",
+      "Al9Fe2",
+      "Al13Fe4 per I.A; Fang 2019 Table 1 [17] repeats this value",
+      "optimal oP44, Al32Fe12, II.C; not exact 5:2",
+      "family index only; no specific cell identified in Table I; see Fig. 3 and II.B",
+      "nominal 8:5; no site assignment",
+      "B2",
+      "Fe-rich AB2, not FeAl2",
+      "D03"
+    ]
+  }
+}

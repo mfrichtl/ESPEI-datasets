@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "FE"
+  ],
+  "phases": [
+    "AL5FE2_OC24"
+  ],
+  "conditions": {
+    "T": 0,
+    "P": -1,
+    "X_FE": [-1, -1]
+  },
+  "output": "CHANNEL_ENERGY_INCREASE_DFT",
+  "values": [
+    [
+      [4, 18]
+    ]
+  ],
+  "reference": "Mihalkovič and Widom (2012), Sec. II.C, p. 014113-4",
+  "bibtex": "MihalkovicWidom2012AlFe",
+  "author": "OpenAI assistant (source transcription)",
+  "comments": "Comparison only; no selected fit path for this custom output. Relative to optimized 4/3 channel structure. Different compositions; no chemical potential correction specified. Not isolated defect energies.",
+  "source": {
+    "doi": "10.1103/PhysRevB.85.014113",
+    "snapshot_sha256": "3a3d64da4363c8b491cb1bb95b8488be1e8ab41248f3544a535c88444b40e271",
+    "audit": "source-data/MihalkovicWidom2012-Al-Fe.md",
+    "locator": "Sec. II.C, p. 014113-4",
+    "units": "meV/atom",
+    "method": "VASP PAW PW91 GGA, cutoff 267.9 eV, spin polarization considered, cell and positions relaxed. Static energies exclude phonon and thermal corrections. Formation relative to cF4 Al and FM cI2 Fe at matching bulk composition (Eq. 1); instability above authors’ same-composition hull including hypothetical tI6.",
+    "conditions_note": "P=-1: pressure not reported; T=0: static limit; T=-1: no unique temperature. X=-1: composition not assigned. Negative indices are placeholders only.",
+    "phase_order": [
+      "AL5FE2_OC24",
+      "AL5FE2_OC24"
+    ],
+    "assignments": [
+      "five Al in four repeats",
+      "Fe replacing a channel Al"
+    ]
+  }
+}
