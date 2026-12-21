@@ -24,6 +24,19 @@ elastic input. No inference of ordered phase or sublattice occupations.
 
 For α-Fe, Fig.6 and p.10 use [21] room-temperature neutron dispersions:
 calculated Cv through 10 K gives 464 K, low-energy DOS gives 463 K.
+The held `datasets/1-unary/Fe/evaluated/FE-PHONON_DOS-BCC_A2-Hill2008.json`
+contains the **calculated** spectrum, not neutron counts or a second
+experiment. From the same PDF p.9, PyMuPDF get_drawings paths 251 and
+252, first point and successive line ends (200 each), top-left PDF points.
+Use the shared 0–50 meV frame (10 meV major ticks), linear ordinate
+0–0.12 per meV in (a) and 0–15 times 10⁻⁵ per meV³ in (b).
+`frame_pt` stores left, right, top, shared boundary and bottom. No
+renormalization: trapezoidal area 0.999999 vs 1.00333 reconstructed
+from (b) times energy squared. The two paths have different plotting
+precision near zero. Panel (c) mixes overlapping predictions and points;
+keep its printed slope only. [21] is [Minkiewicz et al. (1967)](https://doi.org/10.1103/PhysRev.162.528);
+publisher abstract confirms room-temperature neutron work, full PDF
+returned 403. No primary force-constant verification implied.
 The p.11 estimates 478/477 K share extrapolated [11] stiffnesses.
 All are held custom outputs; they do not define a constant spectrum
 at every temperature. See [Fe](future-sources/Fe.md) for [10–18,21],
