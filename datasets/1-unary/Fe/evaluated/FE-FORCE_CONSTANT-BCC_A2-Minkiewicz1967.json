@@ -1,0 +1,26 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 101325, "T": [295,295,295,295,295,295,295,295,295,295,295,295,295], "X_FE": [1.0]},
+    "output": "FORCE_CONSTANT",
+    "values": [[[16.88],[15.01],[14.63],[0.55],[0.92],[-0.57],[0.69],[-0.12],[0.03],[0.52],[0.007],[-0.29],[0.32]]],
+    "reference": "Minkiewicz et al. (1967) Table III",
+    "bibtex": "MinkiewiczEtAl1967Fe",
+    "comments": "Fitted pair tensor entries, N/m. Dependent on Tables I–II. Held: unsupported and ambiguous component indices. Nominal P, room temperature indexed by Fig. 5.",
+    "source": {
+        "audit": "source-data/Minkiewicz1967-Fe.md",
+        "snapshot_sha256": "a8313f2c15b9d8e354877944b169c690fafca765574c4cdd2a1728272ccef1c2",
+        "locator": "p.531 PDF 4 Table III, columns left to right; Eq.1 p.528 PDF 1",
+        "position_units": "a/2",
+        "printed_units": "10^4 dyn/cm",
+        "columns": [
+            {"position":[1,1,1],"labels":["α1(XX)","β1(XY)"],"printed":["1.688","1.501"]},
+            {"position":[2,0,0],"labels":["α2(XX)","β2(YY)"],"printed":["1.463","0.055"]},
+            {"position":[2,2,0],"labels":["α3(XX)","β3(YY)","γ3(XY)"],"printed":["0.092","−0.057","0.069"]},
+            {"position":[3,1,1],"labels":["α4(XX)","β4(YY)","γ4(XZ)","δ4(XY)"],"printed":["−0.012","0.003","0.052","0.0007"]},
+            {"position":[2,2,2],"labels":["α5(XX)","β5(XY)"],"printed":["−0.029","+0.032"]}
+        ],
+        "dependent_DOS": {"locator":"Fig. 5 and adjacent text p.531","T_K":295,"channel_width_Hz":1500000000,"ordinate":"arbitrary units"}
+    }
+}
