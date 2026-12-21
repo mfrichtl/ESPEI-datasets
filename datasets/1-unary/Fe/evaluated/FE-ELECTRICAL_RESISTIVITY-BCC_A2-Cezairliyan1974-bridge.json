@@ -1,0 +1,17 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": -1, "T": [293], "X_FE": [1.0]},
+    "output": "ELECTRICAL_RESISTIVITY",
+    "values": [[[10.2]]],
+    "reference": "Cezairliyan and McClure (1974), room-temperature Kelvin bridge",
+    "bibtex": "Cezairliyan1974",
+    "comments": "Unsupported transport property. One unspecified specimen, pressure unreported; -1 is a placeholder.",
+    "source": {
+        "doi": "10.6028/jres.078A.001",
+        "snapshot_sha256": "a4faf7308dd883f429d377dce3943483248a665a31f3fd31082e4d12f6a25d44",
+        "locator": "Printed/PDF p. 2, §3 Electrical Resistivity, after Eq. 4",
+        "basis": "Printed units 10^-8 ohm m, multiply by 1e-8 for SI. No separate uncertainty given."
+    }
+}

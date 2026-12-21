@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["BCC_A2"],
+    "conditions": {"P": 0.00133322, "T": [1700,1720,1740,1760,1780,1800,1700,1720,1740,1760,1780,1800], "X_FE": [1.0]},
+    "output": "ELECTRICAL_RESISTIVITY",
+    "values": [[[125.80],[126.13],[126.45],[126.71],[127.07],[127.38],[124.87],[125.22],[125.54],[125.83],[126.08],[126.30]]],
+    "reference": "Cezairliyan and McClure (1974), delta Fe, Table A-1",
+    "bibtex": "Cezairliyan1974",
+    "comments": "Unsupported transport property from the same pulse runs as Cp. No thermal expansion correction.",
+    "source": {
+        "doi": "10.6028/jres.078A.001",
+        "snapshot_sha256": "a4faf7308dd883f429d377dce3943483248a665a31f3fd31082e4d12f6a25d44",
+        "locator": "Printed/PDF p. 4, Table A-1, delta, specimen 1 then 2 resistivity columns",
+        "basis": "Printed units 10^-8 ohm m, multiply by 1e-8 for SI. Geometry at 298 K; IPTS-68, vacuum approximately 10^-5 torr converted to Pa.",
+        "specimen_by_row": [1,1,1,1,1,1,2,2,2,2,2,2],
+        "inaccuracy_percent": 1,
+        "imprecision_percent": 0.5
+    }
+}

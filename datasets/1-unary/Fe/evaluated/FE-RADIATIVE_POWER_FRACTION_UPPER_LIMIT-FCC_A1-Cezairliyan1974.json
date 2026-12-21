@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 0.00133322, "T": [1500], "X_FE": [1.0]},
+    "output": "RADIATIVE_POWER_FRACTION_UPPER_LIMIT",
+    "values": [[[0.02]]],
+    "reference": "Cezairliyan and McClure (1974), heating loss bound, gamma Fe",
+    "bibtex": "Cezairliyan1974",
+    "comments": "Unsupported apparatus bound common to the pulse experiments, not a material property or an equality.",
+    "source": {
+        "doi": "10.6028/jres.078A.001",
+        "snapshot_sha256": "a4faf7308dd883f429d377dce3943483248a665a31f3fd31082e4d12f6a25d44",
+        "locator": "Printed/PDF p. 1, §2 Procedure",
+        "basis": "Radiated power / input power, dimensionless; less than 2 percent. IPTS-68, vacuum approximately 10^-5 torr converted to Pa.",
+        "relation": "<",
+        "heating_rate_K_per_s_range": [2000, 3500],
+        "pulse_duration_ms_range": [500, 900]
+    }
+}

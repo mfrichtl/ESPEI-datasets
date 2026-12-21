@@ -1,0 +1,20 @@
+{
+    "disabled": true,
+    "components": ["FE", "VA"],
+    "phases": ["FCC_A1"],
+    "conditions": {"P": 0.00133322, "T": [1500,1520,1540,1560,1580,1600,1620,1640,1660,1500,1520,1540,1560,1580,1600,1620,1640,1660], "X_FE": [1.0]},
+    "output": "ELECTRICAL_RESISTIVITY",
+    "values": [[[121.12],[121.59],[122.05],[122.51],[122.95],[123.39],[123.82],[124.25],[124.66],[120.13],[120.59],[121.04],[121.49],[121.92],[122.35],[122.76],[123.17],[123.56]]],
+    "reference": "Cezairliyan and McClure (1974), gamma Fe, Table A-1",
+    "bibtex": "Cezairliyan1974",
+    "comments": "Unsupported transport property from the same pulse runs as Cp. No thermal expansion correction.",
+    "source": {
+        "doi": "10.6028/jres.078A.001",
+        "snapshot_sha256": "a4faf7308dd883f429d377dce3943483248a665a31f3fd31082e4d12f6a25d44",
+        "locator": "Printed/PDF p. 4, Table A-1, gamma, specimen 1 then 2 resistivity columns",
+        "basis": "Printed units 10^-8 ohm m, multiply by 1e-8 for SI. Geometry at 298 K; IPTS-68, vacuum approximately 10^-5 torr converted to Pa.",
+        "specimen_by_row": [1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2],
+        "inaccuracy_percent": 1,
+        "imprecision_percent": 0.5
+    }
+}

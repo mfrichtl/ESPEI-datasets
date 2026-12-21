@@ -35,6 +35,22 @@ Treat the plateau as shared: it is already in the 1974 melt record.
 The chapter also borrows the rounded 1808 K for its emittance calculation.
 The other run-to-specimen links to Table A-1 remain unresolved.
 
+### Pulse radiation and transport
+
+The six additional `evaluated/FE-*Cezairliyan1974*.json` records are
+disabled apparatus or transport evidence. §2 gives strict upper limits
+on radiation / electrical input at 1500 and 1800 K, not a measured
+loss curve. §3 gives one initial-cooling hemispherical total emittance
+of 0.33 at 1720 K (3% estimated inaccuracy). Use the printed temperature
+for phase assignment despite “low temperature range”. The heating
+correction shares that anchor and uses an unprinted slope from [4];
+neither the run nor a spectral pyrometer emissivity follows from it.
+
+Table A-1 resistivities preserve both specimen blocks (18 γ and 12 δ
+rows) in printed units with 298 K geometry. The 293 K Kelvin bridge
+reading is separate. Table 1 and Eqs. 1–4 reduce the same pulses;
+do not add them as independent evidence. No raw heating traces.
+
 ## Rogez and Le Coze (1980)
 
 [HAL facsimile](https://hal.science/jpa-00244734/document), DOI
