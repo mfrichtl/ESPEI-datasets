@@ -1,0 +1,95 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "units": "m^3/mol",
+  "conditions": {
+    "P": 0,
+    "T": [
+      950,
+      975,
+      1000,
+      1025,
+      1050,
+      1075,
+      1100,
+      1125,
+      1150,
+      1175,
+      1200
+    ],
+    "X_AL": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.1375016231028667e-05
+      ],
+      [
+        1.1413510363790186e-05
+      ],
+      [
+        1.1447407085277895e-05
+      ],
+      [
+        1.1486393571732652e-05
+      ],
+      [
+        1.1525646518581803e-05
+      ],
+      [
+        1.1565168666952421e-05
+      ],
+      [
+        1.1604962795698925e-05
+      ],
+      [
+        1.164000798101812e-05
+      ],
+      [
+        1.1680319696969696e-05
+      ],
+      [
+        1.1720911598609903e-05
+      ],
+      [
+        1.1761786617262422e-05
+      ]
+    ]
+  ],
+  "reference": "Assael et al. (2006), Table 3 p. 291 PDF 7, Al column; Eq. 1 p. 289 PDF 5",
+  "bibtex": "Assael2006AlFe",
+  "comments": "Saturation reference correlation only. Rows are dependent evaluations. VM and density share Table 3; do not pool with underlying papers or extrapolate the stated range.",
+  "source": {
+    "doi": "10.1063/1.2149380",
+    "snapshot_sha256": "1adbfd4ef789c6a459d9e503cec783b54a5e481a1dd0b6687843897b52f9a978",
+    "audit": "source-data/Assael2006.md",
+    "raw": "source-data/Assael2006-Al.csv",
+    "pressure": "Saturation (p. 299); P=0 index only, no pressure conversion.",
+    "correlation": "rho/(kg/m^3) = rho_ref - b*(T-T_ref_K)",
+    "coefficients": {
+      "rho_ref": 2377.23,
+      "b": 0.311,
+      "T_ref_K": 933.47
+    },
+    "correlation_range_K": [
+      933,
+      1190
+    ],
+    "outside_correlation_K": [
+      1200
+    ],
+    "reported_property": "mass density",
+    "reported_standard_deviation_95_percent": 0.65,
+    "absolute_uncertainty_percent": 0.7,
+    "molar_mass_kg_mol": 0.0269815385,
+    "conversion": "M/rho using printed Table 3 densities; mol of atoms. Uncertainties refer to density."
+  }
+}

@@ -208,6 +208,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Cu–Mg–Zn](Cu-Mg-Zn.md)
 - [Cu–Mn](Cu-Mn.md)
 - [Cu–Ni](Cu-Ni.md)
+- [Cu–Pd–Si](Cu-Pd-Si.md)
 - [Cu–Si](Cu-Si.md)
 - [Cu–Sn](Cu-Sn.md)
 - [Cu–Y](Cu-Y.md)

@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] Wunderlich (printed Wunderlech), Toronto space symposium (2004) — [Assael](../Assael2006.md), p. 295. Recover CMSX-4 composition and flight viscosity comparison; alloy only, not unary Ni.
+
 - [x] [Hixson et al. 1990](../Hixson1990.md) — [Fe](Fe.md) Savvatimskiy [4], Table II and Fig. 11 archived; pressure and Vollmer calibration limit use.
 - [ ] Pottlacher, Jäger & Neger, High Temp. High Press. 19, 19 (1987) — Hixson [10], primary Cp and resistivity, volume correction; also [Fe](Fe.md).
 - [ ] Drotning, High Temp. High Press. 13, 441 (1981) — Hixson [12], primary static density behind Fig. 10, also [Fe](Fe.md).

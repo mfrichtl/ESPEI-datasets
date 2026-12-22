@@ -98,7 +98,19 @@ determinations remain priorities.
 
 - [ ] [Peng et al. (2015)](https://doi.org/10.1103/PhysRevB.92.184201) — [Leitner ref. 22](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary pure-liquid Al density lead. Trace the original observations separately from its fits, simulations, and [Al–Au](Al-Au.md) measurements.
 - [ ] [Schmitz et al. (2012)](https://doi.org/10.1007/s10853-011-6219-8) — Leitner [23], primary pure-liquid Al density lead. Recover levitation observations apart from the fit sampled by Leitner and from the [Al–Si](Al-Si.md) alloy series.
-- [ ] [Assael et al. (2006)](https://doi.org/10.1063/1.2149380) — Leitner [24], evaluated liquid density and viscosity and a guide to original Al and [Fe](Fe.md) data; distinguish accepted versus rejected series.
+- [x] [Assael et al. (2006)](../Assael2006.md) — Leitner [24], disabled saturation density, VM and viscosity, also [Fe](Fe.md). Table 1 includes Smith (1999) below; check Table 4 Mills (2002) against Leitner [25] and 2001 captions.
+- [ ] Yatsenko et al. (1972), High Temperature 10, 55 — Assael Table 1 primary sessile-drop density; check wetting.
+- [ ] Levin et al. (1968) — Assael Table 1 primary density; check large-drop vs sessile designation.
+- [ ] Coy & Mateer (1955) — Assael Table 1 primary bubble pressure; recover density points and uncertainty.
+- [ ] Gebhardt, Becker & Dorner (1955), Aluminium 31, 315 — Assael Tables 1/4 primary buoyancy; verify author mismatch and viscosity overlap.
+- [ ] Sarou-Kanian et al. (2003) — Assael Table 1 secondary levitation; recover higher-temperature density outside fit.
+- [ ] Nasch & Steinemann (1995), Phys. Chem. Liq. 29, 43 — Assael Table 1 excluded attenuation series; check coefficient and [Fe](Fe.md).
+- [ ] Sato (2004), METI casting simulation report — Assael Table 4 primary viscosity; check gas and density.
+- [ ] Wang & Overfelt (2002), Int. J. Thermophys. 23, 1063 — Assael Table 4 primary viscosity; check containment.
+- [ ] Yamasaki et al. (1993), J. Non-Cryst. Solids 154–158, 441 — Assael Table 4 primary viscosity; verify pure Al assignment.
+- [ ] Arsent’ev & Polyakova (1977a) — Assael Table 4 primary viscosity; distinguish 1977b and 1978.
+- [ ] Pakiewicz (1970) — Assael Table 4 primary viscosity; recover calibration and gas.
+- [ ] Rothwell (1961–62) — Assael Table 4 primary viscosity; check oxidation and scale.
 - [ ] [Drotning (1979), *High Temp. Sci.* **11**, 265–276](https://www.osti.gov/biblio/5186228) and [SAND-79-0074](https://doi.org/10.2172/6007362) — Leitner [28], primary molten Al thermal expansion via gamma attenuation. Recover the original Al values and compare journal/report overlap; the report also describes a separate solid Al run and molten [Pb](Pb.md)/[Sn](Sn.md).
 - [ ] [Gathers (1983)](https://doi.org/10.1007/BF00502353) — Leitner [29], primary isobaric expansion at 0.3 GPa. Trace raw and corrected enthalpy, specific volume and resistivity; do not treat the two Leitner replots as independent or merge with atmospheric calorimetry. See [Cu](Cu.md) for the separate experiments.
 - [ ] Mills (2002), *Recommended Values for Selected Commercial Alloys*, pp. 19–25; Touloukian (1966), *Recommended Values for Eight Alloys, Major Constituents and Their Oxides*, pp. 434–435; *Smithells Metals Reference Book*, 7th ed. (1992), pp. 14/7–14/10 — Leitner [25–27], evaluated comparison values. Trace the Al density and thermal-property primary sources before comparing with newly digitized observations.

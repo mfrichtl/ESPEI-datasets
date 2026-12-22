@@ -60,7 +60,20 @@
 
 - [x] [Stein–Palm (2007), Table 2](../SteinPalm2007-Al-Fe.md#melting-and-solvus-boundaries) — archived the zero-Al Fe specimen's Curie peak (770 °C) and melting onset (1535.4 °C) as disabled comparisons. References [14–16, 38] are unary source leads, including *Gmelin-Durrer*, a 1986 *Bull. Alloy Phase Diagrams* note, Dinsdale, and Swartzendruber. The relative melting maximum belongs to [Al–Fe](Al-Fe.md).
 
-- [ ] [Assael et al. (2006)](https://doi.org/10.1063/1.2149380) — [Leitner ref. 24](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), evaluated liquid Fe density/viscosity and guide to the accepted and rejected primary measurements. Trace evidence separately from [Al](Al.md#volume-sources-cited-by-leitner).
+- [x] [Assael et al. (2006)](../Assael2006.md) — Leitner [24], disabled saturation density, VM and viscosity, also [Al](Al.md). Table 2 includes Lucas (1960) and Kirshenbaum–Cahill (1962) tracked below.
+- [ ] Brillo & Egry, Z. Metallkd. 95, 691 (2004) — Assael Table 2 primary electromagnetic levitation points; verify calibration and range.
+- [ ] Sato (2003), private communication — Assael Table 2 primary pycnometer equation; need original correspondence or publication.
+- [ ] Lucas, Mém. Sci. Rev. Mét. 69, 479–492 (1972) — Assael Table 2 primary buoyancy diagram; check 1960/1964 reuse.
+- [ ] Saito, Shiraishi & Sakuma, Trans. ISIJ 9, 118 (1969) — Assael Table 2 primary levitation; recover hot branch and scale.
+- [ ] Frohberg & Weber, Arch. Eisenhüttenw. 35, 877 (1964a) — Assael Table 2 primary bubble pressure; separate viscosity p. 885.
+- [ ] Wille et al. (2002), Int. J. Thermophys. 23, 1197 — Assael Table 2 secondary levitation; check ~5% scatter.
+- [ ] Nasch & Steinemann (1995), Phys. Chem. Liq. 29, 43 — Assael Table 2 excluded attenuation series; check coefficient and [Al](Al.md).
+- [ ] Adachi et al. (1971), ICSTIS 11, 395 — Assael Tables 2/5, check sinker, surface tension and duplicate citation.
+- [ ] Watanabe (1971) — Assael Table 2 secondary bubble-pressure series; resolve identity and excess scatter.
+- [ ] Sato (2002), 16th European Conf. Thermophys. Prop. — Assael Table 5 Fe viscosity; resolve 2003 figure attribution and measured density.
+- [ ] Brooks et al. (2001), High Temp. High Press. 33, 72 — Assael Table 5 primary viscosity; verify literature density.
+- [ ] Kaplun & Avaliani (1977), High Temp. 15, 259 — Assael Table 5 primary viscosity; check container dependence.
+- [ ] Cavalier (1959), NPL Symposium paper 4D — Assael Table 5 kinematic viscosity; recover density conversion.
 
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Fe calorimetry. Separate observed Cp from electronic, lattice and spin-wave reductions; see [Al](Al.md) for other metals.
 - [ ] [Jacobs–Schmid-Fetzer (2010)](https://doi.org/10.1007/s00269-010-0371-6) — Bigdeli [74], assessed BCC Fe thermochemistry and thermophysical properties. Trace model-dependent magnetic and vibrational contributions separately from the primary input data and the [Al](Al.md) endmember.

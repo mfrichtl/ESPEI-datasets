@@ -1,0 +1,104 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DYNAMIC_VISCOSITY",
+  "units": "mPa s",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1850,
+      1900,
+      1950,
+      2000,
+      2050,
+      2100,
+      2150,
+      2200,
+      2250,
+      2300,
+      2350,
+      2400,
+      2450,
+      2500
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5.443
+      ],
+      [
+        4.983
+      ],
+      [
+        4.583
+      ],
+      [
+        4.232
+      ],
+      [
+        3.924
+      ],
+      [
+        3.651
+      ],
+      [
+        3.408
+      ],
+      [
+        3.192
+      ],
+      [
+        2.998
+      ],
+      [
+        2.824
+      ],
+      [
+        2.666
+      ],
+      [
+        2.523
+      ],
+      [
+        2.394
+      ],
+      [
+        2.276
+      ]
+    ]
+  ],
+  "reference": "Assael et al. (2006), Table 6 p. 299 PDF 15, Fe column; Eq. 20 p. 295 PDF 11",
+  "bibtex": "Assael2006AlFe",
+  "comments": "Saturation reference correlation only. Rows are dependent evaluations. VM and density share Table 3; do not pool with underlying papers or extrapolate the stated range.",
+  "source": {
+    "doi": "10.1063/1.2149380",
+    "snapshot_sha256": "1adbfd4ef789c6a459d9e503cec783b54a5e481a1dd0b6687843897b52f9a978",
+    "audit": "source-data/Assael2006.md",
+    "raw": "source-data/Assael2006-Fe.csv",
+    "pressure": "Saturation (p. 299); P=0 index only, no pressure conversion.",
+    "correlation": "log10(eta/(mPa s)) = -a + c_K/T",
+    "coefficients": {
+      "a": 0.7209,
+      "c_K": 2694.95
+    },
+    "correlation_range_K": [
+      1809,
+      2480
+    ],
+    "outside_correlation_K": [
+      2500
+    ],
+    "reported_property": "dynamic viscosity",
+    "reported_standard_deviation_95_percent": 5.7,
+    "absolute_uncertainty_percent": 6
+  }
+}

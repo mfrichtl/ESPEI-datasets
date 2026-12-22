@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DYNAMIC_VISCOSITY",
+  "units": "mPa s",
+  "conditions": {
+    "P": 0,
+    "T": [
+      950,
+      975,
+      1000,
+      1025,
+      1050,
+      1075,
+      1100,
+      1125,
+      1150,
+      1175,
+      1200
+    ],
+    "X_AL": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.298
+      ],
+      [
+        1.235
+      ],
+      [
+        1.178
+      ],
+      [
+        1.126
+      ],
+      [
+        1.079
+      ],
+      [
+        1.035
+      ],
+      [
+        0.996
+      ],
+      [
+        0.959
+      ],
+      [
+        0.925
+      ],
+      [
+        0.894
+      ],
+      [
+        0.865
+      ]
+    ]
+  ],
+  "reference": "Assael et al. (2006), Table 6 p. 299 PDF 15, Al column; Eq. 19 p. 295 PDF 11",
+  "bibtex": "Assael2006AlFe",
+  "comments": "Saturation reference correlation only. Rows are dependent evaluations. VM and density share Table 3; do not pool with underlying papers or extrapolate the stated range.",
+  "source": {
+    "doi": "10.1063/1.2149380",
+    "snapshot_sha256": "1adbfd4ef789c6a459d9e503cec783b54a5e481a1dd0b6687843897b52f9a978",
+    "audit": "source-data/Assael2006.md",
+    "raw": "source-data/Assael2006-Al.csv",
+    "pressure": "Saturation (p. 299); P=0 index only, no pressure conversion.",
+    "correlation": "log10(eta/(mPa s)) = -a + c_K/T",
+    "coefficients": {
+      "a": 0.7324,
+      "c_K": 803.49
+    },
+    "correlation_range_K": [
+      933,
+      1270
+    ],
+    "outside_correlation_K": [],
+    "reported_property": "dynamic viscosity",
+    "reported_standard_deviation_95_percent": 13.7,
+    "absolute_uncertainty_percent": 14
+  }
+}
