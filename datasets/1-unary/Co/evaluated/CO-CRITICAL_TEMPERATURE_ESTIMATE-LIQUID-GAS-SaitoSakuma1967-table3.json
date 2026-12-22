@@ -1,0 +1,57 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID",
+    "GAS"
+  ],
+  "output": "CRITICAL_TEMPERATURE_ESTIMATE",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5600
+      ],
+      [
+        8700
+      ],
+      [
+        11300
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Table 3 p. 1143 PDF 4",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Three alternative extrapolations, not observed critical states. Paired densities estimated by rectilinear diameter. Null denotes a printed dash.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "K",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "methods": [
+      "Eotvos",
+      "boiling_fraction",
+      "vaporization_entropy"
+    ],
+    "critical_density_g_cm3": [
+      2.1,
+      0.6,
+      null
+    ],
+    "raw_file": "source-data/SaitoSakuma1967-table3.csv",
+    "temperature": "Ordinal index only; no absolute temperature assigned."
+  }
+}

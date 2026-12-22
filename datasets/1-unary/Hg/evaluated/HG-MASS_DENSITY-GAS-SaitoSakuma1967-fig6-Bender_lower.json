@@ -1,0 +1,66 @@
+{
+  "disabled": true,
+  "components": [
+    "HG"
+  ],
+  "phases": [
+    "GAS"
+  ],
+  "output": "MASS_DENSITY",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1171,
+      1310,
+      1375,
+      1471,
+      1505,
+      1562,
+      1592,
+      1662
+    ],
+    "X_HG": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.22
+      ],
+      [
+        0.44
+      ],
+      [
+        0.61
+      ],
+      [
+        1.01
+      ],
+      [
+        1.27
+      ],
+      [
+        1.62
+      ],
+      [
+        1.84
+      ],
+      [
+        2.49
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Fig. 6 p. 1143 PDF 4, Bender_lower",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Mercury diagram: secondary replot for squares, calculated ideal gas for filled circles.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "g/cm^3",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "raw_file": "source-data/SaitoSakuma1967-figures.csv",
+    "series": "Bender_lower"
+  }
+}

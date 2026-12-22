@@ -1,5 +1,8 @@
 # Na — source checklist
 
+- [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Fig. 5 secondary entropy readouts disabled, two points unresolved across scale break.
+- [ ] [Grosse (1961)](https://doi.org/10.1016/0022-1902(61)80225-X) — Saito & Sakuma [17], check Na vaporization entropy units and scale with [Hg](Hg.md).
+
 - [ ] [Ginnings–Douglas–Ball (1950), RP2110](https://nvlpubs.nist.gov/nistpubs/jres/045/jresv45n1p23_A1b.pdf) — Ditmars Al [13] and [Pochapsky ref. 2](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), primary drop calorimetry for Na. Verify phase/temperature references, corrections and overlap with later NBS work; Pochapsky's activation example reuses these data.
 - [ ] [Nachtrieb–Weil–Catalano–Lawson (1952)](https://doi.org/10.1063/1.1700709) — Pochapsky [10], primary solid Na self-diffusion under pressure. Separate the diffusion measurements from any inference of vacancy energetics.
 - [ ] [Carpenter–Harle–Steward (1938)](https://doi.org/10.1038/1411015a0) — Pochapsky [11], alkali heat-capacity lead. Publisher preview gives no individual data; verify the Na specimens and whether the values are new or quoted. See [K](K.md).

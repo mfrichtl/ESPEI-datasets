@@ -1,0 +1,40 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1768.15
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.2999999999999996e-06
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Table 2 p. 1142 PDF 3",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Solid volume quoted from earlier diffraction work; not a measured liquid/solid pair.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "m^3/mol atoms",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "column": "Vs_cm3_mol",
+    "printed_cm3_mol": 7.3,
+    "conversion": "cm^3/mol times 1e-6",
+    "raw_file": "source-data/SaitoSakuma1967-table2.csv"
+  }
+}

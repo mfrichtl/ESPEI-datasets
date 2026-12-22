@@ -1,0 +1,112 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "conditions": {
+    "P": 0,
+    "T": [
+      2167.15,
+      2167.15,
+      2167.15,
+      2167.15,
+      2187.15,
+      2187.15,
+      2224.15,
+      2224.15,
+      2258.15,
+      2271.15,
+      2280.15,
+      2330.15,
+      2352.15,
+      2421.15,
+      2421.15,
+      2421.15
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.478
+      ],
+      [
+        7.463
+      ],
+      [
+        7.448
+      ],
+      [
+        7.429
+      ],
+      [
+        7.429
+      ],
+      [
+        7.409
+      ],
+      [
+        7.424
+      ],
+      [
+        7.394
+      ],
+      [
+        7.359
+      ],
+      [
+        7.344
+      ],
+      [
+        7.369
+      ],
+      [
+        7.26
+      ],
+      [
+        7.284
+      ],
+      [
+        7.2
+      ],
+      [
+        7.18
+      ],
+      [
+        7.16
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Fig. 4 p. 1141 PDF 2, open",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Approximate open-circle readings, nominal unary levitation. Likely shared with Saito1969Levitation Fig. 8 LEV. No independent fit weight.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "g/cm^3",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "molar_mass_g_mol": 58.6934,
+    "conversion": "VM = M * 1e-6 / rho_g_cm3",
+    "assay": "source-data/SaitoSakuma1967-table1.csv",
+    "regression": {
+      "equation": 3,
+      "page": "1142 PDF 3",
+      "expression": "rho_g_cm3 = a - b*1e-4*T_K",
+      "a": 9.64,
+      "b": 10.0,
+      "range_degC": [
+        "melting point",
+        2200
+      ]
+    },
+    "raw_file": "source-data/SaitoSakuma1967-figures.csv",
+    "series": "open"
+  }
+}

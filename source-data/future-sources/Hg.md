@@ -1,5 +1,12 @@
 # Hg — source checklist
 
+- [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Table 4 and Figs. 5–6, disabled reduced ratio, entropy readouts, density replots and ideal-vapor calculations.
+- [ ] [Birch (1932)](https://doi.org/10.1103/PhysRev.41.641) — Saito & Sakuma [14] misdated 1952, verify mercury critical point and Eötvös constant.
+- [ ] [Grosse (1961)](https://doi.org/10.1016/0022-1902(61)80225-X) — Saito & Sakuma [17], verify reduced entropy scale with [Na](Na.md) and original Hg data.
+- [ ] Bender, Phys. Z. 16, 246 (printed 1925) — Saito & Sakuma [18], resolve year/volume and separate Fig. 6 branches.
+- [ ] Bender, Phys. Z. 19, 410 (1918) — Saito & Sakuma [18], recover density points and check companion overlap.
+- [ ] Bernhardt, Phys. Z. 26, 265 (1925) — Saito & Sakuma [19], recover Fig. 6 filled-square measurements.
+
 - [ ] [Carpenter–Harle–Steward (1938)](https://doi.org/10.1038/1411015a0) — [Pochapsky ref. 11](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), secondary lead for the Hg heat-capacity comparison. The publisher preview does not establish its data lineage; recover the original Hg comparison separately from [Bi](Bi.md) and [I](I.md).
 
 - [ ] [Perepezko–Paik (1984)](https://doi.org/10.1016/0022-3093%2884%2990538-6) — [Barth](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [15], primary droplet-emulsion DSC lead. Recover Hg temperatures, liquid–crystal \(C_p\) differences and the solid baseline from the full paper; Barth gives no individual Hg data. See [Bi](Bi.md), [In](In.md) and [Sn](Sn.md).

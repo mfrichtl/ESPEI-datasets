@@ -1,0 +1,39 @@
+{
+  "disabled": true,
+  "components": [
+    "F"
+  ],
+  "phases": [
+    "LIQUID",
+    "GAS"
+  ],
+  "output": "REDUCED_BOILING_GAP",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1
+    ],
+    "X_F": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.408
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Table 4 p. 1143 PDF 4",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Calculated (Tc−Tbp)/Tc. Phase labels index the fluid pair only. No separate boiling point, pressure or critical temperature inferred.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "dimensionless",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "raw_file": "source-data/SaitoSakuma1967-table4.csv",
+    "temperature": "Ordinal index only; no absolute temperature assigned."
+  }
+}

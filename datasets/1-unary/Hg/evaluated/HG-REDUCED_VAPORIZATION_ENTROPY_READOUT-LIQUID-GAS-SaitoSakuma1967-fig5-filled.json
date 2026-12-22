@@ -1,0 +1,68 @@
+{
+  "disabled": true,
+  "components": [
+    "HG"
+  ],
+  "phases": [
+    "LIQUID",
+    "GAS"
+  ],
+  "output": "REDUCED_VAPORIZATION_ENTROPY_READOUT",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "X_HG": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        34.5
+      ],
+      [
+        27.5
+      ],
+      [
+        25.8
+      ],
+      [
+        24.3
+      ],
+      [
+        20.6
+      ],
+      [
+        19.8
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Fig. 5 p. 1143 PDF 4, filled",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Grosse [17] replot. Only the unambiguous upper scale; no SI conversion.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "printed dHv/T axis; units unstated",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "reduced_T": [
+      0.269,
+      0.34,
+      0.355,
+      0.376,
+      0.441,
+      0.46
+    ],
+    "raw_file": "source-data/SaitoSakuma1967-figures.csv",
+    "series": "filled",
+    "temperature": "Ordinal index only; no absolute temperature assigned."
+  }
+}

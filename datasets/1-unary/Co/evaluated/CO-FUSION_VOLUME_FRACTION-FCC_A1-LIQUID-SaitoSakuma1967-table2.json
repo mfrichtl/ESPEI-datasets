@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1",
+    "LIQUID"
+  ],
+  "output": "FUSION_VOLUME_FRACTION",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1768.15
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.039599999999999996
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Table 2 p. 1142 PDF 3",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Printed (Vl−Vs)/Vs as fraction. Preserve discrepancies, especially Ni. Heat and entropy are secondary; delta is their reported entropy/volume-fraction quotient.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "dimensionless",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "as_printed": {
+      "L_cal_mol": 3750.0,
+      "L_pm": 300.0,
+      "Tm_C": 1495.0,
+      "S_cal_mol_K": 2.12,
+      "S_pm": 0.17,
+      "Vs_cm3_mol": 7.3,
+      "Vl_cm3_mol": 7.59,
+      "volume_percent": 3.96,
+      "delta": 53.5,
+      "delta_pm": 4.3
+    },
+    "raw_file": "source-data/SaitoSakuma1967-table2.csv",
+    "thermochemical_reference": "KubaschewskiEtAl1950Fusion",
+    "solid_volume_reference": 9,
+    "delta_units": "Table heading cal/mol; text cal/deg. See audit."
+  }
+}

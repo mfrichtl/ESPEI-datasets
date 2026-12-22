@@ -1,0 +1,4 @@
+method,Fe_K,Fe_g_cm3,Co_K,Co_g_cm3,Ni_K,Ni_g_cm3
+Eotvos,5600,2.0,5600,2.1,5200,2.3
+boiling_fraction,8700,0.7,8700,0.60,8700,0.60
+vaporization_entropy,10200,0.09,11300,,11000,

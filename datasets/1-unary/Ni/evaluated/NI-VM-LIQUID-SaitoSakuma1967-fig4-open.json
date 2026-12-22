@@ -1,0 +1,112 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 0,
+    "T": [
+      2167.15,
+      2167.15,
+      2167.15,
+      2167.15,
+      2187.15,
+      2187.15,
+      2224.15,
+      2224.15,
+      2258.15,
+      2271.15,
+      2280.15,
+      2330.15,
+      2352.15,
+      2421.15,
+      2421.15,
+      2421.15
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.848809842203797e-06
+      ],
+      [
+        7.864585287417928e-06
+      ],
+      [
+        7.880424274973147e-06
+      ],
+      [
+        7.900578812760802e-06
+      ],
+      [
+        7.900578812760802e-06
+      ],
+      [
+        7.921905790255095e-06
+      ],
+      [
+        7.905899784482758e-06
+      ],
+      [
+        7.93797673789559e-06
+      ],
+      [
+        7.975730398151922e-06
+      ],
+      [
+        7.992020697167756e-06
+      ],
+      [
+        7.964907043018049e-06
+      ],
+      [
+        8.084490358126722e-06
+      ],
+      [
+        8.05785282811642e-06
+      ],
+      [
+        8.151861111111111e-06
+      ],
+      [
+        8.174568245125349e-06
+      ],
+      [
+        8.19740223463687e-06
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Fig. 4 p. 1141 PDF 2, open",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Approximate open-circle readings, nominal unary levitation. Likely shared with Saito1969Levitation Fig. 8 LEV. No independent fit weight.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "m^3/mol atoms",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "molar_mass_g_mol": 58.6934,
+    "conversion": "VM = M * 1e-6 / rho_g_cm3",
+    "assay": "source-data/SaitoSakuma1967-table1.csv",
+    "regression": {
+      "equation": 3,
+      "page": "1142 PDF 3",
+      "expression": "rho_g_cm3 = a - b*1e-4*T_K",
+      "a": 9.64,
+      "b": 10.0,
+      "range_degC": [
+        "melting point",
+        2200
+      ]
+    },
+    "raw_file": "source-data/SaitoSakuma1967-figures.csv",
+    "series": "open"
+  }
+}

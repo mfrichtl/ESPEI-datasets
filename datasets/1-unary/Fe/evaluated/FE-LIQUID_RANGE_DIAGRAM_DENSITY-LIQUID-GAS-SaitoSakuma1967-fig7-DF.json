@@ -1,0 +1,63 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID",
+    "GAS"
+  ],
+  "output": "LIQUID_RANGE_DIAGRAM_DENSITY",
+  "conditions": {
+    "P": 0,
+    "T": [
+      5210,
+      5374,
+      5592,
+      5811,
+      5975,
+      6139,
+      6227
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.66
+      ],
+      [
+        0.79
+      ],
+      [
+        0.92
+      ],
+      [
+        1.08
+      ],
+      [
+        1.23
+      ],
+      [
+        1.47
+      ],
+      [
+        1.74
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Fig. 7 p. 1143 PDF 4, DF",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Samples of a tentative model curve, not observations. Fluid pair indexes the diagram, not an equilibrium constraint. CG caption/branch ambiguous.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "g/cm^3",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "raw_file": "source-data/SaitoSakuma1967-figures.csv",
+    "series": "DF"
+  }
+}

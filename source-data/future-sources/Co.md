@@ -1,7 +1,14 @@
 # Co — source checklist
 
 - [x] [Saitō et al. (1969)](../Saito1969.md) — levitation and maximum bubble pressure VM enabled separately, Fig. 8.
-- [ ] [Saito & Sakuma (1967)](https://doi.org/10.2320/jinstmet1952.31.10_1140) — Saitō [21], check fusion and critical estimates, shared [Fe](Fe.md)/[Ni](Ni.md) levitation series.
+- [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Saitō [21], disabled fusion, critical and density evidence; resolve three unmatched Co markers near 2249 K before claiming independent runs.
+- [ ] Lucas, Paris thesis (1962) — Saito & Sakuma [4], verify elemental assignments and method vs [Fe](Fe.md).
+- [ ] Bibring & Sebilleau, Compt. Rend. 238, 1026 (1954) — Saito & Sakuma [9], recover solid Co volume and extrapolation to melting.
+- [ ] [Kubaschewski et al. (1950)](https://doi.org/10.1002/bbpc.19500540409) — Saito & Sakuma [12], verify fusion heat and uncertainty with [Ni](Ni.md).
+- [ ] [Kubaschewski (1949)](https://doi.org/10.1039/TF9494500931) — Saito & Sakuma [13], check entropy/volume quotient basis against [Fe](Fe.md).
+- [ ] Allen & Kingery, Trans. AIME 215, 30 (1959) — Saito & Sakuma [15], verify applicability to Co surface tension vs [Fe](Fe.md).
+- [ ] Kozakewitch & Urbain, JISI 186, 167 (1957) — Saito & Sakuma [16], check Co surface tension scope with [Fe](Fe.md).
+- [ ] [Grosse (1961)](https://doi.org/10.1016/0022-1902(61)80225-X) — Saito & Sakuma [17], check corresponding states analogy with [Hg](Hg.md).
 - [ ] [Watanabe (1971)](https://doi.org/10.2320/matertrans1960.12.17) — check Saitō [9] bubble points vs [Co–Fe](Co-Fe.md) study and recover viscosity.
 - [ ] Kirshenbaum & Cahill, Trans. ASM 56, 281 (1963) — Saitō Fig. 5 [23], recover primary Co density; check [Ni](Ni.md).
 - [ ] Frohberg & Weber, Arch. Eisenhüttenw. 35, 877 (1964) — Saitō Fig. 5 [7], separate [Co–Fe](Co-Fe.md) and elemental endpoints.

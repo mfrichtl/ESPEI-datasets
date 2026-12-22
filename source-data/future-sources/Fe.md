@@ -65,7 +65,10 @@
 - [ ] Sato (2003), private communication — Assael Table 2 primary pycnometer equation; need original correspondence or publication.
 - [ ] Lucas, Mém. Sci. Rev. Mét. 69, 479–492 (1972) — Assael Table 2 primary buoyancy diagram; check 1960/1964 reuse.
 - [x] [Saitō, Shiraishi & Sakuma (1969)](../Saito1969.md) — Assael Table 2, 19 levitation and 13 readable bubble-pressure VM points enabled separately. Do not count Eq. 18 again.
-- [ ] [Saito & Sakuma (1967)](https://doi.org/10.2320/jinstmet1952.31.10_1140) — Saitō [21], likely shared levitation data; review fusion and critical estimates with [Co](Co.md) and [Ni](Ni.md).
+- [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Saitō [21]. Disabled: all 18 Fe markers match 1969; fusion and three critical constructions archived alongside [Co](Co.md) and [Ni](Ni.md).
+- [ ] Lucas, doctoral thesis, Univ. Paris (1962) — Saito & Sakuma [4], check buoyancy vs bubble method and overlap with 1960/64 articles, [Co](Co.md) and [Ni](Ni.md).
+- [ ] Kozakewitch & Urbain, JISI 186, 167 (1957) — Saito & Sakuma [16], original surface tension inputs; verify composition and applicable metals with [Co](Co.md) and [Ni](Ni.md).
+- [ ] [Grosse (1961)](https://doi.org/10.1016/0022-1902(61)80225-X) — Saito & Sakuma [17], critical analogy; verify [Hg](Hg.md)/[Na](Na.md) entropy scales and transfer to Fe, [Co](Co.md) and [Ni](Ni.md).
 - [ ] Watanabe, Saito & Shiraishi, “to be published” — Saitō [9], identify original bubble data; check 1971 below and [Co](Co.md)/[Ni](Ni.md) before using repeats.
 - [ ] Widawski & Sauerwald, Z. Anorg. Allg. Chem. 192, 145 (1930) — Saitō Table 1 [2], buoyancy; check unary subset of [C–Fe](C-Fe.md).
 - [ ] Vertman, Philippov & Samarin, Izv. Vuz. Chernaya Met. 7, 19 (1964) — Saitō [10], original sessile drops vs [C–Fe](C-Fe.md).

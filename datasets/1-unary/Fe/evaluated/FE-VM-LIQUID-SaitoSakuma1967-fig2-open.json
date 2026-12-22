@@ -1,0 +1,120 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 0,
+    "T": [
+      2092.15,
+      2092.15,
+      2092.15,
+      2125.15,
+      2133.15,
+      2133.15,
+      2156.15,
+      2156.15,
+      2156.15,
+      2156.15,
+      2298.15,
+      2298.15,
+      2298.15,
+      2298.15,
+      2389.15,
+      2389.15,
+      2420.15,
+      2422.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        8.204054649625386e-06
+      ],
+      [
+        8.23551098658015e-06
+      ],
+      [
+        8.259872799881674e-06
+      ],
+      [
+        8.253768844221106e-06
+      ],
+      [
+        8.278238956418618e-06
+      ],
+      [
+        8.310267857142857e-06
+      ],
+      [
+        8.265985790408524e-06
+      ],
+      [
+        8.28437917222964e-06
+      ],
+      [
+        8.310267857142857e-06
+      ],
+      [
+        8.33507462686567e-06
+      ],
+      [
+        8.405328115593016e-06
+      ],
+      [
+        8.430706521739131e-06
+      ],
+      [
+        8.45111985472155e-06
+      ],
+      [
+        8.476775956284153e-06
+      ],
+      [
+        8.509065975925643e-06
+      ],
+      [
+        8.555998161483069e-06
+      ],
+      [
+        8.569126898879853e-06
+      ],
+      [
+        8.610083256244218e-06
+      ]
+    ]
+  ],
+  "reference": "Saito and Sakuma (1967), Fig. 2 p. 1141 PDF 2, open",
+  "bibtex": "SaitoSakuma1967",
+  "comments": "Approximate open-circle readings, nominal unary levitation. Likely shared with Saito1969Levitation Fig. 8 LEV. No independent fit weight.",
+  "source": {
+    "doi": "10.2320/jinstmet1952.31.10_1140",
+    "snapshot_sha256": "db8ccb9275e184ebbf65cbe995986e4f71ebaba404848caa6b76dc5131a34229",
+    "audit": "source-data/SaitoSakuma1967.md",
+    "units": "m^3/mol atoms",
+    "pressure": "P=0 is an index, not vacuum; absolute pressure not assigned.",
+    "molar_mass_g_mol": 55.845,
+    "conversion": "VM = M * 1e-6 / rho_g_cm3",
+    "assay": "source-data/SaitoSakuma1967-table1.csv",
+    "regression": {
+      "equation": 1,
+      "page": "1142 PDF 3",
+      "expression": "rho_g_cm3 = a - b*1e-4*T_K",
+      "a": 8.5,
+      "b": 8.17,
+      "range_degC": [
+        "melting point",
+        2200
+      ]
+    },
+    "raw_file": "source-data/SaitoSakuma1967-figures.csv",
+    "series": "open"
+  }
+}
