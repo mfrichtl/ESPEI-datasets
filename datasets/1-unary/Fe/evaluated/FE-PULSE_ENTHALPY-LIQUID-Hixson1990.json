@@ -1,0 +1,98 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PULSE_ENTHALPY",
+  "units": "MJ/kg",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      2125,
+      2250,
+      2340,
+      2490,
+      2600,
+      2735,
+      2860,
+      2990,
+      3100,
+      3230,
+      3360,
+      3475,
+      3585,
+      3710,
+      3835,
+      3950
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.5
+      ],
+      [
+        1.6
+      ],
+      [
+        1.7
+      ],
+      [
+        1.8
+      ],
+      [
+        1.9
+      ],
+      [
+        2.0
+      ],
+      [
+        2.1
+      ],
+      [
+        2.2
+      ],
+      [
+        2.3
+      ],
+      [
+        2.4
+      ],
+      [
+        2.5
+      ],
+      [
+        2.6
+      ],
+      [
+        2.7
+      ],
+      [
+        2.8
+      ],
+      [
+        2.9
+      ],
+      [
+        3.0
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Table I p. 6486 PDF 2",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Electrical input from pulse start t0. Initial T and absolute reference unspecified. Not a 298 K increment.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "raw": "source-data/Hixson1990-tables.csv",
+    "reported_H_uncertainty": "±2% in Fe discussion"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VOLUMETRIC_EXPANSIVITY",
+  "units": "1e-6/K",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        108.8194
+      ],
+      [
+        103.9097
+      ],
+      [
+        99.7778
+      ],
+      [
+        96.2778
+      ],
+      [
+        93.2153
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Fig. 3 p. 6487 PDF 3",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Digitized dependent calculation only. See audit for dual-axis interpretation and formula conflicts.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "density_kg_m3": [
+      5944.0,
+      6226.0,
+      6508.0,
+      6790.0,
+      7072.0
+    ],
+    "x_px": [
+      290,
+      365,
+      440,
+      515,
+      590
+    ],
+    "y_px": [
+      283,
+      333.5,
+      376,
+      412,
+      443.5
+    ],
+    "calibration": [
+      172,
+      624,
+      5500,
+      7200,
+      168,
+      528,
+      120,
+      85
+    ],
+    "index_only": "T is an ordinal, not kelvin. See density or model metadata."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ISOCHORIC_SPECIFIC_HEAT",
+  "units": "J/(kg K)",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        508.8235
+      ],
+      [
+        526.1029
+      ],
+      [
+        542.2794
+      ],
+      [
+        558.8235
+      ],
+      [
+        575.1838
+      ],
+      [
+        591.5441
+      ],
+      [
+        608.2721
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Fig. 7 p. 6488 PDF 4",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Digitized dependent calculation only. See audit for dual-axis interpretation and formula conflicts.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "density_kg_m3": [
+      5711.0,
+      5930.0,
+      6150.0,
+      6370.0,
+      6589.0,
+      6809.0,
+      7029.0
+    ],
+    "x_px": [
+      215,
+      265,
+      315,
+      365,
+      415,
+      465,
+      515
+    ],
+    "y_px": [
+      485,
+      438,
+      394,
+      349,
+      304.5,
+      260,
+      214.5
+    ],
+    "calibration": [
+      167,
+      554,
+      5500,
+      7200,
+      169,
+      509,
+      625,
+      500
+    ],
+    "index_only": "T is an ordinal, not kelvin. See density or model metadata."
+  }
+}

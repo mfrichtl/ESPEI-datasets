@@ -1,5 +1,7 @@
 # Pb — source checklist
 
+- [ ] Hodgson, UCRL-52493 (1978) — [Hixson](../Hixson1990.md) [18], Pb skin-depth method and heating uniformity; check geometry before comparison.
+
 - [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — Pochapsky [9]/Fig. 3. Four solid and four liquid drops relative to solid Pb at 18 °C; Fe pickup and the post-run oxygen assay are documented. Derived fusion and means disabled. See [Al](Al.md) for companion metals.
 - [ ] Iitaka, *Sci. Rep. Tohoku Univ.* **8**, 99 (1919) — Awbery–Griffiths [17], pp. 383 and 394. Recover observed Pb enthalpy and any calibration drops separately from the literature-adjusted fusion estimate.
 - [ ] Rudberg (*Pogg. Ann.* **19**, 133, 1830), Person (*Ann. Chim. Phys.* (3) **24**, 136 and 274, 1848 / *Pogg. Ann.* **76**, 432, 1849), Spring (*Bull. Bruxelles* **11**, 400, 1886), Mazzotto (*Atti Torino* **17**, 111, 1882), and Robertson (*Proc. Chem. Soc.* **18**, 131, 1903) — Awbery–Griffiths [1–3, 7, 10], pp. 379–380 and 394. Recover primary Pb data; distinguish cooling-rate estimates and alloy studies from direct heat, and check reuse in Roos.

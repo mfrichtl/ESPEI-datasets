@@ -1,0 +1,91 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ISOTHERMAL_BULK_MODULUS",
+  "units": "kbar",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        353.8462
+      ],
+      [
+        418.0473
+      ],
+      [
+        490.5325
+      ],
+      [
+        664.497
+      ],
+      [
+        765.9763
+      ],
+      [
+        879.8817
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Fig. 8 p. 6488 PDF 4",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Digitized dependent calculation only. See audit for dual-axis interpretation and formula conflicts.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "density_kg_m3": [
+      5706.0,
+      5926.0,
+      6146.0,
+      6585.0,
+      6805.0,
+      7024.0
+    ],
+    "x_px": [
+      215,
+      265,
+      315,
+      415,
+      465,
+      515
+    ],
+    "y_px": [
+      1504,
+      1473,
+      1438,
+      1354,
+      1305,
+      1250
+    ],
+    "calibration": [
+      168,
+      555,
+      5500,
+      7200,
+      1192,
+      1530,
+      1000,
+      300
+    ],
+    "index_only": "T is an ordinal, not kelvin. See density or model metadata."
+  }
+}

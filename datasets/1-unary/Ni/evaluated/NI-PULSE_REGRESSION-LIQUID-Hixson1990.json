@@ -1,0 +1,91 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PULSE_REGRESSION",
+  "units": "mixed; see coefficients",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.00072299
+      ],
+      [
+        -0.178324
+      ],
+      [
+        723.0
+      ],
+      [
+        -0.64406
+      ],
+      [
+        8981.7
+      ],
+      [
+        -890.8151
+      ],
+      [
+        8822.8
+      ],
+      [
+        16.4251
+      ],
+      [
+        76.0652
+      ],
+      [
+        0.7915
+      ],
+      [
+        -2.1265
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Eqs. 6–10 pp. 6488–89 PDF 4–5",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Published reductions, not independent. Preserve conflicting Fe Eq. 4 and ambiguous Ni Eq. 10 literally; do not evaluate those as SI.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "coefficients": [
+      "H(T) slope",
+      "H(T) intercept",
+      "reported Cp J/(kg K)",
+      "rho(T) slope",
+      "rho(T) intercept",
+      "rho(H) slope",
+      "rho(H) intercept",
+      "resistivity(H) slope",
+      "resistivity(H) intercept",
+      "sound(rho) slope",
+      "sound(rho) intercept"
+    ],
+    "axes": "T K, H MJ/kg, density kg/m^3, resistivity microohm cm, speed m/s (Ni scales ambiguous); ranges in audit",
+    "index_only": "T is an ordinal, not kelvin. See density or model metadata."
+  }
+}

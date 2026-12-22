@@ -1,0 +1,76 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SOUND_SPEED",
+  "units": "m/s",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3009.0
+      ],
+      [
+        3219.0
+      ],
+      [
+        3319.0
+      ],
+      [
+        3362.0
+      ],
+      [
+        3372.0
+      ],
+      [
+        3549.0
+      ],
+      [
+        3599.0
+      ],
+      [
+        3740.0
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Fig. 5 p. 6487 PDF 3",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Digitized circles, distinct acoustic shots. Nominal series pressure; individual shot P,T unreported. Estimated ±5%.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "density_kg_m3": [
+      5494.0,
+      5832.0,
+      5933.0,
+      6019.0,
+      6109.0,
+      6211.0,
+      6308.0,
+      6518.0
+    ],
+    "raw": "source-data/Hixson1990-sound.csv",
+    "index_only": "T is an ordinal, not kelvin. See density or model metadata."
+  }
+}

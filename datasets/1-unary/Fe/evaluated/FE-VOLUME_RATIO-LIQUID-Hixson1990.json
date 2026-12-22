@@ -1,0 +1,98 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VOLUME_RATIO",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      2125,
+      2250,
+      2340,
+      2490,
+      2600,
+      2735,
+      2860,
+      2990,
+      3100,
+      3230,
+      3360,
+      3475,
+      3585,
+      3710,
+      3835,
+      3950
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.148
+      ],
+      [
+        1.164
+      ],
+      [
+        1.184
+      ],
+      [
+        1.202
+      ],
+      [
+        1.229
+      ],
+      [
+        1.24
+      ],
+      [
+        1.25
+      ],
+      [
+        1.263
+      ],
+      [
+        1.278
+      ],
+      [
+        1.295
+      ],
+      [
+        1.305
+      ],
+      [
+        1.315
+      ],
+      [
+        1.333
+      ],
+      [
+        1.355
+      ],
+      [
+        1.393
+      ],
+      [
+        1.42
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Table I p. 6486 PDF 2",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "V/V0, linked to density; reference temperature unspecified.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "raw": "source-data/Hixson1990-tables.csv",
+    "rho0_kg_m3": 7860
+  }
+}

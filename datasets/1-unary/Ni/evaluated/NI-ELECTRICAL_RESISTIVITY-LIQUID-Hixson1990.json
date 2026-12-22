@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ELECTRICAL_RESISTIVITY",
+  "units": "microohm cm",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1906,
+      2045,
+      2183,
+      2321,
+      2460,
+      2598,
+      2736,
+      2875,
+      3013,
+      3151,
+      3290,
+      3428,
+      3566,
+      3704
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        97.31
+      ],
+      [
+        97.29
+      ],
+      [
+        98.17
+      ],
+      [
+        99.96
+      ],
+      [
+        101.7
+      ],
+      [
+        102.5
+      ],
+      [
+        105.99
+      ],
+      [
+        106.52
+      ],
+      [
+        109.11
+      ],
+      [
+        111.41
+      ],
+      [
+        113.4
+      ],
+      [
+        114.0
+      ],
+      [
+        115.52
+      ],
+      [
+        116.71
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Table II p. 6488 PDF 4",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Area-corrected. Fe discussion gives ±4%; no Ni values above 3704 K.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "raw": "source-data/Hixson1990-tables.csv"
+  }
+}

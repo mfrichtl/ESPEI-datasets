@@ -1,5 +1,7 @@
 # Co — source checklist
 
+- [ ] [Seydel & Fucke 1977](https://doi.org/10.1515/zna-1977-0913) — [Hixson](../Hixson1990.md) [3], primary pulse resistivity, check expansion; also [Fe](Fe.md), [Ni](Ni.md).
+
 - [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Verify the Co reference lattice, moment and transition conventions separately from [Fe](Fe.md) and [Ni](Ni.md).
 
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Co calorimetry. Check phase and separate the nuclear term and weighted reductions from observations; see [Al](Al.md) for the other metals.

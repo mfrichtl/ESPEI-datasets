@@ -1,0 +1,105 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "units": "kg/m^3",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1906,
+      2045,
+      2183,
+      2321,
+      2460,
+      2598,
+      2736,
+      2875,
+      3013,
+      3151,
+      3290,
+      3428,
+      3566,
+      3704,
+      3843,
+      3981,
+      4119,
+      4258
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7710.0
+      ],
+      [
+        7570.0
+      ],
+      [
+        7480.0
+      ],
+      [
+        7480.0
+      ],
+      [
+        7450.0
+      ],
+      [
+        7380.0
+      ],
+      [
+        7300.0
+      ],
+      [
+        7240.0
+      ],
+      [
+        7120.0
+      ],
+      [
+        7000.0
+      ],
+      [
+        6870.0
+      ],
+      [
+        6730.0
+      ],
+      [
+        6640.0
+      ],
+      [
+        6570.0
+      ],
+      [
+        6440.0
+      ],
+      [
+        6360.0
+      ],
+      [
+        6360.0
+      ],
+      [
+        6240.0
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Table II p. 6488 PDF 4",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Streak diameter reduction; printed density multiplied by 1000.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "raw": "source-data/Hixson1990-tables.csv"
+  }
+}

@@ -1,6 +1,12 @@
 # Ni — source checklist
 
-- [ ] [Hixson et al. 1990](https://doi.org/10.1103/PhysRevB.42.6485) — [Fe](Fe.md) Savvatimskiy [4], primary Ni sound, density and thermal measurements; separate pressure paths.
+- [x] [Hixson et al. 1990](../Hixson1990.md) — [Fe](Fe.md) Savvatimskiy [4], Table II and Fig. 11 archived; pressure and Vollmer calibration limit use.
+- [ ] Pottlacher, Jäger & Neger, High Temp. High Press. 19, 19 (1987) — Hixson [10], primary Cp and resistivity, volume correction; also [Fe](Fe.md).
+- [ ] Drotning, High Temp. High Press. 13, 441 (1981) — Hixson [12], primary static density behind Fig. 10, also [Fe](Fe.md).
+- [ ] Margrave, High Temp. High Press. 2, 583 (1970) — Hixson [16], locate original liquid Ni Cp and check overlap with levitation series.
+- [ ] Keita, Morita & Steinemann, 4th Int. Conf. Rapidly Quenched Metals, Sendai (1982), printed “Vol. 119” — Hixson [17], resolve locator for Fig. 11 static sound point.
+- [ ] [Seydel & Fucke 1977](https://doi.org/10.1515/zna-1977-0913) — Hixson [3], pulse resistivity, also [Fe](Fe.md), [Co](Co.md).
+- [ ] Hixson et al., High Temp. High Press. 17, 267 (1985) — Hixson [8], laser transit method shared with [Fe](Fe.md).
 
 - [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Trace the Ni heat-capacity decomposition and reference state separately from [Fe](Fe.md) and [Co](Co.md).
 

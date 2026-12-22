@@ -1,5 +1,7 @@
 # Nb — source checklist
 
+- [ ] [Hixson & Winkler 1990](https://doi.org/10.1080/08957959008246186) — [Hixson](../Hixson1990.md) [7], primary liquid thermophysical properties; check shared [W](W.md) pulse apparatus.
+
 - [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — eight primary Nb liquid drops verified and the 2739 K transcription corrected; Fig. 6 line is from Betz–Frohberg. See [Fe](Fe.md), [Ni](Ni.md) and [V](V.md).
 - [ ] Betz–Frohberg (1980), *Z. Metallkd.* **71**, 451–455 — Schaefers [17] / Arblaster [54], primary solid/liquid Nb levitation data behind Fig. 6 and Eq. 44. Check the original reference temperature, calibration and line extrapolation.
 - [ ] [Arblaster (2017)](https://doi.org/10.1007/s11669-017-0557-4) — evaluated Nb source guide citing the Schaefers [65] and Betz–Frohberg [54] drops; trace shared primary values before scoring.

@@ -1,0 +1,77 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ADIABATIC_COMPRESSIBILITY",
+  "units": "1/Pa",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.0103282215013288e-11
+      ],
+      [
+        1.654781021279241e-11
+      ],
+      [
+        1.5300694602589565e-11
+      ],
+      [
+        1.4698744418711757e-11
+      ],
+      [
+        1.439642778088288e-11
+      ],
+      [
+        1.278281407121575e-11
+      ],
+      [
+        1.2238963005075868e-11
+      ],
+      [
+        1.096837876946215e-11
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Fig. 5 p. 6487 PDF 3",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Reconstruction, not tabulated: p. 6487 B_s=rho*c^2, K_s=1/B_s from rounded Fig. 5 digitization. Fully dependent on SOUND_SPEED, not independent observations.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "audit": "source-data/Hixson1990.md",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "temperature_calibration": "Vollmer et al. extrapolated to 2300 K; estimated T uncertainty ±5%",
+    "density_kg_m3": [
+      5494.0,
+      5832.0,
+      5933.0,
+      6019.0,
+      6109.0,
+      6211.0,
+      6308.0,
+      6518.0
+    ],
+    "raw": "source-data/Hixson1990-sound.csv",
+    "index_only": "T is an ordinal, not kelvin. See density or model metadata.",
+    "derived_from": "FE-SOUND_SPEED-LIQUID-Hixson1990.json"
+  }
+}
