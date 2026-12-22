@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] [Hixson et al. 1990](https://doi.org/10.1103/PhysRevB.42.6485) — [Fe](Fe.md) Savvatimskiy [4], primary Ni sound, density and thermal measurements; separate pressure paths.
+
 - [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Trace the Ni heat-capacity decomposition and reference state separately from [Fe](Fe.md) and [Co](Co.md).
 
 - [ ] [Shang et al. (2010)](https://doi.org/10.1016/j.commatsci.2009.12.006) — [Lafaye](../Lafaye2022-Al-Fe-TM.md) [74], calculated Ni thermodynamics from phonons and Debye models. Check magnetic and vibrational treatments separately from [Ni₃Al](Al-Ni.md).

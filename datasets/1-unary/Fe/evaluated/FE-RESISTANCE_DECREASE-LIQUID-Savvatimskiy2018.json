@@ -1,0 +1,34 @@
+{
+  "disabled": true,
+  "index_only": "P=0 is a placeholder; transient pressure not measured.",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "RESISTANCE_DECREASE",
+  "units": "%",
+  "conditions": {
+    "P": 0,
+    "X_FE": [
+      1.0
+    ],
+    "T": [
+      4000
+    ]
+  },
+  "values": [
+    [
+      [
+        3
+      ]
+    ]
+  ],
+  "reference": "Savvatimskiy and Onufriev (2018), TVT 56, 953–955",
+  "bibtex": "Savvatimskiy2018Fe",
+  "source_note": "source-data/Savvatimskiy2018-Fe.md",
+  "source_snapshot_sha256": "8af3c6400b7194634db557b57f7ac5e46125d27f439af22f5b42c381c64bbc52",
+  "locator": "p. 955 left, PDF 3",
+  "comments": "Approximate decrease near 4000 K under transient confinement; used to infer maximum ~10 kbar, not independently known pressure or absolute resistivity."
+}

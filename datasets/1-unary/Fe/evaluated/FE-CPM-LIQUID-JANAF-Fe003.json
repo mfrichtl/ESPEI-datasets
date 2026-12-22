@@ -1,0 +1,85 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CPM",
+  "units": "J/(mol K)",
+  "conditions": {
+    "X_FE": [
+      1.0
+    ],
+    "T": [
+      1809.0,
+      1900.0,
+      2000.0,
+      2100.0,
+      2200.0,
+      2300.0,
+      2400.0,
+      2500.0,
+      2600.0,
+      2700.0,
+      2800.0,
+      2900.0,
+      3000.0,
+      3133.345
+    ],
+    "P": 100000
+  },
+  "values": [
+    [
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ],
+      [
+        46.024
+      ]
+    ]
+  ],
+  "bibtex": "Chase_1998_NISTJAN-Thermoc-Tables",
+  "reference": "NIST–JANAF Fe-003, March 1978 evaluation, liquid branch",
+  "source_snapshot_sha256": "45f0482d04a071cfa335c65be80f248df47f9e217fab253f5bbd77bfb725cb93",
+  "transcription": "source-data/JANAF-Fe-003-liquid.tsv",
+  "source_note": "source-data/Savvatimskiy2018-Fe.md",
+  "comments": "Evaluated per mole Fe, H298 denotes Fe1(ref) at 298.15 K. Linked columns and shared Fe-003 boiling row; no independent constraints."
+}

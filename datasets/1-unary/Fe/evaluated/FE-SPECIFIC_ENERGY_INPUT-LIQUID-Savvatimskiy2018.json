@@ -1,0 +1,123 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPECIFIC_ENERGY_INPUT",
+  "units": "kJ/g",
+  "conditions": {
+    "X_FE": [
+      1.0
+    ],
+    "T": [
+      1899.21875,
+      1977.34375,
+      2055.46875,
+      2133.59375,
+      2211.71875,
+      2289.84375,
+      2367.96875,
+      2446.09375,
+      2524.21875,
+      2602.34375,
+      2680.46875,
+      2758.59375,
+      2836.71875,
+      2914.84375,
+      2992.96875
+    ],
+    "P": 101325
+  },
+  "values": [
+    [
+      [
+        1.416667
+      ],
+      [
+        1.4875
+      ],
+      [
+        1.541667
+      ],
+      [
+        1.608333
+      ],
+      [
+        1.675
+      ],
+      [
+        1.741667
+      ],
+      [
+        1.8
+      ],
+      [
+        1.858333
+      ],
+      [
+        1.920833
+      ],
+      [
+        1.979167
+      ],
+      [
+        2.041667
+      ],
+      [
+        2.104167
+      ],
+      [
+        2.1625
+      ],
+      [
+        2.229167
+      ],
+      [
+        2.291667
+      ]
+    ]
+  ],
+  "reference": "Savvatimskiy and Onufriev (2018), TVT 56, 953–955",
+  "bibtex": "Savvatimskiy2018Fe",
+  "source_note": "source-data/Savvatimskiy2018-Fe.md",
+  "source_snapshot_sha256": "8af3c6400b7194634db557b57f7ac5e46125d27f439af22f5b42c381c64bbc52",
+  "locator": "Fig. 1 curve 2, p. 953 PDF 1",
+  "x_px": [
+    141,
+    161,
+    181,
+    201,
+    221,
+    241,
+    261,
+    281,
+    301,
+    321,
+    341,
+    361,
+    381,
+    401,
+    421
+  ],
+  "y_px": [
+    336.5,
+    328,
+    321.5,
+    313.5,
+    305.5,
+    297.5,
+    290.5,
+    283.5,
+    276,
+    269,
+    261.5,
+    254,
+    247,
+    239,
+    231.5
+  ],
+  "comments": "Nominal atmospheric water experiment. Samples of a single trace underlying Cp; unspecified energy zero, not absolute enthalpy."
+}

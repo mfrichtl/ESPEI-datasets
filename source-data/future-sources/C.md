@@ -1,5 +1,8 @@
 # C — source checklist
 
+- [ ] [Savvatimskii & Onufriev](https://doi.org/10.1134/S1063778816140131) — [Fe](Fe.md) Savvatimskiy [10], liquid carbon method and pressure; check 2015 Russian edition.
+- [ ] [Onufriev 2018](https://doi.org/10.3103/S1062873818040147) — [Fe](Fe.md) Savvatimskiy [11], pulse pyrometry; check shared [10] traces.
+
 - [ ] [Kresse et al. (1995)](https://doi.org/10.1209/0295-5075/32/9/005) — [Mihalkovič–Widom](../MihalkovicWidom2012-Al-Fe.md) [22]; inspect diamond and graphite phonon dispersions and experimental overlays separately.
 
 - [ ] [He et al. (2021)](https://doi.org/10.1016/j.calphad.2021.102250) — [Al–C](Al-C.md) assessment revising the unary [Al](Al.md#source-guides-and-model-comparisons) and C references. Trace the graphite/liquid reference and evidence overlap with the installed He–Selleby (2022) model before comparing the two.

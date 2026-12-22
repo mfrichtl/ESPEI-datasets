@@ -1,5 +1,7 @@
 # Ta — source checklist
 
+- [ ] Onufriev et al., High Temp.–High Press. 43 (2014) 217 — [Fe](Fe.md) Savvatimskiy [7], primary Ta melting and wedge calibration.
+
 - [ ] [V'yugov–Gumenyuk (1965)](https://energy.ihed.ras.ru/arhive/article/5303) — [Schmidt ref. 21](../Schmidt1970-aluminum-tungsten-calorimetry.md#citation-and-overlap-audit), primary high-temperature thermal expansion. Verify the Ta specimen and scale separately from the [W](W.md) series.
 
 - [x] [Maier et al. (1978)](../Maier1978-bcc-positron-annihilation.md) — Fig. 5 wing observations and caps plus both correlated detrapping alternatives and the positron baseline energy archived disabled. Unsaturated signal and later proof-note baseline discrepancy; exact overlap with the PRL and 1979 study is unresolved.

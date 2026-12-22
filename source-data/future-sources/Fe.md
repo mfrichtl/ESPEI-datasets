@@ -1,5 +1,17 @@
 # Fe — source checklist
 
+- [x] [Savvatimskiy–Onufriev 2018](../Savvatimskiy2018-Fe.md) — pulse intervals and atmospheric energy trace, held comparison.
+- [x] [JANAF Fe-003 liquid branch](../Savvatimskiy2018-Fe.md#earlier-evaluations) — disabled evaluation; shared boiling row.
+- [ ] [Hixson et al. 1990](https://doi.org/10.1103/PhysRevB.42.6485) — Savvatimskiy [4], primary pressurized enthalpy, density, sound and electrical properties; Fig. 1 replot, also [Ni](Ni.md).
+- [ ] [Beutl et al. 1994](https://doi.org/10.1007/BF01458840) — Savvatimskiy [5], primary pulse properties; check pressure, temperature calibration and fit range.
+- [ ] Hultgren et al. 1973, Selected Values of the Thermodynamic Properties of the Elements, Fe commentary — [plateau audit](../Savvatimskiy2018-Fe.md); verify selection behind legacy JSON and possible JANAF overlap.
+- [ ] Vertman & Samarin, Properties of Iron Melts (1969) — Savvatimskiy [1], trace stationary measurements to 2250 K.
+- [ ] Wilson, Structure of Liquid Metals and Alloys (1972 Russian edition) — Savvatimskiy [2], trace quoted value against [1965 review](https://doi.org/10.1179/095066065790138401).
+- [ ] Regel & Glazov, Physical Properties of Electron Melts (1980) — Savvatimskiy [3], check shared [2] sources.
+- [ ] Latyev et al., Radiating Properties of Solid Materials (1974) — Savvatimskiy [6], solid Fe emissivity reference, not measured liquid emissivity.
+- [ ] Grigoriev & Meilikhov, Physical Quantities (1991) — Savvatimskiy [12], verify resistance calibration in solid Fe.
+- [ ] [Onufriev & Savvatimskii 2018](https://doi.org/10.1134/S0018151X18050206) — Savvatimskiy [13], pressure correction method, check common experiments.
+
 - [x] [Minkiewicz, Shirane & Nathans (1967)](../Minkiewicz1967-Fe.md) — Hill [21], Mauger [17]; Tables I–III, printed tensor ambiguities retained.
 - [ ] [Low (1962)](https://doi.org/10.1088/0370-1328/79/3/304) — Minkiewicz [2], time-of-flight dispersion and interplanar constants.
 - [ ] Bergsma, Van Dijk & Tocchetti, Phys. Lett. 24A, 270 (1967) — Minkiewicz [4], resolve [110] longitudinal boundary disagreement.

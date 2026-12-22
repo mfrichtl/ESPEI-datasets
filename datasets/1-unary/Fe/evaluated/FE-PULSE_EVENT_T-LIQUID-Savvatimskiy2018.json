@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "index_only": "T indexes the events; measured temperatures are values.",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PULSE_EVENT_T",
+  "units": "K",
+  "conditions": {
+    "T": [1, 2],
+    "X_FE": [
+      1.0
+    ],
+    "P": 101325
+  },
+  "values": [
+    [
+      [
+        1800
+      ],
+      [
+        3150
+      ]
+    ]
+  ],
+  "reference": "Savvatimskiy and Onufriev (2018), TVT 56, 953–955",
+  "bibtex": "Savvatimskiy2018Fe",
+  "source_note": "source-data/Savvatimskiy2018-Fe.md",
+  "source_snapshot_sha256": "8af3c6400b7194634db557b57f7ac5e46125d27f439af22f5b42c381c64bbc52",
+  "locator": "p. 955 conclusion, PDF 3",
+  "events": [
+    "melting",
+    "boiling"
+  ],
+  "reported_plus_minus_percent": [
+    2,
+    1.5
+  ],
+  "comments": "Nominal atmospheric pressure. Pulse indications only; p. 954 also gives ~1800 ±30 K and Figs. 1,2 show onset ~3100 K."
+}

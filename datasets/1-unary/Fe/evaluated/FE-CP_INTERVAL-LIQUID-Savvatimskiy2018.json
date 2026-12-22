@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "index_only": "T indexes the two intervals; P=0 is a placeholder. Use temperature_ranges_K and pressure_description only.",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_INTERVAL",
+  "units": "J/(g K)",
+  "conditions": {
+    "P": 0,
+    "T": [1, 2],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.9
+      ],
+      [
+        0.9
+      ]
+    ]
+  ],
+  "reference": "Savvatimskiy and Onufriev (2018), TVT 56, 953–955",
+  "bibtex": "Savvatimskiy2018Fe",
+  "source_note": "source-data/Savvatimskiy2018-Fe.md",
+  "source_snapshot_sha256": "8af3c6400b7194634db557b57f7ac5e46125d27f439af22f5b42c381c64bbc52",
+  "locator": "p. 955 conclusion, PDF 3; Figs. 2,4",
+  "temperature_ranges_K": [
+    [
+      1800,
+      3150
+    ],
+    [
+      1950,
+      4000
+    ]
+  ],
+  "pressure_description": [
+    "near atmospheric, in water",
+    "transient, estimated upper limit ~10 kbar; single run"
+  ],
+  "reported_plus_minus_percent": [
+    15,
+    20
+  ],
+  "comments": "Two interval reductions, not point Cp. Second pressure is not constant. See linked event and energy records."
+}

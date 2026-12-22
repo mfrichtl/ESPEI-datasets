@@ -168,6 +168,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [C–O](C-O.md)
 - [C–Si](C-Si.md)
 - [C–Ti](C-Ti.md)
+- [C–Zr](C-Zr.md)
 - [Ca (unary calcium)](Ca.md)
 - [Cd (unary cadmium)](Cd.md)
 - [Cd–Cu](Cd-Cu.md)
