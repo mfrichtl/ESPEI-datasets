@@ -1,0 +1,187 @@
+{
+  "disabled": false,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      2058.15,
+      2064.15,
+      2064.15,
+      2064.15,
+      2070.15,
+      2070.15,
+      2077.15,
+      2150.15,
+      2150.15,
+      2151.15,
+      2217.15,
+      2225.15,
+      2225.15,
+      2226.15,
+      2271.15,
+      2276.15,
+      2279.15,
+      2279.15,
+      2284.15,
+      2330.15,
+      2330.15,
+      2335.15,
+      2428.15,
+      2473.15,
+      2473.15,
+      2473.15
+    ]
+  },
+  "values": [
+    [
+      [
+        7.911557792992348e-06
+      ],
+      [
+        7.856711638448206e-06
+      ],
+      [
+        7.888260473832151e-06
+      ],
+      [
+        7.911557792992348e-06
+      ],
+      [
+        7.888260473832151e-06
+      ],
+      [
+        7.910495838926174e-06
+      ],
+      [
+        7.911557792992348e-06
+      ],
+      [
+        7.955344762419006e-06
+      ],
+      [
+        7.969329817444219e-06
+      ],
+      [
+        8.00831553200163e-06
+      ],
+      [
+        8.080788975730152e-06
+      ],
+      [
+        8.056485850991114e-06
+      ],
+      [
+        8.06972394906203e-06
+      ],
+      [
+        8.117519834710744e-06
+      ],
+      [
+        8.091884388301523e-06
+      ],
+      [
+        8.10189634313995e-06
+      ],
+      [
+        8.123114266023432e-06
+      ],
+      [
+        8.144443615257047e-06
+      ],
+      [
+        8.10189634313995e-06
+      ],
+      [
+        8.187440122256182e-06
+      ],
+      [
+        8.205680033416875e-06
+      ],
+      [
+        8.187440122256182e-06
+      ],
+      [
+        8.278296670880742e-06
+      ],
+      [
+        8.334492151039457e-06
+      ],
+      [
+        8.368814825333712e-06
+      ],
+      [
+        8.407017689015692e-06
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Fig. 8 p. 125 PDF 8, Co levitation",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Opt-in unary StepLogVA with supplied V0. Preserve method groups. Do not pool with replots, published regressions or Assael.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "m^3/mol atoms",
+    "pressure": "101325 Pa nominal ambient index; absolute pressure not specified.",
+    "temperature": "T_K = T_degC + 273.15",
+    "molar_mass_g_mol": 58.933194,
+    "conversion": "VM = M_g_mol * 1e-6 / rho_g_cm3",
+    "raw_file": "source-data/Saito1969-centers.csv",
+    "method": "LEV",
+    "specimen": "Nominal unary; raw assay in source-data/Saito1969-table2.csv, not a final assay.",
+    "reading": "Approximate centers only. See audit for crop, precision and overlap exclusions.",
+    "uncertainty_percent": {
+      "calculation": -0.03,
+      "length_pm": 1.42,
+      "evaporation": -0.1,
+      "temperature_pm": 0.21,
+      "maximum_plus": 1.63,
+      "maximum_minus": -1.76,
+      "probable_plus": 1.44,
+      "probable_minus": -1.44
+    },
+    "dependent_regression": {
+      "equation": 7,
+      "page": "121 PDF 4",
+      "expression": "rho_g_cm3 = a - b*1e-3*T_K",
+      "a": 9.57,
+      "b": 1.017,
+      "range_degC": [
+        1780,
+        2200
+      ]
+    },
+    "dependent_pooled_regression": {
+      "equation": 18,
+      "page": "125 PDF 8",
+      "expression": "rho_g_cm3 = a - b*1e-3*T_K",
+      "a": 9.42,
+      "b": 0.95,
+      "range_degC": [
+        "melting point",
+        2200
+      ],
+      "methods": [
+        "LEV",
+        "MBP"
+      ]
+    }
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CO"
+      ]
+    ]
+  }
+}

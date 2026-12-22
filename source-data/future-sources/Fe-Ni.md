@@ -1,5 +1,10 @@
 # Fe–Ni — source checklist
 
+- [ ] Dzhemilev et al., Zh. Fiz. Khim. 1, 47 (1967) — [Saitō](../Saito1969.md) [12], check sessile drops vs [Co–Fe](Co-Fe.md).
+- [ ] [Benedicks et al. (1930)](https://doi.org/10.1002/srin.193001110) — Saitō [15], manometric densities and [Ni](Ni.md) reference.
+- [ ] El-Chasan et al., Izv. Akad. Nauk SSSR Met. 3, 19 (1966) — Saitō [20], verify volumetric density.
+- [ ] [Watanabe et al. (1971)](https://doi.org/10.2320/matertrans1960.12.337) — Saitō [9] candidate, compare bubble endpoints with [Ni](Ni.md) and [Co–Ni](Co-Ni.md).
+
 - [ ] [Hill](../Hill2008-Fe-Ga.md) [9] Berger, Physica B+C 91, 31 (1977): check permalloy electronic heat capacity and magnetostriction lineage.
 
 - [ ] [Gąsior, Moser & Dębski (2009)](https://doi.org/10.1016/j.jallcom.2009.07.160) — [Gąsior's Al–Fe paper](../Gasior2012-Al-Fe.md) [34], primary FeNi₃-region calorimetry and the original limiting Fe dissolution in liquid Al. Full text not recovered; verify the Fe heat's reference, temperature, and uncertainty, and keep the compound heats separate from that calibration.

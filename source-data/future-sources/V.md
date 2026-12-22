@@ -1,5 +1,8 @@
 # V — source checklist
 
+- [x] [Saitō et al. (1969)](../Saito1969.md) — Fig. 3 liquid V levitation VM enabled.
+- [ ] Honig, RCA Rev., June 1957, 198 — Saitō Table 7 [26], verify V vapor inputs alongside [Fe](Fe.md).
+
 - [ ] Goodman (1957), *C. R. Acad. Sci.* **244**, 2899–2902 — [Bigdeli ref. 15](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary sub-kelvin superconducting calorimetry. Select any V observations separately from the [Al](Al.md) and [Sn](Sn.md) reductions.
 
 - [ ] [Treverton–Margrave (1971), levitation calorimetry III](https://doi.org/10.1016/S0021-9614%2871%2980029-0) — Desai [3,62] and [He [57]](../He2022-third-generation-iron.md#overlap-and-primary-source-leads), primary liquid V enthalpy and fusion data; full tables not recovered. Verify measurements and uncertainty against Schaefers. He only replots [Fe](Fe.md), and [Ti](Ti.md) is a separate series.

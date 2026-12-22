@@ -1,0 +1,147 @@
+{
+  "disabled": false,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      2173.15,
+      2173.15,
+      2173.15,
+      2173.15,
+      2187.15,
+      2187.15,
+      2221.15,
+      2222.15,
+      2255.15,
+      2272.15,
+      2275.15,
+      2330.15,
+      2346.15,
+      2418.15,
+      2418.15,
+      2418.15
+    ]
+  },
+  "values": [
+    [
+      [
+        7.847760395774835e-06
+      ],
+      [
+        7.862478231748158e-06
+      ],
+      [
+        7.877251375654275e-06
+      ],
+      [
+        7.892080139841334e-06
+      ],
+      [
+        7.898452429013591e-06
+      ],
+      [
+        7.915495616992582e-06
+      ],
+      [
+        7.901642434033386e-06
+      ],
+      [
+        7.93154054054054e-06
+      ],
+      [
+        7.964907043018049e-06
+      ],
+      [
+        7.980067980965329e-06
+      ],
+      [
+        7.954113023444911e-06
+      ],
+      [
+        8.073370013755159e-06
+      ],
+      [
+        8.052325421868569e-06
+      ],
+      [
+        8.148465916979035e-06
+      ],
+      [
+        8.166606372617224e-06
+      ],
+      [
+        8.191681786461968e-06
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Fig. 8 p. 125 PDF 8, Ni levitation",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Opt-in unary StepLogVA with supplied V0. Preserve method groups. Do not pool with replots, published regressions or Assael.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "m^3/mol atoms",
+    "pressure": "101325 Pa nominal ambient index; absolute pressure not specified.",
+    "temperature": "T_K = T_degC + 273.15",
+    "molar_mass_g_mol": 58.6934,
+    "conversion": "VM = M_g_mol * 1e-6 / rho_g_cm3",
+    "raw_file": "source-data/Saito1969-centers.csv",
+    "method": "LEV",
+    "specimen": "Nominal unary; raw assay in source-data/Saito1969-table2.csv, not a final assay.",
+    "reading": "Approximate centers only. See audit for crop, precision and overlap exclusions.",
+    "uncertainty_percent": {
+      "calculation": -0.03,
+      "length_pm": 1.42,
+      "evaporation": -0.1,
+      "temperature_pm": 0.22,
+      "maximum_plus": 1.64,
+      "maximum_minus": -1.77,
+      "probable_plus": 1.44,
+      "probable_minus": -1.44
+    },
+    "dependent_regression": {
+      "equation": 8,
+      "page": "121 PDF 4",
+      "expression": "rho_g_cm3 = a - b*1e-3*T_K",
+      "a": 9.81,
+      "b": 1.08,
+      "range_degC": [
+        1890,
+        2150
+      ]
+    },
+    "dependent_pooled_regression": {
+      "equation": 18,
+      "page": "125 PDF 8",
+      "expression": "rho_g_cm3 = a - b*1e-3*T_K",
+      "a": 9.6,
+      "b": 0.991,
+      "range_degC": [
+        "melting point",
+        2150
+      ],
+      "methods": [
+        "LEV",
+        "MBP"
+      ]
+    }
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "NI"
+      ]
+    ]
+  }
+}

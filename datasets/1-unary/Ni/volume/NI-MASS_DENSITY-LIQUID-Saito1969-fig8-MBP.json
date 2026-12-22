@@ -1,0 +1,170 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1773.15,
+      1773.15,
+      1770.15,
+      1776.15,
+      1773.15,
+      1771.15,
+      1776.15,
+      1774.15,
+      1774.15,
+      1832.15,
+      1839.15,
+      1832.15,
+      1839.15,
+      1833.15,
+      1838.15,
+      1833.15,
+      1833.15,
+      1878.15,
+      1878.15,
+      1874.15,
+      1882.15,
+      1878.15,
+      1874.15,
+      1881.15,
+      1877.15,
+      1877.15,
+      1925.15,
+      1925.15,
+      1925.15,
+      1925.15,
+      1925.15,
+      1925.15,
+      1925.15
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.951
+      ],
+      [
+        7.932
+      ],
+      [
+        7.871
+      ],
+      [
+        7.871
+      ],
+      [
+        7.857
+      ],
+      [
+        7.841
+      ],
+      [
+        7.841
+      ],
+      [
+        7.795
+      ],
+      [
+        7.781
+      ],
+      [
+        7.819
+      ],
+      [
+        7.819
+      ],
+      [
+        7.806
+      ],
+      [
+        7.806
+      ],
+      [
+        7.752
+      ],
+      [
+        7.738
+      ],
+      [
+        7.734
+      ],
+      [
+        7.719
+      ],
+      [
+        7.783
+      ],
+      [
+        7.771
+      ],
+      [
+        7.756
+      ],
+      [
+        7.757
+      ],
+      [
+        7.739
+      ],
+      [
+        7.722
+      ],
+      [
+        7.722
+      ],
+      [
+        7.695
+      ],
+      [
+        7.661
+      ],
+      [
+        7.706
+      ],
+      [
+        7.691
+      ],
+      [
+        7.679
+      ],
+      [
+        7.662
+      ],
+      [
+        7.647
+      ],
+      [
+        7.635
+      ],
+      [
+        7.61
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Fig. 8 p. 125 PDF 8, Ni maximum bubble pressure",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Raw digitization; unsupported directly. Same evidence as VM.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "g/cm^3",
+    "pressure": "101325 Pa nominal ambient index; absolute pressure not specified.",
+    "temperature": "T_K = T_degC + 273.15",
+    "raw_file": "source-data/Saito1969-centers.csv",
+    "method": "MBP",
+    "specimen": "Nominal unary; raw assay in source-data/Saito1969-table2.csv, not a final assay.",
+    "reading": "Approximate centers only. See audit for crop, precision and overlap exclusions.",
+    "uncertainty_percent": "Estimated ±0.7%; authors report larger scatter."
+  }
+}

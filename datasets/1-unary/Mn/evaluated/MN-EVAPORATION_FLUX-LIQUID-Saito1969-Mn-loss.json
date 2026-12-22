@@ -1,0 +1,109 @@
+{
+  "disabled": true,
+  "components": [
+    "MN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EVAPORATION_FLUX",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1988.15,
+      1998.15,
+      2123.15,
+      2323.15
+    ],
+    "X_MN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.682
+      ],
+      [
+        0.694
+      ],
+      [
+        1.628
+      ],
+      [
+        6.635
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Tables 4–5 p. 123 PDF 6",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Same four kinetic experiments. Net loss corrects for heating; flux assumes spheres. Table 5 p is an input in Torr, not chamber pressure. Neither mechanism resolved.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "mg/(s cm^2)",
+    "pressure": "1 atm nitrogen; separate loss experiment.",
+    "temperature": "T_K = T_degC + 273.15",
+    "raw_file": "source-data/Saito1969-tables4-5.csv",
+    "column": "flux_mg_s_cm2",
+    "runs": [
+      {
+        "T_C": 1715.0,
+        "time_s": 30.0,
+        "initial_g": 0.8085,
+        "final_g": 0.7329,
+        "loss_g": 0.0756,
+        "net_g": 0.0274,
+        "rate_mg_s": 0.912,
+        "flux_mg_s_cm2": 0.682,
+        "p_Torr": 100.0,
+        "flux_sqrtT_over_p": 0.304,
+        "flux_over_p_sqrtT_x1000": 0.153
+      },
+      {
+        "T_C": 1725.0,
+        "time_s": 30.0,
+        "initial_g": 0.8611,
+        "final_g": 0.7833,
+        "loss_g": 0.0778,
+        "net_g": 0.0284,
+        "rate_mg_s": 0.947,
+        "flux_mg_s_cm2": 0.694,
+        "p_Torr": 104.0,
+        "flux_sqrtT_over_p": 0.298,
+        "flux_over_p_sqrtT_x1000": 0.149
+      },
+      {
+        "T_C": 1850.0,
+        "time_s": 30.0,
+        "initial_g": 1.9573,
+        "final_g": 1.7059,
+        "loss_g": 0.2514,
+        "net_g": 0.117,
+        "rate_mg_s": 3.9,
+        "flux_mg_s_cm2": 1.628,
+        "p_Torr": 248.0,
+        "flux_sqrtT_over_p": 0.302,
+        "flux_over_p_sqrtT_x1000": 0.142
+      },
+      {
+        "T_C": 2050.0,
+        "time_s": 40.0,
+        "initial_g": 3.3932,
+        "final_g": 2.1721,
+        "loss_g": 1.2211,
+        "net_g": 0.8432,
+        "rate_mg_s": 21.08,
+        "flux_mg_s_cm2": 6.635,
+        "p_Torr": 760.0,
+        "flux_sqrtT_over_p": 0.421,
+        "flux_over_p_sqrtT_x1000": 0.181
+      }
+    ],
+    "table5_variation_percent": [
+      15.7,
+      19.0
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VAPOR_PRESSURE",
+  "conditions": {
+    "P": 0,
+    "T": [
+      2183.15,
+      2443.15,
+      2773.15
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1
+      ],
+      [
+        10
+      ],
+      [
+        100
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Table 7 p. 123 PDF 6",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Secondary Honig [26] inputs for evaporation estimates. No gas phase or equilibrium assignment.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "Torr",
+    "pressure": "P=0 is an index. Vapor pressure is the output.",
+    "temperature": "T_K = T_degC + 273.15",
+    "raw_file": "source-data/Saito1969-table7.csv",
+    "maximum_experimental_temperature_degC": 2200
+  }
+}

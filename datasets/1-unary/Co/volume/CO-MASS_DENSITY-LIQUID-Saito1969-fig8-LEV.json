@@ -1,0 +1,177 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      2058.15,
+      2064.15,
+      2064.15,
+      2064.15,
+      2070.15,
+      2070.15,
+      2077.15,
+      2150.15,
+      2150.15,
+      2151.15,
+      2217.15,
+      2225.15,
+      2225.15,
+      2226.15,
+      2271.15,
+      2276.15,
+      2279.15,
+      2279.15,
+      2284.15,
+      2330.15,
+      2330.15,
+      2335.15,
+      2428.15,
+      2473.15,
+      2473.15,
+      2473.15
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.449
+      ],
+      [
+        7.501
+      ],
+      [
+        7.471
+      ],
+      [
+        7.449
+      ],
+      [
+        7.471
+      ],
+      [
+        7.45
+      ],
+      [
+        7.449
+      ],
+      [
+        7.408
+      ],
+      [
+        7.395
+      ],
+      [
+        7.359
+      ],
+      [
+        7.293
+      ],
+      [
+        7.315
+      ],
+      [
+        7.303
+      ],
+      [
+        7.26
+      ],
+      [
+        7.283
+      ],
+      [
+        7.274
+      ],
+      [
+        7.255
+      ],
+      [
+        7.236
+      ],
+      [
+        7.274
+      ],
+      [
+        7.198
+      ],
+      [
+        7.182
+      ],
+      [
+        7.198
+      ],
+      [
+        7.119
+      ],
+      [
+        7.071
+      ],
+      [
+        7.042
+      ],
+      [
+        7.01
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Fig. 8 p. 125 PDF 8, Co levitation",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Raw digitization; unsupported directly. Same evidence as VM.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "g/cm^3",
+    "pressure": "101325 Pa nominal ambient index; absolute pressure not specified.",
+    "temperature": "T_K = T_degC + 273.15",
+    "raw_file": "source-data/Saito1969-centers.csv",
+    "method": "LEV",
+    "specimen": "Nominal unary; raw assay in source-data/Saito1969-table2.csv, not a final assay.",
+    "reading": "Approximate centers only. See audit for crop, precision and overlap exclusions.",
+    "uncertainty_percent": {
+      "calculation": -0.03,
+      "length_pm": 1.42,
+      "evaporation": -0.1,
+      "temperature_pm": 0.21,
+      "maximum_plus": 1.63,
+      "maximum_minus": -1.76,
+      "probable_plus": 1.44,
+      "probable_minus": -1.44
+    },
+    "dependent_regression": {
+      "equation": 7,
+      "page": "121 PDF 4",
+      "expression": "rho_g_cm3 = a - b*1e-3*T_K",
+      "a": 9.57,
+      "b": 1.017,
+      "range_degC": [
+        1780,
+        2200
+      ]
+    },
+    "dependent_pooled_regression": {
+      "equation": 18,
+      "page": "125 PDF 8",
+      "expression": "rho_g_cm3 = a - b*1e-3*T_K",
+      "a": 9.42,
+      "b": 0.95,
+      "range_degC": [
+        "melting point",
+        2200
+      ],
+      "methods": [
+        "LEV",
+        "MBP"
+      ]
+    }
+  }
+}

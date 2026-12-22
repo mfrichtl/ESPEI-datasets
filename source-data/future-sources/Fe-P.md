@@ -1,5 +1,10 @@
 # Fe–P — source checklist
 
+- [ ] Lucas, Mém. Sci. Rev. Mét. 61, 97 (1964) — [Saitō](../Saito1969.md) [6], verify bubble density and [Fe](Fe.md) endpoints.
+- [ ] Dragomil et al., Izv. Vuz. Chernaya Met. 11, 50 (1964) — Saitō [8], resolve author spelling and bubble series.
+- [ ] [Benedicks et al. (1930)](https://doi.org/10.1002/srin.193001110) — Saitō [15], manometer alloys; check [Fe](Fe.md) reference.
+- [ ] Vatolin & Kern, Izv. Akad. Nauk SSSR Met. 6, 21 (1966) — Saitō [19], volumetric series vs [Fe–S](Fe-S.md).
+
 - [ ] Schürmann–Kaiser (1980), *Arch. Eisenhüttenwes.* **51**, 325–327 — [Kattner–Burton](../KattnerBurton1993-Al-Fe.md) [80Sch] and [Li et al.](../Li2016-Al-Fe.md) [21], primary melting equilibria. Li's overlays are Al–Fe only; recover Fe–P runs and phase assignments separately from [Al–Fe](Al-Fe.md).
 
 - [ ] Hattendorf–Buchner–Inden, *Steel Research* **59** (1988), 279–280 as cited — [Onink](../Onink1993-lattice-volume.md#citation-leads) [11]. Resolve the original reference and the reported sign of the effect of dissolved P on ferrite lattice parameter; do not derive a correction from the [P-bearing Fe–C specimen](C-Fe-P.md).

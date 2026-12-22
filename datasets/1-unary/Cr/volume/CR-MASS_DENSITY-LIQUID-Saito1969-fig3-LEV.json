@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "CR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      2163.15,
+      2164.15,
+      2171.15,
+      2272.15,
+      2291.15,
+      2441.15,
+      2472.15,
+      2502.15
+    ],
+    "X_CR": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        6.259
+      ],
+      [
+        6.271
+      ],
+      [
+        6.274
+      ],
+      [
+        6.188
+      ],
+      [
+        6.158
+      ],
+      [
+        6.045
+      ],
+      [
+        6.058
+      ],
+      [
+        6.02
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Fig. 3 p. 121 PDF 4, Cr levitation",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Raw digitization; unsupported directly. Same evidence as VM.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "g/cm^3",
+    "pressure": "101325 Pa nominal ambient index; absolute pressure not specified.",
+    "temperature": "T_K = T_degC + 273.15",
+    "raw_file": "source-data/Saito1969-centers.csv",
+    "method": "LEV",
+    "specimen": "Nominal unary; raw assay in source-data/Saito1969-table2.csv, not a final assay.",
+    "reading": "Approximate centers only. See audit for crop, precision and overlap exclusions.",
+    "uncertainty_percent": {
+      "calculation": -0.03,
+      "length_pm": 1.42,
+      "evaporation": -0.6,
+      "temperature_pm": 0.18,
+      "maximum_plus": 1.6,
+      "maximum_minus": -2.23,
+      "probable_plus": 1.43,
+      "probable_minus": -1.55
+    },
+    "dependent_regression": {
+      "equation": 4,
+      "page": "121 PDF 4",
+      "expression": "rho_g_cm3 = a - b*1e-3*T_K",
+      "a": 7.83,
+      "b": 0.723,
+      "range_degC": [
+        1890,
+        2230
+      ]
+    }
+  }
+}

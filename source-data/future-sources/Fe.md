@@ -64,12 +64,20 @@
 - [ ] [Brillo & Egry, Z. Metallkd. 95, 691 (2004)](https://doi.org/10.1515/ijmr-2004-0128) — Assael Table 2 primary electromagnetic levitation points; full text unavailable for now, verify calibration and range.
 - [ ] Sato (2003), private communication — Assael Table 2 primary pycnometer equation; need original correspondence or publication.
 - [ ] Lucas, Mém. Sci. Rev. Mét. 69, 479–492 (1972) — Assael Table 2 primary buoyancy diagram; check 1960/1964 reuse.
-- [ ] [Saito, Shiraishi & Sakuma, Trans. ISIJ 9, 118 (1969)](https://www.jstage.jst.go.jp/article/isijinternational1966/9/2/9_118/_pdf) — Assael Table 2 primary levitation; recover hot branch and scale, separate pooled bubble-pressure fits.
+- [x] [Saitō, Shiraishi & Sakuma (1969)](../Saito1969.md) — Assael Table 2, 19 levitation and 13 readable bubble-pressure VM points enabled separately. Do not count Eq. 18 again.
+- [ ] [Saito & Sakuma (1967)](https://doi.org/10.2320/jinstmet1952.31.10_1140) — Saitō [21], likely shared levitation data; review fusion and critical estimates with [Co](Co.md) and [Ni](Ni.md).
+- [ ] Watanabe, Saito & Shiraishi, “to be published” — Saitō [9], identify original bubble data; check 1971 below and [Co](Co.md)/[Ni](Ni.md) before using repeats.
+- [ ] Widawski & Sauerwald, Z. Anorg. Allg. Chem. 192, 145 (1930) — Saitō Table 1 [2], buoyancy; check unary subset of [C–Fe](C-Fe.md).
+- [ ] Vertman, Philippov & Samarin, Izv. Vuz. Chernaya Met. 7, 19 (1964) — Saitō [10], original sessile drops vs [C–Fe](C-Fe.md).
+- [ ] Vertman, Samarin & Philippov, Dokl. Akad. Nauk 155, 323 (1964) — Saitō [11], check overlap with [10] and [Co](Co.md), [Ni](Ni.md) replots.
+- [ ] Dzhemilev et al., Zh. Fiz. Khim. 1, 47 (1967) — Saitō [12], resolve edition vs [13] (1964) and recover unary drops.
+- [ ] Tsu & Saito, Tohoku Daigaku Senken Ihō 21, 185 (1965) — Saitō [22], pyrometer calibration and vapor interference.
+- [ ] Honig, RCA Rev., June 1957, 198 — Saitō Table 7 [26], check original vapor scale for Fe and six [other metals](../Saito1969.md).
 - [ ] Frohberg & Weber, Arch. Eisenhüttenw. 35, 877 (1964a) — Assael Table 2 primary bubble pressure; separate viscosity p. 885.
 - [ ] Wille et al. (2002), Int. J. Thermophys. 23, 1197 — Assael Table 2 secondary levitation; check ~5% scatter.
 - [ ] Nasch & Steinemann (1995), Phys. Chem. Liq. 29, 43 — Assael Table 2 excluded attenuation series; check coefficient and [Al](Al.md).
 - [ ] Adachi et al. (1971), ICSTIS 11, 395 — Assael Tables 2/5, check sinker, surface tension and duplicate citation.
-- [ ] Watanabe (1971) — Assael Table 2 secondary bubble-pressure series; resolve identity and excess scatter.
+- [ ] [Watanabe (1971)](https://doi.org/10.2320/matertrans1960.12.17) — Assael Table 2 secondary bubble-pressure series; check scatter, Saitō [9] overlap and [Co–Fe](Co-Fe.md) viscosity.
 - [ ] Sato (2002), 16th European Conf. Thermophys. Prop. — Assael Table 5 Fe viscosity; resolve 2003 figure attribution and measured density.
 - [ ] Brooks et al. (2001), High Temp. High Press. 33, 72 — Assael Table 5 primary viscosity; verify literature density.
 - [ ] Kaplun & Avaliani (1977), High Temp. 15, 259 — Assael Table 5 primary viscosity; check container dependence.

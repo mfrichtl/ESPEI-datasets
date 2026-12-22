@@ -1,5 +1,8 @@
 # Fe–Mn — source checklist
 
+- [ ] Vatolin & Yesin, Fiz. Metal. Metalloved. 16, 936 (1963) — [Saitō](../Saito1969.md) [18], verify volumetric densities and composition.
+- [ ] [Benedicks et al. (1930)](https://doi.org/10.1002/srin.193001110) — Saitō Table 1 [15], manometer alloys; check [Fe](Fe.md) reference.
+
 - [ ] Troiano–McGuire (1943), *Trans. Am. Soc. Metals* **31**, 340 — [Ridley–Stuart](../Ridley1970-austenite-volume.md) [14], potential primary room-temperature FCC lattice series. Recover the Mn range, heat treatments and extrapolation convention for the Fe limit.
 
 - [ ] Dzhemilev–Popel–Tsarevskii (1964), *Fiz. Metal. Metalloved.* **18**, 468 — [Ogino](../Ogino1984-liquid-density.md) [37], potential primary liquid density. Check the 1823 K Fig. 5 label against the 1873 K Table 4 caption, and resolve the relation to the different p. 83 citation used by Jimbo–Cramb for Fe.

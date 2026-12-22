@@ -1,5 +1,15 @@
 # Ni — source checklist
 
+- [x] [Saitō et al. (1969)](../Saito1969.md) — Fig. 8 VM enabled by method. 99.95% denotes Co + Ni.
+- [ ] [Saito & Sakuma (1967)](https://doi.org/10.2320/jinstmet1952.31.10_1140) — Saitō [21], check fusion and critical estimates, shared [Fe](Fe.md)/[Co](Co.md) levitation series.
+- [ ] [Watanabe et al. (1971)](https://doi.org/10.2320/matertrans1960.12.337) — check Saitō [9] vs [Fe–Ni](Fe-Ni.md) and [Co–Ni](Co-Ni.md) bubble series.
+- [ ] Kirshenbaum & Cahill, Trans. ASM 56, 281 (1963) — Saitō Fig. 6 [23], recover primary density alongside [Co](Co.md).
+- [ ] Vertman et al., Dokl. Akad. Nauk 155, 323 (1964) — Saitō Fig. 6 [11], resolve Samarin attribution vs [Fe](Fe.md).
+- [ ] Lucas, Mém. Sci. Rev. Mét. 61, 97 (1964) — Saitō Fig. 6 [6], verify Ni attribution vs [Fe](Fe.md).
+- [ ] Shiraishi & Ward, Can. Met. Quart. 3, 117 (1964) — Saitō Fig. 6 [24], verify Ni density scale.
+- [ ] El-Mehairy & Ward, Trans. Met. Soc. AIME 227, 1226 (1963) — Saitō [25], sectioning bias and [Cu](Cu.md) levitation.
+- [ ] Honig, RCA Rev., June 1957, 198 — Saitō [26], verify Ni vapor inputs as for [Fe](Fe.md).
+
 - [ ] Wunderlich (printed Wunderlech), Toronto space symposium (2004) — [Assael](../Assael2006.md), p. 295. Recover CMSX-4 composition and flight viscosity comparison; alloy only, not unary Ni.
 
 - [x] [Hixson et al. 1990](../Hixson1990.md) — [Fe](Fe.md) Savvatimskiy [4], Table II and Fig. 11 archived; pressure and Vollmer calibration limit use.

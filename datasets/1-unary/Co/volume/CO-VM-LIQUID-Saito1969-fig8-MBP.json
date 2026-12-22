@@ -1,0 +1,100 @@
+{
+  "disabled": false,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1794.15,
+      1798.15,
+      1803.15,
+      1824.15,
+      1844.15,
+      1848.15,
+      1851.15,
+      1868.15,
+      1868.15,
+      1895.15,
+      1895.15,
+      1900.15,
+      1902.15
+    ]
+  },
+  "values": [
+    [
+      [
+        7.610174845041322e-06
+      ],
+      [
+        7.621000129315919e-06
+      ],
+      [
+        7.670596641936743e-06
+      ],
+      [
+        7.683597653194262e-06
+      ],
+      [
+        7.706707728520987e-06
+      ],
+      [
+        7.68059350970937e-06
+      ],
+      [
+        7.715788688138256e-06
+      ],
+      [
+        7.693628459530026e-06
+      ],
+      [
+        7.713768848167539e-06
+      ],
+      [
+        7.74825059163818e-06
+      ],
+      [
+        7.725903775563712e-06
+      ],
+      [
+        7.803653866525424e-06
+      ],
+      [
+        7.761516396681154e-06
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Fig. 8 p. 125 PDF 8, Co maximum bubble pressure",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Opt-in unary StepLogVA with supplied V0. Preserve method groups. Do not pool with replots, published regressions or Assael.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "m^3/mol atoms",
+    "pressure": "101325 Pa nominal ambient index; absolute pressure not specified.",
+    "temperature": "T_K = T_degC + 273.15",
+    "molar_mass_g_mol": 58.933194,
+    "conversion": "VM = M_g_mol * 1e-6 / rho_g_cm3",
+    "raw_file": "source-data/Saito1969-centers.csv",
+    "method": "MBP",
+    "specimen": "Nominal unary; raw assay in source-data/Saito1969-table2.csv, not a final assay.",
+    "reading": "Approximate centers only. See audit for crop, precision and overlap exclusions.",
+    "uncertainty_percent": "Estimated ±0.7%; authors report larger scatter."
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "CO"
+      ]
+    ]
+  }
+}

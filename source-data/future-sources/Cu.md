@@ -1,5 +1,7 @@
 # Cu — source checklist
 
+- [ ] El-Mehairy & Ward, Trans. Met. Soc. AIME 227, 1226 (1963) — [Saitō](../Saito1969.md) [25], primary levitation volumes, verify sectioning bias with [Ni](Ni.md).
+
 - [ ] Wüst–Meuthen–Durrer (1918), *Forsch. Arb. Gebiete Ingen.* **204**, 63 pp. — [Woolley–Elliott](../WoolleyElliott1967-liquid-mixing.md) [11], primary liquid Cu enthalpy over 1085–1300 °C. Table IV extrapolates their equation to 1600 °C. Compare separate Umino (1926), *Sci. Rep. Tohoku Imp. Univ.* **15**, 597–617 [12], and Fieldhouse et al. (1958), WADC 57-487 [13] liquid series and reference zeros.
   Check the calibrations traced through Kelley (1949), Hultgren et al. (1963), Stull–Sinke (1956), and Elliott–Gleiser (1960) [6–9]; these compilations are secondary, not independent Cu drops.
 

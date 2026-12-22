@@ -1,5 +1,14 @@
 # Co — source checklist
 
+- [x] [Saitō et al. (1969)](../Saito1969.md) — levitation and maximum bubble pressure VM enabled separately, Fig. 8.
+- [ ] [Saito & Sakuma (1967)](https://doi.org/10.2320/jinstmet1952.31.10_1140) — Saitō [21], check fusion and critical estimates, shared [Fe](Fe.md)/[Ni](Ni.md) levitation series.
+- [ ] [Watanabe (1971)](https://doi.org/10.2320/matertrans1960.12.17) — check Saitō [9] bubble points vs [Co–Fe](Co-Fe.md) study and recover viscosity.
+- [ ] Kirshenbaum & Cahill, Trans. ASM 56, 281 (1963) — Saitō Fig. 5 [23], recover primary Co density; check [Ni](Ni.md).
+- [ ] Frohberg & Weber, Arch. Eisenhüttenw. 35, 877 (1964) — Saitō Fig. 5 [7], separate [Co–Fe](Co-Fe.md) and elemental endpoints.
+- [ ] Lucas, Mém. Sci. Rev. Mét. 61, 97 (1964) — Saitō Fig. 5 [6], verify Co attribution against [Fe](Fe.md).
+- [ ] Vertman et al., Dokl. Akad. Nauk 155, 323 (1964) — Saitō Fig. 5 [11], check plotted Samarin series against [Ni](Ni.md) and [Fe](Fe.md).
+- [ ] Honig, RCA Rev., June 1957, 198 — Saitō [26], verify Co vapor inputs as for [Fe](Fe.md).
+
 - [ ] [Hess et al. 1994](https://doi.org/10.1080/08957959408201653) — [Beutl](../Beutl1994-Fe.md) [1], liquid Co measurements and critical estimate; check shared Graz pulse method.
 
 - [ ] [Seydel & Fucke 1977](https://doi.org/10.1515/zna-1977-0913) — [Hixson](../Hixson1990.md) [3], primary pulse resistivity, check expansion; also [Fe](Fe.md), [Ni](Ni.md).

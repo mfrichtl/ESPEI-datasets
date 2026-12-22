@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1794.15,
+      1798.15,
+      1803.15,
+      1824.15,
+      1844.15,
+      1848.15,
+      1851.15,
+      1868.15,
+      1868.15,
+      1895.15,
+      1895.15,
+      1900.15,
+      1902.15
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.744
+      ],
+      [
+        7.733
+      ],
+      [
+        7.683
+      ],
+      [
+        7.67
+      ],
+      [
+        7.647
+      ],
+      [
+        7.673
+      ],
+      [
+        7.638
+      ],
+      [
+        7.66
+      ],
+      [
+        7.64
+      ],
+      [
+        7.606
+      ],
+      [
+        7.628
+      ],
+      [
+        7.552
+      ],
+      [
+        7.593
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Fig. 8 p. 125 PDF 8, Co maximum bubble pressure",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Raw digitization; unsupported directly. Same evidence as VM.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "g/cm^3",
+    "pressure": "101325 Pa nominal ambient index; absolute pressure not specified.",
+    "temperature": "T_K = T_degC + 273.15",
+    "raw_file": "source-data/Saito1969-centers.csv",
+    "method": "MBP",
+    "specimen": "Nominal unary; raw assay in source-data/Saito1969-table2.csv, not a final assay.",
+    "reading": "Approximate centers only. See audit for crop, precision and overlap exclusions.",
+    "uncertainty_percent": "Estimated ±0.7%; authors report larger scatter."
+  }
+}

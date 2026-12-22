@@ -1,0 +1,180 @@
+{
+  "disabled": false,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1773.15,
+      1773.15,
+      1770.15,
+      1776.15,
+      1773.15,
+      1771.15,
+      1776.15,
+      1774.15,
+      1774.15,
+      1832.15,
+      1839.15,
+      1832.15,
+      1839.15,
+      1833.15,
+      1838.15,
+      1833.15,
+      1833.15,
+      1878.15,
+      1878.15,
+      1874.15,
+      1882.15,
+      1878.15,
+      1874.15,
+      1881.15,
+      1877.15,
+      1877.15,
+      1925.15,
+      1925.15,
+      1925.15,
+      1925.15,
+      1925.15,
+      1925.15,
+      1925.15
+    ]
+  },
+  "values": [
+    [
+      [
+        7.381889070557162e-06
+      ],
+      [
+        7.399571356530509e-06
+      ],
+      [
+        7.456917799517214e-06
+      ],
+      [
+        7.456917799517214e-06
+      ],
+      [
+        7.470204912816596e-06
+      ],
+      [
+        7.485448284657568e-06
+      ],
+      [
+        7.485448284657568e-06
+      ],
+      [
+        7.5296215522771e-06
+      ],
+      [
+        7.54316925845007e-06
+      ],
+      [
+        7.506509783859828e-06
+      ],
+      [
+        7.506509783859828e-06
+      ],
+      [
+        7.519011017166282e-06
+      ],
+      [
+        7.519011017166282e-06
+      ],
+      [
+        7.571388028895769e-06
+      ],
+      [
+        7.585086585681054e-06
+      ],
+      [
+        7.5890095681406774e-06
+      ],
+      [
+        7.603756963337219e-06
+      ],
+      [
+        7.5412308878324545e-06
+      ],
+      [
+        7.552876077724874e-06
+      ],
+      [
+        7.567483238782877e-06
+      ],
+      [
+        7.566507670491169e-06
+      ],
+      [
+        7.584106473704613e-06
+      ],
+      [
+        7.6008029008029e-06
+      ],
+      [
+        7.6008029008029e-06
+      ],
+      [
+        7.627472384665366e-06
+      ],
+      [
+        7.661323586999086e-06
+      ],
+      [
+        7.616584479626264e-06
+      ],
+      [
+        7.631439344688597e-06
+      ],
+      [
+        7.643365021487172e-06
+      ],
+      [
+        7.660323675280605e-06
+      ],
+      [
+        7.675349810383156e-06
+      ],
+      [
+        7.687413228552717e-06
+      ],
+      [
+        7.712667542706963e-06
+      ]
+    ]
+  ],
+  "reference": "Saitō, Shiraishi and Sakuma (1969), Fig. 8 p. 125 PDF 8, Ni maximum bubble pressure",
+  "bibtex": "Saito1969Levitation",
+  "comments": "Opt-in unary StepLogVA with supplied V0. Preserve method groups. Do not pool with replots, published regressions or Assael.",
+  "source": {
+    "doi": "10.2355/isijinternational1966.9.118",
+    "snapshot_sha256": "f33bce575aa973b6f018987b2f594ace187625c79f05df018dc871628cce3d5e",
+    "audit": "source-data/Saito1969.md",
+    "units": "m^3/mol atoms",
+    "pressure": "101325 Pa nominal ambient index; absolute pressure not specified.",
+    "temperature": "T_K = T_degC + 273.15",
+    "molar_mass_g_mol": 58.6934,
+    "conversion": "VM = M_g_mol * 1e-6 / rho_g_cm3",
+    "raw_file": "source-data/Saito1969-centers.csv",
+    "method": "MBP",
+    "specimen": "Nominal unary; raw assay in source-data/Saito1969-table2.csv, not a final assay.",
+    "reading": "Approximate centers only. See audit for crop, precision and overlap exclusions.",
+    "uncertainty_percent": "Estimated ±0.7%; authors report larger scatter."
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "NI"
+      ]
+    ]
+  }
+}

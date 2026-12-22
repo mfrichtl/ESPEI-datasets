@@ -1,5 +1,9 @@
 # Co–Fe — source checklist
 
+- [ ] Frohberg & Weber, Arch. Eisenhüttenw. 35, 877 (1964) — [Saitō](../Saito1969.md) Table 1 [7], verify alloy bubble series against [Fe](Fe.md) and [Co](Co.md).
+- [ ] Dzhemilev et al., Zh. Fiz. Khim. 1, 47 (1967) — Saitō [12], check sessile drops vs [Fe–Ni](Fe-Ni.md).
+- [ ] [Watanabe (1971)](https://doi.org/10.2320/matertrans1960.12.17) — Saitō [9] candidate, primary density and viscosity; check unary overlap.
+
 - [ ] [Arslan–Bell–Downie (1978)](https://doi.org/10.1179/msc.1978.12.4.198) — [Downie–Martin [3]](../DownieMartin1980-low-temperature-calorimetry.md#citation-audit). Primary formation enthalpies of ordered Fe–Co. Verify alloy compositions, degree of order, temperatures and reference states.
 
 - [ ] [Tsunoda (1989)](https://doi.org/10.1088/0953-8984/1/51/015) — [He 2022](../He2022-third-generation-iron.md#overlap-and-primary-source-leads) [50], primary spin-density-wave measurements on FCC Fe and Fe–Co precipitates in Cu. Track actual Fe/Co compositions and precipitate sizes; see [Cu–Fe](Cu-Fe.md#phase-boundaries-and-magnetic-probes) for strain and pure-Fe controls.

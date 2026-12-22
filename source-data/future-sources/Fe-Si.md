@@ -1,5 +1,9 @@
 # Fe–Si — source checklist
 
+- [ ] Königer & Nagel, Giesserei 13, 57 (1961) as printed — [Saitō](../Saito1969.md) [3], resolve citation and buoyancy data.
+- [ ] Dzhemilev et al., Fiz. Metal. Metalloved. 18, 83 (1964) — Saitō [13], sessile drops; check [Fe–Mn](Fe-Mn.md).
+- [ ] [Benedicks et al. (1930)](https://doi.org/10.1002/srin.193001110) — Saitō [15], manometer; check [Fe](Fe.md) endpoints.
+
 - [ ] [Wolff et al. (1999)](https://doi.org/10.1016/S0966-9795(98)00105-8) — [Zienert et al. (2017)](../Zienert2017-Al-Fe.md) [20], primary FeSi defect measurements by positron annihilation and dilatometry. Verify actual composition and thermal history; separate the [Al–Fe](Al-Fe.md) specimens and check overlap with Kerl et al.
 - [ ] [Kerl–Wolff–Hehenkamp (1999)](https://doi.org/10.1016/S0966-9795(98)00118-6) — Zienert (2017) [28], primary length and diffraction data for vacancy concentration. Separate the FeSi and [Al–Fe](Al-Fe.md) branches, and identify shared runs before treating either measure as independent.
 
