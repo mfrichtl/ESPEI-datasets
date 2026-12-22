@@ -1,0 +1,36 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "MASS_DENSITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1805
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.27
+      ]
+    ]
+  ],
+  "reference": "Kirshenbaum and Cahill (1962), Results p. 818 PDF 3",
+  "bibtex": "Kirshenbaum1962Fe",
+  "comments": "Extrapolated solid from [12\u201314], not measured here. Reported 7.682 cm^3/mol Fe.",
+  "source": {
+    "url": "https://www.osti.gov/biblio/4802222",
+    "snapshot_sha256": "db2d549bd79c76bf268eccadb2950618a8838630ffff7c48f5b47d9634404813",
+    "audit": "source-data/Kirshenbaum1962.md",
+    "units": "g/cm^3",
+    "pressure": "Nominal ambient index only; no absolute pressure given."
+  }
+}

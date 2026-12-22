@@ -1,0 +1,215 @@
+{
+  "disabled": false,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1875,
+      1900,
+      1920,
+      1926,
+      1931,
+      1968,
+      1968,
+      1981,
+      2002,
+      2004,
+      2012,
+      2019,
+      2026,
+      2065,
+      2065,
+      2080,
+      2095,
+      2108,
+      2124,
+      2144,
+      2149,
+      2156,
+      2165,
+      2175,
+      2176,
+      2186,
+      2218,
+      2232,
+      2252,
+      2260,
+      2268,
+      2274,
+      2274,
+      2278,
+      2283,
+      2287,
+      2371,
+      2435,
+      2447,
+      2477
+    ]
+  },
+  "values": [
+    [
+      [
+        8.051470588235293e-06
+      ],
+      [
+        8.04798962386511e-06
+      ],
+      [
+        8.107578397212543e-06
+      ],
+      [
+        8.074754193175246e-06
+      ],
+      [
+        8.101697374147686e-06
+      ],
+      [
+        8.101697374147686e-06
+      ],
+      [
+        8.157318141980718e-06
+      ],
+      [
+        8.122909090909091e-06
+      ],
+      [
+        8.154935747663551e-06
+      ],
+      [
+        8.18841642228739e-06
+      ],
+      [
+        8.177624835261385e-06
+      ],
+      [
+        8.18002050681119e-06
+      ],
+      [
+        8.169251023990637e-06
+      ],
+      [
+        8.201644881774122e-06
+      ],
+      [
+        8.240371845949535e-06
+      ],
+      [
+        8.227018267530937e-06
+      ],
+      [
+        8.2708827014218e-06
+      ],
+      [
+        8.273333333333333e-06
+      ],
+      [
+        8.264762468551132e-06
+      ],
+      [
+        8.292990792990793e-06
+      ],
+      [
+        8.315217391304347e-06
+      ],
+      [
+        8.326375428656627e-06
+      ],
+      [
+        8.337563451776649e-06
+      ],
+      [
+        8.361281628986376e-06
+      ],
+      [
+        8.321412606168975e-06
+      ],
+      [
+        8.3487815817013e-06
+      ],
+      [
+        8.375074985003e-06
+      ],
+      [
+        8.392696122633002e-06
+      ],
+      [
+        8.415461121157324e-06
+      ],
+      [
+        8.452398970788557e-06
+      ],
+      [
+        8.426889995473064e-06
+      ],
+      [
+        8.44984112573763e-06
+      ],
+      [
+        8.502588306942752e-06
+      ],
+      [
+        8.479350136653508e-06
+      ],
+      [
+        8.505178190679257e-06
+      ],
+      [
+        8.463928463170657e-06
+      ],
+      [
+        8.61539648256711e-06
+      ],
+      [
+        8.697243420028032e-06
+      ],
+      [
+        8.720331043098063e-06
+      ],
+      [
+        8.750391726731432e-06
+      ]
+    ]
+  ],
+  "reference": "Kirshenbaum and Cahill (1962), Fig. 2 p. 818 PDF 3, authors\u2019 circles",
+  "bibtex": "Kirshenbaum1962Fe",
+  "comments": "Opt-in unary StepLogVA with supplied V0. Approximate immersed-sinker points, corrected by authors to nominal pure Fe. Argon. Retain repeated temperatures. Do not pool with Table I or Assael.",
+  "source": {
+    "url": "https://www.osti.gov/biblio/4802222",
+    "snapshot_sha256": "db2d549bd79c76bf268eccadb2950618a8838630ffff7c48f5b47d9634404813",
+    "audit": "source-data/Kirshenbaum1962.md",
+    "units": "m^3/mol Fe",
+    "pressure": "Nominal ambient index only; no absolute pressure given.",
+    "raw_file": "source-data/Kirshenbaum1962-fig2.csv",
+    "reported_measurements": 43,
+    "runs": 7,
+    "conversion": "T from grid interpolation; density in g/cm^3, VM = 0.055845/(1000*density) in m^3/mol Fe.",
+    "uncertainty": "No individual uncertainties. Approximate graphical precision 2 K and 0.007 g/cm^3 for 4 px; larger in clusters.",
+    "initial_wt_pct": {
+      "Fe": 99.9,
+      "C": 0.03,
+      "Mn": 0.05,
+      "P": 0.001,
+      "Si": 0.003,
+      "S": 0.011
+    },
+    "maximum_C_wt_pct": 0.18,
+    "maximum_density_correction_C_percent": 0.2
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  }
+}

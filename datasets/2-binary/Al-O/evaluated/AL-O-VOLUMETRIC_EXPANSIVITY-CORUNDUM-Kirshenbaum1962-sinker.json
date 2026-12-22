@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "O"
+  ],
+  "phases": [
+    "CORUNDUM"
+  ],
+  "output": "VOLUMETRIC_EXPANSIVITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1800,
+      2000,
+      2200,
+      2300
+    ],
+    "X_AL": [
+      0.4
+    ]
+  },
+  "values": [
+    [
+      [
+        2.16e-05
+      ],
+      [
+        2.2420000000000002e-05
+      ],
+      [
+        2.35e-05
+      ],
+      [
+        2.4e-05
+      ]
+    ]
+  ],
+  "reference": "Kirshenbaum and Cahill (1962), p. 817 PDF 2, unnumbered cubical expansion table",
+  "bibtex": "Kirshenbaum1962Fe",
+  "comments": "Secondary sinker correction [10]. Printed micro/K times 1e-6. Solid phase label nominal; no structural measurement. Alumina blank at 2500 K.",
+  "source": {
+    "url": "https://www.osti.gov/biblio/4802222",
+    "snapshot_sha256": "db2d549bd79c76bf268eccadb2950618a8838630ffff7c48f5b47d9634404813",
+    "audit": "source-data/Kirshenbaum1962.md",
+    "units": "1/K",
+    "pressure": "Nominal ambient index only; no absolute pressure given."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SURFACE_TENSION",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1823,
+      2073
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1700.0
+      ],
+      [
+        1590.0
+      ]
+    ]
+  ],
+  "reference": "Kirshenbaum and Cahill (1962), p. 817 PDF 2, Procedure",
+  "bibtex": "Kirshenbaum1962Fe",
+  "comments": "Secondary inputs [11] to stem correction. Assumed 140 degree contact angle, not measured.",
+  "source": {
+    "url": "https://www.osti.gov/biblio/4802222",
+    "snapshot_sha256": "db2d549bd79c76bf268eccadb2950618a8838630ffff7c48f5b47d9634404813",
+    "audit": "source-data/Kirshenbaum1962.md",
+    "units": "dyn/cm",
+    "pressure": "Nominal ambient index only; no absolute pressure given.",
+    "maximum_correction_percent": 0.5
+  }
+}

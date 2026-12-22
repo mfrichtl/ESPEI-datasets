@@ -61,10 +61,10 @@
 - [x] [Stein–Palm (2007), Table 2](../SteinPalm2007-Al-Fe.md#melting-and-solvus-boundaries) — archived the zero-Al Fe specimen's Curie peak (770 °C) and melting onset (1535.4 °C) as disabled comparisons. References [14–16, 38] are unary source leads, including *Gmelin-Durrer*, a 1986 *Bull. Alloy Phase Diagrams* note, Dinsdale, and Swartzendruber. The relative melting maximum belongs to [Al–Fe](Al-Fe.md).
 
 - [x] [Assael et al. (2006)](../Assael2006.md) — Leitner [24], disabled saturation density, VM and viscosity, also [Al](Al.md). Table 2 includes Lucas (1960) and Kirshenbaum–Cahill (1962) tracked below.
-- [ ] Brillo & Egry, Z. Metallkd. 95, 691 (2004) — Assael Table 2 primary electromagnetic levitation points; verify calibration and range.
+- [ ] [Brillo & Egry, Z. Metallkd. 95, 691 (2004)](https://doi.org/10.1515/ijmr-2004-0128) — Assael Table 2 primary electromagnetic levitation points; full text unavailable for now, verify calibration and range.
 - [ ] Sato (2003), private communication — Assael Table 2 primary pycnometer equation; need original correspondence or publication.
 - [ ] Lucas, Mém. Sci. Rev. Mét. 69, 479–492 (1972) — Assael Table 2 primary buoyancy diagram; check 1960/1964 reuse.
-- [ ] Saito, Shiraishi & Sakuma, Trans. ISIJ 9, 118 (1969) — Assael Table 2 primary levitation; recover hot branch and scale.
+- [ ] [Saito, Shiraishi & Sakuma, Trans. ISIJ 9, 118 (1969)](https://www.jstage.jst.go.jp/article/isijinternational1966/9/2/9_118/_pdf) — Assael Table 2 primary levitation; recover hot branch and scale, separate pooled bubble-pressure fits.
 - [ ] Frohberg & Weber, Arch. Eisenhüttenw. 35, 877 (1964a) — Assael Table 2 primary bubble pressure; separate viscosity p. 885.
 - [ ] Wille et al. (2002), Int. J. Thermophys. 23, 1197 — Assael Table 2 secondary levitation; check ~5% scatter.
 - [ ] Nasch & Steinemann (1995), Phys. Chem. Liq. 29, 43 — Assael Table 2 excluded attenuation series; check coefficient and [Al](Al.md).
@@ -348,8 +348,19 @@
 
 - [x] [Jimbo–Cramb (1993)](../Jimbo1993-liquid-density.md) — Table II gives one pure-Fe density at 1550 °C. Archived the density and molar volume as the same observation; the six alloy observations are under [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes).
 - [ ] [Jimbo–Cramb (1992)](https://doi.org/10.2355/isijinternational.32.26) — Jimbo–Cramb [8], §4.2/Table 4 reports 7.127 g/cm³ at 1550 °C; crosswalk runs with the 1993 paper's 7.124 g/cm³ before selecting both.
-- [ ] Lucas (1960), *C. R. Acad. Sci.* **250**, 1850–1852 — Jimbo–Cramb [18], potential primary unary liquid density. Resolve the disagreement between the 1992 and 1993 Jimbo–Cramb summaries about the measurement method.
-- [ ] Kirshenbaum–Cahill (1962), *Trans. Metall. Soc. AIME* **224**, 816 — Jimbo–Cramb [20], potential primary Archimedean Fe density; recover original conditions and temperature dependence.
+- [ ] Lucas (1960), *C. R. Acad. Sci.* **250**, 1850–1852 — Jimbo–Cramb [18], potential primary unary liquid density. Resolve conflicting methods: Kirshenbaum [5] maximum bubble vs Assael Table 2 buoyancy and differing Jimbo–Cramb summaries.
+- [x] [Kirshenbaum–Cahill (1962)](../Kirshenbaum1962.md) — Jimbo–Cramb [20], Assael Table 2. Fig. 2 converted VM enabled, derived Table I held. Seek run sheets for overlaps and hot-end discrepancy.
+- [ ] Benedicks, Berlin & Phragman, Carnegie Scholarship Memoirs 13, 129 (1924) — Kirshenbaum [1], balanced columns; check gas bubbles and overlap with [2] and [3] (Benedicks 1930 above, also carbon correction).
+- [ ] Berlin, Carnegie Scholarship Memoirs 15, 1 (1926) — Kirshenbaum [2], check balanced-column runs against 1924.
+- [ ] Desch & Smith, JISI 119, 358 (1929) — Kirshenbaum [4], alumina sinker density and corrections.
+- [ ] Stott & Rendall, JISI 175, 374 (1953) — Kirshenbaum [6], pycnometer at 1837 K; check Fig. 2 replot and vacuum conditions.
+- [ ] Kirshenbaum & Cahill, J. Inorg. Nucl. Chem. 14, 283 (1960) — Kirshenbaum [7], apparatus reference; check carbon furnace and gas.
+- [ ] [Kirshenbaum et al. (1960)](https://doi.org/10.1016/0022-1902(60)80057-7) — Kirshenbaum [8], fluoride sinker procedure; check immersion and optical calibration, not Fe observations.
+- [ ] Allen & Kingery, Trans. Metall. Soc. AIME 215, 30 (1959) — Kirshenbaum [11], surface tension inputs, verify sulfur and extrapolation.
+- [ ] Westgren & Phragmen, JISI 105, 241 (1922) — Kirshenbaum [13], check δ diffraction and overlap with Schmidt (1933) [12] tracked above.
+- [ ] Tammann & Bandel, Arch. Eisenhüttenw. 7, 571 (1934) — Kirshenbaum [14], separate solid and liquid evidence behind melting estimate.
+- [ ] [Kubaschewski (1949)](https://doi.org/10.1039/TF9494500931) — Kirshenbaum [15], secondary entropy/volume comparison; verify denominator.
+- [ ] Rossini et al., NBS Circular 500 (1952), p. 694 — Kirshenbaum [16], evaluated fusion entropy, trace original calorimetry.
 - [ ] Dzhemilev et al. (1964), *Fiz. Met. Metalloved.* **18**, 83 — Jimbo–Cramb [24], potential primary sessile-drop Fe density; verify original table and assay.
 - [ ] Morita–Ogino–Kaito–Adachi (1970), *J. Japan Inst. Metals* **34**, 248–253 — Jimbo–Cramb [27], potential primary Archimedean Fe density; distinguish measured rows from the regressions and check overlap with the separate Adachi levitation report [28].
 - [ ] [Steinberg (1974)](https://doi.org/10.1007/BF02646618) — Jimbo–Cramb [32], evaluated liquid-density slope used in their Fe–C correlation. Trace the 8.8 × 10⁻⁴ g/cm³/K pure-Fe average to its primary inputs.

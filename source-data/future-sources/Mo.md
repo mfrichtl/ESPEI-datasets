@@ -1,5 +1,7 @@
 # Mo — source checklist
 
+- [ ] Bockris, White & Mackenzie, Physico-Chemical Measurements at High Temperatures (1959), p. 347 — [Kirshenbaum](../Kirshenbaum1962.md) [9], verify secondary cubical expansion used for coated Mo sinker.
+
 - [x] [Morris et al. (1966), Table 1](../Morris1966-iron-drop-enthalpy.md#cross-system-calibration-and-citation-audit) — 16 Mo instrument calibration drops archived disabled. The listed Mo enthalpies were adopted, so they do not independently constrain Mo. The separate [Pt](Pt.md) and [Al–O](Al-O.md) blocks calibrate the same instrument.
 - [ ] [Hultgren–Orr–Anderson–Kelley (1963)](https://archive.org/details/selectedvaluesof0000ralp), pp. 177 and 221 as cited by Morris n. 10 — secondary guide to the Mo/Pt heat contents used in the calibration. Verify the exact Mo table, temperature zero and earlier experimental lineage; the scanned tables are access restricted.
 

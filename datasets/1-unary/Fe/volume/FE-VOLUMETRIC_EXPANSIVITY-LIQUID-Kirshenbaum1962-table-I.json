@@ -1,0 +1,73 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VOLUMETRIC_EXPANSIVITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1805,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.0001192
+      ],
+      [
+        0.00012049999999999999
+      ],
+      [
+        0.000122
+      ],
+      [
+        0.0001235
+      ],
+      [
+        0.000125
+      ],
+      [
+        0.0001266
+      ],
+      [
+        0.00012819999999999997
+      ],
+      [
+        0.0001299
+      ]
+    ]
+  ],
+  "reference": "Kirshenbaum and Cahill (1962), Table I p. 818 PDF 3",
+  "bibtex": "Kirshenbaum1962Fe",
+  "comments": "Dependent smoothed series. Printed cm^3/mol Fe and micro/K multiplied by 1e-6 for SI; density as printed. Not additional measurements.",
+  "source": {
+    "url": "https://www.osti.gov/biblio/4802222",
+    "snapshot_sha256": "db2d549bd79c76bf268eccadb2950618a8838630ffff7c48f5b47d9634404813",
+    "audit": "source-data/Kirshenbaum1962.md",
+    "units": "1/K",
+    "pressure": "Nominal ambient index only; no absolute pressure given.",
+    "raw_file": "source-data/Kirshenbaum1962-table-I.csv",
+    "regression": {
+      "density_g_cm3": "8.523 - 0.0008358*T_K",
+      "reported_plus_minus_g_cm3": 0.009,
+      "range_K": [
+        1805,
+        2500
+      ]
+    }
+  }
+}

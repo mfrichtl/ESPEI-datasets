@@ -1,5 +1,7 @@
 # Al–O — source checklist
 
+- [ ] Ebert & Tingwaldt, printed Z. Physik 37, 471 (1936) — [Kirshenbaum](../Kirshenbaum1962.md) [10], resolve journal/volume and confirm alumina expansion, phase and porosity.
+
 - [x] [Lafaye, Oishi & Harvey (2023), Fig. 14](../Lafaye2023-Al-Fe-Mn.md#appendix-controls-and-citation-trail) — 33 held alumina apparatus Cp readouts from two runs, on a mol-atom basis. The calibration sapphire and solid alumina check are distinct roles; the plotted Barin curve is a handbook comparison.
 - [ ] Barin, *Thermochemical Data of Pure Substances*, third ed. (1995) — Lafaye Fig. 14, evaluated alumina comparison; verify which phase and original datasets it uses before treating agreement as independent.
 
