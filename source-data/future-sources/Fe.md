@@ -3,8 +3,8 @@
 - [x] [Savvatimskiy–Onufriev 2018](../Savvatimskiy2018-Fe.md) — pulse intervals and atmospheric energy trace, held comparison.
 - [x] [JANAF Fe-003 liquid branch](../Savvatimskiy2018-Fe.md#earlier-evaluations) — disabled evaluation; shared boiling row.
 - [x] [Hixson et al. 1990](../Hixson1990.md) — Savvatimskiy [4], 2 kbar Table I, sound and dependent calculations archived, also [Ni](Ni.md). Resolve Vollmer tie before use.
-- [ ] Pottlacher, Jäger & Neger, High Temp. High Press. 19, 19 (1987) — Hixson [10], primary Fe and [Ni](Ni.md) Cp and resistivity; verify volume correction, overlap with Beutl.
-- [ ] Drotning, High Temp. High Press. 13, 441 (1981) — Hixson [12], recover static density and expansion for Fe and [Ni](Ni.md); exclude replots.
+- [ ] Pottlacher, Jäger & Neger, High Temp. High Press. 19, 19 (1987) — Hixson [10], Beutl [2], primary Fe and [Ni](Ni.md) Cp and resistivity; verify 1-bar expansion bias and unresolved melting plateau.
+- [ ] Drotning, High Temp. High Press. 13, 441 (1981) — Hixson [12], Beutl [10], recover static density and expansion for Fe and [Ni](Ni.md); exclude replots and Beutl Cp conversions.
 - [ ] Kurz & Lux, High Temp. High Press. 1, 387 (1969) — Hixson [14], static sound comparator in Fig. 5, check spelling and pressure.
 - [ ] [Seydel & Fucke 1977](https://doi.org/10.1515/zna-1977-0913) — Hixson [3], primary pulse resistivity and geometry for Fe, [Co](Co.md), [Ni](Ni.md).
 - [ ] [Gathers et al. 1976](https://doi.org/10.1063/1.1134657) — Hixson [1] method guide; check input zero and pressure.
@@ -14,7 +14,16 @@
 - [ ] [Birch 1968](https://doi.org/10.1016/0031-9201(68)90001-0) — Hixson [15], secondary sound-density scaling, check applicability to liquid Fe.
 - [ ] Thermophysical Properties of Matter vol. 1 (1970) — Hixson [20], verify source attribution and transport equations 13,15.
 - [ ] Thermophysical Properties of Matter vol. 4 (1970) — Hixson [21], check volumetric Cp units and printed exponent in Eq. 16.
-- [ ] [Beutl et al. 1994](https://doi.org/10.1007/BF01458840) — Savvatimskiy [5], primary pulse properties; check pressure, temperature calibration and fit range.
+- [x] [Beutl et al. 1994](../Beutl1994-Fe.md) — Savvatimskiy [5], archived thermal, density, electrical and vapor reductions. Thermal row pressures not specified.
+- [ ] Seydel, Bauhof, Fucke & Wadle, High Temp. High Press. 11, 35 (1979) — Beutl [4], recover primary melting endpoints and check shared 1977 series.
+- [ ] Nussbaumer, TU Graz diploma thesis (1993) — Beutl [8], CCD radius method, verify time alignment and conversion to density.
+- [ ] Magill & Ohse, Handbook of Thermodynamic and Transport Properties of Alkali Metals (1985), p. 73 — Beutl [11], secondary vapor equation applicability.
+- [ ] Hess, Physics of Nonideal Plasma (1992), p. 131 — Beutl [12], critical estimation method; check applicability outside alkalis.
+- [ ] Likalter, Teplofiz. Vys. Temp. 23, 465 (1985) — Beutl [13], critical scaling model; verify units and assumptions.
+- [ ] Fortov, Dremin & Leontyev, Teplofiz. Vys. Temp. 13, 172 (1975) — Beutl [14], check critical estimate against Table III and Fig. 5 symbol discrepancy.
+- [ ] [Hornung 1975](https://doi.org/10.1063/1.321932) — Beutl [15], corresponding-states critical pressure comparison.
+- [ ] [Young & Alder 1971](https://doi.org/10.1103/PhysRevA.3.364) — Beutl [16], van der Waals critical comparison; check [14] symbol swap.
+- [ ] Kopp, Zh. Fiz. Khim. 41, 1474 (1967) — Beutl [17], verify critical temperature estimate and inputs.
 - [ ] Hultgren et al. 1973, Selected Values of the Thermodynamic Properties of the Elements, Fe commentary — [plateau audit](../Savvatimskiy2018-Fe.md); verify selection behind legacy JSON and possible JANAF overlap.
 - [ ] Vertman & Samarin, Properties of Iron Melts (1969) — Savvatimskiy [1], trace stationary measurements to 2250 K.
 - [ ] Wilson, Structure of Liquid Metals and Alloys (1972 Russian edition) — Savvatimskiy [2], trace quoted value against [1965 review](https://doi.org/10.1179/095066065790138401).

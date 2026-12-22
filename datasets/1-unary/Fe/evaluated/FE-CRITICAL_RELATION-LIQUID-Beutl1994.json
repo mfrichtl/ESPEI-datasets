@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CRITICAL_RELATION",
+  "units": "factor in bar/(K eV)^2; ionization energy eV",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.66e-06
+      ],
+      [
+        7.87
+      ]
+    ]
+  ],
+  "reference": "Beutl, Pottlacher and Jäger (1994), Eq. 9 p. 1330 PDF 8",
+  "bibtex": "Beutl1994Fe",
+  "comments": "Assumed p/bar=factor*(T*Ei)^2 using T in K and Ei in eV. Likalter construction, not experimental.",
+  "source": {
+    "doi": "10.1007/BF01458840",
+    "audit": "source-data/Beutl1994.md",
+    "snapshot_sha256": "999b64f751b6b721c9e47a3bd0c26813f70cdf0145ba65a83fd858a9cf5d1c82",
+    "factor_plus_minus": 1.2e-07,
+    "temperature_index": "T is ordinal only, not a physical condition.",
+    "pressure_index": "P=0 is a placeholder. No single pressure assigned; see source audit."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "RESISTIVITY_REGRESSION",
+  "units": "intercepts microohm m; slopes microohm m per MJ/kg",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.36
+      ],
+      [
+        -0.013
+      ],
+      [
+        1.221
+      ],
+      [
+        0.216
+      ]
+    ]
+  ],
+  "reference": "Beutl, Pottlacher and Jäger (1994), Eqs. 3–4 p. 1327 PDF 5",
+  "bibtex": "Beutl1994Fe",
+  "comments": "Uncorrected then volume-corrected intercept and slope pairs. 2000 bar specified for Eq. 3; Eq. 4 paired within this range.",
+  "source": {
+    "doi": "10.1007/BF01458840",
+    "audit": "source-data/Beutl1994.md",
+    "snapshot_sha256": "999b64f751b6b721c9e47a3bd0c26813f70cdf0145ba65a83fd858a9cf5d1c82",
+    "open_H_MJ_kg": [
+      1.3,
+      2.2
+    ],
+    "temperature_index": "T is ordinal only, not a physical condition."
+  }
+}

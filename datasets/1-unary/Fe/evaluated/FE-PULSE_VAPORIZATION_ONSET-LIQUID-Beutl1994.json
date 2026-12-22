@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PULSE_VAPORIZATION_ONSET",
+  "units": "bar",
+  "conditions": {
+    "P": 0,
+    "T": [
+      6860,
+      7190,
+      7460,
+      7710
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1960.0
+      ],
+      [
+        2980.0
+      ],
+      [
+        3660.0
+      ],
+      [
+        3830.0
+      ]
+    ]
+  ],
+  "reference": "Beutl, Pottlacher and Jäger (1994), Fig. 5 p. 1329 PDF 7, open squares",
+  "bibtex": "Beutl1994Fe",
+  "comments": "Approximate pressure at pulse temperature maximum; not equilibrium. T digitized in K. Same markers in Fig. 4. Output is pressure; P index is not a condition.",
+  "source": {
+    "doi": "10.1007/BF01458840",
+    "audit": "source-data/Beutl1994.md",
+    "snapshot_sha256": "999b64f751b6b721c9e47a3bd0c26813f70cdf0145ba65a83fd858a9cf5d1c82",
+    "raw": "source-data/Beutl1994-onsets.csv",
+    "pressure_error_percent": 14,
+    "pressure_index": "P=0 is a placeholder. No single pressure assigned; see source audit."
+  }
+}

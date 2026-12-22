@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VAPOR_PRESSURE_COEFFICIENTS",
+  "units": "A and C dimensionless; B in K",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        26.4317
+      ],
+      [
+        -48769.0
+      ],
+      [
+        -1.3217
+      ]
+    ]
+  ],
+  "reference": "Beutl, Pottlacher and Jäger (1994), Eqs. 7–8 pp. 1328,1330 PDF 6,8",
+  "bibtex": "Beutl1994Fe",
+  "comments": "ln(p/bar)=A+B/T+C ln(T/K), T in K. Joint with Hultgren and pulse onsets. No independent vapor or Cp observations.",
+  "source": {
+    "doi": "10.1007/BF01458840",
+    "audit": "source-data/Beutl1994.md",
+    "snapshot_sha256": "999b64f751b6b721c9e47a3bd0c26813f70cdf0145ba65a83fd858a9cf5d1c82",
+    "reported_mean_square_error": 0.056,
+    "pressure_error_percent": 14,
+    "temperature_index": "T is ordinal only, not a physical condition.",
+    "pressure_index": "P=0 is a placeholder. No single pressure assigned; see source audit."
+  }
+}

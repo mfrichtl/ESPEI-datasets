@@ -1,5 +1,7 @@
 # Au — source checklist
 
+- [ ] [Kaschnitz et al. 1993](https://doi.org/10.1007/BF00507812) — [Beutl](../Beutl1994-Fe.md) [9], primary liquid Au pulse data; check common camera and pyrometry.
+
 - [ ] [Kauffman–Koehler (1952)](https://doi.org/10.1103/PhysRev.88.149.2) — [Pochapsky ref. 12](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), primary Au quench/resistance precedent. Recover the thermal history and resistance changes separately from the inferred vacancy concentrations.
 
 - [ ] Leksina–Novikova (1963), *Sov. Phys. Solid State* **5**, 798–801 — [Kroeger–Swenson [10]](../KroegerSwenson1977-expansion.md#citation-and-overlap-audit), primary pushrod expansion. Recover Au conditions separately from [Cu](Cu.md) and [Ag](Ag.md).

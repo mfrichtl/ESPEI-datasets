@@ -1,0 +1,13 @@
+branch,H_MJ_kg,T_K,uncorrected_microohm_m,corrected_microohm_m,density_kg_m3
+s,1.04,1808,1.29,1.42,
+l,1.31,1808,1.34,1.50,7010
+liquid,1.50,2044,1.34,1.55,6817
+liquid,1.75,2347,1.34,1.60,6567
+liquid,2.00,2649,1.33,1.65,6318
+liquid,2.25,2952,1.33,1.71,6069
+liquid,2.50,3255,,,
+liquid,2.75,3558,,,
+liquid,3.00,3861,,,
+liquid,3.25,4164,,,
+liquid,3.50,4467,,,
+liquid,3.75,4770,,,

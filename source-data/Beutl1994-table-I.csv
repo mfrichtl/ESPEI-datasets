@@ -1,0 +1,6 @@
+source,ref,Hs_MJ_kg,Hl_MJ_kg,fusion_MJ_kg,solid_microohm_m,liquid_microohm_m,Cp_J_kg_K
+This work,,1.040,1.306,0.265,1.42,1.50,825
+Hultgren,3,1.050,1.297,0.247,,,824
+Pottlacher,2,1.061,1.330,0.269,1.29,1.36,
+Seydel,4,1.051,1.328,0.277,,,
+Hixson,5,,,,,,815.4

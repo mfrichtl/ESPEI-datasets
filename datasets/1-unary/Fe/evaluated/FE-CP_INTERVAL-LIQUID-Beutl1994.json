@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_INTERVAL",
+  "units": "J/(kg K)",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        825.0
+      ]
+    ]
+  ],
+  "reference": "Beutl, Pottlacher and Jäger (1994), Table I p. 1327 PDF 5, this work and Eq. 1 p. 1325 PDF 3",
+  "bibtex": "Beutl1994Fe",
+  "comments": "One fitted slope over an open temperature interval, not point Cp; linked to Table II. Water pressurization from atmospheric to 3800 bar across the study.",
+  "source": {
+    "doi": "10.1007/BF01458840",
+    "audit": "source-data/Beutl1994.md",
+    "snapshot_sha256": "999b64f751b6b721c9e47a3bd0c26813f70cdf0145ba65a83fd858a9cf5d1c82",
+    "temperature_range_K": [
+      1808,
+      5000
+    ],
+    "reported_plus_minus_percent": 7,
+    "temperature_index": "T is ordinal only, not a physical condition.",
+    "pressure_index": "P=0 is a placeholder. No single pressure assigned; see source audit."
+  }
+}

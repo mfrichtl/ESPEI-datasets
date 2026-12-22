@@ -1,5 +1,7 @@
 # Ta — source checklist
 
+- [ ] [Jäger et al. 1992](https://doi.org/10.1007/BF00503358) — [Beutl](../Beutl1994-Fe.md) [7], solid/liquid Ta properties and expansion bias at low pressure.
+
 - [ ] Onufriev et al., High Temp.–High Press. 43 (2014) 217 — [Fe](Fe.md) Savvatimskiy [7], primary Ta melting and wedge calibration.
 
 - [ ] [V'yugov–Gumenyuk (1965)](https://energy.ihed.ras.ru/arhive/article/5303) — [Schmidt ref. 21](../Schmidt1970-aluminum-tungsten-calorimetry.md#citation-and-overlap-audit), primary high-temperature thermal expansion. Verify the Ta specimen and scale separately from the [W](W.md) series.

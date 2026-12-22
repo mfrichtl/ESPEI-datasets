@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "ELECTRICAL_RESISTIVITY",
+  "units": "microohm m",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1808
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.42
+      ]
+    ]
+  ],
+  "reference": "Beutl, Pottlacher and Jäger (1994), Table II p. 1328 PDF 6",
+  "bibtex": "Beutl1994Fe",
+  "comments": "Published pulse reductions; common traces and melting endpoints. H zero unspecified. Corrected and uncorrected resistivities are paired. No row pressures stated.",
+  "source": {
+    "doi": "10.1007/BF01458840",
+    "audit": "source-data/Beutl1994.md",
+    "snapshot_sha256": "999b64f751b6b721c9e47a3bd0c26813f70cdf0145ba65a83fd858a9cf5d1c82",
+    "raw": "source-data/Beutl1994-table-II.csv",
+    "branches": [
+      "s"
+    ],
+    "reported_plus_minus_percent": 6,
+    "T_uncertainty": "±3% at melting, increasing to about ±12% at critical point",
+    "pressure_index": "P=0 is a placeholder. No single pressure assigned; see source audit."
+  }
+}

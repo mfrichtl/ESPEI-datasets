@@ -1,5 +1,7 @@
 # Co — source checklist
 
+- [ ] [Hess et al. 1994](https://doi.org/10.1080/08957959408201653) — [Beutl](../Beutl1994-Fe.md) [1], liquid Co measurements and critical estimate; check shared Graz pulse method.
+
 - [ ] [Seydel & Fucke 1977](https://doi.org/10.1515/zna-1977-0913) — [Hixson](../Hixson1990.md) [3], primary pulse resistivity, check expansion; also [Fe](Fe.md), [Ni](Ni.md).
 
 - [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Verify the Co reference lattice, moment and transition conventions separately from [Fe](Fe.md) and [Ni](Ni.md).

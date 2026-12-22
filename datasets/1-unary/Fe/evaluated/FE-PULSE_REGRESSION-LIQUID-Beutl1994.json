@@ -1,0 +1,65 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PULSE_REGRESSION",
+  "units": "mixed; see labels",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.18626
+      ],
+      [
+        0.00082516
+      ],
+      [
+        8312.0
+      ],
+      [
+        -997.0
+      ]
+    ]
+  ],
+  "reference": "Beutl, Pottlacher and Jäger (1994), Eqs. 1–2 p. 1325 PDF 3",
+  "bibtex": "Beutl1994Fe",
+  "comments": "Dependent reductions of the same pulses as Table II; do not extrapolate the density relation.",
+  "source": {
+    "doi": "10.1007/BF01458840",
+    "audit": "source-data/Beutl1994.md",
+    "snapshot_sha256": "999b64f751b6b721c9e47a3bd0c26813f70cdf0145ba65a83fd858a9cf5d1c82",
+    "labels": [
+      "H intercept MJ/kg",
+      "H slope MJ/(kg K)",
+      "density intercept kg/m^3",
+      "density slope (kg/m^3)/(MJ/kg)"
+    ],
+    "open_intervals": {
+      "T_K_for_H": [
+        1808,
+        5000
+      ],
+      "H_MJ_kg_for_density": [
+        1.3,
+        2.2
+      ]
+    },
+    "temperature_index": "T is ordinal only, not a physical condition.",
+    "pressure_index": "P=0 is a placeholder. No single pressure assigned; see source audit."
+  }
+}
