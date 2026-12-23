@@ -1,11 +1,29 @@
 # Fe — source checklist
 
+- [x] [Anderson & Ahrens (1994)](../Anderson1994-Fe.md) — secondary liquid Fe EOS, Tables 1–4, Appendix C and resolved Fig. 1–2 subset. Held, not new measurements. Includes Hixson reductions.
+- [ ] Tsu, Takano & Shiraishi, *Bull. Res. Inst. Miner. Dressing Metall. Tohoku Univ.* **41**, 1–8 (1985) — Anderson Fig. 2, primary liquid ultrasound in Fe, [Co](Co.md) and [Ni](Ni.md); recover merged circles and uncertainties.
+- [ ] Basin, Kolotov & Stankus, *High Temp. High Press.* **11**, 465–470 (1979) — Anderson p. 4273, density and expansion of Fe and alloys, trace Lucas dependence.
+- [ ] Ivakhnenko & Kashin (1976), *Zakonomernosti Vzaimodeistviya Zhidkogo Metalla s Gazami i Shlakami*, 135–142 — Anderson p. 4273 alternate primary density lead.
+- [ ] Kéita, Morita & Steinemann (1982), Sendai, *Cohesive properties of liquid transition metals* — Anderson p. 4274, verify melting sound and derivative.
+- [ ] Casas, Kéita & Steinemann (1984), *Phys. Chem. Liq.* **14**, 155–158 — Anderson p. 4274, Fe quote conflicts with Ti/V/Cr title; verify attribution.
+- [ ] Fillipov, Kazakov & Pronin (1966), *Izv. Vyssh. Uchebn. Zaved. Chern. Metall.* **9**, 8–14 — Anderson p. 4274 anomalous ultrasound comparison.
+- [ ] Marsh, *LASL Shock Hugoniot Data* (1980) — Anderson Table 1 secondary compilation, identify original shots.
+- [ ] Al’tshuler et al. (1958), *Sov. Phys. JETP* **34**, 606–619 as cited — Anderson Table 1, primary shock rows; check volume/translation.
+- [ ] Al’tshuler et al. (1962), *Sov. Phys. JETP* **15**, 65–74 — Anderson Table 1, verify high-pressure Fe shot.
+- [ ] Al’tshuler et al. (1981), *J. Appl. Mech. Tech. Phys.* **22**, 141–169 — Anderson Table 1, shock reduction and uncertainties, check earlier reuse.
+- [ ] Krupnikov et al. (1963), *Sov. Phys. Dokl.* **8**, 205–207 — Anderson Table 1, verify two shock rows.
+- [ ] Brown & McQueen (1986), *JGR* **91**, 7485–7494 — Anderson Tables 2–3, resolve printed 920 m/s and pressure differences before any quantitative use.
+- [ ] McQueen et al. (1970), *High Velocity Impact Phenomena*, 293–417 — Anderson Figs. 8–9, porous iron and shock compilation; verify initial densities and overlap.
+- [ ] Bass, Svendsen & Ahrens (1987), *High-Pressure Research in Mineral Physics*, 393–402 — Anderson shock temperature bibliography, check interpretation and calibration.
+- [ ] Yoo et al. (1993), [Phys. Rev. Lett. 70, 3931](https://doi.org/10.1103/PhysRevLett.70.3931) — Anderson Fig. 7 replot, verify shock temperatures, pressures and phase assignments from originals.
+- [ ] Waseda & Suzuki (1970), *Phys. Status Solidi* **39**, 669–675 — Anderson Appendix A, verify liquid structure input to potential energy.
+
 - [x] [Savvatimskiy–Onufriev 2018](../Savvatimskiy2018-Fe.md) — pulse intervals and atmospheric energy trace, held comparison.
 - [x] [JANAF Fe-003 liquid branch](../Savvatimskiy2018-Fe.md#earlier-evaluations) — disabled evaluation; shared boiling row.
 - [x] [Hixson et al. 1990](../Hixson1990.md) — Savvatimskiy [4], 2 kbar Table I, sound and dependent calculations archived, also [Ni](Ni.md). Resolve Vollmer tie before use.
 - [ ] Pottlacher, Jäger & Neger, High Temp. High Press. 19, 19 (1987) — Hixson [10], Beutl [2], primary Fe and [Ni](Ni.md) Cp and resistivity; verify 1-bar expansion bias and unresolved melting plateau.
-- [ ] Drotning, High Temp. High Press. 13, 441 (1981) — Hixson [12], Beutl [10], recover static density and expansion for Fe and [Ni](Ni.md); exclude replots and Beutl Cp conversions.
-- [ ] Kurz & Lux, High Temp. High Press. 1, 387 (1969) — Hixson [14], static sound comparator in Fig. 5, check spelling and pressure.
+- [ ] Drotning, High Temp. High Press. 13, 441–458 (1981) — primary unavailable. Hixson [12], Beutl [10], [Anderson Fig. 1](../Anderson1994-Fe.md) pooled with Lucas. Check original Fe, [Co](Co.md), [Ni](Ni.md), [Cu](Cu.md) densities; exclude replots and Beutl Cp conversions.
+- [ ] Kurz & Lux, High Temp. High Press. 1, 387–399 (1969) — Hixson [14] Fig. 5 squares and Anderson Fig. 2, same source. Resolve original points, pressure and Hixson's “Kurtz” spelling.
 - [ ] [Seydel & Fucke 1977](https://doi.org/10.1515/zna-1977-0913) — Hixson [3], primary pulse resistivity and geometry for Fe, [Co](Co.md), [Ni](Ni.md).
 - [ ] [Gathers et al. 1976](https://doi.org/10.1063/1.1134657) — Hixson [1] method guide; check input zero and pressure.
 - [ ] Hixson et al., Physica 139/140B, 893 (1986) — Hixson [4], apparatus and energy integration.
@@ -63,7 +81,7 @@
 - [x] [Assael et al. (2006)](../Assael2006.md) — Leitner [24], disabled saturation density, VM and viscosity, also [Al](Al.md). Table 2 includes Lucas (1960) and Kirshenbaum–Cahill (1962) tracked below.
 - [ ] [Brillo & Egry, Z. Metallkd. 95, 691 (2004)](https://doi.org/10.1515/ijmr-2004-0128) — Assael Table 2 primary electromagnetic levitation points; full text unavailable for now, verify calibration and range.
 - [ ] Sato (2003), private communication — Assael Table 2 primary pycnometer equation; need original correspondence or publication.
-- [ ] Lucas, Mém. Sci. Rev. Mét. 69, 479–492 (1972) — Assael Table 2 primary buoyancy diagram; check 1960/1964 reuse.
+- [ ] Lucas, Mém. Sci. Rev. Mét. 69, 479–492 (1972) — Assael Table 2 primary buoyancy diagram; check 1960/1964 reuse and Anderson Fig. 1 pooling with Drotning.
 - [x] [Saitō, Shiraishi & Sakuma (1969)](../Saito1969.md) — Assael Table 2, 19 levitation and 13 readable bubble-pressure VM points enabled separately. Do not count Eq. 18 again.
 - [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Saitō [21]. Disabled: all 18 Fe markers match 1969; fusion and three critical constructions archived alongside [Co](Co.md) and [Ni](Ni.md).
 - [ ] Lucas, doctoral thesis, Univ. Paris (1962) — Saito & Sakuma [4], check buoyancy vs bubble method and overlap with 1960/64 articles, [Co](Co.md) and [Ni](Ni.md).

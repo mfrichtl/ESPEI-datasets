@@ -1,0 +1,87 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "units": "kg/m^3",
+  "conditions": {
+    "P": 100000,
+    "T": [
+      1822,
+      1872,
+      1922,
+      1922,
+      1970,
+      2049,
+      2077,
+      2094,
+      2182,
+      2211,
+      2311
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7032.0
+      ],
+      [
+        7000.0
+      ],
+      [
+        6968.0
+      ],
+      [
+        6912.0
+      ],
+      [
+        6927.0
+      ],
+      [
+        6876.0
+      ],
+      [
+        6843.0
+      ],
+      [
+        6846.0
+      ],
+      [
+        6793.0
+      ],
+      [
+        6781.0
+      ],
+      [
+        6706.0
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Fig. 1, p. 4274 (PDF 2), Lucas-Drotning",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Selected resolved markers in a 1-bar replot. Secondary, dependent on the published fit inputs; not additional measurements. Pooled symbols; original study cannot be assigned by point.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "raw_file": "source-data/Anderson1994-figures.csv",
+    "series": "Lucas-Drotning",
+    "calibration": [
+      94,
+      668,
+      1800,
+      2400,
+      134,
+      375,
+      7000,
+      6700
+    ]
+  }
+}

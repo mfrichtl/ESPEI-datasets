@@ -1,0 +1,152 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "GRUNEISEN_PARAMETER",
+  "units": "dimensionless",
+  "conditions": {
+    "P": [
+      100000,
+      200000000,
+      200000000,
+      200000000,
+      277400000000,
+      331500000000,
+      397100000000
+    ],
+    "T": 0,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.723
+      ]
+    ],
+    [
+      [
+        1.344
+      ]
+    ],
+    [
+      [
+        1.547
+      ]
+    ],
+    [
+      [
+        1.751
+      ]
+    ],
+    [
+      [
+        1.419
+      ]
+    ],
+    [
+      [
+        1.401
+      ]
+    ],
+    [
+      [
+        1.303
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Table 3, p. 4276 (PDF 4)",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Dependent reductions, E0 liquid at 1811 K and 1 bar. Do not merge shock pressures with Table 2.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "raw_file": "source-data/Anderson1994-table3.csv",
+    "rows": [
+      {
+        "source": "reference",
+        "P_GPa": 0.0001,
+        "dP": null,
+        "rho_kg_m3": 7019.0,
+        "drho": 2.0,
+        "E_minus_E0_MJ_kg": 0.0,
+        "dE": null,
+        "gamma": 1.723,
+        "dgamma": 0.116
+      },
+      {
+        "source": "Hixson1990",
+        "P_GPa": 0.2,
+        "dP": null,
+        "rho_kg_m3": 5500.0,
+        "drho": null,
+        "E_minus_E0_MJ_kg": 1.8116,
+        "dE": 0.0634,
+        "gamma": 1.344,
+        "dgamma": 0.269
+      },
+      {
+        "source": "Hixson1990",
+        "P_GPa": 0.2,
+        "dP": null,
+        "rho_kg_m3": 6000.0,
+        "drho": null,
+        "E_minus_E0_MJ_kg": 1.1876,
+        "dE": 0.0511,
+        "gamma": 1.547,
+        "dgamma": 0.309
+      },
+      {
+        "source": "Hixson1990",
+        "P_GPa": 0.2,
+        "dP": null,
+        "rho_kg_m3": 6500.0,
+        "drho": null,
+        "E_minus_E0_MJ_kg": 0.5631,
+        "dE": 0.0391,
+        "gamma": 1.751,
+        "dgamma": 0.35
+      },
+      {
+        "source": "BrownMcQueen1986",
+        "P_GPa": 277.4,
+        "dP": 18.4,
+        "rho_kg_m3": 12643.0,
+        "drho": 353.0,
+        "E_minus_E0_MJ_kg": 5.419,
+        "dE": 0.133,
+        "gamma": 1.419,
+        "dgamma": 0.272
+      },
+      {
+        "source": "BrownMcQueen1986",
+        "P_GPa": 331.5,
+        "dP": 9.4,
+        "rho_kg_m3": 13015.0,
+        "drho": 81.0,
+        "E_minus_E0_MJ_kg": 7.071,
+        "dE": 0.07,
+        "gamma": 1.401,
+        "dgamma": 0.265
+      },
+      {
+        "source": "BrownMcQueen1986",
+        "P_GPa": 397.1,
+        "dP": 10.2,
+        "rho_kg_m3": 13417.0,
+        "drho": 84.0,
+        "E_minus_E0_MJ_kg": 9.184,
+        "dE": 0.084,
+        "gamma": 1.303,
+        "dgamma": 0.269
+      }
+    ],
+    "temperature_index": "0 is a placeholder for unreported shock T. Table 3 reference row alone is at 1811 K."
+  }
+}

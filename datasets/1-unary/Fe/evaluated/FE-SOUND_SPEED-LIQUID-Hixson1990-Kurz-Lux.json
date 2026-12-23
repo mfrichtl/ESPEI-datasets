@@ -1,0 +1,61 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SOUND_SPEED",
+  "units": "m/s",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3872.0
+      ],
+      [
+        3900.0
+      ],
+      [
+        3930.0
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Fig. 5, p. 6487 (PDF 3), Kurz-Lux-via-Hixson",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Replotted squares; possible overlap with Anderson Fig. 2. Not Hixson pulse data. P=0 placeholder for unspecified comparator pressure.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "density_kg_m3": [
+      6910,
+      6965,
+      7010
+    ],
+    "raw_file": "source-data/Anderson1994-figures.csv",
+    "series": "Kurz-Lux-via-Hixson",
+    "calibration": [
+      691,
+      1144,
+      5400,
+      7100,
+      1,
+      361,
+      4000,
+      2800
+    ],
+    "temperature_index": "Ordinal only, not temperature."
+  }
+}

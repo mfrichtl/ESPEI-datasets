@@ -1,0 +1,60 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PULSE_REANALYSIS",
+  "units": "mixed; see labels",
+  "conditions": {
+    "P": 200000000,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        6994
+      ],
+      [
+        -0.64985
+      ],
+      [
+        0.5905728
+      ],
+      [
+        -792.7509
+      ],
+      [
+        815.37
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), pp. 4273, 4275, Eq. 12",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Hixson regressions reused; 1811 K density extrapolates outside 2125–3950 K. Not new measurements.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "labels": [
+      "rho(1811 K) kg/m^3",
+      "density slope kg/(m^3 K)",
+      "a",
+      "b",
+      "c"
+    ],
+    "equation": "gamma=(a*rho+b)^2/(c*rho), SI density, c in J/(kg K)",
+    "temperature_index": "Ordinal only, not temperature."
+  }
+}

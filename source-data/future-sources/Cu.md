@@ -1,5 +1,7 @@
 # Cu — source checklist
 
+- [ ] Drotning, *High Temp. High Press.* **13**, 441–458 (1981) — [Anderson](../Anderson1994-Fe.md) p. 4283, primary liquid expansion; unavailable, also [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).
+
 - [ ] El-Mehairy & Ward, Trans. Met. Soc. AIME 227, 1226 (1963) — [Saitō](../Saito1969.md) [25], primary levitation volumes, verify sectioning bias with [Ni](Ni.md).
 
 - [ ] Wüst–Meuthen–Durrer (1918), *Forsch. Arb. Gebiete Ingen.* **204**, 63 pp. — [Woolley–Elliott](../WoolleyElliott1967-liquid-mixing.md) [11], primary liquid Cu enthalpy over 1085–1300 °C. Table IV extrapolates their equation to 1600 °C. Compare separate Umino (1926), *Sci. Rep. Tohoku Imp. Univ.* **15**, 597–617 [12], and Fieldhouse et al. (1958), WADC 57-487 [13] liquid series and reference zeros.

@@ -1,0 +1,135 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "HUGONIOT_SOUND_SPEED",
+  "units": "m/s",
+  "conditions": {
+    "P": [
+      278300000000,
+      275000000000,
+      331200000000,
+      333000000000,
+      396700000000,
+      400000000000
+    ],
+    "T": 0,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        9546.0
+      ]
+    ],
+    [
+      [
+        920.0
+      ]
+    ],
+    [
+      [
+        9985.0
+      ]
+    ],
+    [
+      [
+        10190.0
+      ]
+    ],
+    [
+      [
+        10622.0
+      ]
+    ],
+    [
+      [
+        10910.0
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Table 2, p. 4275 (PDF 3)",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Alternating reevaluated and parenthesized original values. Suspect 920 m/s held exactly as printed.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "raw_file": "source-data/Anderson1994-table2.csv",
+    "rows": [
+      {
+        "version": "reevaluated",
+        "rho_kg_m3": 12643.0,
+        "drho": 353.0,
+        "P_GPa": 278.3,
+        "dP": 8.5,
+        "Vb_m_s": 9546.0,
+        "dVb": 82.0,
+        "gamma": 1.419,
+        "dgamma": 0.272
+      },
+      {
+        "version": "BrownMcQueen1986",
+        "rho_kg_m3": 12540.0,
+        "drho": 110.0,
+        "P_GPa": 275.0,
+        "dP": 8.0,
+        "Vb_m_s": 920.0,
+        "dVb": 70.0,
+        "gamma": 1.564,
+        "dgamma": 0.123
+      },
+      {
+        "version": "reevaluated",
+        "rho_kg_m3": 13015.0,
+        "drho": 81.0,
+        "P_GPa": 331.2,
+        "dP": 2.4,
+        "Vb_m_s": 9985.0,
+        "dVb": 87.0,
+        "gamma": 1.401,
+        "dgamma": 0.265
+      },
+      {
+        "version": "BrownMcQueen1986",
+        "rho_kg_m3": 12920.0,
+        "drho": 40.0,
+        "P_GPa": 333.0,
+        "dP": 2.0,
+        "Vb_m_s": 10190.0,
+        "dVb": 40.0,
+        "gamma": 1.58,
+        "dgamma": 0.065
+      },
+      {
+        "version": "reevaluated",
+        "rho_kg_m3": 13417.0,
+        "drho": 84.0,
+        "P_GPa": 396.7,
+        "dP": 2.8,
+        "Vb_m_s": 10622.0,
+        "dVb": 86.0,
+        "gamma": 1.303,
+        "dgamma": 0.269
+      },
+      {
+        "version": "BrownMcQueen1986",
+        "rho_kg_m3": 13280.0,
+        "drho": 40.0,
+        "P_GPa": 400.0,
+        "dP": 2.0,
+        "Vb_m_s": 10910.0,
+        "dVb": 40.0,
+        "gamma": 1.506,
+        "dgamma": 0.06
+      }
+    ],
+    "temperature_index": "0 is a placeholder for unreported shock T. Table 3 reference row alone is at 1811 K."
+  }
+}

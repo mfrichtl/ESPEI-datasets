@@ -1,0 +1,71 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VOLUMETRIC_EXPANSIVITY",
+  "units": "1e-6/K",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        91.47
+      ],
+      [
+        90.69
+      ],
+      [
+        89.86
+      ],
+      [
+        89.08
+      ],
+      [
+        88.31
+      ]
+    ]
+  ],
+  "reference": "Hixson, Winkler and Hodgdon (1990), Fig. 3, p. 6487 (PDF 3), Drotning-via-Hixson",
+  "bibtex": "Hixson1990FeNi",
+  "comments": "Calculated dashed Drotning curve, not raw observations. Not Hixson pulse data. P=0 placeholder for unspecified comparator pressure.",
+  "source": {
+    "doi": "10.1103/PhysRevB.42.6485",
+    "snapshot_sha256": "a3028bf82cd7b9ded6b91da236a8ffa899e26c5f6407d2f620167f59bdb74a33",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "density_kg_m3": [
+      6771,
+      6831,
+      6892,
+      6952,
+      7016
+    ],
+    "raw_file": "source-data/Anderson1994-figures.csv",
+    "series": "Drotning-via-Hixson",
+    "calibration": [
+      117,
+      569,
+      5500,
+      7200,
+      3,
+      363,
+      120,
+      85
+    ],
+    "temperature_index": "Ordinal only, not temperature."
+  }
+}

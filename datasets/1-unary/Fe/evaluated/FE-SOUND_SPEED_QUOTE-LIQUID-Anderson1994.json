@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SOUND_SPEED_QUOTE",
+  "units": "m/s",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3912
+      ],
+      [
+        4052
+      ],
+      [
+        4400
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), p. 4274, following Eq. 5",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Secondary melting-region discussion. No individual T or P assigned here. P=0 placeholder. Verify attribution, especially Casas title and anomalous Fillipov value.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "labels": [
+      "Keita 1982",
+      "Casas 1984",
+      "Fillipov 1966"
+    ],
+    "reported_plus_minus": [
+      null,
+      134,
+      null
+    ],
+    "Keita_slope_m_s_K": -0.22,
+    "temperature_index": "Ordinal only, not temperature."
+  }
+}

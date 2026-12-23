@@ -1,5 +1,8 @@
 # Co — source checklist
 
+- [ ] Tsu, Takano & Shiraishi, *Bull. Res. Inst. Miner. Dressing Metall. Tohoku Univ.* **41**, 1–8 (1985) — [Anderson](../Anderson1994-Fe.md) p. 4284 primary liquid ultrasound lead, also [Fe](Fe.md) and [Ni](Ni.md).
+- [ ] Drotning, *High Temp. High Press.* **13**, 441–458 (1981) — Anderson p. 4283, primary liquid expansion; unavailable, also [Fe](Fe.md), [Ni](Ni.md), [Cu](Cu.md).
+
 - [x] [Saitō et al. (1969)](../Saito1969.md) — levitation and maximum bubble pressure VM enabled separately, Fig. 8.
 - [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Saitō [21], disabled fusion, critical and density evidence; resolve three unmatched Co markers near 2249 K before claiming independent runs.
 - [ ] Lucas, Paris thesis (1962) — Saito & Sakuma [4], verify elemental assignments and method vs [Fe](Fe.md).

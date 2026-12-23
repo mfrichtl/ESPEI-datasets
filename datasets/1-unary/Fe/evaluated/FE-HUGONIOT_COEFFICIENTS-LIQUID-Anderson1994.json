@@ -1,0 +1,54 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "HUGONIOT_COEFFICIENTS",
+  "units": "mixed; see labels",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3861
+      ],
+      [
+        1.656
+      ],
+      [
+        -1.945e-05
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), pp. 4274–75, Eq. 6 and Fig. 3",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Compiled fit Us = C0 + s up + s_prime up² in SI. P=0 series index.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "labels": [
+      "C0 m/s",
+      "s dimensionless",
+      "s_prime s/m"
+    ],
+    "reported_plus_minus": [
+      839,
+      0.309,
+      2.66e-05
+    ],
+    "temperature_index": "Ordinal only, not temperature."
+  }
+}

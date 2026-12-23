@@ -1,0 +1,59 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "REFERENCE_REGRESSION",
+  "units": "mixed; see labels",
+  "conditions": {
+    "P": 100000,
+    "T": [
+      1811,
+      1811,
+      1811,
+      1811
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.00014247
+      ],
+      [
+        1.3105e-08
+      ],
+      [
+        -0.646
+      ],
+      [
+        -0.54
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), pp. 4273–74, Eq. 1 and Fig. 2 discussion",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Evaluated. Specific volume and sound are linear in T−1811 K; density slope is local. Sound intercept in SOUND_SPEED.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "labels": [
+      "specific volume m^3/kg",
+      "specific volume slope m^3/(kg K)",
+      "density slope kg/(m^3 K)",
+      "sound slope m/(s K)"
+    ],
+    "reported_plus_minus": [
+      4e-08,
+      1.95e-10,
+      0.01,
+      0.21
+    ]
+  }
+}

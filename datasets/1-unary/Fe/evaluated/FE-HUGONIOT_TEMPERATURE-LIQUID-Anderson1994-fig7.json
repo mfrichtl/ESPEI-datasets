@@ -1,0 +1,60 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "HUGONIOT_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": [
+      313000000000,
+      335000000000,
+      339000000000
+    ],
+    "T": 0,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7050
+      ]
+    ],
+    [
+      [
+        7790
+      ]
+    ],
+    [
+      [
+        8360
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Fig. 7 p. 4279 (PDF 7), Yoo et al. 1993",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Replotted shock temperatures in the liquid comparison. Raw vertical bar ends in CSV. Check primary state assignments before use.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "raw_file": "source-data/Anderson1994-figures.csv",
+    "series": "Yoo",
+    "calibration": [
+      148,
+      530,
+      280,
+      360,
+      62,
+      324,
+      9000,
+      6000
+    ],
+    "temperature_index": "0 is an index only. T is the dependent variable."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "GRUNEISEN_PARAMETER",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 100000,
+    "T": [
+      1811
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.723
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), p. 4275, Eq. 11; Table 3",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Evaluated 1-bar reference, not an independent observation. See linked fits and Desai inputs.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "reported_plus_minus": 0.116
+  }
+}

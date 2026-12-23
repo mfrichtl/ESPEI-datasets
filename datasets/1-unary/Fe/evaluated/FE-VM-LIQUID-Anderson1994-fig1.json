@@ -1,0 +1,87 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "units": "m^3/mol Fe",
+  "conditions": {
+    "P": 100000,
+    "T": [
+      1822,
+      1872,
+      1922,
+      1922,
+      1970,
+      2049,
+      2077,
+      2094,
+      2182,
+      2211,
+      2311
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.94155290102389e-06
+      ],
+      [
+        7.977857142857142e-06
+      ],
+      [
+        8.014494833524684e-06
+      ],
+      [
+        8.079427083333334e-06
+      ],
+      [
+        8.061931572109137e-06
+      ],
+      [
+        8.1217277486911e-06
+      ],
+      [
+        8.160894344585707e-06
+      ],
+      [
+        8.157318141980718e-06
+      ],
+      [
+        8.220962755778006e-06
+      ],
+      [
+        8.23551098658015e-06
+      ],
+      [
+        8.327617059349836e-06
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Fig. 1, p. 4274 (PDF 2), Lucas-Drotning",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Selected resolved markers in a 1-bar replot. Secondary, dependent on the published fit inputs; not additional measurements. Pooled symbols; original study cannot be assigned by point. Same readings converted as 0.055845 kg/mol Fe divided by density.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "raw_file": "source-data/Anderson1994-figures.csv",
+    "series": "Lucas-Drotning",
+    "calibration": [
+      94,
+      668,
+      1800,
+      2400,
+      134,
+      375,
+      7000,
+      6700
+    ]
+  }
+}

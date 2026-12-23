@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SOUND_SPEED",
+  "units": "m/s",
+  "conditions": {
+    "P": 100000,
+    "T": [
+      1883,
+      1972
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3902.0
+      ],
+      [
+        3871.0
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Fig. 2, p. 4274 (PDF 2), Kurz-Lux",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Selected resolved markers in a 1-bar replot. Secondary, dependent on the published fit inputs; not additional measurements. Visible bar ends in raw file; merged markers excluded.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "raw_file": "source-data/Anderson1994-figures.csv",
+    "series": "Kurz-Lux",
+    "calibration": [
+      171,
+      755,
+      1800,
+      2000,
+      147,
+      396,
+      4000,
+      3600
+    ]
+  }
+}

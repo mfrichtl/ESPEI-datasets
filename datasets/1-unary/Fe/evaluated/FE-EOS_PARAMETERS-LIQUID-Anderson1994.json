@@ -1,0 +1,70 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EOS_PARAMETERS",
+  "units": "mixed; see labels",
+  "conditions": {
+    "P": 100000,
+    "T": [
+      1811,
+      1811,
+      1811,
+      1811,
+      1811
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4.661
+      ],
+      [
+        -0.043
+      ],
+      [
+        1.735
+      ],
+      [
+        -0.13
+      ],
+      [
+        -1.87
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Appendix C, p. 4283 (PDF 11); p. 4278",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Final fitted reference isentrope and Gruneisen parameters; not Table 4 trial values. Large printed second derivative uncertainty retained.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "labels": [
+      "dKs/dP",
+      "d²Ks/dP² GPa^-1",
+      "gamma0",
+      "gamma_prime kg/MJ",
+      "n"
+    ],
+    "reported_plus_minus": [
+      0.04,
+      15.3,
+      0.111,
+      0.08,
+      0.974
+    ],
+    "gamma": "gamma0 + gamma_prime*(rho/7019)^n*(E-E0); E0=0 at 1811 K, 1 bar; MJ/kg",
+    "chi_squared": {
+      "gamma": 0.13,
+      "PH": 18.72
+    }
+  }
+}

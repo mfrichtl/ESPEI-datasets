@@ -1,0 +1,112 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CV_MODEL",
+  "units": "SI mass basis; see labels and equations",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        248.92
+      ],
+      [
+        289.48
+      ],
+      [
+        0.4057
+      ],
+      [
+        -1.1499
+      ],
+      [
+        1747.3
+      ],
+      [
+        1.537
+      ],
+      [
+        223.32
+      ],
+      [
+        5000
+      ],
+      [
+        282.67
+      ],
+      [
+        302.07
+      ],
+      [
+        -325.23
+      ],
+      [
+        30.45
+      ],
+      [
+        7766
+      ],
+      [
+        1146
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Appendix C, p. 4283 (PDF 11)",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Model coefficients only. T and P fields are indices. Not a measured Cv curve.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "labels": [
+      "A0",
+      "A1",
+      "B0",
+      "B2",
+      "Theta0",
+      "exponent",
+      "Ck",
+      "theta",
+      "Xi0",
+      "L1",
+      "L0",
+      "L2",
+      "D",
+      "Delta"
+    ],
+    "equations": [
+      "T in K, rho in kg/m^3, r=rho/7019, Cv in J/(kg K)",
+      "Cv=Ck+Ce+Cpot",
+      "Ce=(A0+A1/r)*(1-Theta^2/(Theta^2+T^2))+(B0+B2/r^2)*T^(3/5)",
+      "Theta=Theta0*r^exponent",
+      "Cpot=(Lambda*T+Xi0*r^(-3/5)*theta)/(theta+T)",
+      "Lambda=((L1*r+L0)/(1+exp((rho-D)/Delta))+L2)*r^(2/5)"
+    ],
+    "temperature_index": "Ordinal only, not temperature."
+  }
+}

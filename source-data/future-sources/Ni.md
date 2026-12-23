@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] Tsu, Takano & Shiraishi, *Bull. Res. Inst. Miner. Dressing Metall. Tohoku Univ.* **41**, 1–8 (1985) — [Anderson](../Anderson1994-Fe.md) p. 4284 primary liquid ultrasound lead, also [Fe](Fe.md) and [Co](Co.md).
+
 - [x] [Saitō et al. (1969)](../Saito1969.md) — Fig. 8 VM enabled by method. 99.95% denotes Co + Ni.
 - [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Saitō [21], disabled shared density, fusion and critical estimates. Verify inconsistent Table 2 volume change.
 - [ ] Lucas, Paris thesis (1962) — Saito & Sakuma [4], verify elemental assignments and method vs [Fe](Fe.md).

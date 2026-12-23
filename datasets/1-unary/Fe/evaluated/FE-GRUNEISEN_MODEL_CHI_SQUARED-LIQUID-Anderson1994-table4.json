@@ -1,0 +1,227 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "GRUNEISEN_MODEL_CHI_SQUARED",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 0,
+    "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3.02
+      ],
+      [
+        1.21
+      ],
+      [
+        0.13
+      ],
+      [
+        1.9
+      ],
+      [
+        0.62
+      ],
+      [
+        0.7
+      ],
+      [
+        0.51
+      ],
+      [
+        0.59
+      ],
+      [
+        0.49
+      ],
+      [
+        0.55
+      ],
+      [
+        0.66
+      ],
+      [
+        0.29
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Table 4 p. 4277 (PDF 5)",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Linked fit diagnostics; P=0 placeholder. r=rho/rho0, e=E-E0 in MJ/kg, P in GPa. Row 10 prints g1 twice identically. Not final Appendix C parameters.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "raw_file": "source-data/Anderson1994-table4.csv",
+    "rows": [
+      {
+        "gamma_law": "g0*r^n",
+        "g0": 1.619,
+        "dg0": 0.089,
+        "param1": "n",
+        "value1": -0.196,
+        "error1": 0.176,
+        "param2": "",
+        "value2": null,
+        "error2": null,
+        "chi_squared": 3.02
+      },
+      {
+        "gamma_law": "g0+g*e",
+        "g0": 1.684,
+        "dg0": 0.101,
+        "param1": "g",
+        "value1": -0.0454,
+        "error1": 0.0255,
+        "param2": "",
+        "value2": null,
+        "error2": null,
+        "chi_squared": 1.21
+      },
+      {
+        "gamma_law": "g0+g*r^n*e",
+        "g0": 1.732,
+        "dg0": 0.111,
+        "param1": "g",
+        "value1": -0.136,
+        "error1": 0.082,
+        "param2": "n",
+        "value2": -1.642,
+        "error2": 0.917,
+        "chi_squared": 0.13
+      },
+      {
+        "gamma_law": "g0+g*r^n*P",
+        "g0": 1.657,
+        "dg0": 0.097,
+        "param1": "g",
+        "value1": -5.52e-05,
+        "error1": 0.0008709,
+        "param2": "n",
+        "value2": 4.33,
+        "error2": 24.99,
+        "chi_squared": 1.9
+      },
+      {
+        "gamma_law": "r^n*(g0+g*e)",
+        "g0": 1.707,
+        "dg0": 0.105,
+        "param1": "g",
+        "value1": -0.0747,
+        "error1": 0.0441,
+        "param2": "n",
+        "value2": 0.278,
+        "error2": 0.384,
+        "chi_squared": 0.62
+      },
+      {
+        "gamma_law": "r^n*(g0+g*P)",
+        "g0": 1.703,
+        "dg0": 0.104,
+        "param1": "g",
+        "value1": -0.00216,
+        "error1": 0.0011,
+        "param2": "n",
+        "value2": 0.567,
+        "error2": 0.534,
+        "chi_squared": 0.7
+      },
+      {
+        "gamma_law": "g0*r^n+g*e",
+        "g0": 1.715,
+        "dg0": 0.107,
+        "param1": "g",
+        "value1": -0.0898,
+        "error1": 0.0617,
+        "param2": "n",
+        "value2": 0.277,
+        "error2": 0.318,
+        "chi_squared": 0.51
+      },
+      {
+        "gamma_law": "g0*r^n+g*P",
+        "g0": 1.709,
+        "dg0": 0.106,
+        "param1": "g",
+        "value1": -0.00343,
+        "error1": 0.00294,
+        "param2": "n",
+        "value2": 0.64,
+        "error2": 0.587,
+        "chi_squared": 0.59
+      },
+      {
+        "gamma_law": "g0+g1*P+g2*e",
+        "g0": 1.715,
+        "dg0": 0.108,
+        "param1": "g1",
+        "value1": 0.00235,
+        "error1": 0.0027,
+        "param2": "g2",
+        "value2": -0.155,
+        "error2": 0.131,
+        "chi_squared": 0.49
+      },
+      {
+        "gamma_law": "g0+g1*r+g2*e",
+        "g0": 1.287,
+        "dg0": 0.497,
+        "param1": "g1",
+        "value1": 0.425,
+        "error1": 0.522,
+        "param2": "g2",
+        "value2": -0.0957,
+        "error2": 0.0667,
+        "chi_squared": 0.55
+      },
+      {
+        "gamma_law": "g0+g1*r+g2*P",
+        "g0": 0.58,
+        "dg0": 0.98,
+        "param1": "g1",
+        "value1": 1.128,
+        "error1": 1.02,
+        "param2": "g2",
+        "value2": -0.00383,
+        "error2": 0.00275,
+        "chi_squared": 0.66
+      },
+      {
+        "gamma_law": "a+(g0-a)*(e/A*r^2+1)^(-2)",
+        "g0": 1.73,
+        "dg0": 0.115,
+        "param1": "a",
+        "value1": -3.665,
+        "error1": 181.3,
+        "param2": "A",
+        "value2": 68.69,
+        "error2": 2435.0,
+        "chi_squared": 0.29
+      }
+    ],
+    "temperature_index": "Ordinal only, not temperature."
+  }
+}

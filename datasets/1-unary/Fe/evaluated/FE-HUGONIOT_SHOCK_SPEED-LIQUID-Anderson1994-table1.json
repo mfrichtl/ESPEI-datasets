@@ -1,0 +1,249 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "HUGONIOT_SHOCK_SPEED",
+  "units": "m/s",
+  "conditions": {
+    "P": [
+      324300000000,
+      330700000000,
+      1351000000000,
+      300000000000,
+      344000000000,
+      362000000000,
+      400000000000,
+      429000000000,
+      487000000000,
+      938000000000,
+      894000000000,
+      870000000000
+    ],
+    "T": 0,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        10200.0
+      ]
+    ],
+    [
+      [
+        10350.0
+      ]
+    ],
+    [
+      [
+        17740.0
+      ]
+    ],
+    [
+      [
+        9980.0
+      ]
+    ],
+    [
+      [
+        10450.0
+      ]
+    ],
+    [
+      [
+        10670.0
+      ]
+    ],
+    [
+      [
+        11100.0
+      ]
+    ],
+    [
+      [
+        11320.0
+      ]
+    ],
+    [
+      [
+        12000.0
+      ]
+    ],
+    [
+      [
+        15500.0
+      ]
+    ],
+    [
+      [
+        15150.0
+      ]
+    ],
+    [
+      [
+        15100.0
+      ]
+    ]
+  ],
+  "reference": "Anderson and Ahrens (1994), Table 1, p. 4275 (PDF 3)",
+  "bibtex": "AndersonAhrens1994Fe",
+  "comments": "Compiled principal Hugoniot, initial nonporous alpha Fe at 298 K, 1 bar; pressure is final. No equation-based repairs.",
+  "source": {
+    "doi": "10.1029/93JB03158",
+    "snapshot_sha256": "d6e8bd6fd1d3e56d6e6353814215db00fbb9cd63eec8be06c35414d4d7211c7b",
+    "audit": "source-data/Anderson1994-Fe.md",
+    "raw_file": "source-data/Anderson1994-table1.csv",
+    "rows": [
+      {
+        "source": "Marsh1980",
+        "rho0_kg_m3": 7851.0,
+        "Us_m_s": 10200.0,
+        "dUs": 102.0,
+        "up_m_s": 4050.0,
+        "dup": 41.0,
+        "rhoH_kg_m3": 13021.0,
+        "drhoH": 177.0,
+        "PH_GPa": 324.3,
+        "dPH": 6.1
+      },
+      {
+        "source": "Marsh1980",
+        "rho0_kg_m3": 7851.0,
+        "Us_m_s": 10350.0,
+        "dUs": 104.0,
+        "up_m_s": 4070.0,
+        "dup": 41.0,
+        "rhoH_kg_m3": 12939.0,
+        "drhoH": 173.0,
+        "PH_GPa": 330.7,
+        "dPH": 6.2
+      },
+      {
+        "source": "Altshuler1981",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 17740.0,
+        "dUs": 176.0,
+        "up_m_s": 9700.0,
+        "dup": 24.0,
+        "rhoH_kg_m3": 17317.0,
+        "drhoH": 566.0,
+        "PH_GPa": 1351.0,
+        "dPH": 97.0
+      },
+      {
+        "source": "Altshuler1958",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 9980.0,
+        "dUs": 100.0,
+        "up_m_s": 3830.0,
+        "dup": 24.0,
+        "rhoH_kg_m3": 12740.0,
+        "drhoH": 112.0,
+        "PH_GPa": 300.0,
+        "dPH": 6.2
+      },
+      {
+        "source": "Altshuler1958",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 10450.0,
+        "dUs": 105.0,
+        "up_m_s": 4200.0,
+        "dup": 42.0,
+        "rhoH_kg_m3": 13130.0,
+        "drhoH": 125.0,
+        "PH_GPa": 344.0,
+        "dPH": 7.2
+      },
+      {
+        "source": "Altshuler1958",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 10670.0,
+        "dUs": 107.0,
+        "up_m_s": 4320.0,
+        "dup": 43.0,
+        "rhoH_kg_m3": 13190.0,
+        "drhoH": 127.0,
+        "PH_GPa": 362.0,
+        "dPH": 7.5
+      },
+      {
+        "source": "Altshuler1958",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 11100.0,
+        "dUs": 111.0,
+        "up_m_s": 4590.0,
+        "dup": 46.0,
+        "rhoH_kg_m3": 13380.0,
+        "drhoH": 133.0,
+        "PH_GPa": 400.0,
+        "dPH": 8.3
+      },
+      {
+        "source": "Altshuler1958",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 11320.0,
+        "dUs": 113.0,
+        "up_m_s": 4830.0,
+        "dup": 48.0,
+        "rhoH_kg_m3": 13690.0,
+        "drhoH": 144.0,
+        "PH_GPa": 429.0,
+        "dPH": 8.9
+      },
+      {
+        "source": "Altshuler1958",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 12000.0,
+        "dUs": 120.0,
+        "up_m_s": 5170.0,
+        "dup": 52.0,
+        "rhoH_kg_m3": 13790.0,
+        "drhoH": 148.0,
+        "PH_GPa": 487.0,
+        "dPH": 10.1
+      },
+      {
+        "source": "Krupnikov1963",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 15500.0,
+        "dUs": 155.0,
+        "up_m_s": 7710.0,
+        "dup": 77.0,
+        "rhoH_kg_m3": 15622.0,
+        "drhoH": 547.0,
+        "PH_GPa": 938.0,
+        "dPH": 33.0
+      },
+      {
+        "source": "Krupnikov1963",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 15150.0,
+        "dUs": 151.0,
+        "up_m_s": 7520.0,
+        "dup": 75.0,
+        "rhoH_kg_m3": 15582.0,
+        "drhoH": 545.0,
+        "PH_GPa": 894.0,
+        "dPH": 32.0
+      },
+      {
+        "source": "Altshuler1962",
+        "rho0_kg_m3": 7850.0,
+        "Us_m_s": 15100.0,
+        "dUs": 151.0,
+        "up_m_s": 7340.0,
+        "dup": 73.0,
+        "rhoH_kg_m3": 15284.0,
+        "drhoH": 535.0,
+        "PH_GPa": 870.0,
+        "dPH": 32.0
+      }
+    ],
+    "temperature_index": "0 is a placeholder for unreported shock T. Table 3 reference row alone is at 1811 K."
+  }
+}
