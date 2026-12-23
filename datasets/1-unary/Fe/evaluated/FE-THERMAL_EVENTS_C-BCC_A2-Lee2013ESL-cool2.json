@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1788 (PDF 3), Fig. 3",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1788 (PDF 3), Fig. 3",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons."
+  },
+  "output": "THERMAL_EVENTS_C",
+  "units": "degC",
+  "phases": [
+    "BCC_A2"
+  ],
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "T": [
+      1578.15,
+      1592.15,
+      1101.15
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        1305
+      ],
+      [
+        1319
+      ],
+      [
+        828
+      ]
+    ]
+  ],
+  "comments": "BCC as participating phase only. Delta to gamma onset and jump, gamma to alpha.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1,
+      3
+    ]
+  }
+}

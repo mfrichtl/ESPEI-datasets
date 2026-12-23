@@ -1,0 +1,134 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1789 (PDF 4), Fig. 5",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1789 (PDF 4), Fig. 5",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons.",
+    "transcription": "source-data/Lee2013-Fe.csv",
+    "temperature_degC": [
+      1375.8,
+      1389.1,
+      1402.4,
+      1415.3,
+      1428.2,
+      1441.5,
+      1454.9,
+      1468.2,
+      1481.1,
+      1494.4,
+      1507.7,
+      1520.6,
+      1533.9,
+      1546.8,
+      1560.1,
+      1573.4,
+      1586.3,
+      1599.7
+    ]
+  },
+  "output": "CP_OVER_EMISSIVITY",
+  "units": "J/(mol Fe K)",
+  "phases": [
+    "LIQUID"
+  ],
+  "components": [
+    "FE"
+  ],
+  "conditions": {
+    "T": [
+      1648.95,
+      1662.25,
+      1675.55,
+      1688.45,
+      1701.35,
+      1714.65,
+      1728.05,
+      1741.35,
+      1754.25,
+      1767.55,
+      1780.85,
+      1793.75,
+      1807.05,
+      1819.95,
+      1833.25,
+      1846.55,
+      1859.45,
+      1872.85
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        169.2
+      ],
+      [
+        165.5
+      ],
+      [
+        161.4
+      ],
+      [
+        161.8
+      ],
+      [
+        155.5
+      ],
+      [
+        152.5
+      ],
+      [
+        150.6
+      ],
+      [
+        157.0
+      ],
+      [
+        155.5
+      ],
+      [
+        149.2
+      ],
+      [
+        146.9
+      ],
+      [
+        147.3
+      ],
+      [
+        147.7
+      ],
+      [
+        144.3
+      ],
+      [
+        140.3
+      ],
+      [
+        142.9
+      ],
+      [
+        142.5
+      ],
+      [
+        141.7
+      ]
+    ]
+  ],
+  "comments": "Eq. 7 cooling reduction. No absolute Cp without hemispherical emissivity; possible shared runs with Jeon2016.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  }
+}

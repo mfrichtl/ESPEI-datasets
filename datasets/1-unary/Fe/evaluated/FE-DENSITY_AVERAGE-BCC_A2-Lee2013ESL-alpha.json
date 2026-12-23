@@ -1,0 +1,92 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1790 (PDF 5), Fig. 7",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1790 (PDF 5), Fig. 7",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons.",
+    "transcription": "source-data/Lee2013-Fe.csv",
+    "temperature_degC": [
+      655.4,
+      678.0,
+      700.6,
+      723.2,
+      745.8,
+      768.4,
+      791.0,
+      813.6,
+      827.1
+    ]
+  },
+  "output": "DENSITY_AVERAGE",
+  "units": "g/cm3",
+  "phases": [
+    "BCC_A2"
+  ],
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "T": [
+      928.55,
+      951.15,
+      973.75,
+      996.35,
+      1018.95,
+      1041.55,
+      1064.15,
+      1086.75,
+      1100.25
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        7.593
+      ],
+      [
+        7.581
+      ],
+      [
+        7.568
+      ],
+      [
+        7.563
+      ],
+      [
+        7.561
+      ],
+      [
+        7.554
+      ],
+      [
+        7.543
+      ],
+      [
+        7.533
+      ],
+      [
+        7.527
+      ]
+    ]
+  ],
+  "comments": "Third cooling cycle black average, sampled by phase label away from transformations. Red population not individually separable. Dependent curve, no VM weighting.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1,
+      3
+    ]
+  }
+}

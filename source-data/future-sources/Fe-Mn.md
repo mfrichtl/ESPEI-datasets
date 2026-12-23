@@ -1,5 +1,7 @@
 # Fe–Mn — source checklist
 
+- [ ] [Lee et al. (2011)](https://doi.org/10.1007/s11663-011-9490-9) — [Lee](../Lee2013-Fe.md) [38], primary liquid density and surface tension; verify Mn loss and [Fe](Fe.md) endpoint.
+
 - [ ] Vatolin & Yesin, Fiz. Metal. Metalloved. 16, 936 (1963) — [Saitō](../Saito1969.md) [18], verify volumetric densities and composition.
 - [ ] [Benedicks et al. (1930)](https://doi.org/10.1002/srin.193001110) — Saitō Table 1 [15], manometer alloys; check [Fe](Fe.md) reference.
 

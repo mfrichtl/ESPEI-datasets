@@ -1,5 +1,7 @@
 # Pt — source checklist
 
+- [ ] [Wilthan et al. (2004)](https://doi.org/10.1007/s10765-004-5756-7) — [Lee](../Lee2013-Fe.md) [32], primary Pt DSC and pulse enthalpy/resistivity; verify calibration vs [Fe](Fe.md), [Ni](Ni.md).
+
 - [ ] [Kurrelmeyer–Mais–Green (1943)](https://doi.org/10.1063/1.1770101) — [Pochapsky ref. 3](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), pulse-calorimetry precursor. Check which wire observations are new and which values are calibration inputs.
 - [ ] [Pochapsky (1954)](https://doi.org/10.1063/1.1771030) — Pochapsky [4], wire-calorimetry apparatus. Trace the adopted Pt standard and distinguish its values from new Pt runs or reuse of the [Al](Al.md) and [Pb](Pb.md) experiment.
 

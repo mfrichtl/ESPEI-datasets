@@ -1,0 +1,139 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1790 (PDF 5), Fig. 7",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1790 (PDF 5), Fig. 7",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons.",
+    "transcription": "source-data/Lee2013-Fe.csv",
+    "temperature_degC": [
+      1348.2,
+      1363.3,
+      1378.3,
+      1393.4,
+      1408.4,
+      1423.5,
+      1438.6,
+      1453.6,
+      1468.7,
+      1483.7,
+      1498.8,
+      1513.9,
+      1528.9,
+      1544.0,
+      1559.0,
+      1574.1,
+      1589.2,
+      1604.2,
+      1619.3
+    ]
+  },
+  "output": "DENSITY_AVERAGE",
+  "units": "g/cm3",
+  "phases": [
+    "LIQUID"
+  ],
+  "components": [
+    "FE"
+  ],
+  "conditions": {
+    "T": [
+      1621.35,
+      1636.45,
+      1651.45,
+      1666.55,
+      1681.55,
+      1696.65,
+      1711.75,
+      1726.75,
+      1741.85,
+      1756.85,
+      1771.95,
+      1787.05,
+      1802.05,
+      1817.15,
+      1832.15,
+      1847.25,
+      1862.35,
+      1877.35,
+      1892.45
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        7.145
+      ],
+      [
+        7.133
+      ],
+      [
+        7.115
+      ],
+      [
+        7.106
+      ],
+      [
+        7.099
+      ],
+      [
+        7.087
+      ],
+      [
+        7.076
+      ],
+      [
+        7.071
+      ],
+      [
+        7.062
+      ],
+      [
+        7.057
+      ],
+      [
+        7.042
+      ],
+      [
+        7.037
+      ],
+      [
+        7.027
+      ],
+      [
+        7.019
+      ],
+      [
+        7.007
+      ],
+      [
+        6.998
+      ],
+      [
+        6.989
+      ],
+      [
+        6.982
+      ],
+      [
+        6.977
+      ]
+    ]
+  ],
+  "comments": "Third cooling cycle black average, sampled by phase label away from transformations. Red population not individually separable. Dependent curve, no VM weighting.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  }
+}

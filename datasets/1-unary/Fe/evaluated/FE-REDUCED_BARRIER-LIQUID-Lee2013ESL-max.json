@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1790 (PDF 5), Table 1 and §4.5",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1790 (PDF 5), Table 1 and §4.5",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons.",
+    "undercooling_K": 193,
+    "fusion_kJ_mol": 16.1,
+    "Cp_J_mol_K": 45.1,
+    "log10_viscosity_mPa_s": "-0.7209 + 2694.95/T_K"
+  },
+  "output": "REDUCED_BARRIER",
+  "units": "1",
+  "phases": [
+    "LIQUID"
+  ],
+  "components": [
+    "FE"
+  ],
+  "conditions": {
+    "T": [
+      1618.15
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        55.38
+      ]
+    ]
+  ],
+  "comments": "Liquid–delta BCC homogeneous nucleation estimate. Shared inputs. T from 1538 °C less stated interval. See audit for r* and averaging conflicts.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  }
+}

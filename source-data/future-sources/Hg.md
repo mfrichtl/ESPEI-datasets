@@ -1,5 +1,7 @@
 # Hg — source checklist
 
+- [ ] [Turnbull (1952)](https://doi.org/10.1063/1.1700435) — [Lee](../Lee2013-Fe.md) [24], primary droplet kinetics; separate undercooling from derived driving force.
+
 - [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Table 4 and Figs. 5–6, disabled reduced ratio, entropy readouts, density replots and ideal-vapor calculations.
 - [ ] [Birch (1932)](https://doi.org/10.1103/PhysRev.41.641) — Saito & Sakuma [14] misdated 1952, verify mercury critical point and Eötvös constant.
 - [ ] [Grosse (1961)](https://doi.org/10.1016/0022-1902(61)80225-X) — Saito & Sakuma [17], verify reduced entropy scale with [Na](Na.md) and original Hg data.

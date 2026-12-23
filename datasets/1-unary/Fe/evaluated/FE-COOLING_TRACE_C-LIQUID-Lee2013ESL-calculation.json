@@ -1,0 +1,104 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1790 (PDF 5), Fig. 6",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1790 (PDF 5), Fig. 6",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons.",
+    "transcription": "source-data/Lee2013-Fe.csv",
+    "elapsed_seconds": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.589
+    ]
+  },
+  "output": "COOLING_TRACE_C",
+  "units": "degC",
+  "phases": [
+    "LIQUID"
+  ],
+  "components": [
+    "FE"
+  ],
+  "conditions": {
+    "T": [
+      1810.95,
+      1787.75,
+      1765.45,
+      1744.15,
+      1724.45,
+      1705.15,
+      1686.95,
+      1669.25,
+      1652.55,
+      1636.35,
+      1620.65,
+      1615.55
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        1537.8
+      ],
+      [
+        1514.6
+      ],
+      [
+        1492.3
+      ],
+      [
+        1471.0
+      ],
+      [
+        1451.3
+      ],
+      [
+        1432.0
+      ],
+      [
+        1413.8
+      ],
+      [
+        1396.1
+      ],
+      [
+        1379.4
+      ],
+      [
+        1363.2
+      ],
+      [
+        1347.5
+      ],
+      [
+        1342.4
+      ]
+    ]
+  ],
+  "comments": "Samples of blue Eq. 8 constant Cp and emissivity calculation; not observations.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  }
+}

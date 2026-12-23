@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1790 (PDF 5), Fig. 7 and §4.4",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1790 (PDF 5), Fig. 7 and §4.4",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons."
+  },
+  "output": "THERMAL_EVENTS_C",
+  "units": "degC",
+  "phases": [
+    "BCC_A2"
+  ],
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "T": [
+      1363.15,
+      1318.15,
+      1333.15,
+      1106.15,
+      1103.15
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        1090
+      ],
+      [
+        1045
+      ],
+      [
+        1060
+      ],
+      [
+        833
+      ],
+      [
+        830
+      ]
+    ]
+  ],
+  "comments": "BCC as participating phase only. Delta to gamma slope bounds and approximate kink, gamma to alpha label and approximate prose value.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1,
+      3
+    ]
+  }
+}

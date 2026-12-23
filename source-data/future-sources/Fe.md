@@ -1,7 +1,20 @@
 # Fe — source checklist
 
 - [x] [Jeon et al. (2016)](../Jeon2016.md) — ESL, enabled unary volumes only; ratios, dependent Cp/emissivity, expansion, kinetic transitions and comparisons disabled. See [C–Fe](C-Fe.md), [C–Fe–Mn](C-Fe-Mn.md).
-- [ ] [Lee, Jeon & Kang (2013)](https://doi.org/10.1021/cg4001889) — Jeon [17], primary Fe ESL; check shared cycles, latent heat, hypercooling extrapolation and emissivity before pooling.
+- [x] [Lee, Jeon & Kang (2013)](../Lee2013-Fe.md) — Jeon [17], disabled ESL arrests, radiative ratios, cooling, averaged density and nucleation estimates. Need cycle IDs and original density points before pooling.
+- [ ] [Wilthan et al. (2004)](https://doi.org/10.1007/s10765-004-5756-7) — Lee [32], primary DSC/pulse H and resistivity; verify the 42.8 liquid Cp and shared pulse runs. Also [Ni](Ni.md), [Pt](Pt.md).
+- [ ] [Schenk et al. (2002)](https://doi.org/10.1103/PhysRevLett.89.075507) — Lee [43], primary scattering; check Fe temperatures and dependence of local order on structural analysis.
+- [ ] [Lee et al. (2011)](https://doi.org/10.1007/s11663-011-9490-9) — Lee [38], verify pure Fe sessile drop endpoint vs [Fe–Mn](Fe-Mn.md) extrapolation.
+- [ ] [Turnbull (1950)](https://doi.org/10.1063/1.1699435) — Lee [1], trace original undercooling and fusion inputs to interfacial estimates.
+- [ ] [Sun et al. (2004)](https://doi.org/10.1103/PhysRevB.69.174103) — Lee [8], MD, verify 0.221 orientation averaging and BCC vs FCC.
+- [ ] [Watanabe et al. (2010)](https://doi.org/10.2355/isijinternational.50.1158) — Lee [9], simulated BCC interface properties, check potential and temperature scale.
+- [ ] Kelton, *Solid State Physics* 45 (1991), 75 — Lee [12], review; trace 420 K and Table 2 to primary work.
+- [ ] [Vinet et al. (2002)](https://doi.org/10.1006/jcis.2002.8627) — Lee [13], compilation; check 487 K and fusion basis against Kelton.
+- [ ] [Rulison & Rhim (1994)](https://doi.org/10.1063/1.1145087) — Lee [20], method source; check separation of Cp and hemispherical emissivity.
+- [ ] [Mondal & Murty (2006)](https://doi.org/10.1016/j.jnoncrysol.2006.09.003) — Lee [39], modeled nucleation; check Fe undercooling inputs.
+- [ ] [Lu et al. (2006)](https://doi.org/10.1016/j.colsurfa.2005.12.015) — Lee [40], elemental interface estimates; verify normalization.
+- [ ] [Jiang & Lu (2008)](https://doi.org/10.1016/j.surfrep.2008.07.001) — Lee [41], size dependence review; check reuse of [40].
+- [ ] [Mondal et al. (2009)](https://doi.org/10.1016/j.actamat.2009.03.051) — Lee [42], interface modeling; check temperature and reuse of [39].
 - [ ] [Kang et al. (2014)](https://doi.org/10.1021/cg401597p) — Jeon [14], transition metal ESL; verify Fe coverage and overlap with [17].
 - [ ] [Ward (1956)](https://doi.org/10.1088/0370-1301/69/3/308) — Jeon [25], primary spectral emissivity vs wavelength and T; distinguish total hemispherical values. See [Co](Co.md), [Ni](Ni.md).
 - [ ] Adachi, Morita, Kitaura & Demukai, *Technol. Rep. Osaka Univ.* **20** (1970), 67 — Jeon [31], check liquid density and relation to other 1970/71 reports.

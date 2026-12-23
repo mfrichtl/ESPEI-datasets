@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1789 (PDF 4), §4.3",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1789 (PDF 4), §4.3",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons."
+  },
+  "output": "CP_REPLOT",
+  "units": "J/(mol Fe K)",
+  "phases": [
+    "LIQUID"
+  ],
+  "components": [
+    "FE"
+  ],
+  "conditions": {
+    "T": [
+      1811.15
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        42.58
+      ]
+    ]
+  ],
+  "comments": "Secondary quotation [29] at Lee melting index, conflicts with Barth Table 1. Do not replace original.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  }
+}

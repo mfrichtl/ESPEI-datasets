@@ -1,5 +1,7 @@
 # Zr — source checklist
 
+- [ ] [Klein et al. (2009)](https://doi.org/10.1103/PhysRevB.80.212202) — [Lee](../Lee2013-Fe.md) [14], check Zr nucleation data vs inferred homogeneous limit.
+
 - [ ] [Yoo et al. (2015)](https://doi.org/10.1088/0026-1394/52/5/677) — [Jeon](../Jeon2016.md) [23], ESL density and uncertainty; verify Zr calibration and overlap with prior runs.
 
 - [ ] [Hood–Schultz–Carpenter (1976)](https://doi.org/10.1103/PhysRevB.14.1503) — [Matter ref. 22](../Matter1979-positron-angular-correlation.md#citation-and-overlap-audit), primary positron series. Check the Zr phase and expansion baseline, distinct from [Ti](Ti.md) and [Ti–Zr](Ti-Zr.md).

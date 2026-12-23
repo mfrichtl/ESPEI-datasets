@@ -1,0 +1,78 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1790 (PDF 5), Table 2",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1790 (PDF 5), Table 2",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons.",
+    "references_in_order": [
+      12,
+      13,
+      8,
+      39,
+      40,
+      41,
+      42
+    ]
+  },
+  "output": "INTERFACIAL_ENERGY_COMPARISON",
+  "units": "J/m2",
+  "phases": [
+    "LIQUID"
+  ],
+  "components": [
+    "FE"
+  ],
+  "conditions": {
+    "T": [
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        0.277
+      ],
+      [
+        0.269
+      ],
+      [
+        0.221
+      ],
+      [
+        0.205
+      ],
+      [
+        0.186
+      ],
+      [
+        0.241
+      ],
+      [
+        0.238
+      ]
+    ]
+  ],
+  "comments": "Secondary Fe crystal/liquid comparisons, not measurements. T index only, no common physical state.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1789 (PDF 4), Fig. 5i",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1789 (PDF 4), Fig. 5i",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons.",
+    "transcription": "source-data/Lee2013-Fe.csv",
+    "temperature_degC": [
+      1575.0,
+      1583.7,
+      1589.3,
+      1612.8,
+      1636.4
+    ]
+  },
+  "output": "CP_REPLOT",
+  "units": "J/(mol Fe K)",
+  "phases": [
+    "LIQUID"
+  ],
+  "components": [
+    "FE"
+  ],
+  "conditions": {
+    "T": [
+      1848.15,
+      1856.85,
+      1862.45,
+      1885.95,
+      1909.55
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        47.5
+      ],
+      [
+        45.2
+      ],
+      [
+        46.0
+      ],
+      [
+        43.0
+      ],
+      [
+        45.6
+      ]
+    ]
+  ],
+  "comments": "Sugie [33] secondary comparison, 99.9972% Fe. Excludes clipped edge; verify original.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  }
+}

@@ -45,6 +45,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Al–Cr–Fe](Al-Cr-Fe.md)
 - [Al–Cr–Ni](Al-Cr-Ni.md)
 - [Al–Cu](Al-Cu.md)
+- [Al–Cu–Co](Al-Cu-Co.md)
 - [Al–Cu–Fe](Al-Cu-Fe.md)
 - [Al–Cu–Li](Al-Cu-Li.md)
 - [Al–Cu–Mg](Al-Cu-Mg.md)

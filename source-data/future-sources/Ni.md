@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] [Wilthan et al. (2004)](https://doi.org/10.1007/s10765-004-5756-7) — [Lee](../Lee2013-Fe.md) [32], primary Ni DSC and pulse enthalpy/resistivity; check shared runs. See [Fe](Fe.md), [Pt](Pt.md).
+
 - [ ] [Ward (1956)](https://doi.org/10.1088/0370-1301/69/3/308) — [Jeon](../Jeon2016.md) [25], primary spectral emissivity; check wavelength and temperature.
 - [ ] [Yousuf et al. (1986)](https://doi.org/10.1103/PhysRevB.34.8086) — Jeon [44], check Ni pressure-resistivity data separately from the Fe replot.
 - [ ] [Yoo et al. (2015)](https://doi.org/10.1088/0026-1394/52/5/677) — Jeon [23], ESL density uncertainty; verify Ni calibration and overlap.

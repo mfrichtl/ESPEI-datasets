@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1788 (PDF 3), Fig. 2",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1788 (PDF 3), Fig. 2",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons."
+  },
+  "output": "THERMAL_EVENTS_C",
+  "units": "degC",
+  "phases": [
+    "BCC_A2"
+  ],
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "T": [
+      1213.15,
+      1666.15,
+      1811.15
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        940
+      ],
+      [
+        1393
+      ],
+      [
+        1538
+      ]
+    ]
+  ],
+  "comments": "BCC as participating phase only. Alpha to gamma, gamma to delta, melting.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1,
+      3
+    ]
+  }
+}

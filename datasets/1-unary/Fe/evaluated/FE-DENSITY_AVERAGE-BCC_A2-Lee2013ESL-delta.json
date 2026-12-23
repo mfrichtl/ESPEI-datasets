@@ -1,0 +1,122 @@
+{
+  "disabled": true,
+  "bibtex": "Lee2013JeonRef17",
+  "reference": "Lee et al. (2013), p. 1790 (PDF 5), Fig. 7",
+  "source": {
+    "doi": "10.1021/cg4001889",
+    "snapshot_sha256": "1c7d5ae4f6f96b282d9ad89aa335c258efc0b05e6ae727529eea83295e065c4e",
+    "audit": "source-data/Lee2013-Fe.md",
+    "locator": "p. 1790 (PDF 5), Fig. 7",
+    "pressure": "Typical ESL vacuum converted from 1e-7 Torr; index only for comparisons.",
+    "transcription": "source-data/Lee2013-Fe.csv",
+    "temperature_degC": [
+      1092.2,
+      1122.3,
+      1152.4,
+      1182.5,
+      1212.7,
+      1242.8,
+      1272.9,
+      1303.0,
+      1333.1,
+      1363.3,
+      1393.4,
+      1423.5,
+      1453.6,
+      1483.7,
+      1513.9
+    ]
+  },
+  "output": "DENSITY_AVERAGE",
+  "units": "g/cm3",
+  "phases": [
+    "BCC_A2"
+  ],
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "conditions": {
+    "T": [
+      1365.35,
+      1395.45,
+      1425.55,
+      1455.65,
+      1485.85,
+      1515.95,
+      1546.05,
+      1576.15,
+      1606.25,
+      1636.45,
+      1666.55,
+      1696.65,
+      1726.75,
+      1756.85,
+      1787.05
+    ],
+    "P": 1.3332236842105261e-05
+  },
+  "values": [
+    [
+      [
+        7.419
+      ],
+      [
+        7.416
+      ],
+      [
+        7.402
+      ],
+      [
+        7.389
+      ],
+      [
+        7.373
+      ],
+      [
+        7.359
+      ],
+      [
+        7.347
+      ],
+      [
+        7.34
+      ],
+      [
+        7.322
+      ],
+      [
+        7.304
+      ],
+      [
+        7.296
+      ],
+      [
+        7.28
+      ],
+      [
+        7.267
+      ],
+      [
+        7.25
+      ],
+      [
+        7.235
+      ]
+    ]
+  ],
+  "comments": "Third cooling cycle black average, sampled by phase label away from transformations. Red population not individually separable. Dependent curve, no VM weighting.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1,
+      3
+    ]
+  }
+}
