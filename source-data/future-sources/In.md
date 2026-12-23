@@ -17,3 +17,9 @@
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — calorimetric vacancy model archived disabled.
 - [x] [Kramer–Nölting (1972)](../KramerNoelting1972-calorimetry.md) — Kraftmakher [69]. Figure 3 gives 44 enabled solid In \(C_p\) markers; Table 1 reductions disabled. See [Al](Al.md) for the other metals and apparatus/review leads.
 - [ ] [Eckert–Drickamer (1952)](https://doi.org/10.1063/1.1700156) — Kramer–Nölting Table 1 [7], primary indium diffusion near melting. Resolve solid/liquid branches and rates separately from the quoted activation energy.
+
+## Liquid ultrasound and compressibility
+
+- [x] [Tsu (1985)](../Tsu1985.md) Table 3 — disabled liquid In melting compressibility comparison, no numeric temperature.
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of In; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for In behind the model comparison; title and pages missing.

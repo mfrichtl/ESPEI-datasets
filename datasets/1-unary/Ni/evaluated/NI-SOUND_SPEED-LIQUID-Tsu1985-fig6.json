@@ -1,0 +1,70 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SOUND_SPEED",
+  "units": "m/s",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1767,
+      1816,
+      1877
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4022
+      ],
+      [
+        4004
+      ],
+      [
+        3984
+      ]
+    ]
+  ],
+  "reference": "Tsu, Takano and Shiraishi (1985), Fig. 6, p. 5 (PDF same)",
+  "bibtex": "Tsu1985Ultrasound",
+  "comments": "Primary open circles, pulse transmission under flowing Ar. Unsupported ESPEI observable. Maximum stated measurement error excludes digitization.",
+  "source": {
+    "url": "https://hdl.handle.net/10097/32871",
+    "snapshot_sha256": "0e8f9f9275bf40a606e766be6c510060596b333117be4483ce5cb625c3800376",
+    "audit": "source-data/Tsu1985.md",
+    "pressure": "Unreported; nominal indexing pressure only.",
+    "frequency_MHz": 10,
+    "maximum_error_percent": 1,
+    "calibration": [
+      790,
+      1833,
+      1700,
+      2000,
+      1492,
+      2180,
+      4100,
+      3900
+    ],
+    "xy_px": [
+      [
+        1022,
+        1760
+      ],
+      [
+        1195,
+        1822
+      ],
+      [
+        1407,
+        1892
+      ]
+    ]
+  }
+}

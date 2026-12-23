@@ -1,6 +1,6 @@
 # Ni — source checklist
 
-- [ ] Tsu, Takano & Shiraishi, *Bull. Res. Inst. Miner. Dressing Metall. Tohoku Univ.* **41**, 1–8 (1985) — [Anderson](../Anderson1994-Fe.md) p. 4284 primary liquid ultrasound lead, also [Fe](Fe.md) and [Co](Co.md).
+- [x] [Tsu (1985)](../Tsu1985.md) — Anderson lead; archived primary 10 MHz points and dependent fits/compressibilities (disabled), [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).
 
 - [x] [Saitō et al. (1969)](../Saito1969.md) — Fig. 8 VM enabled by method. 99.95% denotes Co + Ni.
 - [x] [Saito & Sakuma (1967)](../SaitoSakuma1967.md) — Saitō [21], disabled shared density, fusion and critical estimates. Verify inconsistent Table 2 volume change.
@@ -145,3 +145,11 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [383](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=399); magnetic [396](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=412) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
+
+## Liquid ultrasound and compressibility
+
+- [ ] Sakarov, Kaz & Okorokov, Metally 4 (1977) 62 — [Tsu (1985)](../Tsu1985.md) [13], Fig. 6 primary ultrasound; verify spelling and alumina coupling.
+- [ ] Watanabe (1971), Trans. JIM 12, 17 — [Tsu (1985)](../Tsu1985.md) [14]; check Ni density attribution against [Co–Fe](Co-Fe.md) and p. 337.
+- [ ] Elliott & Gleiser, Thermochemistry for Steelmaking I (1960) — [Tsu (1985)](../Tsu1985.md) [15], check evaluated liquid Cp behind Eq. 3 and reuse.
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Ni; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Ni behind the model comparison; title and pages missing.

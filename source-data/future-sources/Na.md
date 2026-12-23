@@ -17,3 +17,9 @@
 - [ ] [Carpenter (1963)](https://doi.org/10.1063/1.1698851) and [Martin (1967)](https://doi.org/10.1103/PhysRev.154.571) — Kraftmakher [39,165], alternative primary calorimetric lineages. Establish the original Cp values and background subtractions; see [K](K.md) for Carpenter's companion case.
 - [ ] [Feder–Charbnau (1966)](https://doi.org/10.1103/PhysRev.149.464) — Kraftmakher [186], primary differential dilatometry. Check thermal expansion, sealed cell and the temperature scale independently of the calorimetry.
 - [ ] [Simmons (1994)](https://doi.org/10.1016/0022-3697(94)90109-0) — Kraftmakher [201], secondary differential-dilatometry guide. Crosswalk Feder's Na series and the earlier work for FCC and other metals.
+
+## Liquid ultrasound and compressibility
+
+- [x] [Tsu (1985)](../Tsu1985.md) Table 3 — disabled liquid Na melting compressibility comparison, no numeric temperature.
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Na; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Na behind the model comparison; title and pages missing.

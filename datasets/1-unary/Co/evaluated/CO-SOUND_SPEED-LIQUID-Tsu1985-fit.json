@@ -1,0 +1,39 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SOUND_SPEED",
+  "units": "m/s",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1765
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4033
+      ]
+    ]
+  ],
+  "reference": "Tsu, Takano and Shiraishi (1985), Tables 1\u20132, pp. 5\u20136 (PDF same)",
+  "bibtex": "Tsu1985Ultrasound",
+  "comments": "Least-squares speed at melting; not another observation. Printed plus/minus has unspecified statistical meaning.",
+  "source": {
+    "url": "https://hdl.handle.net/10097/32871",
+    "snapshot_sha256": "0e8f9f9275bf40a606e766be6c510060596b333117be4483ce5cb625c3800376",
+    "audit": "source-data/Tsu1985.md",
+    "pressure": "Unreported; nominal indexing pressure only.",
+    "plus_minus_m_s": 20,
+    "dC_dT_m_s_K": -0.5325,
+    "frequency_MHz": 10
+  }
+}

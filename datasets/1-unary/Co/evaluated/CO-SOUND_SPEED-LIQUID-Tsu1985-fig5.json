@@ -1,0 +1,230 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SOUND_SPEED",
+  "units": "m/s",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1777,
+      1825,
+      1875,
+      1922
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4008
+      ],
+      [
+        4005
+      ],
+      [
+        3969
+      ],
+      [
+        3946
+      ]
+    ]
+  ],
+  "reference": "Tsu, Takano and Shiraishi (1985), Fig. 5, p. 5 (PDF same)",
+  "bibtex": "Tsu1985Ultrasound",
+  "comments": "Primary open circles, pulse transmission under flowing Ar. Unsupported ESPEI observable. Maximum stated measurement error excludes digitization.",
+  "source": {
+    "url": "https://hdl.handle.net/10097/32871",
+    "snapshot_sha256": "0e8f9f9275bf40a606e766be6c510060596b333117be4483ce5cb625c3800376",
+    "audit": "source-data/Tsu1985.md",
+    "pressure": "Unreported; nominal indexing pressure only.",
+    "frequency_MHz": 10,
+    "maximum_error_percent": 1,
+    "calibration": [
+      790,
+      1833,
+      1700,
+      2000,
+      453,
+      1138,
+      4100,
+      3900
+    ],
+    "xy_px": [
+      [
+        1059,
+        768
+      ],
+      [
+        1225,
+        777
+      ],
+      [
+        1399,
+        903
+      ],
+      [
+        1563,
+        982
+      ]
+    ],
+    "fig3_1780_K_transit_example": {
+      "10_MHz": {
+        "xy_px": [
+          [
+            93,
+            977
+          ],
+          [
+            160,
+            880
+          ],
+          [
+            227,
+            782
+          ],
+          [
+            291,
+            680
+          ],
+          [
+            359,
+            584
+          ],
+          [
+            427,
+            485
+          ],
+          [
+            493,
+            383
+          ],
+          [
+            559,
+            285
+          ],
+          [
+            625,
+            189
+          ],
+          [
+            692,
+            90
+          ]
+        ],
+        "delay_us": [
+          0.55,
+          1.05,
+          1.55,
+          2.02,
+          2.53,
+          3.04,
+          3.53,
+          4.02,
+          4.52,
+          5.02
+        ],
+        "distance_mm": [
+          2.1,
+          4.0,
+          6.0,
+          8.1,
+          10.0,
+          12.0,
+          14.1,
+          16.1,
+          18.0,
+          20.0
+        ]
+      },
+      "30_MHz": {
+        "xy_px": [
+          [
+            170,
+            878
+          ],
+          [
+            303,
+            680
+          ],
+          [
+            570,
+            285
+          ],
+          [
+            639,
+            181
+          ]
+        ],
+        "delay_us": [
+          1.12,
+          2.11,
+          4.11,
+          4.62
+        ],
+        "distance_mm": [
+          4.1,
+          8.1,
+          16.1,
+          18.2
+        ]
+      },
+      "50_MHz": {
+        "xy_px": [
+          [
+            85,
+            977
+          ],
+          [
+            149,
+            882
+          ],
+          [
+            214,
+            781
+          ],
+          [
+            282,
+            680
+          ],
+          [
+            412,
+            482
+          ],
+          [
+            551,
+            286
+          ],
+          [
+            677,
+            93
+          ]
+        ],
+        "delay_us": [
+          0.48,
+          0.96,
+          1.45,
+          1.95,
+          2.92,
+          3.96,
+          4.9
+        ],
+        "distance_mm": [
+          2.1,
+          4.0,
+          6.0,
+          8.1,
+          12.1,
+          16.1,
+          20.0
+        ]
+      }
+    }
+  }
+}

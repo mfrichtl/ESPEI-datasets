@@ -11,3 +11,9 @@
 - [ ] Holborn–Day (1900), *Ann. Phys.* IV **2**, p. 545 — [Ruer–Goerens pp. 163–164](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary source for their adopted 630.6 °C Sb fixed point. Check original scale/purity; see also [Cu](Cu.md).
 - [ ] Day–Sosman (1910), *Am. J. Sci.* **29**, p. 93 — same footnote; verify the primary determination of 629.2 ± 0.5 °C and its thermometric scale.
 - [ ] Day–Sosman (1912), *Am. J. Sci.* **33**, p. 517 — same footnote; check why the later Sb value is 630.0 °C and whether it shares the earlier runs.
+
+## Liquid ultrasound and compressibility
+
+- [x] [Tsu (1985)](../Tsu1985.md) Table 3 — disabled liquid Sb melting compressibility comparison, no numeric temperature.
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Sb; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Sb behind the model comparison; title and pages missing.

@@ -63,3 +63,10 @@
 - [ ] R.O. Simmons, R.W. Balluffi, Phys. Rev. 119 (1960) 600. — Lu atmospheric [27], Fig. 2. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 2. Source guide or evaluated comparison; trace reused inputs.
 - [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 2. Source guide or evaluated comparison; trace reused inputs.
+
+## Liquid ultrasound and compressibility
+
+- [x] [Tsu (1985)](../Tsu1985.md) Table 3 — disabled liquid Ag melting compressibility comparison, no numeric temperature.
+- [ ] [Tsu et al.](https://doi.org/10.2320/matertrans1960.23.1) — [Tsu (1985)](../Tsu1985.md) [8], recover primary ultrasound behind starred comparison; also [Bi](Bi.md), [Al](Al.md), [Cu](Cu.md).
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Ag; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Ag behind the model comparison; title and pages missing.

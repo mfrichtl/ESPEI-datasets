@@ -309,3 +309,10 @@ determinations remain priorities.
 ## COST 507
 
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [371](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=387) — Archived assessed functions for comparison only.
+
+## Liquid ultrasound and compressibility
+
+- [x] [Tsu (1985)](../Tsu1985.md) Table 3 — disabled liquid Al melting compressibility comparison, no numeric temperature.
+- [ ] [Tsu et al.](https://doi.org/10.2320/matertrans1960.23.1) — [Tsu (1985)](../Tsu1985.md) [8], recover primary ultrasound behind starred comparison; also [Bi](Bi.md), [Ag](Ag.md), [Cu](Cu.md).
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Al; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Al behind the model comparison; title and pages missing.

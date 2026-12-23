@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "components": [
+    "AG"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ISOTHERMAL_COMPRESSIBILITY",
+  "units": "1/Pa",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1
+    ],
+    "X_AG": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.46e-11
+      ]
+    ]
+  ],
+  "reference": "Tsu, Takano and Shiraishi (1985), Table 3, p. 7 (PDF 7)",
+  "bibtex": "Tsu1985Ultrasound",
+  "comments": "Prior comparison; T=1 is an index only, numerical melting temperature not given. Model columns are predictions, not observations.",
+  "source": {
+    "url": "https://hdl.handle.net/10097/32871",
+    "snapshot_sha256": "0e8f9f9275bf40a606e766be6c510060596b333117be4483ce5cb625c3800376",
+    "audit": "source-data/Tsu1985.md",
+    "pressure": "Unreported; nominal indexing pressure only.",
+    "state": "liquid at melting",
+    "raw_file": "source-data/Tsu1985-table3.csv",
+    "printed_row": {
+      "metal": "Ag*",
+      "Z": "1",
+      "atomic_number": "47",
+      "solid": "fcc",
+      "beta_exp": "1.46",
+      "beta_PY": "2.87",
+      "beta_A": "3.42",
+      "PY_over_exp": "2.0",
+      "A_over_exp": "2.4",
+      "gamma_m": "0.45"
+    },
+    "beta_scale_Pa_inverse": 1e-11,
+    "model_PY_Pa_inverse": 2.87e-11,
+    "model_Ascarelli_Pa_inverse": 3.42e-11
+  }
+}

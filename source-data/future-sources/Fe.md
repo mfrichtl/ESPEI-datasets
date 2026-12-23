@@ -1,7 +1,7 @@
 # Fe — source checklist
 
 - [x] [Anderson & Ahrens (1994)](../Anderson1994-Fe.md) — secondary liquid Fe EOS, Tables 1–4, Appendix C and resolved Fig. 1–2 subset. Held, not new measurements. Includes Hixson reductions.
-- [ ] Tsu, Takano & Shiraishi, *Bull. Res. Inst. Miner. Dressing Metall. Tohoku Univ.* **41**, 1–8 (1985) — Anderson Fig. 2, primary liquid ultrasound in Fe, [Co](Co.md) and [Ni](Ni.md); recover merged circles and uncertainties.
+- [x] [Tsu (1985)](../Tsu1985.md) — Anderson lead; archived primary 10 MHz points and dependent fits/compressibilities (disabled), [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).
 - [ ] Basin, Kolotov & Stankus, *High Temp. High Press.* **11**, 465–470 (1979) — Anderson p. 4273, density and expansion of Fe and alloys, trace Lucas dependence.
 - [ ] Ivakhnenko & Kashin (1976), *Zakonomernosti Vzaimodeistviya Zhidkogo Metalla s Gazami i Shlakami*, 135–142 — Anderson p. 4273 alternate primary density lead.
 - [ ] Kéita, Morita & Steinemann (1982), Sendai, *Cohesive properties of liquid transition metals* — Anderson p. 4274, verify melting sound and derivative.
@@ -462,3 +462,9 @@
 ## COST 507
 
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [376](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=392); magnetic [395](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=411) — Archived assessed functions for comparison only. No C–Fe binary chapter.
+
+## Liquid ultrasound and compressibility
+
+- [ ] Elliott & Gleiser, Thermochemistry for Steelmaking I (1960) — [Tsu (1985)](../Tsu1985.md) [15], check evaluated liquid Cp behind Eq. 3 and reuse.
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Fe; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Fe behind the model comparison; title and pages missing.

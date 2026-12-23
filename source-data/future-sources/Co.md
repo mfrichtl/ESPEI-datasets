@@ -1,6 +1,6 @@
 # Co — source checklist
 
-- [ ] Tsu, Takano & Shiraishi, *Bull. Res. Inst. Miner. Dressing Metall. Tohoku Univ.* **41**, 1–8 (1985) — [Anderson](../Anderson1994-Fe.md) p. 4284 primary liquid ultrasound lead, also [Fe](Fe.md) and [Ni](Ni.md).
+- [x] [Tsu (1985)](../Tsu1985.md) — Anderson lead; archived primary 10 MHz points and dependent fits/compressibilities (disabled), [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).
 - [ ] Drotning, *High Temp. High Press.* **13**, 441–458 (1981) — Anderson p. 4283, primary liquid expansion; unavailable, also [Fe](Fe.md), [Ni](Ni.md), [Cu](Cu.md).
 
 - [x] [Saitō et al. (1969)](../Saito1969.md) — levitation and maximum bubble pressure VM enabled separately, Fig. 8.
@@ -78,3 +78,10 @@
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 6–7. Source guide or evaluated comparison; trace reused inputs.
 - [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 6–7. Source guide or evaluated comparison; trace reused inputs.
 - [ ] C.Y. Ho, Properties of Selected Ferrous Alloying Elements, Hemisphere Publishing Corporation, New York, Washington, Philadelphia, London, 1989. — Lu atmospheric [12], Fig. 6–7. Source guide or evaluated comparison; trace reused inputs.
+
+## Liquid ultrasound and compressibility
+
+- [ ] Bek & Steeb, Phys. Chem. Liq. 6 (1977) 113 — [Tsu (1985)](../Tsu1985.md) [12], Fig. 5 primary ultrasound; verify coating and 1% difference.
+- [ ] Elliott & Gleiser, Thermochemistry for Steelmaking I (1960) — [Tsu (1985)](../Tsu1985.md) [15], check evaluated liquid Cp behind Eq. 3 and reuse.
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Co; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Co behind the model comparison; title and pages missing.

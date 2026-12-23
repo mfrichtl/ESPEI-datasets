@@ -40,3 +40,10 @@
 - [x] [Kramer–Nölting (1972)](../KramerNoelting1972-calorimetry.md) — Kraftmakher [69]. Figure 4 gives 72 enabled FCC Pb \(C_p\) markers; Table 1 reductions disabled. See [Al](Al.md) for the other metals and apparatus/review leads.
 - [ ] [Nachtrieb–Handler (1955)](https://doi.org/10.1063/1.1742387) and [Frenzel (1966)](https://doi.org/10.1524/zpch.1966.51.1_2.067) — Kramer–Nölting Table 1 [9] is printed as two Pb self-diffusion citations. Recover unirradiated data separately from irradiation effects and the quoted energy range.
 - [ ] [Feder–Nowick (1967)](https://doi.org/10.1080/14786436708220928) — Kraftmakher [210], primary Pb differential dilatometry; check lineage against their 1958 [44] result, which also covers Al and not necessarily the same specimen.
+
+## Liquid ultrasound and compressibility
+
+- [x] [Tsu (1985)](../Tsu1985.md) Table 3 — disabled liquid Pb melting compressibility comparison, no numeric temperature.
+- [ ] [Tsu et al.](https://doi.org/10.2320/jinstmet1952.43.5_439) — [Tsu (1985)](../Tsu1985.md) [7], recover primary ultrasound behind starred comparison; also [Sn](Sn.md), [Zn](Zn.md).
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Pb; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Pb behind the model comparison; title and pages missing.

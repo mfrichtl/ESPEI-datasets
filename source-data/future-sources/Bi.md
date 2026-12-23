@@ -10,3 +10,10 @@
 
 - [ ] [Perepezko–Paik (1984)](https://doi.org/10.1016/0022-3093%2884%2990538-6) — [Barth](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [15], primary droplet-emulsion DSC lead. Recover Bi liquid–crystal \(C_p\) differences, the solid baseline and the undercooling range before using Barth's summary of the increase. See [Hg](Hg.md), [In](In.md) and [Sn](Sn.md) for the other series.
 - [ ] [Matsuno (1977)](https://doi.org/10.1143/JPSJ.42.1675) — [Kraftmakher](../Kraftmakher1998-vacancies.md#secondary-tables-and-shared-evidence) [206], primary Bi differential dilatometry behind Table 6. Recover directions, temperature scale and reduction for the anisotropic crystal before assigning a vacancy fraction.
+
+## Liquid ultrasound and compressibility
+
+- [x] [Tsu (1985)](../Tsu1985.md) Table 3 — disabled liquid Bi melting compressibility comparison, no numeric temperature.
+- [ ] [Tsu et al.](https://doi.org/10.2320/matertrans1960.23.1) — [Tsu (1985)](../Tsu1985.md) [8], recover primary ultrasound behind starred comparison; also [Al](Al.md), [Ag](Ag.md), [Cu](Cu.md).
+- [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Bi; check overlap with Table 3.
+- [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Bi behind the model comparison; title and pages missing.
