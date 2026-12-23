@@ -1,0 +1,146 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "output": "DENSITY_REPLOT",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1800.0,
+      1820.0,
+      1845.0,
+      1870.0,
+      1895.0,
+      1920.0,
+      1945.0,
+      1970.0,
+      1995.0,
+      2020.0,
+      2045.0,
+      2070.0,
+      2095.0,
+      2120.0,
+      2145.0,
+      2170.0,
+      2195.0,
+      2220.0,
+      2245.0,
+      2270.0,
+      2295.0,
+      2320.0,
+      2345.0,
+      2370.0,
+      2395.0,
+      2420.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.035
+      ],
+      [
+        7.018
+      ],
+      [
+        6.996
+      ],
+      [
+        6.974
+      ],
+      [
+        6.954
+      ],
+      [
+        6.932
+      ],
+      [
+        6.911
+      ],
+      [
+        6.89
+      ],
+      [
+        6.868
+      ],
+      [
+        6.847
+      ],
+      [
+        6.826
+      ],
+      [
+        6.804
+      ],
+      [
+        6.783
+      ],
+      [
+        6.762
+      ],
+      [
+        6.74
+      ],
+      [
+        6.719
+      ],
+      [
+        6.698
+      ],
+      [
+        6.676
+      ],
+      [
+        6.655
+      ],
+      [
+        6.634
+      ],
+      [
+        6.612
+      ],
+      [
+        6.591
+      ],
+      [
+        6.57
+      ],
+      [
+        6.548
+      ],
+      [
+        6.527
+      ],
+      [
+        6.506
+      ]
+    ]
+  ],
+  "units": "g/cm3",
+  "source": {
+    "doi": "10.1023/A:1019888119614",
+    "snapshot_sha256": "7b6c53dc2d980e9ae0fe195965ecd8de88b0d3682f38c94b549376c0f00a2504",
+    "audit": "source-data/Wille2002-Fe.md",
+    "locator": "p. 1204 (PDF 8), Fig. 7",
+    "pressure": "Unreported. Nominal 101325 Pa for indexing only; no correction. Replots need original conditions.",
+    "transcription": "source-data/Wille2002-Fe.csv"
+  },
+  "reference": "Wille et al. (2002), p. 1204 (PDF 8), Fig. 7",
+  "bibtex": "Wille2002JeonRef13",
+  "comments": "Secondary replot [17], graphical markers not necessarily observations. Check original pressure, reduction and provenance."
+}

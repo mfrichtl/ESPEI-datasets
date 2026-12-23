@@ -1,0 +1,70 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "output": "SURFACE_TENSION_REPLOT",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1745.0,
+      1770.0,
+      1795.0,
+      1820.0,
+      1845.0,
+      1870.0,
+      1895.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1885.0
+      ],
+      [
+        1879.0
+      ],
+      [
+        1872.0
+      ],
+      [
+        1866.0
+      ],
+      [
+        1859.0
+      ],
+      [
+        1853.0
+      ],
+      [
+        1846.0
+      ]
+    ]
+  ],
+  "units": "mN/m",
+  "source": {
+    "doi": "10.1023/A:1019888119614",
+    "snapshot_sha256": "7b6c53dc2d980e9ae0fe195965ecd8de88b0d3682f38c94b549376c0f00a2504",
+    "audit": "source-data/Wille2002-Fe.md",
+    "locator": "p. 1204 (PDF 8), Fig. 6",
+    "pressure": "Unreported. Nominal 101325 Pa for indexing only; no correction. Replots need original conditions.",
+    "transcription": "source-data/Wille2002-Fe.csv"
+  },
+  "reference": "Wille et al. (2002), p. 1204 (PDF 8), Fig. 6",
+  "bibtex": "Wille2002JeonRef13",
+  "comments": "Secondary replot [2], graphical markers not necessarily observations. Check original pressure, reduction and provenance."
+}

@@ -1,5 +1,10 @@
 # Ni — source checklist
 
+- [ ] [Seyhan & Egry (1999)](https://doi.org/10.1023/A:1022638400507) — [Wille](../Wille2002-Fe.md) [2], primary Ni surface tension, check [Ni–O](Ni-O.md) effects and [Fe–Ni](Fe-Ni.md).
+- [ ] [Lee et al. (1993)](https://doi.org/10.1002/srin.199301007) — Wille [5], primary oscillations, verify Ni endpoint vs [Fe–Ni](Fe-Ni.md).
+- [ ] [Millot et al. (2002)](https://doi.org/10.1111/j.1151-2916.2002.tb00064.x) — Wille [11], primary Ni and split-mode analysis; verify reuse and method in [Fe](Fe.md).
+- [ ] [Krishnan et al. (1997)](https://doi.org/10.1103/PhysRevB.55.8201) — Wille [13], primary liquid Ni optical properties, also [Fe](Fe.md).
+
 - [ ] [Wilthan et al. (2004)](https://doi.org/10.1007/s10765-004-5756-7) — [Lee](../Lee2013-Fe.md) [32], primary Ni DSC and pulse enthalpy/resistivity; check shared runs. See [Fe](Fe.md), [Pt](Pt.md).
 
 - [ ] [Ward (1956)](https://doi.org/10.1088/0370-1301/69/3/308) — [Jeon](../Jeon2016.md) [25], primary spectral emissivity; check wavelength and temperature.

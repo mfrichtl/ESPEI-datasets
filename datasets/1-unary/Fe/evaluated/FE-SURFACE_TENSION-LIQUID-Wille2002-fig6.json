@@ -1,0 +1,114 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "output": "SURFACE_TENSION",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1735.0,
+      1760.0,
+      1815.0,
+      1820.0,
+      1890.0,
+      1960.0,
+      1965.0,
+      1980.0,
+      2045.0,
+      2120.0,
+      2160.0,
+      2180.0,
+      2205.0,
+      2275.0,
+      2310.0,
+      2320.0,
+      2395.0,
+      2495.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1898.0
+      ],
+      [
+        1887.0
+      ],
+      [
+        1898.0
+      ],
+      [
+        1882.0
+      ],
+      [
+        1874.0
+      ],
+      [
+        1859.0
+      ],
+      [
+        1836.0
+      ],
+      [
+        1811.0
+      ],
+      [
+        1839.0
+      ],
+      [
+        1813.0
+      ],
+      [
+        1796.0
+      ],
+      [
+        1791.0
+      ],
+      [
+        1780.0
+      ],
+      [
+        1758.0
+      ],
+      [
+        1760.0
+      ],
+      [
+        1734.0
+      ],
+      [
+        1705.0
+      ],
+      [
+        1681.0
+      ]
+    ]
+  ],
+  "units": "mN/m",
+  "source": {
+    "doi": "10.1023/A:1019888119614",
+    "snapshot_sha256": "7b6c53dc2d980e9ae0fe195965ecd8de88b0d3682f38c94b549376c0f00a2504",
+    "audit": "source-data/Wille2002-Fe.md",
+    "locator": "p. 1204 (PDF 8), Fig. 6",
+    "pressure": "Unreported. Nominal 101325 Pa for indexing only; no correction. Replots need original conditions.",
+    "transcription": "source-data/Wille2002-Fe.csv"
+  },
+  "reference": "Wille et al. (2002), p. 1204 (PDF 8), Fig. 6",
+  "bibtex": "Wille2002JeonRef13",
+  "comments": "Oscillating drops, Eq. 5; stated precision 2%, not individual uncertainties. Unsupported observable."
+}

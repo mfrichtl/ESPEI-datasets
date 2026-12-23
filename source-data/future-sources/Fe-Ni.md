@@ -1,5 +1,8 @@
 # Fe–Ni — source checklist
 
+- [ ] [Seyhan & Egry (1999)](https://doi.org/10.1023/A:1022638400507) — [Wille](../Wille2002-Fe.md) [2], verify binary compositions vs separate oxygen tests on [Fe](Fe.md) and [Ni](Ni.md).
+- [ ] [Lee et al. (1993)](https://doi.org/10.1002/srin.199301007) — Wille [5], primary oscillating-drop series; identify unary reuse.
+
 - [ ] Dzhemilev et al., Zh. Fiz. Khim. 1, 47 (1967) — [Saitō](../Saito1969.md) [12], check sessile drops vs [Co–Fe](Co-Fe.md).
 - [ ] [Benedicks et al. (1930)](https://doi.org/10.1002/srin.193001110) — Saitō [15], manometric densities and [Ni](Ni.md) reference.
 - [ ] El-Chasan et al., Izv. Akad. Nauk SSSR Met. 3, 19 (1966) — Saitō [20], verify volumetric density.

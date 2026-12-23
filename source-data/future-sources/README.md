@@ -289,6 +289,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Nb–Zr](Nb-Zr.md)
 - [Nd](Nd.md)
 - [Ni (unary nickel)](Ni.md)
+- [Ni–O](Ni-O.md)
 - [Ni–Sb](Ni-Sb.md)
 - [Ni–Ti](Ni-Ti.md)
 - [Ni–Ti–Zr](Ni-Ti-Zr.md)

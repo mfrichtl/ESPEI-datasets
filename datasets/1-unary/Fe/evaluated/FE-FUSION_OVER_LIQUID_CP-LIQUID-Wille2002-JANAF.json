@@ -1,0 +1,61 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "output": "FUSION_OVER_LIQUID_CP",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1808
+    ]
+  },
+  "values": [
+    [
+      [
+        300
+      ]
+    ]
+  ],
+  "units": "K",
+  "source": {
+    "doi": "10.1023/A:1019888119614",
+    "snapshot_sha256": "7b6c53dc2d980e9ae0fe195965ecd8de88b0d3682f38c94b549376c0f00a2504",
+    "audit": "source-data/Wille2002-Fe.md",
+    "locator": "p. 1205 (PDF 9), §4",
+    "pressure": "Unreported. Nominal 101325 Pa for indexing only; no correction. Replots need original conditions.",
+    "fusion_cal_mol": 3300,
+    "fusion_plus_minus": 100,
+    "Cp_cal_mol_K": 11,
+    "Cp_plus_minus": 0.2,
+    "literature_ratio_range_K": [
+      231,
+      457
+    ],
+    "comparison": "ChaseEtAl1985JANAF"
+  },
+  "reference": "Wille et al. (2002), p. 1205 (PDF 9), §4",
+  "bibtex": "Wille2002JeonRef13",
+  "comments": "Secondary JANAF [26] ratio, not an observation. Index at Wille calibration; source values quoted by Wille.",
+  "uncertainty": [
+    [
+      [
+        14
+      ]
+    ]
+  ]
+}

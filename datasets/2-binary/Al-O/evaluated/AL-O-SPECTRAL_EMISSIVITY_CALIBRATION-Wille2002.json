@@ -1,0 +1,21 @@
+{
+  "disabled": true,
+  "components": ["AL", "O"],
+  "phases": [],
+  "conditions": {
+    "P": 101325,
+    "T": [2327],
+    "X_AL": [0.4]
+  },
+  "output": "SPECTRAL_EMISSIVITY_CALIBRATION",
+  "values": [[[0.92]]],
+  "units": "1",
+  "bibtex": "Wille2002JeonRef13",
+  "reference": "Wille et al. (2002), p. 1199 (PDF 3), §2.3, ref. 12",
+  "comments": "Adopted visible normal spectral emissivity of liquid Al2O3 seen through transparent solid during solidification. Calibration input, not a measured phase boundary or new optical measurement. P nominal, not reported.",
+  "source": {
+    "doi": "10.1023/A:1019888119614",
+    "snapshot_sha256": "7b6c53dc2d980e9ae0fe195965ecd8de88b0d3682f38c94b549376c0f00a2504",
+    "audit": "source-data/Wille2002-Fe.md"
+  }
+}

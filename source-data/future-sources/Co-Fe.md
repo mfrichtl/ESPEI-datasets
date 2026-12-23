@@ -1,5 +1,7 @@
 # Co–Fe — source checklist
 
+- [ ] [Eichel & Egry (1999)](https://doi.org/10.1515/ijmr-1999-900512) — [Wille](../Wille2002-Fe.md) [3], primary tensions vs segregation model; check [Fe](Fe.md) endpoint and [Co–Cu](Co-Cu.md).
+
 - [ ] Frohberg & Weber, Arch. Eisenhüttenw. 35, 877 (1964) — [Saitō](../Saito1969.md) Table 1 [7], verify alloy bubble series against [Fe](Fe.md) and [Co](Co.md).
 - [ ] Dzhemilev et al., Zh. Fiz. Khim. 1, 47 (1967) — Saitō [12], check sessile drops vs [Fe–Ni](Fe-Ni.md).
 - [ ] [Watanabe (1971)](https://doi.org/10.2320/matertrans1960.12.17) — Saitō [9] candidate, primary density and viscosity; check unary overlap.

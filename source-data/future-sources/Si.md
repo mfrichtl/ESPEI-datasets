@@ -1,5 +1,7 @@
 # Si — source checklist
 
+- [ ] [Rhim et al. (1997)](https://doi.org/10.1007/BF02575175) — [Wille](../Wille2002-Fe.md) [8], primary liquid Si ESL; separate measured from calibrated properties.
+
 - [ ] Olette (1957), *C. R. Acad. Sci.* **244**, 1033–1036 — [Woolley–Elliott](../WoolleyElliott1967-liquid-mixing.md) [14], primary liquid-Si enthalpy at 1413–1550 °C. Recover original atomic weights and heat datum; the Table IV reduction extrapolates to 1600 °C.
 - [ ] Körber–Oelsen (1936), *Mitt. Kaiser-Wilhelm-Inst. Eisenforsch.* **18**, 109–130, and Oelsen–Middel (1937), same journal **19**, starting p. 5 as cited — Woolley–Elliott [15–16], possible independent Si heat-content comparisons at 1600 °C. Verify overlap with [Fe–Si](Fe-Si.md) calorimetry and the [Al–Fe](Al-Fe.md) citation to the 1937 paper.
 

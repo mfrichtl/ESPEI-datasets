@@ -105,7 +105,8 @@ compilation, [14] Klein Zr metadata retrieval incomplete. [15–16]
 Jeon refs 19–20, [17–18] quasicrystal analogues. [19–22] levitation
 methods, [23] Jeon ref 21. [24–26] driving forces (Eq. 5 prints Sigh
 for Singh). [27] Smithells 8th ed. phase values, [28] Jeon ref 25.
-[29] `Barth_1993_Measure-enthalp-specifi`, [30] `Wille2002JeonRef13`,
+[29] `Barth_1993_Measure-enthalp-specifi`, [30] [Wille](Wille2002-Fe.md)
+(Lee's 306 K is a requotation of the heat-balance slope, not a second arrest series),
 [31] `Weast1984CRC64` original basis unresolved. [32] Wilthan;
 [33] `Sugie2011JeonRef40` (also indexed 10.1143/JJAP.50.11RD04).
 [34–35] conceptual only; Bernal metadata starts p. 27 vs printed 37.

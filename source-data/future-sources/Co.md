@@ -1,5 +1,7 @@
 # Co — source checklist
 
+- [ ] [Kaschnitz et al. (1997)](https://doi.org/10.1068/htec57) — [Wille](../Wille2002-Fe.md) [15], melting radiance; check pulse calibration vs [Fe](Fe.md).
+
 - [ ] [Ward (1956)](https://doi.org/10.1088/0370-1301/69/3/308) — [Jeon](../Jeon2016.md) [25], verify Co spectral emissivity range separately from Fe and Ni.
 
 - [x] [Tsu (1985)](../Tsu1985.md) — Anderson lead; archived primary 10 MHz points and dependent fits/compressibilities (disabled), [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).

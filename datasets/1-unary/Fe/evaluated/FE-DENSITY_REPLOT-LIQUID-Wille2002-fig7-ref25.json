@@ -1,0 +1,154 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "output": "DENSITY_REPLOT",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1820.0,
+      1845.0,
+      1870.0,
+      1895.0,
+      1920.0,
+      1945.0,
+      1970.0,
+      1995.0,
+      2020.0,
+      2045.0,
+      2070.0,
+      2095.0,
+      2120.0,
+      2145.0,
+      2170.0,
+      2195.0,
+      2220.0,
+      2245.0,
+      2270.0,
+      2295.0,
+      2320.0,
+      2345.0,
+      2370.0,
+      2395.0,
+      2420.0,
+      2445.0,
+      2470.0,
+      2500.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.002
+      ],
+      [
+        6.981
+      ],
+      [
+        6.96
+      ],
+      [
+        6.94
+      ],
+      [
+        6.918
+      ],
+      [
+        6.897
+      ],
+      [
+        6.877
+      ],
+      [
+        6.856
+      ],
+      [
+        6.835
+      ],
+      [
+        6.813
+      ],
+      [
+        6.793
+      ],
+      [
+        6.772
+      ],
+      [
+        6.751
+      ],
+      [
+        6.731
+      ],
+      [
+        6.709
+      ],
+      [
+        6.688
+      ],
+      [
+        6.668
+      ],
+      [
+        6.647
+      ],
+      [
+        6.626
+      ],
+      [
+        6.604
+      ],
+      [
+        6.584
+      ],
+      [
+        6.563
+      ],
+      [
+        6.542
+      ],
+      [
+        6.522
+      ],
+      [
+        6.5
+      ],
+      [
+        6.479
+      ],
+      [
+        6.459
+      ],
+      [
+        6.433
+      ]
+    ]
+  ],
+  "units": "g/cm3",
+  "source": {
+    "doi": "10.1023/A:1019888119614",
+    "snapshot_sha256": "7b6c53dc2d980e9ae0fe195965ecd8de88b0d3682f38c94b549376c0f00a2504",
+    "audit": "source-data/Wille2002-Fe.md",
+    "locator": "p. 1204 (PDF 8), Fig. 7",
+    "pressure": "Unreported. Nominal 101325 Pa for indexing only; no correction. Replots need original conditions.",
+    "transcription": "source-data/Wille2002-Fe.csv"
+  },
+  "reference": "Wille et al. (2002), p. 1204 (PDF 8), Fig. 7",
+  "bibtex": "Wille2002JeonRef13",
+  "comments": "Secondary replot [25], graphical markers not necessarily observations. Check original pressure, reduction and provenance."
+}

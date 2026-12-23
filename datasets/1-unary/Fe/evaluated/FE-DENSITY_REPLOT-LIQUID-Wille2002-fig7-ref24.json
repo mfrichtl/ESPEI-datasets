@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "output": "DENSITY_REPLOT",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1845.0,
+      1855.0,
+      1865.0,
+      1880.0,
+      1890.0,
+      1900.0,
+      1925.0,
+      1930.0,
+      1945.0,
+      1960.0,
+      1980.0,
+      2000.0
+    ]
+  },
+  "values": [
+    [
+      [
+        6.99
+      ],
+      [
+        6.95
+      ],
+      [
+        6.97
+      ],
+      [
+        6.92
+      ],
+      [
+        6.93
+      ],
+      [
+        6.9
+      ],
+      [
+        6.87
+      ],
+      [
+        6.87
+      ],
+      [
+        6.84
+      ],
+      [
+        6.82
+      ],
+      [
+        6.79
+      ],
+      [
+        6.77
+      ]
+    ]
+  ],
+  "units": "g/cm3",
+  "source": {
+    "doi": "10.1023/A:1019888119614",
+    "snapshot_sha256": "7b6c53dc2d980e9ae0fe195965ecd8de88b0d3682f38c94b549376c0f00a2504",
+    "audit": "source-data/Wille2002-Fe.md",
+    "locator": "p. 1204 (PDF 8), Fig. 7",
+    "pressure": "Unreported. Nominal 101325 Pa for indexing only; no correction. Replots need original conditions.",
+    "transcription": "source-data/Wille2002-Fe.csv"
+  },
+  "reference": "Wille et al. (2002), p. 1204 (PDF 8), Fig. 7",
+  "bibtex": "Wille2002JeonRef13",
+  "comments": "Secondary replot [24], graphical markers not necessarily observations. Check original pressure, reduction and provenance."
+}

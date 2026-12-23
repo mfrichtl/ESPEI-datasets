@@ -1,0 +1,58 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ],
+    "sublattice_site_ratios": [
+      1
+    ]
+  },
+  "output": "SURFACE_TENSION_REGRESSION",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1808
+    ]
+  },
+  "values": [
+    [
+      [
+        1888
+      ]
+    ]
+  ],
+  "units": "mN/m",
+  "source": {
+    "doi": "10.1023/A:1019888119614",
+    "snapshot_sha256": "7b6c53dc2d980e9ae0fe195965ecd8de88b0d3682f38c94b549376c0f00a2504",
+    "audit": "source-data/Wille2002-Fe.md",
+    "locator": "p. 1203 (PDF 7), Eq. 6",
+    "pressure": "Unreported. Nominal 101325 Pa for indexing only; no correction. Replots need original conditions.",
+    "slope_mN_m_K": -0.285,
+    "slope_plus_minus": 0.015,
+    "range_K": [
+      1750,
+      2500
+    ]
+  },
+  "reference": "Wille et al. (2002), p. 1203 (PDF 7), Eq. 6",
+  "bibtex": "Wille2002JeonRef13",
+  "comments": "Published intercept. Add slope times T minus 1808 K within stated interval only. Same evidence as Fig. 6.",
+  "uncertainty": [
+    [
+      [
+        31
+      ]
+    ]
+  ]
+}

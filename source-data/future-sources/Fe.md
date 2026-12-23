@@ -120,7 +120,19 @@
 - [ ] Tsu & Saito, Tohoku Daigaku Senken Ihō 21, 185 (1965) — Saitō [22], pyrometer calibration and vapor interference.
 - [ ] Honig, RCA Rev., June 1957, 198 — Saitō Table 7 [26], check original vapor scale for Fe and six [other metals](../Saito1969.md).
 - [ ] Frohberg & Weber, Arch. Eisenhüttenw. 35, 877 (1964a) — Assael Table 2 primary bubble pressure; separate viscosity p. 885.
-- [ ] Wille et al. (2002), Int. J. Thermophys. 23, 1197 — Assael Table 2 secondary levitation; check ~5% scatter.
+- [x] [Wille et al. (2002)](../Wille2002-Fe.md) — Assael Table 2 secondary levitation; Lee [30]. Enabled 50 converted volumes, flagged scatter and asphericity. Held arrest slope, optical traces, surface tension and replots including Drotning [20].
+- [ ] Sauerland, RWTH Aachen PhD (1993) — Wille [1], check primary surface tensions and shared Egry runs.
+- [ ] [Seyhan & Egry (1999)](https://doi.org/10.1023/A:1022638400507) — Wille [2], verify oxygen effects and clean endpoints vs [Ni](Ni.md), [Fe–Ni](Fe-Ni.md).
+- [ ] [Eichel & Egry (1999)](https://doi.org/10.1515/ijmr-1999-900512) — Wille [3], verify pure Fe vs [Co–Fe](Co-Fe.md) extrapolation.
+- [ ] [Keene et al. (1985)](https://doi.org/10.1179/026708385790124495) — Wille [4], weldability review; trace oxygen and sulfur control.
+- [ ] [Lee et al. (1993)](https://doi.org/10.1002/srin.199301007) — Wille [5], primary droplet tension, compare [Ni](Ni.md) and [Fe–Ni](Fe-Ni.md).
+- [ ] [Keene (1993)](https://doi.org/10.1179/imr.1993.38.4.157) — Wille [6], evaluated tensions; check reuse of [4].
+- [ ] Granier & Heurtault, Rev. Int. Hautes Tempér. Réfract. 20 (1983), 61 — Wille [9], verify projected-area prefactor and method.
+- [ ] [Krishnan et al. (1997)](https://doi.org/10.1103/PhysRevB.55.8201) — Wille [13], primary optical data; check liquid spectral dependence, also [Ni](Ni.md).
+- [ ] [Dubrovinsky & Saxena (1999)](https://doi.org/10.1068/htrt146) — Wille [14], verify Fe state and wavelengths of multiwavelength emissivity.
+- [ ] [Kaschnitz et al. (1997)](https://doi.org/10.1068/htec57) — Wille [15], pulse melting radiance vs wavelength, also [Co](Co.md).
+- [ ] Kirshenbaum & Cahill, Trans. ASM 56 (1963), 281 — Wille [25], verify bibliographic mismatch and reuse of 1962 density data.
+- [ ] [Cummings & Blackburn (1991)](https://doi.org/10.1017/S0022112091001817) — Wille [27], theory; check applicability of magnetic splitting correction to gas jets.
 - [ ] Nasch & Steinemann (1995), Phys. Chem. Liq. 29, 43 — Assael Table 2 excluded attenuation series; check coefficient and [Al](Al.md).
 - [ ] Adachi et al. (1971), ICSTIS 11, 395 — Assael Tables 2/5, check sinker, surface tension and duplicate citation.
 - [ ] [Watanabe (1971)](https://doi.org/10.2320/matertrans1960.12.17) — Assael Table 2 secondary bubble-pressure series; check scatter, Saitō [9] overlap and [Co–Fe](Co-Fe.md) viscosity.
