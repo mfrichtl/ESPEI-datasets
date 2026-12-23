@@ -6,7 +6,29 @@ Q. Chen and B. Sundman, [*Journal of Phase Equilibria* **22**, 631–644](https:
 The scope is Eqs. (1) and (4)–(6), printed pp. 632–633 (PDF pp. 3–4),
 and the continuation setup and Table 1, pp. 635–636 (PDF pp. 6–7).
 This is a model-method audit; no measured points or assessed parameter
-records were ingested.
+records were ingested in the original continuation audit.
+
+## Fixed liquid and BCC comparator
+
+The subsequent [coefficient inventory](../datasets/1-unary/Fe/evaluated/FE-ASSESSED_MODEL_COEFFICIENTS-ChenSundman2001.json)
+transcribes Table 1 (p. 636) and Appendix A9–A12 (p. 641). Use the
+[magnetic series and Einstein definition](He2022-third-generation-iron.md#table-3-reference-equation-and-supplement-cross-check)
+with the A9 disorder term below, for both BCC and liquid-amorphous:
+
+$$
+M=R\ln(1+\beta)[0.38438376T_C/(pD)-T].
+$$
+
+Add the signed polynomials and, for liquid only, the equal-degeneracy
+two-state term with gap coefficients in constant, T, T ln(T/K) order.
+Use Table 1's BCC lower branch through the melting join (limiting value).
+The [He comparison](He2022-third-generation-iron.md#tables-12-adopted-evidence-and-calculated-outputs)
+reports 47.13 J/(mol K) at 1811 K for this model. Chen–Sundman Table 3
+gives 13807 J/mol for fusion. Retain these as model checks only.
+Chen discusses Wei's undercooling result and Desai's evaluation, and
+cites Barth, Schaefers, Morris, Ferrier, Pattison, Braun, Vollmer and
+Hultgren. Do not assume independent validation on those series. This
+scoped extraction does not establish per-row fitting membership.
 
 ## Branches and constraints
 

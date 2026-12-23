@@ -45,6 +45,10 @@ checks; no new observable for direct ESPEI fitting was identified.
 
 ## Table 3: reference equation and supplement cross-check
 
+The disabled [liquid and BCC inventory](../datasets/1-unary/Fe/evaluated/FE-ASSESSED_MODEL_COEFFICIENTS-He2022.json)
+retains the signed coefficients for fixed replay. Below 298.15 K use only
+the analytical Table 3 extension for historical BCC reference temperatures,
+not a claim about the native file bounds.
 For pure Fe at 1 bar, Table 3 (p. 295, PDF p. 9) gives, per mole Fe,
 \[
 G_\phi=\mathrm{GEIN}(\theta_\phi)+G_{0,\phi}+M_\phi

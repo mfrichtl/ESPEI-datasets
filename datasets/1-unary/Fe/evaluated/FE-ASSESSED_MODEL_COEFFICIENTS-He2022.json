@@ -1,0 +1,18 @@
+{
+  "disabled": true,
+  "components": ["FE"],
+  "phases": ["BCC_A2", "LIQUID"],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "conditions": {"P": 100000, "T": [298.15], "X_FE": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]},
+  "values": [[[-8410.26596,-0.0032390815,-3.3191338e-14,309,1043,2.22,0.37,8927.2831,-9.7228331,6923,-0.001755,245,200,1.70,0.25,1392.1182,-8.2584018,41854,-7.626,-1.150476,0.33471979,0.49649686,0.38438376,0.63570895]]],
+  "bibtex": "HeHaglofChenBlomqvistSelleby2022",
+  "reference": "He et al. (2022), Table 3, p. 295; corrected article and Fe.TDB",
+  "comments": "Fixed assessment only. T indexes coefficients, not observations. Per mol Fe relative to BCC enthalpy at 298.15 K. Liquid maps to LIQUID. Retain Einstein zero-point, tabulated magnetic affine terms and single BCC polynomial. Use Xiong (1/p-1) per the native supplement, not literal printed 1/(p-1). See audit for engine limits and equal-entropy restriction.",
+  "source": {
+    "doi": "10.1007/s11669-022-00961-w",
+    "snapshot_sha256": "2b1eec08adb03c54c4b54e523c8b88be292f1d5eb2e1583539a47ffaab104f38",
+    "audit": "source-data/He2022-third-generation-iron.md",
+    "names": ["bcc_constant","bcc_T2","bcc_T5","bcc_theta","bcc_Tc","bcc_beta","bcc_p","bcc_M0","bcc_M1","liquid_constant","liquid_T2","liquid_theta","liquid_Tc","liquid_beta","liquid_p","liquid_M0","liquid_M1","gap_constant","gap_T","gap_TlnT","D0","D1","magnetic_A","magnetic_B"],
+    "units": "Signed coefficients of T^n (including Mn) in J mol^-1 K^-n, ln(T/K) dimensionless; theta and Tc K; beta in Bohr magnetons per atom, p and magnetic constants dimensionless."
+  }
+}

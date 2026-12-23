@@ -1,0 +1,19 @@
+{
+  "disabled": true,
+  "components": ["FE"],
+  "phases": ["BCC_A2", "LIQUID"],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "conditions": {"P": 101325, "T": [298.15], "X_FE": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]},
+  "values": [[[-8410.26596,-0.0032390815,-3.3191338e-14,309,1043,2.22,0.37,-33208.4173,165.40504,-21.0474823,-2.7818280e18,4.2811788e37,7103.20801,-0.0019730116,245,200,1.70,0.25,42754.9478,-7.624,-1.08230446,0.33471979,0.49649686,0.38438376,0.63570895,1811]]],
+  "bibtex": "ChenSundman2001",
+  "reference": "Chen and Sundman (2001), Table 1, p. 636; Appendix A9–A12, p. 641",
+  "comments": "Fixed assessment only. T indexes the coefficient inventory, not observations. Per mol Fe, BCC enthalpy reference at 298.15 K. Liquid-amorphous maps to LIQUID. The BCC polynomial changes at the join; use the lower limit at the join. Both phases retain Einstein zero-point and magnetic terms.",
+  "source": {
+    "doi": "10.1007/s11669-001-0027-9",
+    "snapshot_sha256": "b1e159b94f35b6d799c20007ec5050d34efe5615bf563e148e1bd0e89406940e",
+    "audit": "source-data/ChenSundman2001-iron-continuation.md",
+    "range_K": [0,6000],
+    "names": ["bcc_constant","bcc_T2","bcc_T5","bcc_theta","bcc_Tc","bcc_beta","bcc_p","upper_constant","upper_T","upper_TlnT","upper_Tminus5","upper_Tminus11","liquid_constant","liquid_T2","liquid_theta","liquid_Tc","liquid_beta","liquid_p","gap_constant","gap_T","gap_TlnT","D0","D1","magnetic_A","magnetic_B","join"],
+    "units": "Signed coefficients of T^n in J mol^-1 K^-n, ln(T/K) dimensionless; theta, Tc and join K; beta in Bohr magnetons per atom, p and magnetic constants dimensionless. Magnetic disorder affine coefficients derived with Eq. A9."
+  }
+}
