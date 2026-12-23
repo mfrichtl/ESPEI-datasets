@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DENSITY_AT_MELTING",
+  "conditions": {
+    "P": 1.3332236842105261e-05,
+    "T": [
+      298.15
+    ]
+  },
+  "values": [
+    [
+      [
+        7.035
+      ]
+    ]
+  ],
+  "units": "g/cm3",
+  "bibtex": "Jeon2016ESL",
+  "reference": "Jeon et al. (2016), p. 721 (PDF 3) Fig. 3ai",
+  "comments": "Secondary replot, no independent observations; verify original reference. P is only an index. Ref. [33]; T index only, X from plotted C.",
+  "source": {
+    "doi": "10.2355/isijinternational.ISIJINT-2015-526",
+    "snapshot_sha256": "e541dc1ca872fa074660ebb13eacea2fab04f4868248e7aeb2766599f8f91efc",
+    "locator": "p. 721 (PDF 3) Fig. 3ai",
+    "audit": "source-data/Jeon2016.md",
+    "bulk_nominal_wt_percent": {
+      "FE": 100
+    },
+    "pressure": "Typical ESL vacuum 1e-7 Torr, converted to Pa; not measured for each point or a pressure for literature data.",
+    "plotted_wt_pct_C": -0.0,
+    "transcription": "source-data/Jeon2016-vectors.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  }
+}

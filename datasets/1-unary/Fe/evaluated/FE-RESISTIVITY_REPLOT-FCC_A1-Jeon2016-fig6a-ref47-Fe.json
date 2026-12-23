@@ -1,0 +1,100 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "RESISTIVITY_REPLOT",
+  "conditions": {
+    "P": 1.3332236842105261e-05,
+    "T": [
+      1176.0,
+      1217.0,
+      1250.0,
+      1286.0,
+      1332.0,
+      1373.0,
+      1417.0,
+      1461.0,
+      1499.0,
+      1542.0,
+      1594.0,
+      1637.0,
+      1669.0
+    ]
+  },
+  "values": [
+    [
+      [
+        111.55
+      ],
+      [
+        112.78
+      ],
+      [
+        114.19
+      ],
+      [
+        115.43
+      ],
+      [
+        116.68
+      ],
+      [
+        117.82
+      ],
+      [
+        119.05
+      ],
+      [
+        120.47
+      ],
+      [
+        121.71
+      ],
+      [
+        122.68
+      ],
+      [
+        123.84
+      ],
+      [
+        125.06
+      ],
+      [
+        125.77
+      ]
+    ]
+  ],
+  "units": "microohm cm",
+  "bibtex": "Jeon2016ESL",
+  "reference": "Jeon et al. (2016), p. 722 (PDF 4) Fig. 6a",
+  "comments": "Secondary replot, no independent observations; verify original reference. P is only an index. Reference [47].",
+  "source": {
+    "doi": "10.2355/isijinternational.ISIJINT-2015-526",
+    "snapshot_sha256": "e541dc1ca872fa074660ebb13eacea2fab04f4868248e7aeb2766599f8f91efc",
+    "locator": "p. 722 (PDF 4) Fig. 6a",
+    "audit": "source-data/Jeon2016.md",
+    "bulk_nominal_wt_percent": {
+      "FE": 100
+    },
+    "pressure": "Typical ESL vacuum 1e-7 Torr, converted to Pa; not measured for each point or a pressure for literature data.",
+    "transcription": "source-data/Jeon2016-vectors.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

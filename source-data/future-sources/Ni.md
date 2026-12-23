@@ -1,5 +1,9 @@
 # Ni — source checklist
 
+- [ ] [Ward (1956)](https://doi.org/10.1088/0370-1301/69/3/308) — [Jeon](../Jeon2016.md) [25], primary spectral emissivity; check wavelength and temperature.
+- [ ] [Yousuf et al. (1986)](https://doi.org/10.1103/PhysRevB.34.8086) — Jeon [44], check Ni pressure-resistivity data separately from the Fe replot.
+- [ ] [Yoo et al. (2015)](https://doi.org/10.1088/0026-1394/52/5/677) — Jeon [23], ESL density uncertainty; verify Ni calibration and overlap.
+
 - [x] [Tsu (1985)](../Tsu1985.md) — Anderson lead; archived primary 10 MHz points and dependent fits/compressibilities (disabled), [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).
 
 - [x] [Saitō et al. (1969)](../Saito1969.md) — Fig. 8 VM enabled by method. 99.95% denotes Co + Ni.

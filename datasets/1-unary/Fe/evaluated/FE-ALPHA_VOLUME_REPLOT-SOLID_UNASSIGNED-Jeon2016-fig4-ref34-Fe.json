@@ -1,0 +1,77 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "SOLID_UNASSIGNED"
+  ],
+  "output": "ALPHA_VOLUME_REPLOT",
+  "conditions": {
+    "P": 1.3332236842105261e-05,
+    "T": [
+      899.0,
+      1000.0,
+      1099.0,
+      1185.0,
+      1200.0,
+      1400.0,
+      1600.0,
+      1650.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4.92
+      ],
+      [
+        4.98
+      ],
+      [
+        5.01
+      ],
+      [
+        5.04
+      ],
+      [
+        6.99
+      ],
+      [
+        6.99
+      ],
+      [
+        6.99
+      ],
+      [
+        6.99
+      ]
+    ]
+  ],
+  "units": "1e-5/K",
+  "bibtex": "Jeon2016ESL",
+  "reference": "Jeon et al. (2016), p. 721 (PDF 3) Fig. 4",
+  "comments": "Secondary replot, no independent observations; verify original reference. P is only an index. Reference [34], see caption on tripling linear coefficients.",
+  "source": {
+    "doi": "10.2355/isijinternational.ISIJINT-2015-526",
+    "snapshot_sha256": "e541dc1ca872fa074660ebb13eacea2fab04f4868248e7aeb2766599f8f91efc",
+    "locator": "p. 721 (PDF 3) Fig. 4",
+    "audit": "source-data/Jeon2016.md",
+    "bulk_nominal_wt_percent": {
+      "FE": 100
+    },
+    "pressure": "Typical ESL vacuum 1e-7 Torr, converted to Pa; not measured for each point or a pressure for literature data.",
+    "transcription": "source-data/Jeon2016-vectors.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  }
+}

@@ -1,5 +1,9 @@
 # C–Fe–Mn — source checklist
 
+- [x] [Jeon et al. (2016)](../Jeon2016.md) — disabled ternary ESL traces, density, expansion and caloric evidence. Fig. 1 caption conflicts with 0.68 wt.% Mn. See [Fe](Fe.md) and [C–Fe](C-Fe.md).
+- [ ] [Liu et al. (2009)](https://doi.org/10.1016/j.calphad.2009.07.002) — Jeon [26], assessed mobilities; trace uphill diffusion data and ferrite kinetics.
+- [ ] Gale & Totemeier, *Smithells Metals Reference Book*, 8th ed. (2004) — Jeon [49], secondary resistivity for 0.06C–0.4Mn, not same specimen. Verify table, temperature and primary calibration before using 0.8%.
+
 - [ ] Richardson (1953), *J. Iron Steel Inst.* **175**, 33–51 — likely [Darken–Ryba](../DarkenRyba1979-carbon-uptake.md#citation-and-overlap-audit) [9], cited for the ideal metal-site treatment of (Fe,Mn)₃C. Trace the underlying partition or activity measurements before using the model comparison. Distinct from Richardson–Dennis (1953).
 
 - [ ] [Fasiska–Jeffrey (1965), *On the cementite structure*](https://doi.org/10.1107/S0365110X65003602) — [Wood §3.3](../Wood2004-cementite-volume.md#citation-and-overlap-audit), primary single-crystal XRD on Fe₂.₇Mn₀.₃C. Verify composition, axis setting, uncertainties and measurement temperature; do not pool with nominal binary Fe₃C.

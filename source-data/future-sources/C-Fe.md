@@ -1,5 +1,13 @@
 # C–Fe — source checklist
 
+- [x] [Jeon et al. (2016)](../Jeon2016.md) — 0.04 and 0.104 wt.% C ESL, disabled thermal histories, density, expansion, Cp/ε and reductions. See [Fe](Fe.md), [C–Fe–Mn](C-Fe-Mn.md).
+- [ ] [Liu et al. (2006)](https://doi.org/10.1016/j.actamat.2006.03.029) — Jeon [4], primary transformation kinetics; verify composition and shared specimens with [5].
+- [ ] [Liu et al. (2008)](https://doi.org/10.1016/j.actamat.2008.04.015) — Jeon [5], isothermal dilatometry at 0.04 **at.%** C, distinct from wt.% here.
+- [ ] [Miyamoto et al. (2012)](https://doi.org/10.1016/j.scriptamat.2012.09.007) — Jeon [6], primary atom probe; check local vs bulk carbon and calibration.
+- [ ] [Miettinen (1997)](https://doi.org/10.1007/s11663-997-0095-2) — Jeon [32], calculated thermophysical properties; check melting density convention and Fig. 3a composition.
+- [ ] [Mizukami et al. (2002)](https://doi.org/10.2355/isijinternational.42.375) — Jeon [33], trace density measurements vs predictions and shared steel data.
+- [ ] [Cottrell & Bilby (1949)](https://doi.org/10.1088/0370-1298/62/1/308) — Jeon [51], strain aging model, distinguish dislocation and vacancy trapping.
+
 The open items are leads for source review, not selected fitting inputs.
 Read the [LIQUID inventory audit](../C-Fe-liquid.md),
 [cementite source audit](../C-Fe-cementite.md), and

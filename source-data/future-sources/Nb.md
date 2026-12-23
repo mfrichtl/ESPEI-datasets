@@ -1,5 +1,7 @@
 # Nb — source checklist
 
+- [ ] [Yoo et al. (2015)](https://doi.org/10.1088/0026-1394/52/5/677) — [Jeon](../Jeon2016.md) [23], ESL density and uncertainty; verify Nb calibration and overlap with prior runs.
+
 - [ ] [Hixson & Winkler 1990](https://doi.org/10.1080/08957959008246186) — [Hixson](../Hixson1990.md) [7], primary liquid thermophysical properties; check shared [W](W.md) pulse apparatus.
 
 - [x] [Schaefers et al. (1995)](../Schaefers1995-levitation-enthalpy.md) — eight primary Nb liquid drops verified and the 2739 K transcription corrected; Fig. 6 line is from Betz–Frohberg. See [Fe](Fe.md), [Ni](Ni.md) and [V](V.md).

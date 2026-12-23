@@ -1,5 +1,7 @@
 # Ti — source checklist
 
+- [ ] [Lee et al. (2013)](https://doi.org/10.1016/j.jct.2013.03.012) — [Jeon](../Jeon2016.md) [15], primary Ti ESL; separate hypercooling and density from inferred Cp/emissivity.
+
 - [x] [Saitō et al. (1969)](../Saito1969.md) — Fig. 3 liquid Ti levitation VM enabled.
 - [ ] Honig, RCA Rev., June 1957, 198 — Saitō Table 7 [26], verify Ti vapor inputs alongside [Fe](Fe.md).
 

@@ -1,0 +1,58 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_HYPERCOOLING",
+  "conditions": {
+    "P": 1.3332236842105261e-05,
+    "T": [
+      1811.0
+    ]
+  },
+  "values": [
+    [
+      [
+        45.7
+      ]
+    ]
+  ],
+  "units": "J/(mol K)",
+  "bibtex": "Jeon2016ESL",
+  "reference": "Jeon et al. (2016), p. 721 (PDF 3) Fig. 5 discussion",
+  "comments": "Authors assign at melting; interval reduction, not point Cp. Rounded inputs give 46.0. See audit.",
+  "source": {
+    "doi": "10.2355/isijinternational.ISIJINT-2015-526",
+    "snapshot_sha256": "e541dc1ca872fa074660ebb13eacea2fab04f4868248e7aeb2766599f8f91efc",
+    "locator": "p. 721 (PDF 3) Fig. 5 discussion",
+    "audit": "source-data/Jeon2016.md",
+    "bulk_nominal_wt_percent": {
+      "FE": 100
+    },
+    "pressure": "Typical ESL vacuum 1e-7 Torr, converted to Pa; not measured for each point or a pressure for literature data.",
+    "borrowed_fusion_enthalpy_J_per_mol": 16100,
+    "borrowed_fusion_reference": "Weast1984CRC64",
+    "hypercooling_interval_K": 350
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "uncertainty": [
+    [
+      [
+        2
+      ]
+    ]
+  ]
+}

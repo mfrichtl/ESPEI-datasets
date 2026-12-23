@@ -1,5 +1,7 @@
 # Cu — source checklist
 
+- [ ] [Cho et al. (2014)](https://doi.org/10.1039/C4CE00798K) — [Jeon](../Jeon2016.md) [16], primary ESL density; verify Cu melt branch and imaging calibration, also [Ag](Ag.md).
+
 - [ ] Drotning, *High Temp. High Press.* **13**, 441–458 (1981) — [Anderson](../Anderson1994-Fe.md) p. 4283, primary liquid expansion; unavailable, also [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).
 
 - [ ] El-Mehairy & Ward, Trans. Met. Soc. AIME 227, 1226 (1963) — [Saitō](../Saito1969.md) [25], primary levitation volumes, verify sectioning bias with [Ni](Ni.md).

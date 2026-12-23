@@ -1,5 +1,7 @@
 # Ag — source checklist
 
+- [ ] [Cho et al. (2014)](https://doi.org/10.1039/C4CE00798K) — [Jeon](../Jeon2016.md) [16], primary ESL density; verify Ag melt branch and imaging calibration, also [Cu](Cu.md).
+
 - [ ] Leksina–Novikova (1963), *Sov. Phys. Solid State* **5**, 798–801 — [Kroeger–Swenson [10]](../KroegerSwenson1977-expansion.md#citation-and-overlap-audit), primary pushrod expansion. Recover Ag conditions separately from [Cu](Cu.md) and [Au](Au.md).
 - [ ] White–Collins (1972), *J. Low Temp. Phys.* **7**, 43–75 — Kroeger–Swenson [12], primary capacitance expansion. Trace the Ag cell reference and overlap with the [Cu](Cu.md) and [Au](Au.md) series.
 - [ ] [McLean–Swenson–Case (1972)](https://doi.org/10.1007/BF00629121) — Kroeger–Swenson [13], primary low-temperature variable-transformer expansion. Verify the Ag specimen and length basis separately from [Cu](Cu.md) and [Au](Au.md).

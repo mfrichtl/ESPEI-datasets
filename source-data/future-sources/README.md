@@ -290,6 +290,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Ni (unary nickel)](Ni.md)
 - [Ni–Sb](Ni-Sb.md)
 - [Ni–Ti](Ni-Ti.md)
+- [Ni–Ti–Zr](Ni-Ti-Zr.md)
 - [Ni–V](Ni-V.md)
 - [O (unary oxygen)](O.md)
 - [O–P–Pu](O-P-Pu.md)

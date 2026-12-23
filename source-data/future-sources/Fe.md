@@ -1,5 +1,17 @@
 # Fe — source checklist
 
+- [x] [Jeon et al. (2016)](../Jeon2016.md) — ESL, enabled unary volumes only; ratios, dependent Cp/emissivity, expansion, kinetic transitions and comparisons disabled. See [C–Fe](C-Fe.md), [C–Fe–Mn](C-Fe-Mn.md).
+- [ ] [Lee, Jeon & Kang (2013)](https://doi.org/10.1021/cg4001889) — Jeon [17], primary Fe ESL; check shared cycles, latent heat, hypercooling extrapolation and emissivity before pooling.
+- [ ] [Kang et al. (2014)](https://doi.org/10.1021/cg401597p) — Jeon [14], transition metal ESL; verify Fe coverage and overlap with [17].
+- [ ] [Ward (1956)](https://doi.org/10.1088/0370-1301/69/3/308) — Jeon [25], primary spectral emissivity vs wavelength and T; distinguish total hemispherical values. See [Co](Co.md), [Ni](Ni.md).
+- [ ] Adachi, Morita, Kitaura & Demukai, *Technol. Rep. Osaka Univ.* **20** (1970), 67 — Jeon [31], check liquid density and relation to other 1970/71 reports.
+- [ ] [Liu et al. (2004)](https://doi.org/10.1016/j.tca.2003.10.005) — Jeon [36], primary dilatometry and calibration; verify transformation interference in Fig. 4 comparison.
+- [ ] [Yousuf et al. (1986)](https://doi.org/10.1103/PhysRevB.34.8086) — Jeon [44], verify pressure branch of Fe resistivity replot, also [Ni](Ni.md).
+- [ ] [Bohnenkamp et al. (2002)](https://doi.org/10.1063/1.1502182) — Jeon [47], FCC Fe and steel resistivity model; identify shared inputs to Fig. 6.
+- [ ] Siegel & Howell, 3rd ed. (1992), p. 128 — Jeon [43], check radiation textbook coefficients and units of modified Hagen–Rubens expression.
+- [ ] [Paradis et al. (2014)](https://doi.org/10.1016/j.mser.2013.12.001) — Jeon [24], review of levitation methods; trace primary calibrations and imaging in [21–23].
+- [ ] [Lee et al. (2004)](https://doi.org/10.1103/PhysRevLett.93.037802) — Jeon [41], check elements and local structure measurements before applying clustering arguments to Fe.
+
 - [x] [Anderson & Ahrens (1994)](../Anderson1994-Fe.md) — secondary liquid Fe EOS, Tables 1–4, Appendix C and resolved Fig. 1–2 subset. Held, not new measurements. Includes Hixson reductions.
 - [x] [Tsu (1985)](../Tsu1985.md) — Anderson lead; archived primary 10 MHz points and dependent fits/compressibilities (disabled), [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).
 - [ ] Basin, Kolotov & Stankus, *High Temp. High Press.* **11**, 465–470 (1979) — Anderson p. 4273, density and expansion of Fe and alloys, trace Lucas dependence.

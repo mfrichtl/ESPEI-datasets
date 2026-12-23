@@ -1,5 +1,7 @@
 # Hf — source checklist
 
+- [ ] [Yoo et al. (2015)](https://doi.org/10.1088/0026-1394/52/5/677) — [Jeon](../Jeon2016.md) [23], ESL density and uncertainty; verify Hf calibration and overlap with prior runs.
+
 ## Lu–Selleby–Sundman volume and pressure sources
 
 - [x] [Lu et al. atmospheric assessment](../Lu2005-volume.md#recorded-evidence), Fig. 12: archived the verified parameter and/or selected comparison scope.
