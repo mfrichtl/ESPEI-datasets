@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      298.15
+    ]
+  },
+  "values": [
+    [
+      [
+        0.394
+      ]
+    ]
+  ],
+  "output": "SPECTRAL_EMISSIVITY",
+  "units": "1",
+  "reference": "Sugie et al. (2010), p. 679 (PDF 7), §6.1.2",
+  "bibtex": "Sugie2010Fe",
+  "source": {
+    "doi": "10.2355/tetsutohagane.96.673",
+    "snapshot_sha256": "293862af3a0b979a54889c9a611361a59755703ed862cdca44dbc4563ff52e16",
+    "audit": "source-data/Sugie2010-Fe.md",
+    "locator": "p. 679 (PDF 7), §6.1.2",
+    "pressure": "Unreported; 101325 Pa nominal only. Initial pumpdown is not operating pressure.",
+    "units": "1",
+    "wavelength_nm": 807,
+    "printed_range_K": [
+      1499,
+      1677
+    ],
+    "standard_deviation": 0.006,
+    "temperature_index_only": "No row temperature supplied. 298.15 K placeholder, never evaluate."
+  },
+  "comments": "Prior laboratory normal spectral emissivity used as absorptivity. Printed range below calorimetry temperatures; no independent hemispherical result."
+}

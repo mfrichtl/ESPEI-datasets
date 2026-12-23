@@ -1,5 +1,18 @@
 # Fe — source checklist
 
+- [x] [Sugie et al. (2010)](../Sugie2010-Fe.md) — ten liquid Cp circles enabled; tables, transport, optical inputs and comparisons disabled. Check Eq. 15 discrepancies before fitting.
+- [ ] [Yasuda et al. (2004)](https://doi.org/10.1016/j.jcrysgro.2003.08.072) — Sugie [1], verify which melts and motion controls support Fe levitation.
+- [ ] Smithells Metals Reference Book, 8th ed. (2004), 14-12 — Sugie [6], trace melt resistivity and density vs [Si](Si.md).
+- [ ] [Tsukada et al. (2009)](https://doi.org/10.1016/j.ijheatmasstransfer.2009.04.020) — Sugie [8], check convection and field suppression assumptions for Fe.
+- [ ] [Tsukada et al. (2007)](https://doi.org/10.1016/j.ijheatmasstransfer.2006.12.026) — Sugie [9], check phase response, radiative and gas losses in the inverse model.
+- [ ] Touloukian et al., TPRC vol. 1 (1970), 169 — Sugie [12], trace 40.3 W/(m K) selection and original temperature.
+- [ ] S. Takahashi, Tohoku University master's thesis (2008) — Sugie [13], resolve 2007 figure date and high Cp reduction.
+- [ ] Kubaschewski & Evans, Metallurgical Thermochemistry (1951), 288 — Sugie [15], check low liquid Cp basis and lineage.
+- [ ] Zinovyev et al., Phys. Met. Metallogr. 61 (1986), 85 — Sugie [16], verify 36 W/(m K) reduction.
+- [ ] [Mills et al. (1996)](https://doi.org/10.1179/imr.1996.41.6.209) — Sugie [17], trace pure Fe conductivity selection.
+- [ ] Ostrovskii et al., J. Phys. Chem. 54 (1980), 739 as cited — Sugie [18], resolve translation and recover conductivity conditions.
+- [ ] Nishizuka, Sato et al., 16th European Conf. on Thermophysical Properties, London (2002) — Sugie [19], recover density law, uncertainty and original measurements.
+
 - [x] [Jeon et al. (2016)](../Jeon2016.md) — ESL, enabled unary volumes only; ratios, dependent Cp/emissivity, expansion, kinetic transitions and comparisons disabled. See [C–Fe](C-Fe.md), [C–Fe–Mn](C-Fe-Mn.md).
 - [x] [Lee, Jeon & Kang (2013)](../Lee2013-Fe.md) — Jeon [17], disabled ESL arrests, radiative ratios, cooling, averaged density and nucleation estimates. Need cycle IDs and original density points before pooling.
 - [ ] [Wilthan et al. (2004)](https://doi.org/10.1007/s10765-004-5756-7) — Lee [32], primary DSC/pulse H and resistivity; verify the 42.8 liquid Cp and shared pulse runs. Also [Ni](Ni.md), [Pt](Pt.md).
@@ -281,7 +294,7 @@
 - [ ] *Physical Constants of Some Commercial Steels at Elevated Temperatures* (1953), Butterworths — Pattison–Willows [17], secondary locator for pure Fe and steel data. Distinguish compilation tables, four primary source arms [18–21], and possible shared NPL material. See [C–Fe](C-Fe.md).
 - [ ] [Treverton–Margrave (1971), levitation calorimetry III](https://doi.org/10.1016/S0021-9614%2871%2980029-0), *J. Chem. Thermodyn.* **3**, 473–481 — Desai [3,62] and [He [57], Fig. 4](../He2022-third-generation-iron.md#overlap-and-primary-source-leads), primary liquid enthalpy, Cp and fusion for Fe, [Ti](Ti.md), and [V](V.md). Full table pages not recovered. Verify the absolute reference, fitted versus measured quantities, and possible overlap with Margrave's NASA report N71-20542; He replots Fe rather than supplying new drops.
 - [x] [Kawamoto–Goto–Kobatake (2024)](../Kawamoto2024-levitation-fusion.md) — Fe plateau points, fitted hypercooling limit and indirect fusion estimate verified and archived disabled. Separate [Ni](Ni.md) and [Co](Co.md) runs; borrowed liquid Cp and adopted 1811 K calibration preclude a new Cp or melting anchor.
-- [ ] [Sugie et al. (2011)](https://doi.org/10.1143/JJAP.50.11RD04) — Kawamoto [34], primary Fe liquid heat capacity from laser-modulated levitation. Recover the temperature range, uncertainty and emissivity/heat transfer corrections behind its use in the hypercooling reduction.
+- [ ] [Sugie et al. (2011)](https://doi.org/10.1143/JJAP.50.11RD04) — Kawamoto [34], primary Fe liquid heat capacity from laser-modulated levitation. Recover the temperature range, uncertainty and emissivity/heat transfer corrections behind its use in the hypercooling reduction. Check 99.5% reuse against [2010](../Sugie2010-Fe.md) and Lee Fig. 5 before pooling with high-purity data.
 - [ ] [Kang et al. (2014)](https://doi.org/10.1021/cg401597p) — Kawamoto [33], primary Fe/[Ni](Ni.md) electrostatic levitation. Verify raw undercooling coverage, how the latent heat and specific heat were separated, and the 357 K/444 K extrapolations.
 - [ ] Margrave, Rice University report ORO-2907-92 — Kawamoto Table 1 [23], possible primary Fe liquid/fusion lead, listed as 1975 but cited as 1972. Compare the source and samples with Treverton–Margrave and N71-20542 before counting independent evidence. [Rice's Margrave papers](https://archives.library.rice.edu/repositories/2/resources/431) are an off-site archive lead.
 - [ ] [Sale–Normanton (1972), “A Spherical Adiabatic Calorimeter”](https://www.osti.gov/biblio/4588760), *Metallurgical Chemistry Symposium 1971*, pp. 19–28 — Chen–Sundman [46], Desai [2]. Proceedings cataloged; chapter unavailable. The [Desai fallback](../Fe-solid-calorimetry-crosswalk.md#desais-evaluated-gamma-to-delta-transition) preserves the adopted temperature and quoted heat; recover the primary reduction, uncertainty and conditions before treating them as primary data.

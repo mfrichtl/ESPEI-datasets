@@ -1,0 +1,85 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1808,
+      1808,
+      1808,
+      1808,
+      1808,
+      1808,
+      1808,
+      1808
+    ]
+  },
+  "values": [
+    [
+      [
+        173.2
+      ],
+      [
+        96.2
+      ],
+      [
+        68.2
+      ],
+      [
+        54.3
+      ],
+      [
+        48.4
+      ],
+      [
+        48.0
+      ],
+      [
+        42.5
+      ],
+      [
+        39.3
+      ]
+    ]
+  ],
+  "output": "APPARENT_CONDUCTIVITY",
+  "units": "W/(m K)",
+  "reference": "Sugie et al. (2010), p. 680 (PDF 8), Fig. 10",
+  "bibtex": "Sugie2010Fe",
+  "source": {
+    "doi": "10.2355/tetsutohagane.96.673",
+    "snapshot_sha256": "293862af3a0b979a54889c9a611361a59755703ed862cdca44dbc4563ff52e16",
+    "audit": "source-data/Sugie2010-Fe.md",
+    "locator": "p. 680 (PDF 8), Fig. 10",
+    "pressure": "Unreported; 101325 Pa nominal only. Initial pumpdown is not operating pressure.",
+    "units": "W/(m K)",
+    "transcription": "source-data/Sugie2010-figures.csv",
+    "dc_field_T": [
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0
+    ]
+  },
+  "comments": "Field summary at melting; dependent on Fig. 8, not eight independent melting runs."
+}

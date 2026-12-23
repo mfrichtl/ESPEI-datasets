@@ -1,5 +1,10 @@
 # Si — source checklist
 
+- [ ] [Kobatake et al. (2007)](https://doi.org/10.1063/1.2710220) — [Sugie](../Sugie2010-Fe.md) [3], check liquid conductivity, field and convection.
+- [ ] [Kobatake et al. (2008)](https://doi.org/10.1063/1.2966455) — Sugie [4], recover liquid calorimetry and overlap with 2007.
+- [ ] [Kobatake et al. (2010)](https://doi.org/10.1088/0957-0233/21/2/025901) — Sugie [5], identify new supercooled and stable runs and optical correction.
+- [ ] Smithells Metals Reference Book, 8th ed. (2004), 14-12 — Sugie [6], verify melting resistivity and density used in [Fe](Fe.md) comparison.
+
 - [ ] [Rhim et al. (1997)](https://doi.org/10.1007/BF02575175) — [Wille](../Wille2002-Fe.md) [8], primary liquid Si ESL; separate measured from calibrated properties.
 
 - [ ] Olette (1957), *C. R. Acad. Sci.* **244**, 1033–1036 — [Woolley–Elliott](../WoolleyElliott1967-liquid-mixing.md) [14], primary liquid-Si enthalpy at 1413–1550 °C. Recover original atomic weights and heat datum; the Table IV reduction extrapolates to 1600 °C.

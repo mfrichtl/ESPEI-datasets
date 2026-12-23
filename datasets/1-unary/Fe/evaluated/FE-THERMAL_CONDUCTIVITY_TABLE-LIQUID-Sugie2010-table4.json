@@ -1,0 +1,201 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15
+    ]
+  },
+  "values": [
+    [
+      [
+        38.3
+      ],
+      [
+        38.1
+      ],
+      [
+        40.7
+      ],
+      [
+        40.6
+      ],
+      [
+        37.2
+      ],
+      [
+        39.1
+      ],
+      [
+        39
+      ],
+      [
+        39.6
+      ],
+      [
+        36.3
+      ],
+      [
+        38.8
+      ],
+      [
+        38.5
+      ],
+      [
+        39
+      ],
+      [
+        38.2
+      ]
+    ]
+  ],
+  "output": "THERMAL_CONDUCTIVITY_TABLE",
+  "units": "W/(m K)",
+  "reference": "Sugie et al. (2010), p. 681 (PDF 9), Table 4",
+  "bibtex": "Sugie2010Fe",
+  "source": {
+    "doi": "10.2355/tetsutohagane.96.673",
+    "snapshot_sha256": "293862af3a0b979a54889c9a611361a59755703ed862cdca44dbc4563ff52e16",
+    "audit": "source-data/Sugie2010-Fe.md",
+    "locator": "p. 681 (PDF 9), Table 4",
+    "pressure": "Unreported; 101325 Pa nominal only. Initial pumpdown is not operating pressure.",
+    "units": "W/(m K)",
+    "sample": [
+      "091203-1",
+      "091203-2",
+      "091203-3",
+      "091203-4",
+      "091201-1",
+      "091202-1",
+      "091202-2",
+      "091202-3",
+      "091202-4",
+      "091215-1",
+      "091215-2",
+      "091215-3",
+      "091215-4"
+    ],
+    "u_density_kg_m3": 4.8,
+    "d_density": [
+      0.00561,
+      0.00553,
+      0.00585,
+      0.00588,
+      0.00532,
+      0.00564,
+      0.00558,
+      0.00561,
+      0.00527,
+      0.00554,
+      0.00553,
+      0.0056,
+      0.00543
+    ],
+    "Cp_J_mol_K": 45.5,
+    "u_Cp_J_mol_K": 2.1,
+    "d_Cp": [
+      0.842,
+      0.837,
+      0.895,
+      0.893,
+      0.817,
+      0.86,
+      0.858,
+      0.869,
+      0.797,
+      0.853,
+      0.845,
+      0.858,
+      0.839
+    ],
+    "u_phase_deg": 1,
+    "d_phase": 1.25,
+    "u": [
+      2.1,
+      2.1,
+      2.2,
+      2.2,
+      2.1,
+      2.2,
+      2.2,
+      2.2,
+      2.1,
+      2.2,
+      2.1,
+      2.2,
+      2.1
+    ],
+    "expanded": [
+      4.3,
+      4.2,
+      4.4,
+      4.4,
+      4.2,
+      4.3,
+      4.3,
+      4.4,
+      4.1,
+      4.3,
+      4.3,
+      4.3,
+      4.3
+    ],
+    "table3": {
+      "sample": "091215-1",
+      "field_T": 10,
+      "inputs": [
+        "density",
+        "Cp",
+        "phase"
+      ],
+      "u_inputs": [
+        4.8,
+        2.1,
+        1
+      ],
+      "sensitivities": [
+        0.00554,
+        0.853,
+        1.25
+      ],
+      "contributions": [
+        0.027,
+        1.8,
+        1.25
+      ],
+      "u": 2.2,
+      "expanded": 4.3
+    },
+    "temperature_index_only": "No row temperature supplied. 298.15 K placeholder, never evaluate."
+  },
+  "comments": "9–10 T. Same series as Fig. 11. Uses this study Cp and [19] density. Sensitivity units as printed, see audit."
+}

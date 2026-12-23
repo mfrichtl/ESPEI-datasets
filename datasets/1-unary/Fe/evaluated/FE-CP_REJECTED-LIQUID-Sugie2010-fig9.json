@@ -1,0 +1,143 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1767.0,
+      1790.0,
+      1794.0,
+      1794.0,
+      1813.0,
+      1834.0,
+      1837.0,
+      1838.0,
+      1847.0,
+      1851.0,
+      1864.0,
+      1866.0,
+      1870.0,
+      1887.0,
+      1897.0,
+      1897.0,
+      1904.0,
+      1913.0,
+      1916.0,
+      1941.0,
+      1945.0,
+      1975.0,
+      1999.0,
+      2011.0,
+      2050.0
+    ]
+  },
+  "values": [
+    [
+      [
+        46.5
+      ],
+      [
+        52.9
+      ],
+      [
+        45.8
+      ],
+      [
+        42.4
+      ],
+      [
+        52.2
+      ],
+      [
+        48.2
+      ],
+      [
+        45.2
+      ],
+      [
+        42.1
+      ],
+      [
+        53.2
+      ],
+      [
+        47.6
+      ],
+      [
+        54.1
+      ],
+      [
+        54.7
+      ],
+      [
+        43.1
+      ],
+      [
+        44.0
+      ],
+      [
+        50.2
+      ],
+      [
+        40.5
+      ],
+      [
+        50.0
+      ],
+      [
+        45.8
+      ],
+      [
+        47.2
+      ],
+      [
+        55.2
+      ],
+      [
+        44.0
+      ],
+      [
+        42.1
+      ],
+      [
+        45.0
+      ],
+      [
+        55.7
+      ],
+      [
+        47.6
+      ]
+    ]
+  ],
+  "output": "CP_REJECTED",
+  "units": "J/(mol Fe K)",
+  "reference": "Sugie et al. (2010), p. 678 (PDF 6), Fig. 9",
+  "bibtex": "Sugie2010Fe",
+  "source": {
+    "doi": "10.2355/tetsutohagane.96.673",
+    "snapshot_sha256": "293862af3a0b979a54889c9a611361a59755703ed862cdca44dbc4563ff52e16",
+    "audit": "source-data/Sugie2010-Fe.md",
+    "locator": "p. 678 (PDF 6), Fig. 9",
+    "pressure": "Unreported; 101325 Pa nominal only. Initial pumpdown is not operating pressure.",
+    "units": "J/(mol Fe K)",
+    "transcription": "source-data/Sugie2010-figures.csv"
+  },
+  "comments": "Triangles f < 0.9. Authors reject simplified heat-transfer model here. Overlaps approximate."
+}

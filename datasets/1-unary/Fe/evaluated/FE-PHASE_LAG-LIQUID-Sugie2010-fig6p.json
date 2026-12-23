@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15,
+      298.15
+    ]
+  },
+  "values": [
+    [
+      [
+        69.6
+      ],
+      [
+        84.4
+      ],
+      [
+        96.1
+      ],
+      [
+        103.7
+      ],
+      [
+        122.5
+      ],
+      [
+        140.9
+      ],
+      [
+        152.2
+      ],
+      [
+        167.0
+      ]
+    ]
+  ],
+  "output": "PHASE_LAG",
+  "units": "degree",
+  "reference": "Sugie et al. (2010), p. 677 (PDF 5), Fig. 6",
+  "bibtex": "Sugie2010Fe",
+  "source": {
+    "doi": "10.2355/tetsutohagane.96.673",
+    "snapshot_sha256": "293862af3a0b979a54889c9a611361a59755703ed862cdca44dbc4563ff52e16",
+    "audit": "source-data/Sugie2010-Fe.md",
+    "locator": "p. 677 (PDF 5), Fig. 6",
+    "pressure": "Unreported; 101325 Pa nominal only. Initial pumpdown is not operating pressure.",
+    "units": "degree",
+    "transcription": "source-data/Sugie2010-figures.csv",
+    "dc_field_T": 10,
+    "tau_r_s": 5,
+    "tau_c_s": 1.22,
+    "f": 0.82,
+    "omega_rad_s": [
+      0.251,
+      0.378,
+      0.503,
+      0.627,
+      0.941,
+      1.257,
+      1.57,
+      1.884
+    ],
+    "temperature_index_only": "No row temperature supplied. 298.15 K placeholder, never evaluate."
+  },
+  "comments": "Frequency sweep; temperature not specified. 10 T model fails over full range. Central diamond partly overlapped."
+}

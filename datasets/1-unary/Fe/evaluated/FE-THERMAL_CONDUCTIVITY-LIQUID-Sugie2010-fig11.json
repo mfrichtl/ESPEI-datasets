@@ -1,0 +1,101 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1794.0,
+      1834.0,
+      1837.0,
+      1851.0,
+      1866.0,
+      1870.0,
+      1897.0,
+      1904.0,
+      1913.0,
+      1941.0,
+      1974.0,
+      1999.0,
+      2050.0
+    ]
+  },
+  "values": [
+    [
+      [
+        38.2
+      ],
+      [
+        39.6
+      ],
+      [
+        40.7
+      ],
+      [
+        40.7
+      ],
+      [
+        38.9
+      ],
+      [
+        39.0
+      ],
+      [
+        37.3
+      ],
+      [
+        39.0
+      ],
+      [
+        38.5
+      ],
+      [
+        39.2
+      ],
+      [
+        36.3
+      ],
+      [
+        38.1
+      ],
+      [
+        38.4
+      ]
+    ]
+  ],
+  "output": "THERMAL_CONDUCTIVITY",
+  "units": "W/(m K)",
+  "reference": "Sugie et al. (2010), p. 680 (PDF 8), Fig. 11",
+  "bibtex": "Sugie2010Fe",
+  "source": {
+    "doi": "10.2355/tetsutohagane.96.673",
+    "snapshot_sha256": "293862af3a0b979a54889c9a611361a59755703ed862cdca44dbc4563ff52e16",
+    "audit": "source-data/Sugie2010-Fe.md",
+    "locator": "p. 680 (PDF 8), Fig. 11",
+    "pressure": "Unreported; 101325 Pa nominal only. Initial pumpdown is not operating pressure.",
+    "units": "W/(m K)",
+    "transcription": "source-data/Sugie2010-figures.csv",
+    "field_T": [
+      9,
+      10
+    ],
+    "shape_example_horizontal_over_vertical": 0.95,
+    "estimated_shape_effect_percent": 6
+  },
+  "comments": "9 and 10 T measured series, dependent on density and Cp. Table 4 lacks a temperature key. No independent fit."
+}

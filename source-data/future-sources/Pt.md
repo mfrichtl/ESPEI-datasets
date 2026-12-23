@@ -1,5 +1,7 @@
 # Pt — source checklist
 
+- [ ] [Fukuyama et al. (2007)](https://doi.org/10.1088/0957-0233/18/7/036) — [Sugie](../Sugie2010-Fe.md) [2], separate solid Pt sphere observations from calibration properties.
+
 - [ ] [Wilthan et al. (2004)](https://doi.org/10.1007/s10765-004-5756-7) — [Lee](../Lee2013-Fe.md) [32], primary Pt DSC and pulse enthalpy/resistivity; verify calibration vs [Fe](Fe.md), [Ni](Ni.md).
 
 - [ ] [Kurrelmeyer–Mais–Green (1943)](https://doi.org/10.1063/1.1770101) — [Pochapsky ref. 3](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), pulse-calorimetry precursor. Check which wire observations are new and which values are calibration inputs.

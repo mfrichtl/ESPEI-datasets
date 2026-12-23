@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": [
+      298.15
+    ]
+  },
+  "values": [
+    [
+      [
+        7030
+      ]
+    ]
+  ],
+  "output": "MELTING_DENSITY",
+  "units": "kg/m3",
+  "reference": "Sugie et al. (2010), p. 673 (PDF 1), §1",
+  "bibtex": "Sugie2010Fe",
+  "source": {
+    "doi": "10.2355/tetsutohagane.96.673",
+    "snapshot_sha256": "293862af3a0b979a54889c9a611361a59755703ed862cdca44dbc4563ff52e16",
+    "audit": "source-data/Sugie2010-Fe.md",
+    "locator": "p. 673 (PDF 1), §1",
+    "pressure": "Unreported; 101325 Pa nominal only. Initial pumpdown is not operating pressure.",
+    "units": "kg/m3",
+    "temperature_index_only": "No row temperature supplied. 298.15 K placeholder, never evaluate."
+  },
+  "comments": "At melting; quoted design input only, see [6]. No new measurement."
+}
