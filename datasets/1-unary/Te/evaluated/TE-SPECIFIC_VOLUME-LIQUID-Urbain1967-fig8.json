@@ -1,0 +1,358 @@
+{
+  "disabled": true,
+  "components": [
+    "TE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPECIFIC_VOLUME",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      734.84,
+      754.74,
+      765.19,
+      772.65,
+      787.08,
+      795.54,
+      806.48,
+      820.91,
+      829.37,
+      838.82,
+      848.77,
+      862.7,
+      882.11,
+      905.99,
+      917.43,
+      935.84,
+      956.23,
+      986.09,
+      1025.89,
+      727.88,
+      742.8,
+      755.74,
+      770.16,
+      792.55,
+      812.45,
+      837.33,
+      862.2,
+      877.13,
+      735.34,
+      725.39,
+      762.7,
+      804.99,
+      842.3,
+      887.08,
+      926.88,
+      966.68,
+      1011.46,
+      1051.26,
+      1084.59
+    ],
+    "X_TE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.172802
+      ],
+      [
+        0.172445
+      ],
+      [
+        0.173069
+      ],
+      [
+        0.172916
+      ],
+      [
+        0.173883
+      ],
+      [
+        0.173768
+      ],
+      [
+        0.173997
+      ],
+      [
+        0.174392
+      ],
+      [
+        0.174608
+      ],
+      [
+        0.17401
+      ],
+      [
+        0.174112
+      ],
+      [
+        0.174519
+      ],
+      [
+        0.17499
+      ],
+      [
+        0.17527
+      ],
+      [
+        0.175257
+      ],
+      [
+        0.175982
+      ],
+      [
+        0.176059
+      ],
+      [
+        0.176606
+      ],
+      [
+        0.1777
+      ],
+      [
+        0.173832
+      ],
+      [
+        0.173819
+      ],
+      [
+        0.17387
+      ],
+      [
+        0.17401
+      ],
+      [
+        0.17429
+      ],
+      [
+        0.174557
+      ],
+      [
+        0.174888
+      ],
+      [
+        0.175295
+      ],
+      [
+        0.175575
+      ],
+      [
+        0.179201
+      ],
+      [
+        0.172471
+      ],
+      [
+        0.173069
+      ],
+      [
+        0.173768
+      ],
+      [
+        0.174379
+      ],
+      [
+        0.175104
+      ],
+      [
+        0.175753
+      ],
+      [
+        0.176415
+      ],
+      [
+        0.177153
+      ],
+      [
+        0.177814
+      ],
+      [
+        0.178361
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig8, p. 436 (PDF 9)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Secondary plots; Lucas discussed but bar ownership and units require originals. No VM fitting. Endcaps in CSV.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      461.69,
+      481.59,
+      492.04,
+      499.5,
+      513.93,
+      522.39,
+      533.33,
+      547.76,
+      556.22,
+      565.67,
+      575.62,
+      589.55,
+      608.96,
+      632.84,
+      644.28,
+      662.69,
+      683.08,
+      712.94,
+      752.74,
+      454.73,
+      469.65,
+      482.59,
+      497.01,
+      519.4,
+      539.3,
+      564.18,
+      589.05,
+      603.98,
+      462.19,
+      452.24,
+      489.55,
+      531.84,
+      569.15,
+      613.93,
+      653.73,
+      693.53,
+      738.31,
+      778.11,
+      811.44
+    ],
+    "series": [
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "unassigned bars",
+      "Klemm curve 1",
+      "Klemm curve 1",
+      "Klemm curve 1",
+      "Klemm curve 1",
+      "Klemm curve 1",
+      "Klemm curve 1",
+      "Klemm curve 1",
+      "Klemm curve 1",
+      "Klemm curve 1",
+      "Smith and Spitzer square",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2",
+      "Vertman and Samarin line 2"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      221,
+      2.01,
+      500,
+      655,
+      78600,
+      0.172
+    ],
+    "bar_endcaps_y_px": [
+      [
+        559,
+        651
+      ],
+      [
+        595,
+        644
+      ],
+      [
+        505,
+        613
+      ],
+      [
+        536,
+        614
+      ],
+      [
+        482,
+        556
+      ],
+      [
+        442,
+        568
+      ],
+      [
+        477,
+        545
+      ],
+      [
+        431,
+        488
+      ],
+      [
+        431,
+        478
+      ],
+      [
+        450,
+        532
+      ],
+      [
+        454,
+        514
+      ],
+      [
+        416,
+        500
+      ],
+      [
+        389,
+        444
+      ],
+      [
+        375,
+        443
+      ],
+      [
+        363,
+        437
+      ],
+      [
+        315,
+        381
+      ],
+      [
+        312,
+        359
+      ],
+      [
+        226,
+        344
+      ],
+      [
+        167,
+        246
+      ]
+    ],
+    "endcap_note": "First 19 rows; no statistical interpretation."
+  },
+  "units": "cm^3/g (inferred)"
+}

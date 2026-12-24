@@ -1,0 +1,84 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2",
+    "FCC_A1",
+    "LIQUID"
+  ],
+  "output": "ZPF",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1183.15,
+      1664.15,
+      1808.15
+    ]
+  },
+  "values": [
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "FCC_A1",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "BCC_A2",
+        [],
+        []
+      ]
+    ],
+    [
+      [
+        "BCC_A2",
+        [],
+        []
+      ],
+      [
+        "LIQUID",
+        [],
+        []
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), transitions, p. 432 (PDF 5)",
+  "bibtex": "Urbain1967",
+  "comments": "Comparison only: magnetic plot labels or transition context, not established independent coexistence determinations. Ge text and plot disagree; Te time dependent, solid source label only.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      910,
+      1391,
+      1535
+    ],
+    "series": [
+      "BCC_A2/FCC_A1",
+      "FCC_A1/BCC_A2",
+      "BCC_A2/LIQUID"
+    ],
+    "reported_plus_minus_K": [
+      null,
+      null,
+      null
+    ]
+  },
+  "broadcast_conditions": false
+}

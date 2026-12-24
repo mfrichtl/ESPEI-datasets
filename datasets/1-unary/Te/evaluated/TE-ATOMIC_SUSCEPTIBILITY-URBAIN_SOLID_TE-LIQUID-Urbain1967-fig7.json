@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "TE"
+  ],
+  "phases": [
+    "URBAIN_SOLID_TE",
+    "LIQUID"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      724.67,
+      724.57,
+      724.67
+    ],
+    "X_TE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -30.9202
+      ],
+      [
+        -20.0
+      ],
+      [
+        -8.0982
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig7, p. 435 (PDF 8)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Time-dependent sequence at melting; text 451 ±0.5 °C. Pixel differences not a temperature ramp.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      451.52,
+      451.42,
+      451.52
+    ],
+    "series": [
+      "5",
+      "6",
+      "7"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      121,
+      9.86,
+      400,
+      941,
+      24.45,
+      -40
+    ]
+  },
+  "units": "10^-6 cgs per gram-atom"
+}

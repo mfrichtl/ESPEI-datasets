@@ -1,0 +1,123 @@
+{
+  "disabled": true,
+  "components": [
+    "TE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      725.9,
+      739.08,
+      761.06,
+      787.44,
+      818.2,
+      848.97,
+      892.93,
+      936.89,
+      980.84,
+      1035.79,
+      1090.73,
+      1134.69,
+      1167.66
+    ],
+    "X_TE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -7.619
+      ],
+      [
+        -6.0606
+      ],
+      [
+        -4.1558
+      ],
+      [
+        -2.5108
+      ],
+      [
+        -1.2121
+      ],
+      [
+        -0.2597
+      ],
+      [
+        0.9524
+      ],
+      [
+        1.7316
+      ],
+      [
+        2.4242
+      ],
+      [
+        3.1169
+      ],
+      [
+        3.5498
+      ],
+      [
+        3.8095
+      ],
+      [
+        4.0693
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig6, p. 435 (PDF 8)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Curve samples, overlaps Fig. 7. Left atomic axis, not electronic.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      452.75,
+      465.93,
+      487.91,
+      514.29,
+      545.05,
+      575.82,
+      619.78,
+      663.74,
+      707.69,
+      762.64,
+      817.58,
+      861.54,
+      894.51
+    ],
+    "series": [
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      358,
+      0.455,
+      0,
+      344,
+      11.55,
+      0
+    ]
+  },
+  "units": "10^-6 cgs per gram-atom"
+}

@@ -1,0 +1,76 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "SI"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1233.58,
+      1244.76,
+      1255.09,
+      1267.13,
+      1276.59
+    ],
+    "X_SI": [
+      0.028
+    ]
+  },
+  "values": [
+    [
+      [
+        1.0866
+      ],
+      [
+        1.1299
+      ],
+      [
+        1.1688
+      ],
+      [
+        1.2078
+      ],
+      [
+        1.2468
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig3alpha, p. 432 (PDF 5)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. 2.8 at.% Si bulk, right axis. Phase labels as plotted; no endpoint compositions.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      960.43,
+      971.61,
+      981.94,
+      993.98,
+      1003.44
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      141,
+      1.1625,
+      1000,
+      789,
+      231,
+      1
+    ]
+  },
+  "units": "10^4 g/cm^3 (inverse cgs mass susceptibility)"
+}

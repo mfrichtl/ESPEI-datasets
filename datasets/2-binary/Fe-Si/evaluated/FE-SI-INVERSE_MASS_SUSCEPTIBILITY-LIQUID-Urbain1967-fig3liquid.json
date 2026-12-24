@@ -1,0 +1,124 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "SI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1815.95,
+      1820.25,
+      1827.99,
+      1837.45,
+      1852.07,
+      1866.7,
+      1885.62,
+      1899.39,
+      1914.87,
+      1732.5,
+      1754.01,
+      1775.52,
+      1797.02
+    ],
+    "X_SI": [
+      0.028
+    ]
+  },
+  "values": [
+    [
+      [
+        3.9913
+      ],
+      [
+        4.0173
+      ],
+      [
+        4.0433
+      ],
+      [
+        4.0736
+      ],
+      [
+        4.1212
+      ],
+      [
+        4.1602
+      ],
+      [
+        4.2078
+      ],
+      [
+        4.2554
+      ],
+      [
+        4.29
+      ],
+      [
+        3.7576
+      ],
+      [
+        3.8225
+      ],
+      [
+        3.8831
+      ],
+      [
+        3.9567
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig3liquid, p. 432 (PDF 5)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. 2.8 at.% Si bulk, right axis. Phase labels as plotted; no endpoint compositions.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      1542.8,
+      1547.1,
+      1554.84,
+      1564.3,
+      1578.92,
+      1593.55,
+      1612.47,
+      1626.24,
+      1641.72,
+      1459.35,
+      1480.86,
+      1502.37,
+      1523.87
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "cooling continuation",
+      "cooling continuation",
+      "cooling continuation",
+      "cooling continuation"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      141,
+      1.1625,
+      1000,
+      789,
+      231,
+      1
+    ]
+  },
+  "units": "10^4 g/cm^3 (inverse cgs mass susceptibility)"
+}

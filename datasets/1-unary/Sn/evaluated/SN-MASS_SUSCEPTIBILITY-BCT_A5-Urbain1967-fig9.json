@@ -1,0 +1,165 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "BCT_A5"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      422.16,
+      425.13,
+      431.07,
+      438.99,
+      446.91,
+      451.86,
+      458.3,
+      473.15,
+      482.06,
+      488.99,
+      492.95,
+      500.87,
+      415.72,
+      433.05,
+      441.47,
+      450.87,
+      463.74,
+      470.18,
+      478.6,
+      485.03
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        29.1176
+      ],
+      [
+        30.5882
+      ],
+      [
+        30.3922
+      ],
+      [
+        30.3922
+      ],
+      [
+        30.5882
+      ],
+      [
+        30.3922
+      ],
+      [
+        30.3922
+      ],
+      [
+        30.4902
+      ],
+      [
+        30.3922
+      ],
+      [
+        30.098
+      ],
+      [
+        29.4118
+      ],
+      [
+        30.3922
+      ],
+      [
+        31.5686
+      ],
+      [
+        31.6667
+      ],
+      [
+        31.6667
+      ],
+      [
+        31.6667
+      ],
+      [
+        31.4706
+      ],
+      [
+        31.5686
+      ],
+      [
+        31.5686
+      ],
+      [
+        31.5686
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig9, p. 437 (PDF 10)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Left ordinate. Liquid cooling continuation retained; not electronic term.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      149.01,
+      151.98,
+      157.92,
+      165.84,
+      173.76,
+      178.71,
+      185.15,
+      200.0,
+      208.91,
+      215.84,
+      219.8,
+      227.72,
+      142.57,
+      159.9,
+      168.32,
+      177.72,
+      190.59,
+      197.03,
+      205.45,
+      211.88
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      142,
+      2.02,
+      200,
+      350,
+      10.2,
+      0
+    ]
+  },
+  "units": "10^-9 cm^3/g"
+}

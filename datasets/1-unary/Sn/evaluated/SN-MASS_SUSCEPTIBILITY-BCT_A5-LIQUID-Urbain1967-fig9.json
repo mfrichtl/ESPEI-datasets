@@ -1,0 +1,76 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "BCT_A5",
+    "LIQUID"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      504.83,
+      504.83,
+      504.83,
+      504.83,
+      504.34
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.9412
+      ],
+      [
+        -2.549
+      ],
+      [
+        -9.6078
+      ],
+      [
+        -16.8627
+      ],
+      [
+        -27.6471
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig9, p. 437 (PDF 10)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Vertical transition markers, no phase fractions.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      231.68,
+      231.68,
+      231.68,
+      231.68,
+      231.19
+    ],
+    "series": [
+      "transition",
+      "transition",
+      "transition",
+      "transition",
+      "transition"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      142,
+      2.02,
+      200,
+      350,
+      10.2,
+      0
+    ]
+  },
+  "units": "10^-9 cm^3/g"
+}

@@ -37,3 +37,7 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [200](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=216) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+
+- [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 3 bulk 2.8 at.% Si branches and transitions, no phase composition inference. See [Fe](Fe.md).
+
+- [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Fe-Si series and calibration; shared study. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Ge](Ge.md), [Sn](Sn.md), [Te](Te.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).

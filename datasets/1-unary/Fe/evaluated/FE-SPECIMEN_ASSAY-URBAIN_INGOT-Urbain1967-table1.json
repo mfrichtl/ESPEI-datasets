@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "URBAIN_INGOT"
+  ],
+  "output": "SPECIMEN_ASSAY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.003
+      ],
+      [
+        0.002
+      ],
+      [
+        0.008
+      ],
+      [
+        0.001
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), table1, p. 431 (PDF 4)",
+  "bibtex": "Urbain1967",
+  "comments": "Example IRSID ingot; metadata only, after C strictly below the value. No phase assignment or impurity correction.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "series": [
+      "before O",
+      "before C",
+      "after O",
+      "after C upper bound (<)"
+    ],
+    "index_only": "T=0 placeholder for no single measurement temperature; never evaluate at zero."
+  },
+  "units": "wt.%"
+}

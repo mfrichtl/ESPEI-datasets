@@ -1,0 +1,231 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1189.71,
+      1203.47,
+      1219.82,
+      1257.67,
+      1272.29,
+      1292.93,
+      1310.14,
+      1343.69,
+      1359.17,
+      1392.72,
+      1406.48,
+      1429.71,
+      1446.05,
+      1489.92,
+      1501.97,
+      1522.61,
+      1540.68,
+      1562.18,
+      1587.99,
+      1600.89,
+      1615.52,
+      1628.42,
+      1645.62,
+      1662.83,
+      1239.6,
+      1326.48,
+      1375.52,
+      1461.54,
+      1513.15,
+      1551.0,
+      1573.37
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3.6678
+      ],
+      [
+        3.6721
+      ],
+      [
+        3.6808
+      ],
+      [
+        3.707
+      ],
+      [
+        3.72
+      ],
+      [
+        3.7331
+      ],
+      [
+        3.7418
+      ],
+      [
+        3.768
+      ],
+      [
+        3.7723
+      ],
+      [
+        3.8028
+      ],
+      [
+        3.8159
+      ],
+      [
+        3.842
+      ],
+      [
+        3.8595
+      ],
+      [
+        3.8987
+      ],
+      [
+        3.9074
+      ],
+      [
+        3.9336
+      ],
+      [
+        3.951
+      ],
+      [
+        3.9858
+      ],
+      [
+        4.0163
+      ],
+      [
+        4.0294
+      ],
+      [
+        4.0512
+      ],
+      [
+        4.0686
+      ],
+      [
+        4.0904
+      ],
+      [
+        4.1166
+      ],
+      [
+        3.6983
+      ],
+      [
+        3.7593
+      ],
+      [
+        3.7941
+      ],
+      [
+        3.8813
+      ],
+      [
+        3.9248
+      ],
+      [
+        3.9553
+      ],
+      [
+        3.9946
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig3, p. 432 (PDF 5)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. ",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      916.56,
+      930.32,
+      946.67,
+      984.52,
+      999.14,
+      1019.78,
+      1036.99,
+      1070.54,
+      1086.02,
+      1119.57,
+      1133.33,
+      1156.56,
+      1172.9,
+      1216.77,
+      1228.82,
+      1249.46,
+      1267.53,
+      1289.03,
+      1314.84,
+      1327.74,
+      1342.37,
+      1355.27,
+      1372.47,
+      1389.68,
+      966.45,
+      1053.33,
+      1102.37,
+      1188.39,
+      1240.0,
+      1277.85,
+      1300.22
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      141,
+      1.1625,
+      1000,
+      903,
+      229.5,
+      2.5
+    ]
+  },
+  "units": "10^4 g/cm^3 (inverse cgs mass susceptibility)"
+}

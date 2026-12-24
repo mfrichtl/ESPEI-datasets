@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1",
+    "LIQUID"
+  ],
+  "output": "ZPF",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1726.15
+    ]
+  },
+  "values": [
+    [
+      [
+        "FCC_A1",
+        [],
+        []
+      ],
+      [
+        "LIQUID",
+        [],
+        []
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), transitions, p. 432 (PDF 5)",
+  "bibtex": "Urbain1967",
+  "comments": "Comparison only: magnetic plot labels or transition context, not established independent coexistence determinations. Ge text and plot disagree; Te time dependent, solid source label only.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      1453
+    ],
+    "series": [
+      "FCC_A1/LIQUID"
+    ],
+    "reported_plus_minus_K": [
+      1
+    ]
+  },
+  "broadcast_conditions": false
+}

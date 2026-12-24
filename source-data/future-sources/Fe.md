@@ -56,7 +56,7 @@
 - [ ] Yoo et al. (1993), [Phys. Rev. Lett. 70, 3931](https://doi.org/10.1103/PhysRevLett.70.3931) — Anderson Fig. 7 replot, verify shock temperatures, pressures and phase assignments from originals.
 - [x] [Waseda & Suzuki (1970)](../Waseda1970-Fe.md) — Anderson Appendix A and Gambino [44]; disabled neutron pattern, coupled magnetic and structural reductions, conditional density check and secondary comparisons.
 - [ ] [Weber (1977)](https://doi.org/10.1016/0375-9601(77)90271-7) — liquid Fe magnetic literature search; recover small-Q neutron data, temperature range and separation of structural scattering.
-- [ ] [Urbain & Übelacker (1967)](https://doi.org/10.1080/00018736700101535) — Gambino preprint [45]; recover primary liquid susceptibility versus T, background and effective-moment reduction. Also check Co, Ni, Ge, Sn and Te when obtaining the paper.
+- [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 3 and Table 2 archived; cooling extension provisional, Fig. 4 duplicate. Waseda 4.4 μB is rounded reuse. Also [Fe–Si](Fe-Si.md).
 - [x] [Gambino et al. (2020), arXiv v1](../Gambino2020-Fe.md) — calculated liquid and BCC spin landscapes, moments and related comparisons disabled; site frequencies unavailable.
 - [ ] [Korell et al. (2019)](https://doi.org/10.1103/PhysRevLett.122.086601) — Gambino preprint [47]; inspect spin-polarized vs spin-degenerate simulations along ambient isobar separately from compression. Transport is not calorimetry.
 - [ ] [González et al. (2023)](https://doi.org/10.1029/2022JB025119) — liquid electronic search, §3.3 Fig. 15; seek numerical spin-resolved DOS, normalization and ambient density; melting-line sequence is not isobaric.
@@ -552,3 +552,10 @@
 - [ ] [Stoner, Ferromagnetism](https://doi.org/10.1088/0034-4885/11/1/304) — [Waseda](../Waseda1970-Fe.md) [26], review: trace α-Fe effective moment 2.35 μB; check 1947/48 date.
 - [ ] [Shull & Wilkinson (1955)](https://doi.org/10.1103/PhysRev.97.304) — [Waseda](../Waseda1970-Fe.md) [27], check α-Fe neutron 2.2 μB vs alloy context; Crossref cited DOI ends 889 in error.
 - [ ] [Nakagawa (1957)](https://doi.org/10.1143/JPSJ.12.700) — [Waseda](../Waseda1970-Fe.md) [3 follow-up], solid and liquid susceptibility; check unary endpoints and overlap with 1956. See [Ni](Ni.md), [Fe-Ni](Fe-Ni.md).
+
+- [ ] Vertman & Samarin, Structure and Properties of Liquid Metals (Moscow, 1960) — p. 432, trace reported 1650 °C anomaly against 1962 JISI and later IRSID non-reproduction. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] E. Wachtel, Rev. Métall. 59, 416 (1962) — §2, method guide; verify gradient calibration and reference metal. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] Wachtel & Urbain, C. R. Acad. Sci. Paris 255, 2382 (1962) — §§2–3, prior balance and susceptibility results; check reused IRSID series. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] Wachtel & Übelacker, Z. Metallk. 56, 349 (1965) — p. 438, verify systems and magnetic data overlap. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] Ruppersberg, private communication — p. 433, identify published liquid Fe diffraction behind coordination estimate 10–11. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Fe series and calibration; shared study. See [Co](Co.md), [Ni](Ni.md), [Ge](Ge.md), [Sn](Sn.md), [Te](Te.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).

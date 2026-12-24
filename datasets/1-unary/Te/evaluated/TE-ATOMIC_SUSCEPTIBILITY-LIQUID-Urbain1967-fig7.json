@@ -1,0 +1,189 @@
+{
+  "disabled": true,
+  "components": [
+    "TE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      725.79,
+      728.63,
+      734.61,
+      738.46,
+      742.93,
+      745.87,
+      750.03,
+      754.18,
+      759.46,
+      764.12,
+      768.38,
+      772.95,
+      775.08,
+      730.05,
+      732.78,
+      693.74,
+      698.61,
+      703.58,
+      708.85,
+      715.04,
+      722.44,
+      736.33,
+      746.88,
+      770.51
+    ],
+    "X_TE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -7.6892
+      ],
+      [
+        -7.4438
+      ],
+      [
+        -6.9939
+      ],
+      [
+        -6.6258
+      ],
+      [
+        -6.0123
+      ],
+      [
+        -6.135
+      ],
+      [
+        -5.3579
+      ],
+      [
+        -4.9898
+      ],
+      [
+        -5.0716
+      ],
+      [
+        -4.9898
+      ],
+      [
+        -4.3354
+      ],
+      [
+        -3.681
+      ],
+      [
+        -3.272
+      ],
+      [
+        -7.4029
+      ],
+      [
+        -7.1575
+      ],
+      [
+        -11.2065
+      ],
+      [
+        -10.9202
+      ],
+      [
+        -10.5521
+      ],
+      [
+        -9.6933
+      ],
+      [
+        -8.8753
+      ],
+      [
+        -8.18
+      ],
+      [
+        -6.4213
+      ],
+      [
+        -5.4806
+      ],
+      [
+        -3.9264
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig7, p. 435 (PDF 8)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Cooling extension below melting may be nonequilibrium. See kinetic discussion p. 436.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      452.64,
+      455.48,
+      461.46,
+      465.31,
+      469.78,
+      472.72,
+      476.88,
+      481.03,
+      486.31,
+      490.97,
+      495.23,
+      499.8,
+      501.93,
+      456.9,
+      459.63,
+      420.59,
+      425.46,
+      430.43,
+      435.7,
+      441.89,
+      449.29,
+      463.18,
+      473.73,
+      497.36
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "open",
+      "open",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      121,
+      9.86,
+      400,
+      941,
+      24.45,
+      -40
+    ]
+  },
+  "units": "10^-6 cgs per gram-atom"
+}

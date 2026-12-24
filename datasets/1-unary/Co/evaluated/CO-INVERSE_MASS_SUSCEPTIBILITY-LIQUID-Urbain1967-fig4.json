@@ -1,0 +1,141 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1784.08,
+      1800.28,
+      1817.28,
+      1851.29,
+      1870.72,
+      1886.11,
+      1897.44,
+      1907.97,
+      1920.11,
+      1832.66,
+      1861.0,
+      1658.58,
+      1674.77,
+      1702.3,
+      1736.31,
+      1753.31
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.9153
+      ],
+      [
+        2.0085
+      ],
+      [
+        2.1017
+      ],
+      [
+        2.2966
+      ],
+      [
+        2.4322
+      ],
+      [
+        2.4915
+      ],
+      [
+        2.5763
+      ],
+      [
+        2.6356
+      ],
+      [
+        2.7034
+      ],
+      [
+        2.178
+      ],
+      [
+        2.4068
+      ],
+      [
+        1.1949
+      ],
+      [
+        1.2797
+      ],
+      [
+        1.4492
+      ],
+      [
+        1.6356
+      ],
+      [
+        1.7542
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig4, p. 433 (PDF 6)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Phase split at source melting label; upper cooling extension provisional.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      1510.93,
+      1527.13,
+      1544.13,
+      1578.14,
+      1597.57,
+      1612.96,
+      1624.29,
+      1634.82,
+      1646.96,
+      1559.51,
+      1587.85,
+      1385.43,
+      1401.62,
+      1429.15,
+      1463.16,
+      1480.16
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "cooling",
+      "cooling",
+      "cooling upper branch below melt",
+      "cooling upper branch below melt",
+      "cooling upper branch below melt",
+      "cooling upper branch below melt",
+      "cooling upper branch below melt"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      153,
+      1.235,
+      1000,
+      409,
+      118,
+      0.5
+    ]
+  },
+  "units": "10^4 g/cm^3 (inverse cgs mass susceptibility)"
+}

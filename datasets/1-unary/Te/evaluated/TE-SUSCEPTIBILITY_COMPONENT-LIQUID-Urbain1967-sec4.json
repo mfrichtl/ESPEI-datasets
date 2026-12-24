@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "components": [
+    "TE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SUSCEPTIBILITY_COMPONENT",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_TE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5.8
+      ],
+      [
+        17.8
+      ],
+      [
+        -12
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), sec4, p. 434 (PDF 7)",
+  "bibtex": "Urbain1967",
+  "comments": "pp. 434–436: no unique T; high-T comparison, not assigned to melting. Electronic limit around 900 °C; ionic assumption above 900 °C attributed to Risi and Yuan. Linked components.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      null,
+      null,
+      null
+    ],
+    "series": [
+      "atomic",
+      "electronic calculated",
+      "ionic assumed"
+    ],
+    "index_only": "T=0 placeholder for no single measurement temperature; never evaluate at zero."
+  },
+  "units": "10^-6 cgs per gram-atom"
+}

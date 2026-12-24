@@ -1,0 +1,123 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1672.29,
+      1683.47,
+      1692.93,
+      1701.54,
+      1713.58,
+      1724.76,
+      1736.81,
+      1752.29,
+      1768.63,
+      1778.1,
+      1790.14,
+      1800.46,
+      1810.78
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.5784
+      ],
+      [
+        2.6133
+      ],
+      [
+        2.6612
+      ],
+      [
+        2.6961
+      ],
+      [
+        2.744
+      ],
+      [
+        2.7919
+      ],
+      [
+        2.8442
+      ],
+      [
+        2.9052
+      ],
+      [
+        2.9749
+      ],
+      [
+        3.0185
+      ],
+      [
+        3.0664
+      ],
+      [
+        3.1187
+      ],
+      [
+        3.1492
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig3, p. 432 (PDF 5)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. ",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      1399.14,
+      1410.32,
+      1419.78,
+      1428.39,
+      1440.43,
+      1451.61,
+      1463.66,
+      1479.14,
+      1495.48,
+      1504.95,
+      1516.99,
+      1527.31,
+      1537.63
+    ],
+    "series": [
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating",
+      "delta heating"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      141,
+      1.1625,
+      1000,
+      903,
+      229.5,
+      2.5
+    ]
+  },
+  "units": "10^4 g/cm^3 (inverse cgs mass susceptibility)"
+}

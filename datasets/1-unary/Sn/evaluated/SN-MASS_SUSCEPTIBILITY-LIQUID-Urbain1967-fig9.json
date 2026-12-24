@@ -1,0 +1,207 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      521.66,
+      538.99,
+      560.28,
+      566.22,
+      587.51,
+      629.09,
+      667.21,
+      671.66,
+      703.84,
+      724.14,
+      747.41,
+      764.73,
+      790.48,
+      854.83,
+      490.48,
+      500.87,
+      510.28,
+      530.58,
+      549.39,
+      590.48,
+      628.6,
+      642.46,
+      661.76,
+      690.97,
+      710.28,
+      733.05,
+      765.23
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -29.902
+      ],
+      [
+        -30.1961
+      ],
+      [
+        -30.098
+      ],
+      [
+        -29.902
+      ],
+      [
+        -29.902
+      ],
+      [
+        -28.7255
+      ],
+      [
+        -28.7255
+      ],
+      [
+        -29.6078
+      ],
+      [
+        -26.0784
+      ],
+      [
+        -26.9608
+      ],
+      [
+        -25.8824
+      ],
+      [
+        -26.7647
+      ],
+      [
+        -25.0
+      ],
+      [
+        -23.1373
+      ],
+      [
+        -30.6863
+      ],
+      [
+        -30.1961
+      ],
+      [
+        -28.7255
+      ],
+      [
+        -29.902
+      ],
+      [
+        -28.5294
+      ],
+      [
+        -27.451
+      ],
+      [
+        -27.1569
+      ],
+      [
+        -27.1569
+      ],
+      [
+        -25.7843
+      ],
+      [
+        -23.3333
+      ],
+      [
+        -23.4314
+      ],
+      [
+        -23.4314
+      ],
+      [
+        -23.3333
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig9, p. 437 (PDF 10)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Left ordinate. Liquid cooling continuation retained; not electronic term.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      248.51,
+      265.84,
+      287.13,
+      293.07,
+      314.36,
+      355.94,
+      394.06,
+      398.51,
+      430.69,
+      450.99,
+      474.26,
+      491.58,
+      517.33,
+      581.68,
+      217.33,
+      227.72,
+      237.13,
+      257.43,
+      276.24,
+      317.33,
+      355.45,
+      369.31,
+      388.61,
+      417.82,
+      437.13,
+      459.9,
+      492.08
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      142,
+      2.02,
+      200,
+      350,
+      10.2,
+      0
+    ]
+  },
+  "units": "10^-9 cm^3/g"
+}

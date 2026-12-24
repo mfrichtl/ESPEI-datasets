@@ -1,6 +1,6 @@
 # Sn — source checklist
 
-- [ ] [Urbain & Übelacker (1967)](https://doi.org/10.1080/00018736700101535) — [Fe](Fe.md) magnetic search, Gambino preprint [45]; recover primary liquid Sn susceptibility, units and temperatures.
+- [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 9 branches and electronic comparison.
 
 - [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — four white-Sn and four liquid drops relative to white Sn at 18 °C, including the 148 °C repeat. Derived fusion and interval means disabled. See [Al](Al.md) for companion metals.
 - [ ] Iitaka, *Sci. Rep. Tohoku Univ.* **8**, 99 (1919), and Pionchon, *C. R.* **103**, 1122 (1886) / **104**, 106 (1887) — Awbery–Griffiths [4, 17], p. 396. Recover primary liquid Sn heat-content or heat-capacity evidence and separate Iitaka's literature-adjusted fusion estimate.
@@ -30,3 +30,6 @@
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Sn behind the model comparison; title and pages missing.
 
 - [ ] [Furukawa et al. (1963)](https://doi.org/10.1080/14786436308212495) — [Waseda](../Waseda1970-Fe.md) [25], liquid structure and subsidiary maximum.
+
+- [ ] R. Brözel, Diplomarbeit, Stuttgart (1962) — p. 437, liquid Sn X-ray local order; compare direction of thermal cycling. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Sn series and calibration; shared study. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Ge](Ge.md), [Te](Te.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).

@@ -1,0 +1,153 @@
+{
+  "disabled": true,
+  "components": [
+    "GE"
+  ],
+  "phases": [
+    "DIAMOND_A4"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      763.26,
+      775.82,
+      786.81,
+      797.8,
+      810.36,
+      854.31,
+      882.57,
+      921.82,
+      962.63,
+      1000.31,
+      1050.54,
+      1092.93,
+      1113.34,
+      1171.42,
+      1187.12,
+      1199.68,
+      1212.24,
+      1229.51
+    ],
+    "X_GE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -8.0792
+      ],
+      [
+        -7.8812
+      ],
+      [
+        -7.7624
+      ],
+      [
+        -7.6436
+      ],
+      [
+        -7.5644
+      ],
+      [
+        -7.2871
+      ],
+      [
+        -7.4059
+      ],
+      [
+        -7.4455
+      ],
+      [
+        -7.4455
+      ],
+      [
+        -7.5248
+      ],
+      [
+        -7.6436
+      ],
+      [
+        -7.6832
+      ],
+      [
+        -7.7228
+      ],
+      [
+        -7.7624
+      ],
+      [
+        -7.7624
+      ],
+      [
+        -7.802
+      ],
+      [
+        -7.9208
+      ],
+      [
+        -7.9604
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig5, p. 434 (PDF 7)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Graph temperatures retained. Transition location conflicts with printed text.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      490.11,
+      502.67,
+      513.66,
+      524.65,
+      537.21,
+      581.16,
+      609.42,
+      648.67,
+      689.48,
+      727.16,
+      777.39,
+      819.78,
+      840.19,
+      898.27,
+      913.97,
+      926.53,
+      939.09,
+      956.36
+    ],
+    "series": [
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid",
+      "solid"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      137,
+      0.637,
+      600,
+      493,
+      25.25,
+      0
+    ]
+  },
+  "units": "10^-6 cgs per gram-atom"
+}

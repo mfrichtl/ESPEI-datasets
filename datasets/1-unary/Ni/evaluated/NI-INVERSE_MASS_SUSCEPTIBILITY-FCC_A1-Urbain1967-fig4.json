@@ -1,0 +1,171 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1275.58,
+      1393.8,
+      1435.9,
+      1453.72,
+      1473.96,
+      1517.68,
+      1536.31,
+      1564.65,
+      1602.7,
+      1623.76,
+      1645.62,
+      1676.39,
+      1697.44,
+      1716.06,
+      1265.05,
+      1308.78,
+      1346.02,
+      1408.37,
+      1490.15,
+      1583.27,
+      1663.43
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        10.8889
+      ],
+      [
+        12.5556
+      ],
+      [
+        13.0
+      ],
+      [
+        13.1944
+      ],
+      [
+        13.3889
+      ],
+      [
+        13.75
+      ],
+      [
+        13.9444
+      ],
+      [
+        14.1389
+      ],
+      [
+        14.4722
+      ],
+      [
+        14.6667
+      ],
+      [
+        14.8333
+      ],
+      [
+        15.0556
+      ],
+      [
+        15.1667
+      ],
+      [
+        15.3056
+      ],
+      [
+        10.7222
+      ],
+      [
+        11.4167
+      ],
+      [
+        11.8611
+      ],
+      [
+        12.75
+      ],
+      [
+        13.4722
+      ],
+      [
+        14.5278
+      ],
+      [
+        15.0
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig4, p. 433 (PDF 6)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Phase split at source melting label; upper cooling extension provisional.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      1002.43,
+      1120.65,
+      1162.75,
+      1180.57,
+      1200.81,
+      1244.53,
+      1263.16,
+      1291.5,
+      1329.55,
+      1350.61,
+      1372.47,
+      1403.24,
+      1424.29,
+      1442.91,
+      991.9,
+      1035.63,
+      1072.87,
+      1135.22,
+      1217.0,
+      1310.12,
+      1390.28
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      153,
+      1.235,
+      1000,
+      322,
+      36,
+      10
+    ]
+  },
+  "units": "10^4 g/cm^3 (inverse cgs mass susceptibility)"
+}

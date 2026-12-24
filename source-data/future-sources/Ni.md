@@ -1,6 +1,6 @@
 # Ni — source checklist
 
-- [ ] [Urbain & Übelacker (1967)](https://doi.org/10.1080/00018736700101535) — [Fe](Fe.md) magnetic search, Gambino preprint [45]; recover primary liquid Ni susceptibility, units and temperatures.
+- [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 4 continuous across melting; no inferred Curie moment.
 
 - [ ] [Seyhan & Egry (1999)](https://doi.org/10.1023/A:1022638400507) — [Wille](../Wille2002-Fe.md) [2], primary Ni surface tension, check [Ni–O](Ni-O.md) effects and [Fe–Ni](Fe-Ni.md).
 - [ ] [Lee et al. (1993)](https://doi.org/10.1002/srin.199301007) — Wille [5], primary oscillations, verify Ni endpoint vs [Fe–Ni](Fe-Ni.md).
@@ -177,3 +177,5 @@
 - [ ] Lucas, C. R. Acad. Sci. 256, 3760 (printed 1964) — [Waseda](../Waseda1970-Fe.md) [13], viscosity; verify year and elemental coverage. See [Fe](Fe.md), [Co](Co.md).
 - [ ] [Waseda et al. (1970)](https://doi.org/10.1002/pssb.19700390119) — [Waseda](../Waseda1970-Fe.md) [15], 1500 °C liquid diffraction; check magnetic detection limit and shared Fe protocol.
 - [ ] [Nakagawa (1957)](https://doi.org/10.1143/JPSJ.12.700) — [Waseda](../Waseda1970-Fe.md) [3 follow-up], solid and liquid susceptibility; check unary endpoints and overlap with 1956. See [Fe](Fe.md), [Fe-Ni](Fe-Ni.md).
+
+- [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Ni series and calibration; shared study. See [Fe](Fe.md), [Co](Co.md), [Ge](Ge.md), [Sn](Sn.md), [Te](Te.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).

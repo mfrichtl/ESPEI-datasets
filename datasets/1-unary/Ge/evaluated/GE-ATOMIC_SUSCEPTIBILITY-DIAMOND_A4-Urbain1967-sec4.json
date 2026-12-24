@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": [
+    "GE"
+  ],
+  "phases": [
+    "DIAMOND_A4"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1258.15
+    ],
+    "X_GE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -8
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), sec4, p. 434 (PDF 7)",
+  "bibtex": "Urbain1967",
+  "comments": "Unsupported magnetic property; jump liquid minus solid and electronic estimate dependent. Preserve printed 985 ±1 °C despite Fig. 5 conflict.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      985
+    ],
+    "series": [
+      "text at melting"
+    ]
+  },
+  "units": "10^-6 cgs per gram-atom"
+}

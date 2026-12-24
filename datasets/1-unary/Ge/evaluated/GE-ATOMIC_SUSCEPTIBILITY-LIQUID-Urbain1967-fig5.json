@@ -1,0 +1,141 @@
+{
+  "disabled": true,
+  "components": [
+    "GE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1246.78,
+      1278.17,
+      1311.14,
+      1355.1,
+      1399.05,
+      1435.16,
+      1483.83,
+      1502.66,
+      1523.07,
+      1559.18,
+      1590.58,
+      1135.32,
+      1191.83,
+      1329.98,
+      1373.93,
+      1460.28
+    ],
+    "X_GE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5.1881
+      ],
+      [
+        5.1881
+      ],
+      [
+        5.2673
+      ],
+      [
+        5.3465
+      ],
+      [
+        5.4257
+      ],
+      [
+        5.4653
+      ],
+      [
+        5.5446
+      ],
+      [
+        5.6238
+      ],
+      [
+        5.6238
+      ],
+      [
+        5.7822
+      ],
+      [
+        5.8218
+      ],
+      [
+        4.9901
+      ],
+      [
+        5.1089
+      ],
+      [
+        5.3069
+      ],
+      [
+        5.3465
+      ],
+      [
+        5.4257
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig5, p. 434 (PDF 7)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Fig. 5 crosses include lower-temperature extension; see text discrepancy.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      973.63,
+      1005.02,
+      1037.99,
+      1081.95,
+      1125.9,
+      1162.01,
+      1210.68,
+      1229.51,
+      1249.92,
+      1286.03,
+      1317.43,
+      862.17,
+      918.68,
+      1056.83,
+      1100.78,
+      1187.13
+    ],
+    "series": [
+      "liquid",
+      "liquid",
+      "liquid",
+      "liquid",
+      "liquid",
+      "liquid",
+      "liquid",
+      "liquid",
+      "liquid",
+      "liquid",
+      "liquid",
+      "cross",
+      "cross",
+      "cross",
+      "cross",
+      "cross"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      137,
+      0.637,
+      600,
+      493,
+      25.25,
+      0
+    ]
+  },
+  "units": "10^-6 cgs per gram-atom"
+}

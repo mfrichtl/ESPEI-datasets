@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PARAMAGNETIC_CURIE_TEMPERATURE",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -127
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), table2, p. 434 (PDF 7)",
+  "bibtex": "Urbain1967",
+  "comments": "Dependent Curie-Weiss reduction, not local moment or ordering temperature. t in °C. Co shared, not a phase difference.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      null
+    ],
+    "series": [
+      "liquid t > 1535"
+    ],
+    "reported_plus_minus": 20,
+    "index_only": "T=0 placeholder for no single measurement temperature; never evaluate at zero."
+  },
+  "units": "degC"
+}

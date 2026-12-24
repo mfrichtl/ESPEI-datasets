@@ -1,0 +1,93 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1748.45,
+      1776.79,
+      1813.23,
+      1831.85,
+      1844.81,
+      1873.15,
+      1797.04,
+      1855.34
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        15.5278
+      ],
+      [
+        15.7222
+      ],
+      [
+        15.8611
+      ],
+      [
+        16.0
+      ],
+      [
+        16.1667
+      ],
+      [
+        16.0833
+      ],
+      [
+        15.8333
+      ],
+      [
+        16.0278
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig4, p. 433 (PDF 6)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Phase split at source melting label; upper cooling extension provisional.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      1475.3,
+      1503.64,
+      1540.08,
+      1558.7,
+      1571.66,
+      1600.0,
+      1523.89,
+      1582.19
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "cooling",
+      "cooling"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      153,
+      1.235,
+      1000,
+      322,
+      36,
+      10
+    ]
+  },
+  "units": "10^4 g/cm^3 (inverse cgs mass susceptibility)"
+}

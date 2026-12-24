@@ -1,0 +1,166 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "SI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1315.3,
+      1323.04,
+      1332.5,
+      1341.97,
+      1354.01,
+      1364.33,
+      1373.8,
+      1386.7,
+      1398.74,
+      1409.06,
+      1421.11,
+      1433.15,
+      1446.05,
+      1458.96,
+      1474.44,
+      1487.34,
+      1500.25,
+      1514.01,
+      1526.05,
+      1540.68
+    ],
+    "X_SI": [
+      0.028
+    ]
+  },
+  "values": [
+    [
+      [
+        3.671
+      ],
+      [
+        3.6883
+      ],
+      [
+        3.7056
+      ],
+      [
+        3.7273
+      ],
+      [
+        3.7359
+      ],
+      [
+        3.7446
+      ],
+      [
+        3.7576
+      ],
+      [
+        3.7706
+      ],
+      [
+        3.7835
+      ],
+      [
+        3.8052
+      ],
+      [
+        3.8009
+      ],
+      [
+        3.8355
+      ],
+      [
+        3.8442
+      ],
+      [
+        3.8615
+      ],
+      [
+        3.8831
+      ],
+      [
+        3.9004
+      ],
+      [
+        3.9134
+      ],
+      [
+        3.9264
+      ],
+      [
+        3.9481
+      ],
+      [
+        3.9654
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig3gamma, p. 432 (PDF 5)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. 2.8 at.% Si bulk, right axis. Phase labels as plotted; no endpoint compositions.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      1042.15,
+      1049.89,
+      1059.35,
+      1068.82,
+      1080.86,
+      1091.18,
+      1100.65,
+      1113.55,
+      1125.59,
+      1135.91,
+      1147.96,
+      1160.0,
+      1172.9,
+      1185.81,
+      1201.29,
+      1214.19,
+      1227.1,
+      1240.86,
+      1252.9,
+      1267.53
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      141,
+      1.1625,
+      1000,
+      789,
+      231,
+      1
+    ]
+  },
+  "units": "10^4 g/cm^3 (inverse cgs mass susceptibility)"
+}

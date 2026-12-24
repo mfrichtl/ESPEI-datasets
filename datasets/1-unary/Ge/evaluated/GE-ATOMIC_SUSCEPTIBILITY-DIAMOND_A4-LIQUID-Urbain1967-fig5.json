@@ -1,0 +1,58 @@
+{
+  "disabled": true,
+  "components": [
+    "GE"
+  ],
+  "phases": [
+    "DIAMOND_A4",
+    "LIQUID"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1227.94,
+      1231.08
+    ],
+    "X_GE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -2.5347
+      ],
+      [
+        4.6733
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig5, p. 434 (PDF 7)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Transition markers, no phase fraction.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      954.79,
+      957.93
+    ],
+    "series": [
+      "transition",
+      "transition"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      137,
+      0.637,
+      600,
+      493,
+      25.25,
+      0
+    ]
+  },
+  "units": "10^-6 cgs per gram-atom"
+}

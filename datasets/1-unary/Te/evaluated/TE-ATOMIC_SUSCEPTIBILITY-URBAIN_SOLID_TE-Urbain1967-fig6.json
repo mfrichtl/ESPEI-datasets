@@ -1,0 +1,99 @@
+{
+  "disabled": true,
+  "components": [
+    "TE"
+  ],
+  "phases": [
+    "URBAIN_SOLID_TE"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      288.53,
+      365.46,
+      453.37,
+      552.27,
+      629.19,
+      673.15,
+      695.13,
+      708.31,
+      714.91
+    ],
+    "X_TE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -38.0087
+      ],
+      [
+        -37.7489
+      ],
+      [
+        -37.4892
+      ],
+      [
+        -37.316
+      ],
+      [
+        -37.1429
+      ],
+      [
+        -36.9697
+      ],
+      [
+        -36.5368
+      ],
+      [
+        -35.8442
+      ],
+      [
+        -34.8918
+      ]
+    ]
+  ],
+  "reference": "Urbain and Übelacker (1967), fig6, p. 435 (PDF 8)",
+  "bibtex": "Urbain1967",
+  "comments": "Graphical readouts only; unsupported or dependent. Curve samples, overlaps Fig. 7. Left atomic axis, not electronic.",
+  "source": {
+    "doi": "10.1080/00018736700101535",
+    "snapshot_sha256": "2ee58966b9477c221c93dbab564412f0d3c752447b0dcaeb47ae8492e615bb3e",
+    "audit": "source-data/Urbain1967.md",
+    "raw": "source-data/Urbain1967.csv",
+    "pressure": "101325 Pa nominal index only. Balance in purified argon; pressure not reported.",
+    "temperature_C": [
+      15.38,
+      92.31,
+      180.22,
+      279.12,
+      356.04,
+      400.0,
+      421.98,
+      435.16,
+      441.76
+    ],
+    "series": [
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview",
+      "overview"
+    ],
+    "calibration_x0_pxPerC_C0_y0_pxPerUnit_value0": [
+      358,
+      0.455,
+      0,
+      344,
+      11.55,
+      0
+    ]
+  },
+  "units": "10^-6 cgs per gram-atom"
+}
