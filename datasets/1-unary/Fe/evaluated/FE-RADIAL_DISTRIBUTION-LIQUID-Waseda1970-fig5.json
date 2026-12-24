@@ -1,0 +1,223 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "RADIAL_DISTRIBUTION",
+  "units": "neighbors/angstrom",
+  "conditions": {
+    "P": 0.0013332236842105265,
+    "T": [
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.5087
+      ],
+      [
+        2.8343
+      ],
+      [
+        7.4855
+      ],
+      [
+        12.5727
+      ],
+      [
+        15.7703
+      ],
+      [
+        15.0436
+      ],
+      [
+        11.8459
+      ],
+      [
+        8.3576
+      ],
+      [
+        7.3401
+      ],
+      [
+        6.7587
+      ],
+      [
+        7.3401
+      ],
+      [
+        8.939
+      ],
+      [
+        11.7006
+      ],
+      [
+        19.4041
+      ],
+      [
+        22.1657
+      ],
+      [
+        24.4913
+      ],
+      [
+        26.8169
+      ],
+      [
+        26.8169
+      ],
+      [
+        25.9448
+      ],
+      [
+        26.6715
+      ],
+      [
+        28.7064
+      ],
+      [
+        31.6134
+      ],
+      [
+        39.1715
+      ],
+      [
+        45.4215
+      ],
+      [
+        48.9099
+      ],
+      [
+        51.2355
+      ],
+      [
+        53.9971
+      ],
+      [
+        56.6134
+      ],
+      [
+        59.811
+      ],
+      [
+        69.1134
+      ]
+    ]
+  ],
+  "reference": "Waseda & Suzuki (1970), Fig. 5 p. 674 PDF 6",
+  "bibtex": "Waseda1970",
+  "comments": "Dependent diffraction reduction, unsupported for fitting. Main RDF only, omit smooth density parabola and inset repeat; graphical scale differs slightly from Table 1.",
+  "source": {
+    "doi": "10.1002/pssb.19700390235",
+    "snapshot_sha256": "775a06084b339d37c6e9c86d4600b5e1aa9f3aba8f22e91fee240751d0fee92f",
+    "audit": "source-data/Waseda1970-Fe.md",
+    "raw": "source-data/Waseda1970-Fe.csv",
+    "series": [
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid",
+      "main liquid"
+    ],
+    "axis": "r (angstrom)",
+    "coordinates": [
+      2.1402,
+      2.2509,
+      2.3616,
+      2.4723,
+      2.583,
+      2.6937,
+      2.8044,
+      2.9151,
+      3.0627,
+      3.2841,
+      3.5424,
+      3.8007,
+      4.0221,
+      4.3911,
+      4.5756,
+      4.8339,
+      5.0923,
+      5.2768,
+      5.572,
+      5.7934,
+      6.0148,
+      6.1624,
+      6.5314,
+      6.8266,
+      7.0849,
+      7.3432,
+      7.6753,
+      7.9336,
+      8.1181,
+      8.4871
+    ],
+    "temperature_C": 1620,
+    "temperature_tolerance_K": 10,
+    "vacuum_Torr": 1e-05,
+    "pressure_note": "Chamber vacuum, not internal hydrostatic pressure.",
+    "specimen": "99.8% electrochemical Fe; nominal unary; alumina tube, >50 h",
+    "method": "Neutron diffraction, 1.01 angstrom; one pattern, dependent reductions and correction inputs."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_CORRELATION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 0.0013332236842105265,
+    "T": [
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.8804
+      ],
+      [
+        1.5054
+      ],
+      [
+        0.663
+      ],
+      [
+        -0.1359
+      ],
+      [
+        0.2935
+      ],
+      [
+        -0.4402
+      ],
+      [
+        2.5109
+      ],
+      [
+        0.8424
+      ],
+      [
+        0.4674
+      ],
+      [
+        -0.2772
+      ],
+      [
+        0.2065
+      ],
+      [
+        2.5707
+      ],
+      [
+        0.0707
+      ],
+      [
+        0.0652
+      ],
+      [
+        2.4022
+      ],
+      [
+        0.2772
+      ],
+      [
+        -0.1196
+      ],
+      [
+        2.712
+      ],
+      [
+        1.2283
+      ]
+    ]
+  ],
+  "reference": "Waseda & Suzuki (1970), Fig. 3 p. 672 PDF 4",
+  "bibtex": "Waseda1970",
+  "comments": "Dependent diffraction reduction, unsupported for fitting. Correction trials including termination artifacts; negative values retained.",
+  "source": {
+    "doi": "10.1002/pssb.19700390235",
+    "snapshot_sha256": "775a06084b339d37c6e9c86d4600b5e1aa9f3aba8f22e91fee240751d0fee92f",
+    "audit": "source-data/Waseda1970-Fe.md",
+    "raw": "source-data/Waseda1970-Fe.csv",
+    "series": [
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0.09",
+      "alpha=0.09",
+      "alpha=0.09",
+      "alpha=0.09",
+      "alpha=0.22",
+      "alpha=0.22",
+      "alpha=0.22",
+      "alpha=0.44",
+      "alpha=0.44",
+      "alpha=0.44",
+      "alpha=0.44"
+    ],
+    "axis": "r (angstrom)",
+    "coordinates": [
+      0.4911,
+      0.6548,
+      0.8868,
+      1.1733,
+      1.5143,
+      1.9372,
+      2.5375,
+      3.5061,
+      0.6276,
+      1.0095,
+      1.3915,
+      2.5375,
+      0.6548,
+      1.1869,
+      2.5375,
+      0.6276,
+      1.9509,
+      2.5239,
+      4.6248
+    ],
+    "temperature_C": 1620,
+    "temperature_tolerance_K": 10,
+    "vacuum_Torr": 1e-05,
+    "pressure_note": "Chamber vacuum, not internal hydrostatic pressure.",
+    "specimen": "99.8% electrochemical Fe; nominal unary; alumina tube, >50 h",
+    "method": "Neutron diffraction, 1.01 angstrom; one pattern, dependent reductions and correction inputs."
+  }
+}

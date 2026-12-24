@@ -32,3 +32,5 @@
 - [ ] [Tucker et al. (2010)](https://doi.org/10.1016/j.jnucmat.2010.08.003) — Li [39], primary calculated and tracer transport lead for dilute Fe in Ni. Verify which diffusivities were measured and which mechanisms were calculated; see also [Ni](Ni.md#thermal-vacancies) and [Cr–Ni](Cr-Ni.md).
 
 - [ ] [Ruban2017](https://doi.org/10.1103/physrevb.95.174432) — [Gambino](../Gambino2020-Fe.md) [34], model/source guide: Invar spin-wave model at Fe65Ni35.
+
+- [ ] [Nakagawa (1957)](https://doi.org/10.1143/JPSJ.12.700) — [Waseda](../Waseda1970-Fe.md) [3 follow-up], solid and liquid susceptibility; check unary endpoints and overlap with 1956. See [Fe](Fe.md), [Ni](Ni.md).

@@ -94,3 +94,9 @@
 
 - [ ] [Uhl1996](https://doi.org/10.1103/physrevlett.77.334) — [Gambino](../Gambino2020-Fe.md) [23], model/source guide: exchange-coupled spin fluctuations. See [Fe](Fe.md), [Ni](Ni.md).
 - [ ] [Rosengaard1997](https://doi.org/10.1103/physrevb.55.14975) — [Gambino](../Gambino2020-Fe.md) [24], model/source guide: finite-T itinerant ferromagnetism. See [Fe](Fe.md), [Ni](Ni.md).
+
+- [ ] Regel & Mokrovsky, Zh. tekh. Fiz. 28, 2121 (1953) — [Waseda](../Waseda1970-Fe.md) [1], resistivity; verify volume/year and which iron-group elements were measured. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] Nakagawa, JPSJ 11, 853 (1956) — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify locator and elemental coverage. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] Vertman & Samarin, JISI 200, 95 (1962) — [Waseda](../Waseda1970-Fe.md) [4], check susceptibility discontinuity, composition and overlap with [3,5,6]. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] [Frohberg & Weber (1964), p. 885](https://doi.org/10.1002/srin.196402389) — [Waseda](../Waseda1970-Fe.md) [14], viscosity; check pure endpoints separately from p. 877 density. See [Fe](Fe.md), [Co-Fe](Co-Fe.md).
+- [ ] Lucas, C. R. Acad. Sci. 256, 3760 (printed 1964) — [Waseda](../Waseda1970-Fe.md) [13], viscosity; verify year and elemental coverage. See [Fe](Fe.md), [Ni](Ni.md).

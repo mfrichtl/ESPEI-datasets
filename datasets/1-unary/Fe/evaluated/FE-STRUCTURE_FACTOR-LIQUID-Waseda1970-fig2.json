@@ -1,0 +1,127 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "STRUCTURE_FACTOR",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 0.0013332236842105265,
+    "T": [
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15,
+      1893.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.5224
+      ],
+      [
+        0.5594
+      ],
+      [
+        1.314
+      ],
+      [
+        0.8021
+      ],
+      [
+        1.1135
+      ],
+      [
+        2.4591
+      ],
+      [
+        1.2929
+      ],
+      [
+        2.3852
+      ],
+      [
+        1.2665
+      ],
+      [
+        2.2639
+      ],
+      [
+        0.6438
+      ],
+      [
+        1.2296
+      ],
+      [
+        0.8602
+      ],
+      [
+        1.0501
+      ]
+    ]
+  ],
+  "reference": "Waseda & Suzuki (1970), Fig. 2 p. 672 PDF 4",
+  "bibtex": "Waseda1970",
+  "comments": "Dependent diffraction reduction, unsupported for fitting. Selected separated extrema only; correction trials.",
+  "source": {
+    "doi": "10.1002/pssb.19700390235",
+    "snapshot_sha256": "775a06084b339d37c6e9c86d4600b5e1aa9f3aba8f22e91fee240751d0fee92f",
+    "audit": "source-data/Waseda1970-Fe.md",
+    "raw": "source-data/Waseda1970-Fe.csv",
+    "series": [
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0",
+      "alpha=0.09",
+      "alpha=0.09",
+      "alpha=0.22",
+      "alpha=0.22",
+      "alpha=0.44",
+      "alpha=0.44",
+      "alpha=0.44",
+      "alpha=0.44",
+      "alpha=0.44"
+    ],
+    "axis": "K (1/angstrom)",
+    "coordinates": [
+      2.9801,
+      4.0265,
+      5.5099,
+      6.7682,
+      7.9205,
+      2.9801,
+      5.5099,
+      2.9801,
+      5.5099,
+      2.9801,
+      4.0,
+      5.5099,
+      6.7682,
+      7.9205
+    ],
+    "temperature_C": 1620,
+    "temperature_tolerance_K": 10,
+    "vacuum_Torr": 1e-05,
+    "pressure_note": "Chamber vacuum, not internal hydrostatic pressure.",
+    "specimen": "99.8% electrochemical Fe; nominal unary; alumina tube, >50 h",
+    "method": "Neutron diffraction, 1.01 angstrom; one pattern, dependent reductions and correction inputs."
+  }
+}

@@ -47,3 +47,5 @@
 - [ ] [Tsu et al.](https://doi.org/10.2320/jinstmet1952.43.5_439) — [Tsu (1985)](../Tsu1985.md) [7], recover primary ultrasound behind starred comparison; also [Sn](Sn.md), [Zn](Zn.md).
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Pb; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Pb behind the model comparison; title and pages missing.
+
+- [ ] [Kaplow et al. (1965)](https://doi.org/10.1103/PhysRev.138.A1336) — [Waseda](../Waseda1970-Fe.md) [24], liquid RDF and finite-range Fourier reconstruction; method used for [Fe](Fe.md). See [Hg](Hg.md).

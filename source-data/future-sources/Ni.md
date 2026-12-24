@@ -170,3 +170,10 @@
 - [ ] [Uhl1996](https://doi.org/10.1103/physrevlett.77.334) — [Gambino](../Gambino2020-Fe.md) [23], model/source guide: exchange-coupled spin fluctuations. See [Fe](Fe.md), [Co](Co.md).
 - [ ] [Rosengaard1997](https://doi.org/10.1103/physrevb.55.14975) — [Gambino](../Gambino2020-Fe.md) [24], model/source guide: finite-T itinerant ferromagnetism. See [Fe](Fe.md), [Co](Co.md).
 - [ ] [Ruban2007](https://doi.org/10.1103/physrevb.75.054402) — [Gambino](../Gambino2020-Fe.md) [25], model/source guide: longitudinal moments and phase-space measure. See [Fe](Fe.md).
+
+- [ ] Regel & Mokrovsky, Zh. tekh. Fiz. 28, 2121 (1953) — [Waseda](../Waseda1970-Fe.md) [1], resistivity; verify volume/year and which iron-group elements were measured. See [Fe](Fe.md), [Co](Co.md).
+- [ ] Nakagawa, JPSJ 11, 853 (1956) — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify locator and elemental coverage. See [Fe](Fe.md), [Co](Co.md).
+- [ ] Vertman & Samarin, JISI 200, 95 (1962) — [Waseda](../Waseda1970-Fe.md) [4], check susceptibility discontinuity, composition and overlap with [3,5,6]. See [Fe](Fe.md), [Co](Co.md).
+- [ ] Lucas, C. R. Acad. Sci. 256, 3760 (printed 1964) — [Waseda](../Waseda1970-Fe.md) [13], viscosity; verify year and elemental coverage. See [Fe](Fe.md), [Co](Co.md).
+- [ ] [Waseda et al. (1970)](https://doi.org/10.1002/pssb.19700390119) — [Waseda](../Waseda1970-Fe.md) [15], 1500 °C liquid diffraction; check magnetic detection limit and shared Fe protocol.
+- [ ] [Nakagawa (1957)](https://doi.org/10.1143/JPSJ.12.700) — [Waseda](../Waseda1970-Fe.md) [3 follow-up], solid and liquid susceptibility; check unary endpoints and overlap with 1956. See [Fe](Fe.md), [Fe-Ni](Fe-Ni.md).

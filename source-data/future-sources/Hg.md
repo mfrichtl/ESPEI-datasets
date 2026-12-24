@@ -19,3 +19,5 @@
 - [ ] Trace starred Hg attribution in Tsu (1985) Table 3; neither [7] nor [8] identifies the original measurement.
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Hg; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Hg behind the model comparison; title and pages missing.
+
+- [ ] [Kaplow et al. (1965)](https://doi.org/10.1103/PhysRev.138.A1336) — [Waseda](../Waseda1970-Fe.md) [24], liquid RDF and finite-range Fourier reconstruction; method used for [Fe](Fe.md). See [Pb](Pb.md).

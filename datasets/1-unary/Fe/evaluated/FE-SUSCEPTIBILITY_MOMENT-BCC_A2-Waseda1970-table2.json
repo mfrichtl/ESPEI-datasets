@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "SUSCEPTIBILITY_MOMENT",
+  "units": "mu_B/atom",
+  "conditions": {
+    "P": 0,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.35
+      ],
+      [
+        3.3
+      ]
+    ]
+  ],
+  "reference": "Waseda & Suzuki (1970), Table 2 p. 676 PDF 8",
+  "bibtex": "Waseda1970",
+  "comments": "Comparison only; as attributed, verify primary composition and convention. FCC neutron range is one interval from alloy literature; delta neutron entry absent.",
+  "source": {
+    "doi": "10.1002/pssb.19700390235",
+    "snapshot_sha256": "775a06084b339d37c6e9c86d4600b5e1aa9f3aba8f22e91fee240751d0fee92f",
+    "audit": "source-data/Waseda1970-Fe.md",
+    "raw": "source-data/Waseda1970-Fe.csv",
+    "series": [
+      "alpha [26]",
+      "delta [6]"
+    ],
+    "conditions_note": "T=0, P=0 indexing only; source comparison has no specified measurement state."
+  }
+}

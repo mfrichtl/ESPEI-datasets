@@ -28,3 +28,5 @@
 - [ ] [Tsu et al.](https://doi.org/10.2320/jinstmet1952.43.5_439) — [Tsu (1985)](../Tsu1985.md) [7], recover primary ultrasound behind starred comparison; also [Pb](Pb.md), [Zn](Zn.md).
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Sn; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Sn behind the model comparison; title and pages missing.
+
+- [ ] [Furukawa et al. (1963)](https://doi.org/10.1080/14786436308212495) — [Waseda](../Waseda1970-Fe.md) [25], liquid structure and subsidiary maximum.

@@ -48,3 +48,5 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [389](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=405) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
+
+- [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Waseda](../Waseda1970-Fe.md) [17], multiple scattering corrections and sample data. See [Cu](Cu.md).

@@ -44,7 +44,7 @@
 - [ ] Ivakhnenko & Kashin (1976), *Zakonomernosti Vzaimodeistviya Zhidkogo Metalla s Gazami i Shlakami*, 135–142 — Anderson p. 4273 alternate primary density lead.
 - [ ] Kéita, Morita & Steinemann (1982), Sendai, *Cohesive properties of liquid transition metals* — Anderson p. 4274, verify melting sound and derivative.
 - [ ] Casas, Kéita & Steinemann (1984), *Phys. Chem. Liq.* **14**, 155–158 — Anderson p. 4274, Fe quote conflicts with Ti/V/Cr title; verify attribution.
-- [ ] Fillipov, Kazakov & Pronin (1966), *Izv. Vyssh. Uchebn. Zaved. Chern. Metall.* **9**, 8–14 — Anderson p. 4274 anomalous ultrasound comparison.
+- [ ] Fillipov, Kazakov & Pronin (1966), *Izv. Vyssh. Uchebn. Zaved. Chern. Metall.* **9**, 8–14 — Anderson p. 4274 anomalous ultrasound comparison. Waseda [23] uses a sound-derived compressibility; verify isothermal conversion.
 - [ ] Marsh, *LASL Shock Hugoniot Data* (1980) — Anderson Table 1 secondary compilation, identify original shots.
 - [ ] Al’tshuler et al. (1958), *Sov. Phys. JETP* **34**, 606–619 as cited — Anderson Table 1, primary shock rows; check volume/translation.
 - [ ] Al’tshuler et al. (1962), *Sov. Phys. JETP* **15**, 65–74 — Anderson Table 1, verify high-pressure Fe shot.
@@ -54,7 +54,7 @@
 - [ ] McQueen et al. (1970), *High Velocity Impact Phenomena*, 293–417 — Anderson Figs. 8–9, porous iron and shock compilation; verify initial densities and overlap.
 - [ ] Bass, Svendsen & Ahrens (1987), *High-Pressure Research in Mineral Physics*, 393–402 — Anderson shock temperature bibliography, check interpretation and calibration.
 - [ ] Yoo et al. (1993), [Phys. Rev. Lett. 70, 3931](https://doi.org/10.1103/PhysRevLett.70.3931) — Anderson Fig. 7 replot, verify shock temperatures, pressures and phase assignments from originals.
-- [ ] [Waseda & Suzuki (1970)](https://doi.org/10.1002/pssb.19700390235), *Phys. Status Solidi* **39**, 669–678 — Anderson Appendix A and Gambino liquid discussion; recover primary diffraction and paramagnetic correction. Abstract only; local moment is not a susceptibility moment.
+- [x] [Waseda & Suzuki (1970)](../Waseda1970-Fe.md) — Anderson Appendix A and Gambino [44]; disabled neutron pattern, coupled magnetic and structural reductions, conditional density check and secondary comparisons.
 - [ ] [Weber (1977)](https://doi.org/10.1016/0375-9601(77)90271-7) — liquid Fe magnetic literature search; recover small-Q neutron data, temperature range and separation of structural scattering.
 - [ ] [Urbain & Übelacker (1967)](https://doi.org/10.1080/00018736700101535) — Gambino preprint [45]; recover primary liquid susceptibility versus T, background and effective-moment reduction. Also check Co, Ni, Ge, Sn and Te when obtaining the paper.
 - [x] [Gambino et al. (2020), arXiv v1](../Gambino2020-Fe.md) — calculated liquid and BCC spin landscapes, moments and related comparisons disabled; site frequencies unavailable.
@@ -433,7 +433,7 @@
 
 - [x] [Jimbo–Cramb (1993)](../Jimbo1993-liquid-density.md) — Table II gives one pure-Fe density at 1550 °C. Archived the density and molar volume as the same observation; the six alloy observations are under [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes).
 - [ ] [Jimbo–Cramb (1992)](https://doi.org/10.2355/isijinternational.32.26) — Jimbo–Cramb [8], §4.2/Table 4 reports 7.127 g/cm³ at 1550 °C; crosswalk runs with the 1993 paper's 7.124 g/cm³ before selecting both.
-- [ ] Lucas (1960), *C. R. Acad. Sci.* **250**, 1850–1852 — Jimbo–Cramb [18], potential primary unary liquid density. Resolve conflicting methods: Kirshenbaum [5] maximum bubble vs Assael Table 2 buoyancy and differing Jimbo–Cramb summaries.
+- [ ] Lucas (1960), *C. R. Acad. Sci.* **250**, 1850–1852 — Jimbo–Cramb [18], potential primary unary liquid density. Check Waseda [7] quotation 0.0744 atoms/Å³. Resolve conflicting methods: Kirshenbaum [5] maximum bubble vs Assael Table 2 buoyancy and differing Jimbo–Cramb summaries.
 - [x] [Kirshenbaum–Cahill (1962)](../Kirshenbaum1962.md) — Jimbo–Cramb [20], Assael Table 2. Fig. 2 converted VM enabled, derived Table I held. Seek run sheets for overlaps and hot-end discrepancy.
 - [ ] Benedicks, Berlin & Phragman, Carnegie Scholarship Memoirs 13, 129 (1924) — Kirshenbaum [1], balanced columns; check gas bubbles and overlap with [2] and [3] (Benedicks 1930 above, also carbon correction).
 - [ ] Berlin, Carnegie Scholarship Memoirs 15, 1 (1926) — Kirshenbaum [2], check balanced-column runs against 1924.
@@ -540,3 +540,15 @@
 - [ ] [Alling2016](https://doi.org/10.1103/physrevb.93.224411) — [Gambino](../Gambino2020-Fe.md) [42], model/source guide: DLM-MD vibration effects on magnetism and electronic states.
 - [ ] [Pourovskii2013](https://doi.org/10.1103/physrevb.87.115130) — [Gambino](../Gambino2020-Fe.md) [43], model/source guide: compressed Fe electronic correlations.
 - [ ] [Nathans1964](https://doi.org/10.1016/0022-3697(64)90077-0) — [Gambino](../Gambino2020-Fe.md) [46], primary: neutron scattering; verify alloy composition before assigning FCC Fe via [44].
+
+- [ ] Regel & Mokrovsky, Zh. tekh. Fiz. 28, 2121 (1953) — [Waseda](../Waseda1970-Fe.md) [1], resistivity; verify volume/year and which iron-group elements were measured. See [Co](Co.md), [Ni](Ni.md).
+- [ ] [Powell (1953)](https://doi.org/10.1080/14786440708521054) — [Waseda](../Waseda1970-Fe.md) [2], liquid resistivity; verify author initials.
+- [ ] Nakagawa, JPSJ 11, 853 (1956) — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify locator and elemental coverage. See [Co](Co.md), [Ni](Ni.md).
+- [ ] Vertman & Samarin, JISI 200, 95 (1962) — [Waseda](../Waseda1970-Fe.md) [4], check susceptibility discontinuity, composition and overlap with [3,5,6]. See [Co](Co.md), [Ni](Ni.md).
+- [ ] [Frohberg & Weber (1964), p. 885](https://doi.org/10.1002/srin.196402389) — [Waseda](../Waseda1970-Fe.md) [14], viscosity; check pure endpoints separately from p. 877 density. See [Co](Co.md), [Co-Fe](Co-Fe.md).
+- [ ] Lucas, C. R. Acad. Sci. 256, 3760 (printed 1964) — [Waseda](../Waseda1970-Fe.md) [13], viscosity; verify year and elemental coverage. See [Co](Co.md), [Ni](Ni.md).
+- [ ] [Freeman & Watson (1961)](https://doi.org/10.1107/S0365110X61000784) — [Waseda](../Waseda1970-Fe.md) [21], calculated form factors; check conversion to magnetic scattering.
+- [ ] Nathans, Pickart & Alperin, JPSJ 17 Suppl. B III, 7 (1962) — [Waseda](../Waseda1970-Fe.md) [22], α-Fe magnetic form factor substituted for liquid.
+- [ ] [Stoner, Ferromagnetism](https://doi.org/10.1088/0034-4885/11/1/304) — [Waseda](../Waseda1970-Fe.md) [26], review: trace α-Fe effective moment 2.35 μB; check 1947/48 date.
+- [ ] [Shull & Wilkinson (1955)](https://doi.org/10.1103/PhysRev.97.304) — [Waseda](../Waseda1970-Fe.md) [27], check α-Fe neutron 2.2 μB vs alloy context; Crossref cited DOI ends 889 in error.
+- [ ] [Nakagawa (1957)](https://doi.org/10.1143/JPSJ.12.700) — [Waseda](../Waseda1970-Fe.md) [3 follow-up], solid and liquid susceptibility; check unary endpoints and overlap with 1956. See [Ni](Ni.md), [Fe-Ni](Fe-Ni.md).

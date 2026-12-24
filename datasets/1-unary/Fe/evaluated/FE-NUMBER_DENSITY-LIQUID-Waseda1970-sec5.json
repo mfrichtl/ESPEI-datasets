@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "NUMBER_DENSITY",
+  "units": "atoms/angstrom^3",
+  "conditions": {
+    "P": 0.0013332236842105265,
+    "T": [
+      1893.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.074
+      ]
+    ]
+  ],
+  "reference": "Waseda & Suzuki (1970), §5 p. 675 PDF 7, Fig. 6 p. 676 PDF 8",
+  "bibtex": "Waseda1970",
+  "comments": "Dependent diffraction reduction, unsupported for fitting. Initial G(r) slope; density also enters normalization.",
+  "source": {
+    "doi": "10.1002/pssb.19700390235",
+    "snapshot_sha256": "775a06084b339d37c6e9c86d4600b5e1aa9f3aba8f22e91fee240751d0fee92f",
+    "audit": "source-data/Waseda1970-Fe.md",
+    "raw": "source-data/Waseda1970-Fe.csv",
+    "series": [
+      "Eq. 11"
+    ],
+    "temperature_C": 1620,
+    "temperature_tolerance_K": 10,
+    "vacuum_Torr": 1e-05,
+    "pressure_note": "Chamber vacuum, not internal hydrostatic pressure.",
+    "specimen": "99.8% electrochemical Fe; nominal unary; alumina tube, >50 h",
+    "method": "Neutron diffraction, 1.01 angstrom; one pattern, dependent reductions and correction inputs."
+  }
+}
