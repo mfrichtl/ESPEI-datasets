@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "STRUCTURE_FACTOR_PEAK",
+  "units": "Å^-1",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1893.15,
+      1893.15,
+      1893.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.07
+      ],
+      [
+        5.48
+      ],
+      [
+        7.95
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), table1-liquid, p. 15799 (PDF 3)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Quotation only; T from Waseda1970 [3]. First q differs from primary 2.97. Do not count again.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "1",
+      "2",
+      "3"
+    ],
+    "temperature_K": 1893.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "state": "Liquid comparator [3]"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BELLISSENT_POWDER"
+  ],
+  "output": "SPECIMEN_ASSAY",
+  "units": "wt.%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), methods, p. 15797 (PDF 1)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Bulk assay; hydrogen wt.% conflicts with later atomic-percent language. No Fe balance inferred.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "H",
+      "C",
+      "O"
+    ],
+    "temperature_K": null,
+    "pressure": "Unreported; nominal Pa index only.",
+    "index_only": "No single stated temperature; T=0 is not physical."
+  }
+}

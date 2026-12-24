@@ -5,3 +5,13 @@
 - [ ] Longworth, Mössbauer Spectroscopy Applied to Inorganic Chemistry 2 (1987), p. 289 — [Long et al. (1998)](../Long1998-Fe.md) [19]; secondary glass spectra, verify scope and original sources.
 - [ ] [Chien et al. (1979)](https://doi.org/10.1103/PhysRevB.20.283) — [Long et al. (1998)](../Long1998-Fe.md) [20]; primary glass and Fe3B magnetism; follow moment extrapolation limits.
 - [ ] [Harris et al. (1996)](https://doi.org/10.1063/1.116307) — [Long et al. (1998)](../Long1998-Fe.md) [34]; primary Fe80B20 film EXAFS and crystallization; test applicability to powder comparisons.
+
+- [ ] [Chen (1980)](https://doi.org/10.1088/0034-4885/43/4/001) — [Bellissent (1993)](../Bellissent1993-Fe.md) [11], review of metallic glasses; trace magnetic extrapolations. See [Fe](Fe.md).
+- [ ] [Hasegawa et al. (1978)](https://doi.org/10.1063/1.325328) — [Bellissent (1993)](../Bellissent1993-Fe.md) [12], primary ribbon magnetism, check linear extrapolation.
+- [ ] [Fukamichi et al. (1977)](https://doi.org/10.1016/0038-1098(77)90724-4) — [Bellissent (1993)](../Bellissent1993-Fe.md) [13], primary Invar glass series, verify low-B composition range.
+- [ ] [Webb et al. (1982)](https://doi.org/10.1016/0038-1098(82)90083-7) — [Bellissent (1993)](../Bellissent1993-Fe.md) [14], primary spin-glass evidence, check thin-film attribution.
+- [ ] [Buschow et al. (1981)](https://doi.org/10.1063/1.329136) — [Bellissent (1993)](../Bellissent1993-Fe.md) [15], primary magnetic and optical series, verify endpoints and film state. See [Fe-Ge](Fe-Ge.md), [Fe-Sn](Fe-Sn.md).
+- [ ] [Hiroyoshi et al. (1978)](https://doi.org/10.1016/0375-9601(78)90606-0) — [Bellissent (1993)](../Bellissent1993-Fe.md) [16], primary high-field moments; check peak near 17 at.% B.
+- [ ] [Bayreuther et al. (1983)](https://doi.org/10.1016/0304-8853(83)91004-1) — [Bellissent (1993)](../Bellissent1993-Fe.md) [18], primary film magnetization; verify composition calibration and zero-B limit.
+- [ ] [Cowlam et al. (1985)](https://doi.org/10.1088/0305-4608/15/5/017) — [Bellissent (1993)](../Bellissent1993-Fe.md) [19], primary neutron study and secondary parabolic extrapolation; check shared inputs [16–18]. See [Fe](Fe.md).
+- [ ] Luborski et al., Rapidly Quenched Metals 2 (1978), 188 — [Bellissent (1993)](../Bellissent1993-Fe.md) [17], primary ribbon magnetism; verify surname and overlap with [19].

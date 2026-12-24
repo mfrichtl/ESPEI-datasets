@@ -14,3 +14,5 @@
 - [ ] [Sakao–Sano (1962)](https://doi.org/10.2320/jinstmet1952.26.1_30) — Suzuki [12], verify Fe controls and calibration reused across the three alloy systems. Keep these oxygen standards distinct from the [C/CO/CO₂ baseline](C-Fe-O.md).
 
 - [ ] [Grunes (1983)](https://doi.org/10.1103/PhysRevB.27.2111) — [Long et al. (1998)](../Long1998-Fe.md) [29]; primary reference spectra; distinguish oxide and metallic K edges. See [Fe](Fe.md).
+
+- [ ] International Tables for X-Ray Crystallography III (1974), Kynoch — [Bellissent (1993)](../Bellissent1993-Fe.md) [8], secondary Fe(III)–O distance; verify coordination and uncertainty.

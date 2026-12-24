@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_PEAK_RATIO",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1893.15,
+      1893.15,
+      1893.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.83
+      ],
+      [
+        2.67
+      ],
+      [
+        3.49
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), table2-liquid, p. 15799 (PDF 3)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "g(r) distance ratios to peak 1. Quoted [3], T from primary, definition unresolved.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "2a",
+      "3",
+      "4"
+    ],
+    "temperature_K": 1893.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "state": "Liquid comparator [3]"
+  }
+}

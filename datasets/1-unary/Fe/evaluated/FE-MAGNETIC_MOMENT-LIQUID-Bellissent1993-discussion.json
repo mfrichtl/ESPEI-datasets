@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MAGNETIC_MOMENT",
+  "units": "mu_B/Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.6
+      ],
+      [
+        1.7
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), discussion, p. 15799 (PDF 3)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Linked Grinstaff estimates, not new observations or neutron moments.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "20 kOe [21]",
+      "saturation corrected [21]"
+    ],
+    "temperature_K": null,
+    "pressure": "Unreported; nominal Pa index only.",
+    "index_only": "No single stated temperature; T=0 is not physical.",
+    "state": "Solid amorphous Fe reference, not molten. Nominal Fe indexing only."
+  }
+}

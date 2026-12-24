@@ -143,4 +143,4 @@
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Cu; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Cu behind the model comparison; title and pages missing.
 
-- [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Waseda](../Waseda1970-Fe.md) [17], multiple scattering corrections and sample data. See [V](V.md).
+- [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Waseda](../Waseda1970-Fe.md) [17], multiple scattering corrections and sample data. See [V](V.md). Also [Bellissent (1993)](../Bellissent1993-Fe.md) [6].

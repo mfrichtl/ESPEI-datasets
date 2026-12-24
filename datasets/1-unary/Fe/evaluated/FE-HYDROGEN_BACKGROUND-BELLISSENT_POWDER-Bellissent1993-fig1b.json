@@ -1,0 +1,273 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BELLISSENT_POWDER"
+  ],
+  "output": "HYDROGEN_BACKGROUND",
+  "units": "counts",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        6692.30769
+      ],
+      [
+        6692.30769
+      ],
+      [
+        6634.61538
+      ],
+      [
+        6576.92308
+      ],
+      [
+        6461.53846
+      ],
+      [
+        6346.15385
+      ],
+      [
+        6173.07692
+      ],
+      [
+        6000.0
+      ],
+      [
+        5826.92308
+      ],
+      [
+        5596.15385
+      ],
+      [
+        5423.07692
+      ],
+      [
+        5192.30769
+      ],
+      [
+        4990.38462
+      ],
+      [
+        4788.46154
+      ],
+      [
+        4557.69231
+      ],
+      [
+        4326.92308
+      ],
+      [
+        4125.0
+      ],
+      [
+        3923.07692
+      ],
+      [
+        3750.0
+      ],
+      [
+        3576.92308
+      ],
+      [
+        3403.84615
+      ],
+      [
+        3230.76923
+      ],
+      [
+        3057.69231
+      ],
+      [
+        2884.61538
+      ],
+      [
+        2769.23077
+      ],
+      [
+        2653.84615
+      ],
+      [
+        2538.46154
+      ],
+      [
+        2423.07692
+      ],
+      [
+        2307.69231
+      ],
+      [
+        2192.30769
+      ],
+      [
+        2076.92308
+      ],
+      [
+        1961.53846
+      ],
+      [
+        1903.84615
+      ],
+      [
+        1788.46154
+      ],
+      [
+        1730.76923
+      ],
+      [
+        1673.07692
+      ],
+      [
+        1557.69231
+      ],
+      [
+        1500.0
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), fig1b, p. 15798 (PDF 2)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Graphical samples only; all figures linked to initial 30 °C pattern. hydrogen correction",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction",
+      "hydrogen correction"
+    ],
+    "temperature_K": 303.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "axis_values": [
+      0.49231,
+      0.90256,
+      1.31282,
+      1.72308,
+      2.13333,
+      2.54359,
+      2.95385,
+      3.3641,
+      3.77436,
+      4.18462,
+      4.59487,
+      5.00513,
+      5.41538,
+      5.82564,
+      6.2359,
+      6.64615,
+      7.05641,
+      7.46667,
+      7.87692,
+      8.28718,
+      8.69744,
+      9.10769,
+      9.51795,
+      9.92821,
+      10.33846,
+      10.74872,
+      11.15897,
+      11.56923,
+      11.97949,
+      12.38974,
+      12.8,
+      13.21026,
+      13.62051,
+      14.03077,
+      14.44103,
+      14.85128,
+      15.26154,
+      15.67179
+    ],
+    "axis_units": "Å^-1",
+    "calibration": [
+      214,
+      24.375,
+      708,
+      0.034666666666666665
+    ]
+  }
+}

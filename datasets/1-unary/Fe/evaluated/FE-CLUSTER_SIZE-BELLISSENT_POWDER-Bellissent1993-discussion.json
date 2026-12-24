@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BELLISSENT_POWDER"
+  ],
+  "output": "CLUSTER_SIZE",
+  "units": "Å",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      303.15,
+      303.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        10
+      ],
+      [
+        100
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), discussion, p. 15799 (PDF 3)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Small-angle interpretation and cluster comparison [2], not measured size distribution.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "lower",
+      "upper"
+    ],
+    "temperature_K": 303.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "q_range_inverse_angstrom": [
+      0.3,
+      1
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BELLISSENT_POWDER"
+  ],
+  "output": "COORDINATION_NUMBER",
+  "units": "neighbors/Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        8.7
+      ],
+      [
+        0.5
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), table1, p. 15799 (PDF 3)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Literal 8.7^ 0.5; caret denotes liquid despite row position. Long assigns 8.7 to powder. Not two measurements; no uncertainty operator legible.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "unresolved second line",
+      "unassigned trailing token"
+    ],
+    "temperature_K": null,
+    "pressure": "Unreported; nominal Pa index only.",
+    "index_only": "No single stated temperature; T=0 is not physical."
+  }
+}

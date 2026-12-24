@@ -1,0 +1,57 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_CORRELATION_PEAK",
+  "units": "Å",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      303.15,
+      303.15,
+      303.15,
+      303.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.93
+      ],
+      [
+        2.56
+      ],
+      [
+        4.34
+      ],
+      [
+        4.96
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), table1, p. 15799 (PDF 3)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "g(r); 0th tentatively Fe–O or Fe–C; split second peak.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "0 impurity",
+      "1",
+      "2a",
+      "2b"
+    ],
+    "temperature_K": 303.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "state": "Solid amorphous Fe reference, not molten. Nominal Fe indexing only."
+  }
+}

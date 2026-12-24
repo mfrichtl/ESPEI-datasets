@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BELLISSENT_OXIDE"
+  ],
+  "output": "FE_O_DISTANCE",
+  "units": "Å",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.86
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), discussion, p. 15798 (PDF 2)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Quoted comparison, no oxide phase identified.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "Fe(III)–O [8]"
+    ],
+    "temperature_K": null,
+    "pressure": "Unreported; nominal Pa index only.",
+    "reported_error": 0.06,
+    "index_only": "No single stated temperature; T=0 is not physical."
+  }
+}

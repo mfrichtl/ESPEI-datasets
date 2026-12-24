@@ -1,0 +1,60 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BELLISSENT_POWDER"
+  ],
+  "output": "NEUTRON_BACKGROUND",
+  "units": "counts",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      303.15,
+      303.15,
+      303.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7000
+      ],
+      [
+        2000
+      ],
+      [
+        500
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), corrections, p. 15800 (PDF 4)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Approximate text reductions, not additional measurements. Hydrogen intensity correction within 1%.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "H low q",
+      "H high q",
+      "magnetic q to zero"
+    ],
+    "temperature_K": 303.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "hydrogen_window": [
+      6,
+      16
+    ],
+    "magnetic_window": [
+      1.5,
+      2
+    ],
+    "axis_units": "Å^-1"
+  }
+}

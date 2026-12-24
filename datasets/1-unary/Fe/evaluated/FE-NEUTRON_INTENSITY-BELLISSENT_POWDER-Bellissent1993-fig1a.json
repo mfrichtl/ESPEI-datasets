@@ -1,0 +1,303 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BELLISSENT_POWDER"
+  ],
+  "output": "NEUTRON_INTENSITY",
+  "units": "counts",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        11855.76923
+      ],
+      [
+        10009.61538
+      ],
+      [
+        9057.69231
+      ],
+      [
+        8250.0
+      ],
+      [
+        7442.30769
+      ],
+      [
+        7125.0
+      ],
+      [
+        7096.15385
+      ],
+      [
+        7269.23077
+      ],
+      [
+        7615.38462
+      ],
+      [
+        7788.46154
+      ],
+      [
+        8019.23077
+      ],
+      [
+        8625.0
+      ],
+      [
+        9028.84615
+      ],
+      [
+        9894.23077
+      ],
+      [
+        10730.76923
+      ],
+      [
+        10673.07692
+      ],
+      [
+        9807.69231
+      ],
+      [
+        9000.0
+      ],
+      [
+        8250.0
+      ],
+      [
+        7788.46154
+      ],
+      [
+        7615.38462
+      ],
+      [
+        7644.23077
+      ],
+      [
+        8019.23077
+      ],
+      [
+        8163.46154
+      ],
+      [
+        7903.84615
+      ],
+      [
+        7384.61538
+      ],
+      [
+        7038.46154
+      ],
+      [
+        6750.0
+      ],
+      [
+        6865.38462
+      ],
+      [
+        6923.07692
+      ],
+      [
+        6519.23077
+      ],
+      [
+        6173.07692
+      ],
+      [
+        5769.23077
+      ],
+      [
+        5653.84615
+      ],
+      [
+        5711.53846
+      ],
+      [
+        5480.76923
+      ],
+      [
+        5134.61538
+      ],
+      [
+        4903.84615
+      ],
+      [
+        4673.07692
+      ],
+      [
+        4442.30769
+      ],
+      [
+        4211.53846
+      ],
+      [
+        4096.15385
+      ],
+      [
+        4038.46154
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), fig1a, p. 15798 (PDF 2)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Graphical samples only; all figures linked to initial 30 °C pattern. powder intensity",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity",
+      "powder intensity"
+    ],
+    "temperature_K": 303.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "axis_values": [
+      1.06667,
+      1.10769,
+      1.18974,
+      1.31282,
+      1.47692,
+      1.68205,
+      2.01026,
+      2.37949,
+      2.78974,
+      3.11795,
+      3.28205,
+      3.40513,
+      3.48718,
+      3.61026,
+      3.69231,
+      3.77436,
+      3.85641,
+      3.97949,
+      4.14359,
+      4.38974,
+      4.75897,
+      5.21026,
+      5.57949,
+      5.74359,
+      5.98974,
+      6.31795,
+      6.81026,
+      7.30256,
+      7.71282,
+      8.20513,
+      8.61538,
+      9.10769,
+      9.6,
+      10.09231,
+      10.66667,
+      11.15897,
+      11.73333,
+      12.30769,
+      12.88205,
+      14.03077,
+      14.60513,
+      15.17949,
+      15.75385
+    ],
+    "axis_units": "Å^-1",
+    "calibration": [
+      214,
+      24.375,
+      708,
+      0.034666666666666665
+    ]
+  }
+}

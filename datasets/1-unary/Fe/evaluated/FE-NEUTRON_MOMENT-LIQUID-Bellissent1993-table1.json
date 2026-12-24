@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "NEUTRON_MOMENT",
+  "units": "mu_B/Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      303.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.4
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), table1, p. 15799 (PDF 3)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Model-dependent neutron estimate; uncertainty range from p. 15800, not a standard deviation.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "magnetic subtraction"
+    ],
+    "temperature_K": 303.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "relative_uncertainty_percent": [
+      5,
+      10
+    ],
+    "state": "Solid amorphous Fe reference, not molten. Nominal Fe indexing only."
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BELLISSENT_POWDER"
+  ],
+  "output": "MAGNETIC_BACKGROUND",
+  "units": "counts shown (10x)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15,
+      303.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4961.53846
+      ],
+      [
+        4961.53846
+      ],
+      [
+        4961.53846
+      ],
+      [
+        4903.84615
+      ],
+      [
+        4788.46154
+      ],
+      [
+        4615.38462
+      ],
+      [
+        4413.46154
+      ],
+      [
+        4211.53846
+      ],
+      [
+        3865.38462
+      ],
+      [
+        3576.92308
+      ],
+      [
+        3288.46154
+      ],
+      [
+        2942.30769
+      ],
+      [
+        2653.84615
+      ],
+      [
+        2365.38462
+      ],
+      [
+        2076.92308
+      ],
+      [
+        1788.46154
+      ],
+      [
+        1557.69231
+      ],
+      [
+        1298.07692
+      ],
+      [
+        1067.30769
+      ],
+      [
+        865.38462
+      ],
+      [
+        692.30769
+      ],
+      [
+        576.92308
+      ],
+      [
+        461.53846
+      ],
+      [
+        346.15385
+      ],
+      [
+        230.76923
+      ],
+      [
+        173.07692
+      ],
+      [
+        115.38462
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1993), fig1c, p. 15798 (PDF 2)",
+  "bibtex": "Bellissent1993Fe",
+  "comments": "Graphical samples only; all figures linked to initial 30 °C pattern. magnetic correction x10",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.15797",
+    "snapshot_sha256": "cdcd6a4053374b3e8185540a77c2b58008a1b61a577b3a162422e03fa8292854",
+    "audit": "source-data/Bellissent1993-Fe.md",
+    "raw": "source-data/Bellissent1993-Fe.csv",
+    "series": [
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10",
+      "magnetic correction x10"
+    ],
+    "temperature_K": 303.15,
+    "pressure": "Unreported; nominal Pa index only.",
+    "axis_values": [
+      0.41026,
+      0.61538,
+      0.82051,
+      1.02564,
+      1.23077,
+      1.4359,
+      1.64103,
+      1.84615,
+      2.05128,
+      2.25641,
+      2.46154,
+      2.66667,
+      2.87179,
+      3.07692,
+      3.28205,
+      3.48718,
+      3.69231,
+      3.89744,
+      4.10256,
+      4.30769,
+      4.51282,
+      4.71795,
+      4.92308,
+      5.12821,
+      5.33333,
+      5.53846,
+      5.74359
+    ],
+    "axis_units": "Å^-1",
+    "calibration": [
+      214,
+      24.375,
+      708,
+      0.034666666666666665
+    ]
+  }
+}
