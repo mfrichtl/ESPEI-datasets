@@ -1,0 +1,159 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOCAL_MOMENT",
+  "units": "mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823,
+      1823
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        1.72523
+      ],
+      [
+        0.0
+      ],
+      [
+        1.81747
+      ],
+      [
+        0.85578
+      ],
+      [
+        1.8243
+      ],
+      [
+        1.64153
+      ],
+      [
+        2.1591
+      ],
+      [
+        2.22914
+      ],
+      [
+        2.41532
+      ],
+      [
+        1.949
+      ],
+      [
+        2.26501
+      ],
+      [
+        2.41362
+      ],
+      [
+        2.56564
+      ],
+      [
+        2.4102
+      ],
+      [
+        2.51781
+      ],
+      [
+        2.32821
+      ],
+      [
+        2.43924
+      ],
+      [
+        3.03197
+      ],
+      [
+        3.102
+      ]
+    ]
+  ],
+  "reference": "Gambino et al. (2020), arXiv v1 Fig11b, printed/PDF 9",
+  "bibtex": "Gambino2020",
+  "comments": "Calculated comparison only; unsupported local magnetic/structural output. Open: minimum, filled: LSF at 1823 K. Same electronic temperature.",
+  "source": {
+    "doi": "10.1103/PhysRevB.102.014402",
+    "snapshot_sha256": "c58f1c693ecfff22379cb7304c78c915463f35b497934d0564bcb8bf34383f1d",
+    "audit": "source-data/Gambino2020-Fe.md",
+    "raw": "source-data/Gambino2020-Fe.csv",
+    "method": "VASP PAW constrained local moments; see audit for snapshot and branch conventions",
+    "pressure": "ambient nominal index",
+    "axis": "Voronoi volume (angstrom^3)",
+    "coordinates": [
+      10.6958,
+      10.6958,
+      11.4447,
+      11.4447,
+      12.0986,
+      12.0986,
+      12.5737,
+      12.5737,
+      13.1549,
+      13.1549,
+      13.7473,
+      13.7473,
+      14.1273,
+      14.1273,
+      14.8595,
+      14.8595,
+      15.4016,
+      15.4016,
+      16.5138,
+      16.5138
+    ],
+    "series": [
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF",
+      "minimum",
+      "LSF"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "MEAN_MOMENT",
+  "units": "mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.94609
+      ],
+      [
+        2.07515
+      ],
+      [
+        2.02718
+      ],
+      [
+        2.04203
+      ],
+      [
+        1.94609
+      ],
+      [
+        1.63202
+      ],
+      [
+        1.72111
+      ],
+      [
+        1.69598
+      ]
+    ]
+  ],
+  "reference": "Gambino et al. (2020), arXiv v1 Fig5, printed/PDF 6",
+  "bibtex": "Gambino2020",
+  "comments": "Calculated comparison only; unsupported local magnetic/structural output. Mean diamonds; iteration 0 is direction-only.",
+  "source": {
+    "doi": "10.1103/PhysRevB.102.014402",
+    "snapshot_sha256": "c58f1c693ecfff22379cb7304c78c915463f35b497934d0564bcb8bf34383f1d",
+    "audit": "source-data/Gambino2020-Fe.md",
+    "raw": "source-data/Gambino2020-Fe.csv",
+    "method": "VASP PAW constrained local moments; see audit for snapshot and branch conventions",
+    "pressure": "ambient nominal index",
+    "axis": "iteration",
+    "coordinates": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3
+    ],
+    "series": [
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "flat",
+      "flat",
+      "flat",
+      "flat"
+    ]
+  }
+}

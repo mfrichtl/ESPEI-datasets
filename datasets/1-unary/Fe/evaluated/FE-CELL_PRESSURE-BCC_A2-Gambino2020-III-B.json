@@ -1,0 +1,57 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "CELL_PRESSURE",
+  "units": "GPa",
+  "conditions": {
+    "P": 300000000000.0,
+    "T": [
+      6000,
+      6000,
+      6000
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        300
+      ],
+      [
+        320
+      ],
+      [
+        330
+      ]
+    ]
+  ],
+  "reference": "Gambino et al. (2020), arXiv v1 III-B, printed/PDF 8",
+  "bibtex": "Gambino2020",
+  "comments": "Calculated comparison only; unsupported local magnetic/structural output. Approximate cell pressures for related spin schemes.",
+  "source": {
+    "doi": "10.1103/PhysRevB.102.014402",
+    "snapshot_sha256": "c58f1c693ecfff22379cb7304c78c915463f35b497934d0564bcb8bf34383f1d",
+    "audit": "source-data/Gambino2020-Fe.md",
+    "raw": "source-data/Gambino2020-Fe.csv",
+    "method": "VASP PAW constrained local moments; see audit for snapshot and branch conventions",
+    "pressure": "nominal regime, not imposed pressure",
+    "axis": "see series",
+    "coordinates": [
+      null,
+      null,
+      null
+    ],
+    "series": [
+      "NM",
+      "mean LSF",
+      "local LSF"
+    ]
+  }
+}

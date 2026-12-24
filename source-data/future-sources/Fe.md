@@ -57,7 +57,7 @@
 - [ ] [Waseda & Suzuki (1970)](https://doi.org/10.1002/pssb.19700390235), *Phys. Status Solidi* **39**, 669–678 — Anderson Appendix A and Gambino liquid discussion; recover primary diffraction and paramagnetic correction. Abstract only; local moment is not a susceptibility moment.
 - [ ] [Weber (1977)](https://doi.org/10.1016/0375-9601(77)90271-7) — liquid Fe magnetic literature search; recover small-Q neutron data, temperature range and separation of structural scattering.
 - [ ] [Urbain & Übelacker (1967)](https://doi.org/10.1080/00018736700101535) — Gambino preprint [45]; recover primary liquid susceptibility versus T, background and effective-moment reduction. Also check Co, Ni, Ge, Sn and Te when obtaining the paper.
-- [ ] [Gambino et al., arXiv:2004.08276](https://arxiv.org/abs/2004.08276) — liquid Fe magnetic search; §III.C and Fig. 11, calculated moment landscapes versus local volume, single ambient snapshot. Confirm edition, phase-space measure and electronic entropy inclusion before archiving; keep compressed liquid and BCC separate.
+- [x] [Gambino et al. (2020), arXiv v1](../Gambino2020-Fe.md) — calculated liquid and BCC spin landscapes, moments and related comparisons disabled; site frequencies unavailable.
 - [ ] [Korell et al. (2019)](https://doi.org/10.1103/PhysRevLett.122.086601) — Gambino preprint [47]; inspect spin-polarized vs spin-degenerate simulations along ambient isobar separately from compression. Transport is not calorimetry.
 - [ ] [González et al. (2023)](https://doi.org/10.1029/2022JB025119) — liquid electronic search, §3.3 Fig. 15; seek numerical spin-resolved DOS, normalization and ambient density; melting-line sequence is not isobaric.
 - [ ] [Wagle & Steinle-Neumann (2019)](https://doi.org/10.1029/2018JB016994) — liquid electronic search, §2.2 and supplement; distinguish calculated electronic entropy from fitted Helmholtz terms and ambient empirical corrections, including shared JANAF anchoring.
@@ -524,3 +524,19 @@
 - [ ] Elliott & Gleiser, Thermochemistry for Steelmaking I (1960) — [Tsu (1985)](../Tsu1985.md) [15], check evaluated liquid Cp behind Eq. 3 and reuse.
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Fe; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Fe behind the model comparison; title and pages missing.
+
+- [ ] [Abrikosov2016](https://doi.org/10.1016/j.cossms.2015.07.003) — [Gambino](../Gambino2020-Fe.md) [9], model/source guide: review of paramagnetic simulations; trace thermal disorder methods.
+- [ ] [Yin2012](https://doi.org/10.1103/physrevb.86.214423) — [Gambino](../Gambino2020-Fe.md) [14], model/source guide: BCC Curie shift with vibrations.
+- [ ] [Ruban2018](https://doi.org/10.1103/physrevb.97.174426) — [Gambino](../Gambino2020-Fe.md) [16], model/source guide: thermal displacement and Curie shifts.
+- [ ] [Uhl1996](https://doi.org/10.1103/physrevlett.77.334) — [Gambino](../Gambino2020-Fe.md) [23], model/source guide: exchange-coupled spin fluctuations. See [Ni](Ni.md), [Co](Co.md).
+- [ ] [Rosengaard1997](https://doi.org/10.1103/physrevb.55.14975) — [Gambino](../Gambino2020-Fe.md) [24], model/source guide: finite-T itinerant ferromagnetism. See [Ni](Ni.md), [Co](Co.md).
+- [ ] [Ruban2007](https://doi.org/10.1103/physrevb.75.054402) — [Gambino](../Gambino2020-Fe.md) [25], model/source guide: longitudinal moments and phase-space measure. See [Ni](Ni.md).
+- [ ] [Wysocki2008](https://doi.org/10.1103/physrevb.78.184419) — [Gambino](../Gambino2020-Fe.md) [27], model/source guide: classical spin model and entropy conventions.
+- [ ] [Dong2017](https://doi.org/10.1103/physrevb.95.054426) — [Gambino](../Gambino2020-Fe.md) [28], model/source guide: paramagnetic lattice expansion and FCC moments.
+- [ ] [Khmelevskyi2018](https://doi.org/10.1016/j.jmmm.2018.04.023) — [Gambino](../Gambino2020-Fe.md) [30], model/source guide: integration measure and normalization.
+- [ ] [Ruban2013](https://doi.org/10.1103/physrevb.87.014405) — [Gambino](../Gambino2020-Fe.md) [31], model/source guide: core Fe landscapes and mean moments; Fig. 8 reuses curves.
+- [ ] [Ehteshami2017](https://doi.org/10.1103/physrevb.96.224406) — [Gambino](../Gambino2020-Fe.md) [32], model/source guide: paramagnetic Fe thermophysics; check expansion and magnetic terms.
+- [ ] [Belonoshko2017](https://doi.org/10.1038/ngeo2892) — [Gambino](../Gambino2020-Fe.md) [33], model/source guide: compressed BCC MD; shared snapshot in §III.B.
+- [ ] [Alling2016](https://doi.org/10.1103/physrevb.93.224411) — [Gambino](../Gambino2020-Fe.md) [42], model/source guide: DLM-MD vibration effects on magnetism and electronic states.
+- [ ] [Pourovskii2013](https://doi.org/10.1103/physrevb.87.115130) — [Gambino](../Gambino2020-Fe.md) [43], model/source guide: compressed Fe electronic correlations.
+- [ ] [Nathans1964](https://doi.org/10.1016/0022-3697(64)90077-0) — [Gambino](../Gambino2020-Fe.md) [46], primary: neutron scattering; verify alloy composition before assigning FCC Fe via [44].

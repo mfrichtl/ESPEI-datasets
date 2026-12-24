@@ -194,6 +194,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Cr–Fe–O](Cr-Fe-O.md)
 - [Cr–Mg](Cr-Mg.md)
 - [Cr–Mn](Cr-Mn.md)
+- [Cr–N](Cr-N.md)
 - [Cr–Ni](Cr-Ni.md)
 - [Cr–Si](Cr-Si.md)
 - [Cr–Ti](Cr-Ti.md)

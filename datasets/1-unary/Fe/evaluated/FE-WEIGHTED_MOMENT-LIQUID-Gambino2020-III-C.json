@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "WEIGHTED_MOMENT",
+  "units": "mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1823,
+      1823
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.24
+      ],
+      [
+        1.72
+      ]
+    ]
+  ],
+  "reference": "Gambino et al. (2020), arXiv v1 III-C, printed/PDF 9–10",
+  "bibtex": "Gambino2020",
+  "comments": "Calculated comparison only; unsupported local magnetic/structural output. Volume-frequency weighted, dependent on Fig. 11. Weights unavailable.",
+  "source": {
+    "doi": "10.1103/PhysRevB.102.014402",
+    "snapshot_sha256": "c58f1c693ecfff22379cb7304c78c915463f35b497934d0564bcb8bf34383f1d",
+    "audit": "source-data/Gambino2020-Fe.md",
+    "raw": "source-data/Gambino2020-Fe.csv",
+    "method": "VASP PAW constrained local moments; see audit for snapshot and branch conventions",
+    "pressure": "ambient nominal index",
+    "axis": "see series",
+    "coordinates": [
+      null,
+      null
+    ],
+    "series": [
+      "LSF",
+      "minimum"
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "FORCE_HISTOGRAM",
+  "units": "atoms",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100,
+      1100
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        5
+      ],
+      [
+        15
+      ],
+      [
+        14
+      ],
+      [
+        9
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        7
+      ],
+      [
+        7
+      ],
+      [
+        15
+      ],
+      [
+        13
+      ],
+      [
+        9
+      ],
+      [
+        3
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ]
+  ],
+  "reference": "Gambino et al. (2020), arXiv v1 Fig7a, printed/PDF 7",
+  "bibtex": "Gambino2020",
+  "comments": "Calculated comparison only; unsupported local magnetic/structural output. Bin width 0.05; relative to direction-only case.",
+  "source": {
+    "doi": "10.1103/PhysRevB.102.014402",
+    "snapshot_sha256": "c58f1c693ecfff22379cb7304c78c915463f35b497934d0564bcb8bf34383f1d",
+    "audit": "source-data/Gambino2020-Fe.md",
+    "raw": "source-data/Gambino2020-Fe.csv",
+    "method": "VASP PAW constrained local moments; see audit for snapshot and branch conventions",
+    "pressure": "ambient nominal index",
+    "axis": "force modulus change (eV/angstrom) bin left edge",
+    "coordinates": [
+      -0.225,
+      -0.175,
+      -0.125,
+      -0.075,
+      -0.025,
+      0.025,
+      0.075,
+      0.125,
+      0.175,
+      0.225,
+      0.275,
+      0.325,
+      -0.225,
+      -0.175,
+      -0.125,
+      -0.075,
+      -0.025,
+      0.025,
+      0.075,
+      0.125,
+      0.175,
+      0.225,
+      0.275,
+      0.325
+    ],
+    "series": [
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "m^2",
+      "flat",
+      "flat",
+      "flat",
+      "flat",
+      "flat",
+      "flat",
+      "flat",
+      "flat",
+      "flat",
+      "flat",
+      "flat",
+      "flat"
+    ]
+  }
+}

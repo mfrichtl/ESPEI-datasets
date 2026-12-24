@@ -91,3 +91,6 @@
 - [ ] Elliott & Gleiser, Thermochemistry for Steelmaking I (1960) — [Tsu (1985)](../Tsu1985.md) [15], check evaluated liquid Cp behind Eq. 3 and reuse.
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Co; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Co behind the model comparison; title and pages missing.
+
+- [ ] [Uhl1996](https://doi.org/10.1103/physrevlett.77.334) — [Gambino](../Gambino2020-Fe.md) [23], model/source guide: exchange-coupled spin fluctuations. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] [Rosengaard1997](https://doi.org/10.1103/physrevb.55.14975) — [Gambino](../Gambino2020-Fe.md) [24], model/source guide: finite-T itinerant ferromagnetism. See [Fe](Fe.md), [Ni](Ni.md).
