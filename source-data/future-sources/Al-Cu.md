@@ -20,3 +20,5 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [28](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=44) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+
+- [ ] [K Chattopadhyay (1974)](https://doi.org/10.1016/S0036-9748(74)80008-6) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [3]. Primary eutectic undercooling, verify heat pipe and recalescence.

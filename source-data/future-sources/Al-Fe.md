@@ -245,3 +245,5 @@ Recover original runs and specimen metadata before using replotted or reduced da
 ## COST 507
 
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [34](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=50) — Archived model terms and Table I invariants for comparison only. Seiersten, Li [30]; compare ε/η reaction spacing separately from measurements.
+
+- [ ] [J Barzola-Quiquia (2021)](https://doi.org/10.1016/j.jmmm.2020.167624) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [35]. Primary amorphous Al–Fe magnetism and transport, verify Fe endpoint and composition range. See [Fe](Fe.md).

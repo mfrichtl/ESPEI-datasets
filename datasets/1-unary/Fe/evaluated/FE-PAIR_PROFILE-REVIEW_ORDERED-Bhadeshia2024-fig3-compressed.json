@@ -1,0 +1,185 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_ORDERED"
+  ],
+  "output": "PAIR_PROFILE",
+  "units": "pixel height above frame",
+  "conditions": {
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "P": 25000000000.0,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        85.0
+      ],
+      [
+        83.0
+      ],
+      [
+        97.0
+      ],
+      [
+        173.0
+      ],
+      [
+        103.0
+      ],
+      [
+        112.0
+      ],
+      [
+        84.0
+      ],
+      [
+        83.0
+      ],
+      [
+        115.0
+      ],
+      [
+        86.0
+      ],
+      [
+        124.0
+      ],
+      [
+        82.0
+      ],
+      [
+        86.0
+      ],
+      [
+        117.0
+      ],
+      [
+        86.0
+      ],
+      [
+        99.0
+      ],
+      [
+        98.0
+      ],
+      [
+        83.0
+      ],
+      [
+        111.0
+      ],
+      [
+        87.0
+      ],
+      [
+        95.0
+      ],
+      [
+        84.0
+      ],
+      [
+        97.0
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11280 (PDF 3), fig3-compressed, refs 14",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Selected MD profile; arbitrary vertical origins. Quench 1e13 K/s to 300 K, 25 GPa ordered phase unspecified.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "14",
+    "series": [
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed",
+      "fig3-compressed"
+    ],
+    "temperature_K": 300,
+    "pressure_Pa": 25000000000.0,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "axis_units": "nm",
+    "axis_values": [
+      0.012458,
+      0.186863,
+      0.211778,
+      0.229898,
+      0.245753,
+      0.266138,
+      0.293318,
+      0.345413,
+      0.381653,
+      0.402039,
+      0.449604,
+      0.492639,
+      0.562854,
+      0.596829,
+      0.628539,
+      0.667044,
+      0.705549,
+      0.739524,
+      0.80974,
+      0.84598,
+      0.89128,
+      0.938845,
+      0.97735
+    ],
+    "calibration": [
+      150.5,
+      441.5,
+      388,
+      1
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_PARTICLES"
+  ],
+  "output": "MASS_MAGNETIZATION",
+  "units": "emu/g",
+  "conditions": {
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "P": 101325,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -129.26829
+      ],
+      [
+        -110.97561
+      ],
+      [
+        -106.09756
+      ],
+      [
+        -100.0
+      ],
+      [
+        -91.46341
+      ],
+      [
+        -67.07317
+      ],
+      [
+        -19.5122
+      ],
+      [
+        0.0
+      ],
+      [
+        18.29268
+      ],
+      [
+        73.17073
+      ],
+      [
+        93.90244
+      ],
+      [
+        101.21951
+      ],
+      [
+        108.53659
+      ],
+      [
+        113.41463
+      ],
+      [
+        131.70732
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11283 (PDF 6), fig7a, refs 26",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Grinstaff Fig. 2 reprint; isolated markers only, branches not assigned. Review caption 300/9 K; primary 300/5 K.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "26",
+    "series": [
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a",
+      "fig7a"
+    ],
+    "temperature_K": 300,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "axis_units": "Oe",
+    "axis_values": [
+      -9944.444444,
+      -2000.0,
+      -1500.0,
+      -1000.0,
+      -666.666667,
+      -277.777778,
+      -55.555556,
+      0.0,
+      55.555556,
+      277.777778,
+      666.666667,
+      1000.0,
+      1444.444444,
+      1944.444444,
+      10000.0
+    ],
+    "calibration": [
+      403,
+      0.018,
+      283,
+      0.82
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "disabled": true,
+  "components": [
+    "B",
+    "C",
+    "ER",
+    "FE",
+    "MO"
+  ],
+  "phases": [
+    "REVIEW_GLASS"
+  ],
+  "output": "COMPRESSIVE_STRESS",
+  "units": "GPa",
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_B": [
+      -1
+    ],
+    "X_C": [
+      -1
+    ],
+    "X_ER": [
+      -1
+    ],
+    "X_FE": [
+      -1
+    ]
+  },
+  "values": [
+    [
+      [
+        0.49608
+      ],
+      [
+        1.01828
+      ],
+      [
+        1.67102
+      ],
+      [
+        2.27154
+      ],
+      [
+        3.28982
+      ],
+      [
+        3.81201
+      ],
+      [
+        3.99478
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11281 (PDF 4), fig5, refs 23",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Fe64.5Mo14C15B6Er0.5 bulk glass replot. Composition basis not specified.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "23",
+    "series": [
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "axis_units": "strain",
+    "axis_values": [
+      0.002933,
+      0.005865,
+      0.008798,
+      0.01173,
+      0.017595,
+      0.020528,
+      0.02346
+    ],
+    "calibration": [
+      739,
+      682,
+      399,
+      38.3
+    ],
+    "composition_index": "X=-1 is a loader sentinel only. Composition missing, range only or basis unresolved.",
+    "bulk_mole_fractions": null
+  }
+}

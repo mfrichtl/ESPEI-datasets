@@ -486,3 +486,9 @@ for the independent FCC assessment.
 - [ ] Ueda–Takeda–Iida–Morita (1976), *Tetsu-to-Hagane* **62**, S464 — Ogino [25], potential primary viscosity abstract. Check full publication and sample conditions.
 - [ ] Krieger–Trenkler (1971), *Arch. Eisenhüttenwes.* **42**, 175 — Ogino [26], potential primary viscosity. Verify original melt assays and technique.
 - [ ] [Kawai–Tsuji–Kanemoto (1974)](https://doi.org/10.2355/tetsutohagane1955.60.1_38) — Ogino [27], primary viscosity including a binary Fe–C series. Separate [Fe–C–Si](C-Fe-Si.md) observations and distinguish viscosity from void interpretation.
+
+- [ ] [P Boswell (1976)](https://doi.org/10.1007/BF00752093) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [36]. Primary 4.3 wt.% glass formation and crystallization.
+- [ ] Hansen MF, Jönsson PE, Nordblad P, Svedlindh P (2002) Critical dynamics of an interacting magnetic nanoparticle system. J Phys: Condens Matter 14:4901–4914 — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [37]. Magnetic dynamics, verify material and relevance to C and O maxima. See [Fe](Fe.md), [Fe-O](Fe-O.md).
+- [ ] [J Van Wonterghem (1988)](https://doi.org/10.1016/0021-9797(88)90457-2) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [38]. Carbonyl powder composition, trace 2.6 wt.% C.
+- [ ] [R Miyatani (2017)](https://doi.org/10.1007/s10751-017-1432-8) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [39]. Thermal decomposition to alpha and cementite; verify linkage to [38].
+- [ ] [N Kazama (1978)](https://doi.org/10.1063/1.324705) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [40]. Sputtered glass film thickness, magnetism and carbon range.

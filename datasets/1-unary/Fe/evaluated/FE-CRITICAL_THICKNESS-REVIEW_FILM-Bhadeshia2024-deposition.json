@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_FILM"
+  ],
+  "output": "CRITICAL_THICKNESS",
+  "units": "nm",
+  "conditions": {
+    "T": [
+      4.2,
+      4.2
+    ],
+    "P": 0.008,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3.4
+      ],
+      [
+        25
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11284 (PDF 7), deposition, refs 50",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Amorphous carbon substrate; spontaneous crystallization, T and P are deposition conditions. At 300 K only alpha.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "50",
+    "series": [
+      "radius 25 micrometre",
+      "radius 5 micrometre"
+    ],
+    "temperature_K": 4.2,
+    "pressure_Pa": 0.008,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "rate_nm_s": 0.5
+  }
+}

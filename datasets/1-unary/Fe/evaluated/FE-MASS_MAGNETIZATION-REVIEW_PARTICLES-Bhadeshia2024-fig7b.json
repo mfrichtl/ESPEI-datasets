@@ -1,0 +1,113 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_PARTICLES"
+  ],
+  "output": "MASS_MAGNETIZATION",
+  "units": "emu/g",
+  "conditions": {
+    "T": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "P": 101325,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -154.38596
+      ],
+      [
+        -150.17544
+      ],
+      [
+        -141.75439
+      ],
+      [
+        -98.24561
+      ],
+      [
+        -85.61404
+      ],
+      [
+        -61.75439
+      ],
+      [
+        -43.50877
+      ],
+      [
+        84.21053
+      ],
+      [
+        141.75439
+      ],
+      [
+        150.17544
+      ],
+      [
+        154.38596
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11283 (PDF 6), fig7b, refs 26",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Grinstaff Fig. 2 reprint; isolated markers only, branches not assigned. Review caption 300/9 K; primary 300/5 K.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "26",
+    "series": [
+      "fig7b",
+      "fig7b",
+      "fig7b",
+      "fig7b",
+      "fig7b",
+      "fig7b",
+      "fig7b",
+      "fig7b",
+      "fig7b",
+      "fig7b",
+      "fig7b"
+    ],
+    "temperature_K": 5,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "axis_units": "Oe",
+    "axis_values": [
+      -19943.661972,
+      -9915.492958,
+      -4957.746479,
+      -1915.492958,
+      -1915.492958,
+      -901.408451,
+      -901.408451,
+      2028.169014,
+      5070.422535,
+      10028.169014,
+      19943.661972
+    ],
+    "calibration": [
+      867,
+      0.008875,
+      277,
+      0.7125
+    ]
+  }
+}

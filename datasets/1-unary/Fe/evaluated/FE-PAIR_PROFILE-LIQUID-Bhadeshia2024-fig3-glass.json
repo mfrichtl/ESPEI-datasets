@@ -1,0 +1,186 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_PROFILE",
+  "units": "pixel height above frame",
+  "conditions": {
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "P": 0,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        13.0
+      ],
+      [
+        14.0
+      ],
+      [
+        16.0
+      ],
+      [
+        38.0
+      ],
+      [
+        83.0
+      ],
+      [
+        96.0
+      ],
+      [
+        84.0
+      ],
+      [
+        61.0
+      ],
+      [
+        20.0
+      ],
+      [
+        15.0
+      ],
+      [
+        24.0
+      ],
+      [
+        38.0
+      ],
+      [
+        45.0
+      ],
+      [
+        41.0
+      ],
+      [
+        39.0
+      ],
+      [
+        41.0
+      ],
+      [
+        35.0
+      ],
+      [
+        23.0
+      ],
+      [
+        42.0
+      ],
+      [
+        32.0
+      ],
+      [
+        30.0
+      ],
+      [
+        39.0
+      ],
+      [
+        31.0
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11280 (PDF 3), fig3-glass, refs 14",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Selected MD profile; arbitrary vertical origins. Quench 1e13 K/s to 300 K, 25 GPa ordered phase unspecified.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "14",
+    "series": [
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass",
+      "fig3-glass"
+    ],
+    "temperature_K": 300,
+    "pressure_Pa": 0,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "axis_units": "nm",
+    "axis_values": [
+      0.012458,
+      0.134768,
+      0.218573,
+      0.229898,
+      0.241223,
+      0.250283,
+      0.261608,
+      0.272933,
+      0.311438,
+      0.340883,
+      0.377123,
+      0.402039,
+      0.424689,
+      0.447339,
+      0.465459,
+      0.485844,
+      0.519819,
+      0.562854,
+      0.639864,
+      0.719139,
+      0.782559,
+      0.85957,
+      0.952435
+    ],
+    "calibration": [
+      150.5,
+      441.5,
+      388,
+      1
+    ],
+    "state": "Amorphous solid reference only"
+  }
+}

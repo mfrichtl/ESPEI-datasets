@@ -16,3 +16,6 @@
 - [ ] [Grunes (1983)](https://doi.org/10.1103/PhysRevB.27.2111) — [Long et al. (1998)](../Long1998-Fe.md) [29]; primary reference spectra; distinguish oxide and metallic K edges. See [Fe](Fe.md).
 
 - [ ] International Tables for X-Ray Crystallography III (1974), Kynoch — [Bellissent (1993)](../Bellissent1993-Fe.md) [8], secondary Fe(III)–O distance; verify coordination and uncertainty.
+
+- [ ] Hansen MF, Jönsson PE, Nordblad P, Svedlindh P (2002) Critical dynamics of an interacting magnetic nanoparticle system. J Phys: Condens Matter 14:4901–4914 — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [37]. Magnetic dynamics, verify material and relevance to C and O maxima. See [Fe](Fe.md), [C-Fe](C-Fe.md).
+- [ ] [CH Griffiths (1979)](https://doi.org/10.1063/1.325819) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [41]. Colloid oxidation, superparamagnetism and particle size. See [Fe](Fe.md).

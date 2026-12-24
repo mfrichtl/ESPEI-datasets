@@ -1,0 +1,204 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "COMPRESSIVE_STRESS",
+  "units": "GPa",
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.62663
+      ],
+      [
+        1.46214
+      ],
+      [
+        2.08877
+      ],
+      [
+        3.15927
+      ],
+      [
+        4.20366
+      ],
+      [
+        4.8564
+      ],
+      [
+        5.48303
+      ],
+      [
+        5.77023
+      ],
+      [
+        5.50914
+      ],
+      [
+        5.09138
+      ],
+      [
+        4.36031
+      ],
+      [
+        4.047
+      ],
+      [
+        3.7859
+      ],
+      [
+        3.65535
+      ],
+      [
+        3.73368
+      ],
+      [
+        3.62924
+      ],
+      [
+        3.81201
+      ],
+      [
+        3.49869
+      ],
+      [
+        3.7859
+      ],
+      [
+        3.81201
+      ],
+      [
+        3.68146
+      ],
+      [
+        4.07311
+      ],
+      [
+        3.89034
+      ],
+      [
+        3.86423
+      ],
+      [
+        4.047
+      ],
+      [
+        3.99478
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11281 (PDF 4), fig5, refs 14",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. MD 1e10/s; selected points, linked prose.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "14",
+    "series": [
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5",
+      "fig5"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "axis_units": "strain",
+    "axis_values": [
+      0.007331,
+      0.016129,
+      0.02346,
+      0.035191,
+      0.049853,
+      0.060117,
+      0.07478,
+      0.087977,
+      0.102639,
+      0.118768,
+      0.131965,
+      0.148094,
+      0.171554,
+      0.197947,
+      0.217009,
+      0.233138,
+      0.244868,
+      0.265396,
+      0.293255,
+      0.326979,
+      0.353372,
+      0.369501,
+      0.395894,
+      0.428152,
+      0.47654,
+      0.48827
+    ],
+    "calibration": [
+      739,
+      682,
+      399,
+      38.3
+    ],
+    "state": "Amorphous solid reference only"
+  }
+}

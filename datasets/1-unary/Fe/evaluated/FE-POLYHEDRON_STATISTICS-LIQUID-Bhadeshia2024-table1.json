@@ -1,0 +1,59 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "POLYHEDRON_STATISTICS",
+  "units": "count",
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5.12
+      ],
+      [
+        23.7
+      ],
+      [
+        13.8
+      ],
+      [
+        35.5
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11283 (PDF 6), table1, refs 7",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Model Voronoi or crystalline Wigner–Seitz cell. Not radial coordination.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "7",
+    "series": [
+      "edges per face",
+      "vertices",
+      "faces",
+      "edges"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "state": "Amorphous solid reference only"
+  }
+}

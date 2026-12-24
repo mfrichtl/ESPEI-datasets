@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "MAGNETIC_MOMENT",
+  "units": "mu_B/atom",
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": 101325,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.22
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11281 (PDF 4), alpha, refs review",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Bulk comparator.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "review",
+    "series": [
+      "alpha"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate."
+  }
+}

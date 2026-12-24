@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_GLASS"
+  ],
+  "output": "CARBON_CONTENT",
+  "units": "wt.% C",
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": 101325,
+    "X_C": [
+      0.1104102265707244
+    ]
+  },
+  "values": [
+    [
+      [
+        2.6
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11282 (PDF 5), carbonyl, refs 38",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Approximate reported material composition, not separated phase analysis.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "38",
+    "series": [
+      "carbonyl"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "composition_index": "Nominal binary material only; mass fractions divided by 12.011 and 55.845 g/mol and renormalized, not a measured glass endpoint."
+  }
+}

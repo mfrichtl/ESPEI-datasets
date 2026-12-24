@@ -1,0 +1,63 @@
+{
+  "disabled": true,
+  "components": [
+    "B",
+    "C",
+    "ER",
+    "FE",
+    "MO"
+  ],
+  "phases": [
+    "REVIEW_GLASS"
+  ],
+  "output": "YOUNG_MODULUS",
+  "units": "GPa",
+  "conditions": {
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_B": [
+      -1
+    ],
+    "X_C": [
+      -1
+    ],
+    "X_ER": [
+      -1
+    ],
+    "X_FE": [
+      -1
+    ]
+  },
+  "values": [
+    [
+      [
+        192
+      ],
+      [
+        213
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11281 (PDF 4), compression, refs 23",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Range for Fe-based glasses, not specific to Fig. 5 alloy. Composition unresolved; system indexes comparator only.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "23",
+    "series": [
+      "lower",
+      "upper"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "composition_index": "X=-1 is a loader sentinel only. Composition missing, range only or basis unresolved.",
+    "bulk_mole_fractions": null
+  }
+}

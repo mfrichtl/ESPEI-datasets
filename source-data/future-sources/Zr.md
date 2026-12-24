@@ -31,3 +31,5 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [392](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=408) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
+
+- [ ] [D He (2002)](https://doi.org/10.1016/S0022-3093(01)00906-1) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [17]. Identify alloy components before assigning pressure-induced crystallization.

@@ -15,3 +15,6 @@
 - [ ] [Bayreuther et al. (1983)](https://doi.org/10.1016/0304-8853(83)91004-1) — [Bellissent (1993)](../Bellissent1993-Fe.md) [18], primary film magnetization; verify composition calibration and zero-B limit.
 - [ ] [Cowlam et al. (1985)](https://doi.org/10.1088/0305-4608/15/5/017) — [Bellissent (1993)](../Bellissent1993-Fe.md) [19], primary neutron study and secondary parabolic extrapolation; check shared inputs [16–18]. See [Fe](Fe.md).
 - [ ] Luborski et al., Rapidly Quenched Metals 2 (1978), 188 — [Bellissent (1993)](../Bellissent1993-Fe.md) [17], primary ribbon magnetism; verify surname and overlap with [19].
+
+- [ ] [S Pan (2011)](https://doi.org/10.1103/PhysRevB.84.092201) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [9]. Model for split peaks, verify systems before transferring connectivity. See [Fe](Fe.md).
+- [ ] [H Hermann (1986)](https://doi.org/10.1088/0305-4608/16/2/003) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [13]. Analytical glass structure, recover unschematized Fig. 2 inputs.

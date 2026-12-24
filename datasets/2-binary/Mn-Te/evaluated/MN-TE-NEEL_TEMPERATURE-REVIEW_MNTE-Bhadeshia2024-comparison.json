@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "components": [
+    "MN",
+    "TE"
+  ],
+  "phases": [
+    "REVIEW_MNTE"
+  ],
+  "output": "NEEL_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_MN": [
+      -1
+    ]
+  },
+  "values": [
+    [
+      [
+        307
+      ],
+      [
+        290
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11284 (PDF 7), comparison, refs 49",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Manganese telluride; exact composition to verify.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "49",
+    "series": [
+      "bulk",
+      "2D"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "composition_index": "X=-1 is a loader sentinel only. Composition missing, range only or basis unresolved.",
+    "bulk_mole_fractions": null
+  }
+}

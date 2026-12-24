@@ -1,0 +1,44 @@
+{
+  "disabled": true,
+  "components": [
+    "H",
+    "O"
+  ],
+  "phases": [
+    "REVIEW_ICE"
+  ],
+  "output": "TRANSITION_PRESSURE",
+  "units": "atm",
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": 101325,
+    "X_H": [
+      0.6666666666666666
+    ]
+  },
+  "values": [
+    [
+      [
+        10
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11280 (PDF 3), ice, refs 15",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Approximate as printed, suspect scale. Amorphous densification, not equilibrium. Verify original.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "15",
+    "series": [
+      "ice"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate."
+  }
+}

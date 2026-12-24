@@ -1,0 +1,162 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_PROFILE",
+  "units": "pixel height above frame",
+  "conditions": {
+    "T": [
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000
+    ],
+    "P": 0,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        144.0
+      ],
+      [
+        144.0
+      ],
+      [
+        144.0
+      ],
+      [
+        149.0
+      ],
+      [
+        158.0
+      ],
+      [
+        186.0
+      ],
+      [
+        194.0
+      ],
+      [
+        195.0
+      ],
+      [
+        186.0
+      ],
+      [
+        164.0
+      ],
+      [
+        155.0
+      ],
+      [
+        163.0
+      ],
+      [
+        172.0
+      ],
+      [
+        168.0
+      ],
+      [
+        162.0
+      ],
+      [
+        168.0
+      ],
+      [
+        164.0
+      ],
+      [
+        166.0
+      ],
+      [
+        164.0
+      ]
+    ]
+  ],
+  "reference": "Bhadeshia (2024), p. 11280 (PDF 3), fig3-liquid, refs 14",
+  "bibtex": "Bhadeshia2024Fe",
+  "comments": "Secondary only, no independent fit weight. Selected MD profile; arbitrary vertical origins. Quench 1e13 K/s to 300 K, 25 GPa ordered phase unspecified.",
+  "source": {
+    "doi": "10.1007/s10853-024-09864-2",
+    "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",
+    "audit": "source-data/Bhadeshia2024-Fe.md",
+    "raw": "source-data/Bhadeshia2024-Fe.csv",
+    "review_references": "14",
+    "series": [
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid",
+      "fig3-liquid"
+    ],
+    "temperature_K": 2000,
+    "pressure_Pa": 0,
+    "indexing": "Missing T indexed at 0, missing P at 101325 Pa. Never evaluate.",
+    "axis_units": "nm",
+    "axis_values": [
+      0.012458,
+      0.134768,
+      0.184598,
+      0.204983,
+      0.214043,
+      0.229898,
+      0.241223,
+      0.250283,
+      0.270668,
+      0.304643,
+      0.340883,
+      0.390713,
+      0.456399,
+      0.501699,
+      0.574179,
+      0.657984,
+      0.780294,
+      0.8641,
+      0.98188
+    ],
+    "calibration": [
+      150.5,
+      441.5,
+      388,
+      1
+    ],
+    "state": "Simulated liquid"
+  }
+}
