@@ -1,0 +1,411 @@
+dataset,row,series,temperature_C,value,pixel_x,pixel_y
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-1.json,1,C,,0.009,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-1.json,2,Si,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-1.json,3,Mn,,0.0005,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-1.json,4,P,,0.003,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-1.json,5,S,,0.004,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-1.json,6,Al,,0.002,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-1.json,7,O,,0.0029,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-1.json,8,N,,0.002,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-2.json,1,C,,0.006,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-2.json,2,S,,0.002,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-2.json,3,Ni,,0.04,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-2.json,4,Cu,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-2.json,5,Mo<,,0.01,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-2.json,6,O,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-2.json,7,Ntotal,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-3.json,1,C,,0.005,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-3.json,2,Si,,0.005,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-3.json,3,Mn,,0.0016,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-3.json,4,P,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-3.json,5,S,,0.006,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-3.json,6,O,,0.005,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-3.json,7,N,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-4.json,1,C,,0.0027,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-4.json,2,Si,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-4.json,3,Mn,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-4.json,4,S,,0.002,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-4.json,5,O,,0.064,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-4.json,6,N,,0.001,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-5.json,1,C,,0.04,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-5.json,2,Si,,0.02,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-5.json,3,Mn,,0.31,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-5.json,4,P,,0.022,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-5.json,5,S,,0.021,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-5.json,6,Al-first,,0.165,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-5.json,7,Al-second,,0.19,,
+FE-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-5.json,8,Cu,,0.07,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,1,C,,0.025,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,2,Si,,0.07,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,3,Mn,,0.01,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,4,P,,0.01,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,5,S,,0.01,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,6,Cr,,0.01,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,7,Ni,,0.36,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,8,V,,0.01,,
+CO-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-6.json,9,O,,0.004,,
+NI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-7.json,1,C,,0.02,,
+NI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-7.json,2,Si,,0.01,,
+NI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-7.json,3,Mn,,0.01,,
+NI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-7.json,4,Mg,,0.01,,
+NI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-7.json,5,Pb-Sn-Zn,,0.005,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-8.json,1,C,,0.055,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-8.json,2,Si,,0.39,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-8.json,3,Mn,,20.2,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-9.json,1,C,,0.005,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-9.json,2,Mn,,23.71,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-9.json,3,P,,0.007,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-9.json,4,S,,0.01,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-9.json,5,Al,,0.009,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-9.json,6,N,,0.0035,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-10.json,1,C,,0.055,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-10.json,2,Si,,1.21,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-10.json,3,Mn,,32.0,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-11.json,1,C,,0.025,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-11.json,2,Si,,0.41,,
+FE-MN-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-11.json,3,Mn,,39.8,,
+C-CR-FE-MN-SI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-12.json,1,C,,0.324,,
+C-CR-FE-MN-SI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-12.json,2,Si,,0.57,,
+C-CR-FE-MN-SI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-12.json,3,Mn,,21.75,,
+C-CR-FE-MN-SI-SPECIMEN_ASSAY-KH_SPECIMEN-Kohlhaas1965-table1-12.json,4,Cr,,3.55,,
+FE-SPECIMEN_HYDROGEN-KH_SPECIMEN-Kohlhaas1965-table1-H.json,1,3,,1.2,,
+FE-SPECIMEN_HYDROGEN-KH_SPECIMEN-Kohlhaas1965-table1-H.json,2,4 lower,,0.1,,
+FE-SPECIMEN_HYDROGEN-KH_SPECIMEN-Kohlhaas1965-table1-H.json,3,4 upper,,5.6,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-table2-gamma.json,1,footnote 1 cooling,900,27.5,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-table2-gamma.json,2,footnote 1 cooling,920,27.45,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-table2-gamma.json,3,unmarked,1000,27.05,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-table2-gamma.json,4,unmarked,1100,26.35,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-table2-gamma.json,5,unmarked,1200,25.6,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-table2-gamma.json,6,unmarked,1300,24.75,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-table2-gamma.json,7,unmarked,1390,23.8,,
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-table2-delta.json,1,unmarked,1420,36.9,,
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-table2-delta.json,2,unmarked,1440,35.8,,
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-table2-delta.json,3,unmarked,1460,34.6,,
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-table2-delta.json,4,unmarked,1480,33.7,,
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-table2-delta.json,5,unmarked,1500,32.75,,
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-table2-delta.json,6,unmarked,1520,31.9,,
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-table2-delta.json,7,unmarked,1530,31.5,,
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-table2-liquid.json,1,unmarked,1600,24.7,,
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-table2-liquid.json,2,unmarked,1700,23.95,,
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-table2-liquid.json,3,unmarked,1800,23.3,,
+FE-MASS_SUSCEPTIBILITY-LIQUID-BCC_A2-FCC_A1-Kohlhaas1965-table2-peak.json,1,footnote 2 cooling peak,1325,38.25,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-calibration.json,1,absolute 2920 Oe ±1.3%,1040,26.4,,
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-calibration.json,2,relative Mohr salt,1040,26.6,,
+FE-SUSCEPTIBILITY_MOMENT-BCC_A2-Kohlhaas1965-delta.json,1,sample 4,,3.71,,
+FE-SUSCEPTIBILITY_MOMENT-BCC_A2-Kohlhaas1965-delta.json,2,Arajs-Miller [19] alpha/delta extrapolation Fe-Si,,3.31,,
+FE-PARAMAGNETIC_CURIE_TEMPERATURE-BCC_A2-Kohlhaas1965-delta.json,1,approximate linear intercept,,850,,
+FE-UNDERCOOLING-BCC_A2-Kohlhaas1965-undercooling.json,1,lower,,60,,
+FE-UNDERCOOLING-BCC_A2-Kohlhaas1965-undercooling.json,2,upper,,80,,
+MN-MASS_SUSCEPTIBILITY-CBCC_A12-Kohlhaas1965-room.json,1,text,23,9.25,,
+FE-VAPOUR_PRESSURE-BCC_A2-Kohlhaas1965-vapour.json,1,Landolt-Börnstein [13],1500,0.03,,
+FE-TEMPERATURE_MARKER-BCC_A2-FCC_A1-Kohlhaas1965-context910.json,1,alpha/gamma,910,910,,
+FE-TEMPERATURE_MARKER-BCC_A2-FCC_A1-Kohlhaas1965-context1390.json,1,gamma/delta,1390,1390,,
+FE-TEMPERATURE_MARKER-BCC_A2-LIQUID-Kohlhaas1965-context1535.json,1,melting,1535,1535,,
+CO-TEMPERATURE_MARKER-HCP_A3-FCC_A1-Kohlhaas1965-context420.json,1,allotropy,420,420,,
+CO-TEMPERATURE_MARKER-FCC_A1-LIQUID-Kohlhaas1965-context1495.json,1,melting,1495,1495,,
+CO-TEMPERATURE_MARKER-FCC_A1-LIQUID-Kohlhaas1965-context1312.json,1,cooling dip,1312,1312,,
+NI-TEMPERATURE_MARKER-FCC_A1-LIQUID-Kohlhaas1965-context1450.json,1,melting,1450,1450,,
+MN-TEMPERATURE_MARKER-BCC_A2-LIQUID-Kohlhaas1965-context1250.json,1,melting,1250,1250,,
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-alpha-cooling.json,1,alpha-cooling,885.642,27.70718,245,938
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-alpha-cooling.json,2,alpha-cooling,885.642,30.11803,245,890
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-alpha-cooling.json,3,alpha-cooling,883.123,32.98091,244,833
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-alpha-heating.json,1,alpha-heating,920.907,39.76143,259,698
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-alpha-heating.json,2,alpha-heating,925.945,32.3782,261,845
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-alpha-heating.json,3,alpha-heating,930.982,27.75741,263,937
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-heating.json,1,heating,1575.819,24.99498,519,992
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-heating.json,2,heating,1606.045,24.74385,531,997
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-heating.json,3,heating,1643.829,24.39227,546,1004
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-heating.json,4,heating,1694.207,23.99046,566,1012
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-heating.json,5,heating,1737.028,23.63887,583,1019
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,1,cooling,1777.33,23.33752,599,1025
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,2,cooling,1729.471,23.53842,580,1021
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,3,cooling,1666.499,23.83978,555,1015
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,4,cooling,1603.526,24.24159,530,1007
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,5,cooling,1553.149,24.69362,510,998
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,6,cooling,1502.771,25.24611,490,987
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,7,cooling,1452.393,25.94927,470,973
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,8,cooling,1402.015,26.85334,450,955
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,9,cooling,1351.637,27.70718,430,938
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-cooling.json,10,cooling,1328.967,28.20944,421,928
+FE-MASS_SUSCEPTIBILITY-LIQUID-BCC_A2-FCC_A1-Kohlhaas1965-fig4-arrest.json,1,arrest,1326.448,28.91261,420,914
+FE-MASS_SUSCEPTIBILITY-LIQUID-BCC_A2-FCC_A1-Kohlhaas1965-fig4-arrest.json,2,arrest,1326.448,31.72526,420,858
+FE-MASS_SUSCEPTIBILITY-LIQUID-BCC_A2-FCC_A1-Kohlhaas1965-fig4-arrest.json,3,arrest,1326.448,35.44199,420,784
+FE-MASS_SUSCEPTIBILITY-LIQUID-BCC_A2-FCC_A1-Kohlhaas1965-fig4-arrest.json,4,arrest,1326.448,38.10397,420,731
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-delayed.json,1,delayed,1402.015,38.50578,450,723
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-delayed.json,2,delayed,1386.902,39.9121,444,695
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-delayed.json,3,delayed,1374.307,41.36866,439,666
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-delayed.json,4,delayed,1354.156,43.52838,431,623
+FE-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig4-delayed.json,5,delayed,1349.118,39.66097,429,700
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-Vertman.json,1,Vertman,1538.035,20.67554,504,1078
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-Vertman.json,2,Vertman,1603.526,20.22351,530,1087
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-Vertman.json,3,Vertman,1651.385,19.72125,549,1097
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-Vertman.json,4,Vertman,1671.537,19.06831,557,1110
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-Vertman.json,5,Vertman,1686.65,17.91311,563,1133
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-Vertman.json,6,Vertman,1696.725,17.46107,567,1142
+FE-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig4-Vertman.json,7,Vertman,1779.849,16.95881,600,1152
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig4-Arajs.json,1,Arajs,948.615,28.66148,270,919
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig4-Arajs.json,2,Arajs,1024.181,28.20944,300,928
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig4-Arajs.json,3,Arajs,1099.748,27.75741,330,937
+FE-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig4-Arajs.json,4,Arajs,1197.985,27.05424,369,951
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-heating.json,1,heating 6000 Oe,1271.178,69.69849,257,228
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-heating.json,2,heating 6000 Oe,1281.203,64.67337,267,278
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-heating.json,3,heating 6000 Oe,1298.246,57.53769,284,349
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-heating.json,4,heating 6000 Oe,1317.293,51.00503,303,414
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-heating.json,5,heating 6000 Oe,1338.346,45.8794,324,465
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-heating.json,6,heating 6000 Oe,1366.416,40.85427,352,515
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-heating.json,7,heating 6000 Oe,1389.474,36.53266,375,558
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-heating.json,1,heating 6000 Oe,1519.799,21.65829,505,706
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-heating.json,2,heating 6000 Oe,1539.85,20.45226,525,718
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-heating.json,3,heating 6000 Oe,1564.912,19.24623,550,730
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-heating.json,4,heating 6000 Oe,1595.99,18.1407,581,741
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,1,cooling 6000 Oe,1594.987,18.44221,580,738
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,2,cooling 6000 Oe,1566.917,19.64824,552,726
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,3,cooling 6000 Oe,1538.847,21.05528,524,712
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,4,cooling 6000 Oe,1510.777,22.76382,496,695
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,5,cooling 6000 Oe,1475.689,25.47739,461,668
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,6,cooling 6000 Oe,1448.622,28.59296,434,637
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,7,cooling 6000 Oe,1426.566,31.30653,412,610
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,8,cooling 6000 Oe,1407.519,33.9196,393,584
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,9,cooling 6000 Oe,1380.451,38.44221,366,539
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,10,cooling 6000 Oe,1351.378,44.87437,337,475
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,11,cooling 6000 Oe,1328.321,50.90452,314,415
+CO-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig5-cooling.json,12,cooling 6000 Oe,1314.286,54.72362,300,377
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-dip.json,1,dip 6000 Oe,1312.281,52.41206,298,400
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-dip.json,2,dip 6000 Oe,1311.278,41.75879,297,506
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-dip.json,3,dip 6000 Oe,1311.278,32.31156,297,600
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-dip.json,4,dip 6000 Oe,1308.271,44.47236,294,479
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-dip.json,5,dip 6000 Oe,1307.268,56.53266,293,359
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-return.json,1,return 6000 Oe,1304.261,57.43719,290,350
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-return.json,2,return 6000 Oe,1294.236,62.0603,280,304
+CO-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig5-return.json,3,return 6000 Oe,1284.211,66.78392,270,257
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-heating.json,1,heating,1008.081,8.86869,684,750
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-heating.json,2,heating,1080.808,8.30303,720,778
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-heating.json,3,heating,1151.515,7.81818,755,802
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-heating.json,4,heating,1218.182,7.37374,788,824
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-heating.json,5,heating,1282.828,7.0101,820,842
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-heating.json,6,heating,1349.495,6.68687,853,858
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-heating.json,7,heating,1426.263,6.36364,891,874
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-heating.json,1,heating,1466.667,6.12121,911,886
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-heating.json,2,heating,1505.051,6.10101,930,887
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-heating.json,3,heating,1545.455,5.85859,950,899
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-heating.json,4,heating,1587.879,5.59596,971,912
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-heating.json,5,heating,1652.525,5.43434,1003,920
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-cooling.json,1,cooling,1656.566,5.37374,1005,923
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-cooling.json,2,cooling,1595.96,5.55556,975,914
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-cooling.json,3,cooling,1521.212,5.77778,938,903
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-cooling.json,4,cooling,1452.525,6.0404,904,890
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-cooling.json,5,cooling,1383.838,6.30303,870,877
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-cooling.json,6,cooling,1305.051,6.68687,831,858
+NI-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig6-cooling.json,7,cooling,1248.485,6.9899,803,843
+NI-MASS_SUSCEPTIBILITY-LIQUID-FCC_A1-Kohlhaas1965-fig6-dip.json,1,dip,1244.444,6.9899,801,843
+NI-MASS_SUSCEPTIBILITY-LIQUID-FCC_A1-Kohlhaas1965-fig6-dip.json,2,dip,1236.364,6.34343,797,875
+NI-MASS_SUSCEPTIBILITY-LIQUID-FCC_A1-Kohlhaas1965-fig6-dip.json,3,dip,1226.263,6.86869,792,849
+NI-MASS_SUSCEPTIBILITY-LIQUID-FCC_A1-Kohlhaas1965-fig6-dip.json,4,dip,1210.101,7.23232,784,831
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-return.json,1,return,1189.899,7.41414,774,822
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-return.json,2,return,1119.192,7.93939,739,796
+NI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6-return.json,3,return,1052.525,8.44444,706,771
+NI-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6a-low.json,1,own inverse,470.707,1.82186,747,674
+NI-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6a-low.json,2,own inverse,543.434,3.19838,765,640
+NI-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6a-low.json,3,own inverse,616.162,4.81781,783,600
+NI-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6a-low.json,4,own inverse,692.929,6.43725,802,560
+NI-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6a-low.json,5,own inverse,769.697,8.13765,821,518
+NI-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6a-low.json,6,own inverse,850.505,9.39271,841,487
+NI-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6a-low.json,7,own inverse,959.596,10.72874,868,454
+NI-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig6a-low.json,8,own inverse,1080.808,12.26721,898,416
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-1.json,1,sample 1,951.637,3.72965,99,171
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-1.json,2,sample 1,974.307,3.74221,117,166
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-1.json,3,sample 1,999.496,3.75729,137,160
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-1.json,4,sample 1,1024.685,3.77487,157,153
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-1.json,5,sample 1,1047.355,3.79497,175,145
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,1,sample 2,951.637,3.70452,99,181
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,2,sample 2,986.902,3.7196,127,175
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,3,sample 2,1022.166,3.7397,155,167
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,4,sample 2,1059.95,3.76985,185,155
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,5,sample 2,1098.992,3.81005,216,139
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,6,sample 2,1150.63,3.86281,257,118
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,7,sample 2,1199.748,3.91055,296,99
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,8,sample 2,1250.126,3.96332,336,78
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,9,sample 2,1299.244,4.01608,375,57
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-2.json,10,sample 2,1348.363,4.06382,414,38
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-3.json,1,sample 3,951.637,3.72714,99,172
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-3.json,2,sample 3,980.605,3.73719,122,168
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-3.json,3,sample 3,1008.312,3.75226,144,162
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-3.json,4,sample 3,1033.501,3.76985,164,155
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,1,sample 4,951.637,3.6593,99,199
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,2,sample 4,999.496,3.68945,137,187
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,3,sample 4,1048.615,3.72462,176,173
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,4,sample 4,1100.252,3.76734,217,156
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,5,sample 4,1148.111,3.81005,255,139
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,6,sample 4,1198.489,3.85276,295,122
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,7,sample 4,1250.126,3.90302,336,102
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,8,sample 4,1299.244,3.94573,375,85
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-4.json,9,sample 4,1348.363,4.00603,414,61
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,1,sample 5,964.232,3.60653,109,220
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,2,sample 5,1002.015,3.63417,139,209
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,3,sample 5,1048.615,3.67437,176,193
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,4,sample 5,1100.252,3.73216,217,170
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,5,sample 5,1149.37,3.79246,256,146
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,6,sample 5,1198.489,3.85025,295,123
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,7,sample 5,1248.866,3.90302,335,102
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,8,sample 5,1299.244,3.96583,375,77
+FE-INVERSE_MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig7-5.json,9,sample 5,1349.622,4.02613,415,53
+MN-MASS_SUSCEPTIBILITY-CBCC_A12-Kohlhaas1965-fig8-heating.json,1,heating 99.995% Mn; last segment dashed,115.578,8.93467,85,224
+MN-MASS_SUSCEPTIBILITY-CBCC_A12-Kohlhaas1965-fig8-heating.json,2,heating 99.995% Mn; last segment dashed,206.03,8.70854,103,233
+MN-MASS_SUSCEPTIBILITY-CBCC_A12-Kohlhaas1965-fig8-heating.json,3,heating 99.995% Mn; last segment dashed,351.759,8.40704,132,245
+MN-MASS_SUSCEPTIBILITY-CBCC_A12-Kohlhaas1965-fig8-heating.json,4,heating 99.995% Mn; last segment dashed,487.437,8.20603,159,253
+MN-MASS_SUSCEPTIBILITY-CBCC_A12-Kohlhaas1965-fig8-heating.json,5,heating 99.995% Mn; last segment dashed,623.116,8.05528,186,259
+MN-MASS_SUSCEPTIBILITY-CBCC_A12-Kohlhaas1965-fig8-heating.json,6,heating 99.995% Mn; last segment dashed,683.417,8.03015,198,260
+MN-MASS_SUSCEPTIBILITY-CUB_A13-Kohlhaas1965-fig8-heating.json,1,heating 99.995% Mn; last segment dashed,728.643,8.55779,207,239
+MN-MASS_SUSCEPTIBILITY-CUB_A13-Kohlhaas1965-fig8-heating.json,2,heating 99.995% Mn; last segment dashed,809.045,8.63317,223,236
+MN-MASS_SUSCEPTIBILITY-CUB_A13-Kohlhaas1965-fig8-heating.json,3,heating 99.995% Mn; last segment dashed,909.548,8.73367,243,232
+MN-MASS_SUSCEPTIBILITY-CUB_A13-Kohlhaas1965-fig8-heating.json,4,heating 99.995% Mn; last segment dashed,1010.05,8.93467,263,224
+MN-MASS_SUSCEPTIBILITY-CUB_A13-Kohlhaas1965-fig8-heating.json,5,heating 99.995% Mn; last segment dashed,1050.251,8.98492,271,222
+MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig8-heating.json,1,heating 99.995% Mn; last segment dashed,1065.327,9.63819,274,196
+MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig8-heating.json,2,heating 99.995% Mn; last segment dashed,1090.452,9.78894,279,190
+MN-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig8-heating.json,1,heating 99.995% Mn; last segment dashed,1125.628,10.44221,286,164
+MN-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig8-heating.json,2,heating 99.995% Mn; last segment dashed,1190.955,10.54271,299,160
+MN-MASS_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig8-heating.json,3,heating 99.995% Mn; last segment dashed,1241.206,10.61809,309,157
+MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig8-heating.json,1,heating 99.995% Mn; last segment dashed,1271.357,10.66834,315,155
+MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig8-heating.json,2,heating 99.995% Mn; last segment dashed,1341.709,10.79397,329,150
+MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig8-heating.json,3,heating 99.995% Mn; last segment dashed,1412.06,10.94472,343,144
+MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig8-heating.json,4,heating 99.995% Mn; last segment dashed,1522.613,11.17085,365,135
+MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig8-heating.json,5,heating 99.995% Mn; last segment dashed,1608.04,11.37186,382,127
+TI-ATOMIC_SUSCEPTIBILITY-HCP_A3-Kohlhaas1965-fig9-20.json,1,comparison,20,195.02,113,968
+TI-ATOMIC_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig9-1200.json,1,comparison,1200,250.75,113,954
+V-ATOMIC_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig9-20.json,1,comparison,20,286.57,163,945
+V-ATOMIC_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig9-1200.json,1,comparison,1200,167.16,163,975
+CR-ATOMIC_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig9-20.json,1,comparison,20,163.18,212,976
+CR-ATOMIC_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig9-1200.json,1,comparison,1200,214.93,212,963
+MN-ATOMIC_SUSCEPTIBILITY-CBCC_A12-Kohlhaas1965-fig9-20.json,1,comparison,20,517.41,264,887
+MN-ATOMIC_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig9-1200.json,1,comparison,1200,577.11,264,872
+FE-ATOMIC_SUSCEPTIBILITY-BCC_A2-Kohlhaas1965-fig9-1200.json,1,extrapolation,1200,2284.58,316,443
+MN-ATOMIC_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig9-1600.json,1,comparison,1600,620.9,264,861
+FE-ATOMIC_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig9-1600.json,1,comparison,1600,1377.11,315,671
+CO-ATOMIC_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig9-1600.json,1,comparison,1600,1050.75,365,753
+NI-ATOMIC_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig9-1600.json,1,comparison,1600,326.37,414,935
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,1,"curve 3 exceptional cooling, phase path unresolved",1593.985,17.9397,579,743
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,2,"curve 3 exceptional cooling, phase path unresolved",1544.862,18.0402,530,742
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,3,"curve 3 exceptional cooling, phase path unresolved",1503.759,18.24121,489,740
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,4,"curve 3 exceptional cooling, phase path unresolved",1460.652,18.84422,446,734
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,5,"curve 3 exceptional cooling, phase path unresolved",1427.569,19.34673,413,729
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,6,"curve 3 exceptional cooling, phase path unresolved",1414.536,20.05025,400,722
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,7,"curve 3 exceptional cooling, phase path unresolved",1402.506,21.65829,388,706
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,8,"curve 3 exceptional cooling, phase path unresolved",1390.476,24.57286,376,677
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,9,"curve 3 exceptional cooling, phase path unresolved",1369.424,29.59799,355,627
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,10,"curve 3 exceptional cooling, phase path unresolved",1351.378,34.62312,337,577
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,11,"curve 3 exceptional cooling, phase path unresolved",1333.333,40.95477,319,514
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,12,"curve 3 exceptional cooling, phase path unresolved",1318.296,46.28141,304,461
+CO-MASS_SUSCEPTIBILITY-FCC_A1-LIQUID-Kohlhaas1965-fig5-exception.json,13,"curve 3 exceptional cooling, phase path unresolved",1301.253,52.61307,287,398
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,1,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1339.286,12.53933,398,282
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,2,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1258.929,12.80899,380,276
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,3,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1107.143,13.07865,346,270
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,4,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",946.429,13.34831,310,264
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,5,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",776.786,13.52809,272,260
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,6,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",683.036,13.75281,251,255
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,7,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",589.286,14.06742,230,248
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,8,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",486.607,14.60674,207,236
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,9,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",383.929,14.8764,184,230
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,10,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",254.464,15.2809,155,221
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,11,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",129.464,15.91011,127,207
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,12,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",116.071,15.19101,124,223
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,13,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",89.286,14.47191,118,239
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,14,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",53.571,13.57303,110,259
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,15,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",26.786,11.95506,104,295
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,16,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-35.714,11.59551,90,303
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,17,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-129.464,11.19101,69,312
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-8.json,18,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-178.571,11.01124,58,316
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-8.json,1,cooling melt,1504.464,13.03371,435,271
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-8.json,2,cooling melt,1441.964,13.57303,421,259
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-8.json,3,cooling melt,1357.143,14.24719,402,244
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,1,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",500.0,14.20225,210,245
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,2,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",401.786,14.47191,188,239
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,3,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",285.714,14.8764,162,230
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,4,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",191.964,15.23596,141,222
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,5,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",129.464,15.41573,127,218
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,6,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",120.536,14.02247,125,249
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,7,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",107.143,12.44944,122,284
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,8,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",98.214,11.55056,120,304
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,9,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",71.429,11.32584,114,309
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,10,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-13.393,10.65169,95,324
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,11,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-102.679,10.29213,75,332
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-HCP_A3-Kohlhaas1965-fig10-9.json,12,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-178.571,10.06742,58,337
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,1,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1294.643,14.1573,388,246
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,2,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1218.75,14.29213,371,243
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,3,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1075.893,14.47191,339,239
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,4,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",906.25,14.5618,301,237
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,5,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",714.286,14.5618,258,237
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,6,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",629.464,14.69663,239,234
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,7,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",477.679,15.10112,205,225
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,8,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",352.679,15.37079,177,219
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,9,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",200.893,15.95506,143,206
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,10,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",120.536,16.31461,125,198
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,11,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",93.75,16.0,119,205
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,12,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",40.179,14.92135,107,229
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,13,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-22.321,14.02247,93,249
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,14,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-98.214,12.98876,76,272
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-10.json,15,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-174.107,12.22472,59,289
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-10.json,1,cooling melt,1504.464,15.19101,435,223
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-10.json,2,cooling melt,1406.25,15.50562,413,216
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-10.json,3,cooling melt,1316.964,15.95506,393,206
+FE-MN-NEEL_TEMPERATURE-FCC_A1-Kohlhaas1965-text10.json,1,cooling maximum,,120,,
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,1,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1290.179,11.05618,387,315
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,2,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1133.929,11.05618,352,315
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,3,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",964.286,11.01124,314,316
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,4,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",758.929,11.01124,268,316
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,5,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",683.036,11.10112,251,314
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,6,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",558.036,11.50562,223,305
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,7,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",415.179,11.68539,191,301
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,8,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",276.786,12.0,160,294
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,9,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",169.643,12.44944,136,284
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,10,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",129.464,12.22472,127,289
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,11,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",80.357,11.64045,116,302
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,12,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-17.857,10.74157,94,322
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,13,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-116.071,10.02247,72,338
+FE-MN-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-11.json,14,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-183.036,9.79775,57,343
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-11.json,1,cooling melt,1415.179,11.2809,415,310
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-11.json,2,cooling melt,1357.143,11.50562,402,305
+FE-MN-MASS_SUSCEPTIBILITY-LIQUID-Kohlhaas1965-fig10-11.json,3,cooling melt,1303.571,11.68539,390,301
+FE-MN-NEEL_TEMPERATURE-FCC_A1-Kohlhaas1965-text11.json,1,cooling maximum,,160,,
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,1,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1441.964,15.10112,421,225
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,2,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1370.536,15.2809,405,221
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,3,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1250.0,15.59551,378,214
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,4,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",1107.143,15.82022,346,209
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,5,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",919.643,15.91011,304,207
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,6,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",799.107,15.95506,277,206
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,7,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",642.857,16.22472,242,200
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,8,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",522.321,16.53933,215,193
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,9,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",366.071,16.62921,180,191
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,10,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",227.679,16.76404,149,188
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,11,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",142.857,16.94382,130,184
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,12,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",58.036,17.30337,111,176
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,13,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",22.321,18.06742,103,159
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,14,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-8.929,17.1236,96,180
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,15,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-49.107,15.82022,87,209
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,16,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-107.143,14.60674,74,236
+C-CR-FE-MN-SI-MASS_SUSCEPTIBILITY-FCC_A1-Kohlhaas1965-fig10-12.json,17,"cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",-183.036,13.39326,57,263
+FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Ni.json,1,secondary Ni-rich arm,,860.32389,301,265
+FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Ni.json,2,secondary Ni-rich arm,,900.80972,322,261
+FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Ni.json,3,secondary Ni-rich arm,,921.05263,352,259
+FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Ni.json,4,secondary Ni-rich arm,,910.93117,384,260
+FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Ni.json,5,secondary Ni-rich arm,,870.44534,413,264
+FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Ni.json,6,secondary Ni-rich arm,,819.83806,438,269
+FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Ni.json,7,secondary Ni-rich arm,,728.74494,465,278
+FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Ni.json,8,secondary Ni-rich arm,,678.13765,477,283
+CO-FE-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Co.json,1,secondary Co-rich arm,,900.80972,298,261
+CO-FE-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Co.json,2,secondary Co-rich arm,,1052.63158,330,246
+CO-FE-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Co.json,3,secondary Co-rich arm,,1174.08907,365,234
+CO-FE-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Co.json,4,secondary Co-rich arm,,1285.4251,401,223
+CO-FE-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Co.json,5,secondary Co-rich arm,,1386.63968,440,213
+CO-FE-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-fig12-Co.json,6,secondary Co-rich arm,,1447.36842,477,207
+FE-NEEL_TEMPERATURE-FCC_A1-Kohlhaas1965-ref31.json,1,Fe-Mn extrapolation,,80,,
+FE-ORDERED_MOMENT-FCC_A1-Kohlhaas1965-ref31.json,1,Fe-Mn extrapolation,,0.57,,
+FE-NEEL_TEMPERATURE-FCC_A1-Kohlhaas1965-ref32.json,1,gamma precipitates in Cu,,8,,
+FE-ORDERED_MOMENT-FCC_A1-Kohlhaas1965-ref32.json,1,gamma precipitates in Cu,,0.7,,
+CR-FE-NI-NEEL_TEMPERATURE-FCC_A1-Kohlhaas1965-ref29.json,1,steel,,40,,
+CR-FE-NI-PARAMAGNETIC_CURIE_TEMPERATURE-FCC_A1-Kohlhaas1965-ref29.json,1,steel,,28,,
+CR-FE-NI-NEEL_TEMPERATURE-FCC_A1-Kohlhaas1965-ref34.json,1,steel,,38,,
+CR-FE-NI-HYPERFINE_FIELD-FCC_A1-Kohlhaas1965-ref34.json,1,steel,,21,,
+FE-NEEL_TEMPERATURE-FCC_A1-Kohlhaas1965-ref34.json,1,gamma precipitate 4 h at 920 K,,55,,
+FE-NEEL_TEMPERATURE-FCC_A1-Kohlhaas1965-ref34.json,2,gamma precipitate 50 h at 950 K,,67,,
+FE-HYPERFINE_FIELD-FCC_A1-Kohlhaas1965-ref34.json,1,gamma precipitate 4 h at 920 K,,24,,
+FE-HYPERFINE_FIELD-FCC_A1-Kohlhaas1965-ref34.json,2,gamma precipitate 50 h at 950 K,,23,,

@@ -41,3 +41,5 @@
 - [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 3 bulk 2.8 at.% Si branches and transitions, no phase composition inference. See [Fe](Fe.md).
 
 - [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Fe-Si series and calibration; shared study. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Ge](Ge.md), [Sn](Sn.md), [Te](Te.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] Crangle, Brit. J. Appl. Phys. 5 (1954), 151–154; verify evaporation corrections and high-T magnetism — [Kohlhaas (1965)](../Kohlhaas1965.md) [15].
+- [ ] Arajs & Miller, J. Appl. Phys. 31 (1960), 986–991; distinguish primary γ measurements from extrapolated α/δ moments — [Kohlhaas (1965)](../Kohlhaas1965.md) [19]. See [Fe](Fe.md).

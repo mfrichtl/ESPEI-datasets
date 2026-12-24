@@ -9,3 +9,6 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [380](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=396); magnetic [395](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=411) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
+
+- [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Figs. 8–9, heating and atomic comparison. See [Fe](Fe.md).
+- [ ] [Nakagawa (1956)](https://doi.org/10.1143/JPSJ.11.855); verify primary reported melting jump against Fig. 8 and [Fe](Fe.md) — [Kohlhaas (1965)](../Kohlhaas1965.md) [20].

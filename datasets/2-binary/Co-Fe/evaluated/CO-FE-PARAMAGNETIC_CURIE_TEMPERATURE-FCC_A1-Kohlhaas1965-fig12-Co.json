@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "CO",
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "PARAMAGNETIC_CURIE_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_CO": [
+      0.528591711238653,
+      0.6106922159156957,
+      0.7013188677392719,
+      0.7954514364461128,
+      0.8985057818906763,
+      0.9973199160149159
+    ]
+  },
+  "values": [
+    [
+      [
+        900.80972,
+        1052.63158,
+        1174.08907,
+        1285.4251,
+        1386.63968,
+        1447.36842
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig12-Co, p. 448 (PDF 12)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "series": [
+      "secondary Co-rich arm",
+      "secondary Co-rich arm",
+      "secondary Co-rich arm",
+      "secondary Co-rich arm",
+      "secondary Co-rich arm",
+      "secondary Co-rich arm"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      85,
+      3.93,
+      0,
+      350,
+      0.0988,
+      0
+    ],
+    "wt_percent_Co": [
+      54.198,
+      62.341,
+      71.247,
+      80.407,
+      90.331,
+      99.746
+    ],
+    "bulk_X_Co": [
+      0.528591711238653,
+      0.6106922159156957,
+      0.7013188677392719,
+      0.7954514364461128,
+      0.8985057818906763,
+      0.9973199160149159
+    ],
+    "index_only": "T=0 indexes missing or nonunique temperature, never evaluate."
+  }
+}

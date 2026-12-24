@@ -54,7 +54,7 @@
 - [ ] [Clusius–Schachinger (1952)](https://doi.org/10.1515/zna-1952-0209) and Armstrong–Grayson-Smith (1950), *Can. J. Res.* **28A**, 44 — Braun 1964 [9,7], primary low-T Cp and solid Cp comparisons. Separate the borrowed sub-room-temperature branch from the 1964 high-T experiment.
 - [ ] Jaeger–Rosenbohm–Zuithoff (1940), *Rec. Trav. Chim.* **59**, 831 — Braun 1964 [6], primary drop calorimetry. Verify purity, sampling near the Curie peak, and which portions of the Fig. 1 reconstruction are model-dependent.
 - [ ] [Li et al. (2018)](https://doi.org/10.1007/s11669-018-0656-x) and *Zusammenstellung von physikalischen Eigenschaften des Kobalts* [Gmelin](https://doi.org/10.1007/978-3-663-20483-1_7) — secondary sources for FCC two-state magnetism and source lineage. Track the 1964/1965 data reuse and the independent validation observables.
-- [ ] [Kohlhaas (1965)](https://doi.org/10.1002/srin.196504100) — Braun [5], primary susceptibility with shared specimen context; identify Co allotrope, heating/cooling windows and material.
+- [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Sample 6 same heat as 1964 calorimetry, Fig. 5 paths. See [Fe](Fe.md).
 - [ ] [Lytton (1964)](https://doi.org/10.1063/1.1702869), [Ballensiefen–Wagner (1964)](https://doi.org/10.1016/0031-8914(64)90178-8), and Keller–Wallace (1962), *Phys. Rev.* **126**, 1275 — Braun [47,35,32], magnetic/elastic and anharmonic model comparisons. Braun Fig. 6b uses Fine–Ellis [40] and Bozorth [41]; recover the phase-specific thermal expansion behind the background.
 - [ ] Hultgren et al. (1963), *Selected Values* and Kubaschewski (1962), *Z. Elektrochem.* **66**, 54 — Vollmer [7,8], secondary references for estimated liquid Cp and fusion selections; check source attribution and edition.
 - [ ] [Schaefer (1987)](https://doi.org/10.1002/pssa.2211020104) — Kraftmakher [32], secondary guide to Co angular-correlation enthalpy in Table 9. Recover the original specimen phase, range and trapping analysis; the table is a reprint.
@@ -96,9 +96,13 @@
 - [ ] [Rosengaard1997](https://doi.org/10.1103/physrevb.55.14975) — [Gambino](../Gambino2020-Fe.md) [24], model/source guide: finite-T itinerant ferromagnetism. See [Fe](Fe.md), [Ni](Ni.md).
 
 - [ ] Regel & Mokrovsky, Zh. tekh. Fiz. 28, 2121 (1953) — [Waseda](../Waseda1970-Fe.md) [1], resistivity; verify volume/year and which iron-group elements were measured. See [Fe](Fe.md), [Ni](Ni.md).
-- [ ] Nakagawa, JPSJ 11, 853 (1956) — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify locator and elemental coverage. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] [Nakagawa (1956), 855–863](https://doi.org/10.1143/JPSJ.11.855) — [Kohlhaas (1965)](../Kohlhaas1965.md) [20] fixes 853; PDF endpoint returned HTML — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify elemental coverage and cooling path. See [Fe](Fe.md), [Ni](Ni.md).
 - [ ] Vertman & Samarin, JISI 200, 95 (1962) — [Waseda](../Waseda1970-Fe.md) [4], check susceptibility discontinuity, composition and overlap with [3,5,6]. See [Fe](Fe.md), [Ni](Ni.md).
 - [ ] [Frohberg & Weber (1964), p. 885](https://doi.org/10.1002/srin.196402389) — [Waseda](../Waseda1970-Fe.md) [14], viscosity; check pure endpoints separately from p. 877 density. See [Fe](Fe.md), [Co-Fe](Co-Fe.md).
 - [ ] Lucas, C. R. Acad. Sci. 256, 3760 (printed 1964) — [Waseda](../Waseda1970-Fe.md) [13], viscosity; verify year and elemental coverage. See [Fe](Fe.md), [Ni](Ni.md).
 
 - [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Co series and calibration; shared study. See [Fe](Fe.md), [Ni](Ni.md), [Ge](Ge.md), [Sn](Sn.md), [Te](Te.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] Sucksmith & Pearce, Proc. Roy. Soc. A 167 (1938), 189–204; primary magnetic balance, check fields and Co repeatability — [Kohlhaas (1965)](../Kohlhaas1965.md) [11]. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] Vertman & Samarin, Doklady AN SSSR 134 (1960), 326–329; primary susceptibility, resolve overlap with Samarin JISI 1962 and claimed Fe heat effect — [Kohlhaas (1965)](../Kohlhaas1965.md) [14]. See [Fe](Fe.md).
+- [ ] Wachtel, Übelacker & Urbain, Mém. Rev. Métallurgie 61 (1964), 515–524; check primary branches for reuse in Urbain 1967 — [Kohlhaas (1965)](../Kohlhaas1965.md) [21]. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] Müller & Scholten, physica status solidi (forthcoming as cited); locate XRD through 1350 °C, retained HCP question — [Kohlhaas (1965)](../Kohlhaas1965.md) [23].

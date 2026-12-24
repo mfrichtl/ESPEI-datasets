@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ATOMIC_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g-atom",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1873.15
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        326.37
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig9-1600, p. 445 (PDF 9)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Comparison only. Fe BCC at 1200 °C explicitly extrapolated. Temperature from legend; see provenance audit.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1600
+    ],
+    "series": [
+      "comparison"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      113,
+      50.25,
+      22,
+      1017,
+      0.25125,
+      0
+    ]
+  }
+}

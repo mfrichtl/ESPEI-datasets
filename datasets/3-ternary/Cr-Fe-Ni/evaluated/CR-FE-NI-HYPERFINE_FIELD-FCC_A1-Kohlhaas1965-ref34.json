@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "components": [
+    "CR",
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "HYPERFINE_FIELD",
+  "units": "kOe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_CR": [
+      0.19170020332101848
+    ],
+    "X_NI": [
+      0.09434775499933185
+    ]
+  },
+  "values": [
+    [
+      [
+        21
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), ref34, p. 446 (PDF 10)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Secondary 18 wt.% Cr steel. Ref 34 printed °C inconsistent with comparison in K; held as printed.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      null
+    ],
+    "series": [
+      "steel"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "reported_plus_minus": 8,
+    "index_only": "T=0 indexes missing or nonunique temperature, never evaluate.",
+    "nominal_wt_percent_Fe_by_balance": {
+      "Cr": 18,
+      "Ni": 10,
+      "Fe": 72
+    }
+  }
+}

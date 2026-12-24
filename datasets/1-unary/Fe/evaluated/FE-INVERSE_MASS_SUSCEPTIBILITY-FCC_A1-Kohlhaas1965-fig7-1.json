@@ -1,0 +1,76 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "INVERSE_MASS_SUSCEPTIBILITY",
+  "units": "10^4 g/cm^3 (inverse cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1224.787,
+      1247.457,
+      1272.646,
+      1297.835,
+      1320.505
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3.72965
+      ],
+      [
+        3.74221
+      ],
+      [
+        3.75729
+      ],
+      [
+        3.77487
+      ],
+      [
+        3.79497
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig7-1, p. 444 (PDF 8)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      951.637,
+      974.307,
+      999.496,
+      1024.685,
+      1047.355
+    ],
+    "series": [
+      "sample 1",
+      "sample 1",
+      "sample 1",
+      "sample 1",
+      "sample 1"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      58,
+      0.794,
+      900,
+      342,
+      398,
+      3.3
+    ],
+    "table1_sample": 1
+  }
+}

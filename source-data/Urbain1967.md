@@ -96,7 +96,8 @@ no ionic correction reconstructed. Preserve hysteresis.
 ## Citation audit (p. 438/PDF 11)
 
 `Kohlhaas1965Susceptibility` verified; no other publisher reference DOIs supplied.
-Body Nakagawa vs printed Nakawana 11, 853 unresolved. Retain Vertman & Samarin
+Body Nakagawa vs printed Nakawana 11, 853: see [855–863](Kohlhaas1965.md#citation-audit).
+Retain Vertman & Samarin
 1960 and 1962 separately. Wachtel 1962, Wachtel–Urbain 1962 and Wachtel–Übelacker
 1965 need originals for calibration/data lineage. This work is part of Übelacker’s
 Orsay doctorate, not independent of it. See [Fe](future-sources/Fe.md).

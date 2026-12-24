@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1313.15,
+      1313.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        26.4
+      ],
+      [
+        26.6
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), calibration, p. 442 (PDF 6)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Linked calibration alternatives for all Fe, not independent.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1040,
+      1040
+    ],
+    "series": [
+      "absolute 2920 Oe ±1.3%",
+      "relative Mohr salt"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "table1_sample": 1
+  }
+}

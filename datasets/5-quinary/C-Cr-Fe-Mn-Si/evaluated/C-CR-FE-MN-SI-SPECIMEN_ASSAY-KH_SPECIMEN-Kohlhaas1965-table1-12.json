@@ -1,0 +1,83 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "CR",
+    "FE",
+    "MN",
+    "SI"
+  ],
+  "phases": [
+    "KH_SPECIMEN"
+  ],
+  "output": "SPECIMEN_ASSAY",
+  "units": "wt.%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_C": [
+      0.01471591472787224
+    ],
+    "X_CR": [
+      0.03724594538545049
+    ],
+    "X_MN": [
+      0.21597699177418983
+    ],
+    "X_SI": [
+      0.011071892153228608
+    ]
+  },
+  "values": [
+    [
+      [
+        0.324
+      ],
+      [
+        0.57
+      ],
+      [
+        21.75
+      ],
+      [
+        3.55
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), table1-12, p. 442 (PDF 6)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Assay metadata only; dashes omitted. Mo< upper bound; 4 Cr trace; 5 two Al entries; 7 grouped notation unresolved. See audit.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "series": [
+      "C",
+      "Si",
+      "Mn",
+      "Cr"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "index_only": "T=0 indexes missing or nonunique temperature, never evaluate.",
+    "table1_sample": 12,
+    "nominal_wt_percent_Fe_by_balance": {
+      "Mn": 21.75,
+      "C": 0.324,
+      "Si": 0.57,
+      "Cr": 3.55,
+      "Fe": 73.806
+    }
+  }
+}

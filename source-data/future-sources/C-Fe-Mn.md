@@ -34,3 +34,4 @@
 
 - [x] [Hawkes–Morris (1968), Table I](../Hawkes1968-austenite.md#assays-and-system-boundary) — all nine low-Mn steel anode assays, retaining the reported Mn and the individual pre/post carbon analyses. Disabled bulk assay record, not a ternary equilibrium or a second activity series. The underlying EMFs are archived in [C–Fe](C-Fe.md).
 - [x] [Wells (1938), alloy 10](../Wells1938-graphitization.md#commercial-fecmn-specimen) — Table II bulk assay, Figs. 19–20 microscopy holds, finite-rate dilatometry, and the 730 ± 3 °C apparent graphite eutectoid are disabled archives. The specimen contains Si, S and P, with no coexisting-phase assays or controlled Mn series; no ternary tie line or quantitative Mn slope.
+- [ ] Sedov, JETP 15 (1962), 88–89; verify 13–43.9% Mn series, C stabilization and extrapolation — [Kohlhaas (1965)](../Kohlhaas1965.md) [30]. See [Fe-Mn](Fe-Mn.md).

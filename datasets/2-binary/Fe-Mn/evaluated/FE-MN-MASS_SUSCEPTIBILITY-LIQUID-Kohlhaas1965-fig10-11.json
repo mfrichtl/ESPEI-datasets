@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "MN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1688.329,
+      1630.293,
+      1576.721
+    ],
+    "X_MN": [
+      0.40192960054798726
+    ]
+  },
+  "values": [
+    [
+      [
+        11.2809
+      ],
+      [
+        11.50562
+      ],
+      [
+        11.68539
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig10-11, p. 447 (PDF 11)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1415.179,
+      1357.143,
+      1303.571
+    ],
+    "series": [
+      "cooling melt",
+      "cooling melt",
+      "cooling melt"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      98,
+      0.224,
+      0,
+      383,
+      22.25,
+      8
+    ],
+    "table1_sample": 11,
+    "nominal_wt_percent_Fe_by_balance": {
+      "Mn": 39.8,
+      "Fe": 60.2
+    }
+  }
+}

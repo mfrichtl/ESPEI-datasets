@@ -1,0 +1,71 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID",
+    "FCC_A1"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1517.594,
+      1509.514,
+      1499.413,
+      1483.251
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        6.9899
+      ],
+      [
+        6.34343
+      ],
+      [
+        6.86869
+      ],
+      [
+        7.23232
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig6-dip, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1244.444,
+      1236.364,
+      1226.263,
+      1210.101
+    ],
+    "series": [
+      "dip",
+      "dip",
+      "dip",
+      "dip"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      680,
+      0.495,
+      1000,
+      991,
+      49.5,
+      4
+    ],
+    "table1_sample": 7
+  }
+}

@@ -75,7 +75,8 @@ scan skew and marker width; decimal precision records calibration, not accuracy.
 Reuse `Waseda1970`. Citation metadata, not primary verification:
 
 - [1–4] Regel/Mokrovsky year–volume uncertain; `Powell1953LiquidFe` R.W. vs
-  printed P.W.; Nakagawa 11, 853 unresolved (`Nakagawa1957FeNi` is a separate
+  printed P.W.; Nakagawa 11, 853 points to [855–863](Kohlhaas1965.md#citation-audit)
+  (`Nakagawa1957FeNi` is a separate
   lead); Vertman & Samarin 200, 95 unresolved. [5–8] `Kohlhaas1965Susceptibility`,
   `Urbain1967`, Lucas 250, 1850 (method disputed), `Kirshenbaum1962Fe`.
 - [9–15] Samarin/Vertman 155, 323 author discrepancy vs Saitō;

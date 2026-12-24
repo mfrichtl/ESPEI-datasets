@@ -1,0 +1,87 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "KH_SPECIMEN"
+  ],
+  "output": "SPECIMEN_ASSAY",
+  "units": "wt.%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.04
+      ],
+      [
+        0.02
+      ],
+      [
+        0.31
+      ],
+      [
+        0.022
+      ],
+      [
+        0.021
+      ],
+      [
+        0.165
+      ],
+      [
+        0.19
+      ],
+      [
+        0.07
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), table1-5, p. 442 (PDF 6)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Assay metadata only; dashes omitted. Mo< upper bound; 4 Cr trace; 5 two Al entries; 7 grouped notation unresolved. See audit.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "series": [
+      "C",
+      "Si",
+      "Mn",
+      "P",
+      "S",
+      "Al-first",
+      "Al-second",
+      "Cu"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "index_only": "T=0 indexes missing or nonunique temperature, never evaluate.",
+    "table1_sample": 5
+  }
+}

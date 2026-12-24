@@ -42,3 +42,8 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [165](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=181) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+
+- [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: p. 446 secondary precipitate evidence indexed under Fe; recover bulk assays. See [Fe](Fe.md).
+- [ ] Knappwost & Bockstiegel, Z. Elektrochem. 42, 700–709; conflicting year/volume, inspect γ precipitate susceptibility — [Kohlhaas (1965)](../Kohlhaas1965.md) [28].
+- [ ] [Abrahams et al. (1962)](https://doi.org/10.1103/PhysRev.127.2052); primary neutron γ precipitates, verify size and 8 K assignment — [Kohlhaas (1965)](../Kohlhaas1965.md) [32]. See [Fe](Fe.md).
+- [ ] Gonser et al., J. Appl. Phys. 34 (1963), 2373–2378; verify Mössbauer fields, precipitate anneals and steel °C vs K — [Kohlhaas (1965)](../Kohlhaas1965.md) [34]. See [Cr-Fe-Ni](Cr-Fe-Ni.md), [Fe](Fe.md).

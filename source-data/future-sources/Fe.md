@@ -313,7 +313,7 @@
 - [ ] Braun (1964), Universität Köln dissertation — Braun–Kohlhaas n. 1, [3] and Desai [39]; source of the 1965 excerpt. Recover detailed Cp tables, scans and calibration for the Fe δ and near-Curie comparisons, and cross-check the [Co](Co.md) and [Ni](Ni.md) lineage.
 - [x] [Vollmer–Kohlhaas–Braun (1966)](../BraunKohlhaas1965-calorimetry.md#co-and-ni-solids-and-new-liquid-results) — new liquid Cp plateau enabled; tabulated earlier solid Cp and potentially overlapping fusion heat held. Separate 1968 apparatus paper cited by Kraftmakher [131] and the Vollmer 1966 diploma thesis remain open for trace and calibration provenance.
 - [ ] [Kohlhaas–Braun (1962), report 1104](https://doi.org/10.1007/978-3-663-07010-8) and [1963 article](https://doi.org/10.1002/srin.196303459) — Braun [2,24], source guide and evaluated pure-Fe thermodynamics. Crosswalk evaluated Fe from primary [Fe–Mn](Fe-Mn.md) calorimetry and verify Fig. 4's older reconstruction; do not count as new pure Fe measurements.
-- [ ] [Kohlhaas (1965)](https://doi.org/10.1002/srin.196504100) — Braun [5], primary high-T susceptibility on Fe specimen 2 and separate [Co](Co.md) and [Ni](Ni.md) materials. Compare bulk magnetic changes across the allotropic boundaries; do not infer vacancy formation entropy from bulk susceptibility.
+- [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Tables 1–2 and Figs. 4, 7, 9; 4 is Braun 2. Keep freezing peak separate. See [Fe-Mn](Fe-Mn.md), [Co](Co.md), [Ni](Ni.md), [Mn](Mn.md).
 - [ ] [Hofmann et al. (1956)](https://doi.org/10.1016/0022-3697(56)90010-5), [Ballensiefen–Wagner (1964)](https://doi.org/10.1016/0031-8914(64)90178-8) and [Wagner (1963)](https://doi.org/10.1016/S0031-8914(63)80213-X) — Braun [29,35,36], related analyses and model comparators for bulk magnetic Cp, energy integrals, and the paramagnetic tail. Trace reused calorimetry and exchange-model inputs before comparing with Fe, [Co](Co.md) or [Ni](Ni.md).
 - [ ] [Lytton (1964)](https://doi.org/10.1063/1.1702869) — Braun [47], magnetoelastic model comparator for Fe/[Ni](Ni.md)/[Co](Co.md). Check whether modulus relaxation can be separated from Cp using independent expansion and elastic data. Braun Fig. 6 uses Hidnert [39] via Landolt–Börnstein IV/2a (1963), p. 132; look up the primary dilation trace before treating the extrapolated magnetic-free line as evidence.
 - [ ] Keller–Wallace (1962), *Phys. Rev.* **126**, 1275 and Foreman (1962), *Proc. Phys. Soc.* **79**, 1124 — Braun [32,33], competing anharmonicity calculations. Verify constant-volume versus dilation terms and the different signs, including the [Co](Co.md) and [Ni](Ni.md) scope of [32].
@@ -543,7 +543,7 @@
 
 - [ ] Regel & Mokrovsky, Zh. tekh. Fiz. 28, 2121 (1953) — [Waseda](../Waseda1970-Fe.md) [1], resistivity; verify volume/year and which iron-group elements were measured. See [Co](Co.md), [Ni](Ni.md).
 - [ ] [Powell (1953)](https://doi.org/10.1080/14786440708521054) — [Waseda](../Waseda1970-Fe.md) [2], liquid resistivity; verify author initials.
-- [ ] Nakagawa, JPSJ 11, 853 (1956) — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify locator and elemental coverage. See [Co](Co.md), [Ni](Ni.md).
+- [ ] [Nakagawa (1956), 855–863](https://doi.org/10.1143/JPSJ.11.855) — [Kohlhaas (1965)](../Kohlhaas1965.md) [20] fixes 853; PDF endpoint returned HTML — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify elemental coverage and cooling path. See [Co](Co.md), [Ni](Ni.md).
 - [ ] Vertman & Samarin, JISI 200, 95 (1962) — [Waseda](../Waseda1970-Fe.md) [4], check susceptibility discontinuity, composition and overlap with [3,5,6]. See [Co](Co.md), [Ni](Ni.md).
 - [ ] [Frohberg & Weber (1964), p. 885](https://doi.org/10.1002/srin.196402389) — [Waseda](../Waseda1970-Fe.md) [14], viscosity; check pure endpoints separately from p. 877 density. See [Co](Co.md), [Co-Fe](Co-Fe.md).
 - [ ] Lucas, C. R. Acad. Sci. 256, 3760 (printed 1964) — [Waseda](../Waseda1970-Fe.md) [13], viscosity; verify year and elemental coverage. See [Co](Co.md), [Ni](Ni.md).
@@ -555,7 +555,21 @@
 
 - [ ] Vertman & Samarin, Structure and Properties of Liquid Metals (Moscow, 1960) — p. 432, trace reported 1650 °C anomaly against 1962 JISI and later IRSID non-reproduction. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
 - [ ] E. Wachtel, Rev. Métall. 59, 416 (1962) — §2, method guide; verify gradient calibration and reference metal. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
-- [ ] Wachtel & Urbain, C. R. Acad. Sci. Paris 255, 2382 (1962) — §§2–3, prior balance and susceptibility results; check reused IRSID series. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] Wachtel & Urbain, C. R. Acad. Sci. Paris 255, 2382 (1962) — §§2–3, [Kohlhaas (1965)](../Kohlhaas1965.md) [21] gives volume 254 vs 255; verify prior balance and susceptibility results; check reused IRSID series. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
 - [ ] Wachtel & Übelacker, Z. Metallk. 56, 349 (1965) — p. 438, verify systems and magnetic data overlap. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
 - [ ] Ruppersberg, private communication — p. 433, identify published liquid Fe diffraction behind coordination estimate 10–11. Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
 - [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Fe series and calibration; shared study. See [Co](Co.md), [Ni](Ni.md), [Ge](Ge.md), [Sn](Sn.md), [Te](Te.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] Kohlhaas & Lange, Arch. Eisenhüttenwes. 28 (1957), 645–653; method guide to protective gas and evaporation — [Kohlhaas (1965)](../Kohlhaas1965.md) [1].
+- [ ] Sucksmith & Pearce, Proc. Roy. Soc. A 167 (1938), 189–204; primary magnetic balance, check fields and Co repeatability — [Kohlhaas (1965)](../Kohlhaas1965.md) [11]. See [Co](Co.md), [Ni](Ni.md).
+- [ ] Fallot, J. Phys. Radium 5 (1944), 153–163 as printed; verify year, primary χ and Fig. 4/6 replots — [Kohlhaas (1965)](../Kohlhaas1965.md) [12]. See [Ni](Ni.md).
+- [ ] Kohlhaas & Kohlhaas, Landolt–Börnstein 6th ed. IV/2 (1963), 131–300; trace assessed vapour pressure at 1500 °C — [Kohlhaas (1965)](../Kohlhaas1965.md) [13].
+- [ ] Vertman & Samarin, Doklady AN SSSR 134 (1960), 326–329; primary susceptibility, resolve overlap with Samarin JISI 1962 and claimed Fe heat effect — [Kohlhaas (1965)](../Kohlhaas1965.md) [14]. See [Co](Co.md).
+- [ ] W. D. Weiss, Diplomarbeit Köln (1965); method guide for comparative balance uncertainty — [Kohlhaas (1965)](../Kohlhaas1965.md) [16].
+- [ ] Kohlhaas & Richter, Arch. Eisenhüttenwes. 33 (1962), 291–299; resistivity −180 to 1200 °C, same heat as sample 4 — [Kohlhaas (1965)](../Kohlhaas1965.md) [17].
+- [ ] Arajs & Miller, J. Appl. Phys. 31 (1960), 986–991; distinguish primary γ measurements from extrapolated α/δ moments — [Kohlhaas (1965)](../Kohlhaas1965.md) [19]. See [Fe-Si](Fe-Si.md).
+- [ ] Wachtel, Übelacker & Urbain, Mém. Rev. Métallurgie 61 (1964), 515–524; check primary branches for reuse in Urbain 1967 — [Kohlhaas (1965)](../Kohlhaas1965.md) [21]. See [Co](Co.md), [Ni](Ni.md).
+- [ ] Geissler & Kohlhaas, Z. angew. Phys. 18 (1965), 458–461; primary near-Curie hysteresis and [24] apparatus — [Kohlhaas (1965)](../Kohlhaas1965.md) [25]. See [Ni](Ni.md).
+- [ ] Foex, J. Phys. Radium 12 (1951), 153–160; reanalysis of proposed two γ regimes — [Kohlhaas (1965)](../Kohlhaas1965.md) [26].
+- [ ] Weiss & Tauer, Phys. Rev. 102 (1956), 1490–1495; secondary unpublished neutron results and γ extrapolation — [Kohlhaas (1965)](../Kohlhaas1965.md) [31]. See [Fe-Mn](Fe-Mn.md).
+- [ ] [Abrahams et al. (1962)](https://doi.org/10.1103/PhysRev.127.2052); primary neutron γ precipitates, verify size and 8 K assignment — [Kohlhaas (1965)](../Kohlhaas1965.md) [32]. See [Cu-Fe](Cu-Fe.md).
+- [ ] Gonser et al., J. Appl. Phys. 34 (1963), 2373–2378; verify Mössbauer fields, precipitate anneals and steel °C vs K — [Kohlhaas (1965)](../Kohlhaas1965.md) [34]. See [Cu-Fe](Cu-Fe.md), [Cr-Fe-Ni](Cr-Fe-Ni.md).

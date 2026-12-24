@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1463.049,
+      1392.342,
+      1325.675
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.41414
+      ],
+      [
+        7.93939
+      ],
+      [
+        8.44444
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig6-return, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1189.899,
+      1119.192,
+      1052.525
+    ],
+    "series": [
+      "return",
+      "return",
+      "return"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      680,
+      0.495,
+      1000,
+      991,
+      49.5,
+      4
+    ],
+    "table1_sample": 7
+  }
+}

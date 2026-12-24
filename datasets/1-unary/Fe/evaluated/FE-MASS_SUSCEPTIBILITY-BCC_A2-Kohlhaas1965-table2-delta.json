@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1693.15,
+      1713.15,
+      1733.15,
+      1753.15,
+      1773.15,
+      1793.15,
+      1803.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        36.9
+      ],
+      [
+        35.8
+      ],
+      [
+        34.6
+      ],
+      [
+        33.7
+      ],
+      [
+        32.75
+      ],
+      [
+        31.9
+      ],
+      [
+        31.5
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), table2-delta, p. 442 (PDF 6)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Unsupported magnetic observable. Fig. 4 same material. Peak is transient freezing via delta into gamma, not homogeneous liquid or equilibrium. Unmarked rows have no direction footnote.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1420,
+      1440,
+      1460,
+      1480,
+      1500,
+      1520,
+      1530
+    ],
+    "series": [
+      "unmarked",
+      "unmarked",
+      "unmarked",
+      "unmarked",
+      "unmarked",
+      "unmarked",
+      "unmarked"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "printed": "1420:36,9 1440:35,8 1460:34,6 1480:33,7 1500:32,7₅ 1520:31,9 1530:31,5",
+    "table1_sample": 4
+  }
+}

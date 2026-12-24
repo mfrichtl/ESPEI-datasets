@@ -1,0 +1,118 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1868.137,
+      1840.067,
+      1811.997,
+      1783.927,
+      1748.839,
+      1721.772,
+      1699.716,
+      1680.669,
+      1653.601,
+      1624.528,
+      1601.471,
+      1587.436
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        18.44221
+      ],
+      [
+        19.64824
+      ],
+      [
+        21.05528
+      ],
+      [
+        22.76382
+      ],
+      [
+        25.47739
+      ],
+      [
+        28.59296
+      ],
+      [
+        31.30653
+      ],
+      [
+        33.9196
+      ],
+      [
+        38.44221
+      ],
+      [
+        44.87437
+      ],
+      [
+        50.90452
+      ],
+      [
+        54.72362
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig5-cooling, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1594.987,
+      1566.917,
+      1538.847,
+      1510.777,
+      1475.689,
+      1448.622,
+      1426.566,
+      1407.519,
+      1380.451,
+      1351.378,
+      1328.321,
+      1314.286
+    ],
+    "series": [
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe",
+      "cooling 6000 Oe"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      186,
+      0.9975,
+      1200,
+      822,
+      9.95,
+      10
+    ],
+    "table1_sample": 6
+  }
+}

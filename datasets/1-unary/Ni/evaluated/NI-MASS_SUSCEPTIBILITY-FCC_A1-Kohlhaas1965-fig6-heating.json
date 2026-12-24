@@ -1,0 +1,88 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1281.231,
+      1353.958,
+      1424.665,
+      1491.332,
+      1555.978,
+      1622.645,
+      1699.413
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        8.86869
+      ],
+      [
+        8.30303
+      ],
+      [
+        7.81818
+      ],
+      [
+        7.37374
+      ],
+      [
+        7.0101
+      ],
+      [
+        6.68687
+      ],
+      [
+        6.36364
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig6-heating, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1008.081,
+      1080.808,
+      1151.515,
+      1218.182,
+      1282.828,
+      1349.495,
+      1426.263
+    ],
+    "series": [
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating",
+      "heating"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      680,
+      0.495,
+      1000,
+      991,
+      49.5,
+      4
+    ],
+    "table1_sample": 7
+  }
+}

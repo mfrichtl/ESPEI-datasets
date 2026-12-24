@@ -1,0 +1,70 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1792.949,
+      1813.0,
+      1838.062,
+      1869.14
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        21.65829
+      ],
+      [
+        20.45226
+      ],
+      [
+        19.24623
+      ],
+      [
+        18.1407
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig5-heating, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1519.799,
+      1539.85,
+      1564.912,
+      1595.99
+    ],
+    "series": [
+      "heating 6000 Oe",
+      "heating 6000 Oe",
+      "heating 6000 Oe",
+      "heating 6000 Oe"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      186,
+      0.9975,
+      1200,
+      822,
+      9.95,
+      10
+    ],
+    "table1_sample": 6
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "HYPERFINE_FIELD",
+  "units": "kOe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        24
+      ],
+      [
+        23
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), ref34, p. 446 (PDF 10)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Secondary gamma Fe in Cu, bulk composition unspecified. Field pairing by printed order only. Anneals not measurement T.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      null,
+      null
+    ],
+    "series": [
+      "gamma precipitate 4 h at 920 K",
+      "gamma precipitate 50 h at 950 K"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "reported_plus_minus": [
+      6,
+      6
+    ],
+    "host_system": "Cu-Fe",
+    "bulk_X_Fe": null,
+    "index_only": "T=0 indexes missing or nonunique temperature, never evaluate."
+  }
+}

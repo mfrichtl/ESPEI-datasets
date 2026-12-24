@@ -1,0 +1,88 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1544.328,
+      1554.353,
+      1571.396,
+      1590.443,
+      1611.496,
+      1639.566,
+      1662.624
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        69.69849
+      ],
+      [
+        64.67337
+      ],
+      [
+        57.53769
+      ],
+      [
+        51.00503
+      ],
+      [
+        45.8794
+      ],
+      [
+        40.85427
+      ],
+      [
+        36.53266
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig5-heating, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1271.178,
+      1281.203,
+      1298.246,
+      1317.293,
+      1338.346,
+      1366.416,
+      1389.474
+    ],
+    "series": [
+      "heating 6000 Oe",
+      "heating 6000 Oe",
+      "heating 6000 Oe",
+      "heating 6000 Oe",
+      "heating 6000 Oe",
+      "heating 6000 Oe",
+      "heating 6000 Oe"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      186,
+      0.9975,
+      1200,
+      822,
+      9.95,
+      10
+    ],
+    "table1_sample": 6
+  }
+}

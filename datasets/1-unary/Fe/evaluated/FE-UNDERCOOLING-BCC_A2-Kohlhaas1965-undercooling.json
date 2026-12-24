@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "UNDERCOOLING",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        60
+      ],
+      [
+        80
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), undercooling, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Delta undercooling interval, not liquid.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      null,
+      null
+    ],
+    "series": [
+      "lower",
+      "upper"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "index_only": "T=0 indexes missing or nonunique temperature, never evaluate."
+  }
+}

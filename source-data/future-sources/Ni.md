@@ -122,7 +122,7 @@
 - [ ] [Krauss–Warncke (1955)](https://doi.org/10.1515/ijmr-1955-460112), [Sykes–Wilkinson (1938)](https://doi.org/10.1088/0959-5309/50/5/319), and Moser (1936), *Phys. Z.* **37**, 737 — Braun [18–20], primary Cp and calibration. Separate independent points, the 250 °C normalization, and inferred electronic Cp.
 - [ ] [Lange–Kohlhaas (1960), report 797](https://doi.org/10.1007/978-3-322-98934-5) — Braun [21], primary/secondary high-T calorimetry and data crosswalk. Verify overlap with Krauss–Warncke and coverage of [Cr](Cr.md) and [Fe](Fe.md).
 - [ ] [Shimizu–Takahashi–Katsuki (1963)](https://doi.org/10.1143/jpsj.18.801), [Busey–Giauque (1952)](https://doi.org/10.1021/ja01132a058), and Gupta–Cheng–Beck (1964), *J. Phys. Chem. Solids* **25**, 73 — Braun [44,46,45], model comparator and low-T Cp inputs for the conflicting Ni electronic slopes. Fig. 7 separates model and reprocessed data.
-- [ ] [Kohlhaas (1965)](https://doi.org/10.1002/srin.196504100) — Braun [5], primary susceptibility; identify Ni specimen overlap with the solid and subsequent melt runs.
+- [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Sample 7 shared solid Cp, Fig. 6 branches. See [Fe](Fe.md).
 - [ ] [Lytton (1964)](https://doi.org/10.1063/1.1702869), [Hofmann et al. (1956)](https://doi.org/10.1016/0022-3697(56)90010-5), and Keller–Wallace (1962), *Phys. Rev.* **126**, 1275 — Braun [47,29,32], magnetoelastic and background models. Fig. 6c replots *Metals Handbook* [42], Bozorth [41], and Fieldhouse et al. [43]; trace shared dilation observations before using the extrapolation.
 - [ ] Geoffray–Ferrier–Olette (1963), *C. R. Acad. Sci.* **256**, 139, and Hultgren et al. (1963), *Selected Values* — Vollmer [6,7], primary fusion comparator and secondary liquid enthalpy source guide. Verify raw heat, error limits and independent runs.
 
@@ -172,10 +172,14 @@
 - [ ] [Ruban2007](https://doi.org/10.1103/physrevb.75.054402) — [Gambino](../Gambino2020-Fe.md) [25], model/source guide: longitudinal moments and phase-space measure. See [Fe](Fe.md).
 
 - [ ] Regel & Mokrovsky, Zh. tekh. Fiz. 28, 2121 (1953) — [Waseda](../Waseda1970-Fe.md) [1], resistivity; verify volume/year and which iron-group elements were measured. See [Fe](Fe.md), [Co](Co.md).
-- [ ] Nakagawa, JPSJ 11, 853 (1956) — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify locator and elemental coverage. See [Fe](Fe.md), [Co](Co.md).
+- [ ] [Nakagawa (1956), 855–863](https://doi.org/10.1143/JPSJ.11.855) — [Kohlhaas (1965)](../Kohlhaas1965.md) [20] fixes 853; PDF endpoint returned HTML — [Waseda](../Waseda1970-Fe.md) [3], susceptibility across melting; verify elemental coverage and cooling path. See [Fe](Fe.md), [Co](Co.md).
 - [ ] Vertman & Samarin, JISI 200, 95 (1962) — [Waseda](../Waseda1970-Fe.md) [4], check susceptibility discontinuity, composition and overlap with [3,5,6]. See [Fe](Fe.md), [Co](Co.md).
 - [ ] Lucas, C. R. Acad. Sci. 256, 3760 (printed 1964) — [Waseda](../Waseda1970-Fe.md) [13], viscosity; verify year and elemental coverage. See [Fe](Fe.md), [Co](Co.md).
 - [ ] [Waseda et al. (1970)](https://doi.org/10.1002/pssb.19700390119) — [Waseda](../Waseda1970-Fe.md) [15], 1500 °C liquid diffraction; check magnetic detection limit and shared Fe protocol.
 - [ ] [Nakagawa (1957)](https://doi.org/10.1143/JPSJ.12.700) — [Waseda](../Waseda1970-Fe.md) [3 follow-up], solid and liquid susceptibility; check unary endpoints and overlap with 1956. See [Fe](Fe.md), [Fe-Ni](Fe-Ni.md).
 
 - [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Ni series and calibration; shared study. See [Fe](Fe.md), [Co](Co.md), [Ge](Ge.md), [Sn](Sn.md), [Te](Te.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] Sucksmith & Pearce, Proc. Roy. Soc. A 167 (1938), 189–204; primary magnetic balance, check fields and Co repeatability — [Kohlhaas (1965)](../Kohlhaas1965.md) [11]. See [Fe](Fe.md), [Co](Co.md).
+- [ ] Fallot, J. Phys. Radium 5 (1944), 153–163 as printed; verify year, primary χ and Fig. 4/6 replots — [Kohlhaas (1965)](../Kohlhaas1965.md) [12]. See [Fe](Fe.md).
+- [ ] Wachtel, Übelacker & Urbain, Mém. Rev. Métallurgie 61 (1964), 515–524; check primary branches for reuse in Urbain 1967 — [Kohlhaas (1965)](../Kohlhaas1965.md) [21]. See [Fe](Fe.md), [Co](Co.md).
+- [ ] Geissler & Kohlhaas, Z. angew. Phys. 18 (1965), 458–461; primary near-Curie hysteresis and [24] apparatus — [Kohlhaas (1965)](../Kohlhaas1965.md) [25]. See [Fe](Fe.md).

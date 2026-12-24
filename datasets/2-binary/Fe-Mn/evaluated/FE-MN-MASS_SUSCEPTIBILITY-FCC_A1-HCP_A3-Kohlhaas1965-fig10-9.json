@@ -1,0 +1,124 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "MN"
+  ],
+  "phases": [
+    "FCC_A1",
+    "HCP_A3"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      773.15,
+      674.936,
+      558.864,
+      465.114,
+      402.614,
+      393.686,
+      380.293,
+      371.364,
+      344.579,
+      259.757,
+      170.471,
+      94.579
+    ],
+    "X_MN": [
+      0.24007451107957214
+    ]
+  },
+  "values": [
+    [
+      [
+        14.20225
+      ],
+      [
+        14.47191
+      ],
+      [
+        14.8764
+      ],
+      [
+        15.23596
+      ],
+      [
+        15.41573
+      ],
+      [
+        14.02247
+      ],
+      [
+        12.44944
+      ],
+      [
+        11.55056
+      ],
+      [
+        11.32584
+      ],
+      [
+        10.65169
+      ],
+      [
+        10.29213
+      ],
+      [
+        10.06742
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig10-9, p. 447 (PDF 11)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      500.0,
+      401.786,
+      285.714,
+      191.964,
+      129.464,
+      120.536,
+      107.143,
+      98.214,
+      71.429,
+      -13.393,
+      -102.679,
+      -178.571
+    ],
+    "series": [
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9",
+      "cooling solid; possible ferrite, mixed epsilon/gamma for 8 and 9"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      98,
+      0.224,
+      0,
+      383,
+      22.25,
+      8
+    ],
+    "table1_sample": 9,
+    "nominal_wt_percent_Fe_by_balance": {
+      "Mn": 23.71,
+      "Fe": 76.28999999999999
+    }
+  }
+}

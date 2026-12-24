@@ -1,0 +1,75 @@
+{
+  "disabled": true,
+  "components": [
+    "MN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1544.507,
+      1614.859,
+      1685.21,
+      1795.763,
+      1881.19
+    ],
+    "X_MN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        10.66834
+      ],
+      [
+        10.79397
+      ],
+      [
+        10.94472
+      ],
+      [
+        11.17085
+      ],
+      [
+        11.37186
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig8-heating, p. 445 (PDF 9)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1271.357,
+      1341.709,
+      1412.06,
+      1522.613,
+      1608.04
+    ],
+    "series": [
+      "heating 99.995% Mn; last segment dashed",
+      "heating 99.995% Mn; last segment dashed",
+      "heating 99.995% Mn; last segment dashed",
+      "heating 99.995% Mn; last segment dashed",
+      "heating 99.995% Mn; last segment dashed"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      62,
+      0.199,
+      0,
+      301,
+      39.8,
+      7
+    ]
+  }
+}

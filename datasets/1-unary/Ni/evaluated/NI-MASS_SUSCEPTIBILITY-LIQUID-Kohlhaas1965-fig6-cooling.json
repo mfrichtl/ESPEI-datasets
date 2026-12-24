@@ -1,0 +1,88 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1929.716,
+      1869.11,
+      1794.362,
+      1725.675,
+      1656.988,
+      1578.201,
+      1521.635
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5.37374
+      ],
+      [
+        5.55556
+      ],
+      [
+        5.77778
+      ],
+      [
+        6.0404
+      ],
+      [
+        6.30303
+      ],
+      [
+        6.68687
+      ],
+      [
+        6.9899
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig6-cooling, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1656.566,
+      1595.96,
+      1521.212,
+      1452.525,
+      1383.838,
+      1305.051,
+      1248.485
+    ],
+    "series": [
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling",
+      "cooling"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      680,
+      0.495,
+      1000,
+      991,
+      49.5,
+      4
+    ],
+    "table1_sample": 7
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "PARAMAGNETIC_CURIE_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_NI": [
+      0.5372777418028899,
+      0.5910825768827899,
+      0.6684587863649294,
+      0.7516399948090465,
+      0.8276282987548996,
+      0.8935811202721384,
+      0.9652913019531291,
+      0.9973307919339157
+    ]
+  },
+  "values": [
+    [
+      [
+        860.32389,
+        900.80972,
+        921.05263,
+        910.93117,
+        870.44534,
+        819.83806,
+        728.74494,
+        678.13765
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig12-Ni, p. 448 (PDF 12)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "series": [
+      "secondary Ni-rich arm",
+      "secondary Ni-rich arm",
+      "secondary Ni-rich arm",
+      "secondary Ni-rich arm",
+      "secondary Ni-rich arm",
+      "secondary Ni-rich arm",
+      "secondary Ni-rich arm",
+      "secondary Ni-rich arm"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      85,
+      3.93,
+      0,
+      350,
+      0.0988,
+      0
+    ],
+    "wt_percent_Ni": [
+      54.962,
+      60.305,
+      67.939,
+      76.081,
+      83.461,
+      89.822,
+      96.692,
+      99.746
+    ],
+    "bulk_X_Ni": [
+      0.5372777418028899,
+      0.5910825768827899,
+      0.6684587863649294,
+      0.7516399948090465,
+      0.8276282987548996,
+      0.8935811202721384,
+      0.9652913019531291,
+      0.9973307919339157
+    ],
+    "index_only": "T=0 indexes missing or nonunique temperature, never evaluate."
+  }
+}

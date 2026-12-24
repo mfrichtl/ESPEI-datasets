@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1221.765,
+      1297.331,
+      1372.898,
+      1471.135
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        28.66148
+      ],
+      [
+        28.20944
+      ],
+      [
+        27.75741
+      ],
+      [
+        27.05424
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig4-Arajs, p. 442 (PDF 6)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      948.615,
+      1024.181,
+      1099.748,
+      1197.985
+    ],
+    "series": [
+      "Arajs",
+      "Arajs",
+      "Arajs",
+      "Arajs"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      211,
+      0.397,
+      800,
+      1191,
+      19.91,
+      15
+    ]
+  }
+}

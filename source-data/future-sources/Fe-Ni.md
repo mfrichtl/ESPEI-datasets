@@ -34,3 +34,6 @@
 - [ ] [Ruban2017](https://doi.org/10.1103/physrevb.95.174432) — [Gambino](../Gambino2020-Fe.md) [34], model/source guide: Invar spin-wave model at Fe65Ni35.
 
 - [ ] [Nakagawa (1957)](https://doi.org/10.1143/JPSJ.12.700) — [Waseda](../Waseda1970-Fe.md) [3 follow-up], solid and liquid susceptibility; check unary endpoints and overlap with 1956. See [Fe](Fe.md), [Ni](Ni.md).
+
+- [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Fig. 12 rich arm only, recover crossing from [40–41]. See [Fe](Fe.md).
+- [ ] Peschard, Rev. Métallurg. 22 (1925), 490–514, 581–609, 663–685; recover Fe-rich intercept assignments for Fig. 12 — [Kohlhaas (1965)](../Kohlhaas1965.md) [40]. See [Co-Fe](Co-Fe.md).

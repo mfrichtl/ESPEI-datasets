@@ -22,3 +22,7 @@
 - [ ] [Belton–Fruehan (1967)](https://doi.org/10.1021/j100864a034) — Ueda [10] and [Jacobson–Mehrotra](../JacobsonMehrotra1993-Al-Fe.md) [17], mass-spectrometry method. Verify Co–Fe melt activity measurements and normalization, separately from the [Fe–Ni](Fe-Ni.md) runs and the nominal-binary [C–Fe](C-Fe.md) application.
 
 - [ ] [Frohberg & Weber (1964), p. 885](https://doi.org/10.1002/srin.196402389) — [Waseda](../Waseda1970-Fe.md) [14], viscosity; check pure endpoints separately from p. 877 density. See [Fe](Fe.md), [Co](Co.md).
+
+- [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Fig. 12 rich arm only, recover crossing from [40,42]. See [Fe](Fe.md).
+- [ ] Peschard, Rev. Métallurg. 22 (1925), 490–514, 581–609, 663–685; recover Fe-rich intercept assignments for Fig. 12 — [Kohlhaas (1965)](../Kohlhaas1965.md) [40]. See [Fe-Ni](Fe-Ni.md).
+- [ ] Barrier, Pauthenet & Néel, Kobalt 21 (1963), 153–159; verify primary Curie intercepts and branch in Fig. 12 — [Kohlhaas (1965)](../Kohlhaas1965.md) [42].

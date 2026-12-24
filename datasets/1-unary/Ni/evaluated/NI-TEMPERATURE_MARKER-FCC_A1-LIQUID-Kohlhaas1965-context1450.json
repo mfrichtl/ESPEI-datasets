@@ -1,0 +1,44 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1",
+    "LIQUID"
+  ],
+  "output": "TEMPERATURE_MARKER",
+  "units": "degC",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1723.15
+    ],
+    "X_NI": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1450
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), context1450, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Plot or discussion context only, no independent equilibrium determination. Co dip kinetic.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1450
+    ],
+    "series": [
+      "melting"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures."
+  }
+}

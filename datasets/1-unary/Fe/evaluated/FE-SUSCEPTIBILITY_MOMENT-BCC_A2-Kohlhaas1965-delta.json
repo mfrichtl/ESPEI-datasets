@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "SUSCEPTIBILITY_MOMENT",
+  "units": "mu_B/atom",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3.71
+      ],
+      [
+        3.31
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), delta, p. 444 (PDF 8)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Effective Curie-Weiss reductions; second is secondary.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      null,
+      null
+    ],
+    "series": [
+      "sample 4",
+      "Arajs-Miller [19] alpha/delta extrapolation Fe-Si"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "index_only": "T=0 indexes missing or nonunique temperature, never evaluate."
+  }
+}

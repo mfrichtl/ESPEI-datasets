@@ -1,0 +1,125 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1",
+    "LIQUID"
+  ],
+  "output": "MASS_SUSCEPTIBILITY",
+  "units": "10^-6 cm^3/g (cgs)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1867.135,
+      1818.012,
+      1776.909,
+      1733.802,
+      1700.719,
+      1687.686,
+      1675.656,
+      1663.626,
+      1642.574,
+      1624.528,
+      1606.483,
+      1591.446,
+      1574.403
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        17.9397
+      ],
+      [
+        18.0402
+      ],
+      [
+        18.24121
+      ],
+      [
+        18.84422
+      ],
+      [
+        19.34673
+      ],
+      [
+        20.05025
+      ],
+      [
+        21.65829
+      ],
+      [
+        24.57286
+      ],
+      [
+        29.59799
+      ],
+      [
+        34.62312
+      ],
+      [
+        40.95477
+      ],
+      [
+        46.28141
+      ],
+      [
+        52.61307
+      ]
+    ]
+  ],
+  "reference": "Kohlhaas (1965), fig5-exception, p. 443 (PDF 7)",
+  "bibtex": "Kohlhaas1965Susceptibility",
+  "comments": "Selected curve samples only. Unsupported or dependent; no phase fractions or equilibrium endpoints. See audit for paths and calibration.",
+  "source": {
+    "doi": "10.1002/srin.196504100",
+    "snapshot_sha256": "83e96211b392243787a23eb9ebb35397899e4f266e52fae5c3d106350fad0541",
+    "audit": "source-data/Kohlhaas1965.md",
+    "raw": "source-data/Kohlhaas1965.csv",
+    "temperature_C": [
+      1593.985,
+      1544.862,
+      1503.759,
+      1460.652,
+      1427.569,
+      1414.536,
+      1402.506,
+      1390.476,
+      1369.424,
+      1351.378,
+      1333.333,
+      1318.296,
+      1301.253
+    ],
+    "series": [
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved",
+      "curve 3 exceptional cooling, phase path unresolved"
+    ],
+    "pressure": "Nominal index 101325 Pa only; no row pressures.",
+    "calibration": [
+      186,
+      0.9975,
+      1200,
+      822,
+      9.95,
+      10
+    ],
+    "table1_sample": 6
+  }
+}
