@@ -54,7 +54,13 @@
 - [ ] McQueen et al. (1970), *High Velocity Impact Phenomena*, 293–417 — Anderson Figs. 8–9, porous iron and shock compilation; verify initial densities and overlap.
 - [ ] Bass, Svendsen & Ahrens (1987), *High-Pressure Research in Mineral Physics*, 393–402 — Anderson shock temperature bibliography, check interpretation and calibration.
 - [ ] Yoo et al. (1993), [Phys. Rev. Lett. 70, 3931](https://doi.org/10.1103/PhysRevLett.70.3931) — Anderson Fig. 7 replot, verify shock temperatures, pressures and phase assignments from originals.
-- [ ] Waseda & Suzuki (1970), *Phys. Status Solidi* **39**, 669–675 — Anderson Appendix A, verify liquid structure input to potential energy.
+- [ ] [Waseda & Suzuki (1970)](https://doi.org/10.1002/pssb.19700390235), *Phys. Status Solidi* **39**, 669–678 — Anderson Appendix A and Gambino liquid discussion; recover primary diffraction and paramagnetic correction. Abstract only; local moment is not a susceptibility moment.
+- [ ] [Weber (1977)](https://doi.org/10.1016/0375-9601(77)90271-7) — liquid Fe magnetic literature search; recover small-Q neutron data, temperature range and separation of structural scattering.
+- [ ] [Urbain & Übelacker (1967)](https://doi.org/10.1080/00018736700101535) — Gambino preprint [45]; recover primary liquid susceptibility versus T, background and effective-moment reduction. Also check Co, Ni, Ge, Sn and Te when obtaining the paper.
+- [ ] [Gambino et al., arXiv:2004.08276](https://arxiv.org/abs/2004.08276) — liquid Fe magnetic search; §III.C and Fig. 11, calculated moment landscapes versus local volume, single ambient snapshot. Confirm edition, phase-space measure and electronic entropy inclusion before archiving; keep compressed liquid and BCC separate.
+- [ ] [Korell et al. (2019)](https://doi.org/10.1103/PhysRevLett.122.086601) — Gambino preprint [47]; inspect spin-polarized vs spin-degenerate simulations along ambient isobar separately from compression. Transport is not calorimetry.
+- [ ] [González et al. (2023)](https://doi.org/10.1029/2022JB025119) — liquid electronic search, §3.3 Fig. 15; seek numerical spin-resolved DOS, normalization and ambient density; melting-line sequence is not isobaric.
+- [ ] [Wagle & Steinle-Neumann (2019)](https://doi.org/10.1029/2018JB016994) — liquid electronic search, §2.2 and supplement; distinguish calculated electronic entropy from fitted Helmholtz terms and ambient empirical corrections, including shared JANAF anchoring.
 
 - [x] [Savvatimskiy–Onufriev 2018](../Savvatimskiy2018-Fe.md) — pulse intervals and atmospheric energy trace, held comparison.
 - [x] [JANAF Fe-003 liquid branch](../Savvatimskiy2018-Fe.md#earlier-evaluations) — disabled evaluation; shared boiling row.

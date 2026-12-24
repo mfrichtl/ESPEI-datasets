@@ -1,5 +1,7 @@
 # Sn — source checklist
 
+- [ ] [Urbain & Übelacker (1967)](https://doi.org/10.1080/00018736700101535) — [Fe](Fe.md) magnetic search, Gambino preprint [45]; recover primary liquid Sn susceptibility, units and temperatures.
+
 - [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — four white-Sn and four liquid drops relative to white Sn at 18 °C, including the 148 °C repeat. Derived fusion and interval means disabled. See [Al](Al.md) for companion metals.
 - [ ] Iitaka, *Sci. Rep. Tohoku Univ.* **8**, 99 (1919), and Pionchon, *C. R.* **103**, 1122 (1886) / **104**, 106 (1887) — Awbery–Griffiths [4, 17], p. 396. Recover primary liquid Sn heat-content or heat-capacity evidence and separate Iitaka's literature-adjusted fusion estimate.
 - [ ] Rudberg (*Pogg. Ann.* **19**, 133, 1830), Person (*Ann. Chim. Phys.* (3) **24**, 136 and 274, 1848 / *Pogg. Ann.* **76**, 432, 1849), Spring (*Bull. Bruxelles* **11**, 400, 1886), Mazzotto (*Atti Torino* **17**, 111, 1882), and Robertson (*Proc. Chem. Soc.* **18**, 131, 1903) — Awbery–Griffiths [1–3, 7, 10], pp. 379–380 and 396. Trace pure Sn measurements and separate alloy extrapolations and Roos calibration inputs.

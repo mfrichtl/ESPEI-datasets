@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] [Urbain & Übelacker (1967)](https://doi.org/10.1080/00018736700101535) — [Fe](Fe.md) magnetic search, Gambino preprint [45]; recover primary liquid Ni susceptibility, units and temperatures.
+
 - [ ] [Seyhan & Egry (1999)](https://doi.org/10.1023/A:1022638400507) — [Wille](../Wille2002-Fe.md) [2], primary Ni surface tension, check [Ni–O](Ni-O.md) effects and [Fe–Ni](Fe-Ni.md).
 - [ ] [Lee et al. (1993)](https://doi.org/10.1002/srin.199301007) — Wille [5], primary oscillations, verify Ni endpoint vs [Fe–Ni](Fe-Ni.md).
 - [ ] [Millot et al. (2002)](https://doi.org/10.1111/j.1151-2916.2002.tb00064.x) — Wille [11], primary Ni and split-mode analysis; verify reuse and method in [Fe](Fe.md).

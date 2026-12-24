@@ -325,6 +325,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Sn–Zr](Sn-Zr.md)
 - [Ta (unary tantalum)](Ta.md)
 - [Ta–Ti](Ta-Ti.md)
+- [Te (unary tellurium)](Te.md)
 - [Ti (unary titanium)](Ti.md)
 - [Ti–V](Ti-V.md)
 - [Ti–W](Ti-W.md)
