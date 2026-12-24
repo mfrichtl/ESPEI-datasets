@@ -1,0 +1,443 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LONG_POWDER"
+  ],
+  "output": "MOESSBAUER_TRANSMISSION",
+  "units": "%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        99.957143
+      ],
+      [
+        99.942857
+      ],
+      [
+        99.9
+      ],
+      [
+        99.742857
+      ],
+      [
+        99.514286
+      ],
+      [
+        99.114286
+      ],
+      [
+        98.571429
+      ],
+      [
+        97.828571
+      ],
+      [
+        98.014286
+      ],
+      [
+        97.857143
+      ],
+      [
+        98.042857
+      ],
+      [
+        97.814286
+      ],
+      [
+        97.485714
+      ],
+      [
+        97.585714
+      ],
+      [
+        97.842857
+      ],
+      [
+        98.528571
+      ],
+      [
+        99.085714
+      ],
+      [
+        99.242857
+      ],
+      [
+        98.914286
+      ],
+      [
+        98.185714
+      ],
+      [
+        97.342857
+      ],
+      [
+        98.071429
+      ],
+      [
+        99.071429
+      ],
+      [
+        99.342857
+      ],
+      [
+        98.971429
+      ],
+      [
+        97.914286
+      ],
+      [
+        97.342857
+      ],
+      [
+        98.242857
+      ],
+      [
+        99.0
+      ],
+      [
+        99.042857
+      ],
+      [
+        98.642857
+      ],
+      [
+        98.214286
+      ],
+      [
+        97.728571
+      ],
+      [
+        97.371429
+      ],
+      [
+        97.757143
+      ],
+      [
+        98.014286
+      ],
+      [
+        97.985714
+      ],
+      [
+        97.857143
+      ],
+      [
+        97.771429
+      ],
+      [
+        97.557143
+      ],
+      [
+        98.128571
+      ],
+      [
+        98.657143
+      ],
+      [
+        99.157143
+      ],
+      [
+        99.457143
+      ],
+      [
+        99.585714
+      ],
+      [
+        99.742857
+      ],
+      [
+        99.914286
+      ],
+      [
+        99.942857
+      ],
+      [
+        99.928571
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig1-78, p. 10717 (PDF 2)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of whole absorber symbol trace; exclude separate sharp-component line. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Whole nominal Fe powder; see assay",
+    "series": [
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line",
+      "whole absorber symbol trace; exclude separate sharp-component line"
+    ],
+    "temperature_K": [
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78,
+      78
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "source velocity mm/s",
+    "axis_values": [
+      -10.77748,
+      -9.812332,
+      -8.525469,
+      -7.453083,
+      -6.756032,
+      -6.273458,
+      -5.790885,
+      -5.36193,
+      -5.040214,
+      -4.343164,
+      -3.753351,
+      -3.324397,
+      -3.0563,
+      -2.680965,
+      -2.30563,
+      -1.983914,
+      -1.55496,
+      -1.286863,
+      -1.018767,
+      -0.80429,
+      -0.536193,
+      -0.321716,
+      0.0,
+      0.268097,
+      0.482574,
+      0.75067,
+      0.965147,
+      1.179625,
+      1.55496,
+      1.876676,
+      2.198391,
+      2.466488,
+      2.949062,
+      3.270777,
+      3.485255,
+      3.806971,
+      4.235925,
+      4.664879,
+      5.093834,
+      5.469169,
+      5.683646,
+      6.058981,
+      6.541555,
+      6.970509,
+      7.613941,
+      8.310992,
+      8.954424,
+      9.865952,
+      10.938338
+    ],
+    "calibration": [
+      276,
+      18.65,
+      0,
+      264,
+      70,
+      100
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EXAFS_FILTERED_FT",
+  "units": "amplitude as plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.065728
+      ],
+      [
+        0.056338
+      ],
+      [
+        0.065728
+      ],
+      [
+        0.093897
+      ],
+      [
+        0.103286
+      ],
+      [
+        0.150235
+      ],
+      [
+        0.300469
+      ],
+      [
+        0.525822
+      ],
+      [
+        0.760563
+      ],
+      [
+        0.938967
+      ],
+      [
+        1.107981
+      ],
+      [
+        1.314554
+      ],
+      [
+        1.859155
+      ],
+      [
+        2.065728
+      ],
+      [
+        2.00939
+      ],
+      [
+        1.737089
+      ],
+      [
+        1.333333
+      ],
+      [
+        0.938967
+      ],
+      [
+        0.57277
+      ],
+      [
+        0.29108
+      ],
+      [
+        0.131455
+      ],
+      [
+        0.112676
+      ],
+      [
+        0.046948
+      ],
+      [
+        0.037559
+      ],
+      [
+        0.00939
+      ],
+      [
+        0.018779
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig6b, p. 10721 (PDF 6)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of filtered transform markers, overlapping fit. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit",
+      "filtered transform markers, overlapping fit"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "Å",
+    "axis_values": [
+      0.072115,
+      0.480769,
+      0.817308,
+      1.033654,
+      1.201923,
+      1.298077,
+      1.370192,
+      1.442308,
+      1.538462,
+      1.610577,
+      1.682692,
+      1.778846,
+      1.923077,
+      2.043269,
+      2.139423,
+      2.235577,
+      2.307692,
+      2.379808,
+      2.451923,
+      2.524038,
+      2.620192,
+      2.764423,
+      2.956731,
+      3.197115,
+      3.701923,
+      4.471154,
+      5.384615
+    ],
+    "calibration": [
+      56,
+      41.6,
+      0,
+      620,
+      106.5,
+      0
+    ]
+  }
+}

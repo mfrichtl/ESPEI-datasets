@@ -1,0 +1,267 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EXAFS_BACK_TRANSFORM",
+  "units": "pixel height above bottom frame (unscaled)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        115.0
+      ],
+      [
+        54.0
+      ],
+      [
+        29.0
+      ],
+      [
+        53.0
+      ],
+      [
+        116.0
+      ],
+      [
+        201.0
+      ],
+      [
+        229.0
+      ],
+      [
+        195.0
+      ],
+      [
+        90.0
+      ],
+      [
+        42.0
+      ],
+      [
+        88.0
+      ],
+      [
+        164.0
+      ],
+      [
+        204.0
+      ],
+      [
+        170.0
+      ],
+      [
+        100.0
+      ],
+      [
+        80.0
+      ],
+      [
+        129.0
+      ],
+      [
+        170.0
+      ],
+      [
+        141.0
+      ],
+      [
+        109.0
+      ],
+      [
+        132.0
+      ],
+      [
+        150.0
+      ],
+      [
+        123.0
+      ],
+      [
+        141.0
+      ],
+      [
+        127.0
+      ],
+      [
+        138.0
+      ],
+      [
+        130.0
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig6a, p. 10721 (PDF 6)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of filtered spectrum; square/fit overlap, shape only. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only",
+      "filtered spectrum; square/fit overlap, shape only"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "Å^-1",
+    "axis_values": [
+      3.28436,
+      3.505529,
+      3.726698,
+      3.979463,
+      4.232227,
+      4.484992,
+      4.737757,
+      5.022117,
+      5.306477,
+      5.559242,
+      5.843602,
+      6.096367,
+      6.349131,
+      6.633491,
+      6.917852,
+      7.139021,
+      7.486572,
+      7.897314,
+      8.244866,
+      8.655608,
+      9.066351,
+      9.413902,
+      10.077409,
+      10.835703,
+      11.49921,
+      12.320695,
+      12.984202
+    ],
+    "calibration": [
+      56,
+      31.65,
+      3,
+      268,
+      1,
+      0
+    ]
+  }
+}

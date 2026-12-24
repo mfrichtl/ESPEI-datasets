@@ -26,3 +26,5 @@
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Fig. 12 rich arm only, recover crossing from [40,42]. See [Fe](Fe.md).
 - [ ] Peschard, Rev. Métallurg. 22 (1925), 490–514, 581–609, 663–685; recover Fe-rich intercept assignments for Fig. 12 — [Kohlhaas (1965)](../Kohlhaas1965.md) [40]. See [Fe-Ni](Fe-Ni.md).
 - [ ] Barrier, Pauthenet & Néel, Kobalt 21 (1963), 153–159; verify primary Curie intercepts and branch in Fig. 12 — [Kohlhaas (1965)](../Kohlhaas1965.md) [42].
+
+- [ ] [Bellissent et al. (1995)](https://doi.org/10.1088/0031-8949/1995/t57/012) — [Long et al. (1998)](../Long1998-Fe.md) [9]; primary neutron powder structure; check 6.03 g/cm³ basis, hydrogen and oxide subtraction, Fe overlap with [11]. See [Fe](Fe.md), [Co](Co.md).

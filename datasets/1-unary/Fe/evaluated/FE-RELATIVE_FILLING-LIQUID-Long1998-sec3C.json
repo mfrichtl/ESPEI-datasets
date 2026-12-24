@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "RELATIVE_FILLING",
+  "units": "% of alpha",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        75
+      ],
+      [
+        71
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), sec3C, p. 10721 (PDF 6)",
+  "bibtex": "Long1998Fe",
+  "comments": "Linked interpretations, not measured packing factors. Density convention unresolved.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "density estimate approx",
+      "10/14 approx"
+    ],
+    "temperature_K": [
+      null,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null
+    ],
+    "index_only": "T=0 only indexes missing or nonunique temperature. Never evaluate."
+  }
+}

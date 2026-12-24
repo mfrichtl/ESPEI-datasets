@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "COORDINATION_NUMBER",
+  "units": "neighbors/Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        8.7
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), neutron, p. 10721 (PDF 6)",
+  "bibtex": "Long1998Fe",
+  "comments": "Secondary, verify normalization.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "neutron [11]"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "reported_errors": [
+      null
+    ],
+    "index_only": "T=0 only indexes missing or nonunique temperature. Never evaluate."
+  }
+}

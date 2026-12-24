@@ -12,3 +12,5 @@
 - [ ] [Matoba–Kuwana (1965), Japanese](https://doi.org/10.2355/tetsutohagane1955.51.2_163) — Suzuki [11], gas comparison for dilute O, especially Co, Mo and W. Resolve Fe controls and the common gas convention across [Co](Co-Fe-O.md), [Cr](Cr-Fe-O.md), [Mo](Fe-Mo-O.md), [Ni](Fe-Ni-O.md), [Sn](Fe-O-Sn.md) and [W](Fe-O-W.md).
 - [ ] [Matoba–Kuwana (1965), *Tetsu-to-Hagané Overseas*](https://doi.org/10.2355/isijintoverseas.5.3_187) — related publication to Suzuki [11]; compare contents and same-temperature gas/assay rows before counting both.
 - [ ] [Sakao–Sano (1962)](https://doi.org/10.2320/jinstmet1952.26.1_30) — Suzuki [12], verify Fe controls and calibration reused across the three alloy systems. Keep these oxygen standards distinct from the [C/CO/CO₂ baseline](C-Fe-O.md).
+
+- [ ] [Grunes (1983)](https://doi.org/10.1103/PhysRevB.27.2111) — [Long et al. (1998)](../Long1998-Fe.md) [29]; primary reference spectra; distinguish oxide and metallic K edges. See [Fe](Fe.md).

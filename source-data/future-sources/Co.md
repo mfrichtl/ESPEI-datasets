@@ -106,3 +106,6 @@
 - [ ] Vertman & Samarin, Doklady AN SSSR 134 (1960), 326–329; primary susceptibility, resolve overlap with Samarin JISI 1962 and claimed Fe heat effect — [Kohlhaas (1965)](../Kohlhaas1965.md) [14]. See [Fe](Fe.md).
 - [ ] Wachtel, Übelacker & Urbain, Mém. Rev. Métallurgie 61 (1964), 515–524; check primary branches for reuse in Urbain 1967 — [Kohlhaas (1965)](../Kohlhaas1965.md) [21]. See [Fe](Fe.md), [Ni](Ni.md).
 - [ ] Müller & Scholten, physica status solidi (forthcoming as cited); locate XRD through 1350 °C, retained HCP question — [Kohlhaas (1965)](../Kohlhaas1965.md) [23].
+
+- [ ] [Chandesris et al. (1990)](https://doi.org/10.1088/0031-8949/1990/t31/033) — [Long et al. (1998)](../Long1998-Fe.md) [2]; primary metastable film EXAFS, 20 K vs annealing; verify Fe coordination and Co reference, not bulk powders. See [Fe](Fe.md).
+- [ ] [Bellissent et al. (1995)](https://doi.org/10.1088/0031-8949/1995/t57/012) — [Long et al. (1998)](../Long1998-Fe.md) [9]; primary neutron powder structure; check 6.03 g/cm³ basis, hydrogen and oxide subtraction, Fe overlap with [11]. See [Fe](Fe.md), [Co-Fe](Co-Fe.md).

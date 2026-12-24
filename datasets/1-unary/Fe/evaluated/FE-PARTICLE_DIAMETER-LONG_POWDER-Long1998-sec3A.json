@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LONG_POWDER"
+  ],
+  "output": "PARTICLE_DIAMETER",
+  "units": "nm",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        20
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), sec3A, p. 10719 (PDF 4)",
+  "bibtex": "Long1998Fe",
+  "comments": "Secondary TEM of different samples.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Whole nominal Fe powder; see assay",
+    "series": [
+      "TEM aggregates approx [5,8]",
+      "constituents lower",
+      "constituents upper",
+      "crystallite detection cutoff"
+    ],
+    "temperature_K": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "index_only": "T=0 only indexes missing or nonunique temperature. Never evaluate."
+  }
+}

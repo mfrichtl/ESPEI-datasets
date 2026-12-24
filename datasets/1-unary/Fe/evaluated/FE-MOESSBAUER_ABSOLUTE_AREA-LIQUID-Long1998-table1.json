@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MOESSBAUER_ABSOLUTE_AREA",
+  "units": "(% epsilon)(mm/s)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      78
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        16.45
+      ],
+      [
+        19.52
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), table1, p. 10718 (PDF 3)",
+  "bibtex": "Long1998Fe",
+  "comments": "Absolute absorption area. Unsupported spectral fit; same absorber, 3 and 2 scans respectively. Errors from spectral analysis.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "295 K mean",
+      "78 K mean"
+    ],
+    "temperature_K": [
+      295,
+      78
+    ],
+    "reported_errors": [
+      0.05,
+      0.05
+    ],
+    "fixed_linewidth_mm_s": 0.24
+  }
+}

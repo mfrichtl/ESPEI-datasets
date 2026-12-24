@@ -1,0 +1,1083 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "XANES_ABSORBANCE",
+  "units": "as plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.004246
+      ],
+      [
+        0.008493
+      ],
+      [
+        0.008493
+      ],
+      [
+        0.016985
+      ],
+      [
+        0.025478
+      ],
+      [
+        0.038217
+      ],
+      [
+        0.063694
+      ],
+      [
+        0.118896
+      ],
+      [
+        0.225053
+      ],
+      [
+        0.335456
+      ],
+      [
+        0.41189
+      ],
+      [
+        0.458599
+      ],
+      [
+        0.488323
+      ],
+      [
+        0.5138
+      ],
+      [
+        0.543524
+      ],
+      [
+        0.577495
+      ],
+      [
+        0.611465
+      ],
+      [
+        0.653928
+      ],
+      [
+        0.696391
+      ],
+      [
+        0.7431
+      ],
+      [
+        0.789809
+      ],
+      [
+        0.832272
+      ],
+      [
+        0.874735
+      ],
+      [
+        0.917197
+      ],
+      [
+        0.951168
+      ],
+      [
+        0.985138
+      ],
+      [
+        1.019108
+      ],
+      [
+        1.044586
+      ],
+      [
+        1.061571
+      ],
+      [
+        1.07431
+      ],
+      [
+        1.082803
+      ],
+      [
+        1.087049
+      ],
+      [
+        1.087049
+      ],
+      [
+        1.082803
+      ],
+      [
+        1.078556
+      ],
+      [
+        1.070064
+      ],
+      [
+        1.061571
+      ],
+      [
+        1.053079
+      ],
+      [
+        1.044586
+      ],
+      [
+        1.044586
+      ],
+      [
+        1.036093
+      ],
+      [
+        1.036093
+      ],
+      [
+        1.027601
+      ],
+      [
+        1.027601
+      ],
+      [
+        1.019108
+      ],
+      [
+        1.019108
+      ],
+      [
+        1.019108
+      ],
+      [
+        1.010616
+      ],
+      [
+        1.010616
+      ],
+      [
+        1.006369
+      ],
+      [
+        1.002123
+      ],
+      [
+        1.002123
+      ],
+      [
+        1.002123
+      ],
+      [
+        1.002123
+      ],
+      [
+        1.002123
+      ],
+      [
+        1.002123
+      ],
+      [
+        0.993631
+      ],
+      [
+        0.993631
+      ],
+      [
+        0.993631
+      ],
+      [
+        0.993631
+      ],
+      [
+        0.993631
+      ],
+      [
+        0.993631
+      ],
+      [
+        0.993631
+      ],
+      [
+        0.985138
+      ],
+      [
+        0.985138
+      ],
+      [
+        0.985138
+      ],
+      [
+        0.985138
+      ],
+      [
+        0.985138
+      ],
+      [
+        0.976645
+      ],
+      [
+        0.976645
+      ],
+      [
+        0.976645
+      ],
+      [
+        0.968153
+      ],
+      [
+        0.968153
+      ],
+      [
+        0.968153
+      ],
+      [
+        0.95966
+      ],
+      [
+        0.95966
+      ],
+      [
+        0.951168
+      ],
+      [
+        0.951168
+      ],
+      [
+        0.942675
+      ],
+      [
+        0.942675
+      ],
+      [
+        0.934183
+      ],
+      [
+        0.934183
+      ],
+      [
+        0.929936
+      ],
+      [
+        0.92569
+      ],
+      [
+        0.92569
+      ],
+      [
+        0.92569
+      ],
+      [
+        0.917197
+      ],
+      [
+        0.917197
+      ],
+      [
+        0.917197
+      ],
+      [
+        0.917197
+      ],
+      [
+        0.917197
+      ],
+      [
+        0.912951
+      ],
+      [
+        0.908705
+      ],
+      [
+        0.908705
+      ],
+      [
+        0.908705
+      ],
+      [
+        0.908705
+      ],
+      [
+        0.908705
+      ],
+      [
+        0.908705
+      ],
+      [
+        0.904459
+      ],
+      [
+        0.904459
+      ],
+      [
+        0.900212
+      ],
+      [
+        0.900212
+      ],
+      [
+        0.900212
+      ],
+      [
+        0.900212
+      ],
+      [
+        0.900212
+      ],
+      [
+        0.900212
+      ],
+      [
+        0.900212
+      ],
+      [
+        0.895966
+      ],
+      [
+        0.89172
+      ],
+      [
+        0.89172
+      ],
+      [
+        0.89172
+      ],
+      [
+        0.89172
+      ],
+      [
+        0.89172
+      ],
+      [
+        0.89172
+      ],
+      [
+        0.887473
+      ],
+      [
+        0.883227
+      ],
+      [
+        0.883227
+      ],
+      [
+        0.883227
+      ],
+      [
+        0.878981
+      ],
+      [
+        0.874735
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig2, p. 10719 (PDF 4)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of lower absorbance. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance",
+      "lower absorbance"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "eV",
+    "axis_values": [
+      7099.844358,
+      7100.622568,
+      7101.400778,
+      7102.178988,
+      7102.957198,
+      7103.735409,
+      7104.513619,
+      7105.291829,
+      7106.070039,
+      7106.848249,
+      7107.626459,
+      7108.404669,
+      7109.182879,
+      7109.961089,
+      7110.7393,
+      7111.51751,
+      7112.29572,
+      7113.07393,
+      7113.85214,
+      7114.63035,
+      7115.40856,
+      7116.18677,
+      7116.964981,
+      7117.743191,
+      7118.521401,
+      7119.299611,
+      7120.077821,
+      7120.856031,
+      7121.634241,
+      7122.412451,
+      7123.190661,
+      7123.968872,
+      7124.747082,
+      7125.525292,
+      7126.303502,
+      7127.081712,
+      7127.859922,
+      7128.638132,
+      7129.416342,
+      7130.194553,
+      7130.972763,
+      7131.750973,
+      7132.529183,
+      7133.307393,
+      7134.085603,
+      7134.863813,
+      7135.642023,
+      7136.420233,
+      7137.198444,
+      7137.976654,
+      7138.754864,
+      7139.533074,
+      7140.311284,
+      7141.089494,
+      7141.867704,
+      7142.645914,
+      7143.424125,
+      7144.202335,
+      7144.980545,
+      7145.758755,
+      7146.536965,
+      7147.315175,
+      7148.093385,
+      7148.871595,
+      7149.649805,
+      7150.428016,
+      7151.206226,
+      7151.984436,
+      7152.762646,
+      7153.540856,
+      7154.319066,
+      7155.097276,
+      7155.875486,
+      7156.653696,
+      7157.431907,
+      7158.210117,
+      7158.988327,
+      7159.766537,
+      7160.544747,
+      7161.322957,
+      7162.101167,
+      7162.879377,
+      7163.657588,
+      7164.435798,
+      7165.214008,
+      7165.992218,
+      7166.770428,
+      7167.548638,
+      7168.326848,
+      7169.105058,
+      7169.883268,
+      7170.661479,
+      7171.439689,
+      7172.217899,
+      7172.996109,
+      7173.774319,
+      7174.552529,
+      7175.330739,
+      7176.108949,
+      7176.88716,
+      7177.66537,
+      7178.44358,
+      7179.22179,
+      7180.0,
+      7180.77821,
+      7181.55642,
+      7182.33463,
+      7183.11284,
+      7183.891051,
+      7184.669261,
+      7185.447471,
+      7186.225681,
+      7187.003891,
+      7187.782101,
+      7188.560311,
+      7189.338521,
+      7190.116732,
+      7190.894942,
+      7191.673152,
+      7192.451362,
+      7193.229572,
+      7194.007782,
+      7194.785992,
+      7195.564202,
+      7196.342412,
+      7197.120623,
+      7197.898833,
+      7198.677043,
+      7199.455253
+    ],
+    "calibration": [
+      47,
+      2.57,
+      7080,
+      430,
+      235.5,
+      0
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "XANES_ENERGY",
+  "units": "eV",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7112
+      ],
+      [
+        7140
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), reference, p. 10719 (PDF 4)",
+  "bibtex": "Long1998Fe",
+  "comments": "Absence of higher-shell feature in amorphous trace; calibration at derivative peak.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "alpha-Fe reference",
+    "series": [
+      "foil calibration",
+      "higher-shell peak approx"
+    ],
+    "temperature_K": [
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MOESSBAUER_FIELD_FACTOR",
+  "units": "T/mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        15
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), sec3A, p. 10718 (PDF 3)",
+  "bibtex": "Long1998Fe",
+  "comments": "Hyperfine field to moment convention, not calibrated on this powder.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "assumed"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "reported_errors": [
+      null
+    ],
+    "index_only": "T=0 only indexes missing or nonunique temperature. Never evaluate."
+  }
+}

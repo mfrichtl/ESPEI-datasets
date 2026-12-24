@@ -1,0 +1,54 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "XANES_ENERGY",
+  "units": "eV",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7117
+      ],
+      [
+        7131
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), sec3B, p. 10719 (PDF 4)",
+  "bibtex": "Long1998Fe",
+  "comments": "Fe K edge versus foil derivative maximum at 7112 eV; Fig. 2 same data.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "shoulder",
+      "maximum"
+    ],
+    "temperature_K": [
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null
+    ]
+  }
+}

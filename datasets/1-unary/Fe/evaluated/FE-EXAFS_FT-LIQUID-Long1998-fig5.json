@@ -1,0 +1,219 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EXAFS_FT",
+  "units": "amplitude as plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.131926
+      ],
+      [
+        0.593668
+      ],
+      [
+        0.0
+      ],
+      [
+        0.395778
+      ],
+      [
+        0.85752
+      ],
+      [
+        1.51715
+      ],
+      [
+        1.978892
+      ],
+      [
+        1.71504
+      ],
+      [
+        0.197889
+      ],
+      [
+        0.197889
+      ],
+      [
+        0.065963
+      ],
+      [
+        0.329815
+      ],
+      [
+        0.0
+      ],
+      [
+        0.131926
+      ],
+      [
+        0.065963
+      ],
+      [
+        0.197889
+      ],
+      [
+        0.065963
+      ],
+      [
+        0.197889
+      ],
+      [
+        0.065963
+      ],
+      [
+        0.197889
+      ],
+      [
+        0.131926
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig5, p. 10720 (PDF 5)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of Fourier transform of Fig. 4; uncorrected coordinate. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "Å",
+    "axis_values": [
+      0.085106,
+      0.510638,
+      0.93617,
+      1.304965,
+      1.617021,
+      1.87234,
+      2.070922,
+      2.241135,
+      2.553191,
+      3.177305,
+      3.77305,
+      4.397163,
+      4.822695,
+      5.503546,
+      6.241135,
+      6.978723,
+      7.77305,
+      8.453901,
+      9.730496,
+      10.58156,
+      11.375887
+    ],
+    "calibration": [
+      46,
+      35.25,
+      0,
+      536,
+      15.16,
+      0
+    ]
+  }
+}

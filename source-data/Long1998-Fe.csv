@@ -1,0 +1,739 @@
+dataset,row,series,temperature_K,value,reported_error,axis,pixel_x,pixel_y
+FE-SPECIMEN_ASSAY-LONG_POWDER-Long1998-sec2.json,1,Fe,,100,0.5,,,
+FE-SPECIMEN_ASSAY-LONG_POWDER-Long1998-sec2.json,2,C,,1.6,0.2,,,
+FE-SPECIMEN_ASSAY-LONG_POWDER-Long1998-sec2.json,3,H,,0.1,0.2,,,
+FE-SPECIMEN_ASSAY-LONG_POWDER-Long1998-sec2.json,4,O,,0,0.2,,,
+FE-SPECIMEN_ASSAY-LONG_POWDER-Long1998-sec2.json,5,N,,0,0.2,,,
+FE-HYPERFINE_FIELD-LIQUID-Long1998-table1.json,1,295 K mean,295,25.9,0.3,,,
+FE-HYPERFINE_FIELD-LIQUID-Long1998-table1.json,2,78 K mean,78,29.1,0.3,,,
+FE-MOESSBAUER_MOMENT-LIQUID-Long1998-table1.json,1,295 K mean,295,1.7,0.1,,,
+FE-MOESSBAUER_MOMENT-LIQUID-Long1998-table1.json,2,78 K mean,78,1.9,0.1,,,
+FE-MOESSBAUER_RMS_FIELD-LIQUID-Long1998-table1.json,1,295 K mean,295,10.5,1,,,
+FE-MOESSBAUER_RMS_FIELD-LIQUID-Long1998-table1.json,2,78 K mean,78,12.4,1.2,,,
+FE-MOESSBAUER_ISOMER_SHIFT-LIQUID-Long1998-table1.json,1,295 K mean,295,0.14,0.01,,,
+FE-MOESSBAUER_ISOMER_SHIFT-LIQUID-Long1998-table1.json,2,78 K mean,78,0.27,0.01,,,
+FE-MOESSBAUER_SHIFT_FIELD_CORRELATION-LIQUID-Long1998-table1.json,1,295 K mean,295,0.29,0.04,,,
+FE-MOESSBAUER_SHIFT_FIELD_CORRELATION-LIQUID-Long1998-table1.json,2,78 K mean,78,0.09,0.03,,,
+FE-MOESSBAUER_LINE_RATIO-LIQUID-Long1998-table1.json,1,295 K mean,295,1.37,0.02,,,
+FE-MOESSBAUER_LINE_RATIO-LIQUID-Long1998-table1.json,2,78 K mean,78,1.48,0.02,,,
+FE-MOESSBAUER_AREA-LIQUID-Long1998-table1.json,1,295 K mean,295,94,1,,,
+FE-MOESSBAUER_AREA-LIQUID-Long1998-table1.json,2,78 K mean,78,95,1,,,
+FE-MOESSBAUER_ABSOLUTE_AREA-LIQUID-Long1998-table1.json,1,295 K mean,295,16.45,0.05,,,
+FE-MOESSBAUER_ABSOLUTE_AREA-LIQUID-Long1998-table1.json,2,78 K mean,78,19.52,0.05,,,
+FE-HYPERFINE_FIELD-LONG_ALPHA_LIKE-Long1998-table1.json,1,295 K mean,295,32.9,0.3,,,
+FE-HYPERFINE_FIELD-LONG_ALPHA_LIKE-Long1998-table1.json,2,78 K mean,78,33.9,0.4,,,
+FE-MOESSBAUER_ISOMER_SHIFT-LONG_ALPHA_LIKE-Long1998-table1.json,1,295 K mean,295,0,,,,
+FE-MOESSBAUER_ISOMER_SHIFT-LONG_ALPHA_LIKE-Long1998-table1.json,2,78 K mean,78,0.1,,,,
+FE-MOESSBAUER_AREA-LONG_ALPHA_LIKE-Long1998-table1.json,1,295 K mean,295,6,1,,,
+FE-MOESSBAUER_AREA-LONG_ALPHA_LIKE-Long1998-table1.json,2,78 K mean,78,5,1,,,
+FE-MOESSBAUER_SHIFT_SLOPE-LIQUID-Long1998-table1.json,1,two-temperature reduction,,-0.0006,4e-05,,,
+FE-MOESSBAUER_RECOIL_MASS-LIQUID-Long1998-table1.json,1,two-temperature reduction,,70,5,,,
+FE-MOESSBAUER_LOG_AREA_SLOPE-LIQUID-Long1998-table1.json,1,two-temperature reduction,,-0.000789,5e-06,,,
+FE-MOESSBAUER_TEMPERATURE-LIQUID-Long1998-table1.json,1,two-temperature reduction,,377,5,,,
+FE-COORDINATION_NUMBER-LIQUID-Long1998-table2.json,1,Fe,295,10,0.01,,,
+FE-EXAFS_R-LIQUID-Long1998-table2.json,1,Fe,295,2.4,0.01,,,
+FE-EXAFS_SIGMA-LIQUID-Long1998-table2.json,1,Fe,295,0.083,0.001,,,
+FE-EXAFS_S-LIQUID-Long1998-table2.json,1,Fe,295,0.52,0.01,,,
+FE-COORDINATION_NUMBER-LONG_OXIDE-Long1998-table2.json,1,O,295,2.18,0.05,,,
+FE-EXAFS_R-LONG_OXIDE-Long1998-table2.json,1,O,295,1.99,0.02,,,
+FE-EXAFS_SIGMA-LONG_OXIDE-Long1998-table2.json,1,O,295,0.23,0.02,,,
+FE-EXAFS_S-LONG_OXIDE-Long1998-table2.json,1,O,295,0,,,,
+FE-MOESSBAUER_FIELD_FACTOR-LIQUID-Long1998-sec3A.json,1,assumed,,15,,,,
+FE-CALCULATED_MOMENT-LIQUID-Long1998-sec3A.json,1,Liebs and Fähnle [23],295,1.8,0.4,,,
+FE-MOESSBAUER_RECOIL_MASS-BCC_A2-Long1998-sec3A.json,1,Kolk [25],,65,,,,
+FE-MOESSBAUER_TEMPERATURE-BCC_A2-Long1998-sec3A.json,1,"nanostructured [26,27]",,345,,,,
+FE-MOESSBAUER_TEMPERATURE-BCC_A2-Long1998-sec3A.json,2,alpha approx [26],,467,,,,
+FE-COORDINATION_NUMBER-LIQUID-Long1998-sec3A.json,1,Bloch-law mean field approx [10],,10,,,,
+FE-COORDINATION_NUMBER-LONG_FILM-Long1998-sec3A.json,1,film [2],20,10,1,,,
+FE-FE_DISTANCE-LONG_FILM-Long1998-sec3C.json,1,mean [2],20,2.55,,,,
+FE-FE_DISTANCE-LONG_FILM-Long1998-sec3C.json,2,peak approx [2],20,2.53,,,,
+FE-FE_DISTANCE-LIQUID-Long1998-sec3C.json,1,mean R+s,295,2.92,,,,
+FE-FE_DISTANCE-LIQUID-Long1998-sec3C.json,2,mode Fig. 6c,295,2.525,,,,
+FE-FE_DISTANCE-LIQUID-Long1998-neutron.json,1,"first [9,11]",,2.56,,,,
+FE-FE_DISTANCE-LIQUID-Long1998-neutron.json,2,"second [9,11]",,2.64,,,,
+FE-FE_O_DISTANCE-LONG_OXIDE-Long1998-neutron.json,1,"first [9,11]",,1.93,,,,
+FE-FE_O_DISTANCE-LONG_OXIDE-Long1998-neutron.json,2,"second [9,11]",,2.06,,,,
+FE-COORDINATION_NUMBER-LIQUID-Long1998-neutron.json,1,neutron [11],,8.7,,,,
+FE-MASS_DENSITY-LIQUID-Long1998-sec3A.json,1,quoted [9],,6.03,,,,
+FE-NUMBER_DENSITY-LIQUID-Long1998-sec3A.json,1,as printed,,0.096,,,,
+FE-MASS_DENSITY-BCC_A2-Long1998-sec3A.json,1,as printed,,8.9,,,,
+FE-NUMBER_DENSITY-BCC_A2-Long1998-sec3A.json,1,as printed,,0.18,,,,
+FE-COORDINATION_NUMBER-BCC_A2-Long1998-sec3C.json,1,inner,295,8,,,,
+FE-COORDINATION_NUMBER-BCC_A2-Long1998-sec3C.json,2,outer,295,6,,,,
+FE-COORDINATION_NUMBER-BCC_A2-Long1998-sec3C.json,3,combined,295,14,,,,
+FE-FE_DISTANCE-BCC_A2-Long1998-sec3C.json,1,inner,295,2.48,,,,
+FE-FE_DISTANCE-BCC_A2-Long1998-sec3C.json,2,outer,295,2.87,,,,
+FE-FE_DISTANCE-BCC_A2-Long1998-sec3C.json,3,combined mean,295,2.65,,,,
+FE-EXAFS_SIGMA-BCC_A2-Long1998-sec3C.json,1,weighted average,295,0.079,,,,
+FE-RELATIVE_FILLING-LIQUID-Long1998-sec3C.json,1,density estimate approx,,75,,,,
+FE-RELATIVE_FILLING-LIQUID-Long1998-sec3C.json,2,10/14 approx,295,71,,,,
+FE-ATOMIC_RADIUS-LIQUID-Long1998-sec3C.json,1,covalent,,1.17,,,,
+FE-ATOMIC_RADIUS-LIQUID-Long1998-sec3C.json,2,12-coordinate metallic,,1.26,,,,
+FE-PARTICLE_DIAMETER-LONG_ALPHA_LIKE-Long1998-sec3A.json,1,possible lower,,1,,,,
+FE-PARTICLE_DIAMETER-LONG_ALPHA_LIKE-Long1998-sec3A.json,2,possible upper,,5,,,,
+FE-PARTICLE_DIAMETER-LONG_POWDER-Long1998-sec3A.json,1,"TEM aggregates approx [5,8]",,20,,,,
+FE-PARTICLE_DIAMETER-LONG_POWDER-Long1998-sec3A.json,2,constituents lower,,4,,,,
+FE-PARTICLE_DIAMETER-LONG_POWDER-Long1998-sec3A.json,3,constituents upper,,6,,,,
+FE-PARTICLE_DIAMETER-LONG_POWDER-Long1998-sec3A.json,4,crystallite detection cutoff,,4,,,,
+FE-XRD_TEST_DIAMETER-LONG_POWDER-Long1998-sec3A.json,1,amorphous 95%,,1,,,,
+FE-XRD_TEST_DIAMETER-LONG_POWDER-Long1998-sec3A.json,2,alpha 5% unresolved,,4,,,,
+FE-XRD_TEST_DIAMETER-LONG_POWDER-Long1998-sec3A.json,3,alpha 5% resolved,,8,,,,
+FE-XRD_TEST_DIAMETER-LONG_POWDER-Long1998-sec3A.json,4,alpha 5% resolved,,16,,,,
+FE-XANES_ENERGY-LIQUID-Long1998-sec3B.json,1,shoulder,295,7117,,,,
+FE-XANES_ENERGY-LIQUID-Long1998-sec3B.json,2,maximum,295,7131,,,,
+FE-FOURIER_PEAK-LIQUID-Long1998-sec3C.json,1,weak approx,295,4.4,,,,
+FE-FOURIER_PEAK-LIQUID-Long1998-sec3C.json,2,shoulder Fig. 6b,295,1.6,,,,
+FE-XANES_ENERGY-BCC_A2-Long1998-sec3B.json,1,shoulder,295,7117,,,,
+FE-XANES_ENERGY-BCC_A2-Long1998-sec3B.json,2,maximum,295,7133,,,,
+FE-FOURIER_PEAK-BCC_A2-Long1998-sec3C.json,1,low approx,295,4.7,,,,
+FE-FOURIER_PEAK-BCC_A2-Long1998-sec3C.json,2,high approx,295,4.9,,,,
+FE-XANES_ENERGY-BCC_A2-Long1998-reference.json,1,foil calibration,295,7112,,,,
+FE-XANES_ENERGY-BCC_A2-Long1998-reference.json,2,higher-shell peak approx,295,7140,,,,
+FE-XANES_CLUSTER_SIZE-BCC_A2-Long1998-sec3B.json,1,2 shells,,15,,,,
+FE-XANES_CLUSTER_SIZE-BCC_A2-Long1998-sec3B.json,2,3 shells absent peak,,27,,,,
+FE-XANES_CLUSTER_SIZE-BCC_A2-Long1998-sec3B.json,3,7 shells peak,,89,,,,
+FE-ORDER_RANGE-LIQUID-Long1998-sec3B.json,1,lower,295,4,,,,
+FE-ORDER_RANGE-LIQUID-Long1998-sec3B.json,2,upper,295,5,,,,
+FE-MOESSBAUER_VELOCITY-LONG_POWDER-Long1998-sec3C.json,1,weak feature approx,78,-8,,,,
+FE-MOESSBAUER_VELOCITY-LONG_POWDER-Long1998-sec3C.json,2,weak feature approx,78,7,,,,
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,1,whole absorber symbol trace; exclude separate sharp-component line,295,99.971429,,-10.723861,76,56
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,2,whole absorber symbol trace; exclude separate sharp-component line,295,99.928571,,-9.597855,97,59
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,3,whole absorber symbol trace; exclude separate sharp-component line,295,99.942857,,-8.203753,123,58
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,4,whole absorber symbol trace; exclude separate sharp-component line,295,99.785714,,-6.809651,149,69
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,5,whole absorber symbol trace; exclude separate sharp-component line,295,99.514286,,-6.16622,161,88
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,6,whole absorber symbol trace; exclude separate sharp-component line,295,99.057143,,-5.737265,169,120
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,7,whole absorber symbol trace; exclude separate sharp-component line,295,98.614286,,-5.469169,174,151
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,8,whole absorber symbol trace; exclude separate sharp-component line,295,98.242857,,-5.308311,177,177
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,9,whole absorber symbol trace; exclude separate sharp-component line,295,98.371429,,-5.040214,182,168
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,10,whole absorber symbol trace; exclude separate sharp-component line,295,98.171429,,-4.557641,191,182
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,11,whole absorber symbol trace; exclude separate sharp-component line,295,98.0,,-4.021448,201,194
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,12,whole absorber symbol trace; exclude separate sharp-component line,295,98.114286,,-3.592493,209,186
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,13,whole absorber symbol trace; exclude separate sharp-component line,295,97.571429,,-3.10992,218,224
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,14,whole absorber symbol trace; exclude separate sharp-component line,295,97.657143,,-2.895442,222,218
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,15,whole absorber symbol trace; exclude separate sharp-component line,295,97.542857,,-2.573727,228,226
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,16,whole absorber symbol trace; exclude separate sharp-component line,295,97.742857,,-2.198391,235,212
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,17,whole absorber symbol trace; exclude separate sharp-component line,295,98.285714,,-1.876676,241,174
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,18,whole absorber symbol trace; exclude separate sharp-component line,295,98.8,,-1.662198,245,138
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,19,whole absorber symbol trace; exclude separate sharp-component line,295,99.2,,-1.286863,252,110
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,20,whole absorber symbol trace; exclude separate sharp-component line,295,98.742857,,-1.018767,257,142
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,21,whole absorber symbol trace; exclude separate sharp-component line,295,98.042857,,-0.80429,261,191
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,22,whole absorber symbol trace; exclude separate sharp-component line,295,97.442857,,-0.589812,265,233
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,23,whole absorber symbol trace; exclude separate sharp-component line,295,98.214286,,-0.321716,270,179
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,24,whole absorber symbol trace; exclude separate sharp-component line,295,98.842857,,-0.160858,273,135
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,25,whole absorber symbol trace; exclude separate sharp-component line,295,99.157143,,0.053619,277,113
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,26,whole absorber symbol trace; exclude separate sharp-component line,295,98.814286,,0.321716,282,137
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,27,whole absorber symbol trace; exclude separate sharp-component line,295,98.071429,,0.536193,286,189
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,28,whole absorber symbol trace; exclude separate sharp-component line,295,97.371429,,0.75067,290,238
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,29,whole absorber symbol trace; exclude separate sharp-component line,295,98.042857,,0.965147,294,191
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,30,whole absorber symbol trace; exclude separate sharp-component line,295,98.757143,,1.233244,299,141
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,31,whole absorber symbol trace; exclude separate sharp-component line,295,98.857143,,1.55496,305,134
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,32,whole absorber symbol trace; exclude separate sharp-component line,295,98.5,,1.930295,312,159
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,33,whole absorber symbol trace; exclude separate sharp-component line,295,97.928571,,2.252011,318,199
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,34,whole absorber symbol trace; exclude separate sharp-component line,295,97.471429,,2.680965,326,231
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,35,whole absorber symbol trace; exclude separate sharp-component line,295,97.328571,,3.002681,332,241
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,36,whole absorber symbol trace; exclude separate sharp-component line,295,97.871429,,3.324397,338,203
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,37,whole absorber symbol trace; exclude separate sharp-component line,295,98.042857,,3.646113,344,191
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,38,whole absorber symbol trace; exclude separate sharp-component line,295,97.942857,,4.182306,354,198
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,39,whole absorber symbol trace; exclude separate sharp-component line,295,98.085714,,4.718499,364,188
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,40,whole absorber symbol trace; exclude separate sharp-component line,295,98.157143,,5.040214,370,183
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,41,whole absorber symbol trace; exclude separate sharp-component line,295,97.971429,,5.201072,373,196
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,42,whole absorber symbol trace; exclude separate sharp-component line,295,98.585714,,5.41555,377,153
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,43,whole absorber symbol trace; exclude separate sharp-component line,295,99.1,,5.737265,383,117
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,44,whole absorber symbol trace; exclude separate sharp-component line,295,99.485714,,6.112601,390,90
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,45,whole absorber symbol trace; exclude separate sharp-component line,295,99.728571,,6.809651,403,73
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,46,whole absorber symbol trace; exclude separate sharp-component line,295,99.885714,,7.613941,418,62
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,47,whole absorber symbol trace; exclude separate sharp-component line,295,99.928571,,8.632708,437,59
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,48,whole absorber symbol trace; exclude separate sharp-component line,295,99.957143,,9.758713,458,57
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-295.json,49,whole absorber symbol trace; exclude separate sharp-component line,295,99.942857,,10.884718,479,58
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,1,whole absorber symbol trace; exclude separate sharp-component line,78,99.957143,,-10.77748,75,267
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,2,whole absorber symbol trace; exclude separate sharp-component line,78,99.942857,,-9.812332,93,268
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,3,whole absorber symbol trace; exclude separate sharp-component line,78,99.9,,-8.525469,117,271
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,4,whole absorber symbol trace; exclude separate sharp-component line,78,99.742857,,-7.453083,137,282
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,5,whole absorber symbol trace; exclude separate sharp-component line,78,99.514286,,-6.756032,150,298
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,6,whole absorber symbol trace; exclude separate sharp-component line,78,99.114286,,-6.273458,159,326
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,7,whole absorber symbol trace; exclude separate sharp-component line,78,98.571429,,-5.790885,168,364
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,8,whole absorber symbol trace; exclude separate sharp-component line,78,97.828571,,-5.36193,176,416
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,9,whole absorber symbol trace; exclude separate sharp-component line,78,98.014286,,-5.040214,182,403
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,10,whole absorber symbol trace; exclude separate sharp-component line,78,97.857143,,-4.343164,195,414
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,11,whole absorber symbol trace; exclude separate sharp-component line,78,98.042857,,-3.753351,206,401
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,12,whole absorber symbol trace; exclude separate sharp-component line,78,97.814286,,-3.324397,214,417
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,13,whole absorber symbol trace; exclude separate sharp-component line,78,97.485714,,-3.0563,219,440
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,14,whole absorber symbol trace; exclude separate sharp-component line,78,97.585714,,-2.680965,226,433
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,15,whole absorber symbol trace; exclude separate sharp-component line,78,97.842857,,-2.30563,233,415
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,16,whole absorber symbol trace; exclude separate sharp-component line,78,98.528571,,-1.983914,239,367
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,17,whole absorber symbol trace; exclude separate sharp-component line,78,99.085714,,-1.55496,247,328
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,18,whole absorber symbol trace; exclude separate sharp-component line,78,99.242857,,-1.286863,252,317
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,19,whole absorber symbol trace; exclude separate sharp-component line,78,98.914286,,-1.018767,257,340
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,20,whole absorber symbol trace; exclude separate sharp-component line,78,98.185714,,-0.80429,261,391
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,21,whole absorber symbol trace; exclude separate sharp-component line,78,97.342857,,-0.536193,266,450
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,22,whole absorber symbol trace; exclude separate sharp-component line,78,98.071429,,-0.321716,270,399
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,23,whole absorber symbol trace; exclude separate sharp-component line,78,99.071429,,0.0,276,329
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,24,whole absorber symbol trace; exclude separate sharp-component line,78,99.342857,,0.268097,281,310
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,25,whole absorber symbol trace; exclude separate sharp-component line,78,98.971429,,0.482574,285,336
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,26,whole absorber symbol trace; exclude separate sharp-component line,78,97.914286,,0.75067,290,410
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,27,whole absorber symbol trace; exclude separate sharp-component line,78,97.342857,,0.965147,294,450
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,28,whole absorber symbol trace; exclude separate sharp-component line,78,98.242857,,1.179625,298,387
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,29,whole absorber symbol trace; exclude separate sharp-component line,78,99.0,,1.55496,305,334
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,30,whole absorber symbol trace; exclude separate sharp-component line,78,99.042857,,1.876676,311,331
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,31,whole absorber symbol trace; exclude separate sharp-component line,78,98.642857,,2.198391,317,359
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,32,whole absorber symbol trace; exclude separate sharp-component line,78,98.214286,,2.466488,322,389
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,33,whole absorber symbol trace; exclude separate sharp-component line,78,97.728571,,2.949062,331,423
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,34,whole absorber symbol trace; exclude separate sharp-component line,78,97.371429,,3.270777,337,448
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,35,whole absorber symbol trace; exclude separate sharp-component line,78,97.757143,,3.485255,341,421
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,36,whole absorber symbol trace; exclude separate sharp-component line,78,98.014286,,3.806971,347,403
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,37,whole absorber symbol trace; exclude separate sharp-component line,78,97.985714,,4.235925,355,405
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,38,whole absorber symbol trace; exclude separate sharp-component line,78,97.857143,,4.664879,363,414
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,39,whole absorber symbol trace; exclude separate sharp-component line,78,97.771429,,5.093834,371,420
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,40,whole absorber symbol trace; exclude separate sharp-component line,78,97.557143,,5.469169,378,435
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,41,whole absorber symbol trace; exclude separate sharp-component line,78,98.128571,,5.683646,382,395
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,42,whole absorber symbol trace; exclude separate sharp-component line,78,98.657143,,6.058981,389,358
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,43,whole absorber symbol trace; exclude separate sharp-component line,78,99.157143,,6.541555,398,323
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,44,whole absorber symbol trace; exclude separate sharp-component line,78,99.457143,,6.970509,406,302
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,45,whole absorber symbol trace; exclude separate sharp-component line,78,99.585714,,7.613941,418,293
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,46,whole absorber symbol trace; exclude separate sharp-component line,78,99.742857,,8.310992,431,282
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,47,whole absorber symbol trace; exclude separate sharp-component line,78,99.914286,,8.954424,443,270
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,48,whole absorber symbol trace; exclude separate sharp-component line,78,99.942857,,9.865952,460,268
+FE-MOESSBAUER_TRANSMISSION-LONG_POWDER-Long1998-fig1-78.json,49,whole absorber symbol trace; exclude separate sharp-component line,78,99.928571,,10.938338,480,269
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,1,lower absorbance,295,0.0,,7099.844358,98,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,2,lower absorbance,295,0.0,,7100.622568,100,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,3,lower absorbance,295,0.0,,7101.400778,102,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,4,lower absorbance,295,0.0,,7102.178988,104,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,5,lower absorbance,295,0.0,,7102.957198,106,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,6,lower absorbance,295,0.0,,7103.735409,108,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,7,lower absorbance,295,0.0,,7104.513619,110,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,8,lower absorbance,295,0.0,,7105.291829,112,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,9,lower absorbance,295,0.0,,7106.070039,114,430
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,10,lower absorbance,295,0.004246,,7106.848249,116,429
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,11,lower absorbance,295,0.008493,,7107.626459,118,428
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,12,lower absorbance,295,0.008493,,7108.404669,120,428
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,13,lower absorbance,295,0.016985,,7109.182879,122,426
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,14,lower absorbance,295,0.025478,,7109.961089,124,424
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,15,lower absorbance,295,0.038217,,7110.7393,126,421
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,16,lower absorbance,295,0.063694,,7111.51751,128,415
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,17,lower absorbance,295,0.118896,,7112.29572,130,402
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,18,lower absorbance,295,0.225053,,7113.07393,132,377
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,19,lower absorbance,295,0.335456,,7113.85214,134,351
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,20,lower absorbance,295,0.41189,,7114.63035,136,333
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,21,lower absorbance,295,0.458599,,7115.40856,138,322
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,22,lower absorbance,295,0.488323,,7116.18677,140,315
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,23,lower absorbance,295,0.5138,,7116.964981,142,309
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,24,lower absorbance,295,0.543524,,7117.743191,144,302
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,25,lower absorbance,295,0.577495,,7118.521401,146,294
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,26,lower absorbance,295,0.611465,,7119.299611,148,286
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,27,lower absorbance,295,0.653928,,7120.077821,150,276
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,28,lower absorbance,295,0.696391,,7120.856031,152,266
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,29,lower absorbance,295,0.7431,,7121.634241,154,255
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,30,lower absorbance,295,0.789809,,7122.412451,156,244
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,31,lower absorbance,295,0.832272,,7123.190661,158,234
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,32,lower absorbance,295,0.874735,,7123.968872,160,224
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,33,lower absorbance,295,0.917197,,7124.747082,162,214
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,34,lower absorbance,295,0.951168,,7125.525292,164,206
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,35,lower absorbance,295,0.985138,,7126.303502,166,198
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,36,lower absorbance,295,1.019108,,7127.081712,168,190
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,37,lower absorbance,295,1.044586,,7127.859922,170,184
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,38,lower absorbance,295,1.061571,,7128.638132,172,180
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,39,lower absorbance,295,1.07431,,7129.416342,174,177
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,40,lower absorbance,295,1.082803,,7130.194553,176,175
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,41,lower absorbance,295,1.087049,,7130.972763,178,174
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,42,lower absorbance,295,1.087049,,7131.750973,180,174
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,43,lower absorbance,295,1.082803,,7132.529183,182,175
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,44,lower absorbance,295,1.078556,,7133.307393,184,176
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,45,lower absorbance,295,1.070064,,7134.085603,186,178
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,46,lower absorbance,295,1.061571,,7134.863813,188,180
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,47,lower absorbance,295,1.053079,,7135.642023,190,182
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,48,lower absorbance,295,1.044586,,7136.420233,192,184
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,49,lower absorbance,295,1.044586,,7137.198444,194,184
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,50,lower absorbance,295,1.036093,,7137.976654,196,186
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,51,lower absorbance,295,1.036093,,7138.754864,198,186
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,52,lower absorbance,295,1.027601,,7139.533074,200,188
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,53,lower absorbance,295,1.027601,,7140.311284,202,188
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,54,lower absorbance,295,1.019108,,7141.089494,204,190
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,55,lower absorbance,295,1.019108,,7141.867704,206,190
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,56,lower absorbance,295,1.019108,,7142.645914,208,190
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,57,lower absorbance,295,1.010616,,7143.424125,210,192
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,58,lower absorbance,295,1.010616,,7144.202335,212,192
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,59,lower absorbance,295,1.006369,,7144.980545,214,193
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,60,lower absorbance,295,1.002123,,7145.758755,216,194
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,61,lower absorbance,295,1.002123,,7146.536965,218,194
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,62,lower absorbance,295,1.002123,,7147.315175,220,194
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,63,lower absorbance,295,1.002123,,7148.093385,222,194
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,64,lower absorbance,295,1.002123,,7148.871595,224,194
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,65,lower absorbance,295,1.002123,,7149.649805,226,194
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,66,lower absorbance,295,0.993631,,7150.428016,228,196
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,67,lower absorbance,295,0.993631,,7151.206226,230,196
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,68,lower absorbance,295,0.993631,,7151.984436,232,196
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,69,lower absorbance,295,0.993631,,7152.762646,234,196
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,70,lower absorbance,295,0.993631,,7153.540856,236,196
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,71,lower absorbance,295,0.993631,,7154.319066,238,196
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,72,lower absorbance,295,0.993631,,7155.097276,240,196
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,73,lower absorbance,295,0.985138,,7155.875486,242,198
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,74,lower absorbance,295,0.985138,,7156.653696,244,198
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,75,lower absorbance,295,0.985138,,7157.431907,246,198
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,76,lower absorbance,295,0.985138,,7158.210117,248,198
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,77,lower absorbance,295,0.985138,,7158.988327,250,198
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,78,lower absorbance,295,0.976645,,7159.766537,252,200
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,79,lower absorbance,295,0.976645,,7160.544747,254,200
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,80,lower absorbance,295,0.976645,,7161.322957,256,200
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,81,lower absorbance,295,0.968153,,7162.101167,258,202
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,82,lower absorbance,295,0.968153,,7162.879377,260,202
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,83,lower absorbance,295,0.968153,,7163.657588,262,202
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,84,lower absorbance,295,0.95966,,7164.435798,264,204
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,85,lower absorbance,295,0.95966,,7165.214008,266,204
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,86,lower absorbance,295,0.951168,,7165.992218,268,206
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,87,lower absorbance,295,0.951168,,7166.770428,270,206
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,88,lower absorbance,295,0.942675,,7167.548638,272,208
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,89,lower absorbance,295,0.942675,,7168.326848,274,208
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,90,lower absorbance,295,0.934183,,7169.105058,276,210
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,91,lower absorbance,295,0.934183,,7169.883268,278,210
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,92,lower absorbance,295,0.929936,,7170.661479,280,211
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,93,lower absorbance,295,0.92569,,7171.439689,282,212
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,94,lower absorbance,295,0.92569,,7172.217899,284,212
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,95,lower absorbance,295,0.92569,,7172.996109,286,212
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,96,lower absorbance,295,0.917197,,7173.774319,288,214
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,97,lower absorbance,295,0.917197,,7174.552529,290,214
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,98,lower absorbance,295,0.917197,,7175.330739,292,214
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,99,lower absorbance,295,0.917197,,7176.108949,294,214
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,100,lower absorbance,295,0.917197,,7176.88716,296,214
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,101,lower absorbance,295,0.912951,,7177.66537,298,215
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,102,lower absorbance,295,0.908705,,7178.44358,300,216
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,103,lower absorbance,295,0.908705,,7179.22179,302,216
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,104,lower absorbance,295,0.908705,,7180.0,304,216
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,105,lower absorbance,295,0.908705,,7180.77821,306,216
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,106,lower absorbance,295,0.908705,,7181.55642,308,216
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,107,lower absorbance,295,0.908705,,7182.33463,310,216
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,108,lower absorbance,295,0.904459,,7183.11284,312,217
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,109,lower absorbance,295,0.904459,,7183.891051,314,217
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,110,lower absorbance,295,0.900212,,7184.669261,316,218
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,111,lower absorbance,295,0.900212,,7185.447471,318,218
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,112,lower absorbance,295,0.900212,,7186.225681,320,218
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,113,lower absorbance,295,0.900212,,7187.003891,322,218
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,114,lower absorbance,295,0.900212,,7187.782101,324,218
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,115,lower absorbance,295,0.900212,,7188.560311,326,218
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,116,lower absorbance,295,0.900212,,7189.338521,328,218
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,117,lower absorbance,295,0.895966,,7190.116732,330,219
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,118,lower absorbance,295,0.89172,,7190.894942,332,220
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,119,lower absorbance,295,0.89172,,7191.673152,334,220
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,120,lower absorbance,295,0.89172,,7192.451362,336,220
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,121,lower absorbance,295,0.89172,,7193.229572,338,220
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,122,lower absorbance,295,0.89172,,7194.007782,340,220
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,123,lower absorbance,295,0.89172,,7194.785992,342,220
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,124,lower absorbance,295,0.887473,,7195.564202,344,221
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,125,lower absorbance,295,0.883227,,7196.342412,346,222
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,126,lower absorbance,295,0.883227,,7197.120623,348,222
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,127,lower absorbance,295,0.883227,,7197.898833,350,222
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,128,lower absorbance,295,0.878981,,7198.677043,352,223
+FE-XANES_ABSORBANCE-LIQUID-Long1998-fig2.json,129,lower absorbance,295,0.874735,,7199.455253,354,224
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,1,upper absorbance with display offset,295,0.505308,,7099.844358,98,311
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,2,upper absorbance with display offset,295,0.505308,,7100.622568,100,311
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,3,upper absorbance with display offset,295,0.501062,,7101.400778,102,312
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,4,upper absorbance with display offset,295,0.501062,,7102.178988,104,312
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,5,upper absorbance with display offset,295,0.501062,,7102.957198,106,312
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,6,upper absorbance with display offset,295,0.501062,,7103.735409,108,312
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,7,upper absorbance with display offset,295,0.501062,,7104.513619,110,312
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,8,upper absorbance with display offset,295,0.496815,,7105.291829,112,313
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,9,upper absorbance with display offset,295,0.492569,,7106.070039,114,314
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,10,upper absorbance with display offset,295,0.492569,,7106.848249,116,314
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,11,upper absorbance with display offset,295,0.492569,,7107.626459,118,314
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,12,upper absorbance with display offset,295,0.492569,,7108.404669,120,314
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,13,upper absorbance with display offset,295,0.501062,,7109.182879,122,312
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,14,upper absorbance with display offset,295,0.501062,,7109.961089,124,312
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,15,upper absorbance with display offset,295,0.509554,,7110.7393,126,310
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,16,upper absorbance with display offset,295,0.522293,,7111.51751,128,307
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,17,upper absorbance with display offset,295,0.564756,,7112.29572,130,297
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,18,upper absorbance with display offset,295,0.636943,,7113.07393,132,280
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,19,upper absorbance with display offset,295,0.713376,,7113.85214,134,262
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,20,upper absorbance with display offset,295,0.772824,,7114.63035,136,248
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,21,upper absorbance with display offset,295,0.819533,,7115.40856,138,237
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,22,upper absorbance with display offset,295,0.849257,,7116.18677,140,230
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,23,upper absorbance with display offset,295,0.874735,,7116.964981,142,224
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,24,upper absorbance with display offset,295,0.883227,,7117.743191,144,222
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,25,upper absorbance with display offset,295,0.900212,,7118.521401,146,218
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,26,upper absorbance with display offset,295,0.929936,,7119.299611,148,211
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,27,upper absorbance with display offset,295,0.976645,,7120.077821,150,200
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,28,upper absorbance with display offset,295,1.044586,,7120.856031,152,184
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,29,upper absorbance with display offset,295,1.121019,,7121.634241,154,166
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,30,upper absorbance with display offset,295,1.18896,,7122.412451,156,150
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,31,upper absorbance with display offset,295,1.248408,,7123.190661,158,136
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,32,upper absorbance with display offset,295,1.307856,,7123.968872,160,122
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,33,upper absorbance with display offset,295,1.358811,,7124.747082,162,110
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,34,upper absorbance with display offset,295,1.388535,,7125.525292,164,103
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,35,upper absorbance with display offset,295,1.418259,,7126.303502,166,96
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,36,upper absorbance with display offset,295,1.447983,,7127.081712,168,89
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,37,upper absorbance with display offset,295,1.473461,,7127.859922,170,83
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,38,upper absorbance with display offset,295,1.503185,,7128.638132,172,76
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,39,upper absorbance with display offset,295,1.537155,,7129.416342,174,68
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,40,upper absorbance with display offset,295,1.579618,,7130.194553,176,58
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,41,upper absorbance with display offset,295,1.622081,,7130.972763,178,48
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,42,upper absorbance with display offset,295,1.651805,,7131.750973,180,41
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,43,upper absorbance with display offset,295,1.66879,,7132.529183,182,37
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,44,upper absorbance with display offset,295,1.656051,,7133.307393,184,40
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,45,upper absorbance with display offset,295,1.630573,,7134.085603,186,46
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,46,upper absorbance with display offset,295,1.596603,,7134.863813,188,54
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,47,upper absorbance with display offset,295,1.55414,,7135.642023,190,64
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,48,upper absorbance with display offset,295,1.524416,,7136.420233,192,71
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,49,upper absorbance with display offset,295,1.503185,,7137.198444,194,76
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,50,upper absorbance with display offset,295,1.490446,,7137.976654,196,79
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,51,upper absorbance with display offset,295,1.4862,,7138.754864,198,80
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,52,upper absorbance with display offset,295,1.490446,,7139.533074,200,79
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,53,upper absorbance with display offset,295,1.498938,,7140.311284,202,77
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,54,upper absorbance with display offset,295,1.511677,,7141.089494,204,74
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,55,upper absorbance with display offset,295,1.52017,,7141.867704,206,72
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,56,upper absorbance with display offset,295,1.528662,,7142.645914,208,70
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,57,upper absorbance with display offset,295,1.528662,,7143.424125,210,70
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,58,upper absorbance with display offset,295,1.52017,,7144.202335,212,72
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,59,upper absorbance with display offset,295,1.515924,,7144.980545,214,73
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,60,upper absorbance with display offset,295,1.511677,,7145.758755,216,74
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,61,upper absorbance with display offset,295,1.507431,,7146.536965,218,75
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,62,upper absorbance with display offset,295,1.511677,,7147.315175,220,74
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,63,upper absorbance with display offset,295,1.515924,,7148.093385,222,73
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,64,upper absorbance with display offset,295,1.528662,,7148.871595,224,70
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,65,upper absorbance with display offset,295,1.545648,,7149.649805,226,66
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,66,upper absorbance with display offset,295,1.55414,,7150.428016,228,64
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,67,upper absorbance with display offset,295,1.566879,,7151.206226,230,61
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,68,upper absorbance with display offset,295,1.571125,,7151.984436,232,60
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,69,upper absorbance with display offset,295,1.579618,,7152.762646,234,58
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,70,upper absorbance with display offset,295,1.579618,,7153.540856,236,58
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,71,upper absorbance with display offset,295,1.579618,,7154.319066,238,58
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,72,upper absorbance with display offset,295,1.579618,,7155.097276,240,58
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,73,upper absorbance with display offset,295,1.579618,,7155.875486,242,58
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,74,upper absorbance with display offset,295,1.575372,,7156.653696,244,59
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,75,upper absorbance with display offset,295,1.571125,,7157.431907,246,60
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,76,upper absorbance with display offset,295,1.562633,,7158.210117,248,62
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,77,upper absorbance with display offset,295,1.562633,,7158.988327,250,62
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,78,upper absorbance with display offset,295,1.55414,,7159.766537,252,64
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,79,upper absorbance with display offset,295,1.55414,,7160.544747,254,64
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,80,upper absorbance with display offset,295,1.549894,,7161.322957,256,65
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,81,upper absorbance with display offset,295,1.545648,,7162.101167,258,66
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,82,upper absorbance with display offset,295,1.545648,,7162.879377,260,66
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,83,upper absorbance with display offset,295,1.537155,,7163.657588,262,68
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,84,upper absorbance with display offset,295,1.532909,,7164.435798,264,69
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,85,upper absorbance with display offset,295,1.528662,,7165.214008,266,70
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,86,upper absorbance with display offset,295,1.52017,,7165.992218,268,72
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,87,upper absorbance with display offset,295,1.515924,,7166.770428,270,73
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,88,upper absorbance with display offset,295,1.511677,,7167.548638,272,74
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,89,upper absorbance with display offset,295,1.503185,,7168.326848,274,76
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,90,upper absorbance with display offset,295,1.503185,,7169.105058,276,76
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,91,upper absorbance with display offset,295,1.498938,,7169.883268,278,77
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,92,upper absorbance with display offset,295,1.494692,,7170.661479,280,78
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,93,upper absorbance with display offset,295,1.4862,,7171.439689,282,80
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,94,upper absorbance with display offset,295,1.481953,,7172.217899,284,81
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,95,upper absorbance with display offset,295,1.477707,,7172.996109,286,82
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,96,upper absorbance with display offset,295,1.469214,,7173.774319,288,84
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,97,upper absorbance with display offset,295,1.456476,,7174.552529,290,87
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,98,upper absorbance with display offset,295,1.447983,,7175.330739,292,89
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,99,upper absorbance with display offset,295,1.435244,,7176.108949,294,92
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,100,upper absorbance with display offset,295,1.426752,,7176.88716,296,94
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,101,upper absorbance with display offset,295,1.409766,,7177.66537,298,98
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,102,upper absorbance with display offset,295,1.401274,,7178.44358,300,100
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,103,upper absorbance with display offset,295,1.388535,,7179.22179,302,103
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,104,upper absorbance with display offset,295,1.380042,,7180.0,304,105
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,105,upper absorbance with display offset,295,1.375796,,7180.77821,306,106
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,106,upper absorbance with display offset,295,1.367304,,7181.55642,308,108
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,107,upper absorbance with display offset,295,1.367304,,7182.33463,310,108
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,108,upper absorbance with display offset,295,1.358811,,7183.11284,312,110
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,109,upper absorbance with display offset,295,1.358811,,7183.891051,314,110
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,110,upper absorbance with display offset,295,1.358811,,7184.669261,316,110
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,111,upper absorbance with display offset,295,1.363057,,7185.447471,318,109
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,112,upper absorbance with display offset,295,1.367304,,7186.225681,320,108
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,113,upper absorbance with display offset,295,1.367304,,7187.003891,322,108
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,114,upper absorbance with display offset,295,1.375796,,7187.782101,324,106
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,115,upper absorbance with display offset,295,1.380042,,7188.560311,326,105
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,116,upper absorbance with display offset,295,1.388535,,7189.338521,328,103
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,117,upper absorbance with display offset,295,1.392781,,7190.116732,330,102
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,118,upper absorbance with display offset,295,1.401274,,7190.894942,332,100
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,119,upper absorbance with display offset,295,1.40552,,7191.673152,334,99
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,120,upper absorbance with display offset,295,1.414013,,7192.451362,336,97
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,121,upper absorbance with display offset,295,1.422505,,7193.229572,338,95
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,122,upper absorbance with display offset,295,1.426752,,7194.007782,340,94
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,123,upper absorbance with display offset,295,1.435244,,7194.785992,342,92
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,124,upper absorbance with display offset,295,1.435244,,7195.564202,344,92
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,125,upper absorbance with display offset,295,1.435244,,7196.342412,346,92
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,126,upper absorbance with display offset,295,1.430998,,7197.120623,348,93
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,127,upper absorbance with display offset,295,1.426752,,7197.898833,350,94
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,128,upper absorbance with display offset,295,1.418259,,7198.677043,352,96
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,129,upper absorbance with display offset,295,1.40552,,7199.455253,354,99
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,130,upper absorbance with display offset,295,1.397028,,7200.233463,356,101
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,131,upper absorbance with display offset,295,1.384289,,7201.011673,358,104
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,132,upper absorbance with display offset,295,1.37155,,7201.789883,360,107
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,133,upper absorbance with display offset,295,1.358811,,7202.568093,362,110
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,134,upper absorbance with display offset,295,1.346072,,7203.346304,364,113
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,135,upper absorbance with display offset,295,1.333333,,7204.124514,366,116
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,136,upper absorbance with display offset,295,1.316348,,7204.902724,368,120
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,137,upper absorbance with display offset,295,1.307856,,7205.680934,370,122
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,138,upper absorbance with display offset,295,1.295117,,7206.459144,372,125
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,139,upper absorbance with display offset,295,1.282378,,7207.237354,374,128
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,140,upper absorbance with display offset,295,1.273885,,7208.015564,376,130
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,141,upper absorbance with display offset,295,1.269639,,7208.793774,378,131
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,142,upper absorbance with display offset,295,1.265393,,7209.571984,380,132
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,143,upper absorbance with display offset,295,1.265393,,7210.350195,382,132
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,144,upper absorbance with display offset,295,1.273885,,7211.128405,384,130
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,145,upper absorbance with display offset,295,1.282378,,7211.906615,386,128
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,146,upper absorbance with display offset,295,1.299363,,7212.684825,388,124
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,147,upper absorbance with display offset,295,1.316348,,7213.463035,390,120
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,148,upper absorbance with display offset,295,1.333333,,7214.241245,392,116
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,149,upper absorbance with display offset,295,1.358811,,7215.019455,394,110
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,150,upper absorbance with display offset,295,1.380042,,7215.797665,396,105
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,151,upper absorbance with display offset,295,1.401274,,7216.575875,398,100
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,152,upper absorbance with display offset,295,1.426752,,7217.354086,400,94
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,153,upper absorbance with display offset,295,1.443737,,7218.132296,402,90
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,154,upper absorbance with display offset,295,1.460722,,7218.910506,404,86
+FE-XANES_ABSORBANCE-BCC_A2-Long1998-fig2.json,155,upper absorbance with display offset,295,1.473461,,7219.688716,406,83
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,1,"displayed derivative, alpha baseline at 0.20",295,0.197111,,7099.844358,115,186
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,2,"displayed derivative, alpha baseline at 0.20",295,0.197961,,7104.124514,126,185
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,3,"displayed derivative, alpha baseline at 0.20",295,0.201359,,7108.015564,136,181
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,4,"displayed derivative, alpha baseline at 0.20",295,0.219201,,7110.7393,143,160
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,5,"displayed derivative, alpha baseline at 0.20",295,0.343246,,7112.684825,148,14
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,6,"displayed derivative, alpha baseline at 0.20",295,0.262532,,7114.241245,152,109
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,7,"displayed derivative, alpha baseline at 0.20",295,0.211555,,7116.964981,159,169
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,8,"displayed derivative, alpha baseline at 0.20",295,0.287171,,7119.688716,166,80
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,9,"displayed derivative, alpha baseline at 0.20",295,0.303314,,7121.634241,171,61
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,10,"displayed derivative, alpha baseline at 0.20",295,0.260833,,7123.968872,177,111
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,11,"displayed derivative, alpha baseline at 0.20",295,0.230246,,7127.081712,185,147
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,12,"displayed derivative, alpha baseline at 0.20",295,0.260833,,7129.805447,192,111
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,13,"displayed derivative, alpha baseline at 0.20",295,0.224299,,7131.750973,197,154
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,14,"displayed derivative, alpha baseline at 0.20",295,0.146984,,7134.474708,204,245
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,15,"displayed derivative, alpha baseline at 0.20",295,0.195412,,7137.587549,212,188
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,16,"displayed derivative, alpha baseline at 0.20",295,0.214104,,7141.089494,221,166
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,17,"displayed derivative, alpha baseline at 0.20",295,0.189465,,7144.202335,229,195
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,18,"displayed derivative, alpha baseline at 0.20",295,0.219201,,7149.649805,243,160
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,19,"displayed derivative, alpha baseline at 0.20",295,0.192014,,7156.264591,260,192
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,20,"displayed derivative, alpha baseline at 0.20",295,0.193713,,7162.490272,276,190
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,21,"displayed derivative, alpha baseline at 0.20",295,0.192863,,7169.494163,294,191
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,22,"displayed derivative, alpha baseline at 0.20",295,0.184367,,7177.66537,315,201
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,23,"displayed derivative, alpha baseline at 0.20",295,0.198811,,7183.11284,329,184
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,24,"displayed derivative, alpha baseline at 0.20",295,0.209856,,7188.949416,344,171
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,25,"displayed derivative, alpha baseline at 0.20",295,0.210705,,7192.451362,353,170
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,26,"displayed derivative, alpha baseline at 0.20",295,0.188615,,7198.287938,368,196
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,27,"displayed derivative, alpha baseline at 0.20",295,0.182668,,7204.124514,383,203
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,28,"displayed derivative, alpha baseline at 0.20",295,0.197111,,7208.793774,395,186
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,29,"displayed derivative, alpha baseline at 0.20",295,0.225149,,7213.463035,407,153
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,30,"displayed derivative, alpha baseline at 0.20",295,0.230246,,7216.575875,415,147
+FE-XANES_DERIVATIVE-BCC_A2-Long1998-fig3.json,31,"displayed derivative, alpha baseline at 0.20",295,0.214953,,7219.299611,422,165
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,1,"displayed derivative, alpha baseline at 0.20",295,-0.002549,,7100.233463,116,421
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,2,"displayed derivative, alpha baseline at 0.20",295,0.0,,7104.902724,128,418
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,3,"displayed derivative, alpha baseline at 0.20",295,0.005098,,7108.793774,138,412
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,4,"displayed derivative, alpha baseline at 0.20",295,0.030586,,7111.128405,144,382
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,5,"displayed derivative, alpha baseline at 0.20",295,0.204758,,7112.684825,148,177
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,6,"displayed derivative, alpha baseline at 0.20",295,0.084962,,7114.241245,152,318
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,7,"displayed derivative, alpha baseline at 0.20",295,0.038233,,7116.964981,159,373
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,8,"displayed derivative, alpha baseline at 0.20",295,0.054376,,7119.688716,166,354
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,9,"displayed derivative, alpha baseline at 0.20",295,0.060323,,7122.412451,173,347
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,10,"displayed derivative, alpha baseline at 0.20",295,0.043331,,7125.136187,180,367
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,11,"displayed derivative, alpha baseline at 0.20",295,0.04503,,7127.081712,185,365
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,12,"displayed derivative, alpha baseline at 0.20",295,0.011045,,7129.805447,192,405
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,13,"displayed derivative, alpha baseline at 0.20",295,-0.011045,,7134.085603,203,431
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,14,"displayed derivative, alpha baseline at 0.20",295,-0.005947,,7138.754864,215,425
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,15,"displayed derivative, alpha baseline at 0.20",295,-0.002549,,7146.14786,234,421
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,16,"displayed derivative, alpha baseline at 0.20",295,0.001699,,7150.817121,246,416
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,17,"displayed derivative, alpha baseline at 0.20",295,-0.003398,,7159.377432,268,422
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,18,"displayed derivative, alpha baseline at 0.20",295,-0.005947,,7167.548638,289,425
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,19,"displayed derivative, alpha baseline at 0.20",295,-0.00085,,7176.108949,311,419
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,20,"displayed derivative, alpha baseline at 0.20",295,-0.002549,,7185.447471,335,421
+FE-XANES_DERIVATIVE-LIQUID-Long1998-fig3.json,21,"displayed derivative, alpha baseline at 0.20",295,-0.001699,,7195.953307,362,420
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,1,dotted alpha,295,-0.138493,,2.214286,90,290
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,2,dotted alpha,295,-0.0611,,2.642857,102,271
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,3,dotted alpha,295,0.171079,,3.0,112,214
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,4,dotted alpha,295,0.142566,,3.357143,122,221
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,5,dotted alpha,295,0.07332,,3.678571,131,238
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,6,dotted alpha,295,-0.240326,,4.035714,141,315
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,7,dotted alpha,295,0.162933,,4.464286,153,216
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,8,dotted alpha,295,-0.358452,,4.821429,163,344
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,9,dotted alpha,295,0.411405,,5.035714,169,155
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,10,dotted alpha,295,0.839104,,5.178571,173,50
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,11,dotted alpha,295,0.130346,,5.357143,178,224
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,12,dotted alpha,295,-0.501018,,5.642857,186,379
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,13,dotted alpha,295,-0.276986,,6.0,196,324
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,14,dotted alpha,295,-0.150713,,6.142857,200,293
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,15,dotted alpha,295,0.619145,,6.678571,215,104
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,16,dotted alpha,295,0.211813,,6.857143,220,204
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,17,dotted alpha,295,-0.289206,,7.035714,225,327
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,18,dotted alpha,295,-0.272912,,7.321429,233,323
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,19,dotted alpha,295,-0.350305,,7.642857,242,342
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,20,dotted alpha,295,0.321792,,7.892857,249,177
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,21,dotted alpha,295,0.639511,,8.071429,254,99
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,22,dotted alpha,295,0.114053,,8.25,259,228
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,23,dotted alpha,295,-0.370672,,8.428571,264,347
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,24,dotted alpha,295,-0.126273,,8.821429,275,287
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,25,dotted alpha,295,-0.183299,,9.035714,281,301
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,26,dotted alpha,295,0.338086,,9.428571,292,173
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,27,dotted alpha,295,0.179226,,9.642857,298,212
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,28,dotted alpha,295,-0.187373,,9.928571,306,302
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,29,dotted alpha,295,-0.09776,,10.142857,312,280
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,30,dotted alpha,295,0.057026,,10.607143,325,242
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,31,dotted alpha,295,0.207739,,10.892857,333,205
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,32,dotted alpha,295,-0.03666,,11.357143,346,265
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,33,dotted alpha,295,-0.07332,,11.892857,361,274
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,34,dotted alpha,295,0.09776,,12.285714,372,232
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,35,dotted alpha,295,-0.03666,,12.678571,383,265
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,36,dotted alpha,295,-0.0611,,13.178571,397,271
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,37,dotted alpha,295,0.032587,,13.857143,416,248
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,38,dotted alpha,295,-0.008147,,14.321429,429,258
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,39,dotted alpha,295,0.04888,,15.071429,450,244
+FE-EXAFS_K_CHI-BCC_A2-Long1998-fig4.json,40,dotted alpha,295,-0.0611,,15.607143,465,271
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,1,solid powder,295,0.020367,,2.035714,85,251
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,2,solid powder,295,-0.004073,,2.535714,99,257
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,3,solid powder,295,-0.008147,,2.75,105,258
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,4,solid powder,295,0.01222,,3.178571,117,253
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,5,solid powder,295,-0.057026,,3.642857,130,270
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,6,solid powder,295,-0.032587,,4.0,140,264
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,7,solid powder,295,0.044807,,4.428571,152,245
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,8,solid powder,295,0.03666,,4.857143,164,247
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,9,solid powder,295,0.004073,,5.214286,174,255
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,10,solid powder,295,-0.065173,,5.571429,184,272
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,11,solid powder,295,-0.040733,,5.821429,191,266
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,12,solid powder,295,0.052953,,6.214286,202,243
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,13,solid powder,295,0.044807,,6.535714,211,245
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,14,solid powder,295,-0.02444,,6.928571,222,262
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,15,solid powder,295,-0.008147,,7.392857,235,258
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,16,solid powder,295,0.028513,,7.928571,250,249
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,17,solid powder,295,-0.016293,,8.428571,264,260
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,18,solid powder,295,0.0,,9.035714,281,256
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,19,solid powder,295,0.020367,,9.357143,290,251
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,20,solid powder,295,-0.004073,,9.928571,306,257
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,21,solid powder,295,0.004073,,10.392857,319,255
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,22,solid powder,295,0.01222,,10.892857,333,253
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,23,solid powder,295,0.0,,11.535714,351,256
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,24,solid powder,295,0.01222,,12.178571,369,253
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,25,solid powder,295,0.004073,,12.714286,384,255
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,26,solid powder,295,0.004073,,13.321429,401,255
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,27,solid powder,295,0.0,,14.285714,428,256
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,28,solid powder,295,0.016293,,15.107143,451,252
+FE-EXAFS_K_CHI-LIQUID-Long1998-fig4.json,29,solid powder,295,-0.004073,,15.5,462,257
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,1,Fourier transform of Fig. 4; uncorrected coordinate,295,0.461741,,0.170213,52,529
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,2,Fourier transform of Fig. 4; uncorrected coordinate,295,2.638522,,0.567376,66,496
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,3,Fourier transform of Fig. 4; uncorrected coordinate,295,0.329815,,0.992908,81,531
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,4,Fourier transform of Fig. 4; uncorrected coordinate,295,1.385224,,1.475177,98,515
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,5,Fourier transform of Fig. 4; uncorrected coordinate,295,4.419525,,1.64539,104,469
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,6,Fourier transform of Fig. 4; uncorrected coordinate,295,10.55409,,1.787234,109,376
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,7,Fourier transform of Fig. 4; uncorrected coordinate,295,22.229551,,1.929078,114,199
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,8,Fourier transform of Fig. 4; uncorrected coordinate,295,28.627968,,2.070922,119,102
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,9,Fourier transform of Fig. 4; uncorrected coordinate,295,31.200528,,2.184397,123,63
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,10,Fourier transform of Fig. 4; uncorrected coordinate,295,28.298153,,2.297872,127,107
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,11,Fourier transform of Fig. 4; uncorrected coordinate,295,18.799472,,2.468085,133,251
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,12,Fourier transform of Fig. 4; uncorrected coordinate,295,9.366755,,2.638298,139,394
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,13,Fourier transform of Fig. 4; uncorrected coordinate,295,3.23219,,2.836879,146,487
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,14,Fourier transform of Fig. 4; uncorrected coordinate,295,1.846966,,3.205674,159,508
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,15,Fourier transform of Fig. 4; uncorrected coordinate,295,6.266491,,3.546099,171,441
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,16,Fourier transform of Fig. 4; uncorrected coordinate,295,3.825858,,3.829787,181,478
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,17,Fourier transform of Fig. 4; uncorrected coordinate,295,9.102902,,4.056738,189,398
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,18,Fourier transform of Fig. 4; uncorrected coordinate,295,15.435356,,4.255319,196,302
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,19,Fourier transform of Fig. 4; uncorrected coordinate,295,17.612137,,4.425532,202,269
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,20,Fourier transform of Fig. 4; uncorrected coordinate,295,15.30343,,4.595745,208,304
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,21,Fourier transform of Fig. 4; uncorrected coordinate,295,6.266491,,4.794326,215,441
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,22,Fourier transform of Fig. 4; uncorrected coordinate,295,1.71504,,5.021277,223,510
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,23,Fourier transform of Fig. 4; uncorrected coordinate,295,4.08971,,5.361702,235,474
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,24,Fourier transform of Fig. 4; uncorrected coordinate,295,0.329815,,5.815603,251,531
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,25,Fourier transform of Fig. 4; uncorrected coordinate,295,1.978892,,6.156028,263,506
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,26,Fourier transform of Fig. 4; uncorrected coordinate,295,0.923483,,6.468085,274,522
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,27,Fourier transform of Fig. 4; uncorrected coordinate,295,2.37467,,6.893617,289,500
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,28,Fourier transform of Fig. 4; uncorrected coordinate,295,0.329815,,7.347518,305,531
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,29,Fourier transform of Fig. 4; uncorrected coordinate,295,1.385224,,7.744681,319,515
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,30,Fourier transform of Fig. 4; uncorrected coordinate,295,3.496042,,8.141844,333,483
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,31,Fourier transform of Fig. 4; uncorrected coordinate,295,1.846966,,8.539007,347,508
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,32,Fourier transform of Fig. 4; uncorrected coordinate,295,0.263852,,8.765957,355,532
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,33,Fourier transform of Fig. 4; uncorrected coordinate,295,2.110818,,9.163121,369,504
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,34,Fourier transform of Fig. 4; uncorrected coordinate,295,0.659631,,9.702128,388,526
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,35,Fourier transform of Fig. 4; uncorrected coordinate,295,0.791557,,10.184397,405,524
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,36,Fourier transform of Fig. 4; uncorrected coordinate,295,0.329815,,10.609929,420,531
+FE-EXAFS_FT-BCC_A2-Long1998-fig5.json,37,Fourier transform of Fig. 4; uncorrected coordinate,295,0.659631,,10.978723,433,526
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,1,Fourier transform of Fig. 4; uncorrected coordinate,295,0.131926,,0.085106,49,534
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,2,Fourier transform of Fig. 4; uncorrected coordinate,295,0.593668,,0.510638,64,527
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,3,Fourier transform of Fig. 4; uncorrected coordinate,295,0.0,,0.93617,79,536
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,4,Fourier transform of Fig. 4; uncorrected coordinate,295,0.395778,,1.304965,92,530
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,5,Fourier transform of Fig. 4; uncorrected coordinate,295,0.85752,,1.617021,103,523
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,6,Fourier transform of Fig. 4; uncorrected coordinate,295,1.51715,,1.87234,112,513
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,7,Fourier transform of Fig. 4; uncorrected coordinate,295,1.978892,,2.070922,119,506
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,8,Fourier transform of Fig. 4; uncorrected coordinate,295,1.71504,,2.241135,125,510
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,9,Fourier transform of Fig. 4; uncorrected coordinate,295,0.197889,,2.553191,136,533
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,10,Fourier transform of Fig. 4; uncorrected coordinate,295,0.197889,,3.177305,158,533
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,11,Fourier transform of Fig. 4; uncorrected coordinate,295,0.065963,,3.77305,179,535
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,12,Fourier transform of Fig. 4; uncorrected coordinate,295,0.329815,,4.397163,201,531
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,13,Fourier transform of Fig. 4; uncorrected coordinate,295,0.0,,4.822695,216,536
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,14,Fourier transform of Fig. 4; uncorrected coordinate,295,0.131926,,5.503546,240,534
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,15,Fourier transform of Fig. 4; uncorrected coordinate,295,0.065963,,6.241135,266,535
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,16,Fourier transform of Fig. 4; uncorrected coordinate,295,0.197889,,6.978723,292,533
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,17,Fourier transform of Fig. 4; uncorrected coordinate,295,0.065963,,7.77305,320,535
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,18,Fourier transform of Fig. 4; uncorrected coordinate,295,0.197889,,8.453901,344,533
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,19,Fourier transform of Fig. 4; uncorrected coordinate,295,0.065963,,9.730496,389,535
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,20,Fourier transform of Fig. 4; uncorrected coordinate,295,0.197889,,10.58156,419,533
+FE-EXAFS_FT-LIQUID-Long1998-fig5.json,21,Fourier transform of Fig. 4; uncorrected coordinate,295,0.131926,,11.375887,447,534
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,1,"filtered spectrum; square/fit overlap, shape only",295,115.0,,3.28436,65,153
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,2,"filtered spectrum; square/fit overlap, shape only",295,54.0,,3.505529,72,214
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,3,"filtered spectrum; square/fit overlap, shape only",295,29.0,,3.726698,79,239
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,4,"filtered spectrum; square/fit overlap, shape only",295,53.0,,3.979463,87,215
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,5,"filtered spectrum; square/fit overlap, shape only",295,116.0,,4.232227,95,152
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,6,"filtered spectrum; square/fit overlap, shape only",295,201.0,,4.484992,103,67
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,7,"filtered spectrum; square/fit overlap, shape only",295,229.0,,4.737757,111,39
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,8,"filtered spectrum; square/fit overlap, shape only",295,195.0,,5.022117,120,73
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,9,"filtered spectrum; square/fit overlap, shape only",295,90.0,,5.306477,129,178
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,10,"filtered spectrum; square/fit overlap, shape only",295,42.0,,5.559242,137,226
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,11,"filtered spectrum; square/fit overlap, shape only",295,88.0,,5.843602,146,180
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,12,"filtered spectrum; square/fit overlap, shape only",295,164.0,,6.096367,154,104
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,13,"filtered spectrum; square/fit overlap, shape only",295,204.0,,6.349131,162,64
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,14,"filtered spectrum; square/fit overlap, shape only",295,170.0,,6.633491,171,98
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,15,"filtered spectrum; square/fit overlap, shape only",295,100.0,,6.917852,180,168
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,16,"filtered spectrum; square/fit overlap, shape only",295,80.0,,7.139021,187,188
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,17,"filtered spectrum; square/fit overlap, shape only",295,129.0,,7.486572,198,139
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,18,"filtered spectrum; square/fit overlap, shape only",295,170.0,,7.897314,211,98
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,19,"filtered spectrum; square/fit overlap, shape only",295,141.0,,8.244866,222,127
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,20,"filtered spectrum; square/fit overlap, shape only",295,109.0,,8.655608,235,159
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,21,"filtered spectrum; square/fit overlap, shape only",295,132.0,,9.066351,248,136
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,22,"filtered spectrum; square/fit overlap, shape only",295,150.0,,9.413902,259,118
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,23,"filtered spectrum; square/fit overlap, shape only",295,123.0,,10.077409,280,145
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,24,"filtered spectrum; square/fit overlap, shape only",295,141.0,,10.835703,304,127
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,25,"filtered spectrum; square/fit overlap, shape only",295,127.0,,11.49921,325,141
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,26,"filtered spectrum; square/fit overlap, shape only",295,138.0,,12.320695,351,130
+FE-EXAFS_BACK_TRANSFORM-LIQUID-Long1998-fig6a.json,27,"filtered spectrum; square/fit overlap, shape only",295,130.0,,12.984202,372,138
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,1,"filtered transform markers, overlapping fit",295,0.065728,,0.072115,59,613
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,2,"filtered transform markers, overlapping fit",295,0.056338,,0.480769,76,614
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,3,"filtered transform markers, overlapping fit",295,0.065728,,0.817308,90,613
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,4,"filtered transform markers, overlapping fit",295,0.093897,,1.033654,99,610
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,5,"filtered transform markers, overlapping fit",295,0.103286,,1.201923,106,609
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,6,"filtered transform markers, overlapping fit",295,0.150235,,1.298077,110,604
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,7,"filtered transform markers, overlapping fit",295,0.300469,,1.370192,113,588
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,8,"filtered transform markers, overlapping fit",295,0.525822,,1.442308,116,564
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,9,"filtered transform markers, overlapping fit",295,0.760563,,1.538462,120,539
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,10,"filtered transform markers, overlapping fit",295,0.938967,,1.610577,123,520
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,11,"filtered transform markers, overlapping fit",295,1.107981,,1.682692,126,502
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,12,"filtered transform markers, overlapping fit",295,1.314554,,1.778846,130,480
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,13,"filtered transform markers, overlapping fit",295,1.859155,,1.923077,136,422
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,14,"filtered transform markers, overlapping fit",295,2.065728,,2.043269,141,400
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,15,"filtered transform markers, overlapping fit",295,2.00939,,2.139423,145,406
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,16,"filtered transform markers, overlapping fit",295,1.737089,,2.235577,149,435
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,17,"filtered transform markers, overlapping fit",295,1.333333,,2.307692,152,478
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,18,"filtered transform markers, overlapping fit",295,0.938967,,2.379808,155,520
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,19,"filtered transform markers, overlapping fit",295,0.57277,,2.451923,158,559
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,20,"filtered transform markers, overlapping fit",295,0.29108,,2.524038,161,589
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,21,"filtered transform markers, overlapping fit",295,0.131455,,2.620192,165,606
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,22,"filtered transform markers, overlapping fit",295,0.112676,,2.764423,171,608
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,23,"filtered transform markers, overlapping fit",295,0.046948,,2.956731,179,615
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,24,"filtered transform markers, overlapping fit",295,0.037559,,3.197115,189,616
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,25,"filtered transform markers, overlapping fit",295,0.00939,,3.701923,210,619
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,26,"filtered transform markers, overlapping fit",295,0.018779,,4.471154,242,618
+FE-EXAFS_FILTERED_FT-LIQUID-Long1998-fig6b.json,27,"filtered transform markers, overlapping fit",295,0.0,,5.384615,280,620
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,1,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,1.0,,2.216216,136,967
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,2,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,11.0,,2.291291,141,957
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,3,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,39.0,,2.366366,146,929
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,4,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,69.0,,2.456456,152,899
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,5,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,74.0,,2.501502,155,894
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,6,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,71.0,,2.576577,160,897
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,7,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,56.0,,2.696697,168,912
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,8,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,41.0,,2.876877,180,927
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,9,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,29.0,,3.072072,193,939
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,10,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,17.0,,3.327327,210,951
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,11,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,11.0,,3.567568,226,957
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,12,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,6.0,,3.897898,248,962
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,13,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,4.0,,4.153153,265,964
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,14,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,2.0,,4.543544,291,966
+FE-RADIAL_DISTRIBUTION-LIQUID-Long1998-fig6c.json,15,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,1.0,,5.129129,330,967
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,1,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,65.0,,2.366366,146,903
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,2,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,167.0,,2.411411,149,801
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,3,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,240.0,,2.486486,154,728
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,4,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,129.0,,2.561562,159,839
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,5,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,10.0,,2.636637,164,958
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,6,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,34.0,,2.711712,169,934
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,7,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,108.0,,2.801802,175,860
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,8,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,135.0,,2.876877,180,833
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,9,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,98.0,,2.951952,185,870
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,10,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,17.0,,3.042042,191,951
+FE-RADIAL_DISTRIBUTION-BCC_A2-Long1998-fig6c.json,11,"model only; shell areas 10 and 14, unlabeled vertical ticks",295,1.0,,3.147147,198,967

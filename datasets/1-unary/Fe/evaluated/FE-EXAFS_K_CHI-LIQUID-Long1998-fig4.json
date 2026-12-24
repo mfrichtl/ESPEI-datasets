@@ -1,0 +1,283 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EXAFS_K_CHI",
+  "units": "k chi(k), k in Å^-1",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.020367
+      ],
+      [
+        -0.004073
+      ],
+      [
+        -0.008147
+      ],
+      [
+        0.01222
+      ],
+      [
+        -0.057026
+      ],
+      [
+        -0.032587
+      ],
+      [
+        0.044807
+      ],
+      [
+        0.03666
+      ],
+      [
+        0.004073
+      ],
+      [
+        -0.065173
+      ],
+      [
+        -0.040733
+      ],
+      [
+        0.052953
+      ],
+      [
+        0.044807
+      ],
+      [
+        -0.02444
+      ],
+      [
+        -0.008147
+      ],
+      [
+        0.028513
+      ],
+      [
+        -0.016293
+      ],
+      [
+        0.0
+      ],
+      [
+        0.020367
+      ],
+      [
+        -0.004073
+      ],
+      [
+        0.004073
+      ],
+      [
+        0.01222
+      ],
+      [
+        0.0
+      ],
+      [
+        0.01222
+      ],
+      [
+        0.004073
+      ],
+      [
+        0.004073
+      ],
+      [
+        0.0
+      ],
+      [
+        0.016293
+      ],
+      [
+        -0.004073
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig4, p. 10720 (PDF 5)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of solid powder. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder",
+      "solid powder"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "Å^-1",
+    "axis_values": [
+      2.035714,
+      2.535714,
+      2.75,
+      3.178571,
+      3.642857,
+      4.0,
+      4.428571,
+      4.857143,
+      5.214286,
+      5.571429,
+      5.821429,
+      6.214286,
+      6.535714,
+      6.928571,
+      7.392857,
+      7.928571,
+      8.428571,
+      9.035714,
+      9.357143,
+      9.928571,
+      10.392857,
+      10.892857,
+      11.535714,
+      12.178571,
+      12.714286,
+      13.321429,
+      14.285714,
+      15.107143,
+      15.5
+    ],
+    "calibration": [
+      84,
+      28,
+      2,
+      256,
+      245.5,
+      0
+    ]
+  }
+}

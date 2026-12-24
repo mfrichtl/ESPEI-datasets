@@ -573,3 +573,29 @@
 - [ ] Weiss & Tauer, Phys. Rev. 102 (1956), 1490–1495; secondary unpublished neutron results and γ extrapolation — [Kohlhaas (1965)](../Kohlhaas1965.md) [31]. See [Fe-Mn](Fe-Mn.md).
 - [ ] [Abrahams et al. (1962)](https://doi.org/10.1103/PhysRev.127.2052); primary neutron γ precipitates, verify size and 8 K assignment — [Kohlhaas (1965)](../Kohlhaas1965.md) [32]. See [Cu-Fe](Cu-Fe.md).
 - [ ] Gonser et al., J. Appl. Phys. 34 (1963), 2373–2378; verify Mössbauer fields, precipitate anneals and steel °C vs K — [Kohlhaas (1965)](../Kohlhaas1965.md) [34]. See [Cu-Fe](Cu-Fe.md), [Cr-Fe-Ni](Cr-Fe-Ni.md).
+
+- [x] [Long et al. (1998)](../Long1998-Fe.md) — disabled powder Mössbauer, XANES and EXAFS spectra and reductions. Fe–O shell tentative; no bulk volume or Cp determination.
+- [ ] [Egami (1984)](https://doi.org/10.1088/0034-4885/47/12/002) — [Long et al. (1998)](../Long1998-Fe.md) [1]; review of magnetic glasses; trace pure-metal critical quench-rate basis.
+- [ ] [Chandesris et al. (1990)](https://doi.org/10.1088/0031-8949/1990/t31/033) — [Long et al. (1998)](../Long1998-Fe.md) [2]; primary metastable film EXAFS, 20 K vs annealing; verify Fe coordination and Co reference, not bulk powders. See [Co](Co.md).
+- [ ] [Suslick et al. (1996)](https://doi.org/10.1021/cm960056l) — [Long et al. (1998)](../Long1998-Fe.md) [5]; preparation guide and TEM particle sizes; check reuse with [8].
+- [ ] [Grinstaff et al. (1992)](https://doi.org/10.1016/0041-624x(92)90068-w) — [Long et al. (1998)](../Long1998-Fe.md) [6]; primary preparation conditions and phase verification; resolve overlap with [8,10].
+- [ ] [Suslick et al. (1991)](https://doi.org/10.1038/353414a0) — [Long et al. (1998)](../Long1998-Fe.md) [8]; primary DSC and assays, verify whether Fig. 2 supports integration; distinguish Chen–Sundman private communication.
+- [ ] [Bellissent et al. (1995)](https://doi.org/10.1088/0031-8949/1995/t57/012) — [Long et al. (1998)](../Long1998-Fe.md) [9]; primary neutron powder structure; check 6.03 g/cm³ basis, hydrogen and oxide subtraction, Fe overlap with [11]. See [Co](Co.md), [Co-Fe](Co-Fe.md).
+- [ ] [Grinstaff et al. (1993)](https://doi.org/10.1103/PhysRevB.48.269) — [Long et al. (1998)](../Long1998-Fe.md) [10]; primary magnetization, saturation, Bloch slope and Curie bound; distinguish crystallization and test claimed coordination.
+- [ ] [Bellissent et al. (1993)](https://doi.org/10.1103/PhysRevB.48.15797) — [Long et al. (1998)](../Long1998-Fe.md) [11]; primary neutron magnetic moment, coordination and oxide shoulder; check powder overlap with [9].
+- [ ] [Rozenfeld et al. (1994)](https://doi.org/10.1021/la00023a001) — [Long et al. (1998)](../Long1998-Fe.md) [14]; primary surface treatment; test coating vs intrinsic oxidation and crystallization.
+- [ ] [Cao et al. (1995)](https://doi.org/10.1557/jmr.1995.2952) — [Long et al. (1998)](../Long1998-Fe.md) [15]; primary size control; inspect crystallization and comparison to [8].
+- [ ] Pankhurst, Mössbauer Spectroscopy Applied to Magnetism and Materials Science 2 (1996), p. 59 — [Long et al. (1998)](../Long1998-Fe.md) [16]; secondary guide to amorphous magnetic systems.
+- [ ] [Eibschütz et al. (1983)](https://doi.org/10.1103/PhysRevB.28.425) — [Long et al. (1998)](../Long1998-Fe.md) [17]; primary glass spectra; verify Voigt analysis conventions used for powder Fe. See [B-Fe](B-Fe.md), [Fe-P](Fe-P.md).
+- [ ] [Liebs et al. (1996)](https://doi.org/10.1103/PhysRevB.53.14012) — [Long et al. (1998)](../Long1998-Fe.md) [23]; calculated spin states and volume dependence; verify temperature interpretation before comparison.
+- [ ] [Ernst et al. (1984)](https://doi.org/10.1021/ja00318a017) — [Long et al. (1998)](../Long1998-Fe.md) [24]; method for recoil mass and Mössbauer temperature; verify two-point approximation, not Fe calorimetry.
+- [ ] Kolk, Dynamic Properties of Solids 5 (1984), p. 5 — [Long et al. (1998)](../Long1998-Fe.md) [25]; secondary guide to 65 g/mol recoil mass of alpha Fe.
+- [ ] Campbell & Gleiter, Mössbauer Spectroscopy Applied to Magnetism and Materials Science 1 (1993), p. 241 — [Long et al. (1998)](../Long1998-Fe.md) [26]; secondary 345 vs 467 K comparison; trace bulk and nanostructured measurements.
+- [ ] [Herr et al. (1987)](https://doi.org/10.1063/1.98177) — [Long et al. (1998)](../Long1998-Fe.md) [27]; primary nanocrystalline spectra; check assignment of sharp sextet and overlap with [26].
+- [ ] [Grunes (1983)](https://doi.org/10.1103/PhysRevB.27.2111) — [Long et al. (1998)](../Long1998-Fe.md) [29]; primary reference spectra; distinguish oxide and metallic K edges. See [Fe-O](Fe-O.md).
+- [ ] [Di Cicco et al. (1994)](https://doi.org/10.1103/PhysRevB.50.12386) — [Long et al. (1998)](../Long1998-Fe.md) [30]; primary nanocrystalline absorption, distinguish boundary from bulk alpha signal.
+- [ ] [Müller et al. (1982)](https://doi.org/10.1016/0038-1098(82)90154-5) — [Long et al. (1998)](../Long1998-Fe.md) [31]; calculated K-edge structure; check comparison to alpha foil, not electronic Cp.
+- [ ] [Tyson et al. (1992)](https://doi.org/10.1103/PhysRevB.46.5997) — [Long et al. (1998)](../Long1998-Fe.md) [32]; method guide for multiple scattering, verify scope before assuming Fe reference data.
+- [ ] [Yang et al. (1996)](https://doi.org/10.1103/PhysRevB.54.3169) — [Long et al. (1998)](../Long1998-Fe.md) [33]; EXAFS analysis method and alpha-Fe shell resolution.
+- [ ] Prouzet, Michalowicz & Allali, J. Phys. IV 7 (1997), C2-261 — [Long et al. (1998)](../Long1998-Fe.md) [35]; method source; resolve missing shift/normalization in printed radial distribution.
+- [ ] [Bhadeshia (2024)](https://doi.org/10.1007/s10853-024-09864-2) — amorphous Fe reference search before Long; secondary review of powders vs films, trace crystallization and magnetic estimates to original sources.

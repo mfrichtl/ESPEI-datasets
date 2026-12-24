@@ -1,0 +1,371 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "EXAFS_K_CHI",
+  "units": "k chi(k), k in Å^-1",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.138493
+      ],
+      [
+        -0.0611
+      ],
+      [
+        0.171079
+      ],
+      [
+        0.142566
+      ],
+      [
+        0.07332
+      ],
+      [
+        -0.240326
+      ],
+      [
+        0.162933
+      ],
+      [
+        -0.358452
+      ],
+      [
+        0.411405
+      ],
+      [
+        0.839104
+      ],
+      [
+        0.130346
+      ],
+      [
+        -0.501018
+      ],
+      [
+        -0.276986
+      ],
+      [
+        -0.150713
+      ],
+      [
+        0.619145
+      ],
+      [
+        0.211813
+      ],
+      [
+        -0.289206
+      ],
+      [
+        -0.272912
+      ],
+      [
+        -0.350305
+      ],
+      [
+        0.321792
+      ],
+      [
+        0.639511
+      ],
+      [
+        0.114053
+      ],
+      [
+        -0.370672
+      ],
+      [
+        -0.126273
+      ],
+      [
+        -0.183299
+      ],
+      [
+        0.338086
+      ],
+      [
+        0.179226
+      ],
+      [
+        -0.187373
+      ],
+      [
+        -0.09776
+      ],
+      [
+        0.057026
+      ],
+      [
+        0.207739
+      ],
+      [
+        -0.03666
+      ],
+      [
+        -0.07332
+      ],
+      [
+        0.09776
+      ],
+      [
+        -0.03666
+      ],
+      [
+        -0.0611
+      ],
+      [
+        0.032587
+      ],
+      [
+        -0.008147
+      ],
+      [
+        0.04888
+      ],
+      [
+        -0.0611
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig4, p. 10720 (PDF 5)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of dotted alpha. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "alpha-Fe reference",
+    "series": [
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha",
+      "dotted alpha"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "Å^-1",
+    "axis_values": [
+      2.214286,
+      2.642857,
+      3.0,
+      3.357143,
+      3.678571,
+      4.035714,
+      4.464286,
+      4.821429,
+      5.035714,
+      5.178571,
+      5.357143,
+      5.642857,
+      6.0,
+      6.142857,
+      6.678571,
+      6.857143,
+      7.035714,
+      7.321429,
+      7.642857,
+      7.892857,
+      8.071429,
+      8.25,
+      8.428571,
+      8.821429,
+      9.035714,
+      9.428571,
+      9.642857,
+      9.928571,
+      10.142857,
+      10.607143,
+      10.892857,
+      11.357143,
+      11.892857,
+      12.285714,
+      12.678571,
+      13.178571,
+      13.857143,
+      14.321429,
+      15.071429,
+      15.607143
+    ],
+    "calibration": [
+      84,
+      28,
+      2,
+      256,
+      245.5,
+      0
+    ]
+  }
+}

@@ -37,3 +37,5 @@
 
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Fig. 12 rich arm only, recover crossing from [40–41]. See [Fe](Fe.md).
 - [ ] Peschard, Rev. Métallurg. 22 (1925), 490–514, 581–609, 663–685; recover Fe-rich intercept assignments for Fig. 12 — [Kohlhaas (1965)](../Kohlhaas1965.md) [40]. See [Co-Fe](Co-Fe.md).
+
+- [ ] [Shafi et al. (1997)](https://doi.org/10.1063/1.365250) — [Long et al. (1998)](../Long1998-Fe.md) [13]; primary amorphous Fe–Ni preparation; verify composition, magnetic and thermal coverage.

@@ -183,3 +183,5 @@
 - [ ] Fallot, J. Phys. Radium 5 (1944), 153–163 as printed; verify year, primary χ and Fig. 4/6 replots — [Kohlhaas (1965)](../Kohlhaas1965.md) [12]. See [Fe](Fe.md).
 - [ ] Wachtel, Übelacker & Urbain, Mém. Rev. Métallurgie 61 (1964), 515–524; check primary branches for reuse in Urbain 1967 — [Kohlhaas (1965)](../Kohlhaas1965.md) [21]. See [Fe](Fe.md), [Co](Co.md).
 - [ ] Geissler & Kohlhaas, Z. angew. Phys. 18 (1965), 458–461; primary near-Curie hysteresis and [24] apparatus — [Kohlhaas (1965)](../Kohlhaas1965.md) [25]. See [Fe](Fe.md).
+
+- [ ] [Koltypin et al. (1996)](https://doi.org/10.1016/0022-3093(96)00184-6) — [Long et al. (1998)](../Long1998-Fe.md) [12]; primary amorphous Ni preparation; inspect crystallization and purity.

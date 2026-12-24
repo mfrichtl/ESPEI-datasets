@@ -1,0 +1,171 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "RADIAL_DISTRIBUTION",
+  "units": "pixel height above bottom frame (unscaled)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.0
+      ],
+      [
+        11.0
+      ],
+      [
+        39.0
+      ],
+      [
+        69.0
+      ],
+      [
+        74.0
+      ],
+      [
+        71.0
+      ],
+      [
+        56.0
+      ],
+      [
+        41.0
+      ],
+      [
+        29.0
+      ],
+      [
+        17.0
+      ],
+      [
+        11.0
+      ],
+      [
+        6.0
+      ],
+      [
+        4.0
+      ],
+      [
+        2.0
+      ],
+      [
+        1.0
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig6c, p. 10721 (PDF 6)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of model only; shell areas 10 and 14, unlabeled vertical ticks. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks",
+      "model only; shell areas 10 and 14, unlabeled vertical ticks"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "Å",
+    "axis_values": [
+      2.216216,
+      2.291291,
+      2.366366,
+      2.456456,
+      2.501502,
+      2.576577,
+      2.696697,
+      2.876877,
+      3.072072,
+      3.327327,
+      3.567568,
+      3.897898,
+      4.153153,
+      4.543544,
+      5.129129
+    ],
+    "calibration": [
+      55,
+      66.6,
+      1,
+      968,
+      1,
+      0
+    ]
+  }
+}

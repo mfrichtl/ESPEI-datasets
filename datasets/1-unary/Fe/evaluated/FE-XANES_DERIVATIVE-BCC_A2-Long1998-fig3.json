@@ -1,0 +1,299 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "XANES_DERIVATIVE",
+  "units": "eV^-1 as plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.197111
+      ],
+      [
+        0.197961
+      ],
+      [
+        0.201359
+      ],
+      [
+        0.219201
+      ],
+      [
+        0.343246
+      ],
+      [
+        0.262532
+      ],
+      [
+        0.211555
+      ],
+      [
+        0.287171
+      ],
+      [
+        0.303314
+      ],
+      [
+        0.260833
+      ],
+      [
+        0.230246
+      ],
+      [
+        0.260833
+      ],
+      [
+        0.224299
+      ],
+      [
+        0.146984
+      ],
+      [
+        0.195412
+      ],
+      [
+        0.214104
+      ],
+      [
+        0.189465
+      ],
+      [
+        0.219201
+      ],
+      [
+        0.192014
+      ],
+      [
+        0.193713
+      ],
+      [
+        0.192863
+      ],
+      [
+        0.184367
+      ],
+      [
+        0.198811
+      ],
+      [
+        0.209856
+      ],
+      [
+        0.210705
+      ],
+      [
+        0.188615
+      ],
+      [
+        0.182668
+      ],
+      [
+        0.197111
+      ],
+      [
+        0.225149
+      ],
+      [
+        0.230246
+      ],
+      [
+        0.214953
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig3, p. 10719 (PDF 4)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of displayed derivative, alpha baseline at 0.20. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "alpha-Fe reference",
+    "series": [
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "eV",
+    "axis_values": [
+      7099.844358,
+      7104.124514,
+      7108.015564,
+      7110.7393,
+      7112.684825,
+      7114.241245,
+      7116.964981,
+      7119.688716,
+      7121.634241,
+      7123.968872,
+      7127.081712,
+      7129.805447,
+      7131.750973,
+      7134.474708,
+      7137.587549,
+      7141.089494,
+      7144.202335,
+      7149.649805,
+      7156.264591,
+      7162.490272,
+      7169.494163,
+      7177.66537,
+      7183.11284,
+      7188.949416,
+      7192.451362,
+      7198.287938,
+      7204.124514,
+      7208.793774,
+      7213.463035,
+      7216.575875,
+      7219.299611
+    ],
+    "calibration": [
+      64,
+      2.57,
+      7080,
+      418,
+      1177,
+      0
+    ]
+  }
+}

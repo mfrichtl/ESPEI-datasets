@@ -1,0 +1,219 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "XANES_DERIVATIVE",
+  "units": "eV^-1 as plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.002549
+      ],
+      [
+        0.0
+      ],
+      [
+        0.005098
+      ],
+      [
+        0.030586
+      ],
+      [
+        0.204758
+      ],
+      [
+        0.084962
+      ],
+      [
+        0.038233
+      ],
+      [
+        0.054376
+      ],
+      [
+        0.060323
+      ],
+      [
+        0.043331
+      ],
+      [
+        0.04503
+      ],
+      [
+        0.011045
+      ],
+      [
+        -0.011045
+      ],
+      [
+        -0.005947
+      ],
+      [
+        -0.002549
+      ],
+      [
+        0.001699
+      ],
+      [
+        -0.003398
+      ],
+      [
+        -0.005947
+      ],
+      [
+        -0.00085
+      ],
+      [
+        -0.002549
+      ],
+      [
+        -0.001699
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig3, p. 10719 (PDF 4)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of displayed derivative, alpha baseline at 0.20. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "Amorphous solid Fe; LIQUID denotes amorphous reference only, not equilibrium melt.",
+    "series": [
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20",
+      "displayed derivative, alpha baseline at 0.20"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "eV",
+    "axis_values": [
+      7100.233463,
+      7104.902724,
+      7108.793774,
+      7111.128405,
+      7112.684825,
+      7114.241245,
+      7116.964981,
+      7119.688716,
+      7122.412451,
+      7125.136187,
+      7127.081712,
+      7129.805447,
+      7134.085603,
+      7138.754864,
+      7146.14786,
+      7150.817121,
+      7159.377432,
+      7167.548638,
+      7176.108949,
+      7185.447471,
+      7195.953307
+    ],
+    "calibration": [
+      64,
+      2.57,
+      7080,
+      418,
+      1177,
+      0
+    ]
+  }
+}

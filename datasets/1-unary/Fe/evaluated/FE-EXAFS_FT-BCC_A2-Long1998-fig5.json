@@ -1,0 +1,347 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "EXAFS_FT",
+  "units": "amplitude as plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.461741
+      ],
+      [
+        2.638522
+      ],
+      [
+        0.329815
+      ],
+      [
+        1.385224
+      ],
+      [
+        4.419525
+      ],
+      [
+        10.55409
+      ],
+      [
+        22.229551
+      ],
+      [
+        28.627968
+      ],
+      [
+        31.200528
+      ],
+      [
+        28.298153
+      ],
+      [
+        18.799472
+      ],
+      [
+        9.366755
+      ],
+      [
+        3.23219
+      ],
+      [
+        1.846966
+      ],
+      [
+        6.266491
+      ],
+      [
+        3.825858
+      ],
+      [
+        9.102902
+      ],
+      [
+        15.435356
+      ],
+      [
+        17.612137
+      ],
+      [
+        15.30343
+      ],
+      [
+        6.266491
+      ],
+      [
+        1.71504
+      ],
+      [
+        4.08971
+      ],
+      [
+        0.329815
+      ],
+      [
+        1.978892
+      ],
+      [
+        0.923483
+      ],
+      [
+        2.37467
+      ],
+      [
+        0.329815
+      ],
+      [
+        1.385224
+      ],
+      [
+        3.496042
+      ],
+      [
+        1.846966
+      ],
+      [
+        0.263852
+      ],
+      [
+        2.110818
+      ],
+      [
+        0.659631
+      ],
+      [
+        0.791557
+      ],
+      [
+        0.329815
+      ],
+      [
+        0.659631
+      ]
+    ]
+  ],
+  "reference": "Long et al. (1998), fig5, p. 10720 (PDF 5)",
+  "bibtex": "Long1998Fe",
+  "comments": "Graphical samples of Fourier transform of Fig. 4; uncorrected coordinate. Unsupported. Linked within experiment; not independent of reported fits or transforms. See audit for offsets and extraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.57.10716",
+    "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",
+    "audit": "source-data/Long1998-Fe.md",
+    "raw": "source-data/Long1998-Fe.csv",
+    "pressure": "101325 Pa nominal index only, no reported sample pressure.",
+    "state": "alpha-Fe reference",
+    "series": [
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate",
+      "Fourier transform of Fig. 4; uncorrected coordinate"
+    ],
+    "temperature_K": [
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295,
+      295
+    ],
+    "reported_errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "axis_units": "Å",
+    "axis_values": [
+      0.170213,
+      0.567376,
+      0.992908,
+      1.475177,
+      1.64539,
+      1.787234,
+      1.929078,
+      2.070922,
+      2.184397,
+      2.297872,
+      2.468085,
+      2.638298,
+      2.836879,
+      3.205674,
+      3.546099,
+      3.829787,
+      4.056738,
+      4.255319,
+      4.425532,
+      4.595745,
+      4.794326,
+      5.021277,
+      5.361702,
+      5.815603,
+      6.156028,
+      6.468085,
+      6.893617,
+      7.347518,
+      7.744681,
+      8.141844,
+      8.539007,
+      8.765957,
+      9.163121,
+      9.702128,
+      10.184397,
+      10.609929,
+      10.978723
+    ],
+    "calibration": [
+      46,
+      35.25,
+      0,
+      536,
+      15.16,
+      0
+    ]
+  }
+}
