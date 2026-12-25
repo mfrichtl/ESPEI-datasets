@@ -31,7 +31,7 @@
   ],
   "reference": "Lorenz & Hafner (1995), p. 209 (PDF 1), ref7",
   "bibtex": "Lorenz1995Glass30",
-  "comments": "Secondary Saito. Printed >7.5 at.% Fe suspect; second more Zr-rich. Mictomagnetism at 7.5–11 at.% Zr. No exact composition.",
+  "comments": "Secondary only. Preserve printed >7.5 at.% Fe and 7.5–11 at.% Zr discussion. Saito actually tested 7.6–10.5 at.% Zr; see source-data/Saito1986-Fe-Zr.md. No exact composition for this summary.",
   "source": {
     "doi": "10.1016/0304-8853(95)90049-7",
     "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",

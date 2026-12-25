@@ -1,0 +1,124 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "AC_SUSCEPTIBILITY",
+  "units": "arbitrary units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      68.103448,
+      75.0,
+      82.758621,
+      89.224138,
+      98.706897,
+      109.482759,
+      120.689655,
+      137.068966,
+      144.827586,
+      153.87931,
+      164.655172
+    ],
+    "X_ZR": [
+      0.076
+    ]
+  },
+  "values": [
+    [
+      [
+        0.074074
+      ],
+      [
+        0.103175
+      ],
+      [
+        0.12963
+      ],
+      [
+        0.137566
+      ],
+      [
+        0.121693
+      ],
+      [
+        0.10582
+      ],
+      [
+        0.095238
+      ],
+      [
+        0.097884
+      ],
+      [
+        0.084656
+      ],
+      [
+        0.058201
+      ],
+      [
+        0.029101
+      ]
+    ]
+  ],
+  "reference": "Saito et al. (1986), p. 916 (PDF 7), fig5-dc60",
+  "bibtex": "Saito1986FeZr",
+  "source": {
+    "doi": "10.1088/0305-4608/16/7/018",
+    "snapshot_sha256": "5c2e0da95b3e8b4b1f5df28bbdc44621e79a75d45b47a552c38c3fc098821727",
+    "audit": "source-data/Saito1986-Fe-Zr.md",
+    "raw": "source-data/Saito1986-Fe-Zr.csv",
+    "Zr_at_percent": 7.6,
+    "ribbon_approx_mm": [
+      30,
+      2,
+      0.02
+    ],
+    "temperature_K": [
+      68.103448,
+      75.0,
+      82.758621,
+      89.224138,
+      98.706897,
+      109.482759,
+      120.689655,
+      137.068966,
+      144.827586,
+      153.87931,
+      164.655172
+    ],
+    "pressure_Pa": null,
+    "indexing": "Amorphous solid under LIQUID. P and T=0 placeholders.",
+    "axis_values": [
+      68.103448,
+      75.0,
+      82.758621,
+      89.224138,
+      98.706897,
+      109.482759,
+      120.689655,
+      137.068966,
+      144.827586,
+      153.87931,
+      164.655172
+    ],
+    "axis_units": "K",
+    "calibration": [
+      4,
+      2.32,
+      386,
+      378
+    ],
+    "DC_Oe": 60,
+    "cooling_field_Oe": null,
+    "heating_from_K": null,
+    "AC_Oe": 1,
+    "frequency_Hz": 85,
+    "residual_field_upper_exclusive_Oe": 0.05
+  },
+  "comments": "Selected trace. Within-specimen comparison only. Peak assignments are field dependent."
+}

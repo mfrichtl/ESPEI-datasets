@@ -89,7 +89,9 @@ also shows a dashed trace whose composition attribution is unclear;
 omit that trace. Competing exchange can broaden distributions without
 identifying two atomic environments. Agreement worsens at low Fe.
 P. 209 prints >7.5 at.% **Fe** [7], inconsistent with the Fe-rich context;
-do not silently change it to Zr. No extrapolated unary transition used.
+do not silently change it to Zr. [Saito](Saito1986-Fe-Zr.md) tested
+7.6–10.5 at.% **Zr** and only hypothesized a spin-glass region below
+7.6 at.% Zr. No extrapolated unary transition used.
 
 ## Digitization
 
