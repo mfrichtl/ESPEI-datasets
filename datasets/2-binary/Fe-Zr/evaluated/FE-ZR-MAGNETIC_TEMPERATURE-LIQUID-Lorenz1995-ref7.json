@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MAGNETIC_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      0.0
+    ]
+  },
+  "values": [
+    [
+      [
+        100
+      ],
+      [
+        100
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 209 (PDF 1), ref7",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Secondary Saito. Printed >7.5 at.% Fe suspect; second more Zr-rich. Mictomagnetism at 7.5–11 at.% Zr. No exact composition.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate. X_FE=0 indexes unspecified alloy composition.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "spin freezing upper approximate",
+      "Curie lower approximate"
+    ],
+    "printed_threshold_Fe_at_percent": 7.5,
+    "mictomagnetic_Zr_at_percent": [
+      7.5,
+      11
+    ],
+    "Fe_at_percent": null
+  }
+}

@@ -1,4 +1,7 @@
 # Fe–Y — source checklist
 
-- [ ] [Coey (1981)](https://doi.org/10.1088/0305-4608/11/12/018) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [2]. Primary Y–Fe magnetism; citation conflicts with Fe–Zr context, check extrapolation. See [Fe](Fe.md).
+- [ ] [Coey (1981)](https://doi.org/10.1088/0305-4608/11/12/018) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [2]. Primary Y–Fe magnetism; citation conflicts with Fe–Zr context, check extrapolation. See [Fe](Fe.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [5]: Check Fe-poor inhomogeneity and relationship to Fe–Zr. See [Fe](Fe.md).
 - [ ] [Handschuh (1993)](https://doi.org/10.1016/0304-8853(93)90409-u) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [4]. Primary layered Fe/Y, check thickness and limits on spin-glass behavior. See [Fe](Fe.md).
+
+- [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [1]: Fernandez-Baca & Ching (eds.), The Magnetism of Amorphous Metals and Alloys (1994); review, trace alloy extrapolations. See [Fe](Fe.md), [Fe-Zr](Fe-Zr.md), [B-Fe](B-Fe.md), [Fe-P](Fe-P.md).
+- [ ] [Becker (1994)](https://doi.org/10.1103/physrevb.50.3913) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [23]: Local environments and moments; test transfer to Fe–Zr. See [Fe](Fe.md).

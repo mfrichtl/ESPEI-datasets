@@ -35,7 +35,8 @@ subject to third-party credits; points below are selected numerical readouts.
 - PDF 5 contrasts noncollinear calculations at 7.39 g/cm³ [30] with a
   preferred density near 7.6 [31]. [Liebs & Fähnle](Liebs1996-Fe.md)
   call 7.6 an expectation, not a relaxed result. Their own discussion
-  assigns 7.39 to Krey; check Lorenz & Hafner directly before attributing it.
+  assigns 7.39 to Krey; [Lorenz & Hafner](Lorenz1995-Fe-Zr.md)
+  Fig. 3 lists 7.04 and 7.46, not 7.39. Keep the review attribution held.
   Neither density replaces the 6.03 quotation in [Long](Long1998-Fe.md)
   or establishes bulk molar volume. The film and powder samples cannot
   supply an electronic heat-capacity coefficient from resistivity alone.

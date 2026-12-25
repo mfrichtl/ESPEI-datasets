@@ -1,0 +1,78 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ABSOLUTE_FE_MOMENT",
+  "units": "mu_B/Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      0.49970238,
+      0.66934524,
+      0.74970238,
+      0.9,
+      0.94910714
+    ]
+  },
+  "values": [
+    [
+      [
+        1.4471,
+        1.83091,
+        1.92427,
+        1.98651,
+        1.95539
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 225 (PDF 17), fig12a-collinear-ref21",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Graphical coordinates, not rounded to simulated compositions. Calculation.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "collinear-ref21",
+      "collinear-ref21",
+      "collinear-ref21",
+      "collinear-ref21",
+      "collinear-ref21"
+    ],
+    "axis_values": [
+      49.970238,
+      66.934524,
+      74.970238,
+      90.0,
+      94.910714
+    ],
+    "axis_units": "at.% Fe",
+    "calibration": [
+      163,
+      6.72,
+      40,
+      475.5,
+      96.4
+    ],
+    "Fe_at_percent": [
+      49.970238,
+      66.934524,
+      74.970238,
+      90.0,
+      94.910714
+    ]
+  }
+}

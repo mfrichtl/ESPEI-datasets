@@ -19,4 +19,11 @@
 - [ ] [S Pan (2011)](https://doi.org/10.1103/PhysRevB.84.092201) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [9]. Model for split peaks, verify systems before transferring connectivity. See [Fe](Fe.md).
 - [ ] [H Hermann (1986)](https://doi.org/10.1088/0305-4608/16/2/003) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [13]. Analytical glass structure, recover unschematized Fig. 2 inputs.
 
-- [ ] [N. Cowlam (1985)](https://doi.org/10.1088/0305-4608/15/5/016) — [Sonochemical Fe](../Sonochemical-Fe.md) G22: Primary Fe–B moments and extrapolation, part I vs overlapping part II. See [Fe](Fe.md).
+- [ ] [N. Cowlam (1985)](https://doi.org/10.1088/0305-4608/15/5/016) — [Sonochemical Fe](../Sonochemical-Fe.md) G22: Primary Fe–B moments and extrapolation, part I vs overlapping part II. See [Fe](Fe.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [3]: Check Fe–B moment maximum and extrapolation. See [Fe](Fe.md).
+
+- [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [1]: Fernandez-Baca & Ching (eds.), The Magnetism of Amorphous Metals and Alloys (1994); review, trace alloy extrapolations. See [Fe](Fe.md), [Fe-Zr](Fe-Zr.md), [Fe-Y](Fe-Y.md), [Fe-P](Fe-P.md).
+- [ ] [Xianyu (1985)](https://doi.org/10.1088/0305-4608/15/8/018) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [2]: Neutron structure and magnetic comparison; check composition dependence. See [Fe](Fe.md).
+- [ ] [Krompiewski (1987)](https://doi.org/10.1016/0304-8853(87)90107-7) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [16]: Fe–B simulation, check whether pure Fe compression is actually covered. See [Fe](Fe.md).
+- [ ] [Nowak (1991)](https://doi.org/10.1103/physrevb.44.3577) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [19]: Fe80B20 recursion; check local vs averaged potential. See [Fe](Fe.md).
+- [ ] [Bratkovsky (1993)](https://doi.org/10.1088/0953-8984/5/19/018) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [20]: Averaging and electronic structure in Ni–B, Fe–B and Zr–Be. See [B-Ni](B-Ni.md), [Be-Zr](Be-Zr.md), [Fe](Fe.md).
+- [ ] [Hafner (1994)](https://doi.org/10.1103/physrevb.49.285) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [22]: Primary spin-polarized calculations, verify chemical dependence. See [Fe](Fe.md).

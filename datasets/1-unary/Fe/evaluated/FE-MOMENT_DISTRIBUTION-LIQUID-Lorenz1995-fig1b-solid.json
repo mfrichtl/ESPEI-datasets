@@ -1,0 +1,115 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MOMENT_DISTRIBUTION",
+  "units": "plot pixels",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        11.0
+      ],
+      [
+        58.0
+      ],
+      [
+        46.0
+      ],
+      [
+        11.0
+      ],
+      [
+        11.0
+      ],
+      [
+        11.0
+      ],
+      [
+        46.0
+      ],
+      [
+        57.0
+      ],
+      [
+        183.0
+      ],
+      [
+        183.0
+      ],
+      [
+        92.0
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 215 (PDF 7), fig1b-solid",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Selected visible nonzero bins. Relative plotted height only, not site counts or probabilities. Signed if constrained collinear, otherwise absolute.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "collinear solid",
+      "collinear solid",
+      "collinear solid",
+      "collinear solid",
+      "collinear solid",
+      "collinear solid",
+      "collinear solid",
+      "collinear solid",
+      "collinear solid",
+      "collinear solid",
+      "collinear solid"
+    ],
+    "axis_values": [
+      -2.134615,
+      -1.865385,
+      -1.634615,
+      -1.365385,
+      0.865385,
+      1.134615,
+      1.365385,
+      1.634615,
+      1.865385,
+      2.134615,
+      2.365385
+    ],
+    "axis_units": "mu_B",
+    "calibration": [
+      751,
+      52.0,
+      -3,
+      1053,
+      1
+    ],
+    "density_g_cm3": 7.92
+  }
+}

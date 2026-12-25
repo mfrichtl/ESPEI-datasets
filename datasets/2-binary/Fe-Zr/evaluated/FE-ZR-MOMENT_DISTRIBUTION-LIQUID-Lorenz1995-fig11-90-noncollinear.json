@@ -1,0 +1,80 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MOMENT_DISTRIBUTION",
+  "units": "plot pixels",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      0.9
+    ]
+  },
+  "values": [
+    [
+      [
+        3.0
+      ],
+      [
+        3.0
+      ],
+      [
+        18.0
+      ],
+      [
+        114.0
+      ],
+      [
+        30.0
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 224 (PDF 16), fig11-90-noncollinear",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Fe solid steps, selected visible plateaus only; arbitrary heights. Signed collinear vs absolute noncollinear.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear"
+    ],
+    "axis_values": [
+      1.082677,
+      1.988189,
+      2.244094,
+      2.401575,
+      2.57874
+    ],
+    "axis_units": "mu_B",
+    "calibration": [
+      503,
+      50.8,
+      0,
+      1033,
+      1
+    ],
+    "Fe_at_percent": 90
+  }
+}

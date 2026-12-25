@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_PROJECTION",
+  "units": "cos(theta)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      0.5
+    ]
+  },
+  "values": [
+    [
+      [
+        -1.0
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 224 (PDF 16), fig11-50-polar-Zr",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Selected projected marker centers only; overlaps hide multiplicity. Not an orientation distribution or site mapping.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "Zr"
+    ],
+    "axis_values": [
+      -0.011905
+    ],
+    "axis_units": "(phi/pi) sin(theta)",
+    "calibration": [
+      902,
+      84,
+      0,
+      370,
+      79
+    ],
+    "Fe_at_percent": 50
+  }
+}

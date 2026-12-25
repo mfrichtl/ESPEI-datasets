@@ -1,0 +1,115 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_DOS",
+  "units": "states/(eV atom)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.10927
+      ],
+      [
+        0.14238
+      ],
+      [
+        0.71854
+      ],
+      [
+        0.94371
+      ],
+      [
+        0.94371
+      ],
+      [
+        0.81788
+      ],
+      [
+        0.71854
+      ],
+      [
+        0.56623
+      ],
+      [
+        0.18874
+      ],
+      [
+        0.04967
+      ],
+      [
+        0.13576
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 215 (PDF 7), fig1a-LMTO-upper",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Collinear comparison; lower channel drawn negative. Selected visible trace only, no gamma extraction.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper",
+      "LMTO-upper"
+    ],
+    "axis_values": [
+      -7.60218,
+      -5.749319,
+      -4.332425,
+      -3.079019,
+      -2.697548,
+      -2.207084,
+      0.245232,
+      0.735695,
+      1.498638,
+      2.697548,
+      4.386921
+    ],
+    "axis_units": "E-E_F (eV)",
+    "calibration": [
+      933.5,
+      18.35,
+      0,
+      413.5,
+      151
+    ],
+    "density_g_cm3": 7.92
+  }
+}

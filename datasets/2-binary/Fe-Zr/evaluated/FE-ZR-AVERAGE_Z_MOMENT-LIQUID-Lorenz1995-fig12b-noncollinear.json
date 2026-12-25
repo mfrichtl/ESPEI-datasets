@@ -1,0 +1,73 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "AVERAGE_Z_MOMENT",
+  "units": "mu_B (plotted average)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      0.50044643,
+      0.67008929,
+      0.7504464299999999,
+      0.95133929
+    ]
+  },
+  "values": [
+    [
+      [
+        0.67946,
+        1.12552,
+        1.18776,
+        0.29564
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 225 (PDF 17), fig12b-noncollinear",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Graphical coordinates, not rounded to simulated compositions. Calculation.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear"
+    ],
+    "axis_values": [
+      50.044643,
+      67.008929,
+      75.044643,
+      95.133929
+    ],
+    "axis_units": "at.% Fe",
+    "calibration": [
+      673.5,
+      6.72,
+      40,
+      476.5,
+      96.4
+    ],
+    "Fe_at_percent": [
+      50.044643,
+      67.008929,
+      75.044643,
+      95.133929
+    ]
+  }
+}

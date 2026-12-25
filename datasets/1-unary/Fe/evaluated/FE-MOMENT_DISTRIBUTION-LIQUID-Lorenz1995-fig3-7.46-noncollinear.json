@@ -1,0 +1,133 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MOMENT_DISTRIBUTION",
+  "units": "plot pixels",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        20.0
+      ],
+      [
+        10.0
+      ],
+      [
+        10.0
+      ],
+      [
+        20.0
+      ],
+      [
+        10.0
+      ],
+      [
+        47.0
+      ],
+      [
+        47.0
+      ],
+      [
+        91.0
+      ],
+      [
+        82.0
+      ],
+      [
+        82.0
+      ],
+      [
+        91.0
+      ],
+      [
+        28.0
+      ],
+      [
+        37.0
+      ],
+      [
+        20.0
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 217 (PDF 9), fig3-7.46-noncollinear",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Selected visible nonzero bins. Relative plotted height only, not site counts or probabilities. Signed if constrained collinear, otherwise absolute.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear"
+    ],
+    "axis_values": [
+      0.929801,
+      1.088742,
+      1.247682,
+      1.592053,
+      1.750993,
+      1.909934,
+      2.095364,
+      2.254305,
+      2.413245,
+      2.572185,
+      2.757616,
+      2.916556,
+      3.075497,
+      3.260927
+    ],
+    "axis_units": "mu_B",
+    "calibration": [
+      545.9,
+      37.75000000000001,
+      0,
+      1163,
+      1
+    ],
+    "density_g_cm3": 7.46
+  }
+}

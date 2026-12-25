@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "HYPERFINE_CONVERSION",
+  "units": "T/mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      0.0
+    ]
+  },
+  "values": [
+    [
+      [
+        10
+      ],
+      [
+        14.5
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 222 (PDF 14), sec6",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Different reductions; not transferable to pure Fe. Multiple alloys.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate. X_FE=0 indexes unspecified alloy composition.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "peak alignment [4,41]",
+      "magnetization [4]"
+    ],
+    "Fe_at_percent": null
+  }
+}

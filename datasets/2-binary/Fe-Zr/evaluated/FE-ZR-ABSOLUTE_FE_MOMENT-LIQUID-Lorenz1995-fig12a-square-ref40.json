@@ -1,0 +1,88 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ABSOLUTE_FE_MOMENT",
+  "units": "mu_B/Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      0.60089286,
+      0.70059524,
+      0.74970238,
+      0.80922619,
+      0.8494047600000001,
+      0.9,
+      0.92827381
+    ]
+  },
+  "values": [
+    [
+      [
+        1.00104,
+        1.4056,
+        1.67531,
+        1.89315,
+        2.14212,
+        2.48444,
+        2.74378
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 225 (PDF 17), fig12a-square-ref40",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Graphical coordinates, not rounded to simulated compositions. Secondary effective hyperfine reduction.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "square-ref40",
+      "square-ref40",
+      "square-ref40",
+      "square-ref40",
+      "square-ref40",
+      "square-ref40",
+      "square-ref40"
+    ],
+    "axis_values": [
+      60.089286,
+      70.059524,
+      74.970238,
+      80.922619,
+      84.940476,
+      90.0,
+      92.827381
+    ],
+    "axis_units": "at.% Fe",
+    "calibration": [
+      163,
+      6.72,
+      40,
+      475.5,
+      96.4
+    ],
+    "Fe_at_percent": [
+      60.089286,
+      70.059524,
+      74.970238,
+      80.922619,
+      84.940476,
+      90.0,
+      92.827381
+    ]
+  }
+}

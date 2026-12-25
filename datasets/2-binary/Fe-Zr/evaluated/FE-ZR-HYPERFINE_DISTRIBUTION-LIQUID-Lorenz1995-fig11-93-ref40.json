@@ -1,0 +1,92 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "HYPERFINE_DISTRIBUTION",
+  "units": "plot pixels",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      0.93
+    ]
+  },
+  "values": [
+    [
+      [
+        24.0
+      ],
+      [
+        47.0
+      ],
+      [
+        46.0
+      ],
+      [
+        81.0
+      ],
+      [
+        76.0
+      ],
+      [
+        28.0
+      ],
+      [
+        3.0
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 224 (PDF 16), fig11-93-ref40",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Secondary hyperfine overlay scaled at 10 T/mu_B; experimental x not calculation composition. Selected segments only.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "40",
+      "40",
+      "40",
+      "40",
+      "40",
+      "40",
+      "40"
+    ],
+    "axis_values": [
+      0.944882,
+      1.496063,
+      1.830709,
+      2.283465,
+      2.73622,
+      3.129921,
+      3.484252
+    ],
+    "axis_units": "mu_B",
+    "calibration": [
+      503,
+      50.8,
+      0,
+      1223,
+      1
+    ],
+    "Fe_at_percent": 93
+  }
+}

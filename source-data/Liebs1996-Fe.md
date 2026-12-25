@@ -40,7 +40,9 @@ and FM (2.2±0.3 μB) lowest states. [Long](Long1998-Fe.md) [23] assigns
 by [Bhadeshia](Bhadeshia2024-Fe.md) is not a computed optimum; [18] is
 a separate exchange calculation at that density. PDF 4 attributes 7.39,
 8.21 and 9.19 to Krey [5]; the ~0.5 g/cm³ sequence shift for Lorenz [6]
-is not a calibration. No evidence here fixes the magnetic entropy factor.
+is not a calibration. [Lorenz & Hafner](Lorenz1995-Fe-Zr.md) show the
+qualitative trend, but their Fig. 5 net averages are not Table I local
+magnitudes. No evidence here fixes the magnetic entropy factor.
 
 ## Graphical audit
 

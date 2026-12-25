@@ -1,0 +1,122 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_PROJECTION",
+  "units": "cos(theta)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      0.95
+    ]
+  },
+  "values": [
+    [
+      [
+        0.64557
+      ],
+      [
+        0.82278
+      ],
+      [
+        0.98734
+      ],
+      [
+        0.96203
+      ],
+      [
+        0.79747
+      ],
+      [
+        0.60759
+      ],
+      [
+        0.11392
+      ],
+      [
+        -0.11392
+      ],
+      [
+        -0.67089
+      ],
+      [
+        -0.51899
+      ],
+      [
+        -0.68354
+      ],
+      [
+        0.29114
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 224 (PDF 16), fig11-95-polar-Fe",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Selected projected marker centers only; overlaps hide multiplicity. Not an orientation distribution or site mapping.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe"
+    ],
+    "axis_values": [
+      -0.75,
+      -0.369048,
+      -0.214286,
+      0.142857,
+      0.297619,
+      0.77381,
+      0.869048,
+      0.630952,
+      0.25,
+      -0.154762,
+      -0.345238,
+      -0.880952
+    ],
+    "axis_units": "(phi/pi) sin(theta)",
+    "calibration": [
+      902,
+      84,
+      0,
+      1128,
+      79
+    ],
+    "Fe_at_percent": 95
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SCREENING_CONSTANT",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.34848
+      ],
+      [
+        0.05303
+      ],
+      [
+        0.010714
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 213 (PDF 5), eq13",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "TB-LMTO basis constants after [28], not material observables.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "s",
+      "p",
+      "d"
+    ]
+  }
+}

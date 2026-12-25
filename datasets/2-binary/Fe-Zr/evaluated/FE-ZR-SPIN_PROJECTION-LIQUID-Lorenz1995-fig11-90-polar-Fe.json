@@ -1,0 +1,98 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_PROJECTION",
+  "units": "cos(theta)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      0.9
+    ]
+  },
+  "values": [
+    [
+      [
+        0.73418
+      ],
+      [
+        0.65823
+      ],
+      [
+        0.50633
+      ],
+      [
+        -0.03797
+      ],
+      [
+        -0.4557
+      ],
+      [
+        -0.68354
+      ],
+      [
+        -0.34177
+      ],
+      [
+        0.20253
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 224 (PDF 16), fig11-90-polar-Fe",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Selected projected marker centers only; overlaps hide multiplicity. Not an orientation distribution or site mapping.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe"
+    ],
+    "axis_values": [
+      -0.142857,
+      0.190476,
+      0.333333,
+      0.416667,
+      0.357143,
+      -0.083333,
+      -0.25,
+      -0.380952
+    ],
+    "axis_units": "(phi/pi) sin(theta)",
+    "calibration": [
+      902,
+      84,
+      0,
+      937,
+      79
+    ],
+    "Fe_at_percent": 90
+  }
+}

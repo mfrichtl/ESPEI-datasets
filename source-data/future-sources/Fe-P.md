@@ -12,3 +12,5 @@
 - [ ] [Ferrier (1962), *C. R. Acad. Sci.* **254**, 104–106](https://archive.org/details/ComptesRendusAcademieDesSciences0254/ComptesRendusAcadmieDesSciences-Tome254-Janvier-juin1962Partie1/page/n106/mode/1up) — Ferrier–Olette [7], secondary source for [Fe](Fe.md) fusion inferred from the Fe-rich liquidus and solidus assuming an ideal Fe–Fe₃P solution. Trace the boundary evidence (including Urbain [2] for liquidus) and verify the composition convention before using the calculation. See the companion [C–Fe](C-Fe.md) and [Fe–S](Fe-S.md) estimates.
 
 - [ ] [Eibschütz et al. (1983)](https://doi.org/10.1103/PhysRevB.28.425) — [Long et al. (1998)](../Long1998-Fe.md) [17]; primary glass spectra; verify Voigt analysis conventions used for powder Fe. See [B-Fe](B-Fe.md), [Fe](Fe.md).
+
+- [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [1]: Fernandez-Baca & Ching (eds.), The Magnetism of Amorphous Metals and Alloys (1994); review, trace alloy extrapolations. See [Fe](Fe.md), [Fe-Zr](Fe-Zr.md), [Fe-Y](Fe-Y.md), [B-Fe](B-Fe.md).

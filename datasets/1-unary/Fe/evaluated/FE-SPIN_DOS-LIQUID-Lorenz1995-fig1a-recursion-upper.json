@@ -1,0 +1,145 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_DOS",
+  "units": "states/(eV atom)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.04967
+      ],
+      [
+        0.07616
+      ],
+      [
+        0.16887
+      ],
+      [
+        0.46689
+      ],
+      [
+        0.80464
+      ],
+      [
+        0.84437
+      ],
+      [
+        0.98344
+      ],
+      [
+        0.80464
+      ],
+      [
+        0.81788
+      ],
+      [
+        1.14238
+      ],
+      [
+        1.00331
+      ],
+      [
+        0.38079
+      ],
+      [
+        0.30795
+      ],
+      [
+        0.14901
+      ],
+      [
+        0.09603
+      ],
+      [
+        0.07616
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 215 (PDF 7), fig1a-recursion-upper",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Collinear comparison; lower channel drawn negative. Selected visible trace only, no gamma extraction.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper",
+      "recursion-upper"
+    ],
+    "axis_values": [
+      -7.874659,
+      -6.675749,
+      -5.258856,
+      -4.822888,
+      -4.332425,
+      -3.841962,
+      -3.297003,
+      -2.425068,
+      -1.825613,
+      -0.735695,
+      -0.190736,
+      0.681199,
+      1.444142,
+      2.207084,
+      3.787466,
+      5.749319
+    ],
+    "axis_units": "E-E_F (eV)",
+    "calibration": [
+      933.5,
+      18.35,
+      0,
+      413.5,
+      151
+    ],
+    "density_g_cm3": 7.92
+  }
+}

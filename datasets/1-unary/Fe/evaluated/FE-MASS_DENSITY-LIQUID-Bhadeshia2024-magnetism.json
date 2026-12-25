@@ -30,7 +30,7 @@
   ],
   "reference": "Bhadeshia (2024), p. 11282 (PDF 5), magnetism, refs 30,31",
   "bibtex": "Bhadeshia2024Fe",
-  "comments": "Secondary only, no independent fit weight. Model assumptions or estimates only, not measured VM.",
+  "comments": "Preserve the review attribution only. Lorenz & Hafner Fig. 3 does not list 7.39 (see source-data/Lorenz1995-Fe-Zr.md); Liebs & Fähnle call 7.6 an expectation. Neither is measured VM.",
   "source": {
     "doi": "10.1007/s10853-024-09864-2",
     "snapshot_sha256": "16a85599280d3d26a565ff7c3902a3ae295b946f4b4fc44adcc0430013a70fda",

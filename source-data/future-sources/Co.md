@@ -120,3 +120,4 @@
 - [ ] [Ichikawa (1975)](https://doi.org/10.1002/pssa.2210290132) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [12]: check Fe packing model and applicability to Co.
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [8]: verify multiple scattering correction for the powder cells.
 - [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md).
+- [x] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) — Figs. 9–10, amorphous Co collinear control. See [Fe](Fe.md), [Fe–Zr](Fe-Zr.md).

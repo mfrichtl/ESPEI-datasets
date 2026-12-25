@@ -1,0 +1,84 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "NET_MOMENT",
+  "units": "mu_B/atom",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.64249
+      ],
+      [
+        2.09326
+      ],
+      [
+        1.24352
+      ],
+      [
+        0.74611
+      ],
+      [
+        0.40415
+      ],
+      [
+        0.11399
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 218 (PDF 10), fig5-collinear",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Graphical average. Crosses after [17]. Last obscured by axis.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "axis_values": [
+      7.029777,
+      7.46402,
+      7.923077,
+      8.406948,
+      8.952854,
+      9.523573
+    ],
+    "axis_units": "g/cm^3",
+    "calibration": [
+      153,
+      80.6,
+      6,
+      1315,
+      96.5
+    ]
+  }
+}

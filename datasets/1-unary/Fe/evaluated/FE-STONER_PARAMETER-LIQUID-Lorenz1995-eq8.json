@@ -1,0 +1,44 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "STONER_PARAMETER",
+  "units": "eV/mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.95
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 212 (PDF 4), eq8",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "LMTO mapping for 3d/4d species, not pair exchange.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "local"
+    ],
+    "printed_plus_minus": 0.015
+  }
+}

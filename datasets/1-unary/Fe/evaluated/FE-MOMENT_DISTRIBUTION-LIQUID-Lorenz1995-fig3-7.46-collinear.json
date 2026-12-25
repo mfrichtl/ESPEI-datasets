@@ -1,0 +1,91 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MOMENT_DISTRIBUTION",
+  "units": "plot pixels",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        6.0
+      ],
+      [
+        6.0
+      ],
+      [
+        6.0
+      ],
+      [
+        4.0
+      ],
+      [
+        25.0
+      ],
+      [
+        90.0
+      ],
+      [
+        25.0
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 217 (PDF 9), fig3-7.46-collinear",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Selected visible nonzero bins. Relative plotted height only, not site counts or probabilities. Signed if constrained collinear, otherwise absolute.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "axis_values": [
+      -2.360265,
+      -2.121854,
+      1.613245,
+      1.891391,
+      2.129801,
+      2.368212,
+      2.606623
+    ],
+    "axis_units": "mu_B",
+    "calibration": [
+      322.9,
+      25.166666666666668,
+      -3,
+      1163,
+      1
+    ],
+    "density_g_cm3": 7.46
+  }
+}

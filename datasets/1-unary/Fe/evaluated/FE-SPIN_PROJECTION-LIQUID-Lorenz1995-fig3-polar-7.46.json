@@ -1,0 +1,79 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_PROJECTION",
+  "units": "cos(theta)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.5
+      ],
+      [
+        0.5
+      ],
+      [
+        0.19355
+      ],
+      [
+        -0.27419
+      ],
+      [
+        -0.1129
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 217 (PDF 9), fig3-polar-7.46",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Selected projected marker centers only; overlaps hide multiplicity. Not an orientation distribution or site mapping.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear",
+      "noncollinear"
+    ],
+    "axis_values": [
+      0.40873,
+      -0.400794,
+      0.075397,
+      -0.289683,
+      -0.115079
+    ],
+    "axis_units": "(phi/pi) sin(theta)",
+    "calibration": [
+      846.25,
+      63,
+      0,
+      1088,
+      62
+    ],
+    "density_g_cm3": 7.46
+  }
+}

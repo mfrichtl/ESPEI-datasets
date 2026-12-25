@@ -1,0 +1,109 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_DOS",
+  "units": "states/(eV atom)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.12914
+      ],
+      [
+        -0.04967
+      ],
+      [
+        -0.24172
+      ],
+      [
+        -0.60596
+      ],
+      [
+        -0.65232
+      ],
+      [
+        -0.72517
+      ],
+      [
+        -0.57947
+      ],
+      [
+        -0.2947
+      ],
+      [
+        -0.06291
+      ],
+      [
+        -0.14901
+      ]
+    ]
+  ],
+  "reference": "Lorenz & Hafner (1995), p. 215 (PDF 7), fig1a-LMTO-lower",
+  "bibtex": "Lorenz1995Glass30",
+  "comments": "Collinear comparison; lower channel drawn negative. Selected visible trace only, no gamma extraction.",
+  "source": {
+    "doi": "10.1016/0304-8853(95)90049-7",
+    "snapshot_sha256": "b2793bbb5237153c6247f5f6c0ad97a2d4a2c665406c0cbc2a487f431710bdf5",
+    "audit": "source-data/Lorenz1995-Fe-Zr.md",
+    "raw": "source-data/Lorenz1995-Fe-Zr.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. Never evaluate.",
+    "state": "Amorphous solid reference, not melt",
+    "series": [
+      "LMTO-lower",
+      "LMTO-lower",
+      "LMTO-lower",
+      "LMTO-lower",
+      "LMTO-lower",
+      "LMTO-lower",
+      "LMTO-lower",
+      "LMTO-lower",
+      "LMTO-lower",
+      "LMTO-lower"
+    ],
+    "axis_values": [
+      -7.3297,
+      -6.021798,
+      -5.040872,
+      -3.73297,
+      -3.133515,
+      -0.899183,
+      1.989101,
+      2.643052,
+      3.787466,
+      4.822888
+    ],
+    "axis_units": "E-E_F (eV)",
+    "calibration": [
+      933.5,
+      18.35,
+      0,
+      413.5,
+      151
+    ],
+    "density_g_cm3": 7.92
+  }
+}
