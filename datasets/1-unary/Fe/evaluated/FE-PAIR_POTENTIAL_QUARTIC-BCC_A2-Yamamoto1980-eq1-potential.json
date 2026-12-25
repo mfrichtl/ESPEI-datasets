@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "PAIR_POTENTIAL_QUARTIC",
+  "units": "eV/angstrom^4",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.188917
+      ]
+    ]
+  ],
+  "reference": "Yamamoto et al. (1980), p. 377 (PDF 1), eq1, potential",
+  "bibtex": "Yamamoto1980GlassFe",
+  "source": {
+    "doi": "10.1016/0038-1098(80)90076-9",
+    "snapshot_sha256": "5d9f78a027110e98c11db3b591e90569d384f9165ab6281a61e12876f6984dd9",
+    "audit": "source-data/Yamamoto1980-Fe.md",
+    "raw": "source-data/Yamamoto1980-Fe.csv",
+    "state": "potential",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P; zero T placeholder when unspecified. LIQUID includes solid glass. Phase indexes comparisons only.",
+    "axis_values": [
+      "A"
+    ]
+  },
+  "comments": "Pak\u2013Doyama [8], A(r-a)^4+B(r-b)^2+C for glass and liquid; fitted to alpha-Fe lattice and elasticity."
+}

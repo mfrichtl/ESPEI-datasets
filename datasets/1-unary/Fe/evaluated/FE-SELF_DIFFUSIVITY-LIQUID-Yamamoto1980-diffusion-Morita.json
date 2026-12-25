@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SELF_DIFFUSIVITY",
+  "units": "cm^2/s",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4e-05
+      ]
+    ]
+  ],
+  "reference": "Yamamoto et al. (1980), p. 379 (PDF 3), diffusion, Morita",
+  "bibtex": "Yamamoto1980GlassFe",
+  "source": {
+    "doi": "10.1016/0038-1098(80)90076-9",
+    "snapshot_sha256": "5d9f78a027110e98c11db3b591e90569d384f9165ab6281a61e12876f6984dd9",
+    "audit": "source-data/Yamamoto1980-Fe.md",
+    "raw": "source-data/Yamamoto1980-Fe.csv",
+    "state": "Morita",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P; zero T placeholder when unspecified. LIQUID includes solid glass. Phase indexes comparisons only.",
+    "axis_values": [
+      "melting comparison"
+    ]
+  },
+  "comments": "Unpublished theoretical comparison [13]. No separate numerical temperature attached here."
+}

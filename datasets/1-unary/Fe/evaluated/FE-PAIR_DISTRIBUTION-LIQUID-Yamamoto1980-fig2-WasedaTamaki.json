@@ -1,0 +1,131 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_DISTRIBUTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.546201
+      ],
+      [
+        2.525667
+      ],
+      [
+        2.361396
+      ],
+      [
+        0.759754
+      ],
+      [
+        0.698152
+      ],
+      [
+        0.657084
+      ],
+      [
+        0.698152
+      ],
+      [
+        0.903491
+      ],
+      [
+        1.190965
+      ],
+      [
+        1.252567
+      ],
+      [
+        1.170431
+      ],
+      [
+        0.965092
+      ],
+      [
+        0.924025
+      ],
+      [
+        0.862423
+      ],
+      [
+        1.088296
+      ],
+      [
+        1.088296
+      ],
+      [
+        1.067762
+      ]
+    ]
+  ],
+  "reference": "Yamamoto et al. (1980), p. 378 (PDF 2), fig2, WasedaTamaki",
+  "bibtex": "Yamamoto1980GlassFe",
+  "source": {
+    "doi": "10.1016/0038-1098(80)90076-9",
+    "snapshot_sha256": "5d9f78a027110e98c11db3b591e90569d384f9165ab6281a61e12876f6984dd9",
+    "audit": "source-data/Yamamoto1980-Fe.md",
+    "raw": "source-data/Yamamoto1980-Fe.csv",
+    "state": "WasedaTamaki",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P; zero T placeholder when unspecified. LIQUID includes solid glass. Phase indexes comparisons only.",
+    "axis_values": [
+      2.523364,
+      2.616822,
+      2.679128,
+      3.115265,
+      3.302181,
+      3.520249,
+      3.707165,
+      3.956386,
+      4.330218,
+      4.548287,
+      4.890966,
+      5.358255,
+      5.576324,
+      5.919003,
+      6.292835,
+      6.853583,
+      7.258567
+    ],
+    "axis_units": "angstrom",
+    "calibration": [
+      136,
+      32.1,
+      377,
+      0,
+      48.7
+    ]
+  },
+  "comments": "Dashed liquid replot [7], not assigned MD temperature. Selected segments only."
+}

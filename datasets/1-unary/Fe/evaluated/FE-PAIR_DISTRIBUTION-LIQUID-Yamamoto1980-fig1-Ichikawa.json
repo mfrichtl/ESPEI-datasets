@@ -1,0 +1,106 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_DISTRIBUTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.755102
+      ],
+      [
+        0.591837
+      ],
+      [
+        0.408163
+      ],
+      [
+        0.326531
+      ],
+      [
+        0.489796
+      ],
+      [
+        1.306122
+      ],
+      [
+        1.163265
+      ],
+      [
+        1.061224
+      ],
+      [
+        1.081633
+      ],
+      [
+        0.734694
+      ],
+      [
+        0.77551
+      ],
+      [
+        1.081633
+      ]
+    ]
+  ],
+  "reference": "Yamamoto et al. (1980), p. 377 (PDF 1), fig1, Ichikawa",
+  "bibtex": "Yamamoto1980GlassFe",
+  "source": {
+    "doi": "10.1016/0038-1098(80)90076-9",
+    "snapshot_sha256": "5d9f78a027110e98c11db3b591e90569d384f9165ab6281a61e12876f6984dd9",
+    "audit": "source-data/Yamamoto1980-Fe.md",
+    "raw": "source-data/Yamamoto1980-Fe.csv",
+    "state": "Ichikawa",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P; zero T placeholder when unspecified. LIQUID includes solid glass. Phase indexes comparisons only.",
+    "axis_values": [
+      3.08642,
+      3.209877,
+      3.374486,
+      3.703704,
+      3.82716,
+      4.115226,
+      4.485597,
+      4.691358,
+      4.897119,
+      5.596708,
+      5.843621,
+      6.707819
+    ],
+    "axis_units": "angstrom",
+    "calibration": [
+      524,
+      24.3,
+      716,
+      0,
+      49
+    ]
+  },
+  "comments": "Selected visible dashed segments [9]; overlapping traces uncertain. Shared with earlier comparisons."
+}
