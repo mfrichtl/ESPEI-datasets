@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "BCT_A5"
+  ],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "units": "see coefficient_units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -7241.9
+      ],
+      [
+        98.808
+      ],
+      [
+        -21.592
+      ],
+      [
+        -0.0090471
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 139 (PDF 19), appendix-beta",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "Sn atom",
+    "axis_values": [
+      "1",
+      "T",
+      "T ln T",
+      "T^2"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "coefficient_units": [
+      "J/mol",
+      "J/mol/K",
+      "J/mol/K",
+      "J/mol/K^2"
+    ]
+  },
+  "comments": "G(beta) relative to H(beta,298); printed [22], check [23]."
+}

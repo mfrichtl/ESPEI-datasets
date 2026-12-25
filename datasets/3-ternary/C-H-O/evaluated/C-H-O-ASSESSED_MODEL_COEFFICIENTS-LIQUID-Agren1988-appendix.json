@@ -1,0 +1,66 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "H",
+    "O"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "units": "see coefficient_units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_C": [
+      0.21428571428571427
+    ],
+    "X_H": [
+      0.5714285714285714
+    ],
+    "X_O": [
+      0.21428571428571427
+    ]
+  },
+  "values": [
+    [
+      [
+        5025
+      ],
+      [
+        3179
+      ],
+      [
+        57.57
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 139 (PDF 19), appendix",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "glycerol molecule C3H8O3",
+    "axis_values": [
+      "delta Hd",
+      "a",
+      "b"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "coefficient_units": [
+      "J/mol",
+      "J/mol",
+      "J/mol/K"
+    ]
+  },
+  "comments": "Eq. 30 relative to ideal glass. b confirmed visually; units by dimensional analysis. Shares [4,24]."
+}

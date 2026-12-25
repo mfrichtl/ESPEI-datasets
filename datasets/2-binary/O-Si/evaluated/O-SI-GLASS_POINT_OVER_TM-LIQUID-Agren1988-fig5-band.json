@@ -1,0 +1,61 @@
+{
+  "disabled": true,
+  "components": [
+    "O",
+    "SI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "GLASS_POINT_OVER_TM",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_O": [
+      0.6666666666666666
+    ],
+    "X_SI": [
+      0.3333333333333333
+    ]
+  },
+  "values": [
+    [
+      [
+        0.630499
+      ],
+      [
+        0.73607
+      ],
+      [
+        0.835777
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 135 (PDF 15), fig5-band",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "SiO2 formula",
+    "axis_values": [
+      "left",
+      "viscosity arrow",
+      "right"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "x_calibration": [
+      4,
+      341
+    ]
+  },
+  "comments": "Graphical span and viscosity indicator, not uncertainty bounds."
+}

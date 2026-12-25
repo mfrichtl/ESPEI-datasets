@@ -10,6 +10,11 @@ records were ingested in the original continuation audit.
 
 ## Fixed liquid and BCC comparator
 
+See [Ågren (1988)](Agren1988.md) for the internal variable minimized
+in Eq. 7 and the distinction between this equilibrium expression and a
+glass with frozen structure. Freezing the population in Eq. 8 does not
+remove the intrinsic heat capacity of the nonlinear gap.
+
 The subsequent [coefficient inventory](../datasets/1-unary/Fe/evaluated/FE-ASSESSED_MODEL_COEFFICIENTS-ChenSundman2001.json)
 transcribes Table 1 (p. 636) and Appendix A9–A12 (p. 641). Use the
 [magnetic series and Einstein definition](He2022-third-generation-iron.md#table-3-reference-equation-and-supplement-cross-check)

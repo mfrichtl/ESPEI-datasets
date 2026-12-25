@@ -1,0 +1,88 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "H",
+    "O"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DELTA_CP_OVER_R",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_C": [
+      0.21428571428571427
+    ],
+    "X_H": [
+      0.5714285714285714
+    ],
+    "X_O": [
+      0.21428571428571427
+    ]
+  },
+  "values": [
+    [
+      [
+        10.451807
+      ],
+      [
+        10.271084
+      ],
+      [
+        9.819277
+      ],
+      [
+        9.36747
+      ],
+      [
+        8.825301
+      ],
+      [
+        8.313253
+      ],
+      [
+        8.162651
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 134 (PDF 14), fig4-liquid",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "glycerol molecule C3H8O3",
+    "axis_values": [
+      0.704142,
+      0.736686,
+      0.813609,
+      0.884615,
+      0.976331,
+      1.06213,
+      1.085799
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "calibration": [
+      4,
+      338,
+      433,
+      33.2
+    ],
+    "axis_units": "T/Tm"
+  },
+  "comments": "Glycerol minus solid; dashed [4] replot, liquid side. Connecting step not data."
+}

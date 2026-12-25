@@ -1,0 +1,158 @@
+{
+  "disabled": true,
+  "components": [
+    "C",
+    "H",
+    "O"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DELTA_CP_OVER_R",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_C": [
+      0.21428571428571427
+    ],
+    "X_H": [
+      0.5714285714285714
+    ],
+    "X_O": [
+      0.21428571428571427
+    ]
+  },
+  "values": [
+    [
+      [
+        3.10241
+      ],
+      [
+        3.795181
+      ],
+      [
+        4.548193
+      ],
+      [
+        5.301205
+      ],
+      [
+        6.024096
+      ],
+      [
+        6.626506
+      ],
+      [
+        7.319277
+      ],
+      [
+        7.981928
+      ],
+      [
+        8.644578
+      ],
+      [
+        9.066265
+      ],
+      [
+        9.427711
+      ],
+      [
+        9.698795
+      ],
+      [
+        9.879518
+      ],
+      [
+        10.0
+      ],
+      [
+        9.939759
+      ],
+      [
+        9.819277
+      ],
+      [
+        9.638554
+      ],
+      [
+        9.36747
+      ],
+      [
+        9.036145
+      ],
+      [
+        8.704819
+      ],
+      [
+        8.283133
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 134 (PDF 14), fig4-model",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "glycerol molecule C3H8O3",
+    "axis_values": [
+      0.399408,
+      0.414201,
+      0.43787,
+      0.464497,
+      0.494083,
+      0.523669,
+      0.559172,
+      0.597633,
+      0.639053,
+      0.674556,
+      0.713018,
+      0.742604,
+      0.778107,
+      0.822485,
+      0.863905,
+      0.914201,
+      0.967456,
+      1.026627,
+      1.088757,
+      1.14497,
+      1.201183
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "calibration": [
+      4,
+      338,
+      433,
+      33.2
+    ],
+    "axis_units": "T/Tm"
+  },
+  "comments": "Glycerol minus solid; solid calculated curve Eq. 30."
+}

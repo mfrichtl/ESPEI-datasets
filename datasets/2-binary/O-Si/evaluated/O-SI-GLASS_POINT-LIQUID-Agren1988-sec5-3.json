@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "components": [
+    "O",
+    "SI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "GLASS_POINT",
+  "units": "degC",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1463.15
+    ],
+    "X_O": [
+      0.6666666666666666
+    ],
+    "X_SI": [
+      0.3333333333333333
+    ]
+  },
+  "values": [
+    [
+      [
+        1190
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 134 (PDF 14), sec5-3",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "SiO2 formula",
+    "axis_values": [
+      "viscosity criterion"
+    ],
+    "temperature_K": [
+      1463.15
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only."
+  },
+  "comments": "High purity silica [20]; operational glass point at 10^13 poise, not a phase boundary."
+}

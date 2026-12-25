@@ -1,0 +1,154 @@
+{
+  "disabled": true,
+  "components": [
+    "O",
+    "SI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DELTA_CP_OVER_R",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_O": [
+      0.6666666666666666
+    ],
+    "X_SI": [
+      0.3333333333333333
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.136499
+      ],
+      [
+        -0.089021
+      ],
+      [
+        -0.053412
+      ],
+      [
+        -0.011869
+      ],
+      [
+        0.023739
+      ],
+      [
+        0.059347
+      ],
+      [
+        0.10089
+      ],
+      [
+        0.148368
+      ],
+      [
+        0.195846
+      ],
+      [
+        0.255193
+      ],
+      [
+        0.326409
+      ],
+      [
+        0.4273
+      ],
+      [
+        0.540059
+      ],
+      [
+        0.676558
+      ],
+      [
+        0.830861
+      ],
+      [
+        0.997033
+      ],
+      [
+        1.151335
+      ],
+      [
+        1.317507
+      ],
+      [
+        1.47181
+      ],
+      [
+        1.667656
+      ],
+      [
+        1.821958
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 135 (PDF 15), fig5",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "SiO2 formula",
+    "axis_values": [
+      0.290323,
+      0.319648,
+      0.351906,
+      0.390029,
+      0.43695,
+      0.486804,
+      0.545455,
+      0.592375,
+      0.633431,
+      0.665689,
+      0.695015,
+      0.727273,
+      0.756598,
+      0.785924,
+      0.818182,
+      0.85044,
+      0.882698,
+      0.914956,
+      0.944282,
+      0.97654,
+      1.002933
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "calibration": [
+      4,
+      341,
+      403,
+      168.5
+    ],
+    "axis_units": "T/Tm"
+  },
+  "comments": "Vitreous/liquid minus cristobalite, [19] replot. No absolute temperature reconstruction."
+}

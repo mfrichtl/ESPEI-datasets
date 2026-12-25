@@ -1,0 +1,94 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      209.278351,
+      216.494845,
+      227.319588,
+      239.948454,
+      254.381443,
+      270.618557,
+      290.463918,
+      304.896907
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        49.817518
+      ],
+      [
+        47.627737
+      ],
+      [
+        45.255474
+      ],
+      [
+        42.518248
+      ],
+      [
+        40.510949
+      ],
+      [
+        38.321168
+      ],
+      [
+        36.861314
+      ],
+      [
+        35.40146
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 137 (PDF 17), fig6-Jonsson",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "Sn atom",
+    "axis_values": [
+      209.278351,
+      216.494845,
+      227.319588,
+      239.948454,
+      254.381443,
+      270.618557,
+      290.463918,
+      304.896907
+    ],
+    "temperature_K": [
+      209.278351,
+      216.494845,
+      227.319588,
+      239.948454,
+      254.381443,
+      270.618557,
+      290.463918,
+      304.896907
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "calibration": [
+      10,
+      0.5542857142857143,
+      288,
+      5.48
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Liquid Sn, right axis. Dash-dot [23] comparator, omit merged tail."
+}

@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "units": "see coefficient_units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5162
+      ],
+      [
+        -1.4548
+      ],
+      [
+        0.0043434
+      ],
+      [
+        1.463097e-06
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 139 (PDF 19), appendix-gap",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "Sn atom",
+    "axis_values": [
+      "1",
+      "T ln T",
+      "T^2",
+      "T^3"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "coefficient_units": [
+      "J/mol",
+      "J/mol/K",
+      "J/mol/K^2",
+      "J/mol/K^3"
+    ]
+  },
+  "comments": "Defect Gibbs gap; also include fixed -RT. Eq. 27. Shares [13,21]."
+}

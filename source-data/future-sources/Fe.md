@@ -808,3 +808,17 @@
 - [ ] [Haydock et al. (1975)](https://doi.org/10.1088/0022-3719/8/16/011) — [Yamamoto et al. (1980)](../Yamamoto1980-Fe.md) [10]: recursion method II, check termination.
 - [ ] Marshall & Lovesey, Theory of Thermal Neutron Scattering (1971), p. 381 — [Yamamoto et al. (1980)](../Yamamoto1980-Fe.md) [11]: method reference, verify angular frequency normalization.
 - [ ] Z. Morita (to be published) — [Yamamoto et al. (1980)](../Yamamoto1980-Fe.md) [13]: identify liquid Fe self-diffusion calculation, unpublished comparison only.
+- [x] [Ågren (1988)](https://doi.org/10.1080/00319108808078586) — [Ågren (1988)](../Agren1988.md): Model basis for Chen–Sundman Eq. 7; distinguishes frozen and equilibrated structure. No Fe measurements. See [Sn](Sn.md), [O-Si](O-Si.md), [C-H-O](C-H-O.md).
+- [ ] [Kauzmann (1948)](https://doi.org/10.1021/cr60135a002) — [Ågren (1988)](../Agren1988.md) [1], theory/comparison: check entropy extrapolation argument.
+- [ ] [Davies (1953)](https://doi.org/10.1080/00018735300101252) — [Ågren (1988)](../Agren1988.md) [2], theory/comparison: check relaxation and pressure relations.
+- [ ] [Goldstein (1963)](https://doi.org/10.1063/1.1734202) — [Ågren (1988)](../Agren1988.md) [3], theory/comparison: check volume vs entropy criteria.
+- [ ] [Roe (1977)](https://doi.org/10.1063/1.323434) — [Ågren (1988)](../Agren1988.md) [5], theory/comparison: check multiple structural variables.
+- [ ] [Gee (1970)](https://doi.org/10.1080/00107517008204410) — [Ågren (1988)](../Agren1988.md) [6], theory/comparison: check polymer pressure analogy only.
+- [ ] [Ramachandrarao (1977)](https://doi.org/10.1007/BF00553936) — [Ågren (1988)](../Agren1988.md) [7], theory/comparison: check metallic glass defect and free-volume assumptions.
+- [ ] [Cohen (1959)](https://doi.org/10.1063/1.1730566) — [Ågren (1988)](../Agren1988.md) [14], theory/comparison: check atomic cage and mobility interpretation.
+- [ ] [Yonezawa (1984)](https://doi.org/10.1016/0022-3093(84)90635-5) — [Ågren (1988)](../Agren1988.md) [15], theory/comparison: check simulation evidence for cage motion.
+- [ ] [Ågren (1988)](../Agren1988.md) [8], source guide: Hillert, Rapidly Solidified Amorphous and Crystalline Alloys (1982); locate original defect model.
+- [ ] [Ågren (1988)](../Agren1988.md) [10], source guide: O’Reilly & Karasz, J. Polym. Sci. C 14 (1966) 49; polymer Cp analogy only.
+- [ ] [Ågren (1988)](../Agren1988.md) [16], source guide: Fowler & Guggenheim, Statistical Thermodynamics (1952); check localization argument.
+- [ ] [Ågren (1988)](../Agren1988.md) [17], source guide: Hirschfelder, Curtiss & Bird, Molecular Theory of Liquids and Gases (1954) p. 274; check communal entropy basis.
+- [ ] [Ågren et al. (1995)](https://doi.org/10.1016/0364-5916(96)00003-X) — Chen & Sundman (2001) p. 633 [1995Ågr], review extrapolation of liquid and amorphous Cp against [Ågren (1988)](../Agren1988.md).

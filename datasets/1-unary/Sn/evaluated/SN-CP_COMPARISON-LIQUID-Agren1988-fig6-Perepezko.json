@@ -1,0 +1,82 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      306.701031,
+      348.195876,
+      395.103093,
+      423.969072,
+      463.659794,
+      494.329897
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        33.576642
+      ],
+      [
+        32.846715
+      ],
+      [
+        31.934307
+      ],
+      [
+        31.20438
+      ],
+      [
+        30.474453
+      ],
+      [
+        29.744526
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 137 (PDF 17), fig6-Perepezko",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "Sn atom",
+    "axis_values": [
+      306.701031,
+      348.195876,
+      395.103093,
+      423.969072,
+      463.659794,
+      494.329897
+    ],
+    "temperature_K": [
+      306.701031,
+      348.195876,
+      395.103093,
+      423.969072,
+      463.659794,
+      494.329897
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "calibration": [
+      10,
+      0.5542857142857143,
+      288,
+      5.48
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Liquid Sn, right axis. Plus markers [21]; crossings and last plus near circle uncertain."
+}

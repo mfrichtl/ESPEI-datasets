@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ENTROPY_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      503.350515,
+      600.773196,
+      700.0
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        82.481752
+      ],
+      [
+        86.861314
+      ],
+      [
+        91.240876
+      ]
+    ]
+  ],
+  "reference": "Ågren (1988), p. 137 (PDF 17), fig6-Hultgren",
+  "bibtex": "Agren1988Glass",
+  "source": {
+    "doi": "10.1080/00319108808078586",
+    "snapshot_sha256": "e9c999c4a93beb6075ed42c58a5506a06be4bdcdfdabd5645ad1f266f571ff0a",
+    "audit": "source-data/Agren1988.md",
+    "raw": "source-data/Agren1988.csv",
+    "basis": "Sn atom",
+    "axis_values": [
+      503.350515,
+      600.773196,
+      700.0
+    ],
+    "temperature_K": [
+      503.350515,
+      600.773196,
+      700.0
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Bulk atomic composition. LIQUID indexes disordered states and comparisons only.",
+    "calibration": [
+      10,
+      0.5542857142857143,
+      288,
+      2.74
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Left axis. Liquid squares [13]."
+}
