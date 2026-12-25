@@ -1,0 +1,112 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_MAGNETIZATION",
+  "units": "emu/g",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        162.889734
+      ],
+      [
+        161.749049
+      ],
+      [
+        160.228137
+      ],
+      [
+        157.756654
+      ],
+      [
+        151.48289
+      ],
+      [
+        147.30038
+      ],
+      [
+        142.357414
+      ],
+      [
+        123.155894
+      ],
+      [
+        94.448669
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 272 (PDF 4), fig5",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Squares; H=axis^(-2) in Oe. Last two below stated 3 kOe fit limit. Linked Fig. 2b and Eq. 2.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K"
+    ],
+    "temperature_K": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "axis_units": "Oe^(-1/2)",
+    "axis_values": [
+      0.004451098,
+      0.00497006,
+      0.005728543,
+      0.007005988,
+      0.00996008,
+      0.011916168,
+      0.014111776,
+      0.022335329,
+      0.031676647
+    ],
+    "calibration": [
+      41.5,
+      25050,
+      0,
+      614,
+      5.26,
+      80
+    ]
+  }
+}

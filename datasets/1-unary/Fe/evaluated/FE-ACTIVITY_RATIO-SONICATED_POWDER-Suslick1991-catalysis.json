@@ -1,0 +1,54 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "SONICATED_POWDER"
+  ],
+  "output": "ACTIVITY_RATIO",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      473.15,
+      523.15
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        10
+      ],
+      [
+        30
+      ]
+    ]
+  ],
+  "reference": "Suslick et al. (1991), p. 416 (PDF 3), catalysis",
+  "bibtex": "Suslick1991Fe",
+  "comments": "Per-gram comparison with 5 micrometre commercial crystalline powder; second ratio linked Fig. 4.",
+  "source": {
+    "doi": "10.1038/353414a0",
+    "snapshot_sha256": "412e627dd5d9f8ffdcd0704c90d6c3aab5b940d8c823299eee465b4f047ba65d",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "CO hydrogenation approx",
+      "cyclohexane combined above"
+    ],
+    "temperature_K": [
+      473.15,
+      523.15
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Initially amorphous powder, transformation possible",
+    "temperature_degC": [
+      200,
+      250
+    ]
+  }
+}

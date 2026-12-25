@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "SONICATED_POWDER"
+  ],
+  "output": "SPECIMEN_ASSAY",
+  "units": "wt.%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        96
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 270 (PDF 2), assay",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Reported limits and approximate contents, not a closed homogeneous alloy. Nominal Fe indexing only.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "Fe above",
+      "C below",
+      "O"
+    ],
+    "temperature_K": [
+      null,
+      null,
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Initially amorphous powder, transformation possible",
+    "ultrasound_kHz": 20,
+    "power_W_cm2": 80,
+    "irradiation_hours": 3,
+    "temperature_degC": 0,
+    "argon": true,
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

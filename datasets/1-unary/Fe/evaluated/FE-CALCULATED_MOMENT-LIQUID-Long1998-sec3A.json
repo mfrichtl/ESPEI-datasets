@@ -26,7 +26,7 @@
   ],
   "reference": "Long et al. (1998), sec3A, p. 10718 (PDF 3)",
   "bibtex": "Long1998Fe",
-  "comments": "Secondary calculation, statistically disordered spins. Check original temperature interpretation.",
+  "comments": "295 K is Long's attribution only. Liebs & Fähnle Table I reports a static statistical state at 7.9 g/cm³, 32 atoms, without temperature. See source-data/Liebs1996-Fe.md.",
   "source": {
     "doi": "10.1103/PhysRevB.57.10716",
     "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",

@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CURIE_TEMPERATURE_ESTIMATE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        302
+      ]
+    ]
+  ],
+  "reference": "Chen & Sundman (2001), p. 634 (PDF 5), Grinstaff-correction",
+  "bibtex": "ChenSundman2001",
+  "comments": "Dependent reinterpretation of 480 K, not adopted Tc. Uses conventional-cell counts as a model assumption.",
+  "source": {
+    "doi": "10.1007/s11669-001-0027-9",
+    "snapshot_sha256": "b1e159b94f35b6d799c20007ec5050d34efe5615bf563e148e1bd0e89406940e",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "Grinstaff-correction"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "Qc": 2,
+    "Qa_approx": 4,
+    "parent_K": 480,
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

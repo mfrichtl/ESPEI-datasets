@@ -109,3 +109,6 @@
 
 - [ ] [Chandesris et al. (1990)](https://doi.org/10.1088/0031-8949/1990/t31/033) — [Long et al. (1998)](../Long1998-Fe.md) [2]; primary metastable film EXAFS, 20 K vs annealing; verify Fe coordination and Co reference, not bulk powders. See [Fe](Fe.md).
 - [ ] [Bellissent et al. (1995)](https://doi.org/10.1088/0031-8949/1995/t57/012) — [Long et al. (1998)](../Long1998-Fe.md) [9]; primary neutron powder structure; check 6.03 g/cm³ basis, hydrogen and oxide subtraction, Fe overlap with [11]. See [Fe](Fe.md), [Co-Fe](Co-Fe.md).
+
+- [ ] [Liebs (1995)](https://doi.org/10.1103/physrevb.51.8664) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [8]. Primary 16-atom calculations and initialization, check repeated Fe cells. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] [Sabiryanov (1995)](https://doi.org/10.1103/physrevb.51.8958) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [18]. Primary exchange integrals at nominal 7.6 g/cm³ for Fe; check Co and density basis. See [Fe](Fe.md).

@@ -1,0 +1,72 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CALCULATED_MOMENT",
+  "units": "mu_B/Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.9
+      ],
+      [
+        1.9
+      ],
+      [
+        1.5
+      ],
+      [
+        1.4
+      ]
+    ]
+  ],
+  "reference": "Liebs & Fähnle (1996), p. 14014 (PDF 3), table1-16-1",
+  "bibtex": "Liebs1996Fe",
+  "comments": "Static LSDA LMTO-ASA. Local magnitudes, not net moments. Printed ± has unspecified statistical meaning. Lowest group may include multiple states.",
+  "source": {
+    "doi": "10.1103/PhysRevB.53.14012",
+    "snapshot_sha256": "ea3191c678054956080eb21d8d287f8fe3e24771b853c0c9c38a13aee8269eb7",
+    "audit": "source-data/Liebs1996-Fe.md",
+    "raw": "source-data/Liebs1996-Fe.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 Pa are placeholders, not calculation conditions. No thermal averaging.",
+    "state": "Structurally disordered solid Fe reference, not liquid",
+    "series": [
+      "lowest: smeared 90",
+      "higher: statistical",
+      "lowest: smeared 90",
+      "lowest: AF"
+    ],
+    "model": "16-1",
+    "axis_units": "g/cm^3",
+    "axis_values": [
+      7.9,
+      7.9,
+      8.4,
+      8.4
+    ],
+    "printed_plus_minus": [
+      0.1,
+      0.2,
+      0.1,
+      0.1
+    ]
+  }
+}

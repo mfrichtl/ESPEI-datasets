@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "units": "g/cm^3",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7.6
+      ]
+    ]
+  ],
+  "reference": "Liebs & Fähnle (1996), p. 14013 (PDF 2), discussion",
+  "bibtex": "Liebs1996Fe",
+  "comments": "Expected value only. Not a measured or optimized density or a disordered-cell calculation here.",
+  "source": {
+    "doi": "10.1103/PhysRevB.53.14012",
+    "snapshot_sha256": "ea3191c678054956080eb21d8d287f8fe3e24771b853c0c9c38a13aee8269eb7",
+    "audit": "source-data/Liebs1996-Fe.md",
+    "raw": "source-data/Liebs1996-Fe.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 Pa are placeholders, not calculation conditions. No thermal averaging.",
+    "state": "Structurally disordered solid Fe reference, not liquid",
+    "series": [
+      "hypothetical approximate"
+    ]
+  }
+}

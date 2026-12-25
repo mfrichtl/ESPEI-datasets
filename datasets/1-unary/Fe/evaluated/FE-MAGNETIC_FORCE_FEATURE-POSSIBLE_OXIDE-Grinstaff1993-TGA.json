@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "POSSIBLE_OXIDE"
+  ],
+  "output": "MAGNETIC_FORCE_FEATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        848
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 272 (PDF 4), TGA",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Both traces, 575 °C. Possible magnetite from oxidation, no quantified phase fraction.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "TGA"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Source tag only",
+    "reported_degC": 575,
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

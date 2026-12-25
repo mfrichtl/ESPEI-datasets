@@ -18,3 +18,5 @@
 
 - [ ] [S Pan (2011)](https://doi.org/10.1103/PhysRevB.84.092201) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [9]. Model for split peaks, verify systems before transferring connectivity. See [Fe](Fe.md).
 - [ ] [H Hermann (1986)](https://doi.org/10.1088/0305-4608/16/2/003) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [13]. Analytical glass structure, recover unschematized Fig. 2 inputs.
+
+- [ ] [N. Cowlam (1985)](https://doi.org/10.1088/0305-4608/15/5/016) — [Sonochemical Fe](../Sonochemical-Fe.md) G22: Primary Fe–B moments and extrapolation, part I vs overlapping part II. See [Fe](Fe.md).

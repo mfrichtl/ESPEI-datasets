@@ -33,8 +33,9 @@ subject to third-party credits; points below are selected numerical readouts.
   correspond respectively to disc radii 25 and 5 µm, not a temperature
   series. Deposition pressure is not a hydrostatic EOS constraint.
 - PDF 5 contrasts noncollinear calculations at 7.39 g/cm³ [30] with a
-  preferred density near 7.6 [31]. Verify whether density is fixed or
-  relaxed, magnetic initialization and structural disorder before comparison.
+  preferred density near 7.6 [31]. [Liebs & Fähnle](Liebs1996-Fe.md)
+  call 7.6 an expectation, not a relaxed result. Their own discussion
+  assigns 7.39 to Krey; check Lorenz & Hafner directly before attributing it.
   Neither density replaces the 6.03 quotation in [Long](Long1998-Fe.md)
   or establishes bulk molar volume. The film and powder samples cannot
   supply an electronic heat-capacity coefficient from resistivity alone.

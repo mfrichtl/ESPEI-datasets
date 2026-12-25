@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "RESONANCE_WIDTH",
+  "units": "kOe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      140
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 273 (PDF 5), FMR",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Derivative peak-to-peak, approximately, increases on cooling.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "FMR"
+    ],
+    "temperature_K": [
+      140
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "frequency_GHz": 9
+  }
+}

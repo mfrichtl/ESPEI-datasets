@@ -1,0 +1,105 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_MAGNETIZATION",
+  "units": "emu/g",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -99.152542
+      ],
+      [
+        -61.864407
+      ],
+      [
+        -45.762712
+      ],
+      [
+        -29.661017
+      ],
+      [
+        -16.101695
+      ],
+      [
+        -4.237288
+      ],
+      [
+        17.79661
+      ],
+      [
+        43.220339
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 271 (PDF 3), fig2b-lower",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Inset detail, same loop not additional observations. No acquisition order inferred.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "lower",
+      "lower",
+      "lower",
+      "lower",
+      "lower",
+      "lower",
+      "lower",
+      "lower"
+    ],
+    "temperature_K": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "axis_units": "Oe",
+    "axis_values": [
+      -1988.33819242,
+      -985.422740525,
+      -693.87755102,
+      -390.670553936,
+      -87.463556851,
+      204.081632653,
+      507.288629738,
+      1008.746355685
+    ],
+    "calibration": [
+      382.5,
+      0.08575,
+      0,
+      155,
+      1.18,
+      0
+    ]
+  }
+}

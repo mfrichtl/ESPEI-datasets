@@ -142,7 +142,8 @@ Crossref metadata checked separately from content. Open leads are in the
   specifically [B–Fe](future-sources/B-Fe.md), [Fe–P](future-sources/Fe-P.md),
   [B–Fe–Ni–P](future-sources/B-Fe-Ni-P.md) and [B–Cu–Fe–Nb–Si](future-sources/B-Cu-Fe-Nb-Si.md).
   [21] Crossref-linked candidate starts at 2407, not printed 283; unresolved.
-- [23] `Liebs1996Fe` calculation; [24–27] recoil method and nanocrystalline
+- [23] [Liebs1996Fe](Liebs1996-Fe.md) is static, not at 295 K as quoted;
+  [24–27] recoil method and nanocrystalline
   comparisons; [28] unpublished Pankhurst, no numerical spectrum to check.
   [29–33] edge references, [Fe–O](future-sources/Fe-O.md) and methods ([32]
   is molecular); [34] Fe80B20 analogue; [35] required for the asymmetric law.

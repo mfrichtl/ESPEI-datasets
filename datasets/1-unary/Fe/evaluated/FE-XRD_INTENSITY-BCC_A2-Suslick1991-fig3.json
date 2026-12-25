@@ -1,0 +1,204 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "XRD_INTENSITY",
+  "units": "counts/s",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        224.880383
+      ],
+      [
+        210.526316
+      ],
+      [
+        196.172249
+      ],
+      [
+        205.741627
+      ],
+      [
+        191.38756
+      ],
+      [
+        583.732057
+      ],
+      [
+        172.248804
+      ],
+      [
+        153.110048
+      ],
+      [
+        129.186603
+      ],
+      [
+        105.263158
+      ],
+      [
+        90.909091
+      ],
+      [
+        81.339713
+      ],
+      [
+        90.909091
+      ],
+      [
+        157.894737
+      ],
+      [
+        81.339713
+      ],
+      [
+        76.555024
+      ],
+      [
+        71.770335
+      ],
+      [
+        62.200957
+      ],
+      [
+        66.985646
+      ],
+      [
+        224.880383
+      ],
+      [
+        66.985646
+      ],
+      [
+        66.985646
+      ]
+    ]
+  ],
+  "reference": "Suslick et al. (1991), p. 416 (PDF 3), fig3",
+  "bibtex": "Suslick1991Fe",
+  "comments": "Selected trace including noise; not integrated intensities. After scan follows 350 °C, 6 h treatment; temperature of scan not given.",
+  "source": {
+    "doi": "10.1038/353414a0",
+    "snapshot_sha256": "412e627dd5d9f8ffdcd0704c90d6c3aab5b940d8c823299eee465b4f047ba65d",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after",
+      "after"
+    ],
+    "temperature_K": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Crystalline Fe comparator",
+    "axis_units": "2theta degree",
+    "axis_values": [
+      35.443786982,
+      37.958579882,
+      40.917159763,
+      43.875739645,
+      44.615384615,
+      45.059171598,
+      45.50295858,
+      47.573964497,
+      51.272189349,
+      55.710059172,
+      60.147928994,
+      63.402366864,
+      64.733727811,
+      65.325443787,
+      66.065088757,
+      69.023668639,
+      74.940828402,
+      80.118343195,
+      82.189349112,
+      82.633136095,
+      83.076923077,
+      84.556213018
+    ],
+    "calibration": [
+      100,
+      6.76,
+      35,
+      567,
+      0.209,
+      0
+    ],
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

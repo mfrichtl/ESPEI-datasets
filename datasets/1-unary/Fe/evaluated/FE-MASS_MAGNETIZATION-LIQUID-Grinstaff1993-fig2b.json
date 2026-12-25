@@ -1,0 +1,140 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_MAGNETIZATION",
+  "units": "emu/g",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -153.277311
+      ],
+      [
+        -149.243697
+      ],
+      [
+        -141.176471
+      ],
+      [
+        -98.151261
+      ],
+      [
+        -84.705882
+      ],
+      [
+        -60.504202
+      ],
+      [
+        -41.680672
+      ],
+      [
+        41.680672
+      ],
+      [
+        60.504202
+      ],
+      [
+        84.705882
+      ],
+      [
+        141.176471
+      ],
+      [
+        150.588235
+      ],
+      [
+        154.621849
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 271 (PDF 3), fig2b",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "SQUID squares. Duplicate fields retained. Central detail in inset; shared field data with Fig. 5.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K",
+      "5 K"
+    ],
+    "temperature_K": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "axis_units": "Oe",
+    "axis_values": [
+      -20000.0,
+      -9945.945945946,
+      -4972.972972973,
+      -1945.945945946,
+      -1945.945945946,
+      -972.972972973,
+      -972.972972973,
+      972.972972973,
+      972.972972973,
+      1945.945945946,
+      4972.972972973,
+      9945.945945946,
+      20000.0
+    ],
+    "calibration": [
+      323,
+      0.00925,
+      0,
+      545,
+      0.74375,
+      0
+    ]
+  }
+}

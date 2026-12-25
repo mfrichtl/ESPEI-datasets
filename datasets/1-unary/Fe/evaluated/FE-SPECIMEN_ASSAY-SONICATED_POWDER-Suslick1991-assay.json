@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "SONICATED_POWDER"
+  ],
+  "output": "SPECIMEN_ASSAY",
+  "units": "wt.%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        96
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ]
+  ],
+  "reference": "Suslick et al. (1991), p. 415 (PDF 2), assay",
+  "bibtex": "Suslick1991Fe",
+  "comments": "Reported limits and approximate contents, not a closed homogeneous alloy. Nominal Fe indexing only.",
+  "source": {
+    "doi": "10.1038/353414a0",
+    "snapshot_sha256": "412e627dd5d9f8ffdcd0704c90d6c3aab5b940d8c823299eee465b4f047ba65d",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "Fe above",
+      "C",
+      "O"
+    ],
+    "temperature_K": [
+      null,
+      null,
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Initially amorphous powder, transformation possible",
+    "ultrasound_kHz": 20,
+    "power_W_cm2": 100,
+    "irradiation_hours": 3,
+    "temperature_degC": 0,
+    "argon": true,
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

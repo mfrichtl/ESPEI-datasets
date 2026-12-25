@@ -1,0 +1,63 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CURIE_TEMPERATURE_ESTIMATE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        270
+      ],
+      [
+        400
+      ],
+      [
+        320
+      ],
+      [
+        100
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 273 (PDF 5), extrapolations",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Secondary zero-solute extrapolations only. Source [24] concerns Fe–Gd alloys.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "Fe–rare earth [23]",
+      "melt spun [24]",
+      "Fe–metalloid [25]",
+      "Fe–Zr"
+    ],
+    "temperature_K": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "NEIGHBOR_ANGLE_DISTRIBUTION",
+  "units": "plotted height (unlabelled)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        9
+      ],
+      [
+        11
+      ],
+      [
+        12
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        2
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ],
+      [
+        6
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ]
+    ]
+  ],
+  "reference": "Liebs & Fähnle (1996), p. 14014 (PDF 3), fig2-smeared",
+  "bibtex": "Liebs1996Fe",
+  "comments": "Illustrative angle distribution, no unique cell or density specified. Centers not bin edges. End bin at frame; do not infer probabilities.",
+  "source": {
+    "doi": "10.1103/PhysRevB.53.14012",
+    "snapshot_sha256": "ea3191c678054956080eb21d8d287f8fe3e24771b853c0c9c38a13aee8269eb7",
+    "audit": "source-data/Liebs1996-Fe.md",
+    "raw": "source-data/Liebs1996-Fe.csv",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 Pa are placeholders, not calculation conditions. No thermal averaging.",
+    "state": "Structurally disordered solid Fe reference, not liquid",
+    "series": [
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90",
+      "smeared 90"
+    ],
+    "axis_units": "degree",
+    "axis_values": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      130,
+      135,
+      140,
+      145,
+      150,
+      155,
+      160,
+      165,
+      170,
+      175,
+      180
+    ],
+    "baseline_pixel_y": 2579,
+    "pixels_per_unit": 14.9
+  }
+}

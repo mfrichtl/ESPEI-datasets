@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "D_SPACING",
+  "units": "angstrom",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.03
+      ],
+      [
+        1.43
+      ],
+      [
+        1.17
+      ],
+      [
+        1.04
+      ]
+    ]
+  ],
+  "reference": "Suslick et al. (1991), p. 415 (PDF 2), XRD",
+  "bibtex": "Suslick1991Fe",
+  "comments": "Reported after heating in nitrogen; no carbide peaks assigned. Measurement T unavailable.",
+  "source": {
+    "doi": "10.1038/353414a0",
+    "snapshot_sha256": "412e627dd5d9f8ffdcd0704c90d6c3aab5b940d8c823299eee465b4f047ba65d",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "temperature_K": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Crystalline Fe comparator",
+    "anneal_degC": 350,
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SATURATION_FIELD_SCALE",
+  "units": "kOe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      5
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        34
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 272 (PDF 4), eq2",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Linked inverse-root field extrapolation at 5 K (3–50 kOe). Field scale Hs is not applied H or coercivity.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "eq2"
+    ],
+    "temperature_K": [
+      5
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten"
+  }
+}

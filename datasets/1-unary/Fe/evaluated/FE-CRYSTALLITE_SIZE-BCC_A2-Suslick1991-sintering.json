@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "CRYSTALLITE_SIZE",
+  "units": "nm",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        50
+      ]
+    ]
+  ],
+  "reference": "Suslick et al. (1991), p. 415 (PDF 2), sintering",
+  "bibtex": "Suslick1991Fe",
+  "comments": "Approximate TEM after heating, not initial particle size.",
+  "source": {
+    "doi": "10.1038/353414a0",
+    "snapshot_sha256": "412e627dd5d9f8ffdcd0704c90d6c3aab5b940d8c823299eee465b4f047ba65d",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "sintering"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Crystalline Fe comparator",
+    "anneal_degC": 350,
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MAGNETIC_MOMENT",
+  "units": "mu_B/Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.6
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 270 (PDF 2), eq1",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Bloch description. Above 50 K at 20 kOe. Unsaturated, extrapolated intercept, not a measured 0 K value.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "eq1"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

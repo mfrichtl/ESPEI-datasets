@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CRYSTALLIZATION_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        800
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 269 (PDF 1), introduction",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Order-of-magnitude prior prediction [4], not the measured DSC peak.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "introduction"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_MAGNETIZATION",
+  "units": "emu/g",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      52.209482,
+      69.615109,
+      99.600399,
+      149.413181,
+      199.619497,
+      224.300854,
+      249.463081,
+      299.594807,
+      324.677402
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        152.655443
+      ],
+      [
+        153.238345
+      ],
+      [
+        151.955961
+      ],
+      [
+        149.196894
+      ],
+      [
+        145.932645
+      ],
+      [
+        144.37824
+      ],
+      [
+        142.279794
+      ],
+      [
+        137.461141
+      ],
+      [
+        134.235752
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 271 (PDF 3), fig3",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Resolved squares, temperature from plotted coordinate to power 2/3. Skip fused cluster near zero. No fitted line counted.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "20 kOe",
+      "20 kOe",
+      "20 kOe",
+      "20 kOe",
+      "20 kOe",
+      "20 kOe",
+      "20 kOe",
+      "20 kOe",
+      "20 kOe"
+    ],
+    "temperature_K": [
+      52.209482,
+      69.615109,
+      99.600399,
+      149.413181,
+      199.619497,
+      224.300854,
+      249.463081,
+      299.594807,
+      324.677402
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "axis_units": "K^(3/2)",
+    "axis_values": [
+      377.245508982,
+      580.838323353,
+      994.011976048,
+      1826.347305389,
+      2820.359281437,
+      3359.281437126,
+      3940.119760479,
+      5185.628742515,
+      5850.299401198
+    ],
+    "calibration": [
+      36,
+      0.167,
+      0,
+      803,
+      25.73333,
+      130
+    ],
+    "field_Oe": 20000
+  }
+}

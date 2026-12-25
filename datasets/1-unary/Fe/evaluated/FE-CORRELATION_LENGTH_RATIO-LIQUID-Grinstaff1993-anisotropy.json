@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CORRELATION_LENGTH_RATIO",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        46
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 272 (PDF 4), anisotropy",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Derived scale; He proportional to (a/Rs)^2, Hr to (a/Rs)^(3/2); estimated Rs/a for shape field ~1 kOe.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "anisotropy"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MAGNETIZATION_MAXIMUM",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        50
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 270 (PDF 2), fig3-text",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Approximate caption, 20 kOe. Low-temperature points overlap, see audit.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "fig3-text"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Amorphous solid reference, not molten",
+    "field_Oe": 20000,
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

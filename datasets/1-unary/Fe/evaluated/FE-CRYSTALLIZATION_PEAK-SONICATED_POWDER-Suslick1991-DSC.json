@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "SONICATED_POWDER"
+  ],
+  "output": "CRYSTALLIZATION_PEAK",
+  "units": "degC",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        308
+      ]
+    ]
+  ],
+  "reference": "Suslick et al. (1991), p. 415 (PDF 2), DSC",
+  "bibtex": "Suslick1991Fe",
+  "comments": "Exotherm. Kinetic peak, no integrated enthalpy. Fig. 2 at 10 °C/min; 581.15 K.",
+  "source": {
+    "doi": "10.1038/353414a0",
+    "snapshot_sha256": "412e627dd5d9f8ffdcd0704c90d6c3aab5b940d8c823299eee465b4f047ba65d",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "DSC"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Initially amorphous powder, transformation possible",
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "SONICATED_POWDER"
+  ],
+  "output": "TRANSIENT_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        5000
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 269 (PDF 1), cavitation",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Rounded prior cavitation estimate, not Fe temperature.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "cavitation"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Initially amorphous powder, transformation possible",
+    "lifetime_upper_ns": 1,
+    "rate_lower_exclusive_K_s": 1000000000.0,
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}

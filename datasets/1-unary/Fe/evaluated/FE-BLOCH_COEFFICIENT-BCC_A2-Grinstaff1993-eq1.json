@@ -1,0 +1,45 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "BLOCH_COEFFICIENT",
+  "units": "K^(-3/2)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3.5e-06
+      ]
+    ]
+  ],
+  "reference": "Grinstaff et al. (1993), p. 270 (PDF 2), eq1",
+  "bibtex": "Grinstaff1993Fe",
+  "comments": "Bloch description. Crystalline reference parameters, not new independent points.",
+  "source": {
+    "doi": "10.1103/PhysRevB.48.269",
+    "snapshot_sha256": "78d7584eead7605b0b4190aae61028fd561dc6d23b1983a7902312affa23f173",
+    "audit": "source-data/Sonochemical-Fe.md",
+    "raw": "source-data/Sonochemical-Fe.csv",
+    "series": [
+      "eq1"
+    ],
+    "temperature_K": [
+      null
+    ],
+    "pressure": "Unreported, nominal Pa index only.",
+    "state": "Crystalline Fe comparator",
+    "index_only": "Missing temperature indexed at zero, never evaluate."
+  }
+}
