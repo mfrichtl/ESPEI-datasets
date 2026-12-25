@@ -34,3 +34,4 @@
 - [ ] [Chieux et al. (1984)](https://doi.org/10.1088/0305-4608/14/10/005) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [9]: verify transfer of residual H correction.
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [8]: verify multiple scattering correction for the powder cells.
 - [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md).
+- [ ] [Kakehashi (1989)](https://doi.org/10.1103/physrevb.40.9080) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [26]: Model comparison: verify local environments and temperature range.

@@ -1,0 +1,66 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "LA"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_GLASS_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      0.870337,
+      0.847247,
+      0.824156,
+      0.792185,
+      0.698046,
+      0.651865
+    ]
+  },
+  "values": [
+    [
+      [
+        47.44186,
+        36.27907,
+        27.906977,
+        20.465116,
+        13.953488,
+        14.883721
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9208 (PDF 2), fig1",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Secondary [30] marker centers only. Dotted branch. Check freezing protocol and sample overlap.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      0.870337,
+      0.847247,
+      0.824156,
+      0.792185,
+      0.698046,
+      0.651865
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "X_FE",
+    "calibration": [
+      623,
+      -563,
+      459,
+      1.075
+    ],
+    "frame": "crop2"
+  }
+}

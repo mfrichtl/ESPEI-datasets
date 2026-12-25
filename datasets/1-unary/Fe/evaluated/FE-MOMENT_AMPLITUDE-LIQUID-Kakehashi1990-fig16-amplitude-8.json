@@ -1,0 +1,77 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MOMENT_AMPLITUDE",
+  "units": "mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0.397614,
+      33.797217,
+      66.799205,
+      100.596421,
+      133.996024
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.541667
+      ],
+      [
+        2.541667
+      ],
+      [
+        2.558333
+      ],
+      [
+        2.575
+      ],
+      [
+        2.583333
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9218 (PDF 12), fig16-amplitude-8",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "RMS moment, upper curves; n=8/12 near overlap.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      0.397614,
+      33.797217,
+      66.799205,
+      100.596421,
+      133.996024
+    ],
+    "temperature_K": [
+      0.397614,
+      33.797217,
+      66.799205,
+      100.596421,
+      133.996024
+    ],
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "K",
+    "calibration": [
+      47,
+      2.515,
+      484,
+      120
+    ],
+    "contracted_neighbors": 8,
+    "frame": "crop12"
+  }
+}

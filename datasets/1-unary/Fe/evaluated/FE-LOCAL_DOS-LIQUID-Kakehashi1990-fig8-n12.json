@@ -1,0 +1,120 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOCAL_DOS",
+  "units": "states/(Ry atom)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.403226
+      ],
+      [
+        9.274194
+      ],
+      [
+        21.370968
+      ],
+      [
+        25.806452
+      ],
+      [
+        16.129032
+      ],
+      [
+        16.532258
+      ],
+      [
+        18.548387
+      ],
+      [
+        18.548387
+      ],
+      [
+        25.806452
+      ],
+      [
+        57.66129
+      ],
+      [
+        32.258065
+      ],
+      [
+        11.290323
+      ],
+      [
+        4.435484
+      ],
+      [
+        2.822581
+      ],
+      [
+        0.806452
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9216 (PDF 10), fig8-n12",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Selected noninteracting traces. Assignment approximate close to crossings.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      -0.398406,
+      -0.306773,
+      -0.250996,
+      -0.199203,
+      -0.143426,
+      -0.095618,
+      -0.043825,
+      -0.007968,
+      0.023904,
+      0.051793,
+      0.075697,
+      0.099602,
+      0.131474,
+      0.219124,
+      0.310757
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "omega (Ry)",
+    "calibration": [
+      248,
+      251,
+      870,
+      2.48
+    ],
+    "contracted_neighbors": 12
+  }
+}

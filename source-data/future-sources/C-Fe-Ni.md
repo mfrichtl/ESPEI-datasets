@@ -22,3 +22,4 @@
 ## Ingested (scoped)
 
 - [x] [Bradley (1978), Chapter X](../Bradley1978-nickel-alloys.md#citation-and-overlap) — source audit only: the tables re-reduce Smith and Wada, not new Fe–Ni–C measurements. No records duplicated.
+- [ ] [Ishio (1986)](https://doi.org/10.1088/0305-4608/16/8/022) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [31]: Primary magnetic diagram, check freezing versus ordering.

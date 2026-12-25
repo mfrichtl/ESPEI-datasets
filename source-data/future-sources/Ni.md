@@ -189,3 +189,7 @@
 - [ ] [Liebs (1995)](https://doi.org/10.1103/physrevb.51.8664) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [8]. Primary 16-atom calculations and initialization, check repeated Fe cells. See [Fe](Fe.md), [Co](Co.md).
 
 - [ ] [Ichikawa (1973)](https://doi.org/10.1002/pssa.2210190237) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [11]: Fe and Ni film diffraction; check comparison with powders. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] [Fujiwara (1979)](https://doi.org/10.1088/0305-4608/9/10/011) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [6]: Check transport and phase-resolved electronic spectra. See [Fe](Fe.md), [Co](Co.md).
+- [ ] [Hubbard (1981)](https://doi.org/10.1103/physrevb.23.5974) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [13]: Theory lead: check approximations and reference conventions.
+- [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevlett.57.2211) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Volume-dependent branches; check [53] private DOS lineage. See [Fe](Fe.md), [Co](Co.md).
+- [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevb.34.1784) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Check FCC DOS, volume and magnetization branches; print year differs. See [Fe](Fe.md), [Co](Co.md).

@@ -1,0 +1,76 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EXCHANGE_PAIR_ENERGY",
+  "units": "10^-3 Ry",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.108434
+      ],
+      [
+        -0.204819
+      ],
+      [
+        -0.168675
+      ],
+      [
+        0.192771
+      ],
+      [
+        0.168675
+      ],
+      [
+        0.084337
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9217 (PDF 11), fig13-pair-n12",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Negative exchange pair functional, solid left scale. Selected outer portions.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      -2.984127,
+      -2.079365,
+      -1.301587,
+      1.698413,
+      2.380952,
+      2.968254
+    ],
+    "temperature_K": 35,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "xi (mu_B)",
+    "calibration": [
+      813,
+      63,
+      169,
+      83
+    ],
+    "contracted_neighbors": 12,
+    "frame": "crop11"
+  }
+}

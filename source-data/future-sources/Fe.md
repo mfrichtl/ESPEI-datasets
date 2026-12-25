@@ -611,7 +611,7 @@
 
 - [ ] [K Tiwari (2021)](https://doi.org/10.1016/j.pmatsci.2021.100794) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [5]. Nanoalloy review, size and magnetic blocking.
 - [ ] [K Chattopadhyay (1997)](https://doi.org/10.1016/S0079-6425(97)00030-3) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [6]. Superheating review; separate kinetic and equilibrium temperatures.
-- [ ] [R Yamamoto (1979)](https://doi.org/10.1088/0305-4608/9/4/008) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [7]. Structural model: verify 0.66 packing and ratio vs mean face statistics.
+- [ ] [R Yamamoto (1979)](https://doi.org/10.1088/0305-4608/9/4/008) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [7]. Structural model: verify 0.66 packing and ratio vs mean face statistics. [Kakehashi (1990)](../Kakehashi1990-Fe.md) [40]: Verify first peak width and Fig. 2 replot.
 - [ ] March NH (2009) Liquid metals, concepts and theory: Cambridge. Cambridge University Press, UK — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [8]. Liquid theory guide, verify pair-density normalization.
 - [ ] [S Pan (2011)](https://doi.org/10.1103/PhysRevB.84.092201) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [9]. Model for split peaks, verify systems before transferring connectivity. See [B-Fe](B-Fe.md).
 - [ ] [JD Bernal (1964)](https://doi.org/10.1098/rspa.1964.0147) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [10]. Historical liquid packing model; distinguish from quenched glass.
@@ -631,9 +631,9 @@
 - [ ] [AS Edelstein (1997)](https://doi.org/10.1016/S0079-6425(97)00005-4) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [48]. Nanomaterials review, identify chalcogenide spacer systems.
 - [ ] [O Bostanjoglo (1975)](https://doi.org/10.1002/pssa.2210320108) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [50]. Primary stress and critical film thickness on carbon, verify radii.
 
-- [ ] [Saito (1986)](https://doi.org/10.1088/0305-4608/16/7/018) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [1]. Primary AC susceptibility under DC bias; verify spin-glass extrapolation. See [Fe-Zr](Fe-Zr.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [7]: Resolve printed >7.5 at.% Fe vs Zr and freezing bounds. See [Fe-Zr](Fe-Zr.md).
-- [ ] [Coey (1981)](https://doi.org/10.1088/0305-4608/11/12/018) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [2]. Primary Y–Fe magnetism; citation conflicts with Fe–Zr context, check extrapolation. See [Fe-Y](Fe-Y.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [5]: Check Fe-poor inhomogeneity and relationship to Fe–Zr. See [Fe-Y](Fe-Y.md).
-- [ ] [Ryan (1987)](https://doi.org/10.1103/physrevb.35.8630) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [3]. Primary Fe-rich glasses; test asperomagnetic extrapolation. See [Fe-Zr](Fe-Zr.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [4]: Figs. 11–12, magnetization vs local hyperfine conversion and actual compositions. See [Fe-Zr](Fe-Zr.md).
+- [ ] [Saito (1986)](https://doi.org/10.1088/0305-4608/16/7/018) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [1]. Primary AC susceptibility under DC bias; verify spin-glass extrapolation. See [Fe-Zr](Fe-Zr.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [7]: Resolve printed >7.5 at.% Fe vs Zr and freezing bounds. See [Fe-Zr](Fe-Zr.md). [Kakehashi (1990)](../Kakehashi1990-Fe.md) [17]: Verify freezing protocol, composition and unary extrapolation. See [Fe-Zr](Fe-Zr.md).
+- [ ] [Coey (1981)](https://doi.org/10.1088/0305-4608/11/12/018) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [2]. Primary Y–Fe magnetism; citation conflicts with Fe–Zr context, check extrapolation. See [Fe-Y](Fe-Y.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [5]: Check Fe-poor inhomogeneity and relationship to Fe–Zr. See [Fe-Y](Fe-Y.md). [Kakehashi (1990)](../Kakehashi1990-Fe.md) [15]: Primary Fe–Y magnetism; verify overlap with Fig. 1. See [Fe-Y](Fe-Y.md).
+- [ ] [Ryan (1987)](https://doi.org/10.1103/physrevb.35.8630) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [3]. Primary Fe-rich glasses; test asperomagnetic extrapolation. See [Fe-Zr](Fe-Zr.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [4]: Figs. 11–12, magnetization vs local hyperfine conversion and actual compositions. See [Fe-Zr](Fe-Zr.md). [Kakehashi (1990)](../Kakehashi1990-Fe.md) [16]: Check primary glass temperatures against Fig. 1. See [Fe-Zr](Fe-Zr.md).
 - [ ] [Handschuh (1993)](https://doi.org/10.1016/0304-8853(93)90409-u) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [4]. Primary layered Fe/Y, check thickness and limits on spin-glass behavior. See [Fe-Y](Fe-Y.md).
 - [ ] [Krey (1992)](https://doi.org/10.1016/0304-8853(92)90232-d) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [5]. Tight-binding comparison; verify density series and moment ratio. See [Fe-Zr](Fe-Zr.md). [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [27]: Check spin-glass vs asperomagnetic energy differences. See [Fe-Zr](Fe-Zr.md).
 - [ ] [Andersen (1984)](https://doi.org/10.1103/physrevlett.53.2571) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [7]. Tight-binding method; verify transfer integrals used in [6]. [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [28]: Canonical transformation; also Jepsen & Sob, Lecture Notes in Physics 283 (1987), check screened constants.
@@ -684,11 +684,11 @@
 - [ ] [Xianyu (1985)](https://doi.org/10.1088/0305-4608/15/8/018) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [2]: Neutron structure and magnetic comparison; check composition dependence. See [B-Fe](B-Fe.md).
 - [ ] [Malozemoff (1983)](https://doi.org/10.1016/0304-8853(83)90492-4) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [6]: Fig. 12b secondary magnetization, check averaging basis and temperature. See [Fe-Zr](Fe-Zr.md).
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [12]: Kakehashi, Phys. Rev. B 40 (1989) 11051; verify locator and first-order prediction.
-- [ ] [Kakehashi (1990)](https://doi.org/10.1103/physrevb.41.9207) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [12]: Finite-T local environment theory; test liquid and amorphous magnetic entropy conventions.
+- [x] [Kakehashi (1990)](https://doi.org/10.1103/physrevb.41.9207) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [12]: Finite-T local environment theory; test liquid and amorphous magnetic entropy conventions. [Kakehashi (1990)](../Kakehashi1990-Fe.md) — disabled theory and Fig. 1 alloy replot; primary attribution pending. See [Fe-La](Fe-La.md), [Fe-Zr](Fe-Zr.md), [Ce-Fe](Ce-Fe.md), [Fe-Lu](Fe-Lu.md), [Fe-Y](Fe-Y.md).
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [13]: Cyrot, J. Phys. 33 (1972) 25; functional integral method, verify citation.
-- [ ] [Matsubara (1974)](https://doi.org/10.1143/ptp.52.1124) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [14]: Distribution method for Ising mixtures, check restrictions.
+- [ ] [Matsubara (1974)](https://doi.org/10.1143/ptp.52.1124) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [14]: Distribution method for Ising mixtures, check restrictions. [Kakehashi (1990)](../Kakehashi1990-Fe.md) [28]: Theory lead: check approximations and reference conventions. [Kakehashi (1990)](../Kakehashi1990-Fe.md) [48]: Theory lead: check approximations and reference conventions.
 - [ ] [Yu (1994)](https://doi.org/10.1103/physrevb.49.352) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [15]: Finite-temperature model; verify density transition and alloy coverage. See [Fe-Zr](Fe-Zr.md).
-- [ ] [Krompiewski (1987)](https://doi.org/10.1016/0304-8853(87)90107-7) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [16]: Fe–B simulation, check whether pure Fe compression is actually covered. See [B-Fe](B-Fe.md).
+- [ ] [Krompiewski (1987)](https://doi.org/10.1016/0304-8853(87)90107-7) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [16]: Fe–B simulation, check whether pure Fe compression is actually covered. See [B-Fe](B-Fe.md). [Kakehashi (1990)](../Kakehashi1990-Fe.md) [9]: Fe–B calculation; verify role of disorder. See [B-Fe](B-Fe.md).
 - [ ] [Turek & Hafner (1992)](https://doi.org/10.1103/PhysRevB.46.247) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [17]: starts at 247, not printed 246. Verify density grid, moment definitions and Fig. 5 crosses.
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [18]: Skriver, The LMTO Method (1984), method reference.
 - [ ] [Nowak (1991)](https://doi.org/10.1103/physrevb.44.3577) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [19]: Fe80B20 recursion; check local vs averaged potential. See [B-Fe](B-Fe.md).
@@ -711,3 +711,48 @@
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [38]: Beer & Pettifor, Electronic Structure of Complex Systems (1984), terminator.
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [39]: Zweck & Hoffmann, Rapidly Quenched Metals V (1985) p. 509, verify HREM interpretation.
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [42]: Suzuki, Oikawa, Wu, Kamiyama & Kai, JIMIS-5, Trans. JIM Suppl. 29 (1988) 143; verify film density, 1.8 μB definition and measurement temperature.
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [1]: Ziman, Models of Disorder (1979), disorder review.
+- [ ] [Roth (1974)](https://doi.org/10.1103/physrevb.9.2476) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [2]: Theory lead: check approximations and reference conventions.
+- [ ] [Asano (1980)](https://doi.org/10.1088/0305-4608/10/1/016) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [3]: Theory lead: check approximations and reference conventions.
+- [ ] [Heine (1980)](https://doi.org/10.1016/s0081-1947(08)60503-2) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [4]: Recursion review, check DOS conventions.
+- [ ] [H. L. Skriver (1984)](https://doi.org/10.1007/978-3-642-81844-8) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [5]: LMTO method guide.
+- [ ] [Fujiwara (1979)](https://doi.org/10.1088/0305-4608/9/10/011) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [6]: Check transport and phase-resolved electronic spectra. See [Co](Co.md), [Ni](Ni.md).
+- [ ] [Fujiwara (1984)](https://doi.org/10.1016/0022-3093(84)90679-3) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [7]: Check 1500-atom Fe structure and overlap with unpublished [52].
+- [ ] [Fairlie (1982)](https://doi.org/10.1088/0305-4608/12/8/011) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [8]: Theory lead: check approximations and reference conventions.
+- [ ] [S. Krompiewski (1988)](https://doi.org/10.1016/0304-8853(88)90160-6) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [9]: Verify alloy scope and connection to preceding Fe–B calculation. See [B-Fe](B-Fe.md).
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [10]: Capellmann (ed.), Metallic Magnetism (1987), review.
+- [ ] [Kakehashi (1989)](https://doi.org/10.1103/physrevb.40.11063) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [11]: Single-site comparator for Figs. 10–11; verify melting susceptibility and Curie constants.
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [12]: Cyrot, J. Phys. 33 (1972) 25, functional integral; verify locator.
+- [ ] [Hubbard (1979)](https://doi.org/10.1103/physrevb.19.2626) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [13]: Theory lead: check approximations and reference conventions.
+- [ ] [Hubbard (1979)](https://doi.org/10.1103/physrevb.20.4584) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [13]: Theory lead: check approximations and reference conventions.
+- [ ] [Hasegawa (1979)](https://doi.org/10.1143/jpsj.46.1504) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [14]: Theory lead: check approximations and reference conventions.
+- [ ] [Hasegawa (1980)](https://doi.org/10.1143/jpsj.49.178) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [14]: Theory lead: check approximations and reference conventions.
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [18]: Wakabayashi et al., Physics of Magnetic Materials (1987) p. 342; verify alloy coverage and overlap with [30]. See [Fe-La](Fe-La.md).
+- [ ] [Kakehashi (1981)](https://doi.org/10.1143/jpsj.50.3177) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [19]: Theory lead: check approximations and reference conventions.
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [25]: Kakehashi & Hosohata, J. Phys. Colloq. 49 C8-73 (1988); verify alloy and method.
+- [ ] [Kakehashi (1986)](https://doi.org/10.1103/physrevb.34.3243) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [27]: Theory lead: check approximations and reference conventions.
+- [ ] [Katsura (1979)](https://doi.org/10.1088/0022-3719/12/14/019) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [29]: Theory lead: check approximations and reference conventions.
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [30]: Fukamichi, Goto, Komatsu & Wakabayashi, Fourth International Conference on the Physics of Magnetic Materials (1989) p. 354. Trace Fig. 1 symbols, methods, compositions and shared runs; proceedings unavailable. See [Fe-La](Fe-La.md), [Fe-Zr](Fe-Zr.md), [Ce-Fe](Ce-Fe.md), [Fe-Lu](Fe-Lu.md), [Fe-Y](Fe-Y.md).
+- [ ] [Kakehashi (1989)](https://doi.org/10.1103/physrevb.40.11059) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [33]: Ground-state model; compare with [11] and resolve Lorenz [12] printed 11051.
+- [ ] [Gutzwiller (1963)](https://doi.org/10.1103/physrevlett.10.159) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [35]: Theory lead: check approximations and reference conventions.
+- [ ] [Hubbard (1963)](https://doi.org/10.1098/rspa.1963.0204) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [36]: Theory lead: check approximations and reference conventions.
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [37]: Stratonovich, Sov. Phys. Dokl. 2 (1958) 416, method.
+- [ ] [Hubbard (1959)](https://doi.org/10.1103/physrevlett.3.77) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [38]: Theory lead: check approximations and reference conventions.
+- [ ] [Shiba (1971)](https://doi.org/10.1143/ptp.46.77) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [39]: Theory lead: check approximations and reference conventions.
+- [ ] [Matsuura (1989)](https://doi.org/10.1088/0953-8984/1/11/016) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [41]: Check Fe90La10 first-shell width underlying 0.067, separate from pure Fe simulation. See [Fe-La](Fe-La.md).
+- [ ] [Miwa (1979)](https://doi.org/10.1016/0304-8853(79)90181-1) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [42]: Theory lead: check approximations and reference conventions.
+- [ ] [Hamada (1979)](https://doi.org/10.1143/jpsj.46.1759) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [44]: Theory lead: check approximations and reference conventions.
+- [ ] [Kakehashi (1981)](https://doi.org/10.1143/jpsj.50.1505) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [45]: Theory lead: check approximations and reference conventions.
+- [ ] [Bieber (1981)](https://doi.org/10.1016/0038-1098(81)91067-x) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [46]: Theory lead: check approximations and reference conventions.
+- [ ] [Soven (1967)](https://doi.org/10.1103/physrev.156.809) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [47]: Theory lead: check approximations and reference conventions.
+- [ ] [Velický (1968)](https://doi.org/10.1103/physrev.175.747) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [47]: Theory lead: check approximations and reference conventions.
+- [ ] [Cowley (1950)](https://doi.org/10.1103/physrev.77.669) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [49]: Theory lead: check approximations and reference conventions.
+- [ ] [S. F. Edwards (1975)](https://doi.org/10.1088/0305-4608/5/5/017) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [50]: Theory lead: check approximations and reference conventions.
+- [ ] [Sherrington (1975)](https://doi.org/10.1103/physrevlett.35.1792) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [51]: Theory lead: check approximations and reference conventions.
+- [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevlett.57.2211) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Volume-dependent branches; check [53] private DOS lineage. See [Co](Co.md), [Ni](Ni.md).
+- [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevb.34.1784) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Check FCC DOS, volume and magnetization branches; print year differs. See [Co](Co.md), [Ni](Ni.md).
+- [ ] [Poulsen (1976)](https://doi.org/10.1088/0305-4608/6/9/002) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [54]: Check inverse-distance exponent and applicability to amorphous Fe.
+- [ ] [Janak (1977)](https://doi.org/10.1103/physrevb.16.255) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [55]: Verify Stoner convention for 0.068 Ry.
+- [ ] [Wood (1962)](https://doi.org/10.1103/physrev.126.517) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [56]: Check BCC band input to Krey tight binding.
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) — [34] Krey, Krompiewski & Krauss, unpublished. Trace 54-site calculation, field and later publications before comparing 1.4 μB. See [Fe-Zr](Fe-Zr.md).
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) — [52] Fujiwara, unpublished. Original DOS grid unavailable; check relationship to [7].

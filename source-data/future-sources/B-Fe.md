@@ -23,7 +23,8 @@
 
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [1]: Fernandez-Baca & Ching (eds.), The Magnetism of Amorphous Metals and Alloys (1994); review, trace alloy extrapolations. See [Fe](Fe.md), [Fe-Zr](Fe-Zr.md), [Fe-Y](Fe-Y.md), [Fe-P](Fe-P.md).
 - [ ] [Xianyu (1985)](https://doi.org/10.1088/0305-4608/15/8/018) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [2]: Neutron structure and magnetic comparison; check composition dependence. See [Fe](Fe.md).
-- [ ] [Krompiewski (1987)](https://doi.org/10.1016/0304-8853(87)90107-7) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [16]: Fe–B simulation, check whether pure Fe compression is actually covered. See [Fe](Fe.md).
+- [ ] [Krompiewski (1987)](https://doi.org/10.1016/0304-8853(87)90107-7) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [16]: Fe–B simulation, check whether pure Fe compression is actually covered. See [Fe](Fe.md). [Kakehashi (1990)](../Kakehashi1990-Fe.md) [9]: Fe–B calculation; verify role of disorder. See [Fe](Fe.md).
 - [ ] [Nowak (1991)](https://doi.org/10.1103/physrevb.44.3577) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [19]: Fe80B20 recursion; check local vs averaged potential. See [Fe](Fe.md).
 - [ ] [Bratkovsky (1993)](https://doi.org/10.1088/0953-8984/5/19/018) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [20]: Averaging and electronic structure in Ni–B, Fe–B and Zr–Be. See [B-Ni](B-Ni.md), [Be-Zr](Be-Zr.md), [Fe](Fe.md).
 - [ ] [Hafner (1994)](https://doi.org/10.1103/physrevb.49.285) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [22]: Primary spin-polarized calculations, verify chemical dependence. See [Fe](Fe.md).
+- [ ] [S. Krompiewski (1988)](https://doi.org/10.1016/0304-8853(88)90160-6) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [9]: Verify alloy scope and connection to preceding Fe–B calculation. See [Fe](Fe.md).

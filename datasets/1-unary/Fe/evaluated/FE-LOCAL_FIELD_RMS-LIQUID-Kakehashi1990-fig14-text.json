@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOCAL_FIELD_RMS",
+  "units": "mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.2
+      ],
+      [
+        2.5
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9218 (PDF 12), fig14-text",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Low-T exchange variable xi rms, approximate, axis contracted neighbor count. Not the Fig. 16 second moment.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      6,
+      0
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "neighbors"
+  }
+}

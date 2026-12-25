@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_GLASS_ORDER",
+  "units": "mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      2.385686,
+      19.085487,
+      35.387674,
+      50.894632,
+      66.40159,
+      81.11332,
+      89.860835
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.141667
+      ],
+      [
+        0.95
+      ],
+      [
+        0.775
+      ],
+      [
+        0.6
+      ],
+      [
+        0.425
+      ],
+      [
+        0.25
+      ],
+      [
+        0.108333
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9218 (PDF 12), fig16-order-mean",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "RMS thermal mean, lower curves. Dotted mean overlaps Fig. 11.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      2.385686,
+      19.085487,
+      35.387674,
+      50.894632,
+      66.40159,
+      81.11332,
+      89.860835
+    ],
+    "temperature_K": [
+      2.385686,
+      19.085487,
+      35.387674,
+      50.894632,
+      66.40159,
+      81.11332,
+      89.860835
+    ],
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "K",
+    "calibration": [
+      47,
+      2.515,
+      484,
+      120
+    ],
+    "contracted_neighbors": "mean",
+    "frame": "crop12"
+  }
+}

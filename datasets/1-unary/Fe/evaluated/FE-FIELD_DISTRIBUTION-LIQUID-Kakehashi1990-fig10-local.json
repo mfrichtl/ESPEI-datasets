@@ -1,0 +1,130 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "FIELD_DISTRIBUTION",
+  "units": "p(xi), plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.004739
+      ],
+      [
+        0.061611
+      ],
+      [
+        0.156398
+      ],
+      [
+        0.227488
+      ],
+      [
+        0.260664
+      ],
+      [
+        0.227488
+      ],
+      [
+        0.170616
+      ],
+      [
+        0.218009
+      ],
+      [
+        0.2891
+      ],
+      [
+        0.303318
+      ],
+      [
+        0.255924
+      ],
+      [
+        0.170616
+      ],
+      [
+        0.218009
+      ],
+      [
+        0.265403
+      ],
+      [
+        0.208531
+      ],
+      [
+        0.07109
+      ],
+      [
+        0.004739
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9216 (PDF 10), fig10-local",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Exchange variable distribution; T not given. Not Fig. 15.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      -2.453988,
+      -2.254601,
+      -2.08589,
+      -1.871166,
+      -1.641104,
+      -1.211656,
+      -0.720859,
+      -0.398773,
+      -0.168712,
+      0.030675,
+      0.291411,
+      0.736196,
+      1.119632,
+      1.656442,
+      1.947853,
+      2.254601,
+      2.515337
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "xi (mu_B)",
+    "calibration": [
+      227,
+      65.2,
+      343,
+      211
+    ],
+    "frame": "v10"
+  }
+}

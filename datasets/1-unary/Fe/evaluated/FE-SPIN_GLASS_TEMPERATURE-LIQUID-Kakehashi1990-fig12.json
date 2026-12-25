@@ -1,0 +1,94 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_GLASS_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        6.451613
+      ],
+      [
+        16.129032
+      ],
+      [
+        25.806452
+      ],
+      [
+        40.322581
+      ],
+      [
+        54.83871
+      ],
+      [
+        74.193548
+      ],
+      [
+        95.16129
+      ],
+      [
+        122.580645
+      ],
+      [
+        162.903226
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9217 (PDF 11), fig12",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Calculated; extrapolated below 25 K. Prefer printed Fig. 11 cusp values.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      0.000392,
+      0.009412,
+      0.020392,
+      0.02902,
+      0.039216,
+      0.047059,
+      0.054902,
+      0.061569,
+      0.068627,
+      0.076078
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "relative distance spread",
+    "calibration": [
+      111,
+      2550,
+      851,
+      0.62
+    ]
+  }
+}

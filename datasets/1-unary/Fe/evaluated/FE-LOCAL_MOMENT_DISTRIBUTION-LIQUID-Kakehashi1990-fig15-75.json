@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOCAL_MOMENT_DISTRIBUTION",
+  "units": "g(M), plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      75,
+      75,
+      75,
+      75,
+      75,
+      75,
+      75,
+      75,
+      75
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.007203
+      ],
+      [
+        0.016807
+      ],
+      [
+        0.021609
+      ],
+      [
+        0.112845
+      ],
+      [
+        0.320528
+      ],
+      [
+        0.112845
+      ],
+      [
+        0.021609
+      ],
+      [
+        0.016807
+      ],
+      [
+        0.007203
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9218 (PDF 12), fig15-75",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Selected visible step heights only; do not normalize as point probabilities.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      -0.885496,
+      -0.580153,
+      -0.396947,
+      -0.198473,
+      0.0,
+      0.198473,
+      0.412214,
+      0.610687,
+      0.916031
+    ],
+    "temperature_K": 75,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "M (mu_B)",
+    "calibration": [
+      202,
+      65.5,
+      404,
+      833
+    ],
+    "frame": "v12"
+  }
+}

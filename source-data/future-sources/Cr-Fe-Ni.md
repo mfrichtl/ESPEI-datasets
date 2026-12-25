@@ -9,3 +9,4 @@
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: p. 446 secondary steel results, [34] temperature unit conflict. See [Fe](Fe.md).
 - [ ] Kondorskii & Sedov, J. Appl. Phys. Suppl. 31 (1960), 331S–335S; primary 18/9 steel susceptibility, intercept sign — [Kohlhaas (1965)](../Kohlhaas1965.md) [29].
 - [ ] Gonser et al., J. Appl. Phys. 34 (1963), 2373–2378; verify Mössbauer fields, precipitate anneals and steel °C vs K — [Kohlhaas (1965)](../Kohlhaas1965.md) [34]. See [Cu-Fe](Cu-Fe.md), [Fe](Fe.md).
+- [ ] [Acet (1987)](https://doi.org/10.1016/0304-8853(87)90280-0) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [32]: Check primary magnetovolume and freezing data.

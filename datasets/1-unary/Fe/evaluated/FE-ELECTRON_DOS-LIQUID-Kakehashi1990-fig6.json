@@ -1,0 +1,145 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ELECTRON_DOS",
+  "units": "states/(Ry atom)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        1.183432
+      ],
+      [
+        5.680473
+      ],
+      [
+        13.491124
+      ],
+      [
+        18.224852
+      ],
+      [
+        27.218935
+      ],
+      [
+        28.402367
+      ],
+      [
+        23.668639
+      ],
+      [
+        22.485207
+      ],
+      [
+        27.218935
+      ],
+      [
+        27.218935
+      ],
+      [
+        27.928994
+      ],
+      [
+        37.39645
+      ],
+      [
+        46.390533
+      ],
+      [
+        42.366864
+      ],
+      [
+        24.615385
+      ],
+      [
+        16.094675
+      ],
+      [
+        5.680473
+      ],
+      [
+        3.076923
+      ],
+      [
+        1.893491
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9215 (PDF 9), fig6",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Input d DOS, selected trace segments [52,53]; crowded crossings approximate.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      -0.337931,
+      -0.291954,
+      -0.222989,
+      -0.167816,
+      -0.14023,
+      -0.114943,
+      -0.101149,
+      -0.066667,
+      -0.041379,
+      0.016092,
+      0.052874,
+      0.073563,
+      0.098851,
+      0.117241,
+      0.126437,
+      0.135632,
+      0.147126,
+      0.167816,
+      0.193103,
+      0.301149
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "omega (Ry)",
+    "calibration": [
+      248,
+      435,
+      331,
+      4.225
+    ],
+    "frame": "crop6"
+  }
+}

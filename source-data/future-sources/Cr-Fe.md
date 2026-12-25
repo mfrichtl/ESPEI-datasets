@@ -7,3 +7,4 @@
 - [ ] [Martínez et al. (2012)](https://doi.org/10.1103/PhysRevB.86.224109) — Schneider [36], BCC decomposition model with vacancy mediation. Trace DFT binding and migration inputs and separately identify external measured kinetics.
 - [ ] [Senninger et al. (2014)](https://doi.org/10.1016/j.actamat.2014.03.019) — Schneider [37], kinetic model with explicit magnetic-transition dependence in effective interactions. Check shared atomistic inputs and overlap with Martínez [36].
 - [ ] [Levesque et al. (2011)](https://doi.org/10.1103/PhysRevB.84.184205) — Schneider [38], pair-model comparator. Separate input mixing energies and observations from model chemical-order predictions.
+- [ ] [Kakehashi (1987)](https://doi.org/10.1103/physrevb.35.4973) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [23]: Model comparison: verify local environments and temperature range.

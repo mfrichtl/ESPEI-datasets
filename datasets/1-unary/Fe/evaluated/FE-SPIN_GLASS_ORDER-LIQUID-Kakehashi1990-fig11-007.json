@@ -1,0 +1,82 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPIN_GLASS_ORDER",
+  "units": "mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0.917431,
+      31.192661,
+      64.220183,
+      100.917431,
+      121.100917,
+      128.440367
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.163462
+      ],
+      [
+        0.951923
+      ],
+      [
+        0.711538
+      ],
+      [
+        0.413462
+      ],
+      [
+        0.221154
+      ],
+      [
+        0.009615
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9217 (PDF 11), fig11-007",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "RMS frozen order, distance spread 0.07.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      0.917431,
+      31.192661,
+      64.220183,
+      100.917431,
+      121.100917,
+      128.440367
+    ],
+    "temperature_K": [
+      0.917431,
+      31.192661,
+      64.220183,
+      100.917431,
+      121.100917,
+      128.440367
+    ],
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "K",
+    "calibration": [
+      96,
+      1.09,
+      422,
+      104
+    ],
+    "frame": "crop11"
+  }
+}

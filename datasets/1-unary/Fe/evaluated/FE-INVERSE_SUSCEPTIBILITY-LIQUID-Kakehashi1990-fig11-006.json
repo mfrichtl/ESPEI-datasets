@@ -1,0 +1,88 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "INVERSE_SUSCEPTIBILITY",
+  "units": "10^-3 Ry/mu_B atom (as plotted)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0.0,
+      44.036697,
+      92.66055,
+      123.853211,
+      163.302752,
+      209.174312,
+      258.715596
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.76555
+      ],
+      [
+        2.688995
+      ],
+      [
+        2.574163
+      ],
+      [
+        2.717703
+      ],
+      [
+        2.880383
+      ],
+      [
+        3.043062
+      ],
+      [
+        3.186603
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9217 (PDF 11), fig11-006",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Calculated relative distance spread 0.06. Prefer printed cusp temperatures.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      0.0,
+      44.036697,
+      92.66055,
+      123.853211,
+      163.302752,
+      209.174312,
+      258.715596
+    ],
+    "temperature_K": [
+      0.0,
+      44.036697,
+      92.66055,
+      123.853211,
+      163.302752,
+      209.174312,
+      258.715596
+    ],
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "K",
+    "calibration": [
+      96,
+      1.09,
+      526,
+      104.5
+    ],
+    "frame": "crop11"
+  }
+}

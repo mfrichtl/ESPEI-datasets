@@ -1,0 +1,91 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SINGLE_SITE_ENERGY",
+  "units": "10^-3 Ry",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -2.337349
+      ],
+      [
+        -2.746988
+      ],
+      [
+        -2.53012
+      ],
+      [
+        -1.710843
+      ],
+      [
+        -0.795181
+      ],
+      [
+        -1.108434
+      ],
+      [
+        -2.192771
+      ],
+      [
+        -2.722892
+      ],
+      [
+        -2.337349
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9217 (PDF 11), fig13-site-n0",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Dotted right scale. Relative curve only.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      -3.126984,
+      -2.52381,
+      -1.984127,
+      -1.365079,
+      -0.84127,
+      1.079365,
+      1.777778,
+      2.52381,
+      3.063492
+    ],
+    "temperature_K": 35,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "xi (mu_B)",
+    "calibration": [
+      813,
+      63,
+      169,
+      41.5
+    ],
+    "contracted_neighbors": 0,
+    "frame": "crop11"
+  }
+}

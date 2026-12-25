@@ -121,3 +121,6 @@
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [8]: verify multiple scattering correction for the powder cells.
 - [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md).
 - [x] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) — Figs. 9–10, amorphous Co collinear control. See [Fe](Fe.md), [Fe–Zr](Fe-Zr.md).
+- [ ] [Fujiwara (1979)](https://doi.org/10.1088/0305-4608/9/10/011) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [6]: Check transport and phase-resolved electronic spectra. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevlett.57.2211) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Volume-dependent branches; check [53] private DOS lineage. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevb.34.1784) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Check FCC DOS, volume and magnetization branches; print year differs. See [Fe](Fe.md), [Ni](Ni.md).

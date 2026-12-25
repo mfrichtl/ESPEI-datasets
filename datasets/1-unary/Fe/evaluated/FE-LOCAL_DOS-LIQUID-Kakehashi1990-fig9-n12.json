@@ -1,0 +1,115 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOCAL_DOS",
+  "units": "states/(Ry atom)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.4
+      ],
+      [
+        6.0
+      ],
+      [
+        16.4
+      ],
+      [
+        26.8
+      ],
+      [
+        26.0
+      ],
+      [
+        16.8
+      ],
+      [
+        19.6
+      ],
+      [
+        22.0
+      ],
+      [
+        32.8
+      ],
+      [
+        17.6
+      ],
+      [
+        6.8
+      ],
+      [
+        3.6
+      ],
+      [
+        2.8
+      ],
+      [
+        0.4
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9216 (PDF 10), fig9-n12",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Selected interacting traces. Assignment approximate close to crossings.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      -0.43254,
+      -0.380952,
+      -0.321429,
+      -0.238095,
+      -0.186508,
+      -0.123016,
+      -0.06746,
+      -0.011905,
+      0.047619,
+      0.075397,
+      0.099206,
+      0.130952,
+      0.22619,
+      0.309524
+    ],
+    "temperature_K": 35,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "omega (Ry)",
+    "calibration": [
+      580,
+      252,
+      266,
+      2.5
+    ],
+    "contracted_neighbors": 12
+  }
+}

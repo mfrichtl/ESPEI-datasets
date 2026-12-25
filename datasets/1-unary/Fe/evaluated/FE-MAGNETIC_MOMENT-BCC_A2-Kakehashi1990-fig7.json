@@ -1,0 +1,110 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "MAGNETIC_MOMENT",
+  "units": "mu_B",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.058824
+      ],
+      [
+        0.541176
+      ],
+      [
+        0.823529
+      ],
+      [
+        1.211765
+      ],
+      [
+        1.576471
+      ],
+      [
+        1.752941
+      ],
+      [
+        1.976471
+      ],
+      [
+        2.223529
+      ],
+      [
+        2.411765
+      ],
+      [
+        2.529412
+      ],
+      [
+        2.588235
+      ],
+      [
+        2.635294
+      ],
+      [
+        2.670588
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9215 (PDF 9), fig7",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Uniform Stoner ground-state branches in trace order. Multivalued; not a finite-T solution.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      0.030415,
+      0.031106,
+      0.032258,
+      0.034793,
+      0.039862,
+      0.044009,
+      0.05,
+      0.058295,
+      0.069124,
+      0.079954,
+      0.086175,
+      0.092627,
+      0.099078
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "effective exchange (Ry)",
+    "calibration": [
+      28,
+      4340,
+      302,
+      85
+    ],
+    "frame": "v9"
+  }
+}

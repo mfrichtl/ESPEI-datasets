@@ -1,0 +1,75 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CURIE_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      0.920071,
+      0.898757,
+      0.845471,
+      0.795737,
+      0.754885,
+      0.737123,
+      0.673179,
+      0.637655,
+      0.55595
+    ]
+  },
+  "values": [
+    [
+      [
+        173.953488,
+        200.0,
+        255.813953,
+        279.069767,
+        268.837209,
+        266.046512,
+        221.395349,
+        169.302326,
+        70.697674
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9208 (PDF 2), fig1",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Secondary [30] marker centers only. Solid branch.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      0.920071,
+      0.898757,
+      0.845471,
+      0.795737,
+      0.754885,
+      0.737123,
+      0.673179,
+      0.637655,
+      0.55595
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "X_FE",
+    "calibration": [
+      623,
+      -563,
+      459,
+      1.075
+    ],
+    "frame": "crop2"
+  }
+}

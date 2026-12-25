@@ -1,0 +1,130 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "FIELD_DISTRIBUTION",
+  "units": "p(xi), plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.004739
+      ],
+      [
+        0.208531
+      ],
+      [
+        0.701422
+      ],
+      [
+        0.810427
+      ],
+      [
+        0.767773
+      ],
+      [
+        0.50237
+      ],
+      [
+        0.21327
+      ],
+      [
+        0.066351
+      ],
+      [
+        0.018957
+      ],
+      [
+        0.056872
+      ],
+      [
+        0.175355
+      ],
+      [
+        0.50237
+      ],
+      [
+        0.796209
+      ],
+      [
+        0.810427
+      ],
+      [
+        0.725118
+      ],
+      [
+        0.293839
+      ],
+      [
+        0.004739
+      ]
+    ]
+  ],
+  "reference": "Kakehashi (1990), p. 9216 (PDF 10), fig10-SSA",
+  "bibtex": "Kakehashi1990Lorenz12",
+  "comments": "Exchange variable distribution; T not given. Not Fig. 15.",
+  "source": {
+    "doi": "10.1103/PhysRevB.41.9207",
+    "snapshot_sha256": "c9fa6a1063e65283592a3f7cdb0de679d6055eb7c65b5703c40782cc9030a538",
+    "audit": "source-data/Kakehashi1990-Fe.md",
+    "raw": "source-data/Kakehashi1990-Fe.csv",
+    "axis_values": [
+      -1.763804,
+      -1.54908,
+      -1.365031,
+      -1.242331,
+      -1.165644,
+      -1.01227,
+      -0.782209,
+      -0.53681,
+      0.0,
+      0.47546,
+      0.751534,
+      0.981595,
+      1.165644,
+      1.242331,
+      1.349693,
+      1.533742,
+      1.763804
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P placeholder; T=0 placeholder if temperature_K null. LIQUID denotes amorphous solid.",
+    "axis_units": "xi (mu_B)",
+    "calibration": [
+      227,
+      65.2,
+      343,
+      211
+    ],
+    "frame": "v10"
+  }
+}
