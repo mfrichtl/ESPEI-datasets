@@ -124,3 +124,4 @@
 - [ ] [Fujiwara (1979)](https://doi.org/10.1088/0305-4608/9/10/011) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [6]: Check transport and phase-resolved electronic spectra. See [Fe](Fe.md), [Ni](Ni.md).
 - [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevlett.57.2211) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Volume-dependent branches; check [53] private DOS lineage. See [Fe](Fe.md), [Ni](Ni.md).
 - [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevb.34.1784) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Check FCC DOS, volume and magnetization branches; print year differs. See [Fe](Fe.md), [Ni](Ni.md).
+- [ ] [Waseda (1974)](https://doi.org/10.1002/pssb.2220620224) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 28: Primary liquid diffraction: verify imposed Fe number density provenance, ratios, thermal state and shared measurements. See [Fe](Fe.md), [Ni](Ni.md), [Cu](Cu.md), [Ag](Ag.md), [Au](Au.md).

@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_DISTRIBUTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.60241
+      ],
+      [
+        0.441767
+      ],
+      [
+        0.321285
+      ],
+      [
+        0.361446
+      ],
+      [
+        1.084337
+      ],
+      [
+        1.044177
+      ],
+      [
+        0.722892
+      ],
+      [
+        0.742972
+      ],
+      [
+        1.044177
+      ]
+    ]
+  ],
+  "reference": "Yamamoto & Doyama (1979), p. 619 (PDF 4), fig1b, Ichikawa1973",
+  "bibtex": "Yamamoto1979Glass7",
+  "source": {
+    "doi": "10.1088/0305-4608/9/4/008",
+    "snapshot_sha256": "8a2805dee012663f40e67b94061282ed5b3d1b4e7be5279967f3d024a26f7e93",
+    "audit": "source-data/Yamamoto1979-Fe.md",
+    "raw": "source-data/Yamamoto1979-Fe.csv",
+    "state": "Amorphous experiment reprinted",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      3.102041,
+      3.22449,
+      3.55102,
+      3.673469,
+      4.571429,
+      4.734694,
+      5.591837,
+      5.755102,
+      6.816327
+    ],
+    "axis_units": "angstrom",
+    "calibration": [
+      42,
+      24.5,
+      825,
+      49.8
+    ]
+  },
+  "comments": "Selected trace centers. Broken curve. Overlap limits assignment. Prefer Table 1 for ratios; 1d experimental source differs."
+}

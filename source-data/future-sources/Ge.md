@@ -5,3 +5,5 @@
 - [ ] [Gibbons (1958)](https://doi.org/10.1103/PhysRev.112.136) — [Bigdeli ref. 38](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature interferometric Ge expansion. Preserve reference length and separate the derived Grüneisen factor from measurements; see [Si](Si.md) and [InSb](In-Sb.md) for the other crystals.
 
 - [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Ge series and calibration; shared study. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Sn](Sn.md), [Te](Te.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] [Koizumi (1978)](https://doi.org/10.1143/JPSJ.44.898) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 18: Germanium dislocation model; method analogy only for Fe. See [Fe](Fe.md).
+- [ ] [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 19: Koizumi & Ninomiya, JPSJ (1979), forthcoming; identify follow-up and material. See [Fe](Fe.md).

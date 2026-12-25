@@ -67,3 +67,4 @@
 - [ ] Y.I. Vesnin, Y.V. Shubin, J. Less-Common Met. 142 (1988) 213. — Lu atmospheric [58], Fig. 4. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 4. Source guide or evaluated comparison; trace reused inputs.
 - [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 4. Source guide or evaluated comparison; trace reused inputs.
+- [ ] [Waseda (1974)](https://doi.org/10.1002/pssb.2220620224) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 28: Primary liquid diffraction: verify imposed Fe number density provenance, ratios, thermal state and shared measurements. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Cu](Cu.md), [Ag](Ag.md).

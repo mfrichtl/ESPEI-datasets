@@ -1,0 +1,80 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VORONOI_VOLUME_FREQUENCY",
+  "units": "%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.269036
+      ],
+      [
+        3.299492
+      ],
+      [
+        25.634518
+      ],
+      [
+        43.908629
+      ],
+      [
+        18.527919
+      ],
+      [
+        5.583756
+      ],
+      [
+        1.522843
+      ]
+    ]
+  ],
+  "reference": "Yamamoto & Doyama (1979), p. 621 (PDF 6), fig2-volume, unrelaxed",
+  "bibtex": "Yamamoto1979Glass7",
+  "source": {
+    "doi": "10.1088/0305-4608/9/4/008",
+    "snapshot_sha256": "8a2805dee012663f40e67b94061282ed5b3d1b4e7be5279967f3d024a26f7e93",
+    "audit": "source-data/Yamamoto1979-Fe.md",
+    "raw": "source-data/Yamamoto1979-Fe.csv",
+    "state": "Ichikawa k=2.0 hard-sphere starting assembly",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      19.450777,
+      20.38342,
+      21.419689,
+      22.352332,
+      23.388601,
+      24.42487,
+      25.46114
+    ],
+    "axis_units": "pi sigma^3/120",
+    "calibration": [
+      -115.70000000000002,
+      9.65,
+      263,
+      3.94
+    ]
+  },
+  "comments": "Graphical bin centers. Absolute normalization inconsistent with density check; do not use for VM."
+}

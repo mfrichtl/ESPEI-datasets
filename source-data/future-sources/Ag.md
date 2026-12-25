@@ -72,3 +72,4 @@
 - [ ] [Tsu et al.](https://doi.org/10.2320/matertrans1960.23.1) — [Tsu (1985)](../Tsu1985.md) [8], recover primary ultrasound behind starred comparison; also [Bi](Bi.md), [Al](Al.md), [Cu](Cu.md).
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Ag; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Ag behind the model comparison; title and pages missing.
+- [ ] [Waseda (1974)](https://doi.org/10.1002/pssb.2220620224) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 28: Primary liquid diffraction: verify imposed Fe number density provenance, ratios, thermal state and shared measurements. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Cu](Cu.md), [Au](Au.md).

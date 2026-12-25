@@ -1,0 +1,75 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "TD_VOLUME_FREQUENCY",
+  "units": "%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2.433628
+      ],
+      [
+        27.876106
+      ],
+      [
+        36.283186
+      ],
+      [
+        20.353982
+      ],
+      [
+        10.619469
+      ],
+      [
+        2.433628
+      ]
+    ]
+  ],
+  "reference": "Yamamoto & Doyama (1979), p. 626 (PDF 11), fig8, relaxed",
+  "bibtex": "Yamamoto1979Glass7",
+  "source": {
+    "doi": "10.1088/0305-4608/9/4/008",
+    "snapshot_sha256": "8a2805dee012663f40e67b94061282ed5b3d1b4e7be5279967f3d024a26f7e93",
+    "audit": "source-data/Yamamoto1979-Fe.md",
+    "raw": "source-data/Yamamoto1979-Fe.csv",
+    "state": "Relaxed amorphous Fe model",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      11.5,
+      12.5,
+      13.5,
+      14.5,
+      15.5,
+      16.5
+    ],
+    "axis_units": "angstrom^3",
+    "calibration": [
+      -427.6,
+      44.6,
+      239,
+      4.52
+    ]
+  },
+  "comments": "TD cavity volumes, not atomic volumes. Width 1 angstrom^3."
+}

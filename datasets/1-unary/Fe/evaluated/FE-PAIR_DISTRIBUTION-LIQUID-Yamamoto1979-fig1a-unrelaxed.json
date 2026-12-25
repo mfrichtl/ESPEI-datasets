@@ -1,0 +1,160 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_DISTRIBUTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.148936
+      ],
+      [
+        0.87234
+      ],
+      [
+        2.212766
+      ],
+      [
+        4.744681
+      ],
+      [
+        7.638298
+      ],
+      [
+        3.106383
+      ],
+      [
+        1.276596
+      ],
+      [
+        0.808511
+      ],
+      [
+        0.680851
+      ],
+      [
+        0.765957
+      ],
+      [
+        1.106383
+      ],
+      [
+        1.382979
+      ],
+      [
+        0.893617
+      ],
+      [
+        0.87234
+      ],
+      [
+        1.021277
+      ],
+      [
+        1.12766
+      ],
+      [
+        1.085106
+      ],
+      [
+        0.93617
+      ],
+      [
+        0.957447
+      ],
+      [
+        1.06383
+      ],
+      [
+        1.021277
+      ],
+      [
+        0.978723
+      ],
+      [
+        1.021277
+      ]
+    ]
+  ],
+  "reference": "Yamamoto & Doyama (1979), p. 619 (PDF 4), fig1a, unrelaxed",
+  "bibtex": "Yamamoto1979Glass7",
+  "source": {
+    "doi": "10.1088/0305-4608/9/4/008",
+    "snapshot_sha256": "8a2805dee012663f40e67b94061282ed5b3d1b4e7be5279967f3d024a26f7e93",
+    "audit": "source-data/Yamamoto1979-Fe.md",
+    "raw": "source-data/Yamamoto1979-Fe.csv",
+    "state": "Ichikawa k=2.0 hard-sphere starting assembly",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      2.265795,
+      2.309368,
+      2.396514,
+      2.440087,
+      2.527233,
+      2.570806,
+      2.657952,
+      2.875817,
+      3.311547,
+      3.79085,
+      4.270153,
+      4.793028,
+      5.098039,
+      5.751634,
+      6.230937,
+      6.71024,
+      7.015251,
+      7.581699,
+      8.017429,
+      8.453159,
+      9.019608,
+      9.847495,
+      10.501089
+    ],
+    "axis_units": "angstrom",
+    "calibration": [
+      45,
+      22.95,
+      422,
+      47
+    ]
+  },
+  "comments": "Selected trace centers. Solid curve. Overlap limits assignment. Prefer Table 1 for ratios; 1d experimental source differs."
+}

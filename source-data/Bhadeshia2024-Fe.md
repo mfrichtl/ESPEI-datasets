@@ -46,7 +46,8 @@ subject to third-party credits; points below are selected numerical readouts.
 Table 1 [7]: packing 0.66 and mean Voronoi counts describe a model.
 Vertices − edges + faces gives 2 in both columns. Twice edges divided
 by faces gives 5.145 (amorphous) and 5.143 (BCC), versus 5.12 and 5.14.
-Retain the printed numbers; check rounding and averaging in [7].
+The [original Tables 1–2](Yamamoto1979-Fe.md) confirm the numbers;
+the Fig. 2 face histogram supports 5.12, not necessarily a ratio of means.
 Face counts are not radial shell integrals. Fig. 4 [14] lists motifs
 with 14, 13 and 13 faces, no populations. Neither packing nor these
 counts selects a magnetic structure factor.

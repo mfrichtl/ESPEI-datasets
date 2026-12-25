@@ -144,3 +144,5 @@
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Cu behind the model comparison; title and pages missing.
 
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Waseda](../Waseda1970-Fe.md) [17], multiple scattering corrections and sample data. See [V](V.md). Also [Bellissent (1993)](../Bellissent1993-Fe.md) [6].
+- [ ] [Cotterill (1977)](https://doi.org/10.1016/0375-9601(77)90321-8) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 7: Check quoted Cu saturation interval and applicability limits. See [Fe](Fe.md).
+- [ ] [Waseda (1974)](https://doi.org/10.1002/pssb.2220620224) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 28: Primary liquid diffraction: verify imposed Fe number density provenance, ratios, thermal state and shared measurements. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Ag](Ag.md), [Au](Au.md).

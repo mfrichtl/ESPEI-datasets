@@ -1,0 +1,210 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_DISTRIBUTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.180723
+      ],
+      [
+        0.461847
+      ],
+      [
+        0.903614
+      ],
+      [
+        1.405622
+      ],
+      [
+        1.927711
+      ],
+      [
+        2.429719
+      ],
+      [
+        3.092369
+      ],
+      [
+        3.353414
+      ],
+      [
+        2.851406
+      ],
+      [
+        1.967871
+      ],
+      [
+        1.24498
+      ],
+      [
+        0.783133
+      ],
+      [
+        0.401606
+      ],
+      [
+        0.261044
+      ],
+      [
+        0.361446
+      ],
+      [
+        0.582329
+      ],
+      [
+        0.903614
+      ],
+      [
+        1.485944
+      ],
+      [
+        1.2249
+      ],
+      [
+        1.104418
+      ],
+      [
+        1.104418
+      ],
+      [
+        0.783133
+      ],
+      [
+        0.60241
+      ],
+      [
+        0.823293
+      ],
+      [
+        1.184739
+      ],
+      [
+        1.124498
+      ],
+      [
+        0.923695
+      ],
+      [
+        0.883534
+      ],
+      [
+        1.064257
+      ],
+      [
+        0.963855
+      ],
+      [
+        0.903614
+      ],
+      [
+        0.963855
+      ],
+      [
+        0.983936
+      ]
+    ]
+  ],
+  "reference": "Yamamoto & Doyama (1979), p. 619 (PDF 4), fig1b, relaxed",
+  "bibtex": "Yamamoto1979Glass7",
+  "source": {
+    "doi": "10.1088/0305-4608/9/4/008",
+    "snapshot_sha256": "8a2805dee012663f40e67b94061282ed5b3d1b4e7be5279967f3d024a26f7e93",
+    "audit": "source-data/Yamamoto1979-Fe.md",
+    "raw": "source-data/Yamamoto1979-Fe.csv",
+    "state": "Relaxed amorphous Fe model",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      2.122449,
+      2.204082,
+      2.285714,
+      2.326531,
+      2.367347,
+      2.408163,
+      2.489796,
+      2.612245,
+      2.693878,
+      2.77551,
+      2.857143,
+      2.938776,
+      3.102041,
+      3.265306,
+      3.469388,
+      3.755102,
+      3.959184,
+      4.244898,
+      4.44898,
+      4.77551,
+      5.020408,
+      5.387755,
+      5.673469,
+      6.0,
+      6.408163,
+      6.77551,
+      7.306122,
+      7.877551,
+      8.530612,
+      9.102041,
+      9.632653,
+      10.44898,
+      10.938776
+    ],
+    "axis_units": "angstrom",
+    "calibration": [
+      42,
+      24.5,
+      825,
+      49.8
+    ]
+  },
+  "comments": "Selected trace centers. Solid curve. Overlap limits assignment. Prefer Table 1 for ratios; 1d experimental source differs."
+}

@@ -1,0 +1,75 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VORONOI_VOLUME_FREQUENCY",
+  "units": "%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4.822335
+      ],
+      [
+        21.573604
+      ],
+      [
+        31.979695
+      ],
+      [
+        29.695431
+      ],
+      [
+        8.883249
+      ],
+      [
+        2.284264
+      ]
+    ]
+  ],
+  "reference": "Yamamoto & Doyama (1979), p. 621 (PDF 6), fig2-volume, relaxed",
+  "bibtex": "Yamamoto1979Glass7",
+  "source": {
+    "doi": "10.1088/0305-4608/9/4/008",
+    "snapshot_sha256": "8a2805dee012663f40e67b94061282ed5b3d1b4e7be5279967f3d024a26f7e93",
+    "audit": "source-data/Yamamoto1979-Fe.md",
+    "raw": "source-data/Yamamoto1979-Fe.csv",
+    "state": "Relaxed amorphous Fe model",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      19.450777,
+      20.487047,
+      21.523316,
+      22.559585,
+      23.492228,
+      24.528497
+    ],
+    "axis_units": "pi sigma^3/120",
+    "calibration": [
+      -0.700000000000017,
+      9.65,
+      263,
+      3.94
+    ]
+  },
+  "comments": "Graphical bin centers. Absolute normalization inconsistent with density check; do not use for VM."
+}

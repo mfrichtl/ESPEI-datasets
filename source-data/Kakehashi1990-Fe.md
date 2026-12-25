@@ -41,6 +41,8 @@ distance to power 3.8. Relative RMS neighbor-distance spread 0.06 gives
 a computed susceptibility cusp at **92 K**; 0.07 gives **129 K**.
 The 0.067 comparison uses peak widths from simulated Fe [40] and
 experimental Fe–La [41], not a direct pure-Fe density measurement.
+See [Yamamoto & Doyama](Yamamoto1979-Fe.md) for the original Fig. 1b
+profile behind Fig. 2 and limitations of inferring an RMS width.
 Neither spread specifies mean density. The approximate 100 K in the
 abstract and conclusion summarizes this calculation and an extrapolation
 from Fe-rich alloys [17,18,30]. It is neither a measured unary transition

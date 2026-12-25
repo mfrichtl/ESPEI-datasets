@@ -1,0 +1,80 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "FACE_FREQUENCY",
+  "units": "%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3.891051
+      ],
+      [
+        21.400778
+      ],
+      [
+        38.715953
+      ],
+      [
+        31.906615
+      ],
+      [
+        6.225681
+      ],
+      [
+        1.361868
+      ],
+      [
+        0.77821
+      ]
+    ]
+  ],
+  "reference": "Yamamoto & Doyama (1979), p. 622 (PDF 7), fig3-faces, Bernal",
+  "bibtex": "Yamamoto1979Glass7",
+  "source": {
+    "doi": "10.1088/0305-4608/9/4/008",
+    "snapshot_sha256": "8a2805dee012663f40e67b94061282ed5b3d1b4e7be5279967f3d024a26f7e93",
+    "audit": "source-data/Yamamoto1979-Fe.md",
+    "raw": "source-data/Yamamoto1979-Fe.csv",
+    "state": "Bernal packing comparator",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "axis_units": "edges per face",
+    "calibration": [
+      49,
+      12.8,
+      281,
+      5.14
+    ]
+  },
+  "comments": "Visible plateaus indexed by integer edge count. Not renormalized."
+}

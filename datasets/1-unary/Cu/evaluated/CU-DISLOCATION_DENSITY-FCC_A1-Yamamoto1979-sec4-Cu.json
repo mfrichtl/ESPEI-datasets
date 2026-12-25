@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "CU"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "DISLOCATION_DENSITY",
+  "units": "cm^-2",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_CU": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        2400000000000.0
+      ],
+      [
+        10800000000000.0
+      ]
+    ]
+  ],
+  "reference": "Yamamoto & Doyama (1979), p. 626 (PDF 11), sec4, Cu",
+  "bibtex": "Yamamoto1979Glass7",
+  "source": {
+    "doi": "10.1088/0305-4608/9/4/008",
+    "snapshot_sha256": "8a2805dee012663f40e67b94061282ed5b3d1b4e7be5279967f3d024a26f7e93",
+    "audit": "source-data/Yamamoto1979-Fe.md",
+    "raw": "source-data/Yamamoto1979-Fe.csv",
+    "state": "Cotterill 1977 Cu saturation estimate",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      "lower",
+      "upper"
+    ]
+  },
+  "comments": "Secondary saturation range, not observations. FCC index only; no conditions specified."
+}
