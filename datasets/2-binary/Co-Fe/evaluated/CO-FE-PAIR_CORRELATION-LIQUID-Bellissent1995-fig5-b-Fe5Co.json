@@ -1,0 +1,125 @@
+{
+  "disabled": true,
+  "components": [
+    "CO",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_CORRELATION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "X_CO": [
+      0.16666666666666666
+    ]
+  },
+  "values": [
+    [
+      [
+        0.37
+      ],
+      [
+        1.58
+      ],
+      [
+        0.84
+      ],
+      [
+        0.95
+      ],
+      [
+        0.89
+      ],
+      [
+        1.18
+      ],
+      [
+        1.05
+      ],
+      [
+        0.87
+      ],
+      [
+        1.07
+      ],
+      [
+        0.97
+      ],
+      [
+        1.02
+      ],
+      [
+        0.94
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1995), p. 81 (PDF 4), fig5-b, Fe5Co",
+  "bibtex": "Bellissent1995FeCo",
+  "comments": "Total g(r), dependent on S(Q); compare Table II separately.",
+  "source": {
+    "doi": "10.1088/0031-8949/1995/T57/012",
+    "snapshot_sha256": "2816df9c24c824d21f4a1efcf5931f7aa1853bb1ae05dbafb0aab47914b0c0cc",
+    "audit": "source-data/Bellissent1995-Co-Fe.md",
+    "raw": "source-data/Bellissent1995-Co-Fe.csv",
+    "state": "Amorphous solid powder or related comparison, not molten",
+    "nominal_Fe_Co_molar_ratio": [
+      5,
+      1
+    ],
+    "temperature_K": 300,
+    "indexing": "Nominal metal basis only. 300 K approximate; 0 K indexes unavailable temperature. P nominal only. Never evaluate.",
+    "series": [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+    ],
+    "axis_units": "angstrom",
+    "axis_values": [
+      2.29258,
+      2.62009,
+      3.20961,
+      3.71179,
+      4.08297,
+      4.47598,
+      5.131,
+      5.8952,
+      6.50655,
+      7.37991,
+      8.60262,
+      9.67249
+    ],
+    "calibration": [
+      189,
+      45.8,
+      0,
+      1391,
+      100,
+      1
+    ]
+  }
+}

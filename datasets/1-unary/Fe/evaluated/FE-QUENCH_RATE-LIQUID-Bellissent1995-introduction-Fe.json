@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "QUENCH_RATE",
+  "units": "K/s",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1000000000.0
+      ],
+      [
+        10000000000000.0
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1995), p. 79 (PDF 2), introduction, Fe",
+  "bibtex": "Bellissent1995FeCo",
+  "comments": "Cavitation background only, not powder thermometry.",
+  "source": {
+    "doi": "10.1088/0031-8949/1995/T57/012",
+    "snapshot_sha256": "2816df9c24c824d21f4a1efcf5931f7aa1853bb1ae05dbafb0aab47914b0c0cc",
+    "audit": "source-data/Bellissent1995-Co-Fe.md",
+    "raw": "source-data/Bellissent1995-Co-Fe.csv",
+    "state": "Amorphous solid powder or related comparison, not molten",
+    "nominal_Fe_Co_molar_ratio": [
+      1,
+      0
+    ],
+    "temperature_K": null,
+    "indexing": "Nominal metal basis only. 300 K approximate; 0 K indexes unavailable temperature. P nominal only. Never evaluate.",
+    "series": [
+      "lower quoted scale",
+      "upper quoted scale"
+    ]
+  }
+}

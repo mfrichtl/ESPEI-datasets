@@ -89,11 +89,13 @@ pixels for symbol width and scan skew, not the stored decimal precision.
 Use printed numbers (Crossref omits [8]). [1] Se–Te glass background;
 [2] Suslick1991Fe preparation; [3] Waseda1970; [4–7] Fe–B–Si,
 cylindrical absorption, BlechAverbach1965 and Tb–Cu methods. [8] verify
-handbook coordination. [9,10] Ichikawa film DOI candidates unresolved.
+handbook coordination. [9,10] Ichikawa DOI metadata confirmed during the
+[1995 audit](Bellissent1995-Co-Fe.md); primary film comparison pending.
 [11] Chen review. [12–19] [Fe–B](future-sources/B-Fe.md) glass discussions
 span 9–28 at.% B, with a reported maximum around 17 at.% in some studies.
 These are narrative ranges, no alloy point series. Linear and parabolic
 zero-B extrapolations differ; [19] reuses earlier work. Verify [17] author
 spelling and [18] incomplete formula in Crossref. [20] discharge powder
 structure, [21] Grinstaff1993Fe magnetometry. See [Fe](future-sources/Fe.md)
-for primary checks, especially overlap with Bellissent 1995.
+for primary checks. Bellissent 1995 explicitly reuses the Fe pattern
+in Fig. 2 and the moment on p. 82. Batch identity for Fig. 1a is open.

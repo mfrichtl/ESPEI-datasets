@@ -187,3 +187,5 @@
 - [ ] [Koltypin et al. (1996)](https://doi.org/10.1016/0022-3093(96)00184-6) — [Long et al. (1998)](../Long1998-Fe.md) [12]; primary amorphous Ni preparation; inspect crystallization and purity.
 
 - [ ] [Liebs (1995)](https://doi.org/10.1103/physrevb.51.8664) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [8]. Primary 16-atom calculations and initialization, check repeated Fe cells. See [Fe](Fe.md), [Co](Co.md).
+
+- [ ] [Ichikawa (1973)](https://doi.org/10.1002/pssa.2210190237) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [11]: Fe and Ni film diffraction; check comparison with powders. See [Fe](Fe.md), [Ni](Ni.md).

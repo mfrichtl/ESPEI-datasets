@@ -1,0 +1,125 @@
+{
+  "disabled": true,
+  "components": [
+    "CO",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "NEUTRON_INTENSITY",
+  "units": "arb. units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "X_CO": [
+      0.8333333333333334
+    ]
+  },
+  "values": [
+    [
+      [
+        9197.47748
+      ],
+      [
+        9305.04505
+      ],
+      [
+        10129.72973
+      ],
+      [
+        8946.48649
+      ],
+      [
+        9950.45045
+      ],
+      [
+        8982.34234
+      ],
+      [
+        8265.22523
+      ],
+      [
+        8336.93694
+      ],
+      [
+        7548.10811
+      ],
+      [
+        7225.40541
+      ],
+      [
+        6364.86486
+      ],
+      [
+        5970.45045
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1995), p. 80 (PDF 3), fig1-d, FeCo5",
+  "bibtex": "Bellissent1995FeCo",
+  "comments": "Shifted experimental traces; offsets unknown.",
+  "source": {
+    "doi": "10.1088/0031-8949/1995/T57/012",
+    "snapshot_sha256": "2816df9c24c824d21f4a1efcf5931f7aa1853bb1ae05dbafb0aab47914b0c0cc",
+    "audit": "source-data/Bellissent1995-Co-Fe.md",
+    "raw": "source-data/Bellissent1995-Co-Fe.csv",
+    "state": "Amorphous solid powder or related comparison, not molten",
+    "nominal_Fe_Co_molar_ratio": [
+      1,
+      5
+    ],
+    "temperature_K": 300,
+    "indexing": "Nominal metal basis only. 300 K approximate; 0 K indexes unavailable temperature. P nominal only. Never evaluate.",
+    "series": [
+      "d",
+      "d",
+      "d",
+      "d",
+      "d",
+      "d",
+      "d",
+      "d",
+      "d",
+      "d",
+      "d",
+      "d"
+    ],
+    "axis_units": "angstrom^-1",
+    "axis_values": [
+      0.98235,
+      1.51647,
+      2.50956,
+      3.39577,
+      4.08519,
+      4.86809,
+      5.51372,
+      6.61736,
+      7.93342,
+      9.54445,
+      12.63553,
+      15.05088
+    ],
+    "calibration": [
+      173,
+      29.875,
+      0.014414414414414415,
+      674,
+      0.027889447236180906,
+      2600
+    ]
+  }
+}

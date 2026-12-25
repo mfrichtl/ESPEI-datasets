@@ -1,0 +1,142 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "NEUTRON_INTENSITY",
+  "units": "arb. units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        9894.29175
+      ],
+      [
+        7135.30655
+      ],
+      [
+        6945.03171
+      ],
+      [
+        7832.98097
+      ],
+      [
+        10655.39112
+      ],
+      [
+        7674.4186
+      ],
+      [
+        7515.85624
+      ],
+      [
+        8086.68076
+      ],
+      [
+        6627.90698
+      ],
+      [
+        6881.60677
+      ],
+      [
+        5739.95772
+      ],
+      [
+        5644.8203
+      ],
+      [
+        4756.87104
+      ],
+      [
+        4312.89641
+      ],
+      [
+        4059.19662
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1995), p. 80 (PDF 3), fig2-a-data, Fe",
+  "bibtex": "Bellissent1995FeCo",
+  "comments": "Replot of Bellissent 1993 [5].",
+  "source": {
+    "doi": "10.1088/0031-8949/1995/T57/012",
+    "snapshot_sha256": "2816df9c24c824d21f4a1efcf5931f7aa1853bb1ae05dbafb0aab47914b0c0cc",
+    "audit": "source-data/Bellissent1995-Co-Fe.md",
+    "raw": "source-data/Bellissent1995-Co-Fe.csv",
+    "state": "Amorphous solid powder or related comparison, not molten",
+    "nominal_Fe_Co_molar_ratio": [
+      1,
+      0
+    ],
+    "temperature_K": null,
+    "indexing": "Nominal metal basis only. 300 K approximate; 0 K indexes unavailable temperature. P nominal only. Never evaluate.",
+    "series": [
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data",
+      "a-data"
+    ],
+    "axis_units": "angstrom^-1",
+    "axis_values": [
+      1.08615,
+      1.55973,
+      2.1148,
+      3.24112,
+      3.66586,
+      4.34535,
+      5.04958,
+      5.78436,
+      7.32326,
+      8.21649,
+      9.54693,
+      10.69947,
+      12.47315,
+      14.68499,
+      15.79175
+    ],
+    "calibration": [
+      269,
+      20,
+      0.016913319238900635,
+      1604,
+      0.03153333333333333,
+      0
+    ]
+  }
+}

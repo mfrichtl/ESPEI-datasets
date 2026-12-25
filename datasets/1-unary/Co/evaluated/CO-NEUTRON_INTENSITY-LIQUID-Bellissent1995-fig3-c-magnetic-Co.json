@@ -1,0 +1,94 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "NEUTRON_INTENSITY",
+  "units": "arb. units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3873.87387
+      ],
+      [
+        3423.42342
+      ],
+      [
+        2486.48649
+      ],
+      [
+        1549.54955
+      ],
+      [
+        666.66667
+      ],
+      [
+        180.18018
+      ],
+      [
+        54.05405
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1995), p. 80 (PDF 3), fig3-c-magnetic, Co",
+  "bibtex": "Bellissent1995FeCo",
+  "comments": "Same Co pattern as Fig. 1e; dependent corrections. Plotted at ten times scale; retained as drawn.",
+  "source": {
+    "doi": "10.1088/0031-8949/1995/T57/012",
+    "snapshot_sha256": "2816df9c24c824d21f4a1efcf5931f7aa1853bb1ae05dbafb0aab47914b0c0cc",
+    "audit": "source-data/Bellissent1995-Co-Fe.md",
+    "raw": "source-data/Bellissent1995-Co-Fe.csv",
+    "state": "Amorphous solid powder or related comparison, not molten",
+    "nominal_Fe_Co_molar_ratio": [
+      0,
+      1
+    ],
+    "temperature_K": 300,
+    "indexing": "Nominal metal basis only. 300 K approximate; 0 K indexes unavailable temperature. P nominal only. Never evaluate.",
+    "series": [
+      "c-magnetic",
+      "c-magnetic",
+      "c-magnetic",
+      "c-magnetic",
+      "c-magnetic",
+      "c-magnetic",
+      "c-magnetic"
+    ],
+    "axis_units": "angstrom^-1",
+    "axis_values": [
+      0.4059,
+      1.19085,
+      2.02556,
+      2.89374,
+      3.82706,
+      4.881,
+      5.65509
+    ],
+    "calibration": [
+      760,
+      29.875,
+      0.018018018018018018,
+      672,
+      0.0555,
+      0
+    ]
+  }
+}

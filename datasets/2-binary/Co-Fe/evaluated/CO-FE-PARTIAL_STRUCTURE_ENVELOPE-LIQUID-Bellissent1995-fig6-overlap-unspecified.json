@@ -1,0 +1,176 @@
+{
+  "disabled": true,
+  "components": [
+    "CO",
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PARTIAL_STRUCTURE_ENVELOPE",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.01525
+      ],
+      [
+        0.03812
+      ],
+      [
+        0.13724
+      ],
+      [
+        0.4651
+      ],
+      [
+        0.81584
+      ],
+      [
+        1.76129
+      ],
+      [
+        2.41701
+      ],
+      [
+        1.60117
+      ],
+      [
+        0.85396
+      ],
+      [
+        0.57185
+      ],
+      [
+        0.88446
+      ],
+      [
+        1.18182
+      ],
+      [
+        1.24282
+      ],
+      [
+        1.0827
+      ],
+      [
+        0.86158
+      ],
+      [
+        0.89971
+      ],
+      [
+        1.07507
+      ],
+      [
+        1.04457
+      ],
+      [
+        0.93783
+      ],
+      [
+        1.00645
+      ],
+      [
+        0.9607
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1995), p. 82 (PDF 5), fig6-overlap, unspecified",
+  "bibtex": "Bellissent1995FeCo",
+  "comments": "Unresolved superposition only, not assigned partials. Secondary liquid replot.",
+  "source": {
+    "doi": "10.1088/0031-8949/1995/T57/012",
+    "snapshot_sha256": "2816df9c24c824d21f4a1efcf5931f7aa1853bb1ae05dbafb0aab47914b0c0cc",
+    "audit": "source-data/Bellissent1995-Co-Fe.md",
+    "raw": "source-data/Bellissent1995-Co-Fe.csv",
+    "state": "Liquid comparison from Waseda [13]",
+    "nominal_Fe_Co_molar_ratio": null,
+    "temperature_K": null,
+    "indexing": "Nominal metal basis only. 300 K approximate; 0 K indexes unavailable temperature. P nominal only. Never evaluate. X_CO=0 index only; composition unknown.",
+    "series": [
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap",
+      "overlap"
+    ],
+    "axis_units": "angstrom^-1",
+    "axis_values": [
+      1.01754,
+      1.51174,
+      2.02943,
+      2.3974,
+      2.59902,
+      2.79669,
+      2.98216,
+      3.27305,
+      3.61535,
+      4.09817,
+      4.65961,
+      5.13928,
+      5.63147,
+      6.10783,
+      6.75256,
+      7.24596,
+      8.06236,
+      8.58691,
+      9.41825,
+      10.51554,
+      11.72897
+    ],
+    "calibration": [
+      790,
+      36.333333333333336,
+      0.01466275659824047,
+      475,
+      131.15384615384616,
+      0
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "SPECIMEN_ASSAY",
+  "units": "wt.%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        3.67
+      ],
+      [
+        0.36
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1995), p. 79 (PDF 2), assay, Co",
+  "bibtex": "Bellissent1995FeCo",
+  "comments": "Bulk impurities. No oxygen assay or mass closure.",
+  "source": {
+    "doi": "10.1088/0031-8949/1995/T57/012",
+    "snapshot_sha256": "2816df9c24c824d21f4a1efcf5931f7aa1853bb1ae05dbafb0aab47914b0c0cc",
+    "audit": "source-data/Bellissent1995-Co-Fe.md",
+    "raw": "source-data/Bellissent1995-Co-Fe.csv",
+    "state": "Amorphous solid powder or related comparison, not molten",
+    "nominal_Fe_Co_molar_ratio": [
+      0,
+      1
+    ],
+    "temperature_K": null,
+    "indexing": "Nominal metal basis only. 300 K approximate; 0 K indexes unavailable temperature. P nominal only. Never evaluate.",
+    "series": [
+      "C",
+      "H"
+    ],
+    "printed_sample": "ii",
+    "mass_range_mg": [
+      500,
+      1000
+    ],
+    "particle_size_nm_exclusive_upper": 30,
+    "wavelength_angstrom": 0.7,
+    "Q_range_inverse_angstrom": [
+      0.3,
+      16
+    ]
+  }
+}

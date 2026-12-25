@@ -27,4 +27,10 @@
 - [ ] Peschard, Rev. Métallurg. 22 (1925), 490–514, 581–609, 663–685; recover Fe-rich intercept assignments for Fig. 12 — [Kohlhaas (1965)](../Kohlhaas1965.md) [40]. See [Fe-Ni](Fe-Ni.md).
 - [ ] Barrier, Pauthenet & Néel, Kobalt 21 (1963), 153–159; verify primary Curie intercepts and branch in Fig. 12 — [Kohlhaas (1965)](../Kohlhaas1965.md) [42].
 
-- [ ] [Bellissent et al. (1995)](https://doi.org/10.1088/0031-8949/1995/t57/012) — [Long et al. (1998)](../Long1998-Fe.md) [9]; primary neutron powder structure; check 6.03 g/cm³ basis, hydrogen and oxide subtraction, Fe overlap with [11]. See [Fe](Fe.md), [Co](Co.md).
+- [x] [Bellissent et al. (1995)](https://doi.org/10.1088/0031-8949/1995/t57/012) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md): disabled powder diffraction and assays; 0.065 atoms/Å³ is a normalization. See [Fe](Fe.md), [Co](Co.md).
+
+- [ ] [Petrillo et al. (1990)](https://doi.org/10.1016/0038-1098(90)90343-a) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [6]: check magnetic subtraction for Co and alloys against Fe–B–Si.
+- [ ] [Paalman et al. (1962)](https://doi.org/10.1063/1.1729034) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [7]: verify cylindrical absorption correction.
+- [ ] [Chieux et al. (1984)](https://doi.org/10.1088/0305-4608/14/10/005) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [9]: verify transfer of residual H correction.
+- [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [8]: verify multiple scattering correction for the powder cells.
+- [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md).

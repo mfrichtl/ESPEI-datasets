@@ -26,7 +26,7 @@
   ],
   "reference": "Long et al. (1998), sec3A, p. 10718 (PDF 3)",
   "bibtex": "Long1998Fe",
-  "comments": "Unverified comparison. Not measured here. Printed number densities match a coordination-sphere convention, not a bulk conversion.",
+  "comments": "Matches a pure-Fe conversion of the diffraction normalization in source-data/Bellissent1995-Co-Fe.md, not an independent density measurement. Long's printed number densities match a coordination-sphere convention.",
   "source": {
     "doi": "10.1103/PhysRevB.57.10716",
     "snapshot_sha256": "4598c114fe405be6dd3fb1bd363365e8c6d4bfc8957c665cb381e1ecf304ac36",

@@ -102,7 +102,8 @@ $$
 
 Using N=14,10 and mean radii 2.65,2.92 Å gives 0.17960,0.09589. Using the
 printed 8.9 and 6.03 g/cm³ gives 0.09597,0.06503 instead. The latter mass
-density is borrowed from [9]; the α value and stated ~75% relative filling
+density matches conversion of the [Bellissent 1995](Bellissent1995-Co-Fe.md)
+diffraction normalization [9]; the α value and stated ~75% relative filling
 need verification. No VM conversion until material, porosity, temperature,
 pressure and density basis are confirmed. Do not count local shell estimates
 or reprinted neutron results as new bulk measurements.

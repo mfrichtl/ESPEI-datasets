@@ -1,0 +1,112 @@
+{
+  "disabled": true,
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "NEUTRON_INTENSITY",
+  "units": "arb. units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        4666.66667
+      ],
+      [
+        4540.54054
+      ],
+      [
+        4198.1982
+      ],
+      [
+        3729.72973
+      ],
+      [
+        3063.06306
+      ],
+      [
+        2450.45045
+      ],
+      [
+        1837.83784
+      ],
+      [
+        1405.40541
+      ],
+      [
+        1171.17117
+      ],
+      [
+        1045.04505
+      ]
+    ]
+  ],
+  "reference": "Bellissent et al. (1995), p. 80 (PDF 3), fig3-b-hydrogen, Co",
+  "bibtex": "Bellissent1995FeCo",
+  "comments": "Same Co pattern as Fig. 1e; dependent corrections.",
+  "source": {
+    "doi": "10.1088/0031-8949/1995/T57/012",
+    "snapshot_sha256": "2816df9c24c824d21f4a1efcf5931f7aa1853bb1ae05dbafb0aab47914b0c0cc",
+    "audit": "source-data/Bellissent1995-Co-Fe.md",
+    "raw": "source-data/Bellissent1995-Co-Fe.csv",
+    "state": "Amorphous solid powder or related comparison, not molten",
+    "nominal_Fe_Co_molar_ratio": [
+      0,
+      1
+    ],
+    "temperature_K": 300,
+    "indexing": "Nominal metal basis only. 300 K approximate; 0 K indexes unavailable temperature. P nominal only. Never evaluate.",
+    "series": [
+      "b-hydrogen",
+      "b-hydrogen",
+      "b-hydrogen",
+      "b-hydrogen",
+      "b-hydrogen",
+      "b-hydrogen",
+      "b-hydrogen",
+      "b-hydrogen",
+      "b-hydrogen",
+      "b-hydrogen"
+    ],
+    "axis_units": "angstrom^-1",
+    "axis_values": [
+      0.34589,
+      1.52166,
+      2.83855,
+      4.32704,
+      6.15688,
+      7.91798,
+      10.41547,
+      12.63915,
+      14.55494,
+      15.83113
+    ],
+    "calibration": [
+      760,
+      29.875,
+      0.018018018018018018,
+      672,
+      0.0555,
+      0
+    ]
+  }
+}
