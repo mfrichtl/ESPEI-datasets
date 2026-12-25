@@ -1,0 +1,53 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PACKING_PARAMETER",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        1.05
+      ],
+      [
+        1.2
+      ],
+      [
+        1.4
+      ]
+    ]
+  ],
+  "reference": "Yamamoto, Matsuoka & Doyama (1978), p. 457 (PDF 1), ref7, prior",
+  "bibtex": "Yamamoto1978Yamamoto34",
+  "source": {
+    "doi": "10.1016/0375-9601(78)90683-7",
+    "snapshot_sha256": "fb583f56fa79d2732c12eaf267f415e26f2a27572f3846a6bb10b39380ab1091",
+    "audit": "source-data/Yamamoto1978-Fe.md",
+    "raw": "source-data/Yamamoto1978-Fe.csv",
+    "state": "Earlier Ichikawa models [7]",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      "k",
+      "k",
+      "k"
+    ]
+  },
+  "comments": "Previous relaxation study; k times diameter limits pocket spacings. k=1.2 also discussed for [5]."
+}

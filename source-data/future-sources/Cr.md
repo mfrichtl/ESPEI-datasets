@@ -47,3 +47,4 @@
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [375](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=391); magnetic [395](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=411) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
 
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Fig. 9 atomic susceptibility comparison; underlying data unattributed, trace 20/1200 °C origins. See [Fe](Fe.md).
+- [ ] [Leung (1974)](https://doi.org/10.1080/14786437408207253) — [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [12]: verify film preparation, calibrated diffraction and overlap with Fe film series. See [Fe](Fe.md), [Mn](Mn.md), [Ni](Ni.md).

@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_DISTRIBUTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.505952
+      ],
+      [
+        0.357143
+      ],
+      [
+        0.386905
+      ],
+      [
+        0.565476
+      ],
+      [
+        1.130952
+      ],
+      [
+        1.041667
+      ],
+      [
+        0.744048
+      ],
+      [
+        1.10119
+      ],
+      [
+        1.071429
+      ]
+    ]
+  ],
+  "reference": "Yamamoto, Matsuoka & Doyama (1978), p. 458 (PDF 2), fig2b, Ichikawa1973",
+  "bibtex": "Yamamoto1978Yamamoto34",
+  "source": {
+    "doi": "10.1016/0375-9601(78)90683-7",
+    "snapshot_sha256": "fb583f56fa79d2732c12eaf267f415e26f2a27572f3846a6bb10b39380ab1091",
+    "audit": "source-data/Yamamoto1978-Fe.md",
+    "raw": "source-data/Yamamoto1978-Fe.csv",
+    "state": "Amorphous experiment reprinted",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      3.216374,
+      3.508772,
+      3.74269,
+      3.859649,
+      4.561404,
+      4.736842,
+      5.847953,
+      6.608187,
+      6.842105
+    ],
+    "axis_units": "angstrom",
+    "calibration": [
+      59,
+      17.1,
+      427,
+      33.6
+    ]
+  },
+  "comments": "Selected broken experimental segments [11] only; assignment uncertain near crossings."
+}

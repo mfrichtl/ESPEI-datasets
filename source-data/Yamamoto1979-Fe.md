@@ -42,9 +42,10 @@ $$
 |Liquid|0.46|17.30|5.36|
 
 The imposed liquid density gives 13.23 Å³/atom and would require η
-≈ 0.602 with that diameter. The paper explicitly defines σ for the
-starting packing, not a common effective diameter. Thus **7.69 is a
-conditional calculation, not a density anchor**.
+≈ 0.602 with that diameter. The [1978 parent](Yamamoto1978-Fe.md)
+explicitly keeps σ fixed through relaxation, but selects the **maximum**
+over centered spheres. Thus 7.69 describes the selected region, not
+bulk density. The parent does not extend this convention to the liquid.
 
 An independent check on the printed scale uses the central 320 cells
 in Fig. 2. With plotted center x and percent height h, the approximate
@@ -57,9 +58,9 @@ $$
 
 The three mean abscissae ≈ 22.37, 21.75, 23.08 imply 8.90, 8.65,
 9.18 Å³. Even the liquid disagrees markedly with the input volume.
-The central subset need not reproduce the whole box exactly, but this
-scale is unsafe for absolute volumes. Preserve the printed denominator,
-check the parent model and raw cell volumes before assigning any VM.
+The central subset need not reproduce the whole box or a maximum
+packing statistic. Preserve the printed denominator and check the raw
+cell volumes before assigning any VM.
 The relative shift to smaller volumes with relaxation and broader liquid
 distribution are more defensible than the absolute conversion.
 

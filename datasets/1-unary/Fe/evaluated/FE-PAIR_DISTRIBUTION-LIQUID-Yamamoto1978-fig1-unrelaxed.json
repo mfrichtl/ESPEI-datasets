@@ -1,0 +1,160 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_DISTRIBUTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.173661
+      ],
+      [
+        3.154848
+      ],
+      [
+        7.583213
+      ],
+      [
+        5.238784
+      ],
+      [
+        2.836469
+      ],
+      [
+        1.534009
+      ],
+      [
+        0.89725
+      ],
+      [
+        0.723589
+      ],
+      [
+        0.694645
+      ],
+      [
+        0.781476
+      ],
+      [
+        1.099855
+      ],
+      [
+        1.331404
+      ],
+      [
+        1.418234
+      ],
+      [
+        0.89725
+      ],
+      [
+        0.868307
+      ],
+      [
+        1.070912
+      ],
+      [
+        1.128799
+      ],
+      [
+        1.070912
+      ],
+      [
+        0.926194
+      ],
+      [
+        1.070912
+      ],
+      [
+        1.070912
+      ],
+      [
+        1.013025
+      ],
+      [
+        1.070912
+      ]
+    ]
+  ],
+  "reference": "Yamamoto, Matsuoka & Doyama (1978), p. 458 (PDF 2), fig1, unrelaxed",
+  "bibtex": "Yamamoto1978Yamamoto34",
+  "source": {
+    "doi": "10.1016/0375-9601(78)90683-7",
+    "snapshot_sha256": "fb583f56fa79d2732c12eaf267f415e26f2a27572f3846a6bb10b39380ab1091",
+    "audit": "source-data/Yamamoto1978-Fe.md",
+    "raw": "source-data/Yamamoto1978-Fe.csv",
+    "state": "Ichikawa k=2.0 hard-sphere starting assembly",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      2.280702,
+      2.339181,
+      2.339181,
+      2.397661,
+      2.45614,
+      2.631579,
+      2.807018,
+      3.099415,
+      3.508772,
+      3.918129,
+      4.269006,
+      4.736842,
+      4.912281,
+      5.146199,
+      5.672515,
+      6.315789,
+      6.725146,
+      7.251462,
+      7.719298,
+      8.538012,
+      9.005848,
+      9.883041,
+      10.760234
+    ],
+    "axis_units": "angstrom",
+    "calibration": [
+      63,
+      17.1,
+      338,
+      34.55
+    ]
+  },
+  "comments": "Selected solid model trace. Prefer Table 1 for ratios. Correlated with I(q)."
+}

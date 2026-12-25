@@ -1,0 +1,165 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "STRUCTURE_SENSITIVE_INTENSITY",
+  "units": "I(q) as plotted",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.970588
+      ],
+      [
+        -0.823529
+      ],
+      [
+        -0.411765
+      ],
+      [
+        0.852941
+      ],
+      [
+        2.470588
+      ],
+      [
+        1.823529
+      ],
+      [
+        0.647059
+      ],
+      [
+        -0.235294
+      ],
+      [
+        -0.588235
+      ],
+      [
+        -0.647059
+      ],
+      [
+        -0.411765
+      ],
+      [
+        0.176471
+      ],
+      [
+        0.588235
+      ],
+      [
+        0.147059
+      ],
+      [
+        0.058824
+      ],
+      [
+        -0.235294
+      ],
+      [
+        -0.264706
+      ],
+      [
+        0.088235
+      ],
+      [
+        0.205882
+      ],
+      [
+        0.058824
+      ],
+      [
+        -0.058824
+      ],
+      [
+        -0.088235
+      ],
+      [
+        0.058824
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "reference": "Yamamoto, Matsuoka & Doyama (1978), p. 458 (PDF 2), fig2a, Johnson",
+  "bibtex": "Yamamoto1978Yamamoto34",
+  "source": {
+    "doi": "10.1016/0375-9601(78)90683-7",
+    "snapshot_sha256": "fb583f56fa79d2732c12eaf267f415e26f2a27572f3846a6bb10b39380ab1091",
+    "audit": "source-data/Yamamoto1978-Fe.md",
+    "raw": "source-data/Yamamoto1978-Fe.csv",
+    "state": "Johnson alpha-Fe potential relaxation",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      1.871345,
+      2.280702,
+      2.573099,
+      2.748538,
+      2.982456,
+      3.099415,
+      3.274854,
+      3.508772,
+      3.80117,
+      4.152047,
+      4.502924,
+      4.912281,
+      5.204678,
+      5.497076,
+      6.023392,
+      6.374269,
+      6.725146,
+      7.192982,
+      7.660819,
+      8.187135,
+      8.71345,
+      9.415205,
+      10.409357,
+      10.935673
+    ],
+    "axis_units": "angstrom^-1",
+    "calibration": [
+      291,
+      17.1,
+      170,
+      34
+    ]
+  },
+  "comments": "Calculated per Ichikawa [5]. Preserve signed ordinate. Not assumed S(q); not independent of PDF."
+}

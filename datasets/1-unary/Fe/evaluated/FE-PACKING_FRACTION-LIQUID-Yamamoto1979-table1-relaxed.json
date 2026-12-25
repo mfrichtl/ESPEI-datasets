@@ -39,5 +39,5 @@
       "eta"
     ]
   },
-  "comments": "Geometric fraction, not density. Diameter convention unresolved outside starting assembly."
+  "comments": "Repeats Yamamoto et al. (1978), Table 1 Pak–Doyama: maximum over centered spheres with diameter of Fe fixed at 2.477 angstrom. Not a bulk density."
 }

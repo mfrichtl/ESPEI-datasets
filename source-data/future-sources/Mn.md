@@ -12,3 +12,4 @@
 
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Figs. 8–9, heating and atomic comparison. See [Fe](Fe.md).
 - [ ] [Nakagawa (1956)](https://doi.org/10.1143/JPSJ.11.855); verify primary reported melting jump against Fig. 8 and [Fe](Fe.md) — [Kohlhaas (1965)](../Kohlhaas1965.md) [20].
+- [ ] [Leung (1974)](https://doi.org/10.1080/14786437408207253) — [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [12]: verify film preparation, calibrated diffraction and overlap with Fe film series. See [Fe](Fe.md), [Cr](Cr.md), [Ni](Ni.md).

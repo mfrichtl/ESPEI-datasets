@@ -1,0 +1,170 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "PAIR_DISTRIBUTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.14881
+      ],
+      [
+        1.130952
+      ],
+      [
+        1.755952
+      ],
+      [
+        2.916667
+      ],
+      [
+        3.333333
+      ],
+      [
+        2.827381
+      ],
+      [
+        1.845238
+      ],
+      [
+        0.982143
+      ],
+      [
+        0.446429
+      ],
+      [
+        0.238095
+      ],
+      [
+        0.47619
+      ],
+      [
+        0.952381
+      ],
+      [
+        1.488095
+      ],
+      [
+        1.25
+      ],
+      [
+        1.10119
+      ],
+      [
+        1.041667
+      ],
+      [
+        0.625
+      ],
+      [
+        0.952381
+      ],
+      [
+        1.190476
+      ],
+      [
+        1.130952
+      ],
+      [
+        0.922619
+      ],
+      [
+        0.863095
+      ],
+      [
+        1.10119
+      ],
+      [
+        0.982143
+      ],
+      [
+        1.041667
+      ]
+    ]
+  ],
+  "reference": "Yamamoto, Matsuoka & Doyama (1978), p. 458 (PDF 2), fig2b, PakDoyama",
+  "bibtex": "Yamamoto1978Yamamoto34",
+  "source": {
+    "doi": "10.1016/0375-9601(78)90683-7",
+    "snapshot_sha256": "fb583f56fa79d2732c12eaf267f415e26f2a27572f3846a6bb10b39380ab1091",
+    "audit": "source-data/Yamamoto1978-Fe.md",
+    "raw": "source-data/Yamamoto1978-Fe.csv",
+    "state": "Pak and Doyama alpha-Fe potential relaxation",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T and P placeholders. Phase indexes comparison only; generic packing is not elemental Fe data.",
+    "axis_values": [
+      2.222222,
+      2.339181,
+      2.397661,
+      2.51462,
+      2.573099,
+      2.690058,
+      2.807018,
+      2.923977,
+      3.157895,
+      3.391813,
+      3.80117,
+      4.035088,
+      4.327485,
+      4.678363,
+      5.087719,
+      5.438596,
+      5.730994,
+      6.081871,
+      6.432749,
+      6.842105,
+      7.54386,
+      8.070175,
+      8.596491,
+      9.532164,
+      10.818713
+    ],
+    "axis_units": "angstrom",
+    "calibration": [
+      59,
+      17.1,
+      427,
+      33.6
+    ]
+  },
+  "comments": "Selected solid model trace. Prefer Table 1 for ratios. Correlated with I(q)."
+}
