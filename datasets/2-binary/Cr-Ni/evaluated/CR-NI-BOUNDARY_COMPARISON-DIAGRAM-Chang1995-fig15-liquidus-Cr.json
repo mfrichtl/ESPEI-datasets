@@ -1,0 +1,84 @@
+{
+  "components": [
+    "CR",
+    "NI"
+  ],
+  "phases": [
+    "DIAGRAM"
+  ],
+  "disabled": true,
+  "output": "BOUNDARY_COMPARISON",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": 0,
+    "X_CR": [
+      0.5466201,
+      0.5906491,
+      0.660138,
+      0.7347167,
+      0.8092842,
+      0.882185,
+      0.9482958,
+      0.9940363
+    ],
+    "X_NI": [
+      0.4533799,
+      0.4093509,
+      0.339862,
+      0.2652833,
+      0.1907158,
+      0.117815,
+      0.0517042,
+      0.0059637
+    ]
+  },
+  "values": [
+    [
+      [
+        1624.434161,
+        1665.163365,
+        1751.075654,
+        1845.195411,
+        1935.169416,
+        2033.462935,
+        2119.431248,
+        2168.423942
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 498 (PDF 18), fig15-liquidus-Cr",
+  "comments": "Selected calculated locus only. No paired endpoints. Original/modified refer to metastable FCC-liquid extensions, style assignment provisional.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0.5466201,
+      0.5906491,
+      0.660138,
+      0.7347167,
+      0.8092842,
+      0.882185,
+      0.9482958,
+      0.9940363
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      296,
+      982,
+      888,
+      978,
+      292,
+      379,
+      0,
+      1,
+      0,
+      2500
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "components": [
+    "CR",
+    "NI"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "disabled": true,
+  "output": "G_COMPARISON",
+  "units": "kJ/mol",
+  "conditions": {
+    "P": 101325,
+    "T": 0,
+    "X_CR": [
+      0.0140832,
+      0.1083977,
+      0.1656077,
+      0.2463132,
+      0.337024,
+      0.4411542,
+      0.5486035,
+      0.6527337,
+      0.7501778,
+      0.8073403,
+      0.9116601,
+      0.9891887
+    ],
+    "X_NI": [
+      0.9859168,
+      0.8916023,
+      0.8343923,
+      0.7536868,
+      0.662976,
+      0.5588458,
+      0.4513965,
+      0.3472663,
+      0.2498222,
+      0.1926597,
+      0.0883399,
+      0.0108113
+    ]
+  },
+  "values": [
+    [
+      [
+        16.345962,
+        16.117407,
+        16.290483,
+        16.899331,
+        18.077197,
+        19.544312,
+        21.294988,
+        22.762103,
+        23.943762,
+        24.398502,
+        24.738963,
+        24.219261
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 497 (PDF 17), fig14-liquid",
+  "comments": "Calculated, unspecified energy datum. Modified FCC divergent segment only. Verify parent [10].",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0.0140832,
+      0.1083977,
+      0.1656077,
+      0.2463132,
+      0.337024,
+      0.4411542,
+      0.5486035,
+      0.6527337,
+      0.7501778,
+      0.8073403,
+      0.9116601,
+      0.9891887
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      317,
+      1150,
+      614,
+      1154,
+      319,
+      866,
+      0,
+      1,
+      0,
+      40
+    ]
+  }
+}

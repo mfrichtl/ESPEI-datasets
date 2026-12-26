@@ -1,0 +1,120 @@
+{
+  "components": [
+    "TI"
+  ],
+  "phases": [
+    "BAIN_PATH"
+  ],
+  "disabled": true,
+  "output": "DISTORTION_ENERGY",
+  "units": "eV/atom",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_TI": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        0.028313
+      ],
+      [
+        0.023573
+      ],
+      [
+        0.022996
+      ],
+      [
+        0.026651
+      ],
+      [
+        0.030608
+      ],
+      [
+        0.032151
+      ],
+      [
+        0.030403
+      ],
+      [
+        0.031088
+      ],
+      [
+        0.0312
+      ],
+      [
+        0.029773
+      ],
+      [
+        0.019731
+      ],
+      [
+        0.015006
+      ],
+      [
+        0.015382
+      ],
+      [
+        0.016966
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 492 (PDF 12), fig3-0.8",
+  "comments": "[1] c/a at fixed V/Vobs, figure zero.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0.7996715,
+      0.8522077,
+      0.8696202,
+      0.8965304,
+      0.9234108,
+      0.9480512,
+      0.9878939,
+      1.0423714,
+      1.1167405,
+      1.1689482,
+      1.301349,
+      1.3638011,
+      1.4133506,
+      1.4652596
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      378,
+      587,
+      620,
+      590,
+      380,
+      421,
+      0.8,
+      1.4,
+      0,
+      0.05
+    ],
+    "volume_ratio": 0.8
+  }
+}

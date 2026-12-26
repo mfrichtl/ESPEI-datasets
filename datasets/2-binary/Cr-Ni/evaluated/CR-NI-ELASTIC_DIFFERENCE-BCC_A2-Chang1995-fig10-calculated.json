@@ -1,0 +1,84 @@
+{
+  "components": [
+    "CR",
+    "NI"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "disabled": true,
+  "output": "ELASTIC_DIFFERENCE",
+  "units": "Mb",
+  "conditions": {
+    "P": 101325,
+    "T": 0,
+    "X_CR": [
+      0,
+      0.25,
+      0.5,
+      0.5,
+      0.75,
+      1
+    ],
+    "X_NI": [
+      1,
+      0.75,
+      0.5,
+      0.5,
+      0.25,
+      0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.158976,
+        -0.413149,
+        0.179021,
+        -1.266723,
+        -0.085057,
+        1.571876
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 495 (PDF 15), fig10-calculated",
+  "comments": "[7] C11-C12 without half factor; Mb as printed. Stoichiometric X_CR; parent lattice label. Superposed symbols not independent.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0,
+      0.25,
+      0.5,
+      0.5,
+      0.75,
+      1
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      304,
+      1257,
+      663,
+      1262,
+      312,
+      889,
+      0,
+      1,
+      -1.5,
+      2
+    ],
+    "structures": [
+      "Ni",
+      "Ni3Cr D03",
+      "NiCr upper unresolved B2/B32",
+      "NiCr lower unresolved B2/B32",
+      "NiCr3 D03",
+      "Cr"
+    ]
+  }
+}

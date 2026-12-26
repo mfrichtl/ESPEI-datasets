@@ -1,0 +1,118 @@
+{
+  "components": [
+    "PT",
+    "TI"
+  ],
+  "phases": [
+    "ORTHORHOMBIC_PATH"
+  ],
+  "disabled": true,
+  "output": "DISTORTION_ENERGY",
+  "units": "eV/atom",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_PT": [
+      0.5
+    ],
+    "X_TI": [
+      0.5
+    ]
+  },
+  "values": [
+    [
+      [
+        0.170175
+      ],
+      [
+        0.173684
+      ],
+      [
+        0.176316
+      ],
+      [
+        0.176316
+      ],
+      [
+        0.173684
+      ],
+      [
+        0.164912
+      ],
+      [
+        0.128947
+      ],
+      [
+        0.007018
+      ],
+      [
+        0.000877
+      ],
+      [
+        0.0
+      ],
+      [
+        -0.002632
+      ],
+      [
+        0.0
+      ],
+      [
+        0.034211
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 492 (PDF 12), fig4",
+  "comments": "[5] unpublished. Delta=0 CsCl, 1 observed AuCd ratios; plotted zero.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      -0.2,
+      -0.1,
+      -0.0047619,
+      0.0190476,
+      0.0952381,
+      0.1952381,
+      0.4,
+      0.9,
+      0.9666667,
+      1.0,
+      1.0285714,
+      1.0952381,
+      1.1952381
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      416,
+      1258,
+      626,
+      1258,
+      416,
+      1030,
+      0,
+      1,
+      0,
+      0.2
+    ]
+  }
+}

@@ -29,17 +29,18 @@ coefficients or fitting targets to import.
 |---|---|---|
 | 1 | Crystalline heat capacity | [Chase et al.](Chase1995.md), 437–447 |
 | 2 | Liquid heat capacity and low-temperature extrapolation | [Ågren et al.](Ringberg1995.md), 449–480 |
-| 3 | Enthalpies at 0 K for stable and metastable states | Pending |
+| 3 | Enthalpies at 0 K for stable and metastable states | [Chang et al.](Chang1995.md), 481–498 |
 | 4 | Magnetic and other lambda transitions | [de Fontaine et al.](deFontaine1995.md), 499–536 |
 | 5 | Enthalpies and entropies of transformations | Pending |
 | 6 | Periodic trends in material properties | Pending |
 
 The abstract identifies six subsequent papers. The group list does not
-give publication order. Retrieve [481–498](https://doi.org/10.1016/0364-5916(96)00004-1),
+give publication order. The title page of [481–498](https://doi.org/10.1016/0364-5916(96)00004-1)
+confirms Group 3 and the PII. He et al. (2022), ref. 22, gives the
+correct pages but the DOI for 555–571. Retrieve
 [537–553](https://doi.org/10.1016/0364-5916(96)00006-5) and
 [555–571](https://doi.org/10.1016/0364-5916(96)00007-7) by **page range**.
-He et al. (2022), ref. 22, names Chang et al. and Group 3 but pairs
-481–498 with the DOI for 555–571. Verify title pages before assigning
+Verify title pages before assigning
 the remaining groups, authors or recommendations.
 
 No formal bibliography. P. 434 mentions Kaufman's early unary work

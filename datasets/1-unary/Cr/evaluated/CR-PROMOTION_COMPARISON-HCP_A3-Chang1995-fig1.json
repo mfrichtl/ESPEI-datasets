@@ -1,0 +1,54 @@
+{
+  "components": [
+    "CR"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "disabled": true,
+  "output": "PROMOTION_COMPARISON",
+  "units": "kJ/mol",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_CR": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        5.294447
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 490 (PDF 10), fig1",
+  "comments": "Printed FCC to CPH sign, target minus FCC. Historical comparison, reference temperatures not matched.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      "Skriver [2]"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      570,
+      461,
+      822,
+      456,
+      568,
+      376,
+      0,
+      1,
+      0,
+      20
+    ]
+  }
+}

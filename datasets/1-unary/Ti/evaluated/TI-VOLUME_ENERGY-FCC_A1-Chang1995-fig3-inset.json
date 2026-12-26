@@ -1,0 +1,74 @@
+{
+  "components": [
+    "TI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "disabled": true,
+  "output": "VOLUME_ENERGY",
+  "units": "eV/atom",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_TI": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        0.042548
+      ],
+      [
+        -0.04899
+      ],
+      [
+        -0.053558
+      ],
+      [
+        0.0
+      ],
+      [
+        0.14625
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 492 (PDF 12), fig3-inset",
+  "comments": "FCC inset, V/Vobs, plotted zero. Related to main curves.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0.8038462,
+      0.8807692,
+      0.9153846,
+      1.0,
+      1.1
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      568,
+      427,
+      620,
+      428,
+      568,
+      387,
+      0.8,
+      1,
+      0,
+      0.1
+    ]
+  }
+}

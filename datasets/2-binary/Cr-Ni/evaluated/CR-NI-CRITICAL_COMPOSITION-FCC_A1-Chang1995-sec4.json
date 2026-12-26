@@ -1,0 +1,46 @@
+{
+  "components": [
+    "CR",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "disabled": true,
+  "output": "CRITICAL_COMPOSITION",
+  "units": "mole fraction Cr",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_CR": [
+      0.65
+    ],
+    "X_NI": [
+      0.35
+    ]
+  },
+  "values": [
+    [
+      [
+        0.65
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 486 (PDF 6), sec4",
+  "comments": "Approximate disordered 0 K model crossing reused in section 5.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      "C11-C12 zero"
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver."
+  }
+}

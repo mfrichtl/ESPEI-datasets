@@ -1,0 +1,108 @@
+{
+  "components": [
+    "CR",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "disabled": true,
+  "output": "G_COMPARISON",
+  "units": "kJ/mol",
+  "conditions": {
+    "P": 101325,
+    "T": 0,
+    "X_CR": [
+      0.0101238,
+      0.0843094,
+      0.151643,
+      0.2457442,
+      0.3497795,
+      0.4336621,
+      0.5141069,
+      0.5979895,
+      0.6617431,
+      0.7289582,
+      0.7995875,
+      0.8636256,
+      0.9311015,
+      0.9852293
+    ],
+    "X_NI": [
+      0.9898762,
+      0.9156906,
+      0.848357,
+      0.7542558,
+      0.6502205,
+      0.5663379,
+      0.4858931,
+      0.4020105,
+      0.3382569,
+      0.2710418,
+      0.2004125,
+      0.1363744,
+      0.0688985,
+      0.0147707
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.135142,
+        -0.797572,
+        -0.759638,
+        0.279293,
+        2.309735,
+        4.047134,
+        6.205131,
+        7.942529,
+        9.246052,
+        9.988145,
+        10.450472,
+        10.064014,
+        9.256959,
+        7.738157
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 497 (PDF 17), fig14-original",
+  "comments": "Calculated, unspecified energy datum. Modified FCC divergent segment only. Verify parent [10].",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0.0101238,
+      0.0843094,
+      0.151643,
+      0.2457442,
+      0.3497795,
+      0.4336621,
+      0.5141069,
+      0.5979895,
+      0.6617431,
+      0.7289582,
+      0.7995875,
+      0.8636256,
+      0.9311015,
+      0.9852293
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      317,
+      1150,
+      614,
+      1154,
+      319,
+      866,
+      0,
+      1,
+      0,
+      40
+    ]
+  }
+}

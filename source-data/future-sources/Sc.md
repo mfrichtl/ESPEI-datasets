@@ -14,3 +14,5 @@
 - [ ] A.T. Dinsdale, CALPHAD 15 (1991) 317. — Lu atmospheric [201], Fig. 24. Source guide or evaluated comparison; trace reused inputs.
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 24. Source guide or evaluated comparison; trace reused inputs.
 - [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 24. Source guide or evaluated comparison; trace reused inputs.
+- [x] [Chang et al. (1995)](../Chang1995.md) — §2 calculated Bain instability range; disabled comparisons. See [Ti](Ti.md).
+- [ ] R. E. Watson (unpublished) — [Chang et al. (1995)](../Chang1995.md) [5], unpublished structural calculations; seek published counterpart.

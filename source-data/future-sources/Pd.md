@@ -20,3 +20,7 @@
 - [ ] H.W. King, F.D. Manchester, J. Phys. F: Met. Phys. 8 (1978) 15. — Lu atmospheric [178], Fig. 19. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 19. Source guide or evaluated comparison; trace reused inputs.
 - [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 19. Source guide or evaluated comparison; trace reused inputs.
+- [x] [Chang et al. (1995)](../Chang1995.md) — Fig. 1 structural comparison; disabled comparisons. See [Fe](Fe.md).
+- [ ] [Skriver (1985)](https://doi.org/10.1103/PhysRevB.31.1909) — [Chang et al. (1995)](../Chang1995.md) [2], check electronic-structure energies and HCP c/a.
+- [ ] Kaufman & Bernstein (1970), Computer Calculation of Phase Diagrams — [Chang et al. (1995)](../Chang1995.md) [3], verify historical CALPHAD lattice stabilities.
+- [ ] [Saunders (1988)](https://doi.org/10.1016/0364-5916(88)90038-7) — [Chang et al. (1995)](../Chang1995.md) [4], verify assessed signs and reference temperatures; compare Fig. 1.

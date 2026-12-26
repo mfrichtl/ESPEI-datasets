@@ -1,0 +1,94 @@
+{
+  "components": [
+    "MN"
+  ],
+  "phases": [
+    "BAIN_PATH"
+  ],
+  "disabled": true,
+  "output": "DISTORTION_ENERGY",
+  "units": "kJ/mol",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_MN": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        10.0
+      ],
+      [
+        10.0
+      ],
+      [
+        10.0
+      ],
+      [
+        10.0
+      ],
+      [
+        10.0
+      ],
+      [
+        8.983051
+      ],
+      [
+        5.254237
+      ],
+      [
+        3.220339
+      ],
+      [
+        1.694915
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 491 (PDF 11), fig2",
+  "comments": "[1] fixed volume, c/a axis, individual plotted zero. Magnetic state not specified.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0.9513514,
+      0.9760618,
+      1.003861,
+      1.0285714,
+      1.0563707,
+      1.1027027,
+      1.2046332,
+      1.2540541,
+      1.3034749
+    ],
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      435,
+      640,
+      694,
+      640,
+      435,
+      404,
+      0.8,
+      1.6,
+      0,
+      40
+    ]
+  }
+}

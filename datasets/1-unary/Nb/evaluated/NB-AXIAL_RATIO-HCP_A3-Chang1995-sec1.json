@@ -1,0 +1,42 @@
+{
+  "components": [
+    "NB"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "disabled": true,
+  "output": "AXIAL_RATIO",
+  "units": "1",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_NB": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        1.8
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 482 (PDF 2), sec1",
+  "comments": "Approximate group-scale energy minimum for BCC metals; not individually resolved. FCC-HCP sign changes for Nb only.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      "c/a"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver."
+  }
+}

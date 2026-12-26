@@ -13,3 +13,8 @@
 - [ ] J.B. Conway, A.C. Losekamp, Trans. Metall. Soc. AIME 236 (1966) 702. — Lu atmospheric [188], Fig. 21. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 21. Source guide or evaluated comparison; trace reused inputs.
 - [ ] D.E. Gray, American Institute of Physics Handbook, 3rd edition, McGraw-Hill, New York, 1972. — Lu atmospheric [11], Fig. 21. Source guide or evaluated comparison; trace reused inputs.
+- [x] [Chang et al. (1995)](../Chang1995.md) — Fig. 1 structural comparison; Bain path; disabled comparisons. See [Fe](Fe.md).
+- [ ] [Skriver (1985)](https://doi.org/10.1103/PhysRevB.31.1909) — [Chang et al. (1995)](../Chang1995.md) [2], check electronic-structure energies and HCP c/a.
+- [ ] Kaufman & Bernstein (1970), Computer Calculation of Phase Diagrams — [Chang et al. (1995)](../Chang1995.md) [3], verify historical CALPHAD lattice stabilities.
+- [ ] [Saunders (1988)](https://doi.org/10.1016/0364-5916(88)90038-7) — [Chang et al. (1995)](../Chang1995.md) [4], verify assessed signs and reference temperatures; compare Fig. 1.
+- [ ] [Craievich (1994)](https://doi.org/10.1103/PhysRevLett.72.3076) — [Chang et al. (1995)](../Chang1995.md) [1], check Bain calculations, magnetic order and fixed volumes before comparison.

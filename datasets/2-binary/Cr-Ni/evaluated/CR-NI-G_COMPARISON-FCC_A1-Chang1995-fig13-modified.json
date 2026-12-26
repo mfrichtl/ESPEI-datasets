@@ -1,0 +1,76 @@
+{
+  "components": [
+    "CR",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "disabled": true,
+  "output": "G_COMPARISON",
+  "units": "kJ/mol",
+  "conditions": {
+    "P": 101325,
+    "T": 1300,
+    "X_CR": [
+      0.8317377,
+      0.8615772,
+      0.9014344,
+      0.9443677,
+      0.9705718,
+      0.9900645
+    ],
+    "X_NI": [
+      0.1682623,
+      0.1384228,
+      0.0985656,
+      0.0556323,
+      0.0294282,
+      0.0099355
+    ]
+  },
+  "values": [
+    [
+      [
+        2.985294,
+        5.25,
+        7.823529,
+        12.147059,
+        16.161765,
+        20.176471
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 497 (PDF 17), fig13-modified",
+  "comments": "Calculated, unspecified energy datum. Modified FCC divergent segment only. Verify parent [10].",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0.8317377,
+      0.8615772,
+      0.9014344,
+      0.9443677,
+      0.9705718,
+      0.9900645
+    ],
+    "temperature_K": 1300,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      331,
+      544,
+      629,
+      544,
+      332,
+      340,
+      0,
+      1,
+      0,
+      21
+    ]
+  }
+}

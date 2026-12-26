@@ -34,3 +34,7 @@
 
 - [ ] [D He (2002)](https://doi.org/10.1016/S0022-3093(01)00906-1) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [17]. Identify alloy components before assigning pressure-induced crystallization.
 - [x] [Chase et al. (1995)](../Chase1995.md) — §3.2 BCC anharmonicity exception, no values. See [Fe](Fe.md) and [Group 1 examples](../Chase1995.md).
+- [x] [Chang et al. (1995)](../Chang1995.md) — Fig. 1 structural comparison; disabled comparisons. See [Fe](Fe.md).
+- [ ] [Skriver (1985)](https://doi.org/10.1103/PhysRevB.31.1909) — [Chang et al. (1995)](../Chang1995.md) [2], check electronic-structure energies and HCP c/a.
+- [ ] Kaufman & Bernstein (1970), Computer Calculation of Phase Diagrams — [Chang et al. (1995)](../Chang1995.md) [3], verify historical CALPHAD lattice stabilities.
+- [ ] [Saunders (1988)](https://doi.org/10.1016/0364-5916(88)90038-7) — [Chang et al. (1995)](../Chang1995.md) [4], verify assessed signs and reference temperatures; compare Fig. 1.

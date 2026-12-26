@@ -1,0 +1,114 @@
+{
+  "components": [
+    "CR",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "disabled": true,
+  "output": "G_CORRECTION",
+  "units": "kJ/mol",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      37.0090461,
+      146.936906,
+      285.9956487,
+      453.4524218,
+      635.8410626,
+      801.4657048,
+      966.5407077,
+      1172.1974121,
+      1459.5671591,
+      1705.622352
+    ],
+    "X_CR": [
+      0.8
+    ],
+    "X_NI": [
+      0.19999999999999996
+    ]
+  },
+  "values": [
+    [
+      [
+        10.312699
+      ],
+      [
+        9.894973
+      ],
+      [
+        8.40655
+      ],
+      [
+        6.276881
+      ],
+      [
+        3.397137
+      ],
+      [
+        2.341097
+      ],
+      [
+        1.607145
+      ],
+      [
+        1.092317
+      ],
+      [
+        0.693645
+      ],
+      [
+        0.505302
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 496 (PDF 16), fig11-0.8",
+  "comments": "Modified minus original FCC. T in K; includes square join marker.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      37.0090461,
+      146.936906,
+      285.9956487,
+      453.4524218,
+      635.8410626,
+      801.4657048,
+      966.5407077,
+      1172.1974121,
+      1459.5671591,
+      1705.622352
+    ],
+    "temperature_K": [
+      37.0090461,
+      146.936906,
+      285.9956487,
+      453.4524218,
+      635.8410626,
+      801.4657048,
+      966.5407077,
+      1172.1974121,
+      1459.5671591,
+      1705.622352
+    ],
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      334,
+      570,
+      627,
+      574,
+      338,
+      272,
+      0,
+      4000,
+      0,
+      32
+    ]
+  }
+}

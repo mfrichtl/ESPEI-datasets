@@ -1,0 +1,68 @@
+{
+  "components": [
+    "CR",
+    "NI"
+  ],
+  "phases": [
+    "DIAGRAM"
+  ],
+  "disabled": true,
+  "output": "BOUNDARY_COMPARISON",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": 0,
+    "X_CR": [
+      0.8182312,
+      0.8502459,
+      0.8771821,
+      0.902418
+    ],
+    "X_NI": [
+      0.1817688,
+      0.1497541,
+      0.1228179,
+      0.097582
+    ]
+  },
+  "values": [
+    [
+      [
+        1495.551721,
+        1465.999238,
+        1432.385039,
+        1394.653101
+      ]
+    ]
+  ],
+  "bibtex": "ChangEtAl1995RingbergGroup3",
+  "reference": "Chang et al. (1995), p. 498 (PDF 18), fig15-modified-right",
+  "comments": "Selected calculated locus only. No paired endpoints. Original/modified refer to metastable FCC-liquid extensions, style assignment provisional.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00004-1",
+    "snapshot_sha256": "3a188683b3edb1af7bee4ef90de9e8c22c0f641210435d0083654ac6cb70a740",
+    "audit": "source-data/Chang1995.md",
+    "raw": "source-data/Chang1995.csv",
+    "axis_values": [
+      0.8182312,
+      0.8502459,
+      0.8771821,
+      0.902418
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P nominal; T=0 placeholder if temperature_K null. Source structure tags only. No solver.",
+    "calibration": [
+      296,
+      982,
+      888,
+      978,
+      292,
+      379,
+      0,
+      1,
+      0,
+      2500
+    ]
+  }
+}
