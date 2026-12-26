@@ -1,0 +1,94 @@
+{
+  "components": [
+    "AG"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "disabled": true,
+  "conditions": {
+    "P": 101325,
+    "T": [
+      298.27372,
+      313.3382,
+      330.53933,
+      347.75588,
+      440.21773,
+      476.7412,
+      511.14345,
+      547.69777,
+      582.10003
+    ],
+    "X_AG": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        25.1842
+      ],
+      [
+        25.28456
+      ],
+      [
+        25.38481
+      ],
+      [
+        25.49951
+      ],
+      [
+        26.04379
+      ],
+      [
+        26.22976
+      ],
+      [
+        26.43027
+      ],
+      [
+        26.64512
+      ],
+      [
+        26.84563
+      ]
+    ]
+  ],
+  "bibtex": "Hallstedt2007RingbergRef1",
+  "reference": "Chase et al. (1995), Fig. 1, p. 445 (PDF 9), calc",
+  "comments": "Graphical fit to corresponding trace, coefficients not tabulated. Fig. 1 line styles differ by element; omit merged portions where unresolved.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00002-8",
+    "snapshot_sha256": "302fcc5bfe3fce4974a77c42d5f149ab65692568240b99926e388112a40382b5",
+    "audit": "source-data/Chase1995.md",
+    "raw": "source-data/Chase1995.csv",
+    "basis": "mol atoms; Cp ordinate interpreted in SI from scale and Eq. 4, incomplete printed unit",
+    "pressure_Pa": null,
+    "indexing": "P nominal only",
+    "axis_values": [
+      298.27372,
+      313.3382,
+      330.53933,
+      347.75588,
+      440.21773,
+      476.7412,
+      511.14345,
+      547.69777,
+      582.10003
+    ],
+    "calibration": [
+      65,
+      615,
+      767,
+      610,
+      61,
+      61,
+      1500,
+      24,
+      32
+    ],
+    "series": "calc"
+  }
+}

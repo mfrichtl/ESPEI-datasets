@@ -1,0 +1,129 @@
+{
+  "components": [
+    "TI"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "disabled": true,
+  "conditions": {
+    "P": 101325,
+    "T": [
+      296.48742,
+      311.46458,
+      326.44175,
+      341.38533,
+      354.17973,
+      373.38811,
+      390.45849,
+      409.64449,
+      611.91457,
+      645.98818,
+      673.62541,
+      705.54983,
+      728.95585,
+      758.73108,
+      788.55109,
+      822.6135
+    ],
+    "X_TI": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        25.46573
+      ],
+      [
+        25.72975
+      ],
+      [
+        25.99378
+      ],
+      [
+        26.20489
+      ],
+      [
+        26.36317
+      ],
+      [
+        26.62704
+      ],
+      [
+        26.85572
+      ],
+      [
+        27.08432
+      ],
+      [
+        29.1054
+      ],
+      [
+        29.45693
+      ],
+      [
+        29.6676
+      ],
+      [
+        29.96629
+      ],
+      [
+        30.17711
+      ],
+      [
+        30.42297
+      ],
+      [
+        30.73938
+      ],
+      [
+        31.07328
+      ]
+    ]
+  ],
+  "bibtex": "Hallstedt2007RingbergRef1",
+  "reference": "Chase et al. (1995), Fig. 2, p. 446 (PDF 10), calc",
+  "comments": "Solid experimental and dashed calculated HCP traces, largely coincident. Selected apparent centers only, do not infer residuals. Unkeyed squares excluded.",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00002-8",
+    "snapshot_sha256": "302fcc5bfe3fce4974a77c42d5f149ab65692568240b99926e388112a40382b5",
+    "audit": "source-data/Chase1995.md",
+    "raw": "source-data/Chase1995.csv",
+    "basis": "mol atoms; Cp ordinate interpreted in SI from scale and Eq. 4, incomplete printed unit",
+    "pressure_Pa": null,
+    "indexing": "P nominal only",
+    "axis_values": [
+      296.48742,
+      311.46458,
+      326.44175,
+      341.38533,
+      354.17973,
+      373.38811,
+      390.45849,
+      409.64449,
+      611.91457,
+      645.98818,
+      673.62541,
+      705.54983,
+      728.95585,
+      758.73108,
+      788.55109,
+      822.6135
+    ],
+    "calibration": [
+      54,
+      612,
+      763,
+      609,
+      51,
+      45,
+      1500,
+      25,
+      35
+    ],
+    "series": "calc"
+  }
+}

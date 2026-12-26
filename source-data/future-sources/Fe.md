@@ -823,10 +823,13 @@
 - [ ] [Ågren (1988)](../Agren1988.md) [17], source guide: Hirschfelder, Curtiss & Bird, Molecular Theory of Liquids and Gases (1954) p. 274; check communal entropy basis.
 - [x] [Ågren et al. (1995)](https://doi.org/10.1016/0364-5916(96)00003-X) — [Ringberg Group 2](../Ringberg1995.md): Chen & Sundman p. 633 [1995Ågr], equilibrium theory only; no Fe observations or arrest law. See [Al](Al.md), [Cu](Cu.md), [Sn](Sn.md), [Cu-Sn](Cu-Sn.md).
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Bar Barin, Knacke & Kubaschewski, Thermochemical Tables, Springer, confirm edition before comparison.
-- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 85Cha JANAF third edition (1985), check provenance versus later Fe tables.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 85Cha JANAF third edition (1985), check provenance versus later Fe tables. [Chase et al. (1995)](../Chase1995.md) [2], example compilation.
 - [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — §§2,5–7, volume, magnetic and ordering guidance only. See [Al-Fe](Al-Fe.md), [Al-Fe-Ti](Al-Fe-Ti.md), [C-Fe](C-Fe.md), [Cr-Fe](Cr-Fe.md), [Fe-Ni](Fe-Ni.md).
-- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 1](https://doi.org/10.1016/0364-5916(96)00002-8) — Chase et al., crystalline Cp extrapolation guide. See [Al](Al.md).
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 1](https://doi.org/10.1016/0364-5916(96)00002-8) — Chase et al., crystalline Cp extrapolation guide. See [Al](Al.md). [Chase et al. (1995)](../Chase1995.md) — method only, no Fe data. See [Sn](Sn.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 3](https://doi.org/10.1016/0364-5916(96)00005-3) — de Fontaine et al., magnetic model comparison. See [Cr-Fe](Cr-Fe.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 13](https://doi.org/10.1063/1.3253148) — Cannon, high-pressure transition compilation. See [Al](Al.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [18] — Fernández Guillermet, High Temp. High Press. 19 (1987) 639, pressure derivative of magnetic ordering. See [Ni](Ni.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [25] — Anderson (1995), Equations of State of Solids, p. 21; check modulus derivative convention.
+- [ ] [Chase et al. (1995)](../Chase1995.md) [1] Lewis & Randall, Thermodynamics (1961), pp. 419–448; check spectroscopic gas conventions.
+- [ ] [Chase et al. (1995)](../Chase1995.md) [3] Gurvich et al. (1989), 4th ed.; verify volume, title and Fe coverage before comparing evaluated entropy.
+- [ ] [Chase et al. (1995)](../Chase1995.md) [4] Grimvall (1986), Thermophysical Properties of Materials; verify Debye entropy expansion and applicability.

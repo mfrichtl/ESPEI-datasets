@@ -73,3 +73,6 @@
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Ag; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Ag behind the model comparison; title and pages missing.
 - [ ] [Waseda (1974)](https://doi.org/10.1002/pssb.2220620224) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 28: Primary liquid diffraction: verify imposed Fe number density provenance, ratios, thermal state and shared measurements. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Cu](Cu.md), [Au](Au.md).
+- [x] [Chase et al. (1995)](../Chase1995.md) — Fig. 1 FCC experimental and calculated traces, disabled. See [Fe](Fe.md) and [Group 1 examples](../Chase1995.md).
+- [ ] [Chase et al. (1995)](../Chase1995.md) §2 [2] — JANAF (1985), third edition; check Ag assessed Cp and original source lineage. No explicit attribution in §4.
+- [ ] [Chase et al. (1995)](../Chase1995.md) §2 [3] — Gurvich et al. (1989), fourth edition; check Ag assessed Cp and original source lineage. No explicit attribution in §4.

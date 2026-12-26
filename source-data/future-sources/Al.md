@@ -320,7 +320,7 @@ determinations remain priorities.
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 88Fec [Fecht & Johnson](https://doi.org/10.1038/334050a0), recover Fig. 2 entropy extrapolation and crossing conventions.
 - [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — Figs. 1–6 and §2, selected disabled mechanical comparisons and held quotations. See [Ni](Ni.md), [Al-Mg](Al-Mg.md), [Fe-Si](Fe-Si.md).
 - [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — Figs. 7–8, disabled COST 507 comparisons; Gibbs units unresolved. See [Cr](Cr.md), [Al-Cr](Al-Cr.md).
-- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 1](https://doi.org/10.1016/0364-5916(96)00002-8) — Chase et al., crystalline Cp extrapolation guide. See [Fe](Fe.md).
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 1](https://doi.org/10.1016/0364-5916(96)00002-8) — Chase et al., crystalline Cp extrapolation guide. See [Fe](Fe.md). [Chase et al. (1995)](../Chase1995.md) — method only, no Al data. See [Sn](Sn.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 13](https://doi.org/10.1063/1.3253148) — Cannon, high-pressure transition compilation. See [Fe](Fe.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 2, Pathak (1970), identify primary expansion source via [17]; check modulus reduction too.
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 2, Fraser (1961), identify primary expansion source via [17]; check modulus reduction too.

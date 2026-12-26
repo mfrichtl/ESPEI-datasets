@@ -195,6 +195,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [C–Ti](C-Ti.md)
 - [C–Zr](C-Zr.md)
 - [Ca (unary calcium)](Ca.md)
+- [Ca–Cl](Ca-Cl.md)
 - [Cd (unary cadmium)](Cd.md)
 - [Cd–Cu](Cd-Cu.md)
 - [Cd–Mg](Cd-Mg.md)

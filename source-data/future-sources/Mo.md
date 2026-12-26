@@ -42,3 +42,6 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [381](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=397) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
+- [x] [Chase et al. (1995)](../Chase1995.md) — §4 high-temperature rise; no numerical results. See [Fe](Fe.md) and [Ca–Cl](Ca-Cl.md).
+- [ ] [Chase et al. (1995)](../Chase1995.md) §2 [2] — JANAF (1985), third edition; check Mo assessed Cp and original source lineage. No explicit attribution in §4.
+- [ ] [Chase et al. (1995)](../Chase1995.md) §2 [3] — Gurvich et al. (1989), fourth edition; check Mo assessed Cp and original source lineage. No explicit attribution in §4.

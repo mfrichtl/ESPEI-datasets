@@ -49,3 +49,4 @@
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Fig. 9 atomic susceptibility comparison; underlying data unattributed, trace 20/1200 °C origins. See [Fe](Fe.md).
 - [ ] [Leung (1974)](https://doi.org/10.1080/14786437408207253) — [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [12]: verify film preparation, calibrated diffraction and overlap with Fe film series. See [Fe](Fe.md), [Mn](Mn.md), [Ni](Ni.md).
 - [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — Figs. 7–8, disabled COST 507 comparisons; Gibbs units unresolved. See [Al](Al.md), [Al-Cr](Al-Cr.md).
+- [x] [Chase et al. (1995)](../Chase1995.md) — §3.3 neutron scattering example, no spectrum. See [Fe](Fe.md) and [Group 1 examples](../Chase1995.md).

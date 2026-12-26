@@ -1,5 +1,8 @@
 # Ringberg 1995, Group 2 — liquid extrapolation and internal equilibrium
 
+See [Group 1](Chase1995.md) for the crystalline entropy constraint
+and the related Sn extrapolation. Do not count the liquid comparison twice.
+
 [Ågren et al., Calphad 19(4), 449–480](https://doi.org/10.1016/0364-5916(96)00003-X)
 (`Ringberg1995Group2`). Crossref indexes the workshop title; group title
 and seven members from p. 449. Print = PDF + 448. SHA-256

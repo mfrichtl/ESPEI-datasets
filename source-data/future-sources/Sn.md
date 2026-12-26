@@ -42,3 +42,6 @@
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Hoc [Hoch & Vernardakis](https://doi.org/10.1002/bbpc.19760800824), verify exponents and scales.
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 95Som Sommer private communication, Table 1, original coefficients unavailable.
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 91Din [Dinsdale](https://doi.org/10.1016/0364-5916(91)90030-N), verify SGTE branches and references.
+- [x] [Chase et al. (1995)](../Chase1995.md) — Fig. 3 disabled BCT and liquid comparisons; check Group 2 dependence. See [Fe](Fe.md) and [Group 1 examples](../Chase1995.md).
+- [ ] [Chase et al. (1995)](../Chase1995.md) §2 [2] — JANAF (1985), third edition; check Sn assessed Cp and original source lineage. No explicit attribution in §4.
+- [ ] [Chase et al. (1995)](../Chase1995.md) §2 [3] — Gurvich et al. (1989), fourth edition; check Sn assessed Cp and original source lineage. No explicit attribution in §4.

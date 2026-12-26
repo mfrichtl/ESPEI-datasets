@@ -40,3 +40,6 @@
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [387](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=403) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
 
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Fig. 9 atomic susceptibility comparison; underlying data unattributed, trace 20/1200 °C origins. See [Fe](Fe.md).
+- [x] [Chase et al. (1995)](../Chase1995.md) — Fig. 2 HCP comparison disabled; BCC fit not shown. See [Fe](Fe.md) and [Group 1 examples](../Chase1995.md).
+- [ ] [Chase et al. (1995)](../Chase1995.md) §2 [2] — JANAF (1985), third edition; check Ti assessed Cp and original source lineage. No explicit attribution in §4.
+- [ ] [Chase et al. (1995)](../Chase1995.md) §2 [3] — Gurvich et al. (1989), fourth edition; check Ti assessed Cp and original source lineage. No explicit attribution in §4.
