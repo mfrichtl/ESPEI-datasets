@@ -495,3 +495,7 @@ for the independent FCC assessment.
 - [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — §§2,5–7, volume, magnetic and ordering guidance only. See [Fe](Fe.md), [Al-Fe](Al-Fe.md), [Al-Fe-Ti](Al-Fe-Ti.md), [Cr-Fe](Cr-Fe.md), [Fe-Ni](Fe-Ni.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [7] — Watson et al., Z. Metallkd. 92 (2001) 550, carbide model guide.
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [8] — Sundman et al., Z. Metallkd. 92 (2001) 526, interstitial ordering analogy.
+
+- [ ] [Cohesive properties and vibrational entropy of 3d transition-metal compounds: MX (NaCl) compounds ( X =C, N, O, S), complex carbides, and nitrides](https://doi.org/10.1103/physrevb.40.10582) — [Burton et al. (1995)](../Burton1995.md) [89FerB], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+- [ ] [Cohesive properties and vibrational entropy of 3d-transition metal carbides](https://doi.org/10.1016/0022-3697(92)90019-a) — [Burton et al. (1995)](../Burton1995.md) [92Fer], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+- [ ] [Transition metal carbides with NaCl structure](https://doi.org/10.1179/mst.1994.10.9.788) — [Burton et al. (1995)](../Burton1995.md) [94Cot], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).

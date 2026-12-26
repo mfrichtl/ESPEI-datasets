@@ -45,3 +45,6 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [379](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=395) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
+
+- [x] [Burton et al. (1995)](../Burton1995.md) Fig. 6, Mg — disabled fusion comparison; see [Fe](Fe.md) for class trends.
+- [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Mg solid enthalpy datum and fusion compilation; Fig. 6 is secondary.

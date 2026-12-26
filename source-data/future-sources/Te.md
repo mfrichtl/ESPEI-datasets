@@ -11,3 +11,6 @@
 - [ ] Vertman & Samarin, JISI 200, 95 (1962) — Fig. 8 line 2, verify Te coverage vs 1960 and [Fe](Fe.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
 - [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Te series and calibration; shared study. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Ge](Ge.md), [Sn](Sn.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 84Tsu Tsuchiya, J. Phys. Cond. Mat. 3, 125, check primary undercooling Cp; year 1984 conflicts with journal chronology.
+
+- [x] [Burton et al. (1995)](../Burton1995.md) Fig. 6, Te — disabled fusion comparison; see [Fe](Fe.md) for class trends.
+- [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Te solid enthalpy datum and fusion compilation; Fig. 6 is secondary.

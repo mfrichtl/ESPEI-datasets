@@ -49,3 +49,7 @@
 - [ ] [Porter–Schissel–Inghram (1955)](https://doi.org/10.1063/1.1741963) — Desai [56] quotes a [pure-Al](Al.md#neutral-atomic-gas-and-vapor) second-law result. Recover oxide and metal–oxide data from the original and distinguish them from liner reaction products and unary calibration.
 - [ ] [Bhogeswara Rao et al. (1970)](https://doi.org/10.3891/acta.chem.scand.24-2796) — effusion lead cited by Desai [63] for a [pure-Al](Al.md#neutral-atomic-gas-and-vapor) result. Recover independent metal–oxide pressure measurements and verify the method and condensed phase assignments.
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 93Sax Saxena et al., Thermodynamic data on oxides and silicates (1993), p. 428; trace pressure extrapolation for [corundum](Al-O.md) and [tridymite](O-Si.md).
+
+- [x] [Burton et al. (1995)](../Burton1995.md) Fig. 7, Al2O3 — disabled fusion comparison; see [Fe](Fe.md) for class trends.
+- [ ] [Burton et al. (1995)](../Burton1995.md) Fig. 7, Al2O3 — trace unnamed parent of fusion and solid increment per gram-atom; check label and phase before use.
+- [ ] [Atomistic simulation studies of technologically important oxides](https://doi.org/10.1039/f29898500367) — [Burton et al. (1995)](../Burton1995.md) [89Tom], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).

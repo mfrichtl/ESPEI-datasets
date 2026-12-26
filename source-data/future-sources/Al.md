@@ -329,3 +329,10 @@ determinations remain priorities.
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 2, Strelkov (1957), identify primary expansion source via [17]; check modulus reduction too.
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 2, Uffelmann (1930), identify primary expansion source via [17]; check modulus reduction too.
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 2, Honda (1924), identify primary expansion source via [17]; check modulus reduction too.
+
+- [x] [Burton et al. (1995)](../Burton1995.md) Fig. 6, Al — disabled fusion comparison; see [Fe](Fe.md) for class trends.
+- [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Al solid enthalpy datum and fusion compilation; Fig. 6 is secondary.
+- [ ] [A model-free elasticity theory of melting](https://doi.org/10.1016/0375-9601(82)90846-5) — [Burton et al. (1995)](../Burton1995.md) [82Tal], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+- [ ] [Universal features of the equation of state of metals](https://doi.org/10.1103/physrevb.29.2963) — [Burton et al. (1995)](../Burton1995.md) [84Ros], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+- [ ] [A universal equation of state for solids](https://doi.org/10.1088/0022-3719/19/20/001) — [Burton et al. (1995)](../Burton1995.md) [86Vin], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+- [ ] [Temperature effects on the universal equation of state of solids](https://doi.org/10.1103/physrevb.35.1945) — [Burton et al. (1995)](../Burton1995.md) [87Vin], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).

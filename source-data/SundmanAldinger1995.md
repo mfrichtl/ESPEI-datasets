@@ -31,17 +31,16 @@ coefficients or fitting targets to import.
 | 2 | Liquid heat capacity and low-temperature extrapolation | [Ågren et al.](Ringberg1995.md), 449–480 |
 | 3 | Enthalpies at 0 K for stable and metastable states | [Chang et al.](Chang1995.md), 481–498 |
 | 4 | Magnetic and other lambda transitions | [de Fontaine et al.](deFontaine1995.md), 499–536 |
-| 5 | Enthalpies and entropies of transformations | Pending |
-| 6 | Periodic trends in material properties | Pending |
+| 5 | Enthalpies and entropies of transformations | [Burton et al.](Burton1995.md), 537–553 |
+| 6 | Periodic trends in material properties | Same joint report, p. 538 |
 
 The abstract identifies six subsequent papers. The group list does not
 give publication order. The title page of [481–498](https://doi.org/10.1016/0364-5916(96)00004-1)
 confirms Group 3 and the PII. He et al. (2022), ref. 22, gives the
-correct pages but the DOI for 555–571. Retrieve
-[537–553](https://doi.org/10.1016/0364-5916(96)00006-5) and
-[555–571](https://doi.org/10.1016/0364-5916(96)00007-7) by **page range**.
-Verify title pages before assigning
-the remaining groups, authors or recommendations.
+correct pages but the DOI for 555–571. [537–553](https://doi.org/10.1016/0364-5916(96)00006-5)
+explicitly covers both Groups 5 and 6. Retrieve
+[555–571](https://doi.org/10.1016/0364-5916(96)00007-7) by page range;
+its scope still requires primary verification.
 
 No formal bibliography. P. 434 mentions Kaufman's early unary work
 without an identifiable edition and the SGTE review `Dinsdale1991`.

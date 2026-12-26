@@ -1,0 +1,49 @@
+{
+  "bibtex": "BurtonEtAl1995RingbergGroup5",
+  "doi": "10.1016/0364-5916(96)00006-5",
+  "sha256": "5b81dfd30d362275c78f5745a8027af2311cb8d06789d1ae17e6a4a5bd620d79",
+  "disabled": true,
+  "components": [
+    "MN",
+    "O"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_MN": [
+      0.5
+    ],
+    "X_O": [
+      0.5
+    ]
+  },
+  "output": "FUSION_COMPARISON",
+  "units": "J/g-atom",
+  "values": [
+    [
+      [
+        27140.35088
+      ]
+    ]
+  ],
+  "reference": "Burton et al. (1995), p. 549 (PDF 13), Fig. 7 MnO",
+  "comments": "Secondary fusion enthalpy; T=0 and P nominal placeholders only. No temperature, pressure or solid phase assigned. Both axes in stated units; not independent calorimetry.",
+  "source": {
+    "formula": "MnO",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "solid_enthalpy": 48047.72234,
+    "solid_reference": "H(Tfus) minus H298",
+    "pixel": [
+      1343,
+      509
+    ],
+    "archive": "source-data/Burton1995.json",
+    "audit": "source-data/Burton1995.md"
+  }
+}

@@ -27,3 +27,6 @@
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Si behind the model comparison; title and pages missing.
 
 - [ ] Pandey K, Garg N, Shanavas K, Sharma SM, Sikka S (2011) Pressure induced crystallization in amorphous silicon. J Appl Phys 109:113511 — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [16]. Pressure crystallization; verify 14 GPa and polymorph.
+
+- [x] [Burton et al. (1995)](../Burton1995.md) Fig. 6, Si — disabled fusion comparison; see [Fe](Fe.md) for class trends.
+- [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Si solid enthalpy datum and fusion compilation; Fig. 6 is secondary.

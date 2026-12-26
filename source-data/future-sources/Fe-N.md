@@ -20,3 +20,5 @@
 
 - [ ] [Lu et al. atmospheric assessment](../Lu2005-volume.md#figure-extraction-and-open-portions), Fig. 10, fcc Fe extrapolation: secondary guide. Any unary estimates already archived do not supply the parent alloy data.
 - [ ] S.V. Radcliffe, M. Schatz, Acta Metal. 10 (1962) 201. — Lu atmospheric [122], Fig. 10, fcc Fe extrapolation. Source guide or evaluated comparison; trace reused inputs.
+
+- [ ] [Cohesive properties and vibrational entropy of 3d transition-metal compounds: MX (NaCl) compounds ( X =C, N, O, S), complex carbides, and nitrides](https://doi.org/10.1103/physrevb.40.10582) — [Burton et al. (1995)](../Burton1995.md) [89FerB], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).

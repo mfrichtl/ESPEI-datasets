@@ -2,8 +2,10 @@
 
 - [x] [Sundman & Aldinger (1995)](../SundmanAldinger1995.md) — six Ringberg remits and unary dependencies; no numerical data. See [Al](Al.md), [Cr](Cr.md), [Ni](Ni.md).
 - [x] [Chang et al. (1995)](../Chang1995.md) — Group 3 confirmed, pp. 481–498. Disabled promotion and Bain comparisons; Fe magnetic state and volume unresolved. See [Cr–Ni](Cr-Ni.md).
-- [ ] [Ringberg 537–553](https://doi.org/10.1016/0364-5916(96)00006-5) — [preface p. 434](../SundmanAldinger1995.md), verify group and applicable transformation or periodic-trend estimates.
-- [ ] [Ringberg 555–571](https://doi.org/10.1016/0364-5916(96)00007-7) — [preface p. 434](../SundmanAldinger1995.md), verify group and applicable transformation or periodic-trend estimates. Incorrectly linked by He [22].
+- [x] [Burton et al. (1995)](../Burton1995.md) — Groups 5 and 6 together, Fig. 6 Fe comparison only; Eq. 20 is a class trend.
+- [ ] Kubaschewski, Alcock & Spencer (1993), Materials Thermochemistry, 6th ed., ch. 3 — [Burton 93Kub](../Burton1995.md); trace empirical fusion estimates, possible overlap with evaluated Fe.
+- [ ] Pettifor (1987), Solid State Physics 40, p. 43 — [Burton 87Pet](../Burton1995.md); method guide for transition metal structural energies.
+- [ ] [Ringberg 555–571](https://doi.org/10.1016/0364-5916(96)00007-7) — [preface p. 434](../SundmanAldinger1995.md), verify scope; Groups 5 and 6 already reported jointly. Incorrectly linked by He [22].
 - [ ] Kaufman, early unary compilation — [Sundman & Aldinger p. 434](../SundmanAldinger1995.md), identify edition and trace historical lattice stabilities against Dinsdale (1991).
 
 - [x] [Sugie et al. (2010)](../Sugie2010-Fe.md) — ten liquid Cp circles enabled; tables, transport, optical inputs and comparisons disabled. Check Eq. 15 discrepancies before fitting.
@@ -881,3 +883,13 @@
 - [ ] Kaufman & Bernstein (1970), Computer Calculation of Phase Diagrams — [Chang et al. (1995)](../Chang1995.md) [3], verify historical CALPHAD lattice stabilities.
 - [ ] [Saunders (1988)](https://doi.org/10.1016/0364-5916(88)90038-7) — [Chang et al. (1995)](../Chang1995.md) [4], verify assessed signs and reference temperatures; compare Fig. 1.
 - [ ] [Craievich (1994)](https://doi.org/10.1103/PhysRevLett.72.3076) — [Chang et al. (1995)](../Chang1995.md) [1], check Bain calculations, magnetic order and fixed volumes before comparison.
+
+- [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Fe solid enthalpy datum and fusion compilation; Fig. 6 is secondary.
+- [ ] [A model-free elasticity theory of melting](https://doi.org/10.1016/0375-9601(82)90846-5) — [Burton et al. (1995)](../Burton1995.md) [82Tal], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
+- [ ] [Universal features of the equation of state of metals](https://doi.org/10.1103/physrevb.29.2963) — [Burton et al. (1995)](../Burton1995.md) [84Ros], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
+- [ ] [The representation of thermodynamic properties at high pressures](https://doi.org/10.1016/0022-3697(85)90082-4) — [Burton et al. (1995)](../Burton1995.md) [85Fer], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
+- [ ] [A universal equation of state for solids](https://doi.org/10.1088/0022-3719/19/20/001) — [Burton et al. (1995)](../Burton1995.md) [86Vin], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
+- [ ] [Temperature effects on the universal equation of state of solids](https://doi.org/10.1103/physrevb.35.1945) — [Burton et al. (1995)](../Burton1995.md) [87Vin], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
+- [ ] [A thermodynamic analysis of the calphad approach to phase stability of the transition metals](https://doi.org/10.1016/0364-5916(88)90037-5) — [Burton et al. (1995)](../Burton1995.md) [88Fer], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
+- [ ] [Model of metallic cohesion: The embedded-atom method](https://doi.org/10.1103/physrevb.39.7441) — [Burton et al. (1995)](../Burton1995.md) [89Daw], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
+- [ ] [Homology of interatomic forces and Debye temperatures in transition metals](https://doi.org/10.1103/physrevb.40.1521) — [Burton et al. (1995)](../Burton1995.md) [89FerA], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).

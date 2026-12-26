@@ -28,3 +28,5 @@
 - [ ] [Bratkovsky (1993)](https://doi.org/10.1088/0953-8984/5/19/018) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [20]: Averaging and electronic structure in Ni–B, Fe–B and Zr–Be. See [B-Ni](B-Ni.md), [Be-Zr](Be-Zr.md), [Fe](Fe.md).
 - [ ] [Hafner (1994)](https://doi.org/10.1103/physrevb.49.285) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [22]: Primary spin-polarized calculations, verify chemical dependence. See [Fe](Fe.md).
 - [ ] [S. Krompiewski (1988)](https://doi.org/10.1016/0304-8853(88)90160-6) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [9]: Verify alloy scope and connection to preceding Fe–B calculation. See [Fe](Fe.md).
+
+- [ ] [Bonding properties and vibrational entropy of transition metal MeB2(AlB2) diborides](https://doi.org/10.1016/0022-5088(91)90074-e) — [Burton et al. (1995)](../Burton1995.md) [91Fer], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
