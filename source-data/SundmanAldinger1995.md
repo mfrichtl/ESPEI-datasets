@@ -32,15 +32,17 @@ coefficients or fitting targets to import.
 | 3 | Enthalpies at 0 K for stable and metastable states | [Chang et al.](Chang1995.md), 481–498 |
 | 4 | Magnetic and other lambda transitions | [de Fontaine et al.](deFontaine1995.md), 499–536 |
 | 5 | Enthalpies and entropies of transformations | [Burton et al.](Burton1995.md), 537–553 |
-| 6 | Periodic trends in material properties | Same joint report, p. 538 |
+| 6 | Periodic trends in material properties | [Aldinger et al., Periodic System Effects](https://doi.org/10.1016/0364-5916(96)00007-7), 555–571; also [joint report](Burton1995.md), p. 538 |
 
 The abstract identifies six subsequent papers. The group list does not
 give publication order. The title page of [481–498](https://doi.org/10.1016/0364-5916(96)00004-1)
 confirms Group 3 and the PII. He et al. (2022), ref. 22, gives the
 correct pages but the DOI for 555–571. [537–553](https://doi.org/10.1016/0364-5916(96)00006-5)
-explicitly covers both Groups 5 and 6. Retrieve
-[555–571](https://doi.org/10.1016/0364-5916(96)00007-7) by page range;
-its scope still requires primary verification.
+explicitly covers both Groups 5 and 6. Group 6 also published separately.
+P. 555 (PDF 1) supplies the subtitle, eight members in order, group leader
+Larry Kaufman and PII S0364-5916(96) 00007-7. `AldingerEtAl1995RingbergGroup6`
+follows that page's spelling “Iorich” (p. 538 has “Iorish”). Snapshot SHA-256:
+`f5b44667760d65b0442e17a2a86e3df3eb847013a70284bb785e4a468f4f0db9`.
 
 No formal bibliography. P. 434 mentions Kaufman's early unary work
 without an identifiable edition and the SGTE review `Dinsdale1991`.

@@ -5,7 +5,7 @@
 - [x] [Burton et al. (1995)](../Burton1995.md) — Groups 5 and 6 together, Fig. 6 Fe comparison only; Eq. 20 is a class trend.
 - [ ] Kubaschewski, Alcock & Spencer (1993), Materials Thermochemistry, 6th ed., ch. 3 — [Burton 93Kub](../Burton1995.md); trace empirical fusion estimates, possible overlap with evaluated Fe.
 - [ ] Pettifor (1987), Solid State Physics 40, p. 43 — [Burton 87Pet](../Burton1995.md); method guide for transition metal structural energies.
-- [ ] [Ringberg 555–571](https://doi.org/10.1016/0364-5916(96)00007-7) — [preface p. 434](../SundmanAldinger1995.md), verify scope; Groups 5 and 6 already reported jointly. Incorrectly linked by He [22].
+- [ ] [Aldinger et al. (1995), Group 6](https://doi.org/10.1016/0364-5916(96)00007-7) — [citation verified](../SundmanAldinger1995.md). Trace Fig. 1 equiatomic Fe–Ti estimates to the three compilations. TM16 excludes Fe (p. 557); the Pt–W example (p. 566) is methodological only. Numerical ingestion pending.
 - [ ] Kaufman, early unary compilation — [Sundman & Aldinger p. 434](../SundmanAldinger1995.md), identify edition and trace historical lattice stabilities against Dinsdale (1991).
 
 - [x] [Sugie et al. (2010)](../Sugie2010-Fe.md) — ten liquid Cp circles enabled; tables, transport, optical inputs and comparisons disabled. Check Eq. 15 discrepancies before fitting.
