@@ -257,3 +257,5 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 37](https://doi.org/10.1098/rspa.1997.0080) — Paxton et al., band structure comparison, no direct Al–Fe transfer. See [Cu-Zn](Cu-Zn.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 40](https://doi.org/10.1016/S0364-5916(02)00007-X) — Kusoffsky et al., FCC symmetry comparison only. See [Al-Fe-Ti](Al-Fe-Ti.md).
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [41] — Dupin & Sundman, TOFA 2004 Vienna; recover BCC neighbor constraints. See [Al-Fe-Ti](Al-Fe-Ti.md).
+
+- [ ] [Becker](../Becker2014.md) [ref. 48](https://doi.org/10.1016/S0364-5916(97)00020-5) — Pelton et al. (1997), Ringberg model guide: trace the entropy-crossing approximation and test its limits before alloy use. See [Fe](Fe.md).

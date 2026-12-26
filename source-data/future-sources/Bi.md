@@ -17,3 +17,5 @@
 - [ ] [Tsu et al.](https://doi.org/10.2320/matertrans1960.23.1) — [Tsu (1985)](../Tsu1985.md) [8], recover primary ultrasound behind starred comparison; also [Al](Al.md), [Ag](Ag.md), [Cu](Cu.md).
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Bi; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Bi behind the model comparison; title and pages missing.
+
+- [ ] [Becker](../Becker2014.md) ref. 12 (J. H. Perepezko and J. S. Paik, J. Non-Cryst. Solids 61, 125 (1984).) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [In](In.md), [Sn](Sn.md).

@@ -1,0 +1,75 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      327.16895,
+      373.51598,
+      435.84475,
+      483.78995
+    ],
+    "P": 101325,
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ]
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "S_READOUT",
+  "units": "J/(mol formula K)",
+  "values": [
+    [
+      [
+        63.2450331
+      ],
+      [
+        79.6688742
+      ],
+      [
+        99.2715232
+      ],
+      [
+        113.0463576
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 37 (PDF 5), fig3-extrapolation",
+  "comments": "B2O3 illustration, reference as plotted; entropy K denominator implicit.",
+  "source": {
+    "axis": [
+      327.16895,
+      373.51598,
+      435.84475,
+      483.78995
+    ],
+    "T_K": [
+      327.16895,
+      373.51598,
+      435.84475,
+      483.78995
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      175,
+      521,
+      613,
+      219,
+      300,
+      50,
+      1000,
+      210
+    ]
+  }
+}

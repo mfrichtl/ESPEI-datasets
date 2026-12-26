@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      293.69369,
+      306.30631,
+      313.51351,
+      322.52252,
+      335.13514
+    ],
+    "P": 101325,
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ]
+  },
+  "phases": [
+    "GLASS"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol formula K)",
+  "values": [
+    [
+      [
+        61.5286624
+      ],
+      [
+        63.3121019
+      ],
+      [
+        65.0955414
+      ],
+      [
+        66.6242038
+      ],
+      [
+        68.1528662
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 36 (PDF 4), fig1-Richet",
+  "comments": "B2O3: Richet; secondary [43\u201346] or JANAF. Overlap uncertain.",
+  "source": {
+    "axis": [
+      293.69369,
+      306.30631,
+      313.51351,
+      322.52252,
+      335.13514
+    ],
+    "T_K": [
+      293.69369,
+      306.30631,
+      313.51351,
+      322.52252,
+      335.13514
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      727,
+      531,
+      1171,
+      217,
+      200,
+      60,
+      1000,
+      140
+    ]
+  }
+}

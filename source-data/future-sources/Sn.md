@@ -46,3 +46,6 @@
 - [ ] [Chase et al. (1995)](../Chase1995.md) §2 [2] — JANAF (1985), third edition; check Sn assessed Cp and original source lineage. No explicit attribution in §4.
 - [ ] [Chase et al. (1995)](../Chase1995.md) §2 [3] — Gurvich et al. (1989), fourth edition; check Sn assessed Cp and original source lineage. No explicit attribution in §4.
 - [x] [Chang et al. (1995)](../Chang1995.md) — §2 tetragonal analogy only, no individual measurement; no separable numerical import. See [Ti](Ti.md).
+
+- [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
+- [ ] [Becker](../Becker2014.md) ref. 12 (J. H. Perepezko and J. S. Paik, J. Non-Cryst. Solids 61, 125 (1984).) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [Bi](Bi.md), [In](In.md).

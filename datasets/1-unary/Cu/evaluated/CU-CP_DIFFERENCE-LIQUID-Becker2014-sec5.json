@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "CU"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_CU": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_DIFFERENCE",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        2
+      ],
+      [
+        1.6
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 40 (PDF 8), sec5",
+  "comments": "Liquid minus crystal near fusion, rounded; SGTE described as half of first.",
+  "source": {
+    "axis": [
+      "two parameter",
+      "Wilde [15], p. 41"
+    ],
+    "T_K": null,
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver."
+  }
+}

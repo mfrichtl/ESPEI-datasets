@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "AU"
+  ],
+  "conditions": {
+    "T": [
+      376.23762,
+      495.0495,
+      720.79208,
+      855.44554,
+      1029.70297,
+      1180.19802,
+      1283.16832
+    ],
+    "P": 101325,
+    "X_AU": [
+      1
+    ]
+  },
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        26.1782178
+      ],
+      [
+        26.7326733
+      ],
+      [
+        28.1980198
+      ],
+      [
+        28.0
+      ],
+      [
+        29.1485149
+      ],
+      [
+        29.5841584
+      ],
+      [
+        30.3762376
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 41 (PDF 9), fig7-WildeFCC",
+  "comments": "Secondary comparison or model per series label. Figs. 8/9 reuse Takahashi [11].",
+  "source": {
+    "axis": [
+      376.23762,
+      495.0495,
+      720.79208,
+      855.44554,
+      1029.70297,
+      1180.19802,
+      1283.16832
+    ],
+    "T_K": [
+      376.23762,
+      495.0495,
+      720.79208,
+      855.44554,
+      1029.70297,
+      1180.19802,
+      1283.16832
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      773,
+      1502,
+      1177,
+      1098,
+      0,
+      20,
+      1600,
+      36
+    ]
+  }
+}

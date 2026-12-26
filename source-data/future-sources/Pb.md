@@ -49,3 +49,5 @@
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Pb behind the model comparison; title and pages missing.
 
 - [ ] [Kaplow et al. (1965)](https://doi.org/10.1103/PhysRev.138.A1336) — [Waseda](../Waseda1970-Fe.md) [24], liquid RDF and finite-range Fourier reconstruction; method used for [Fe](Fe.md). See [Hg](Hg.md).
+
+- [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.

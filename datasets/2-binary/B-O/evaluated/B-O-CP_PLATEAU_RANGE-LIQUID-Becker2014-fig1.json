@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_PLATEAU_RANGE",
+  "units": "K",
+  "values": [
+    [
+      [
+        550
+      ],
+      [
+        900
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 36 (PDF 4), fig1",
+  "comments": "B2O3 approximate liquid range stated on p. 36.",
+  "source": {
+    "axis": [
+      "low",
+      "high"
+    ],
+    "T_K": null,
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver."
+  }
+}

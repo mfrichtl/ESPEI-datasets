@@ -1,0 +1,77 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "AU"
+  ],
+  "conditions": {
+    "T": [
+      1350.49505,
+      1398.0198,
+      1449.50495,
+      1497.0297,
+      1548.51485
+    ],
+    "P": 101325,
+    "X_AU": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        30.8910891
+      ],
+      [
+        30.8910891
+      ],
+      [
+        30.8910891
+      ],
+      [
+        30.8910891
+      ],
+      [
+        30.8910891
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 41 (PDF 9), fig7-Pottlacher",
+  "comments": "Secondary comparison or model per series label. Figs. 8/9 reuse Takahashi [11].",
+  "source": {
+    "axis": [
+      1350.49505,
+      1398.0198,
+      1449.50495,
+      1497.0297,
+      1548.51485
+    ],
+    "T_K": [
+      1350.49505,
+      1398.0198,
+      1449.50495,
+      1497.0297,
+      1548.51485
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      773,
+      1502,
+      1177,
+      1098,
+      0,
+      20,
+      1600,
+      36
+    ]
+  }
+}

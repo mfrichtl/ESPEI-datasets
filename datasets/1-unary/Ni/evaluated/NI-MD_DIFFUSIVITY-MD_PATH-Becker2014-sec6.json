@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      1000,
+      1100,
+      1000
+    ],
+    "P": 0,
+    "X_NI": [
+      1
+    ]
+  },
+  "phases": [
+    "MD_PATH"
+  ],
+  "output": "MD_DIFFUSIVITY",
+  "units": "m^2/s",
+  "values": [
+    [
+      [
+        5.3e-11
+      ],
+      [
+        2.4e-10
+      ],
+      [
+        2.6e-12
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 46 (PDF 14), sec6",
+  "comments": "Production endpoints. M09 viscous/amorphous; M12 defective FCC.",
+  "source": {
+    "axis": [
+      "M09",
+      "M09",
+      "M12"
+    ],
+    "T_K": [
+      1000,
+      1100,
+      1000
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal zero mean pressure; T=0 placeholder if T_K null; archival labels only."
+  }
+}

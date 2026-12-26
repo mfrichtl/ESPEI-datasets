@@ -893,3 +893,16 @@
 - [ ] [A thermodynamic analysis of the calphad approach to phase stability of the transition metals](https://doi.org/10.1016/0364-5916(88)90037-5) — [Burton et al. (1995)](../Burton1995.md) [88Fer], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
 - [ ] [Model of metallic cohesion: The embedded-atom method](https://doi.org/10.1103/physrevb.39.7441) — [Burton et al. (1995)](../Burton1995.md) [89Daw], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
 - [ ] [Homology of interatomic forces and Debye temperatures in transition metals](https://doi.org/10.1103/physrevb.40.1521) — [Burton et al. (1995)](../Burton1995.md) [89FerA], model/source guide; verify scope and shared inputs before comparison. See [Al](Al.md).
+
+- [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
+- [ ] [Becker](../Becker2014.md) [ref. 48](https://doi.org/10.1016/S0364-5916(97)00020-5) — Pelton et al. (1997), Ringberg model guide: trace the entropy-crossing approximation and test its limits before alloy use. See [Al-Fe](Al-Fe.md).
+- [ ] [Becker](../Becker2014.md) [ref. 56](https://doi.org/10.1080/00107516908204405) — Turnbull (1969): check the basis of the pure-metal glass-temperature estimate; no Fe arrest measurement here.
+- [ ] [Becker](../Becker2014.md) [ref. 24](https://doi.org/10.1063/1.3455337) — Method comparison only. Ke: trace populations and spread behind the pooled Cp step.
+- [ ] [Becker](../Becker2014.md) [ref. 33](https://doi.org/10.1016/j.commatsci.2010.06.002) — Method comparison only. Hao: compare cooling-rate kinetics with a frozen internal variable.
+- [ ] [Becker](../Becker2014.md) [ref. 34](https://doi.org/10.1063/1.1624057) — Method comparison only. Lin: check separation of diffusive and vibrational modes before using liquid spectra.
+- [ ] [Becker](../Becker2014.md) [ref. 38](https://doi.org/10.1016/0921-5093(94)90518-5) — Method comparison only. Bormann: compare hole and two-state extrapolations.
+- [ ] [Becker](../Becker2014.md) [ref. 42](https://doi.org/10.1016/j.calphad.2007.12.002) — Method comparison only. Palumbo: check CALPHAD kinetic coupling and entropy conventions.
+- [ ] [Becker](../Becker2014.md) [ref. 67](https://doi.org/10.1016/0001-6160(80)90031-0) — Method comparison only. Taub and Spaepen: check relaxation and transport assumptions; verify alloy before transfer.
+- [ ] [Becker](../Becker2014.md) [ref. 62](https://doi.org/10.1361/105497100770340372) — Undercooled Fe–B: separate observations from modeled pure-Fe limits and check unary kinks. See [B-Fe](B-Fe.md).
+- [ ] [Benigni (2021)](https://doi.org/10.1016/j.calphad.2020.102238) — follow-up to [Becker](../Becker2014.md), coupled structural relaxation; check recovery and history dependence.
+- [ ] [Benigni (2023)](https://doi.org/10.1016/j.calphad.2023.102627) — follow-up to [Becker](../Becker2014.md), regular two-state and pressure comparison; check stability.

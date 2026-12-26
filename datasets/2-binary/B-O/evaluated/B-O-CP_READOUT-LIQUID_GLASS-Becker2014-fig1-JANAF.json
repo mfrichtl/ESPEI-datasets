@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      600.0,
+      699.0991,
+      722.52252,
+      798.1982,
+      899.0991
+    ],
+    "P": 101325,
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ]
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol formula K)",
+  "values": [
+    [
+      [
+        132.866242
+      ],
+      [
+        129.5541401
+      ],
+      [
+        129.5541401
+      ],
+      [
+        129.5541401
+      ],
+      [
+        129.5541401
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 36 (PDF 4), fig1-JANAF",
+  "comments": "B2O3: JANAF; secondary [43\u201346] or JANAF. Overlap uncertain.",
+  "source": {
+    "axis": [
+      600.0,
+      699.0991,
+      722.52252,
+      798.1982,
+      899.0991
+    ],
+    "T_K": [
+      600.0,
+      699.0991,
+      722.52252,
+      798.1982,
+      899.0991
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      727,
+      531,
+      1171,
+      217,
+      200,
+      60,
+      1000,
+      140
+    ]
+  }
+}

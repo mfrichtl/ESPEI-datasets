@@ -1,0 +1,59 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      1547.90419,
+      1898.20359
+    ],
+    "P": 101325,
+    "X_NI": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        41.2397661
+      ],
+      [
+        41.2397661
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 45 (PDF 13), fig12-level4",
+  "comments": "One horizontal literature level, approximate span only. Legend attribution held pending parent checks.",
+  "source": {
+    "axis": [
+      1547.90419,
+      1898.20359
+    ],
+    "T_K": [
+      1547.90419,
+      1898.20359
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      223,
+      1502,
+      390,
+      1160,
+      1000,
+      36,
+      2500,
+      52
+    ]
+  }
+}

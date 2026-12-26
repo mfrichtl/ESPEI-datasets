@@ -1,0 +1,49 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      1000,
+      1100
+    ],
+    "P": 0,
+    "X_NI": [
+      1
+    ]
+  },
+  "phases": [
+    "MD_PATH"
+  ],
+  "output": "MD_CRYSTALLIZED",
+  "units": "boolean indicator",
+  "values": [
+    [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 46 (PDF 14), fig13",
+  "comments": "FCC slabs after extension at 1000 K; remains amorphous at 1100 K. Finite-time classifications only.",
+  "source": {
+    "axis": [
+      "M09 extended",
+      "M09 extended"
+    ],
+    "T_K": [
+      1000,
+      1100
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal zero mean pressure; T=0 placeholder if T_K null; archival labels only."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "GA"
+  ],
+  "conditions": {
+    "T": [
+      302.91
+    ],
+    "P": 101325,
+    "X_GA": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "FUSION_ENTROPY",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        18.4535
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 41 (PDF 9), sec5",
+  "comments": "SGTE [1], same magnitude as Fig. 8 fixed slope.",
+  "source": {
+    "axis": [
+      302.91
+    ],
+    "T_K": 302.91,
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver."
+  }
+}

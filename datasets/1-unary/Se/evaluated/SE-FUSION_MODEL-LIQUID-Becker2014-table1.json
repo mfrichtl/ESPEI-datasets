@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "SE"
+  ],
+  "conditions": {
+    "T": [
+      494.0,
+      494.0,
+      494.0
+    ],
+    "P": 101325,
+    "X_SE": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "FUSION_MODEL",
+  "units": "per column",
+  "values": [
+    [
+      [
+        494.0
+      ],
+      [
+        6694.6
+      ],
+      [
+        13.5514
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 40 (PDF 8), table1",
+  "comments": "Reported melting inputs and dependent two-parameter approximation, crystal to liquid. Not independent measurements.",
+  "source": {
+    "axis": [
+      "TM",
+      "delta_HM",
+      "delta_SM"
+    ],
+    "T_K": 494.0,
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "column_units": [
+      "K",
+      "J/mol",
+      "J/(mol K)"
+    ],
+    "solution": "no solution",
+    "printed": [
+      "494",
+      "6694.6",
+      "13.5514"
+    ]
+  }
+}

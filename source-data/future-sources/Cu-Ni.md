@@ -7,3 +7,5 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [175](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=191) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+
+- [ ] [Becker](../Becker2014.md) [ref. 91](https://doi.org/10.1016/S0022-3093(96)00451-6) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [Au](Au.md).

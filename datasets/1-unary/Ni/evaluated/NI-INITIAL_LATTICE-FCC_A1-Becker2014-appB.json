@@ -1,0 +1,41 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": 0,
+    "X_NI": [
+      1
+    ]
+  },
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "INITIAL_LATTICE",
+  "units": "angstrom",
+  "values": [
+    [
+      [
+        3.52
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 50 (PDF 18), appB",
+  "comments": "Starting cell only; not relaxed.",
+  "source": {
+    "axis": [
+      "initial FCC"
+    ],
+    "T_K": null,
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal zero mean pressure; T=0 placeholder if T_K null; archival labels only."
+  }
+}

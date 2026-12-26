@@ -1,0 +1,137 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500
+    ],
+    "P": 0,
+    "X_NI": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MD_CP",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        51.3918129
+      ],
+      [
+        50.2222222
+      ],
+      [
+        50.2222222
+      ],
+      [
+        50.5964912
+      ],
+      [
+        50.6432749
+      ],
+      [
+        49.8479532
+      ],
+      [
+        49.2865497
+      ],
+      [
+        49.0994152
+      ],
+      [
+        48.2573099
+      ],
+      [
+        47.0877193
+      ],
+      [
+        46.4795322
+      ],
+      [
+        45.7309942
+      ],
+      [
+        44.4210526
+      ],
+      [
+        44.0935673
+      ],
+      [
+        42.3157895
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 45 (PDF 13), fig12-M09",
+  "comments": "Derivative of liquid enthalpy plus constant electronic contribution. Not independent.",
+  "source": {
+    "axis": [
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500
+    ],
+    "T_K": [
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal zero mean pressure; T=0 placeholder if T_K null; archival labels only.",
+    "calibration": [
+      223,
+      1502,
+      390,
+      1160,
+      1000,
+      36,
+      2500,
+      52
+    ]
+  }
+}

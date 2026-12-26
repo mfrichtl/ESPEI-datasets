@@ -1,0 +1,95 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "AU"
+  ],
+  "conditions": {
+    "T": [
+      75.24752,
+      91.08911,
+      130.69307,
+      205.94059,
+      534.65347,
+      899.0099,
+      1295.0495,
+      1516.83168
+    ],
+    "P": 101325,
+    "X_AU": [
+      1
+    ]
+  },
+  "phases": [
+    "COMPARISON"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        35.4455446
+      ],
+      [
+        31.960396
+      ],
+      [
+        28.0
+      ],
+      [
+        25.4653465
+      ],
+      [
+        26.3762376
+      ],
+      [
+        28.0
+      ],
+      [
+        32.1188119
+      ],
+      [
+        31.2871287
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 41 (PDF 9), fig7-SGTE",
+  "comments": "Secondary comparison or model per series label. Figs. 8/9 reuse Takahashi [11].",
+  "source": {
+    "axis": [
+      75.24752,
+      91.08911,
+      130.69307,
+      205.94059,
+      534.65347,
+      899.0099,
+      1295.0495,
+      1516.83168
+    ],
+    "T_K": [
+      75.24752,
+      91.08911,
+      130.69307,
+      205.94059,
+      534.65347,
+      899.0099,
+      1295.0495,
+      1516.83168
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      773,
+      1502,
+      1177,
+      1098,
+      0,
+      20,
+      1600,
+      36
+    ]
+  }
+}

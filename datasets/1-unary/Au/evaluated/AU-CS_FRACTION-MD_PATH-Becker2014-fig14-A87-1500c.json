@@ -1,0 +1,66 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "AU"
+  ],
+  "conditions": {
+    "T": [
+      1500,
+      1500,
+      1500,
+      1500
+    ],
+    "P": 0,
+    "X_AU": [
+      1
+    ]
+  },
+  "phases": [
+    "MD_PATH"
+  ],
+  "output": "CS_FRACTION",
+  "units": "1",
+  "values": [
+    [
+      [
+        0.016537
+      ],
+      [
+        0.1108949
+      ],
+      [
+        0.1614786
+      ],
+      [
+        0.0992218
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 46 (PDF 14), fig14-A87-1500c",
+  "comments": "Selected fraction vs normalized centrosymmetry, h heating/c cooling. Overlap and clipping; not a complete histogram or chi.",
+  "source": {
+    "axis": [
+      0.29123,
+      0.45965,
+      0.57895,
+      0.72632
+    ],
+    "T_K": 1500,
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal zero mean pressure; T=0 placeholder if T_K null; archival labels only.",
+    "calibration": [
+      684,
+      1174,
+      1026,
+      917,
+      0,
+      0,
+      1.2,
+      0.25
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0
+    ],
+    "P": 0,
+    "X_NI": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MD_SOLIDIFICATION",
+  "units": "K",
+  "values": [
+    [
+      [
+        1100
+      ],
+      [
+        1200
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 44 (PDF 12), sec6",
+  "comments": "Cooling brackets only, finite cell, not equilibrium melting.",
+  "source": {
+    "axis": [
+      "M12 low",
+      "M12 high"
+    ],
+    "T_K": null,
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal zero mean pressure; T=0 placeholder if T_K null; archival labels only."
+  }
+}

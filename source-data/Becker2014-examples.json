@@ -1,0 +1,41 @@
+{
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "disabled": true,
+  "scope": "No unique elemental system: secondary summaries and fictitious examples only. Not ESPEI observations.",
+  "p35_pdf3_ref24": {"metallic_glasses_delta_Cp_J_per_mol_K": 13.69, "plus_minus": 2.05},
+  "p37_pdf5": {"viscosity_Pa_s": 1e12, "oxide_Tg_over_Tm": 0.68, "plus_minus": 0.08, "pure_metal_suggestion_ref56": 0.25},
+  "pp37_38_pdf5_6": {
+    "system": "Hypothetical A-B, immiscible solids, ideal liquid",
+    "elements": ["A", "B"],
+    "Tm_K": [1850, 2150],
+    "fusion_H_kJ_per_mol": [19, 21],
+    "Tg_K": [1700, 1900],
+    "X_B": 0.5,
+    "solution_Tg_K": 1100,
+    "absolute_H_difference_at_1100_K_kJ_per_mol": 6.7,
+    "absolute_eutectic_difference_K": 65,
+    "readout": "Selected pixel vertices on PDF 6 at 1322 by 1758, origin upper left. Calibration [x0,y0,x1,y1,abscissa0,ordinate0,abscissa1,ordinate1]. Approximate, see Becker2014.md. Vertical steps show limiting branches.",
+    "fig4_A_T_K_Cp_J_per_mol_K": {
+      "calibration": [161,560,608,250,300,24,2500,44],
+      "solid": [[162,529],[210,491],[290,437],[373,382],[444,330],[510,280]],
+      "liquid": [[444,330],[446,280],[607,280]]
+    },
+    "fig4_B_T_K_Cp_J_per_mol_K": {
+      "calibration": [169,921,604,619,300,20,2500,50],
+      "solid": [[170,878],[214,855],[293,829],[360,802],[421,764],[483,719],[568,645]],
+      "liquid": [[483,719],[487,645],[604,645]]
+    },
+    "fig5_X_B_T_K": {
+      "calibration": [172,1424,619,1135,0,1000,1,2400],
+      "inherited_steps": [[172,1249],[260,1305],[369,1374],[450,1319],[519,1269],[618,1188]],
+      "solution_step": [[172,1249],[260,1305],[384,1387],[452,1331],[519,1270],[618,1188]]
+    },
+    "fig6_T_K_Cp_J_per_mol_K": {
+      "calibration": [758,535,1153,221,1100,24,2400,48],
+      "inherited_steps": [[731,438],[759,428],[862,387],[940,349],[943,327],[1000,310],[1003,263],[1180,263]],
+      "solution_step": [[759,428],[759,263],[1003,263]]
+    }
+  }
+}

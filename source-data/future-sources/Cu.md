@@ -160,3 +160,9 @@
 
 - [x] [Burton et al. (1995)](../Burton1995.md) Fig. 6, Cu — disabled fusion comparison; see [Fe](Fe.md) for class trends.
 - [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Cu solid enthalpy datum and fusion compilation; Fig. 6 is secondary.
+
+- [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
+- [ ] [Becker](../Becker2014.md) [ref. 6](https://doi.org/10.1103/PhysRevB.54.15742) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.
+- [ ] [Becker](../Becker2014.md) [ref. 8](https://doi.org/10.1016/0022-3093(94)00469-2) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.
+- [ ] [Becker](../Becker2014.md) [ref. 17](https://doi.org/10.1007/s00339-009-5183-5) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse. See [Ni](Ni.md).
+- [ ] [Becker](../Becker2014.md) [ref. 15](https://doi.org/10.1016/S0022-3093(02)01533-8) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [Ag](Ag.md), [Au](Au.md).

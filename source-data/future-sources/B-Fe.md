@@ -30,3 +30,5 @@
 - [ ] [S. Krompiewski (1988)](https://doi.org/10.1016/0304-8853(88)90160-6) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [9]: Verify alloy scope and connection to preceding Fe–B calculation. See [Fe](Fe.md).
 
 - [ ] [Bonding properties and vibrational entropy of transition metal MeB2(AlB2) diborides](https://doi.org/10.1016/0022-5088(91)90074-e) — [Burton et al. (1995)](../Burton1995.md) [91Fer], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+
+- [ ] [Becker](../Becker2014.md) [ref. 62](https://doi.org/10.1361/105497100770340372) — Undercooled Fe–B: separate observations from modeled pure-Fe limits and check unary kinks. See [Fe](Fe.md).

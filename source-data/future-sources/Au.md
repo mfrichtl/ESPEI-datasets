@@ -72,3 +72,16 @@
 - [ ] [Skriver (1985)](https://doi.org/10.1103/PhysRevB.31.1909) — [Chang et al. (1995)](../Chang1995.md) [2], check electronic-structure energies and HCP c/a.
 - [ ] Kaufman & Bernstein (1970), Computer Calculation of Phase Diagrams — [Chang et al. (1995)](../Chang1995.md) [3], verify historical CALPHAD lattice stabilities.
 - [ ] [Saunders (1988)](https://doi.org/10.1016/0364-5916(88)90038-7) — [Chang et al. (1995)](../Chang1995.md) [4], verify assessed signs and reference temperatures; compare Fig. 1.
+
+- [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 and Figs. 7, 10–11, 14; fusion mismatch held, disabled comparison only.
+- [ ] [Becker](../Becker2014.md) ref. 18 (X.J.Han,M.ChenandZ.Y.Guo,J.Phys.:Condens.Matter 26, 705 (2004).) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse. See [Au-Cu](Au-Cu.md).
+- [ ] [Becker](../Becker2014.md) [ref. 82](https://doi.org/10.1063/1.2124667) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.
+- [ ] [Becker](../Becker2014.md) [ref. 83](https://doi.org/10.1080/01418618708204485) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.
+- [ ] [Becker](../Becker2014.md) [ref. 90](https://doi.org/10.1103/PhysRevB.63.195101) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.
+- [ ] [Becker](../Becker2014.md) [ref. 15](https://doi.org/10.1016/S0022-3093(02)01533-8) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [Ag](Ag.md), [Cu](Cu.md).
+- [ ] [Becker](../Becker2014.md) [ref. 66](https://doi.org/10.1021/je60038a035) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments.
+- [ ] [Becker](../Becker2014.md) [ref. 91](https://doi.org/10.1016/S0022-3093(96)00451-6) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [Cu-Ni](Cu-Ni.md).
+- [ ] [Becker](../Becker2014.md) [ref. 115](https://doi.org/10.1016/j.actamat.2006.06.007) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments.
+- [ ] [Becker](../Becker2014.md) ref. 65 (G.Pottlacher,HighTemperatureThermophysicalProperties of 22 Pure Metals (Edition Keiper, Graz, 2010).) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni. See [Ni](Ni.md).
+- [ ] [Becker](../Becker2014.md) ref. 92 (C. J. Smithell, in: Smithells Metals Reference Book, edited by E. A Brandes and G. Brook (Butterworths, London, 1992), pp. 8-41 to 8-54.) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni. See [Ni](Ni.md).
+- [ ] [Becker](../Becker2014.md) ref. 93 (T.IidaandR.I.L.Guthrie,ThePhysicalPropertiesofLiquid Metals (Clarendon, Oxford, 1993), pp. 91, 201, 213.) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni. See [Ni](Ni.md).

@@ -1,0 +1,83 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "AU"
+  ],
+  "conditions": {
+    "T": [
+      146.53465,
+      304.9505,
+      657.42574,
+      950.49505,
+      1287.12871,
+      1512.87129
+    ],
+    "P": 101325,
+    "X_AU": [
+      1
+    ]
+  },
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        24.0
+      ],
+      [
+        25.3861386
+      ],
+      [
+        27.009901
+      ],
+      [
+        28.3168317
+      ],
+      [
+        30.970297
+      ],
+      [
+        34.019802
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 41 (PDF 9), fig7-FCC",
+  "comments": "Secondary comparison or model per series label. Figs. 8/9 reuse Takahashi [11].",
+  "source": {
+    "axis": [
+      146.53465,
+      304.9505,
+      657.42574,
+      950.49505,
+      1287.12871,
+      1512.87129
+    ],
+    "T_K": [
+      146.53465,
+      304.9505,
+      657.42574,
+      950.49505,
+      1287.12871,
+      1512.87129
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      773,
+      1502,
+      1177,
+      1098,
+      0,
+      20,
+      1600,
+      36
+    ]
+  }
+}

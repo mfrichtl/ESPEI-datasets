@@ -1,0 +1,83 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "AU"
+  ],
+  "conditions": {
+    "T": [
+      1136.63366,
+      1192.07921,
+      1287.12871,
+      1358.41584,
+      1413.86139,
+      1528.71287
+    ],
+    "P": 101325,
+    "X_AU": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol K)",
+  "values": [
+    [
+      [
+        33.2673267
+      ],
+      [
+        32.6732673
+      ],
+      [
+        32.4356436
+      ],
+      [
+        33.5445545
+      ],
+      [
+        32.2772277
+      ],
+      [
+        33.6633663
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 41 (PDF 9), fig7-WildeL",
+  "comments": "Secondary comparison or model per series label. Figs. 8/9 reuse Takahashi [11].",
+  "source": {
+    "axis": [
+      1136.63366,
+      1192.07921,
+      1287.12871,
+      1358.41584,
+      1413.86139,
+      1528.71287
+    ],
+    "T_K": [
+      1136.63366,
+      1192.07921,
+      1287.12871,
+      1358.41584,
+      1413.86139,
+      1528.71287
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "calibration": [
+      773,
+      1502,
+      1177,
+      1098,
+      0,
+      20,
+      1600,
+      36
+    ]
+  }
+}

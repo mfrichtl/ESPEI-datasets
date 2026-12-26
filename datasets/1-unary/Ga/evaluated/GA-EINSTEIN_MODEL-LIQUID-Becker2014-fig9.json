@@ -1,0 +1,68 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "GA"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_GA": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EINSTEIN_MODEL",
+  "units": "per column",
+  "values": [
+    [
+      [
+        188
+      ],
+      [
+        -4782
+      ],
+      [
+        0.0008893
+      ],
+      [
+        3651
+      ],
+      [
+        -19.7942
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 41 (PDF 9), fig9",
+  "comments": "Section 5.2, separate from Table 1. Au b=-R. Ga Fig. 8 b fixed, Fig. 9 released. B energy despite printed Fig. 8 unit.",
+  "source": {
+    "axis": [
+      "theta",
+      "A",
+      "d",
+      "B",
+      "b"
+    ],
+    "T_K": null,
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal P; T=0 placeholder if T_K null. Archival labels, no solver.",
+    "column_units": [
+      "K",
+      "J/mol",
+      "J/(mol K^2)",
+      "J/mol",
+      "J/(mol K)"
+    ]
+  }
+}

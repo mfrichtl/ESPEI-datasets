@@ -1,0 +1,168 @@
+{
+  "disabled": true,
+  "bibtex": "Becker2014RingbergLiquids",
+  "doi": "10.1002/pssb.201350149",
+  "sha256": "45ad917553848582de058125c730640112619ea61c9e4ad60cad29f38541f06a",
+  "components": [
+    "AU"
+  ],
+  "conditions": {
+    "T": [
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500
+    ],
+    "P": 0,
+    "X_AU": [
+      1
+    ]
+  },
+  "phases": [
+    "MD_PATH"
+  ],
+  "output": "MD_DH",
+  "units": "kJ/kg",
+  "values": [
+    [
+      [
+        67.3469388
+      ],
+      [
+        81.122449
+      ],
+      [
+        94.8979592
+      ],
+      [
+        113.2653061
+      ],
+      [
+        151.5306122
+      ],
+      [
+        169.8979592
+      ],
+      [
+        186.7346939
+      ],
+      [
+        205.1020408
+      ],
+      [
+        223.4693878
+      ],
+      [
+        241.8367347
+      ],
+      [
+        260.2040816
+      ],
+      [
+        278.5714286
+      ],
+      [
+        296.9387755
+      ],
+      [
+        315.3061224
+      ],
+      [
+        333.6734694
+      ],
+      [
+        352.0408163
+      ],
+      [
+        370.4081633
+      ],
+      [
+        388.7755102
+      ],
+      [
+        408.6734694
+      ],
+      [
+        427.0408163
+      ]
+    ]
+  ],
+  "reference": "Becker et al. (2014), p. 44 (PDF 12), fig10-A87",
+  "comments": "Cooling, FCC 300 K reference; ascending T index. M09 variants coincide over most of liquid. No electronic correction.",
+  "source": {
+    "axis": [
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500
+    ],
+    "T_K": [
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500
+    ],
+    "audit": "source-data/Becker2014.md",
+    "raw": "source-data/Becker2014.csv",
+    "indexing": "Nominal zero mean pressure; T=0 placeholder if T_K null; archival labels only.",
+    "calibration": [
+      749,
+      514,
+      1128,
+      220,
+      600,
+      0,
+      2500,
+      450
+    ],
+    "protocol": "Section 6 and Appendix B. Periodic 4000 atoms, 1 fs, 100 K steps, nominal zero mean pressure, 300000 production steps (10x cooling variant labeled slow)."
+  }
+}

@@ -336,3 +336,6 @@ determinations remain priorities.
 - [ ] [Universal features of the equation of state of metals](https://doi.org/10.1103/physrevb.29.2963) — [Burton et al. (1995)](../Burton1995.md) [84Ros], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
 - [ ] [A universal equation of state for solids](https://doi.org/10.1088/0022-3719/19/20/001) — [Burton et al. (1995)](../Burton1995.md) [86Vin], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
 - [ ] [Temperature effects on the universal equation of state of solids](https://doi.org/10.1103/physrevb.35.1945) — [Burton et al. (1995)](../Burton1995.md) [87Vin], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+
+- [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
+- [ ] [Becker](../Becker2014.md) [ref. 9](https://doi.org/10.1088/0965-0393/18/7/074001) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.

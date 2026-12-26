@@ -1,0 +1,119 @@
+number,printed_locator_text_extraction,DOI,bibtex_or_status
+1,"A. T. Dinsdale, Calphad 15, 317 (1991).",10.1016/0364-5916(91)90030-N,Dinsdale1991
+2,"J. Ågren, B. Cheynet, M. T. Clavaguera-Mora, K. Hack, J. Hertz, F. Sommer, and U. Kattner, Calphad 19, 449 (1995).",10.1016/0364-5916(96)00003-X,Ringberg1995Group2
+3,"R. DeHoff, Thermodynamics in Materials Science, second ed. (CRC Press, Boca Raton, 2006), p. 163.",10.1201/9781420005851,publisher DOI; check edition or authors
+4,"J. Ågren, Phys. Chem. Liq. 18, 123 (1988).",10.1080/00319108808078586,Agren1988Glass
+5,"G. Grimvall, Phys. Scr. 11, 381 (1975)",10.1088/0031-8949/11/6/009,Becker2014Ref5
+6,"B. Sadigh and G. Grimvall, Phys. Rev. B 54, 15742 (1996).",10.1103/PhysRevB.54.15742,Becker2014Ref6
+7,"M. Forsblom and G. Grimvall, Phys. Rev. B 72, 132204 (2005).",10.1103/PhysRevB.72.132204,Becker2014Ref7
+8,"T.M.BrownandJ.B.Adams,J.Non-Cryst.Solids180,275 (1995).",10.1016/0022-3093(94)00469-2,Becker2014Ref8
+9,"C. A. Becker and M. J. Kramer, Modell. Simul. Mater. Sci. Eng. 18, 074001 (2010).",10.1088/0965-0393/18/7/074001,Becker2014Ref9
+10,"L. Bosio, R. Cortes, and A. Deftain, J. Chim. Phys. (France) 70, 357 (1973).",10.1051/jcp/1973700357,Becker2014Ref10
+11,"Y. Takahashi, H. Kadokura, and H. Yokokawa, J. Chem. Thermodyn. 15, 65 (1983).",10.1016/0021-9614(83)90105-2,Becker2014Ref11
+12,"J. H. Perepezko and J. S. Paik, J. Non-Cryst. Solids 61, 125 (1984).",,printed only
+13,"S. S. Chang and A. B. Bestul, J. Chem. Thermodyn. 6, 325 (1974).",10.1016/0021-9614(74)90162-1,publisher DOI only; metadata not retrieved
+14,"F. Grønvold, J. Chem. Thermodyn. 5, 525 (1973).",10.1016/S0021-9614(73)80099-0,Becker2014Ref14
+15,"G. Wilde, J. Non-Cryst. Solids 307–310, 853 (2002).",10.1016/S0022-3093(02)01533-8,Becker2014Ref15
+16,"M. E. Schlesinger and S. Jacob, J. Opt. Mater. 56(12), 37 (2004).",,printed only
+17,"H. P. Wang and B. Wei, Appl. Phys. A 95, 661 (2009).",10.1007/s00339-009-5183-5,Becker2014Ref17
+18,"X.J.Han,M.ChenandZ.Y.Guo,J.Phys.:Condens.Matter 26, 705 (2004).",,printed only
+19,"Y. J. Lv and M. Chen, Int. J. Mol. Sci. 12, 278 (2011).",10.3390/ijms12010278,publisher DOI only; metadata not retrieved
+20,"N. Jakse and A. Pasturel, J. Chem. Phys. 120, 6124 (2004).",10.1063/1.1651054,Becker2014Ref20
+21,"N. Jakse and A. Pasturel, J. Chem. Phys. 123, 244512 (2005).",10.1063/1.2145759,Becker2014Ref21
+22,"W. Kauzmann, Chem. Rev. 43, 219 (1948).",10.1021/cr60135a002,Kauzmann1948Agren1
+23,"H.S.ChenandD.Turnbull,J.Chem.Phys.48,2650(1968).",,printed only
+24,"H. B. Ke, P. Wen, D. Q. Zhao and W. H. Wang, Appl. Phys. Lett. 96, 251902 (2010).",10.1063/1.3455337,Becker2014Ref24
+25,"S. Sastry, Nature 409, 164 (2001).",10.1038/35051524,Becker2014Ref25
+26,"P. G. Debenedetti, T. M. Truskett, C. P. Lewis, and F. H. Stillinger, Adv. Chem. Eng. 28, 21 (2001).",10.1016/S0065-2377(01)28003-X,publisher DOI; check edition or authors
+27,"A. Heuer, J. Phys.: Condens. Matter 20, 373101 (2008).",10.1088/0953-8984/20/37/373101,Becker2014Ref27
+28,"F. Sciortino, J. Stat. Mech. P05015 (2005).",10.1088/1742-5468/2005/05/P05015,Becker2014Ref28
+29,"W. L. Johnson and K. Samwer, Phys. Rev. Lett. 95, 195501 (2005).",10.1103/PhysRevLett.95.195501,Becker2014Ref29
+30,"F. Spaepen and D. Turnbull, Annu. Rev. Phys. Chem. 35, 241 (1984).",10.1146/annurev.pc.35.100184.001325,Becker2014Ref30
+31,"M. H. Cohen and G. S. Grest, Phys. Rev. B 20, 1077 (1979).",10.1103/PhysRevB.20.1077,Becker2014Ref31
+32,"C. A. Angell and C. T. Moynihan, Metall. Mater. Trans. B 31B, 587 (2000).",10.1007/s11663-000-0095-y,Becker2014Ref32
+33,"S. G. Hao, C. Z. Wang, M. Li, R. E. Napolitano, M. I. Mendelev, and K. M. Ho, Comput. Mater. Sci. 49, 615 (2010).",10.1016/j.commatsci.2010.06.002,Becker2014Ref33
+34,"S.-T.Lin,M.Blanco,andW.A.GoddardIII,J.Chem.Phys. 119, 11792 (2003).",10.1063/1.1624057,Becker2014Ref34
+35,"G. Zhang, Q. An, and W. A. Goddard III, J. Phys. Chem. C 115, 2320 (2011).",10.1021/jp107382u,Becker2014Ref35
+36,"Q. An, K. Samwer, W. A. Goddard III, W. L. Johnson, A. Jaramillo-Botero, G. Garret, and M. D. Demetriou, J. Phys. Chem. Lett. 3, 3143 (2012).",10.1021/jz3014425,Becker2014Ref36
+37,"Y. Q. Cheng and E. Ma, Prog. Mater. Sci. 56, 379 (2011).",10.1016/j.pmatsci.2010.12.002,Becker2014Ref37
+38,"R. Bormann, Mater. Sci. Eng. A178, 55 (1994).",10.1016/0921-5093(94)90518-5,Becker2014Ref38
+39,R. Bormann performed pioneering work in the thermody- namicsofmetallicglasesbeforehediedsuddenlyinJanuary 2013.,,printed only
+40,"G. Shao, B. Lu, Y. Q. Liu, and P. Tsakiropoulos, Inter- metallics 13, 409 (2005).",10.1016/j.intermet.2004.07.030,Becker2014Ref40
+41,"M.BariccoandM.Palumbo,Adv.Eng.Mater.9,454(2007).",10.1002/adem.200700045,Becker2014Ref41
+42,"M. Palumbo and L. Battezzati, Calphad 32, 295 (2008).",10.1016/j.calphad.2007.12.002,Becker2014Ref42
+43,"S. B. Thomas and G. S. Parks, J. Phys. Chem. 35, 2091 (1931).",10.1021/j150325a016,Becker2014Ref43
+44,"N. E. Shmidt, Russ. J. Inorg. Chem. 11, 241 (1966).",,printed only
+45,"P. Richet, D. de Ligny, and E. F. Westrum, Jr., J. Non-Cryst. Solids 315, 20 (2003).",10.1016/S0022-3093(02)01581-8,Becker2014Ref45
+46,"S. A. Decterov, V. Swamy, and I.-H. Jung, Int. J. Mater. Res. 98, 987 (2007).",10.3139/146.101555,Becker2014Ref46
+47,"B. Jönsson and J. Ågren, Metall. Trans. A 17A, 607 (1986).",10.1007/BF02643979,Jonsson1986Agren23
+48,"A.D.Pelton,M.Blander,M.T.Clavaguera-Mora,M.Hoch, L. Höglund, H. L. Lukas, P. Spencer, and B. Sundman, Cal- phad 21, 155 (1997).",10.1016/S0364-5916(97)00020-5,Becker2014Ref48
+49,"E. Brosh, A. D. Pelton, and S. A. Decterov, Int. J. Mater. Res. 103, 494 (2012).",10.3139/146.110638,Becker2014Ref49
+50,"A. N. Grundy, H.-C. Liu, I.-H. Jung, S. A. Decterov, and A. D. Pelton, Int. J. Mater. Res. 99, 1185 (2008).",10.3139/146.101752,Becker2014Ref50
+51,"A. N. Grundy, I.-H. Jung, A. D. Pelton, and S. A. Decterov, Int. J. Mater. Res. 99, 1195 (2008).",10.3139/146.101753,Becker2014Ref51
+52,"W.-Y. Kim, A. D. Pelton, and S. A. Decterov, Int. J. Mater. Res. 103, 313 (2012).",10.3139/146.110637,Becker2014Ref52
+53,"E. Brosh, A. D. Pelton, and S. A. Decterov, Int. J. Mater. Res. 103, 537 (2012).",10.3139/146.110639,Becker2014Ref53
+54,"R. M. Martens, M. Rosenhauer, H. Buettner, and K. Von Gehlen, Chem. Geol. 62, 49 (1987).",10.1016/0009-2541(87)90057-X,Becker2014Ref54
+55,"P. Richet and Y. Bottinga, Rev. Geophys. 24, 1 (1986).",10.1029/RG024i001p00001,Becker2014Ref55
+56,"D. Turnbull, Contemp. Phys. 10, 473 (1969).",10.1080/00107516908204405,Becker2014Ref56
+57,"C. H. Shomate, J. Phys. Chem. 58, 368 (1954).",10.1021/j150514a018,Shomate1954ThermochemicalSmoothing
+58,NIST Chemistry Webbook. http://webbook.nist.gov/chemistry/,,printed only
+59,"M. Hoch, High Temp. High Press. 1, 531 (1969).",,printed only
+60,"Q.ChenandB.Sundmann,J.PhaseEquilib.22,631(2001).",10.1007/s11669-001-0027-9,ChenSundman2001
+61,"B. Jönsson and J. Ågren, J. Less-Common Metals 145, 153 (1988).",10.1016/0022-5088(88)90272-X,Becker2014Ref61
+62,"O. Tolochko and J. Ågren, J. Phase Equilib. 21, 19 (2000).",10.1361/105497100770340372,Becker2014Ref62
+63,"Q. Chen, unpublished (2013).",,unpublished
+64,"J. Hirschfelder, D. Steveson, and H. Eyring, J. Chem. Phys. 5, 896 (1937).",10.1063/1.1749960,Becker2014Ref64
+65,"G.Pottlacher,HighTemperatureThermophysicalProperties of 22 Pure Metals (Edition Keiper, Graz, 2010).",,printed only
+66,"J. W. Tester, R. C. Feber, and C. C. Herrick, J. Chem. Eng. Data 13, 419 (1968).",10.1021/je60038a035,Becker2014Ref66
+67,"A. I. Taub and F. Spaepen, Acta Metall. 28, 1781 (1980)",10.1016/0001-6160(80)90031-0,Becker2014Ref67
+68,"M. H. Cohen and D. Turnbull, J. Chem. Phys. 31, 1164 (1959)",10.1063/1.1730566,Cohen1959Agren14
+69,"K. Lejaeghere, V. Van Speybroeck, G. Van Oost, and S. Cottenier, Crit. Rev. Solid State Mater. Sci. 39, 1 (2014).",10.1080/10408436.2013.772503,Becker2014Ref69
+70,"G. Kresse and J. Hafner, Phys. Rev. B 47, 558 (1993).",10.1103/PhysRevB.47.558,KresseHafner1993
+71,"G. Kresse and J. Hafner, Phys. Rev. B 49, 14251 (1994).",10.1103/PhysRevB.49.14251,Kresse1994
+72,"D. Alfé, M. J. Gillan, and G. D. Price, J. Chem. Phys. 116, 6170 (2002).",10.1063/1.1460865,Becker2014Ref72
+73,"M. Asta, V. Ozolins, J. J. Hoyt, and M. van Schilfgaarde, Phys. Rev. B 64, 020201(R) (2001).",10.1103/PhysRevB.64.020201,Becker2014Ref73
+74,"J. C. Slater and G. F. Koster, Phys. Rev. 94, 1498 (1954).",10.1103/PhysRev.94.1498,publisher DOI only; metadata not retrieved
+75,"C. M. Goringe, D. R. Bowler, and E. Hernàndez, Rep. Prog. Phys. 60, 1447 (1997).",10.1088/0034-4885/60/12/001,Becker2014Ref75
+76,"D. Frenkel and B. Smit, Understanding Molecular Sim- ulation: From Algorithms to Applications, second ed. (Academic Press, San Diego, 2001).",,printed only
+77,"C. A. Becker, F. Tavazza, Z. T. Trautt, and R. A. Buarque de Macedo, Curr. Opin. Solid State Mater. Sci. 17, 277–283 (2013).",10.1016/j.cossms.2013.10.001,Becker2014Ref77
+78,"M. S. Daw and M. I. Baskes, Phys. Rev. Lett. 50, 1285 (1983).",10.1103/PhysRevLett.50.1285,Becker2014Ref78
+79,"M. S. Daw and M. I. Baskes, Phys. Rev. B 29, 6443 (1984).",10.1103/PhysRevB.29.6443,Becker2014Ref79
+80,"S. M. Foiles, M. I. Baskes, and M. S. Daw, Phys. Rev. B 33, 7983 (1986).",10.1103/PhysRevB.33.7983,Becker2014Ref80
+81,"M.W.FinnisandJ.E.Sinclair,Philos.Mag.A50,45(1984).",10.1080/01418618408244210,Becker2014Ref81
+82,"G. Grochola, S. P. Russo, and I. K. Snook, J. Chem. Phys. 123, 204719 (2005).",10.1063/1.2124667,Becker2014Ref82
+83,"G.J.Ackland,G.I.Tichy,V.Vitek,andM.W.Finnis,Philos. Mag. A 56, 735 (1987).",10.1080/01418618708204485,Becker2014Ref83
+84,"G.P.PurjaPunandY.Mishin,Philos.Mag.89,3245(2009).",10.1080/14786430903258184,Becker2014Ref84
+85,"M. I. Mendelev, M. J. Kramer, S. G. Hao, K. M. Ho, and C. Z. Wang, Philos. Mag. 92, 4454 (2012).",10.1080/14786435.2012.712220,Becker2014Ref85
+86,"Y. Mishin, Acta Mater. 52, 1451 (2004).",10.1016/j.actamat.2003.11.026,Becker2014Ref86
+87,"S. Plimpton, J. Comput. Phys. 117, 1 (1995). http://lammps.sandia.gov",10.1006/jcph.1995.1039,Becker2014Ref87
+88,"J.D.HoneycuttandH.C.Andersen,J.Phys.Chem.91,4950 (1987).",10.1021/j100303a014,Becker2014Ref88
+89,"C. L. Kelchner, S. J. Plimpton, and J. C. Hamilton, Phys. Rev. B 58, 11085 (1998).",10.1103/PhysRevB.58.11085,Becker2014Ref89
+90,"F. Kirchhoff, M. J. Mehl, N. I. Papanicolaou, D. A. Papa- constantopoulos, and F. S. Khan, Phys. Rev. B 63, 195101 (2001).",10.1103/PhysRevB.63.195101,Becker2014Ref90
+91,"G. Wilde, C. Mitsch, G. P. Gorler, and R. Willnecker, J. Non-Cryst. Solids 205–207, 425 (1996).",10.1016/S0022-3093(96)00451-6,Becker2014Ref91
+92,"C. J. Smithell, in: Smithells Metals Reference Book, edited by E. A Brandes and G. Brook (Butterworths, London, 1992), pp. 8-41 to 8-54.",,printed only
+93,"T.IidaandR.I.L.Guthrie,ThePhysicalPropertiesofLiquid Metals (Clarendon, Oxford, 1993), pp. 91, 201, 213.",,printed only
+94,"G. Pottlacher, E. Kaschnitz, and H. Jäger, J. Non-Cryst. Solids 156–158, 374 (1993).",10.1016/0022-3093(93)90200-H,Becker2014Ref94
+95,"M. Barth, F. Joo, B. Wei, and D. M. Herlach, J. Non-Cryst. Solids 156–158, 398 (1993).",10.1016/0022-3093(93)90205-C,Barth_1993_Measure-enthalp-specifi
+96,"K. Schaefers, M. Rösner-Kuhn, and M. G. Frohberg, Mater. Sci. Eng. A 197, 83 (1995).",10.1016/0921-5093(95)09764-3,Schaefers_1995_Enthalp-measure-underco
+97,"C. Cagran and G. Pottlacher, in: The Handbook of Ther- mal Analysis & Calorimetry, Vol. 5, Further Advances, Techniques and Applications (Elsevier, Amsterdam, 2007), edited by M.E. Brown and P.K. Gallagher, chap. 14.",,printed only
+98,"G. Pottlacher, K. Aziz, and A. Schmon, High Temp. High Press. 41, 377 (2012).",,printed only
+99,"H. Suga, G. Pottlacher, and I. Egry, in: IUPAC Exper- imental Thermodynamics, Vol. VI. Measurement of the Thermodynamic Properties of Single Phases, edited by A. R. H. Goodwin, K. N. Marsh, and W. A. Wakeham (Else- vier, Amsterdam, 2003), Section 10, “Extreme Conditions"", pp. 475–536.",10.1016/S1874-5644(03)80013-9,publisher DOI; check edition or authors
+100,"F. De Bruycker, K. Boboridis, D. Manara, P. Pöml, M. Rini, R. J. M. Konings, Mater. Today 13, 53 (2010).",10.1016/S1369-7021(10)70204-2,Becker2014Ref100
+101,"G. Pottlacher, in: Concise Encyclopedia of Materials Char- acterization,editedbyR.W.Cahn(PergamonPress,Oxford, 1993), p. 525.",,printed only
+102,"T. Baykara, R. H. Hauge, N. Norem, P. Lee, and J. J. Mar- grave, High Temp. Sci. 32, 113 (1991).",,printed only
+103,"D. M. Herlach, R. F. Cochrane, I. Egry, H. J. Fecht, and A. L. Greer, Int. Mater. Rev. 38, 273 (1993).",10.1179/095066093790326267,Becker2014Ref103
+104,"D. J. Dunstan and I. L. Spain, J. Phys. E, Sci. Instrum. 22, 913 (1989).",10.1088/0022-3735/22/11/004,Becker2014Ref104
+105,"I. L. Spain and D. J. Dunstan, J. Phys. E, Sci. Instrum. 22, 923 (1989).",10.1088/0022-3735/22/11/005,Becker2014Ref105
+106,"Z. M. Geballe and R. Jeanloz, J. Appl. Phys. 111, 123518 (2012).",10.1063/1.4729905,Becker2014Ref106
+107,"C. S. Zha and W. A. Basset, Rev. Sci. Instrum. 74, 1255 (2003).",10.1063/1.1539895,Becker2014Ref107
+108,"R. S. Hixson, G. T. Gray, and D. B. Hayes, Los Alamos Sci. 28, 115 (2003).",,printed only
+109,"K. Boboridis, A. Seifter, and A. W. Obst, High-Speed Infrared Pyrometry for Surface Temperature Measurements on Shocked Solids, VDI-Berichte Nr. 1784 (VDI Verlag, Düsseldorf, 2003), pp. 119–126.",,printed only
+110,"A. Seifter, M. R. Furlanetto, M. Grover, D. B. Holtkamp, G. S. Macrum, A. W. Obst, J. R. Payton, J. B. Stone, G. D. Stevens, D. C. Swift, L.J. Tabaka, W. D. Turley, and L. R. Veeser, J. Appl. Phys. 105, 123526 (2009).",10.1063/1.3153973,Becker2014Ref110
+111,"B. J. Jensen, G. T. Gray, and R. S. Hixson, J. Appl. Phys. 105, 103502 (2009).",10.1063/1.3110188,Becker2014Ref111
+112,"M. Baricco, I. Battezzati, and P. Rizzi, J. Alloys Compd. 220, 212 (1995).",10.1016/0925-8388(94)06037-1,Becker2014Ref112
+113,"B. Wilthan, private communication (2013).",,private communication
+114,"J. Fehling and E. Scheil, Z. Metallkd. 53, 593 (1962).",,printed only
+115,"G. Wilde, J. L. Sebright, and J. H. Perepezko, Acta Mater. 54, 4759 (2006).",10.1016/j.actamat.2006.06.007,Becker2014Ref115
+116,"J. H. Perepezko, B. A. Mueller, and K. Ohsaka, in: Under- cooled Alloy Phases, edited by E. W. Collings and C. C. Koch (TMS-AIME, Warrendale, 1987), p. 289.",,printed only
+117,"A. Stukowski, Modell. Simul. Mater. Sci. Eng. 18, 015012 (2010).",10.1088/0965-0393/18/1/015012,Becker2014Ref117
+118,"I. Mills, T. Cvitaš, K. Homann, N. Kallya, and K. Kuchitsu, Quantities, Units and Symbols in Physical Chemistry, second ed. (Blackwell Science, Oxford, 1993); www.iupac.org/publications/books/gbook/green book 2ed. pdf.",,printed only
