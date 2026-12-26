@@ -1,0 +1,70 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "units": "see coefficient_units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -2864.6
+      ],
+      [
+        112.537
+      ],
+      [
+        5662.3
+      ],
+      [
+        -11.3298
+      ],
+      [
+        -0.0014328
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 455 (PDF 7), eq5-12-13",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      "A-H_SER",
+      "B",
+      "a",
+      "b",
+      "d"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "coefficient_units": [
+      "J/mol",
+      "J/mol/K",
+      "J/mol",
+      "J/mol/K",
+      "J/mol/K^2"
+    ]
+  },
+  "comments": "SER at 298.15 K; shares 84Per and 91Din."
+}

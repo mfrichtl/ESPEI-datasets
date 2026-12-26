@@ -1,0 +1,131 @@
+{
+  "disabled": true,
+  "components": [
+    "CU",
+    "SN"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      282.48588,
+      381.35593,
+      480.22599,
+      536.72316,
+      635.59322,
+      861.58192,
+      1115.81921,
+      1327.68362,
+      1440.67797,
+      1610.16949,
+      1850.28249,
+      2542.37288,
+      4477.40113
+    ],
+    "X_CU": [
+      0.5
+    ],
+    "X_SN": [
+      0.5
+    ]
+  },
+  "values": [
+    [
+      [
+        25.74924
+      ],
+      [
+        27.00306
+      ],
+      [
+        28.3792
+      ],
+      [
+        28.02752
+      ],
+      [
+        27.81346
+      ],
+      [
+        28.25688
+      ],
+      [
+        28.76147
+      ],
+      [
+        29.14373
+      ],
+      [
+        29.55657
+      ],
+      [
+        29.78593
+      ],
+      [
+        29.89297
+      ],
+      [
+        29.90826
+      ],
+      [
+        29.89297
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 479 (PDF 31), fig20-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      282.48588,
+      381.35593,
+      480.22599,
+      536.72316,
+      635.59322,
+      861.58192,
+      1115.81921,
+      1327.68362,
+      1440.67797,
+      1610.16949,
+      1850.28249,
+      2542.37288,
+      4477.40113
+    ],
+    "temperature_K": [
+      282.48588,
+      381.35593,
+      480.22599,
+      536.72316,
+      635.59322,
+      861.58192,
+      1115.81921,
+      1327.68362,
+      1440.67797,
+      1610.16949,
+      1850.28249,
+      2542.37288,
+      4477.40113
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      120,
+      474,
+      5000,
+      1077,
+      750,
+      5,
+      25
+    ],
+    "axis_units": "K"
+  },
+  "comments": "SGTE mechanical reference, not alloy measurement."
+}

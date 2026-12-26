@@ -1,0 +1,89 @@
+{
+  "disabled": true,
+  "components": [
+    "CU",
+    "SN"
+  ],
+  "phases": [
+    "UNRESOLVED"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      630.2521,
+      868.34734,
+      1106.44258,
+      1344.53782,
+      1582.63305,
+      1778.71148
+    ],
+    "X_CU": [
+      0.5
+    ],
+    "X_SN": [
+      0.5
+    ]
+  },
+  "values": [
+    [
+      [
+        28.50877
+      ],
+      [
+        31.54971
+      ],
+      [
+        36.22807
+      ],
+      [
+        42.89474
+      ],
+      [
+        51.43275
+      ],
+      [
+        61.14035
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 476 (PDF 28), fig17-1",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      630.2521,
+      868.34734,
+      1106.44258,
+      1344.53782,
+      1582.63305,
+      1778.71148
+    ],
+    "temperature_K": [
+      630.2521,
+      868.34734,
+      1106.44258,
+      1344.53782,
+      1582.63305,
+      1778.71148
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      710,
+      1067,
+      5000,
+      1103,
+      761,
+      40,
+      25
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Isentropic reference: §6 solid vs caption liquid. No phase assignment."
+}

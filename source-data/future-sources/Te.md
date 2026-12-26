@@ -10,3 +10,4 @@
 - [ ] Vertman & Samarin (1960), Structure and Properties of Liquid Metals, Moscow — Fig. 8 line 2, resolve attribution against 1962 and [Fe](Fe.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
 - [ ] Vertman & Samarin, JISI 200, 95 (1962) — Fig. 8 line 2, verify Te coverage vs 1960 and [Fe](Fe.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
 - [ ] E. Übelacker, Orsay doctorate under J. Friedel — p. 437, locate original Te series and calibration; shared study. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Ge](Ge.md), [Sn](Sn.md), [Fe-Si](Fe-Si.md). Source: [Urbain & Übelacker (1967)](../Urbain1967.md).
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 84Tsu Tsuchiya, J. Phys. Cond. Mat. 3, 125, check primary undercooling Cp; year 1984 conflicts with journal chronology.

@@ -316,3 +316,5 @@ determinations remain priorities.
 - [ ] [Tsu et al.](https://doi.org/10.2320/matertrans1960.23.1) — [Tsu (1985)](../Tsu1985.md) [8], recover primary ultrasound behind starred comparison; also [Bi](Bi.md), [Ag](Ag.md), [Cu](Cu.md).
 - [ ] [Ascarelli (1968)](https://doi.org/10.1103/PhysRev.173.271) — [Tsu (1985)](../Tsu1985.md) [21], verify Eq. 5 model inputs and coverage of Al; check overlap with Table 3.
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Al behind the model comparison; title and pages missing.
+- [x] [Ågren et al. (1995)](https://doi.org/10.1016/0364-5916(96)00003-X) — [Ringberg Group 2](../Ringberg1995.md): Fig. 2 secondary entropy curves only. See [Fe](Fe.md), [Cu](Cu.md), [Sn](Sn.md), [Cu-Sn](Cu-Sn.md).
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 88Fec [Fecht & Johnson](https://doi.org/10.1038/334050a0), recover Fig. 2 entropy extrapolation and crossing conventions.

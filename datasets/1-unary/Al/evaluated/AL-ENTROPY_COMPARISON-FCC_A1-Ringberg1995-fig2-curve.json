@@ -1,0 +1,120 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "ENTROPY_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      112.71186,
+      166.10169,
+      296.61017,
+      397.45763,
+      516.10169,
+      682.20339,
+      836.44068,
+      996.61017,
+      1127.11864,
+      1216.10169,
+      1334.74576,
+      1388.13559
+    ],
+    "X_AL": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -22.0
+      ],
+      [
+        -14.28571
+      ],
+      [
+        -1.71429
+      ],
+      [
+        5.71429
+      ],
+      [
+        12.85714
+      ],
+      [
+        20.85714
+      ],
+      [
+        27.14286
+      ],
+      [
+        33.14286
+      ],
+      [
+        39.42857
+      ],
+      [
+        45.14286
+      ],
+      [
+        59.14286
+      ],
+      [
+        68.0
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 461 (PDF 13), fig2-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      112.71186,
+      166.10169,
+      296.61017,
+      397.45763,
+      516.10169,
+      682.20339,
+      836.44068,
+      996.61017,
+      1127.11864,
+      1216.10169,
+      1334.74576,
+      1388.13559
+    ],
+    "temperature_K": [
+      112.71186,
+      166.10169,
+      296.61017,
+      397.45763,
+      516.10169,
+      682.20339,
+      836.44068,
+      996.61017,
+      1127.11864,
+      1216.10169,
+      1334.74576,
+      1388.13559
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      143,
+      379,
+      1400,
+      370,
+      160,
+      60
+    ],
+    "axis_units": "K"
+  },
+  "comments": "88Fec replot; isentropic crossings not kinetic transitions."
+}

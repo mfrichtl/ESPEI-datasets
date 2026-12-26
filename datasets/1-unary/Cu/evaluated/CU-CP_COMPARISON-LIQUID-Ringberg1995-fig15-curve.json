@@ -1,0 +1,120 @@
+{
+  "disabled": true,
+  "components": [
+    "CU"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      106.38298,
+      141.84397,
+      234.04255,
+      326.24113,
+      432.62411,
+      539.00709,
+      652.48227,
+      808.51064,
+      992.9078,
+      1219.85816,
+      1617.02128,
+      1992.9078
+    ],
+    "X_CU": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        14.01384
+      ],
+      [
+        18.68512
+      ],
+      [
+        24.22145
+      ],
+      [
+        28.71972
+      ],
+      [
+        32.35294
+      ],
+      [
+        34.08304
+      ],
+      [
+        34.42907
+      ],
+      [
+        33.73702
+      ],
+      [
+        32.87197
+      ],
+      [
+        32.35294
+      ],
+      [
+        32.17993
+      ],
+      [
+        32.35294
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 474 (PDF 26), fig15-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      106.38298,
+      141.84397,
+      234.04255,
+      326.24113,
+      432.62411,
+      539.00709,
+      652.48227,
+      808.51064,
+      992.9078,
+      1219.85816,
+      1617.02128,
+      1992.9078
+    ],
+    "temperature_K": [
+      106.38298,
+      141.84397,
+      234.04255,
+      326.24113,
+      432.62411,
+      539.00709,
+      652.48227,
+      808.51064,
+      992.9078,
+      1219.85816,
+      1617.02128,
+      1992.9078
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      750,
+      1032,
+      2000,
+      399,
+      110,
+      50
+    ],
+    "axis_units": "K"
+  },
+  "comments": "First fit; symbol recorded from p. 455 target."
+}

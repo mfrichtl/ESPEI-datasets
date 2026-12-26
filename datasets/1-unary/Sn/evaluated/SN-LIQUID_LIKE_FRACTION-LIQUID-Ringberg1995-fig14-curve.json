@@ -1,0 +1,120 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LIQUID_LIKE_FRACTION",
+  "units": "dimensionless",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      146.85315,
+      209.79021,
+      293.70629,
+      419.58042,
+      555.94406,
+      702.7972,
+      944.05594,
+      1290.20979,
+      1678.32168,
+      2055.94406,
+      2506.99301,
+      2989.51049
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.09028
+      ],
+      [
+        0.17361
+      ],
+      [
+        0.32292
+      ],
+      [
+        0.48611
+      ],
+      [
+        0.58681
+      ],
+      [
+        0.65972
+      ],
+      [
+        0.72917
+      ],
+      [
+        0.79861
+      ],
+      [
+        0.84722
+      ],
+      [
+        0.89236
+      ],
+      [
+        0.93403
+      ],
+      [
+        0.96875
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 473 (PDF 25), fig14-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      146.85315,
+      209.79021,
+      293.70629,
+      419.58042,
+      555.94406,
+      702.7972,
+      944.05594,
+      1290.20979,
+      1678.32168,
+      2055.94406,
+      2506.99301,
+      2989.51049
+    ],
+    "temperature_K": [
+      146.85315,
+      209.79021,
+      293.70629,
+      419.58042,
+      555.94406,
+      702.7972,
+      944.05594,
+      1290.20979,
+      1678.32168,
+      2055.94406,
+      2506.99301,
+      2989.51049
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      144,
+      430,
+      3000,
+      402,
+      114,
+      1
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Calculated equilibrium fraction, not phase fraction."
+}

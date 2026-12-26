@@ -11,7 +11,7 @@
 
 - [ ] Goodman (1957), *C. R. Acad. Sci.* **244**, 2899–2902 — [Bigdeli ref. 15](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary sub-kelvin superconducting calorimetry. Verify temperature/field and normal-state subtraction for Sn, separately from [Al](Al.md) and [V](V.md).
 
-- [ ] [Perepezko–Paik (1984)](https://doi.org/10.1016/0022-3093%2884%2990538-6) — [Barth](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [15], primary droplet-emulsion DSC lead. Resolve the Sn crystal reference across the temperature range and separate measured liquid–crystal \(C_p\) differences from hypercooling reductions. See [Bi](Bi.md), [Hg](Hg.md) and [In](In.md). [Ågren (1988)](../Agren1988.md) [21], verify Fig. 6 plus markers against primary Sn measurements.
+- [ ] [Perepezko–Paik (1984)](https://doi.org/10.1016/0022-3093%2884%2990538-6) — [Barth](../Barth1993-undercooled-Fe-Ni.md#citations-and-unresolved-evidence) [15], primary droplet-emulsion DSC lead. Resolve the Sn crystal reference across the temperature range and separate measured liquid–crystal \(C_p\) differences from hypercooling reductions. See [Bi](Bi.md), [Hg](Hg.md) and [In](In.md). [Ågren (1988)](../Agren1988.md) [21], verify Fig. 6 plus markers against primary Sn measurements. [Ringberg Group 2](../Ringberg1995.md) §2, 84Per: verify undercooling Cp, shared [Sn](Sn.md), [In](In.md), [Bi](Bi.md) source.
 - [ ] Guelph Doppler study of Sn to melting — [Schulte–Campbell–Gingerich (1976), §2](../Schulte1976-positron-apparatus.md#citation-and-overlap-audit) credits refs. 10–11 collectively. Locate the primary Sn series and verify the specimen phase and baseline; neither citation is a verified source for the Sn dots.
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#archived-author-evaluations) — evaluated entropy bound and β-Sn vacancy model archived disabled.
 - [x] [Kramer–Nölting (1972)](../KramerNoelting1972-calorimetry.md) — Kraftmakher [69]. Figure 2 gives 55 enabled white-Sn \(C_p\) markers; Table 1 reductions disabled. See [Al](Al.md) for the other metals and apparatus/review leads.
@@ -37,3 +37,8 @@
 - [ ] [Ågren (1988)](../Agren1988.md) [13]: Hultgren et al. (1973), p. 473; trace compiled Fig. 6 markers and beta entropy.
 - [ ] [Ågren (1988)](../Agren1988.md) [22]: Jansson, KTH thesis (1984); check optimizer and Appendix beta-Sn attribution vs [23].
 - [ ] [Jönsson (1986)](https://doi.org/10.1007/BF02643979) — [Ågren (1988)](../Agren1988.md) [23], Mg–Sn assessment; recover pure Sn comparator and check beta polynomial. See [Mg-Sn](Mg-Sn.md).
+- [x] [Ågren et al. (1995)](https://doi.org/10.1016/0364-5916(96)00003-X) — [Ringberg Group 2](../Ringberg1995.md): Table 1, SGTE and two-state fits; liquid b scale unresolved. See [Fe](Fe.md), [Al](Al.md), [Cu](Cu.md), [Cu-Sn](Cu-Sn.md).
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 69Hoc Hoch, High Temp. High Press. 1 (1969) 531, check Debye expansion.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Hoc [Hoch & Vernardakis](https://doi.org/10.1002/bbpc.19760800824), verify exponents and scales.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 95Som Sommer private communication, Table 1, original coefficients unavailable.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 91Din [Dinsdale](https://doi.org/10.1016/0364-5916(91)90030-N), verify SGTE branches and references.

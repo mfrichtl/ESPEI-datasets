@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "CU"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "units": "see coefficient_units",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_CU": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        6681.5
+      ],
+      [
+        0.0001095
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 456 (PDF 8), eq5-14-15",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      "A-H_SER",
+      "d"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "coefficient_units": [
+      "J/mol",
+      "J/mol/K^2"
+    ]
+  },
+  "comments": "First fit; printed SER notation ambiguous, gap fusion H minus RT."
+}

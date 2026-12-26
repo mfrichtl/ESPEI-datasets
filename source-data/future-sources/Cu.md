@@ -146,3 +146,7 @@
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Waseda](../Waseda1970-Fe.md) [17], multiple scattering corrections and sample data. See [V](V.md). Also [Bellissent (1993)](../Bellissent1993-Fe.md) [6].
 - [ ] [Cotterill (1977)](https://doi.org/10.1016/0375-9601(77)90321-8) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 7: Check quoted Cu saturation interval and applicability limits. See [Fe](Fe.md).
 - [ ] [Waseda (1974)](https://doi.org/10.1002/pssb.2220620224) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 28: Primary liquid diffraction: verify imposed Fe number density provenance, ratios, thermal state and shared measurements. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Ag](Ag.md), [Au](Au.md).
+- [x] [Ågren et al. (1995)](https://doi.org/10.1016/0364-5916(96)00003-X) — [Ringberg Group 2](../Ringberg1995.md): Table 1, SGTE, two-state fits and comparisons; first fusion H mismatch. See [Fe](Fe.md), [Al](Al.md), [Sn](Sn.md), [Cu-Sn](Cu-Sn.md).
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 69Hoc Hoch, High Temp. High Press. 1 (1969) 531, check Debye expansion.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Hoc [Hoch & Vernardakis](https://doi.org/10.1002/bbpc.19760800824), verify exponents and scales.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 95Som Sommer private communication, Table 1, original coefficients unavailable.

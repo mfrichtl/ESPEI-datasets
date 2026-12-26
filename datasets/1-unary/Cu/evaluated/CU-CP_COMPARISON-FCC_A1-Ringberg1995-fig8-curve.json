@@ -1,0 +1,109 @@
+{
+  "disabled": true,
+  "components": [
+    "CU"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      215.51724,
+      359.1954,
+      718.3908,
+      1063.21839,
+      1494.25287,
+      1882.18391,
+      2198.27586,
+      2528.73563,
+      2830.45977,
+      2988.50575
+    ],
+    "X_CU": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        22.5
+      ],
+      [
+        25.14706
+      ],
+      [
+        27.20588
+      ],
+      [
+        29.70588
+      ],
+      [
+        33.38235
+      ],
+      [
+        38.52941
+      ],
+      [
+        44.70588
+      ],
+      [
+        52.5
+      ],
+      [
+        60.88235
+      ],
+      [
+        66.76471
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 467 (PDF 19), fig8-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      215.51724,
+      359.1954,
+      718.3908,
+      1063.21839,
+      1494.25287,
+      1882.18391,
+      2198.27586,
+      2528.73563,
+      2830.45977,
+      2988.50575
+    ],
+    "temperature_K": [
+      215.51724,
+      359.1954,
+      718.3908,
+      1063.21839,
+      1494.25287,
+      1882.18391,
+      2198.27586,
+      2528.73563,
+      2830.45977,
+      2988.50575
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      125,
+      473,
+      5000,
+      1096,
+      756,
+      50,
+      20
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Section 4/Table 1 with SGTE anchors. Omit connectors; outside isentropic joins Cp shared."
+}

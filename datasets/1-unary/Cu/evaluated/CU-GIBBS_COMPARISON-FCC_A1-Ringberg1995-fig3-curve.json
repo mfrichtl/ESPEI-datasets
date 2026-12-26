@@ -1,0 +1,96 @@
+{
+  "disabled": true,
+  "components": [
+    "CU"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "GIBBS_COMPARISON",
+  "units": "J/mol",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      294.73684,
+      498.24561,
+      673.68421,
+      814.03509,
+      1003.50877,
+      1614.03509,
+      1796.49123,
+      1992.98246
+    ],
+    "X_CU": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -10000.0
+      ],
+      [
+        -17222.22222
+      ],
+      [
+        -25555.55556
+      ],
+      [
+        -33333.33333
+      ],
+      [
+        -45000.0
+      ],
+      [
+        -91111.11111
+      ],
+      [
+        -105555.55556
+      ],
+      [
+        -121666.66667
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 462 (PDF 14), fig3-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      294.73684,
+      498.24561,
+      673.68421,
+      814.03509,
+      1003.50877,
+      1614.03509,
+      1796.49123,
+      1992.98246
+    ],
+    "temperature_K": [
+      294.73684,
+      498.24561,
+      673.68421,
+      814.03509,
+      1003.50877,
+      1614.03509,
+      1796.49123,
+      1992.98246
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      744,
+      1029,
+      2000,
+      159,
+      123,
+      20000
+    ],
+    "axis_units": "K"
+  },
+  "comments": "91Din calculation, E4 scale, reference not specified in graph. Omit merged region."
+}

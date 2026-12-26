@@ -1,0 +1,108 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "BCT_A5"
+  ],
+  "output": "ENTROPY_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      112.89199,
+      171.42857,
+      238.32753,
+      309.40767,
+      426.48084,
+      510.10453,
+      648.08362,
+      806.96864,
+      953.3101,
+      1120.55749
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        27.68166
+      ],
+      [
+        37.37024
+      ],
+      [
+        44.9827
+      ],
+      [
+        51.90311
+      ],
+      [
+        60.20761
+      ],
+      [
+        65.74394
+      ],
+      [
+        73.3564
+      ],
+      [
+        80.96886
+      ],
+      [
+        87.19723
+      ],
+      [
+        92.04152
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 471 (PDF 23), fig12-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      112.89199,
+      171.42857,
+      238.32753,
+      309.40767,
+      426.48084,
+      510.10453,
+      648.08362,
+      806.96864,
+      953.3101,
+      1120.55749
+    ],
+    "temperature_K": [
+      112.89199,
+      171.42857,
+      238.32753,
+      309.40767,
+      426.48084,
+      510.10453,
+      648.08362,
+      806.96864,
+      953.3101,
+      1120.55749
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      143,
+      430,
+      1200,
+      1049,
+      760,
+      200
+    ],
+    "axis_units": "K"
+  },
+  "comments": "White Sn dashed comparator."
+}

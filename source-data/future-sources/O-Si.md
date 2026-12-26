@@ -7,3 +7,5 @@
 - [ ] [Ågren (1988)](../Agren1988.md) [12]: [Bacon (1977)](https://doi.org/10.2475/ajs.277.2.109); verify silicate compositions and calorimetry, not necessarily pure silica.
 - [ ] [Ågren (1988)](../Agren1988.md) [19]: Pankratz, Bulletin 672 (1982); trace Fig. 5 and fusion entropy, verify reference polymorph.
 - [ ] [Ågren (1988)](../Agren1988.md) [20]: Hetherington, Jack & Kennedy, Phys. Chem. Glasses 5 (1964) 130; check primary viscosity scale and purity.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 93Sax Saxena et al., Thermodynamic data on oxides and silicates (1993), p. 428; trace pressure extrapolation for [corundum](Al-O.md) and [tridymite](O-Si.md).
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Ang [Angell & Sichina](https://doi.org/10.1111/j.1749-6632.1976.tb39693.x), verify silica Cp attribution and glass branch.

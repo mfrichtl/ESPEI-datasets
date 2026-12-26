@@ -1,0 +1,118 @@
+{
+  "disabled": true,
+  "components": [
+    "CU",
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      101.34048,
+      135.12064,
+      191.42091,
+      240.21448,
+      341.55496,
+      450.40214,
+      570.50938,
+      728.15013,
+      949.59786,
+      1167.29223,
+      1392.4933
+    ],
+    "X_CU": [
+      0.5
+    ],
+    "X_SN": [
+      0.5
+    ]
+  },
+  "values": [
+    [
+      [
+        17.45763
+      ],
+      [
+        21.69492
+      ],
+      [
+        27.11864
+      ],
+      [
+        30.84746
+      ],
+      [
+        33.72881
+      ],
+      [
+        32.88136
+      ],
+      [
+        31.52542
+      ],
+      [
+        30.16949
+      ],
+      [
+        29.32203
+      ],
+      [
+        29.32203
+      ],
+      [
+        29.32203
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 480 (PDF 32), fig21-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      101.34048,
+      135.12064,
+      191.42091,
+      240.21448,
+      341.55496,
+      450.40214,
+      570.50938,
+      728.15013,
+      949.59786,
+      1167.29223,
+      1392.4933
+    ],
+    "temperature_K": [
+      101.34048,
+      135.12064,
+      191.42091,
+      240.21448,
+      341.55496,
+      450.40214,
+      570.50938,
+      728.15013,
+      949.59786,
+      1167.29223,
+      1392.4933
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      709,
+      1082,
+      1400,
+      1050,
+      755,
+      50
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Equimolar model, zero gap interaction; unary curves dependent on §§5.3–4."
+}

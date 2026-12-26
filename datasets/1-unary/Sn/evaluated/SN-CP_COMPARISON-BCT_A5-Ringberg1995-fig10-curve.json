@@ -1,0 +1,120 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "BCT_A5"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      102.12766,
+      140.42553,
+      221.2766,
+      323.40426,
+      425.53191,
+      536.17021,
+      646.80851,
+      774.46809,
+      893.61702,
+      1004.25532,
+      1106.38298,
+      1195.74468
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        21.99313
+      ],
+      [
+        24.05498
+      ],
+      [
+        25.60137
+      ],
+      [
+        27.14777
+      ],
+      [
+        29.20962
+      ],
+      [
+        31.09966
+      ],
+      [
+        32.81787
+      ],
+      [
+        34.36426
+      ],
+      [
+        35.05155
+      ],
+      [
+        35.39519
+      ],
+      [
+        35.05155
+      ],
+      [
+        34.53608
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 469 (PDF 21), fig10-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      102.12766,
+      140.42553,
+      221.2766,
+      323.40426,
+      425.53191,
+      536.17021,
+      646.80851,
+      774.46809,
+      893.61702,
+      1004.25532,
+      1106.38298,
+      1195.74468
+    ],
+    "temperature_K": [
+      102.12766,
+      140.42553,
+      221.2766,
+      323.40426,
+      425.53191,
+      536.17021,
+      646.80851,
+      774.46809,
+      893.61702,
+      1004.25532,
+      1106.38298,
+      1195.74468
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      150,
+      432,
+      1200,
+      406,
+      115,
+      50
+    ],
+    "axis_units": "K"
+  },
+  "comments": "91Din below-melting branch continued without SGTE switch."
+}

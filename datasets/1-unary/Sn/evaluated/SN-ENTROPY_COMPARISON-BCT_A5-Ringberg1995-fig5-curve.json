@@ -1,0 +1,109 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "BCT_A5"
+  ],
+  "output": "ENTROPY_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      111.30435,
+      222.6087,
+      329.27536,
+      473.04348,
+      635.36232,
+      844.05797,
+      1071.30435,
+      1210.43478,
+      1391.30435,
+      1488.69565
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        54.89614
+      ],
+      [
+        66.64688
+      ],
+      [
+        74.8368
+      ],
+      [
+        83.02671
+      ],
+      [
+        90.50445
+      ],
+      [
+        97.9822
+      ],
+      [
+        106.88427
+      ],
+      [
+        112.93769
+      ],
+      [
+        121.1276
+      ],
+      [
+        125.04451
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 464 (PDF 16), fig5-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      111.30435,
+      222.6087,
+      329.27536,
+      473.04348,
+      635.36232,
+      844.05797,
+      1071.30435,
+      1210.43478,
+      1391.30435,
+      1488.69565
+    ],
+    "temperature_K": [
+      111.30435,
+      222.6087,
+      329.27536,
+      473.04348,
+      635.36232,
+      844.05797,
+      1071.30435,
+      1210.43478,
+      1391.30435,
+      1488.69565
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      718,
+      1063,
+      1600,
+      1093,
+      756,
+      120,
+      20
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Section 4/Table 1 with SGTE anchors. Omit connectors; outside isentropic joins Cp shared."
+}

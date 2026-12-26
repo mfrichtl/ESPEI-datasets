@@ -1,0 +1,121 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ENTROPY_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      102.02899,
+      125.21739,
+      180.86957,
+      245.7971,
+      357.10145,
+      500.86957,
+      663.18841,
+      853.33333,
+      1057.3913,
+      1187.24638,
+      1395.94203,
+      1488.69565
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        32.81899
+      ],
+      [
+        48.84273
+      ],
+      [
+        66.2908
+      ],
+      [
+        77.32938
+      ],
+      [
+        86.94362
+      ],
+      [
+        95.13353
+      ],
+      [
+        101.54303
+      ],
+      [
+        106.88427
+      ],
+      [
+        111.86944
+      ],
+      [
+        114.36202
+      ],
+      [
+        117.92285
+      ],
+      [
+        118.9911
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 464 (PDF 16), fig5-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      102.02899,
+      125.21739,
+      180.86957,
+      245.7971,
+      357.10145,
+      500.86957,
+      663.18841,
+      853.33333,
+      1057.3913,
+      1187.24638,
+      1395.94203,
+      1488.69565
+    ],
+    "temperature_K": [
+      102.02899,
+      125.21739,
+      180.86957,
+      245.7971,
+      357.10145,
+      500.86957,
+      663.18841,
+      853.33333,
+      1057.3913,
+      1187.24638,
+      1395.94203,
+      1488.69565
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      718,
+      1063,
+      1600,
+      1093,
+      756,
+      120,
+      20
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Section 4/Table 1 with SGTE anchors. Omit connectors; outside isentropic joins Cp shared."
+}

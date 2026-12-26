@@ -821,4 +821,6 @@
 - [ ] [Ågren (1988)](../Agren1988.md) [10], source guide: O’Reilly & Karasz, J. Polym. Sci. C 14 (1966) 49; polymer Cp analogy only.
 - [ ] [Ågren (1988)](../Agren1988.md) [16], source guide: Fowler & Guggenheim, Statistical Thermodynamics (1952); check localization argument.
 - [ ] [Ågren (1988)](../Agren1988.md) [17], source guide: Hirschfelder, Curtiss & Bird, Molecular Theory of Liquids and Gases (1954) p. 274; check communal entropy basis.
-- [ ] [Ågren et al. (1995)](https://doi.org/10.1016/0364-5916(96)00003-X) — Chen & Sundman (2001) p. 633 [1995Ågr], review extrapolation of liquid and amorphous Cp against [Ågren (1988)](../Agren1988.md).
+- [x] [Ågren et al. (1995)](https://doi.org/10.1016/0364-5916(96)00003-X) — [Ringberg Group 2](../Ringberg1995.md): Chen & Sundman p. 633 [1995Ågr], equilibrium theory only; no Fe observations or arrest law. See [Al](Al.md), [Cu](Cu.md), [Sn](Sn.md), [Cu-Sn](Cu-Sn.md).
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Bar Barin, Knacke & Kubaschewski, Thermochemical Tables, Springer, confirm edition before comparison.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 85Cha JANAF third edition (1985), check provenance versus later Fe tables.

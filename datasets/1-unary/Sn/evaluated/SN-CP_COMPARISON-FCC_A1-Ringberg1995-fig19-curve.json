@@ -1,0 +1,115 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/mol/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      295.77465,
+      366.19718,
+      436.61972,
+      492.95775,
+      535.21127,
+      591.5493,
+      661.97183,
+      802.8169,
+      1478.87324,
+      2985.91549,
+      4478.87324
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        27.01074
+      ],
+      [
+        28.34969
+      ],
+      [
+        29.55061
+      ],
+      [
+        30.6273
+      ],
+      [
+        29.55061
+      ],
+      [
+        28.97086
+      ],
+      [
+        28.58436
+      ],
+      [
+        28.46012
+      ],
+      [
+        28.44632
+      ],
+      [
+        28.46012
+      ],
+      [
+        28.46012
+      ]
+    ]
+  ],
+  "reference": "Ågren et al. (1995), p. 478 (PDF 30), fig19-curve",
+  "bibtex": "Ringberg1995Group2",
+  "source": {
+    "doi": "10.1016/0364-5916(96)00003-X",
+    "snapshot_sha256": "8a15dc8f5e38763ed9e03795f5ffdca04ac62f45f55df542b3840f5ebfed61b2",
+    "audit": "source-data/Ringberg1995.md",
+    "raw": "source-data/Ringberg1995.csv",
+    "basis": "mol atoms; equimolar for binary",
+    "axis_values": [
+      295.77465,
+      366.19718,
+      436.61972,
+      492.95775,
+      535.21127,
+      591.5493,
+      661.97183,
+      802.8169,
+      1478.87324,
+      2985.91549,
+      4478.87324
+    ],
+    "temperature_K": [
+      295.77465,
+      366.19718,
+      436.61972,
+      492.95775,
+      535.21127,
+      591.5493,
+      661.97183,
+      802.8169,
+      1478.87324,
+      2985.91549,
+      4478.87324
+    ],
+    "pressure_Pa": null,
+    "indexing": "Nominal P and zero T placeholders where unspecified. Phase indexes comparisons, not stability.",
+    "calibration": [
+      715,
+      1070,
+      5000,
+      439,
+      113,
+      4.5,
+      26.5
+    ],
+    "axis_units": "K"
+  },
+  "comments": "Hypothetical SGTE FCC Sn."
+}

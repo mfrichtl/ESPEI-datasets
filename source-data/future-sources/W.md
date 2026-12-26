@@ -73,3 +73,4 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [389](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=405) — Check SGTE reference conventions and branches against Dinsdale (1991); avoid duplicate evidence.
+- [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — §3.2, identify original polynomial producing spurious near-room-temperature liquid stability; no coefficients cited.
