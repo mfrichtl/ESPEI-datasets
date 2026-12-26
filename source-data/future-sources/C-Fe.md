@@ -492,3 +492,6 @@ for the independent FCC assessment.
 - [ ] [J Van Wonterghem (1988)](https://doi.org/10.1016/0021-9797(88)90457-2) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [38]. Carbonyl powder composition, trace 2.6 wt.% C.
 - [ ] [R Miyatani (2017)](https://doi.org/10.1007/s10751-017-1432-8) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [39]. Thermal decomposition to alpha and cementite; verify linkage to [38].
 - [ ] [N Kazama (1978)](https://doi.org/10.1063/1.324705) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [40]. Sputtered glass film thickness, magnetism and carbon range.
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — §§2,5–7, volume, magnetic and ordering guidance only. See [Fe](Fe.md), [Al-Fe](Al-Fe.md), [Al-Fe-Ti](Al-Fe-Ti.md), [Cr-Fe](Cr-Fe.md), [Fe-Ni](Fe-Ni.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [7] — Watson et al., Z. Metallkd. 92 (2001) 550, carbide model guide.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [8] — Sundman et al., Z. Metallkd. 92 (2001) 526, interstitial ordering analogy.

@@ -1,0 +1,108 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "ISOTHERMAL_BULK_MODULUS",
+  "units": "GPa",
+  "conditions": {
+    "T": [
+      99.737533,
+      120.734908,
+      139.107612,
+      160.104987,
+      181.102362,
+      199.475066,
+      217.847769,
+      238.845144,
+      259.84252,
+      278.215223
+    ],
+    "P": 101325,
+    "X_AL": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        78.346457
+      ],
+      [
+        77.952756
+      ],
+      [
+        77.480315
+      ],
+      [
+        76.929134
+      ],
+      [
+        76.377953
+      ],
+      [
+        75.748031
+      ],
+      [
+        75.11811
+      ],
+      [
+        74.566929
+      ],
+      [
+        73.858268
+      ],
+      [
+        73.385827
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      99.737533,
+      120.734908,
+      139.107612,
+      160.104987,
+      181.102362,
+      199.475066,
+      217.847769,
+      238.845144,
+      259.84252,
+      278.215223
+    ],
+    "temperature_K": [
+      99.737533,
+      120.734908,
+      139.107612,
+      160.104987,
+      181.102362,
+      199.475066,
+      217.847769,
+      238.845144,
+      259.84252,
+      278.215223
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      732,
+      1113,
+      1000,
+      454,
+      73,
+      50,
+      80
+    ],
+    "axis_units": "K"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 31 (PDF 4), fig6-Kroeger",
+  "comments": "Selected secondary markers via [17]; attribution graphical, check original reductions and overlap."
+}

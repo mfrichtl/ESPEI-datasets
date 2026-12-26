@@ -1,0 +1,103 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MELTING_COMPARISON",
+  "units": "K",
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": [
+      0,
+      7460733000,
+      17408377000,
+      25261780000,
+      33507853000,
+      37434555000
+    ],
+    "X_AL": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        932.984293
+      ]
+    ],
+    [
+      [
+        1339.790576
+      ]
+    ],
+    [
+      [
+        1889.528796
+      ]
+    ],
+    [
+      [
+        2318.324607
+      ]
+    ],
+    [
+      [
+        2774.60733
+      ]
+    ],
+    [
+      [
+        2994.502618
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      0.0,
+      7.460733,
+      17.408377,
+      25.26178,
+      33.507853,
+      37.434555
+    ],
+    "temperature_K": [
+      932.984293,
+      1339.790576,
+      1889.528796,
+      2318.324607,
+      2774.60733,
+      2994.502618
+    ],
+    "pressure_Pa": [
+      0,
+      7460733000,
+      17408377000,
+      25261780000,
+      33507853000,
+      37434555000
+    ],
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      144,
+      526,
+      50,
+      455,
+      73,
+      900,
+      3000
+    ],
+    "axis_units": "GPa"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 29 (PDF 2), fig1-Clapeyron",
+  "comments": "FCC/liquid Al. Circles [14], diamonds [15], line uses constant fusion inputs; no pressure corrections to volume."
+}

@@ -12,3 +12,7 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [186](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=202) (revised) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [34] — Hume-Rothery, J. Inst. Metals 35 (1926) 295; electron concentration guide. See [Al-Fe](Al-Fe.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [35] — Hume-Rothery et al., Structure of Metals and Alloys (1969), model guide.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [36] — Mott & Jones, Theory of the Properties of Metals and Alloys (1936), electronic theory.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 37](https://doi.org/10.1098/rspa.1997.0080) — Paxton et al., band structure comparison, no direct Al–Fe transfer. See [Al-Fe](Al-Fe.md).

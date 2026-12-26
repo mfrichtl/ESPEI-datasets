@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LINEAR_EXPANSIVITY",
+  "units": "1e-6/K",
+  "conditions": {
+    "T": [
+      47.120419,
+      68.062827,
+      81.151832,
+      91.623037,
+      149.21466,
+      193.717277,
+      219.895288
+    ],
+    "P": 101325,
+    "X_AL": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        3.028721
+      ],
+      [
+        6.579634
+      ],
+      [
+        9.399478
+      ],
+      [
+        10.02611
+      ],
+      [
+        17.545692
+      ],
+      [
+        20.574413
+      ],
+      [
+        21.201044
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      47.120419,
+      68.062827,
+      81.151832,
+      91.623037,
+      149.21466,
+      193.717277,
+      219.895288
+    ],
+    "temperature_K": [
+      47.120419,
+      68.062827,
+      81.151832,
+      91.623037,
+      149.21466,
+      193.717277,
+      219.895288
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      733,
+      1115,
+      1000,
+      457,
+      74,
+      0,
+      40
+    ],
+    "axis_units": "K"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 29 (PDF 2), fig2-Fraser",
+  "comments": "Selected secondary markers via [17]; attribution graphical, check original reductions and overlap."
+}

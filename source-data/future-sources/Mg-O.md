@@ -23,3 +23,4 @@
 - [ ] K. Wang, R.R. Reeber, Geophys. Res. Lett. 22 (1995) 1297. — Lu pressure [40], Figs. 5–8 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions.
 - [ ] A. Chopelas, R. Boehler, Geophys. Res. Lett. 19 (1992) 1983. — Lu pressure [41], Figs. 5–8 and model discussion. Potential primary evidence; check conditions, reduction and reuse before use.
 - [ ] T.S. Duffy, T.J. Ahrens, Geophys. Res. Lett. 20 (1993) 1103. — Lu pressure [42], Figs. 5–8 and model discussion. Potential primary evidence; check conditions, reduction and reuse before use.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 24](https://doi.org/10.1016/S0364-5916(00)00019-5) — Jacobs & Oonk EOS comparator.

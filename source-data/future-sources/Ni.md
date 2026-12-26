@@ -77,7 +77,7 @@
 
 ## Solid expansion and melting points
 
-- [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Ni linear expansion and Curie-region comparator. Separate the [Au](Au.md), [Al](Al.md), [Cu](Cu.md) and [Fe](Fe.md) measurements, and distinguish reference length from a fitted thermal coefficient.
+- [ ] [Nix–MacNair (1941)](https://doi.org/10.1103/PhysRev.60.597) — [Herlach ref. 16](../Herlach1977-positron-lifetimes-lineshape.md#citation-and-overlap-audit), primary Ni linear expansion and Curie-region comparator. Separate the [Au](Au.md), [Al](Al.md), [Cu](Cu.md) and [Fe](Fe.md) measurements, and distinguish reference length from a fitted thermal coefficient. Verify Nix legend identity in [Hallstedt (2007)](../Hallstedt2007.md), Figs. 2–3.
 
 - [ ] Rudolf Ruer (1906), *Z. anorg. Chem.* **51**, p. 225 — [Ruer–Goerens pp. 163–164](../RuerGoerens1917-iron-carbon.md#citation-and-overlap-audit); primary reference for the adopted 1451 °C Ni point. Verify source purity, actual measurement and scale.
 - [ ] Day–Sosman (1910), *Am. J. Sci.* **29**, p. 93 — same footnote; primary comparison at 1452.3 ± 2.0 °C. Recover the original measurement basis and separate the Co–Ni freezing-point difference discussed by Ruer–Goerens.
@@ -149,7 +149,7 @@
 - [ ] Y.I. Petrov, Sov. Phys.-Sol. Stat. 6 (1965) 1697. — Lu atmospheric [163], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] J. Bandyopadhyay, K.P. Gupta, Cryogenics 17 (1977) 345. — Lu atmospheric [164], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] M. Yousuf, P.C. Sahu, H.K. Jajoo, S. Rajagopalan, K.G. Rajan, J. Phys. F: Met. Phys. 16F (1986) 373. — Lu atmospheric [165], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
-- [ ] T.G. Kollie, Phys. Rev. B 16 (1977) 4872. — Lu atmospheric [166], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] T.G. Kollie, Phys. Rev. B 16 (1977) 4872. — Lu atmospheric [166], Fig. 17. Potential primary evidence; check specimen, units and overlap before use. [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3 overlap, verify peak.
 - [ ] T.A. Faisst, J. Phys.: Condens. Mater 1 (1989) 5805. — Lu atmospheric [167], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] S.K. Chung, D.B. Thiessen, W.-K. Rhim, Rev. Sci. Instrum. 67 (1996) 3175. — Lu atmospheric [168], Fig. 17. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] Y.S. Touloukian, R.K.Kirky, R.E.Taylor, T.Y.R.Lee(Eds.),Thermal Properties of Matter, Thermal Expansion of Metallic Elements and Alloys. TPRC, Data Books, vol. 12, Plenum Press, New York, 1975. — Lu atmospheric [10], Fig. 17. Source guide or evaluated comparison; trace reused inputs.
@@ -195,3 +195,12 @@
 - [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevb.34.1784) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Check FCC DOS, volume and magnetization branches; print year differs. See [Fe](Fe.md), [Co](Co.md).
 - [ ] [Waseda (1974)](https://doi.org/10.1002/pssb.2220620224) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 28: Primary liquid diffraction: verify imposed Fe number density provenance, ratios, thermal state and shared measurements. See [Fe](Fe.md), [Co](Co.md), [Cu](Cu.md), [Ag](Ag.md), [Au](Au.md).
 - [ ] [Leung (1974)](https://doi.org/10.1080/14786437408207253) — [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [12]: verify film preparation, calibrated diffraction and overlap with Fe film series. See [Fe](Fe.md), [Cr](Cr.md), [Mn](Mn.md).
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — Figs. 1–6 and §2, selected disabled mechanical comparisons and held quotations. See [Al](Al.md), [Al-Mg](Al-Mg.md), [Fe-Si](Fe-Si.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [18] — Fernández Guillermet, High Temp. High Press. 19 (1987) 639, pressure derivative of magnetic ordering. See [Fe](Fe.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 21](https://doi.org/10.1007/s11661-006-0211-y) — Wang et al., Ni lattice model and expansion replots. See [Al-Ni](Al-Ni.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, Mukherjee (1998), identify primary expansion source via [21]; separate overlapping markers.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, Tanji (1971), identify primary expansion source via [21]; separate overlapping markers.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, Clark (1968), identify primary expansion source via [21]; separate overlapping markers.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, White (1965), identify primary expansion source via [21]; separate overlapping markers.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, Totskii (1964), identify primary expansion source via [21]; separate overlapping markers.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, Altman (1954), identify primary expansion source via [21]; separate overlapping markers.

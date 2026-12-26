@@ -1,0 +1,88 @@
+{
+  "disabled": true,
+  "components": [
+    "CO",
+    "CR",
+    "RE"
+  ],
+  "phases": [
+    "SIGMA"
+  ],
+  "output": "SIGMA_BOUNDARY",
+  "units": "X_CR",
+  "conditions": {
+    "T": 1273,
+    "P": 101325,
+    "X_RE": [
+      0.006297,
+      0.112121,
+      0.228362,
+      0.366525,
+      0.501231,
+      0.571733
+    ],
+    "X_CR": [
+      0.669697,
+      0.609091,
+      0.548485,
+      0.490909,
+      0.445455,
+      0.424242
+    ],
+    "X_CO": [
+      0.324006,
+      0.278788,
+      0.223153,
+      0.142566,
+      0.053314,
+      0.004025
+    ]
+  },
+  "values": [
+    [
+      [
+        0.669697,
+        0.609091,
+        0.548485,
+        0.490909,
+        0.445455,
+        0.424242
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      0.006297,
+      0.112121,
+      0.228362,
+      0.366525,
+      0.501231,
+      0.571733
+    ],
+    "temperature_K": [
+      1273,
+      1273,
+      1273,
+      1273,
+      1273,
+      1273
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "axis_units": "X_RE",
+    "triangle": [
+      303,
+      92,
+      111,
+      422,
+      495
+    ]
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 33 (PDF 6), fig9-upper",
+  "comments": "Calculated sigma field edge only; no tie-line inference. X_CO by balance."
+}

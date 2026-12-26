@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "MG"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "BOUNDARY_COMPARISON",
+  "units": "K",
+  "conditions": {
+    "T": 0,
+    "P": 100000,
+    "X_MG": [
+      0.0,
+      0.099476,
+      0.193717,
+      0.28534,
+      0.361257,
+      0.424084,
+      0.484293,
+      0.536649,
+      0.594241,
+      0.643979,
+      0.691099,
+      0.73822,
+      0.808901,
+      0.890052,
+      1.0
+    ],
+    "X_AL": [
+      1.0,
+      0.900524,
+      0.806283,
+      0.71466,
+      0.638743,
+      0.575916,
+      0.515707,
+      0.463351,
+      0.405759,
+      0.356021,
+      0.308901,
+      0.26178,
+      0.191099,
+      0.109948,
+      0.0
+    ]
+  },
+  "values": [
+    [
+      [
+        931.937173,
+        885.863874,
+        836.649215,
+        781.151832,
+        724.60733,
+        723.560209,
+        732.984293,
+        736.125654,
+        732.984293,
+        724.60733,
+        709.947644,
+        754.973822,
+        808.376963,
+        860.732984,
+        921.465969
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      0.0,
+      0.099476,
+      0.193717,
+      0.28534,
+      0.361257,
+      0.424084,
+      0.484293,
+      0.536649,
+      0.594241,
+      0.643979,
+      0.691099,
+      0.73822,
+      0.808901,
+      0.890052,
+      1.0
+    ],
+    "temperature_K": [
+      931.937173,
+      885.863874,
+      836.649215,
+      781.151832,
+      724.60733,
+      723.560209,
+      732.984293,
+      736.125654,
+      732.984293,
+      724.60733,
+      709.947644,
+      754.973822,
+      808.376963,
+      860.732984,
+      921.465969
+    ],
+    "pressure_Pa": 100000,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      139,
+      521,
+      1,
+      453,
+      71,
+      600,
+      1000
+    ],
+    "axis_units": "X_MG"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 31 (PDF 4), fig5-ambient",
+  "comments": "Selected calculated boundary segments; no expansion, ideal solids; ideal/nonideal label refers to liquid. Do not connect samples across fields."
+}

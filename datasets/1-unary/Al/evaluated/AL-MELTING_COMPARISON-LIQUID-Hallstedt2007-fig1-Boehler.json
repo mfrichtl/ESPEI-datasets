@@ -1,0 +1,67 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MELTING_COMPARISON",
+  "units": "K",
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": [
+      27748691000,
+      35471204000
+    ],
+    "X_AL": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        2268.848168
+      ]
+    ],
+    [
+      [
+        2554.712042
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      27.748691,
+      35.471204
+    ],
+    "temperature_K": [
+      2268.848168,
+      2554.712042
+    ],
+    "pressure_Pa": [
+      27748691000,
+      35471204000
+    ],
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      144,
+      526,
+      50,
+      455,
+      73,
+      900,
+      3000
+    ],
+    "axis_units": "GPa"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 29 (PDF 2), fig1-Boehler",
+  "comments": "FCC/liquid Al. Circles [14], diamonds [15], line uses constant fusion inputs; no pressure corrections to volume."
+}

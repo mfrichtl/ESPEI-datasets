@@ -1,0 +1,161 @@
+{
+  "disabled": true,
+  "components": [
+    "CO",
+    "CR",
+    "RE"
+  ],
+  "phases": [
+    "SIGMA"
+  ],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "units": "inferred J/mol and J/mol/K",
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_CO": [
+      0.3333333333333333
+    ],
+    "X_CR": [
+      0.3333333333333333
+    ],
+    "X_RE": [
+      0.3333333333333333
+    ]
+  },
+  "values": [
+    [
+      [
+        4000
+      ],
+      [
+        8000
+      ],
+      [
+        16300
+      ],
+      [
+        -2.717
+      ],
+      [
+        -9630
+      ],
+      [
+        -5.25
+      ],
+      [
+        5000
+      ],
+      [
+        3
+      ],
+      [
+        -42600
+      ],
+      [
+        14.96
+      ],
+      [
+        7036
+      ],
+      [
+        -3.38
+      ],
+      [
+        -6667
+      ],
+      [
+        -8333
+      ],
+      [
+        -11000
+      ],
+      [
+        -11000
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      "Co-HCP constant",
+      "Cr-BCC constant",
+      "Re-HCP constant",
+      "Re-HCP T",
+      "L0 Co,Cr constant",
+      "L0 Co,Cr T",
+      "L1 Co,Cr constant",
+      "L1 Co,Cr T",
+      "L0 Cr,Re constant",
+      "L0 Cr,Re T",
+      "L1 Cr,Re constant",
+      "L1 Cr,Re T",
+      "Co:Cr:Cr constant",
+      "Re:Cr:Re constant",
+      "Re:Cr:Co constant",
+      "Co:Cr:Re constant"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "site_ratios": [
+      10,
+      4,
+      16
+    ],
+    "terms": [
+      "Co-HCP",
+      "Cr-BCC",
+      "Re-HCP",
+      "L0 Co,Cr",
+      "L1 Co,Cr",
+      "L0 Cr,Re",
+      "L1 Cr,Re",
+      "Co:Cr:Cr",
+      "Re:Cr:Re",
+      "Re:Cr:Co",
+      "Co:Cr:Re"
+    ],
+    "constituents": [
+      [
+        "Co",
+        "Cr",
+        "Re"
+      ],
+      [
+        "Co",
+        "Cr",
+        "Re"
+      ],
+      [
+        "Co",
+        "Cr",
+        "Re"
+      ]
+    ],
+    "composition": "Equimolar indexing placeholder ONLY; no fixed composition reported."
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 33 (PDF 6), table1",
+  "comments": "Table 1: mole atoms, hypothetical sigma references [27,29]. Tables 2–3: 30-site formula, FCC:BCC:BCC unary sums weighted by ratios; final configuration has only unary sum [28,33]."
+}

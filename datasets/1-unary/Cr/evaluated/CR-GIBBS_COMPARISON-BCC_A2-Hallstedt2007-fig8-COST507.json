@@ -1,0 +1,102 @@
+{
+  "disabled": true,
+  "components": [
+    "CR"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "GIBBS_COMPARISON",
+  "units": "printed kJ/(mol K)",
+  "conditions": {
+    "T": [
+      539.267016,
+      696.335079,
+      892.670157,
+      1089.005236,
+      1416.230366,
+      1743.455497,
+      2070.680628,
+      2397.905759,
+      2790.575916
+    ],
+    "P": 101325,
+    "X_CR": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        -14.659686
+      ],
+      [
+        -21.465969
+      ],
+      [
+        -30.890052
+      ],
+      [
+        -41.884817
+      ],
+      [
+        -62.827225
+      ],
+      [
+        -86.387435
+      ],
+      [
+        -113.089005
+      ],
+      [
+        -142.931937
+      ],
+      [
+        -181.675393
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      539.267016,
+      696.335079,
+      892.670157,
+      1089.005236,
+      1416.230366,
+      1743.455497,
+      2070.680628,
+      2397.905759,
+      2790.575916
+    ],
+    "temperature_K": [
+      539.267016,
+      696.335079,
+      892.670157,
+      1089.005236,
+      1416.230366,
+      1743.455497,
+      2070.680628,
+      2397.905759,
+      2790.575916
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      740,
+      1122,
+      2500,
+      73,
+      455,
+      0,
+      -200
+    ],
+    "axis_units": "K"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 32 (PDF 5), fig8-COST507",
+  "comments": "COST 507 calculation, edition and molar basis unconfirmed. Fig. 8 Gibbs axis has extra per K; assignment from caption near 500 K only for aluminides."
+}

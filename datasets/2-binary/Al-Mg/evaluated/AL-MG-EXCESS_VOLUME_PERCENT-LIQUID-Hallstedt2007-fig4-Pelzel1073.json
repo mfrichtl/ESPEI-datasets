@@ -1,0 +1,71 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "MG"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EXCESS_VOLUME_PERCENT",
+  "units": "%",
+  "conditions": {
+    "T": 1073,
+    "P": 101325,
+    "X_MG": [
+      0.271277,
+      0.401596,
+      0.601064,
+      0.702128
+    ],
+    "X_AL": [
+      0.728723,
+      0.598404,
+      0.398936,
+      0.297872
+    ]
+  },
+  "values": [
+    [
+      [
+        -2.154255,
+        -2.87234,
+        -3.218085,
+        -2.765957
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      0.271277,
+      0.401596,
+      0.601064,
+      0.702128
+    ],
+    "temperature_K": [
+      1073,
+      1073,
+      1073,
+      1073
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      732,
+      1108,
+      1,
+      260,
+      72,
+      0,
+      5
+    ],
+    "axis_units": "X_MG"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 30 (PDF 3), fig4-Pelzel1073",
+  "comments": "Pelzel [22] circles 973 K, diamonds 1073 K; line regular solution. Percent denominator not explicitly defined."
+}

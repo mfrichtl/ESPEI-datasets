@@ -8,3 +8,6 @@
 - [ ] [Senninger et al. (2014)](https://doi.org/10.1016/j.actamat.2014.03.019) — Schneider [37], kinetic model with explicit magnetic-transition dependence in effective interactions. Check shared atomistic inputs and overlap with Martínez [36].
 - [ ] [Levesque et al. (2011)](https://doi.org/10.1103/PhysRevB.84.184205) — Schneider [38], pair-model comparator. Separate input mixing energies and observations from model chemical-order predictions.
 - [ ] [Kakehashi (1987)](https://doi.org/10.1103/physrevb.35.4973) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [23]: Model comparison: verify local environments and temperature range.
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — §§2,5–7, volume, magnetic and ordering guidance only. See [Fe](Fe.md), [Al-Fe](Al-Fe.md), [Al-Fe-Ti](Al-Fe-Ti.md), [C-Fe](C-Fe.md), [Fe-Ni](Fe-Ni.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 3](https://doi.org/10.1016/0364-5916(96)00005-3) — de Fontaine et al., magnetic model comparison. See [Fe](Fe.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [42] — Korzhavyi (2005), private; magnetic moments unavailable.

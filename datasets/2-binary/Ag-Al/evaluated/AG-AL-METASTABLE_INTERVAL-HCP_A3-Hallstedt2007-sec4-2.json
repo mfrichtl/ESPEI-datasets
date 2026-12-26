@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "AG",
+    "AL"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "output": "METASTABLE_INTERVAL",
+  "units": "mole fraction Al",
+  "conditions": {
+    "T": 0,
+    "P": 101325,
+    "X_AL": [
+      0.6,
+      0.9
+    ],
+    "X_AG": [
+      0.4,
+      0.1
+    ]
+  },
+  "values": [
+    [
+      [
+        0.6,
+        0.9
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      "lower",
+      "upper"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only."
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 34 (PDF 7), sec4-2",
+  "comments": "Range of disagreement [38,39], not observed stability limits."
+}

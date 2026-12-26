@@ -8,3 +8,6 @@
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [44](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=60) (Round 1) — Check printed models, references and inherited terms before comparison; no independent observations implied.
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [48](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=64) (revised) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — Figs. 1–6 and §2, selected disabled mechanical comparisons and held quotations. See [Al](Al.md), [Ni](Ni.md), [Fe-Si](Fe-Si.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [20] — Kubaschewski et al., Materials Thermochemistry (1993); trace contraction denominators and primary sources. See [Fe-Si](Fe-Si.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [22] — Pelzel, Z. Metallkd. 32 (1940) 7–9; recover original density and reduction of Fig. 4.

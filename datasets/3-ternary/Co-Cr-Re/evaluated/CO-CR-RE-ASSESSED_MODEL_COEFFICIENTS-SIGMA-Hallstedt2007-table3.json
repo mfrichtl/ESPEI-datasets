@@ -1,0 +1,118 @@
+{
+  "disabled": true,
+  "components": [
+    "CO",
+    "CR",
+    "RE"
+  ],
+  "phases": [
+    "SIGMA"
+  ],
+  "output": "ASSESSED_MODEL_COEFFICIENTS",
+  "units": "inferred J/mol and J/mol/K",
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_CO": [
+      0.3333333333333333
+    ],
+    "X_CR": [
+      0.3333333333333333
+    ],
+    "X_RE": [
+      0.3333333333333333
+    ]
+  },
+  "values": [
+    [
+      [
+        -7466
+      ],
+      [
+        -104.215
+      ],
+      [
+        17077
+      ],
+      [
+        -30.518
+      ],
+      [
+        158000
+      ],
+      [
+        -112
+      ],
+      [
+        -235400
+      ],
+      [
+        32.8
+      ],
+      [
+        100000
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      "Co:Cr:Cr constant",
+      "Co:Cr:Cr T",
+      "Co:Cr:Co constant",
+      "Co:Cr:Co T",
+      "Re:Cr:Cr constant",
+      "Re:Cr:Cr T",
+      "Re:Cr:Re constant",
+      "Re:Cr:Re T",
+      "Re:Cr:Co constant"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "site_ratios": [
+      8,
+      4,
+      18
+    ],
+    "terms": [
+      "Co:Cr:Cr",
+      "Co:Cr:Co",
+      "Re:Cr:Cr",
+      "Re:Cr:Re",
+      "Re:Cr:Co",
+      "Co:Cr:Re"
+    ],
+    "constituents": [
+      [
+        "Co",
+        "Re"
+      ],
+      [
+        "Cr"
+      ],
+      [
+        "Co",
+        "Cr",
+        "Re"
+      ]
+    ],
+    "composition": "Equimolar indexing placeholder ONLY; no fixed composition reported."
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 34 (PDF 7), table3",
+  "comments": "Table 1: mole atoms, hypothetical sigma references [27,29]. Tables 2–3: 30-site formula, FCC:BCC:BCC unary sums weighted by ratios; final configuration has only unary sum [28,33]."
+}

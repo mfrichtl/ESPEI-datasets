@@ -1,0 +1,112 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CR"
+  ],
+  "phases": [
+    "AL8CR5"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/(mol K)",
+  "conditions": {
+    "T": [
+      1191.906005,
+      1394.255875,
+      1622.715405,
+      1857.70235,
+      2033.942559,
+      2177.545692,
+      2301.56658,
+      2458.224543,
+      2686.684073,
+      2986.94517
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.6153846153846154
+    ],
+    "X_CR": [
+      0.38461538461538464
+    ]
+  },
+  "values": [
+    [
+      [
+        33.062827
+      ],
+      [
+        34.528796
+      ],
+      [
+        36.623037
+      ],
+      [
+        39.031414
+      ],
+      [
+        41.125654
+      ],
+      [
+        42.905759
+      ],
+      [
+        41.230366
+      ],
+      [
+        40.078534
+      ],
+      [
+        39.34555
+      ],
+      [
+        38.926702
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      1191.906005,
+      1394.255875,
+      1622.715405,
+      1857.70235,
+      2033.942559,
+      2177.545692,
+      2301.56658,
+      2458.224543,
+      2686.684073,
+      2986.94517
+    ],
+    "temperature_K": [
+      1191.906005,
+      1394.255875,
+      1622.715405,
+      1857.70235,
+      2033.942559,
+      2177.545692,
+      2301.56658,
+      2458.224543,
+      2686.684073,
+      2986.94517
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      130,
+      513,
+      2500,
+      453,
+      71,
+      25,
+      65
+    ],
+    "axis_units": "K"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 32 (PDF 5), fig7-COST507",
+  "comments": "COST 507 calculation, edition and molar basis unconfirmed. Fig. 8 Gibbs axis has extra per K; assignment from caption near 500 K only for aluminides."
+}

@@ -247,3 +247,13 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [34](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=50) — Archived model terms and Table I invariants for comparison only. Seiersten, Li [30]; compare ε/η reaction spacing separately from measurements.
 
 - [ ] [J Barzola-Quiquia (2021)](https://doi.org/10.1016/j.jmmm.2020.167624) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [35]. Primary amorphous Al–Fe magnetism and transport, verify Fe endpoint and composition range. See [Fe](Fe.md).
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — §§2,5–7, volume, magnetic and ordering guidance only. See [Fe](Fe.md), [Al-Fe-Ti](Al-Fe-Ti.md), [C-Fe](C-Fe.md), [Cr-Fe](Cr-Fe.md), [Fe-Ni](Fe-Ni.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 4](https://doi.org/10.1016/S0364-5916(00)00013-4) — Ansara et al., composition and cluster formulation. See [Co-Cr-Re](Co-Cr-Re.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [5] — Burton et al., Z. Metallkd. 92 (2001) 514, ab initio reference guide.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 6](https://doi.org/10.1016/S0364-5916(97)00021-7) — Ansara et al., complex intermetallic CEF guide.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 9](https://doi.org/10.1016/S0364-5916(97)00022-9) — Cacciamani et al., ordering review.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [16] — Turchi et al., quantum mechanical interface review; printed pagination suspect.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [34] — Hume-Rothery, J. Inst. Metals 35 (1926) 295; electron concentration guide. See [Cu-Zn](Cu-Zn.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 37](https://doi.org/10.1098/rspa.1997.0080) — Paxton et al., band structure comparison, no direct Al–Fe transfer. See [Cu-Zn](Cu-Zn.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 40](https://doi.org/10.1016/S0364-5916(02)00007-X) — Kusoffsky et al., FCC symmetry comparison only. See [Al-Fe-Ti](Al-Fe-Ti.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [41] — Dupin & Sundman, TOFA 2004 Vienna; recover BCC neighbor constraints. See [Al-Fe-Ti](Al-Fe-Ti.md).

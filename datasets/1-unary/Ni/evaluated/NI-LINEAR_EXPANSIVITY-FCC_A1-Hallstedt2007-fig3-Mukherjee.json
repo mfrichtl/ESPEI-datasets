@@ -1,0 +1,72 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LINEAR_EXPANSIVITY",
+  "units": "1e-6/K",
+  "conditions": {
+    "T": [
+      231.853786,
+      247.519582,
+      288.250653,
+      310.182768
+    ],
+    "P": 101325,
+    "X_NI": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        12.1875
+      ],
+      [
+        12.395833
+      ],
+      [
+        13.125
+      ],
+      [
+        13.072917
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      231.853786,
+      247.519582,
+      288.250653,
+      310.182768
+    ],
+    "temperature_K": [
+      231.853786,
+      247.519582,
+      288.250653,
+      310.182768
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      135,
+      518,
+      1200,
+      456,
+      72,
+      0,
+      20
+    ],
+    "axis_units": "K"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 30 (PDF 3), fig3-Mukherjee",
+  "comments": "Selected secondary markers via [21]; attribution graphical, check original reductions and overlap."
+}

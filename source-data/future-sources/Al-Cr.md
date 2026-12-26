@@ -10,3 +10,4 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [23](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=39) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — Figs. 7–8, disabled COST 507 comparisons; Gibbs units unresolved. See [Al](Al.md), [Cr](Cr.md).

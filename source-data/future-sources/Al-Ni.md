@@ -18,3 +18,4 @@
 
 - [ ] [K Chattopadhyay (1976)](https://doi.org/10.1016/0022-0248(76)90302-X) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [1]. Vapour-deposit twinning, not heat-pipe eutectic.
 - [ ] Chattopadhyay K, Ramachandrarao P, Lele S, Anantharaman T (1976) ‘Crystal structure of a metastable aluminum-nickel phase obtained by splat cooling’, In: Rapidly Quenched Metals. Massachusetts, USA: MIT Press, 157–161 — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [4]. Splat-cooled metastable phase, verify proceedings and composition.
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 21](https://doi.org/10.1007/s11661-006-0211-y) — Wang et al., Ni lattice model and expansion replots. See [Ni](Ni.md).

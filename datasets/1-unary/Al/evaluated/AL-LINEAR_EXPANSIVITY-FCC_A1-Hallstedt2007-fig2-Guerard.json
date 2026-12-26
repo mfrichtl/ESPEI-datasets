@@ -1,0 +1,132 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LINEAR_EXPANSIVITY",
+  "units": "1e-6/K",
+  "conditions": {
+    "T": [
+      578.534031,
+      609.947644,
+      633.507853,
+      664.921466,
+      685.863874,
+      709.424084,
+      740.837696,
+      767.015707,
+      790.575916,
+      824.60733,
+      853.403141,
+      879.581152,
+      897.905759,
+      910.994764
+    ],
+    "P": 101325,
+    "X_AL": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        28.929504
+      ],
+      [
+        29.660574
+      ],
+      [
+        30.078329
+      ],
+      [
+        30.600522
+      ],
+      [
+        30.913838
+      ],
+      [
+        31.331593
+      ],
+      [
+        32.062663
+      ],
+      [
+        32.584856
+      ],
+      [
+        33.211488
+      ],
+      [
+        34.360313
+      ],
+      [
+        35.613577
+      ],
+      [
+        36.866841
+      ],
+      [
+        37.70235
+      ],
+      [
+        38.746736
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      578.534031,
+      609.947644,
+      633.507853,
+      664.921466,
+      685.863874,
+      709.424084,
+      740.837696,
+      767.015707,
+      790.575916,
+      824.60733,
+      853.403141,
+      879.581152,
+      897.905759,
+      910.994764
+    ],
+    "temperature_K": [
+      578.534031,
+      609.947644,
+      633.507853,
+      664.921466,
+      685.863874,
+      709.424084,
+      740.837696,
+      767.015707,
+      790.575916,
+      824.60733,
+      853.403141,
+      879.581152,
+      897.905759,
+      910.994764
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      733,
+      1115,
+      1000,
+      457,
+      74,
+      0,
+      40
+    ],
+    "axis_units": "K"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 29 (PDF 2), fig2-Guerard",
+  "comments": "Selected secondary markers via [17]; attribution graphical, check original reductions and overlap."
+}

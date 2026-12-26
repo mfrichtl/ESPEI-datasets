@@ -484,10 +484,10 @@
 - [ ] C.Y. Ho, Properties of Selected Ferrous Alloying Elements, Hemisphere Publishing Corporation, New York, Washington, Philadelphia, London, 1989. — Lu atmospheric [12], Fig. 10–11. Source guide or evaluated comparison; trace reused inputs.
 - [x] [Lu et al. pressure assessment](../Lu2005-volume.md#recorded-evidence), Figs. 1–4: tables and selected volume or phase-boundary comparisons archived disabled.
 - [ ] [Remaining pressure evidence](../Lu2005-volume.md#figure-extraction-and-open-portions), Figs. 1–4: Prioritize Basinski–Hume-Rothery–Sutton [112], Ridley–Stuart [116], Watanabe et al. [120], and the pressure Fig. 4 Boehler citation. The dense Curie and low-pressure clusters remain open.
-- [ ] F.D. Murnaghan, Proc. Natl. Acad. Sci. USA 30 (1944) 244. — Lu pressure [1], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions.
+- [ ] F.D. Murnaghan, Proc. Natl. Acad. Sci. USA 30 (1944) 244. — Lu pressure [1], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions. [Hallstedt et al. (2007)](../Hallstedt2007.md) [26] compare pressure derivative.
 - [ ] R. Grover, I.C. Getting, G.C. Kennedy, Phys. Rev. B 7 (1973) 567. — Lu pressure [2], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions.
 - [ ] M.H.G. Jacobs, H.A.J. Oonk, Phys. Chem. Chem. Phys. 2 (2000) 2641. — Lu pressure [3], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions.
-- [ ] M.H.G. Jacobs, H.A.J. Oonk, CALPHAD 24 (2000) 133. — Lu pressure [4], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions.
+- [ ] M.H.G. Jacobs, H.A.J. Oonk, CALPHAD 24 (2000) 133. — Lu pressure [4], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions. [Hallstedt et al. (2007)](../Hallstedt2007.md) [24] EOS predecessor.
 - [ ] M. Abramowitz, I.A. Stegun (Eds.), Handbook of Mathematical Functions with Formulas, Graphs and Mathematical Tables, NBS Applied Mathematics Series, vol. 55, 1970. — Lu pressure [9], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions.
 - [ ] F. Birch, J. Geophys. Res. 57 (1952) 227. — Lu pressure [10], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions.
 - [ ] G. Inden, Proc. CALPHAD V (Dusseldorf) Ch.III (4) (1976) 1. — Lu pressure [11], Figs. 1–4 and model discussion. Source guide or evaluated comparison; trace the original experiment/model conventions. Erroneously shown as Boehler in the lower pressure Fig. 4 legend.
@@ -824,3 +824,9 @@
 - [x] [Ågren et al. (1995)](https://doi.org/10.1016/0364-5916(96)00003-X) — [Ringberg Group 2](../Ringberg1995.md): Chen & Sundman p. 633 [1995Ågr], equilibrium theory only; no Fe observations or arrest law. See [Al](Al.md), [Cu](Cu.md), [Sn](Sn.md), [Cu-Sn](Cu-Sn.md).
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Bar Barin, Knacke & Kubaschewski, Thermochemical Tables, Springer, confirm edition before comparison.
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 85Cha JANAF third edition (1985), check provenance versus later Fe tables.
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — §§2,5–7, volume, magnetic and ordering guidance only. See [Al-Fe](Al-Fe.md), [Al-Fe-Ti](Al-Fe-Ti.md), [C-Fe](C-Fe.md), [Cr-Fe](Cr-Fe.md), [Fe-Ni](Fe-Ni.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 1](https://doi.org/10.1016/0364-5916(96)00002-8) — Chase et al., crystalline Cp extrapolation guide. See [Al](Al.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 3](https://doi.org/10.1016/0364-5916(96)00005-3) — de Fontaine et al., magnetic model comparison. See [Cr-Fe](Cr-Fe.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [Ref. 13](https://doi.org/10.1063/1.3253148) — Cannon, high-pressure transition compilation. See [Al](Al.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [18] — Fernández Guillermet, High Temp. High Press. 19 (1987) 639, pressure derivative of magnetic ordering. See [Ni](Ni.md).
+- [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [25] — Anderson (1995), Equations of State of Solids, p. 21; check modulus derivative convention.

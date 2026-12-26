@@ -41,3 +41,4 @@
 - [ ] [Shafi et al. (1997)](https://doi.org/10.1063/1.365250) — [Long et al. (1998)](../Long1998-Fe.md) [13]; primary amorphous Fe–Ni preparation; verify composition, magnetic and thermal coverage.
 - [ ] [Kakehashi (1983)](https://doi.org/10.1016/0304-8853(83)90341-4) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [20]: Model comparison: verify local environments and temperature range.
 - [ ] [Kakehashi (1988)](https://doi.org/10.1103/physrevb.38.474) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [24]: Model comparison: verify local environments and temperature range.
+- [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — §§2,5–7, volume, magnetic and ordering guidance only. See [Fe](Fe.md), [Al-Fe](Al-Fe.md), [Al-Fe-Ti](Al-Fe-Ti.md), [C-Fe](C-Fe.md), [Cr-Fe](Cr-Fe.md).

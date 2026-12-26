@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LINEAR_EXPANSIVITY",
+  "units": "1e-6/K",
+  "conditions": {
+    "T": [
+      375.979112,
+      429.24282,
+      479.373368,
+      529.503916,
+      579.634465,
+      676.762402,
+      802.088773,
+      830.287206,
+      877.284595,
+      924.281984,
+      977.545692,
+      1027.67624,
+      1074.673629
+    ],
+    "P": 101325,
+    "X_NI": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        13.072917
+      ],
+      [
+        13.489583
+      ],
+      [
+        13.958333
+      ],
+      [
+        14.583333
+      ],
+      [
+        15.416667
+      ],
+      [
+        15.729167
+      ],
+      [
+        16.822917
+      ],
+      [
+        17.1875
+      ],
+      [
+        17.5
+      ],
+      [
+        17.96875
+      ],
+      [
+        18.333333
+      ],
+      [
+        18.854167
+      ],
+      [
+        19.322917
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      375.979112,
+      429.24282,
+      479.373368,
+      529.503916,
+      579.634465,
+      676.762402,
+      802.088773,
+      830.287206,
+      877.284595,
+      924.281984,
+      977.545692,
+      1027.67624,
+      1074.673629
+    ],
+    "temperature_K": [
+      375.979112,
+      429.24282,
+      479.373368,
+      529.503916,
+      579.634465,
+      676.762402,
+      802.088773,
+      830.287206,
+      877.284595,
+      924.281984,
+      977.545692,
+      1027.67624,
+      1074.673629
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      135,
+      518,
+      1200,
+      456,
+      72,
+      0,
+      20
+    ],
+    "axis_units": "K"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 30 (PDF 3), fig3-Tanji",
+  "comments": "Selected secondary markers via [21]; attribution graphical, check original reductions and overlap."
+}

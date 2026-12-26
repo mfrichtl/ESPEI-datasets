@@ -1,0 +1,102 @@
+{
+  "disabled": true,
+  "components": [
+    "AL"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CP_COMPARISON",
+  "units": "J/(mol K)",
+  "conditions": {
+    "T": [
+      500.0,
+      715.4047,
+      832.898172,
+      930.809399,
+      989.556136,
+      1152.741514,
+      1348.563969,
+      1936.031332,
+      2915.143603
+    ],
+    "P": 101325,
+    "X_AL": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        27.094241
+      ],
+      [
+        29.397906
+      ],
+      [
+        31.282723
+      ],
+      [
+        33.795812
+      ],
+      [
+        32.958115
+      ],
+      [
+        32.015707
+      ],
+      [
+        31.806283
+      ],
+      [
+        31.806283
+      ],
+      [
+        31.806283
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      500.0,
+      715.4047,
+      832.898172,
+      930.809399,
+      989.556136,
+      1152.741514,
+      1348.563969,
+      1936.031332,
+      2915.143603
+    ],
+    "temperature_K": [
+      500.0,
+      715.4047,
+      832.898172,
+      930.809399,
+      989.556136,
+      1152.741514,
+      1348.563969,
+      1936.031332,
+      2915.143603
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      130,
+      513,
+      2500,
+      453,
+      71,
+      25,
+      65
+    ],
+    "axis_units": "K"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 32 (PDF 5), fig7-COST507",
+  "comments": "COST 507 calculation, edition and molar basis unconfirmed. Fig. 8 Gibbs axis has extra per K; assignment from caption near 500 K only for aluminides."
+}

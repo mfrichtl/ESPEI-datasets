@@ -1,0 +1,102 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "MG"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "EXCESS_VOLUME_PERCENT",
+  "units": "%",
+  "conditions": {
+    "T": 0,
+    "P": 101325,
+    "X_MG": [
+      0.0,
+      0.06117,
+      0.154255,
+      0.234043,
+      0.316489,
+      0.380319,
+      0.457447,
+      0.529255,
+      0.656915,
+      0.763298,
+      0.827128,
+      0.928191,
+      1.0
+    ],
+    "X_AL": [
+      1.0,
+      0.93883,
+      0.845745,
+      0.765957,
+      0.683511,
+      0.619681,
+      0.542553,
+      0.470745,
+      0.343085,
+      0.236702,
+      0.172872,
+      0.071809,
+      0.0
+    ]
+  },
+  "values": [
+    [
+      [
+        0.0,
+        -0.744681,
+        -1.595745,
+        -2.154255,
+        -2.579787,
+        -2.87234,
+        -3.031915,
+        -2.978723,
+        -2.632979,
+        -2.101064,
+        -1.595745,
+        -0.691489,
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.calphad.2006.02.008",
+    "snapshot_sha256": "8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7",
+    "raw": "source-data/Hallstedt2007.csv",
+    "audit": "source-data/Hallstedt2007.md",
+    "axis_values": [
+      0.0,
+      0.06117,
+      0.154255,
+      0.234043,
+      0.316489,
+      0.380319,
+      0.457447,
+      0.529255,
+      0.656915,
+      0.763298,
+      0.827128,
+      0.928191,
+      1.0
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      732,
+      1108,
+      1,
+      260,
+      72,
+      0,
+      5
+    ],
+    "axis_units": "X_MG"
+  },
+  "bibtex": "Hallstedt2007Ringberg",
+  "reference": "Hallstedt et al. (2007) p. 30 (PDF 3), fig4-regular",
+  "comments": "Pelzel [22] circles 973 K, diamonds 1073 K; line regular solution. Percent denominator not explicitly defined."
+}
