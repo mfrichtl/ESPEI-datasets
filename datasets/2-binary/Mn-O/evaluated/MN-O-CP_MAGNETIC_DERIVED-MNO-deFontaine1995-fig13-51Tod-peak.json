@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "components": [
+    "MN",
+    "O"
+  ],
+  "phases": [
+    "MNO"
+  ],
+  "output": "CP_MAGNETIC_DERIVED",
+  "units": "J/mol/K",
+  "conditions": {
+    "T": [
+      117.8
+    ],
+    "P": 101325,
+    "X_MN": [
+      0.5
+    ],
+    "X_O": [
+      0.5
+    ]
+  },
+  "values": [
+    [
+      [
+        297.457627
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/0364-5916(96)00005-3",
+    "snapshot_sha256": "2b159acb9463993d0f98d37ce5aa2ac2482e76f2b9c74313fd8b25e0cd060146",
+    "raw": "source-data/deFontaine1995.csv",
+    "audit": "source-data/deFontaine1995.md",
+    "axis_values": [
+      1.0
+    ],
+    "temperature_K": [
+      117.8
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      36,
+      148,
+      380,
+      725,
+      489,
+      0,
+      2,
+      0,
+      300
+    ],
+    "axis_units": "T/Tcrit",
+    "Tcrit_K": 117.8,
+    "basis": "mol formula MNO"
+  },
+  "bibtex": "Hallstedt2007RingbergRef3",
+  "reference": "de Fontaine et al. (1995) p. 534 (PDF 36), fig13-51Tod-peak",
+  "comments": "Dependent subtraction; not observed total Cp. Selected markers. T reconstructed from reduced axis only."
+}

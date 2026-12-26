@@ -52,3 +52,6 @@
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Waseda](../Waseda1970-Fe.md) [17], multiple scattering corrections and sample data. See [Cu](Cu.md). Also [Bellissent (1993)](../Bellissent1993-Fe.md) [6].
 
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Fig. 9 atomic susceptibility comparison; underlying data unattributed, trace 20/1200 °C origins. See [Fe](Fe.md).
+- [x] [Ringberg Group 4](../deFontaine1995.md) (1995), λ-transitions — method/source guide only. See [Fe](Fe.md).
+- [ ] [Bendick (1978)](https://doi.org/10.1088/0305-4608/8/12/012) — [Ringberg Group 4](../deFontaine1995.md) [78Ben(a)], §4.1 electronic-background guide only; confirm actual element coverage. [Ringberg Group 4](../deFontaine1995.md) [78Ben(b)] (duplicate DOI uncertain).
+- [ ] [Bendick (1979)](https://doi.org/10.1088/0305-4608/9/11/010) — [Ringberg Group 4](../deFontaine1995.md) [79Ben], §4.1 electronic-background guide only; confirm actual element coverage.

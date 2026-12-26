@@ -1,0 +1,140 @@
+{
+  "disabled": true,
+  "components": [
+    "F",
+    "MN"
+  ],
+  "phases": [
+    "MNF2"
+  ],
+  "output": "CP_MAGNETIC_DERIVED",
+  "units": "J/mol/K",
+  "conditions": {
+    "T": [
+      20.01956,
+      24.8583,
+      29.67523,
+      34.73528,
+      39.86569,
+      44.8623,
+      50.48514,
+      55.70559,
+      61.46582,
+      66.5,
+      76.32218,
+      79.38617,
+      89.33603,
+      98.57388
+    ],
+    "P": 101325,
+    "X_F": [
+      0.6666666666666666
+    ],
+    "X_MN": [
+      0.3333333333333333
+    ]
+  },
+  "values": [
+    [
+      [
+        3.387775
+      ],
+      [
+        4.641589
+      ],
+      [
+        5.651149
+      ],
+      [
+        6.614741
+      ],
+      [
+        7.742637
+      ],
+      [
+        9.062853
+      ],
+      [
+        9.805122
+      ],
+      [
+        11.937766
+      ],
+      [
+        15.724658
+      ],
+      [
+        21.544347
+      ],
+      [
+        4.124626
+      ],
+      [
+        2.894266
+      ],
+      [
+        1.603719
+      ],
+      [
+        0.924298
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/0364-5916(96)00005-3",
+    "snapshot_sha256": "2b159acb9463993d0f98d37ce5aa2ac2482e76f2b9c74313fd8b25e0cd060146",
+    "raw": "source-data/deFontaine1995.csv",
+    "audit": "source-data/deFontaine1995.md",
+    "axis_values": [
+      0.301046,
+      0.373809,
+      0.446244,
+      0.522335,
+      0.599484,
+      0.674621,
+      0.759175,
+      0.837678,
+      0.924298,
+      1.0,
+      1.147702,
+      1.193777,
+      1.343399,
+      1.482314
+    ],
+    "temperature_K": [
+      20.01956,
+      24.8583,
+      29.67523,
+      34.73528,
+      39.86569,
+      44.8623,
+      50.48514,
+      55.70559,
+      61.46582,
+      66.5,
+      76.32218,
+      79.38617,
+      89.33603,
+      98.57388
+    ],
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only.",
+    "calibration": [
+      35,
+      157,
+      391,
+      715,
+      481,
+      -1,
+      1,
+      -2,
+      2
+    ],
+    "axis_units": "T/Tcrit",
+    "Tcrit_K": 66.5,
+    "basis": "mol formula MNF2"
+  },
+  "bibtex": "Hallstedt2007RingbergRef3",
+  "reference": "de Fontaine et al. (1995) p. 533 (PDF 35), fig11-42Sto",
+  "comments": "Dependent subtraction; not observed total Cp. Selected markers. T reconstructed from reduced axis only."
+}

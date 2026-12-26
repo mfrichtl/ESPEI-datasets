@@ -43,3 +43,6 @@
 - [x] [Chase et al. (1995)](../Chase1995.md) — Fig. 2 HCP comparison disabled; BCC fit not shown. See [Fe](Fe.md) and [Group 1 examples](../Chase1995.md).
 - [ ] [Chase et al. (1995)](../Chase1995.md) §2 [2] — JANAF (1985), third edition; check Ti assessed Cp and original source lineage. No explicit attribution in §4.
 - [ ] [Chase et al. (1995)](../Chase1995.md) §2 [3] — Gurvich et al. (1989), fourth edition; check Ti assessed Cp and original source lineage. No explicit attribution in §4.
+- [x] [Ringberg Group 4](../deFontaine1995.md) (1995), λ-transitions — method/source guide only. See [Fe](Fe.md).
+- [ ] [Bendick (1978)](https://doi.org/10.1088/0305-4608/8/12/012) — [Ringberg Group 4](../deFontaine1995.md) [78Ben(a)], §4.1 electronic-background guide only; confirm actual element coverage. [Ringberg Group 4](../deFontaine1995.md) [78Ben(b)] (duplicate DOI uncertain).
+- [ ] [Bendick (1979)](https://doi.org/10.1088/0305-4608/9/11/010) — [Ringberg Group 4](../deFontaine1995.md) [79Ben], §4.1 electronic-background guide only; confirm actual element coverage.

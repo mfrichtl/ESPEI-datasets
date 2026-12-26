@@ -29,7 +29,7 @@
 
 - [ ] [Seydel & Fucke 1977](https://doi.org/10.1515/zna-1977-0913) — [Hixson](../Hixson1990.md) [3], primary pulse resistivity, check expansion; also [Fe](Fe.md), [Ni](Ni.md).
 
-- [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Verify the Co reference lattice, moment and transition conventions separately from [Fe](Fe.md) and [Ni](Ni.md).
+- [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Verify the Co reference lattice, moment and transition conventions separately from [Fe](Fe.md) and [Ni](Ni.md). [Ringberg Group 4](../deFontaine1995.md) [85Chu].
 
 - [ ] [Dixon et al. (1965)](https://doi.org/10.1098/rspa.1965.0125) — [Bigdeli ref. 17](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary low-temperature Co calorimetry. Check phase and separate the nuclear term and weighted reductions from observations; see [Al](Al.md) for the other metals.
 
@@ -55,7 +55,7 @@
 - [ ] Jaeger–Rosenbohm–Zuithoff (1940), *Rec. Trav. Chim.* **59**, 831 — Braun 1964 [6], primary drop calorimetry. Verify purity, sampling near the Curie peak, and which portions of the Fig. 1 reconstruction are model-dependent.
 - [ ] [Li et al. (2018)](https://doi.org/10.1007/s11669-018-0656-x) and *Zusammenstellung von physikalischen Eigenschaften des Kobalts* [Gmelin](https://doi.org/10.1007/978-3-663-20483-1_7) — secondary sources for FCC two-state magnetism and source lineage. Track the 1964/1965 data reuse and the independent validation observables.
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Sample 6 same heat as 1964 calorimetry, Fig. 5 paths. See [Fe](Fe.md).
-- [ ] [Lytton (1964)](https://doi.org/10.1063/1.1702869), [Ballensiefen–Wagner (1964)](https://doi.org/10.1016/0031-8914(64)90178-8), and Keller–Wallace (1962), *Phys. Rev.* **126**, 1275 — Braun [47,35,32], magnetic/elastic and anharmonic model comparisons. Braun Fig. 6b uses Fine–Ellis [40] and Bozorth [41]; recover the phase-specific thermal expansion behind the background.
+- [ ] [Lytton (1964)](https://doi.org/10.1063/1.1702869), [Ballensiefen–Wagner (1964)](https://doi.org/10.1016/0031-8914(64)90178-8), and Keller–Wallace (1962), *Phys. Rev.* **126**, 1275 — Braun [47,35,32], magnetic/elastic and anharmonic model comparisons. Braun Fig. 6b uses Fine–Ellis [40] and Bozorth [41]; recover the phase-specific thermal expansion behind the background. [Ringberg Group 4](../deFontaine1995.md) [64Lyt].
 - [ ] Hultgren et al. (1963), *Selected Values* and Kubaschewski (1962), *Z. Elektrochem.* **66**, 54 — Vollmer [7,8], secondary references for estimated liquid Cp and fusion selections; check source attribution and edition.
 - [ ] [Schaefer (1987)](https://doi.org/10.1002/pssa.2211020104) — Kraftmakher [32], secondary guide to Co angular-correlation enthalpy in Table 9. Recover the original specimen phase, range and trapping analysis; the table is a reprint.
 - [ ] [Ding–Razumovskiy–Asta (2014)](https://doi.org/10.1016/j.actamat.2014.01.025) — [Li ref. 19](../Li2021-magnetic-vacancies.md#citation-and-overlap-audit), primary calculated magnetic effects on diffusion in Co and [Fe](Fe.md#thermal-vacancies). Trace structure, ordering and formation versus migration contributions separately for Co.
@@ -125,3 +125,19 @@
 - [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevlett.57.2211) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Volume-dependent branches; check [53] private DOS lineage. See [Fe](Fe.md), [Ni](Ni.md).
 - [ ] [Moruzzi (1986)](https://doi.org/10.1103/physrevb.34.1784) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [53]: Check FCC DOS, volume and magnetization branches; print year differs. See [Fe](Fe.md), [Ni](Ni.md).
 - [ ] [Waseda (1974)](https://doi.org/10.1002/pssb.2220620224) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 28: Primary liquid diffraction: verify imposed Fe number density provenance, ratios, thermal state and shared measurements. See [Fe](Fe.md), [Ni](Ni.md), [Cu](Cu.md), [Ag](Ag.md), [Au](Au.md).
+- [x] [Ringberg Group 4](../deFontaine1995.md) (1995), λ-transitions — disabled comparisons. See [Fe](Fe.md).
+- [ ] Bozorth, Ferromagnetism (printed 1956) — [Ringberg Group 4](../deFontaine1995.md) [56Boz], magnetic moment, electronic states and stacking faults.
+- [ ] [Bendick (1979)](https://doi.org/10.1088/0305-4608/9/11/010) — [Ringberg Group 4](../deFontaine1995.md) [79Ben], magnetic moment, electronic states and stacking faults.
+- [ ] A.P. Miodownik, unpublished work (in preparation) — [Ringberg Group 4](../deFontaine1995.md) [95Mio], magnetic moment, electronic states and stacking faults.
+- [ ] [Hofman (1956)](https://doi.org/10.1016/0022-3697(56)90010-5) — [Ringberg Group 4](../deFontaine1995.md) [56Hof], check magnetic subtraction and orbital effects; Braun evidence overlaps Figs. 4–6.
+- [ ] Braun (1964), Universität Köln dissertation — [Ringberg Group 4](../deFontaine1995.md) [64Bra], check magnetic subtraction and orbital effects; Braun evidence overlaps Figs. 4–6.
+- [ ] [Braun (1965)](https://doi.org/10.1002/pssb.19650120142) — [Ringberg Group 4](../deFontaine1995.md) [65Bra], check magnetic subtraction and orbital effects; Braun evidence overlaps Figs. 4–6.
+- [ ] [Eriksson (1990)](https://doi.org/10.1103/PhysRevB.42.2707) — [Ringberg Group 4](../deFontaine1995.md) [90Eri(a)], check magnetic subtraction and orbital effects; Braun evidence overlaps Figs. 4–6.
+- [ ] Chin, Hertzman & Sundman, TRITA-MAC 0203 (1987) — [Ringberg Group 4](../deFontaine1995.md) [87Chi], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1988)](https://doi.org/10.1103/PhysRevB.38.1613) — [Ringberg Group 4](../deFontaine1995.md) [88Mor], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.41.6939) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(a)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.42.8361) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(b)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moroni (1990)](https://doi.org/10.1103/PhysRevB.41.9600) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(c)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — [Ringberg Group 4](../deFontaine1995.md) [91Din], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] Asada & Terakura, Computer Aided Innovation of New Materials 1 (1993) 169 — [Ringberg Group 4](../deFontaine1995.md) [93Asa(a)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] T. Asada, private communication to A.P. Miodownik — [Ringberg Group 4](../deFontaine1995.md) [93Asa(b)], Table IV comparison: match structure, order and method; 93Asa(b) private.

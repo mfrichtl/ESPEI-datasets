@@ -5,7 +5,8 @@
 PDF page + 27 = print. Inspected SHA-256
 `8535093c5f71cdbcd7f8094d8e8966c81acf32a7d48ced7cecc27b0ff06e24f7`.
 This is a later workshop report. Its [2] is [Ringberg Group 2](Ringberg1995.md);
-the Einstein/Debye recommendation on p. 29 cites **[1]**, not [2].
+the Einstein/Debye recommendation on p. 29 cites **[1]** ([Group 1](Chase1995.md)),
+not [2]. Reference [3] is [Group 4, λ-transitions](deFontaine1995.md).
 No pure Fe glass density, excitation volume, structural arrest or kinetics.
 
 [CSV](Hallstedt2007.csv) joins by filename and one-based row to 53

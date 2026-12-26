@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CONFIGURATION_FRACTION",
+  "units": "fraction",
+  "conditions": {
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_NI": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        0.4
+      ],
+      [
+        0.6
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/0364-5916(96)00005-3",
+    "snapshot_sha256": "2b159acb9463993d0f98d37ce5aa2ac2482e76f2b9c74313fd8b25e0cd060146",
+    "raw": "source-data/deFontaine1995.csv",
+    "audit": "source-data/deFontaine1995.md",
+    "axis_values": [
+      "3d10",
+      "3d9"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only."
+  },
+  "bibtex": "Hallstedt2007RingbergRef3",
+  "reference": "de Fontaine et al. (1995) p. 507 (PDF 9), 56Hof",
+  "comments": "Van Vleck interpretation of average 3d9.4; spin 0 and 1/2. Not observed populations."
+}

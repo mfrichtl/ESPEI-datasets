@@ -1,0 +1,82 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "MOMENT_COMPARISON",
+  "units": "MU_B",
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_FE": [
+      1
+    ]
+  },
+  "values": [
+    [
+      [
+        2.22
+      ],
+      [
+        2.22
+      ],
+      [
+        2.32
+      ],
+      [
+        1.55
+      ],
+      [
+        2.2
+      ],
+      [
+        1.75
+      ],
+      [
+        2.22
+      ],
+      [
+        2.05
+      ],
+      [
+        1.03
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/0364-5916(96)00005-3",
+    "snapshot_sha256": "2b159acb9463993d0f98d37ce5aa2ac2482e76f2b9c74313fd8b25e0cd060146",
+    "raw": "source-data/deFontaine1995.csv",
+    "audit": "source-data/deFontaine1995.md",
+    "axis_values": [
+      "87Chi FM 2.22 #1",
+      "91Din FM 2.22 #1",
+      "93Asa(a) FM 2.32 #1",
+      "93Asa(a) AF 1.55 #1",
+      "88Mor+90Mor FM 2.2 #1",
+      "88Mor+90Mor AF 1.75 #1",
+      "EXPmagn FM 2.22 #1",
+      "85Chu FM 2.05 #1",
+      "64Lyt FM 1.03 #1"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only."
+  },
+  "bibtex": "Hallstedt2007RingbergRef3",
+  "reference": "de Fontaine et al. (1995) p. 522 (PDF 24), IV",
+  "comments": "Table IV reported beta. Keep source and order separate; slash entries are alternatives, not ratios. See raw matrix in audit. Temperatures not assigned."
+}

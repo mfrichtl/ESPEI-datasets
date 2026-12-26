@@ -42,3 +42,17 @@
 - [ ] [Kakehashi (1983)](https://doi.org/10.1016/0304-8853(83)90341-4) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [20]: Model comparison: verify local environments and temperature range.
 - [ ] [Kakehashi (1988)](https://doi.org/10.1103/physrevb.38.474) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [24]: Model comparison: verify local environments and temperature range.
 - [x] [Hallstedt et al. (2007)](../Hallstedt2007.md) — §§2,5–7, volume, magnetic and ordering guidance only. See [Fe](Fe.md), [Al-Fe](Al-Fe.md), [Al-Fe-Ti](Al-Fe-Ti.md), [C-Fe](C-Fe.md), [Cr-Fe](Cr-Fe.md).
+- [x] [Ringberg Group 4](../deFontaine1995.md) (1995), λ-transitions — method/source guide only. See [Fe](Fe.md).
+- [ ] Weiss, Proc. Phys. Soc. 82 (1963) 281 — [Ringberg Group 4](../deFontaine1995.md) [63Wei], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Weiss (1972)](https://doi.org/10.1080/14786437208221034) — [Ringberg Group 4](../deFontaine1995.md) [72Wei], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] Bendick et al., Z. Metallk. 68 (1977) 103 — [Ringberg Group 4](../deFontaine1995.md) [77Ben], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Miodownik (1977)](https://doi.org/10.1016/0364-5916(77)90014-1) — [Ringberg Group 4](../deFontaine1995.md) [77Mio], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Roy (1977)](https://doi.org/10.1088/0305-4608/7/7/004) — [Ringberg Group 4](../deFontaine1995.md) [77Roy], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Bendick (1978)](https://doi.org/10.1088/0305-4608/8/12/012) — [Ringberg Group 4](../deFontaine1995.md) [78Ben(a)], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15. [Ringberg Group 4](../deFontaine1995.md) [78Ben(b)] (duplicate DOI uncertain).
+- [ ] [Chikazumi (1978)](https://doi.org/10.1143/JPSJ.45.458) — [Ringberg Group 4](../deFontaine1995.md) [78Chi], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] Miodownik, Physics and Application of Invar Alloys (1978) 288 — [Ringberg Group 4](../deFontaine1995.md) [78Mio], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Miodownik (1980)](https://doi.org/10.1016/0364-5916(80)90031-0) — [Ringberg Group 4](../deFontaine1995.md) [80Mio], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Bendick (1982)](https://doi.org/10.1016/0001-6160(82)90117-1) — [Ringberg Group 4](../deFontaine1995.md) [82Ben], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.41.6939) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(a)], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.42.8361) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(b)], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.
+- [ ] [Moroni (1990)](https://doi.org/10.1103/PhysRevB.41.9600) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(c)], γ states, magnetovolume and Invar; check original composition before assigning Fig. 15.

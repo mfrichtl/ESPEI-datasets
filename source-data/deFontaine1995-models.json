@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "bibtex": "Hallstedt2007RingbergRef3",
+  "doi": "10.1016/0364-5916(96)00005-3",
+  "snapshot_sha256": "2b159acb9463993d0f98d37ce5aa2ac2482e76f2b9c74313fd8b25e0cd060146",
+  "audit": "source-data/deFontaine1995.md",
+  "scope": "Unassigned illustrations, not material observations. T and P unspecified.",
+  "table_I_p521_pdf23": {
+    "columns": ["m", "equation_low", "H_minus_div_RTcrit", "S_minus_div_R", "n", "equation_high", "H_plus_div_RTcrit", "S_plus_div_R"],
+    "rows": [
+      [1,2,1.233,2.199,3,2,0.346,0.245],
+      [1,3,1.133,2.093,3,3,0.333,0.232],
+      [2,2,0.778,1.097,4,2,0.235,0.183],
+      [2,3,0.728,1.045,4,3,0.226,0.174],
+      [3,2,0.571,0.729,5,2,0.178,0.147],
+      [3,3,0.538,0.696,5,3,0.170,0.139]
+    ]
+  },
+  "figures_1_3_p523_pdf25": {
+    "K_minus_plus": [0.89486,0.29830],
+    "fig3_m_n": [3,3],
+    "fig3_k_minus_plus": [3,1],
+    "fig3_p_q": [4.25,3.8],
+    "Cp_limits_div_R": [3,1],
+    "p504_pdf6_K_minus_plus": [0.8949,0.2983],
+    "p504_H_minus_plus_div_RTcrit": [0.541,0.334],
+    "p504_S_minus_plus_div_R_eq3": [0.699,0.233],
+    "p504_S_minus_plus_div_R_eq4": [0.696,0.264]
+  },
+  "fig15_p535_pdf37": {
+    "axes": ["electron-atom ratio","energy difference kJ/mol, positive FM ground state, negative AF"],
+    "pixel_x_for_6.5_and_10": [98,700],
+    "pixel_y_for_minus30_and_plus20": [377,40],
+    "selected_pixels_by_symbol": {
+      "filled_triangle": [[270,343],[304,273],[321,245],[304,213],[613,62]],
+      "filled_circle": [[183,240],[356,224],[387,204],[408,115],[423,118]],
+      "filled_square": [[356,200],[442,175],[477,170],[480,157],[493,147],[528,129],[630,95]],
+      "asterisk": [[374,246],[434,116],[443,97],[451,108],[493,84]],
+      "cross": [[356,250],[480,106],[528,79]]
+    }
+  }
+}

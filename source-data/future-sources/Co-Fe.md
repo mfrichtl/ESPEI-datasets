@@ -35,3 +35,6 @@
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [8]: verify multiple scattering correction for the powder cells.
 - [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md).
 - [ ] [Kakehashi (1989)](https://doi.org/10.1103/physrevb.40.9080) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [26]: Model comparison: verify local environments and temperature range.
+- [x] [Ringberg Group 4](../deFontaine1995.md) (1995), λ-transitions — method/source guide only. See [Fe](Fe.md).
+- [ ] Miodownik, Physics and Application of Invar Alloys (1978) 288 — [Ringberg Group 4](../deFontaine1995.md) [78Mio], test §6 two-state interpretation against original alloy scope.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.41.6939) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(a)], test §6 two-state interpretation against original alloy scope.

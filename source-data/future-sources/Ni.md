@@ -42,7 +42,7 @@
 - [ ] [Seydel & Fucke 1977](https://doi.org/10.1515/zna-1977-0913) — Hixson [3], pulse resistivity, also [Fe](Fe.md), [Co](Co.md).
 - [ ] Hixson et al., High Temp. High Press. 17, 267 (1985) — Hixson [8], laser transit method shared with [Fe](Fe.md).
 
-- [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Trace the Ni heat-capacity decomposition and reference state separately from [Fe](Fe.md) and [Co](Co.md).
+- [ ] [Chuang, Schmid & Chang (1985)](https://doi.org/10.1007/BF02816041) — [Fang](../Fang2019-Al-Fe.md) [41], evaluated magnetic thermodynamics. Trace the Ni heat-capacity decomposition and reference state separately from [Fe](Fe.md) and [Co](Co.md). [Ringberg Group 4](../deFontaine1995.md) [85Chu].
 
 - [ ] [Shang et al. (2010)](https://doi.org/10.1016/j.commatsci.2009.12.006) — [Lafaye](../Lafaye2022-Al-Fe-TM.md) [74], calculated Ni thermodynamics from phonons and Debye models. Check magnetic and vibrational treatments separately from [Ni₃Al](Al-Ni.md).
 
@@ -123,14 +123,14 @@
 - [ ] [Lange–Kohlhaas (1960), report 797](https://doi.org/10.1007/978-3-322-98934-5) — Braun [21], primary/secondary high-T calorimetry and data crosswalk. Verify overlap with Krauss–Warncke and coverage of [Cr](Cr.md) and [Fe](Fe.md).
 - [ ] [Shimizu–Takahashi–Katsuki (1963)](https://doi.org/10.1143/jpsj.18.801), [Busey–Giauque (1952)](https://doi.org/10.1021/ja01132a058), and Gupta–Cheng–Beck (1964), *J. Phys. Chem. Solids* **25**, 73 — Braun [44,46,45], model comparator and low-T Cp inputs for the conflicting Ni electronic slopes. Fig. 7 separates model and reprocessed data.
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Sample 7 shared solid Cp, Fig. 6 branches. See [Fe](Fe.md).
-- [ ] [Lytton (1964)](https://doi.org/10.1063/1.1702869), [Hofmann et al. (1956)](https://doi.org/10.1016/0022-3697(56)90010-5), and Keller–Wallace (1962), *Phys. Rev.* **126**, 1275 — Braun [47,29,32], magnetoelastic and background models. Fig. 6c replots *Metals Handbook* [42], Bozorth [41], and Fieldhouse et al. [43]; trace shared dilation observations before using the extrapolation.
+- [ ] [Lytton (1964)](https://doi.org/10.1063/1.1702869), [Hofmann et al. (1956)](https://doi.org/10.1016/0022-3697(56)90010-5), and Keller–Wallace (1962), *Phys. Rev.* **126**, 1275 — Braun [47,29,32], magnetoelastic and background models. Fig. 6c replots *Metals Handbook* [42], Bozorth [41], and Fieldhouse et al. [43]; trace shared dilation observations before using the extrapolation. [Ringberg Group 4](../deFontaine1995.md) [56Hof]. [Ringberg Group 4](../deFontaine1995.md) [64Lyt].
 - [ ] Geoffray–Ferrier–Olette (1963), *C. R. Acad. Sci.* **256**, 139, and Hultgren et al. (1963), *Selected Values* — Vollmer [6,7], primary fusion comparator and secondary liquid enthalpy source guide. Verify raw heat, error limits and independent runs.
 
 - [ ] [Obaied et al. (2022)](../Obaied2022-vacancy-sources.md) — FCC Ni assessment, Figs. 8c and 9a, supplementary Table S2. Distinguish model predictions, derived experimental quantities and atomistic benchmarks.
 - [ ] [Gong et al. (2018)](https://doi.org/10.1103/PhysRevB.97.214106) — Obaied [31] and Li [5], primary calculations and secondary experimental comparison. Check explicit anharmonic terms and overlap with the pooled Li Fig. 5 sources.
 - [ ] [H. P. Scholz, Göttingen dissertation](https://cuvillier.de/en/shop/publications/3412-messungen-der-absoluten-leerstellenkonzentration-in-nickel-und-geordneten-intermetallischen-nickel-legierungen-mit-einem-differentialdilatometer) — Obaied [57] (2002) and Li [98] (2001), original differential dilatometry of Ni and ordered Ni alloys. Verify year, pure-Ni subset and original fraction scale; enthalpy and entropy from the same data should not be counted again.
 - [ ] [Metsue et al. (2014)](https://doi.org/10.1063/1.4867543) — Obaied [55] and Li Fig. 5 [102], calculations and secondary experimental comparison for Ni vacancy entropy. Trace Gibbs-energy reductions and separate experiment and model values.
-- [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated FCC Ni Cp baseline. Trace high-temperature observations separately from the magnetic reference.
+- [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — Obaied [44], evaluated FCC Ni Cp baseline. Trace high-temperature observations separately from the magnetic reference. [Ringberg Group 4](../deFontaine1995.md) [91Din].
 
 ## Lu–Selleby–Sundman volume and pressure sources
 
@@ -204,3 +204,17 @@
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, White (1965), identify primary expansion source via [21]; separate overlapping markers.
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, Totskii (1964), identify primary expansion source via [21]; separate overlapping markers.
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) Fig. 3, Altman (1954), identify primary expansion source via [21]; separate overlapping markers.
+- [x] [Ringberg Group 4](../deFontaine1995.md) (1995), λ-transitions — disabled comparisons. See [Fe](Fe.md).
+- [ ] Van Vleck, Rev. Mod. Phys. 25 (printed 1952) 221 — [Ringberg Group 4](../deFontaine1995.md) [52Vle], electronic configurations or Ni Cp reduction; compare Fig. 6 parents.
+- [ ] Weiss & Tauer, Theory of Alloys Phases (1956) 290 — [Ringberg Group 4](../deFontaine1995.md) [56Wei], electronic configurations or Ni Cp reduction; compare Fig. 6 parents.
+- [ ] [Meschter (1981)](https://doi.org/10.1016/0022-3697(81)90174-8) — [Ringberg Group 4](../deFontaine1995.md) [81Mes], electronic configurations or Ni Cp reduction; compare Fig. 6 parents.
+- [ ] Braun (1964), Universität Köln dissertation — [Ringberg Group 4](../deFontaine1995.md) [64Bra], check magnetic subtraction and orbital effects; Braun evidence overlaps Figs. 4–6.
+- [ ] [Braun (1965)](https://doi.org/10.1002/pssb.19650120142) — [Ringberg Group 4](../deFontaine1995.md) [65Bra], check magnetic subtraction and orbital effects; Braun evidence overlaps Figs. 4–6.
+- [ ] [Eriksson (1990)](https://doi.org/10.1103/PhysRevB.42.2707) — [Ringberg Group 4](../deFontaine1995.md) [90Eri(a)], check magnetic subtraction and orbital effects; Braun evidence overlaps Figs. 4–6.
+- [ ] Chin, Hertzman & Sundman, TRITA-MAC 0203 (1987) — [Ringberg Group 4](../deFontaine1995.md) [87Chi], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1988)](https://doi.org/10.1103/PhysRevB.38.1613) — [Ringberg Group 4](../deFontaine1995.md) [88Mor], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.41.6939) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(a)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.42.8361) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(b)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moroni (1990)](https://doi.org/10.1103/PhysRevB.41.9600) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(c)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] Asada & Terakura, Computer Aided Innovation of New Materials 1 (1993) 169 — [Ringberg Group 4](../deFontaine1995.md) [93Asa(a)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] T. Asada, private communication to A.P. Miodownik — [Ringberg Group 4](../deFontaine1995.md) [93Asa(b)], Table IV comparison: match structure, order and method; 93Asa(b) private.

@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "components": [
+    "F",
+    "NI"
+  ],
+  "phases": [
+    "NIF2"
+  ],
+  "output": "MAGNETIC_TEMPERATURES",
+  "units": "K",
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_F": [
+      0.6666666666666666
+    ],
+    "X_NI": [
+      0.3333333333333333
+    ]
+  },
+  "values": [
+    [
+      [
+        306
+      ],
+      [
+        700
+      ],
+      [
+        73
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/0364-5916(96)00005-3",
+    "snapshot_sha256": "2b159acb9463993d0f98d37ce5aa2ac2482e76f2b9c74313fd8b25e0cd060146",
+    "raw": "source-data/deFontaine1995.csv",
+    "audit": "source-data/deFontaine1995.md",
+    "axis_values": [
+      "theta_R",
+      "theta_X",
+      "TN"
+    ],
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 indexes temperature outputs or unspecified T. P=101325 nominal if pressure_Pa null. No solver. Phase labels for archive only."
+  },
+  "bibtex": "Hallstedt2007RingbergRef3",
+  "reference": "de Fontaine et al. (1995) p. 521 (PDF 23), III",
+  "comments": "56Hof subtraction inputs; nominal NiF2, SnO2 type. Not measured separately here."
+}

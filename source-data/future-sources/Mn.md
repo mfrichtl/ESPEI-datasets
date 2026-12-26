@@ -13,3 +13,16 @@
 - [x] [Kohlhaas (1965)](../Kohlhaas1965.md) — disabled: Figs. 8–9, heating and atomic comparison. See [Fe](Fe.md).
 - [ ] [Nakagawa (1956)](https://doi.org/10.1143/JPSJ.11.855); verify primary reported melting jump against Fig. 8 and [Fe](Fe.md) — [Kohlhaas (1965)](../Kohlhaas1965.md) [20].
 - [ ] [Leung (1974)](https://doi.org/10.1080/14786437408207253) — [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [12]: verify film preparation, calibrated diffraction and overlap with Fe film series. See [Fe](Fe.md), [Cr](Cr.md), [Ni](Ni.md).
+- [x] [Ringberg Group 4](../deFontaine1995.md) (1995), λ-transitions — disabled comparisons. See [Fe](Fe.md).
+- [ ] [Weiss (1958)](https://doi.org/10.1016/0022-3697(58)90203-8) — [Ringberg Group 4](../deFontaine1995.md) [58Wei], allotrope and spin-state evidence.
+- [ ] [Weiss (1979)](https://doi.org/10.1080/13642817908246383) — [Ringberg Group 4](../deFontaine1995.md) [79Wei], allotrope and spin-state evidence.
+- [ ] [Bendick (1978)](https://doi.org/10.1088/0305-4608/8/12/012) — [Ringberg Group 4](../deFontaine1995.md) [78Ben(a)], §4.1 electronic-background guide only; confirm actual element coverage. [Ringberg Group 4](../deFontaine1995.md) [78Ben(b)] (duplicate DOI uncertain).
+- [ ] [Bendick (1979)](https://doi.org/10.1088/0305-4608/9/11/010) — [Ringberg Group 4](../deFontaine1995.md) [79Ben], §4.1 electronic-background guide only; confirm actual element coverage.
+- [ ] Chin, Hertzman & Sundman, TRITA-MAC 0203 (1987) — [Ringberg Group 4](../deFontaine1995.md) [87Chi], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1988)](https://doi.org/10.1103/PhysRevB.38.1613) — [Ringberg Group 4](../deFontaine1995.md) [88Mor], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.41.6939) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(a)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moruzzi (1990)](https://doi.org/10.1103/PhysRevB.42.8361) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(b)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Moroni (1990)](https://doi.org/10.1103/PhysRevB.41.9600) — [Ringberg Group 4](../deFontaine1995.md) [90Mor(c)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] [Dinsdale (1991)](https://doi.org/10.1016/0364-5916(91)90030-N) — [Ringberg Group 4](../deFontaine1995.md) [91Din], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] Asada & Terakura, Computer Aided Innovation of New Materials 1 (1993) 169 — [Ringberg Group 4](../deFontaine1995.md) [93Asa(a)], Table IV comparison: match structure, order and method; 93Asa(b) private.
+- [ ] T. Asada, private communication to A.P. Miodownik — [Ringberg Group 4](../deFontaine1995.md) [93Asa(b)], Table IV comparison: match structure, order and method; 93Asa(b) private.
