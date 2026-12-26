@@ -1,5 +1,11 @@
 # Fe — source checklist
 
+- [x] [Sundman & Aldinger (1995)](../SundmanAldinger1995.md) — six Ringberg remits and unary dependencies; no numerical data. See [Al](Al.md), [Cr](Cr.md), [Ni](Ni.md).
+- [ ] [Ringberg 481–498](https://doi.org/10.1016/0364-5916(96)00004-1) — [preface p. 434](../SundmanAldinger1995.md), confirm group and check stable/metastable Fe estimation; He [22] page/DOI conflict.
+- [ ] [Ringberg 537–553](https://doi.org/10.1016/0364-5916(96)00006-5) — [preface p. 434](../SundmanAldinger1995.md), verify group and applicable transformation or periodic-trend estimates.
+- [ ] [Ringberg 555–571](https://doi.org/10.1016/0364-5916(96)00007-7) — [preface p. 434](../SundmanAldinger1995.md), check for Chang et al. and 0 K lattice stability; He [22] points here but prints 481–498.
+- [ ] Kaufman, early unary compilation — [Sundman & Aldinger p. 434](../SundmanAldinger1995.md), identify edition and trace historical lattice stabilities against Dinsdale (1991).
+
 - [x] [Sugie et al. (2010)](../Sugie2010-Fe.md) — ten liquid Cp circles enabled; tables, transport, optical inputs and comparisons disabled. Check Eq. 15 discrepancies before fitting.
 - [ ] [Yasuda et al. (2004)](https://doi.org/10.1016/j.jcrysgro.2003.08.072) — Sugie [1], verify which melts and motion controls support Fe levitation.
 - [ ] Smithells Metals Reference Book, 8th ed. (2004), 14-12 — Sugie [6], trace melt resistivity and density vs [Si](Si.md).

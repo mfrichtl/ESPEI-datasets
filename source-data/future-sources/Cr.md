@@ -1,5 +1,7 @@
 # Cr — source checklist
 
+- [x] [Sundman & Aldinger (1995)](../SundmanAldinger1995.md) — FCC Cr estimation example only; no numerical data. Follow remaining reports via [Fe](Fe.md).
+
 - [x] [Saitō et al. (1969)](../Saito1969.md) — Fig. 3 liquid Cr levitation VM enabled, retain evaporation caveat.
 - [ ] Honig, RCA Rev., June 1957, 198 — Saitō Table 7 [26], verify Cr vapor inputs alongside [Fe](Fe.md).
 

@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [x] [Sundman & Aldinger (1995)](../SundmanAldinger1995.md) — metastable BCC Ni example only; no numerical data. Follow remaining reports via [Fe](Fe.md).
+
 - [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 4 continuous across melting; no inferred Curie moment.
 
 - [ ] [Seyhan & Egry (1999)](https://doi.org/10.1023/A:1022638400507) — [Wille](../Wille2002-Fe.md) [2], primary Ni surface tension, check [Ni–O](Ni-O.md) effects and [Fe–Ni](Fe-Ni.md).

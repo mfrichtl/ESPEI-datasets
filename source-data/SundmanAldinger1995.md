@@ -1,0 +1,48 @@
+# Ringberg 1995 — introduction and six working groups
+
+[Bo Sundman and Fritz Aldinger, Calphad 19(4), 433–436](https://doi.org/10.1016/0364-5916(96)00001-6),
+`SundmanAldinger1995Ringberg`. Print and Crossref agree; issue December
+1995, copyright 1996. PDF page + 432 = print. Inspected SHA-256
+`637c1c1c73b9c0387b1cd0d84d52aa2562ef6e92068c426df5e1091b0527adc2`.
+Source guide only. No measured or calculated material properties, model
+coefficients or fitting targets to import.
+
+## Scope and evidence
+
+- P. 433: unary includes compound endmembers of specified structure and
+  composition. BCC Fe, BCC Ni, FCC Cr and a hypothetical spinel occupancy
+  illustrate the scope. Changing an elemental description requires
+  reassessing the parameters that depended on it, even when their stored
+  values are unchanged. For Fe, identify affected alloy and compound
+  assessments before adopting a revised unary reference.
+- Pp. 433–435: favor few adjustable parameters, physical contributions,
+  efficient evaluation, composition dependence and sensible extrapolation
+  outside stability. The 0–6000 K interval is a design goal, not verified
+  coverage. Pressure effects on melting were a consideration, not an EOS.
+  Compare interpolation accuracy with behavior in metastable states.
+- Pp. 435–436: participants collaborated across groups. The roster does
+  not establish authorship of individual reports or independent evidence.
+
+## Work programme (p. 434, PDF 2)
+
+| Group | Remit | Primary report reviewed |
+|---|---|---|
+| 1 | Crystalline heat capacity | [Chase et al.](Chase1995.md), 437–447 |
+| 2 | Liquid heat capacity and low-temperature extrapolation | [Ågren et al.](Ringberg1995.md), 449–480 |
+| 3 | Enthalpies at 0 K for stable and metastable states | Pending |
+| 4 | Magnetic and other lambda transitions | [de Fontaine et al.](deFontaine1995.md), 499–536 |
+| 5 | Enthalpies and entropies of transformations | Pending |
+| 6 | Periodic trends in material properties | Pending |
+
+The abstract identifies six subsequent papers. The group list does not
+give publication order. Retrieve [481–498](https://doi.org/10.1016/0364-5916(96)00004-1),
+[537–553](https://doi.org/10.1016/0364-5916(96)00006-5) and
+[555–571](https://doi.org/10.1016/0364-5916(96)00007-7) by **page range**.
+He et al. (2022), ref. 22, names Chang et al. and Group 3 but pairs
+481–498 with the DOI for 555–571. Verify title pages before assigning
+the remaining groups, authors or recommendations.
+
+No formal bibliography. P. 434 mentions Kaufman's early unary work
+without an identifiable edition and the SGTE review `Dinsdale1991`.
+See [Fe](future-sources/Fe.md) for retrieval and [Al](future-sources/Al.md),
+[Cr](future-sources/Cr.md) and [Ni](future-sources/Ni.md) for related uses.
