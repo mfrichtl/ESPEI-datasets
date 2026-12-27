@@ -25,3 +25,5 @@
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for In behind the model comparison; title and pages missing.
 
 - [ ] [Becker](../Becker2014.md) ref. 12 (J. H. Perepezko and J. S. Paik, J. Non-Cryst. Solids 61, 125 (1984).) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [Bi](Bi.md), [Sn](Sn.md).
+
+- [ ] [Benigni 2023](../Benigni2023.md) [12] [Khvan (2022)](https://doi.org/10.1016/j.calphad.2022.102484) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable.

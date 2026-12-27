@@ -34,3 +34,6 @@
 - [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
 
 - [ ] [Benigni](../Benigni2021.md) [N. Stolen [38]](https://doi.org/10.1002/0470092688) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [51] [Wilding (2006)](https://doi.org/10.1039/b517775h) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [Ge](Ge.md), [P](P.md), [Ge-O](Ge-O.md), [O-Si](O-Si.md), [C-H-O-P](C-H-O-P.md).
+- [ ] [Benigni 2023](../Benigni2023.md) [52] [Tanaka (2020)](https://doi.org/10.1063/5.0021045) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [Ge](Ge.md), [P](P.md), [Ge-O](Ge-O.md), [O-Si](O-Si.md), [C-H-O-P](C-H-O-P.md).

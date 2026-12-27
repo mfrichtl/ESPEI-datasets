@@ -1,0 +1,96 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2023Regular",
+  "doi": "10.1016/j.calphad.2023.102627",
+  "sha256": "3ec42082310372d76159744a4b686d2719c33747c6d5d8bc222f6e656914d8a7",
+  "components": [
+    "AU"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_AU": [
+      1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "IDEAL_GAP_COMPARISON",
+  "values": [
+    [
+      [
+        1337.33
+      ],
+      [
+        12552.0
+      ],
+      [
+        9.386
+      ],
+      [
+        14280.62
+      ],
+      [
+        -8.314
+      ],
+      [
+        0.0
+      ],
+      [
+        1.14
+      ],
+      [
+        0.89
+      ],
+      [
+        19700.0
+      ],
+      [
+        -14.917
+      ],
+      [
+        0.0
+      ],
+      [
+        1.57
+      ],
+      [
+        1.59
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "Author p. 11 (PDF 12), table1",
+    "axis": [
+      "Tm K",
+      "fusion H J/mol",
+      "fusion S J/(mol K)",
+      "[3] A J/mol",
+      "[3] B J/(mol K)",
+      "[3] C J/(mol K)",
+      "[3] A/Hfus",
+      "[3] -B/Sfus",
+      "[6] A J/mol",
+      "[6] B J/(mol K)",
+      "[6] C J/(mol K)",
+      "[6] A/Hfus",
+      "[6] -B/Sfus"
+    ],
+    "note": "Secondary SGTE [41] fusion and published ideal A+B*T+C*T*ln(T/K) gaps, mol atoms. [4,8] starred. Ratios dependent. T=0 placeholder, nominal ambient P. See Benigni2023.md for primary overlap."
+  }
+}

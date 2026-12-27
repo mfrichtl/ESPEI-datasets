@@ -19,3 +19,5 @@
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Bi behind the model comparison; title and pages missing.
 
 - [ ] [Becker](../Becker2014.md) ref. 12 (J. H. Perepezko and J. S. Paik, J. Non-Cryst. Solids 61, 125 (1984).) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [In](In.md), [Sn](Sn.md).
+
+- [ ] [Benigni 2023](../Benigni2023.md) [98] [Emuna (2018)](https://doi.org/10.1063/1.5001916) — Primary comparison: check reversibility and pressure calibration of reported liquid transition.

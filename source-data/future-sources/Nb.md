@@ -49,3 +49,5 @@
 - [ ] [Saunders (1988)](https://doi.org/10.1016/0364-5916(88)90038-7) — [Chang et al. (1995)](../Chang1995.md) [4], verify assessed signs and reference temperatures; compare Fig. 1.
 - [ ] [Craievich (1994)](https://doi.org/10.1103/PhysRevLett.72.3076) — [Chang et al. (1995)](../Chang1995.md) [1], check Bain calculations, magnetic order and fixed volumes before comparison.
 - [ ] R. E. Watson (unpublished) — [Chang et al. (1995)](../Chang1995.md) [5], unpublished structural calculations; seek published counterpart.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [14] [Alvares (2020)](https://doi.org/10.1016/j.calphad.2019.101692) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable. See [B-Fe-Nb](B-Fe-Nb.md).

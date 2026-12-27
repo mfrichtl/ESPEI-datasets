@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2023Regular",
+  "doi": "10.1016/j.calphad.2023.102627",
+  "sha256": "3ec42082310372d76159744a4b686d2719c33747c6d5d8bc222f6e656914d8a7",
+  "components": [
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_H": [
+      0.6666666666666666
+    ],
+    "X_O": [
+      0.3333333333333333
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "REGULAR_GAP",
+  "values": [
+    [
+      [
+        1940
+      ],
+      [
+        -4.5e-06
+      ],
+      [
+        8.14817336564
+      ],
+      [
+        3610
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "Author p. 24 (PDF 25), table2",
+    "axis": [
+      "E J/mol",
+      "V m3/mol",
+      "S J/(mol K)",
+      "w J/mol"
+    ],
+    "note": "Secondary [61], mol H2O. R=8.314462618; printed factors in Benigni2023.md. T,P placeholders."
+  }
+}

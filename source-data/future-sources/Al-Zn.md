@@ -11,3 +11,5 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [109](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=125) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [4] [Dinsdale (2020)](https://doi.org/10.1016/j.calphad.2019.101723) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable. See [Al](Al.md), [Zn](Zn.md).

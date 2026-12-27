@@ -339,3 +339,5 @@ determinations remain priorities.
 
 - [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
 - [ ] [Becker](../Becker2014.md) [ref. 9](https://doi.org/10.1088/0965-0393/18/7/074001) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [4] [Dinsdale (2020)](https://doi.org/10.1016/j.calphad.2019.101723) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable. See [Zn](Zn.md), [Al-Zn](Al-Zn.md).

@@ -57,3 +57,7 @@
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [373](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=389) — Archived assessed functions for comparison only. No C–Fe binary chapter.
 
 - [ ] [Benigni](../Benigni2021.md) [S. Bigdeli [28]](https://doi.org/10.1007/s11669-018-0679-3) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [20] [He (2022)](https://doi.org/10.1016/j.calphad.2022.102449) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable. See [W](W.md), [C-W](C-W.md).
+- [ ] [Benigni 2023](../Benigni2023.md) [96] [Bundy (1996)](https://doi.org/10.1016/0008-6223(96)00170-4) — Phase comparison: verify melting maxima, crystal assignments and calculated vs experimental limits.
+- [ ] [Benigni 2023](../Benigni2023.md) [97] [Correa (2006)](https://doi.org/10.1073/pnas.0510489103) — Phase comparison: verify melting maxima, crystal assignments and calculated vs experimental limits.

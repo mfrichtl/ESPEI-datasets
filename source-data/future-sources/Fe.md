@@ -905,7 +905,7 @@
 - [ ] [Becker](../Becker2014.md) [ref. 67](https://doi.org/10.1016/0001-6160(80)90031-0) — Method comparison only. Taub and Spaepen: check relaxation and transport assumptions; verify alloy before transfer.
 - [ ] [Becker](../Becker2014.md) [ref. 62](https://doi.org/10.1361/105497100770340372) — Undercooled Fe–B: separate observations from modeled pure-Fe limits and check unary kinks. See [B-Fe](B-Fe.md).
 - [x] [Benigni (2021)](../Benigni2021.md) — B₂O₃ kinetics checked; resolve path derivative before Fe use. See [B–O](B-O.md).
-- [ ] [Benigni (2023)](https://doi.org/10.1016/j.calphad.2023.102627) — follow-up to [Becker](../Becker2014.md), regular two-state and pressure comparison; check stability.
+- [x] [Benigni (2023)](../Benigni2023.md) — disabled gap comparisons and pressure checks. See [Te](Te.md) and [H–O](H-O.md).
 
 - [ ] [Benigni](../Benigni2021.md) [R.O. Davies [2]](https://doi.org/10.1098/rspa.1953.0044) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
 - [ ] [Benigni](../Benigni2021.md) [V. Halpern [18]](https://doi.org/10.1063/1.1370961) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
@@ -923,3 +923,10 @@
 - [ ] [Benigni](../Benigni2021.md) [M.A. Debolt [80]](https://doi.org/10.1111/j.1151-2916.1976.tb09377.x) — Relaxation law comparison only for Fe; check original rate, history and time convention in Table 5. See [B-O](B-O.md).
 - [ ] [Benigni](../Benigni2021.md) [P.K. Gupta [106]](https://doi.org/10.1063/1.432870) — Pressure extension: verify response definitions and the single-variable test; do not transfer the oxide ratio. See [B-O](B-O.md).
 - [ ] [Garden & Guillou, Thermodynamics of Glasses](https://doi.org/10.1002/9781118801017.ch3.2) — follow-up to [Benigni](../Benigni2021.md), check Eq. 13 state-enthalpy derivative against Benigni Eqs. 24–26.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [37] [Austen Angell (2000)](https://doi.org/10.1007/s11663-000-0095-y) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
+- [ ] [Benigni 2023](../Benigni2023.md) [55] [Zhang (2010)](https://doi.org/10.1063/1.3457670) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
+- [ ] [Benigni 2023](../Benigni2023.md) [69] [Moynihan (2000)](https://doi.org/10.1016/S0022-3093(00)00198-8) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
+- [ ] [Benigni 2023](../Benigni2023.md) [71] [Matyushov (2007)](https://doi.org/10.1063/1.2538712) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
+- [ ] [Benigni 2023](../Benigni2023.md) [72] [Klein (2016)](https://doi.org/10.1016/j.jnoncrysol.2016.06.006) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
+- [ ] [Benigni 2023](../Benigni2023.md) [101] [Anisimov (2018)](https://doi.org/10.1103/PhysRevX.8.011004) — Model comparison: check consistency of background EOS and fluid branches before combining with pressure-dependent gaps.

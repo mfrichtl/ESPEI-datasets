@@ -6,3 +6,5 @@
 - [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
 - [ ] [Becker](../Becker2014.md) [ref. 13](https://doi.org/10.1016/0021-9614(74)90162-1) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments.
 - [ ] [Becker](../Becker2014.md) [ref. 14](https://doi.org/10.1016/S0021-9614(73)80099-0) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [79] [Klement (1966)](https://doi.org/10.1016/0022-3697(66)90178-8) — Primary melting and freezing: verify branches, calibration and Fig. 10 replot. See [Te](Te.md).

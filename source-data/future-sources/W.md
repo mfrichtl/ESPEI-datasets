@@ -84,3 +84,6 @@
 - [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify W solid enthalpy datum and fusion compilation; Fig. 6 is secondary.
 
 - [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [18] [He (2022)](https://doi.org/10.1016/j.matchemphys.2021.125445) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable.
+- [ ] [Benigni 2023](../Benigni2023.md) [20] [He (2022)](https://doi.org/10.1016/j.calphad.2022.102449) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable. See [C](C.md), [C-W](C-W.md).

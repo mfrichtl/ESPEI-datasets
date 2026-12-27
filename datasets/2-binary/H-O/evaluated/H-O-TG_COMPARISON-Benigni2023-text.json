@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2023Regular",
+  "doi": "10.1016/j.calphad.2023.102627",
+  "sha256": "3ec42082310372d76159744a4b686d2719c33747c6d5d8bc222f6e656914d8a7",
+  "components": [
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_H": [
+      0.6666666666666666
+    ],
+    "X_O": [
+      0.3333333333333333
+    ]
+  },
+  "phases": [
+    "AMORPHOUS"
+  ],
+  "output": "TG_COMPARISON",
+  "values": [
+    [
+      [
+        136
+      ],
+      [
+        165
+      ],
+      [
+        5
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "Author p. 26 (PDF 27), text",
+    "axis": [
+      "traditional [91,92] K",
+      "alternative [93\u201395] K",
+      "alternative \u00b1 K"
+    ],
+    "note": "Competing literature interpretations, protocol unresolved. T placeholder; nominal P."
+  }
+}

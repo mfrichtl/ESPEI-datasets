@@ -85,3 +85,5 @@
 - [ ] [Becker](../Becker2014.md) ref. 65 (G.Pottlacher,HighTemperatureThermophysicalProperties of 22 Pure Metals (Edition Keiper, Graz, 2010).) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni. See [Ni](Ni.md).
 - [ ] [Becker](../Becker2014.md) ref. 92 (C. J. Smithell, in: Smithells Metals Reference Book, edited by E. A Brandes and G. Brook (Butterworths, London, 1992), pp. 8-41 to 8-54.) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni. See [Ni](Ni.md).
 - [ ] [Becker](../Becker2014.md) ref. 93 (T.IidaandR.I.L.Guthrie,ThePhysicalPropertiesofLiquid Metals (Clarendon, Oxford, 1993), pp. 91, 201, 213.) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni. See [Ni](Ni.md).
+
+- [ ] [Benigni 2023](../Benigni2023.md) [6] [Khvan (2020)](https://doi.org/10.1016/j.calphad.2019.101724) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable.

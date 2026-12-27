@@ -11,3 +11,7 @@
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Ang [Angell & Sichina](https://doi.org/10.1111/j.1749-6632.1976.tb39693.x), verify silica Cp attribution and glass branch.
 
 - [ ] [Benigni](../Benigni2021.md) [J.A. Golczewski [37]](https://doi.org/10.1016/S0364-5916(98)00038-8) — Model comparison: check amorphous reference construction and excess terms. See [Al-O](Al-O.md), [Ca-O](Ca-O.md), [Mg-O](Mg-O.md), [Ca-O-Si](Ca-O-Si.md), [Ca-Mg-O-Si](Ca-Mg-O-Si.md), [Al-Ca-O-Si](Al-Ca-O-Si.md).
+
+- [ ] [Benigni 2023](../Benigni2023.md) [23] [Bajenova (2020)](https://doi.org/10.1016/j.calphad.2019.101716) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable.
+- [ ] [Benigni 2023](../Benigni2023.md) [51] [Wilding (2006)](https://doi.org/10.1039/b517775h) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [Ge](Ge.md), [P](P.md), [Si](Si.md), [Ge-O](Ge-O.md), [C-H-O-P](C-H-O-P.md).
+- [ ] [Benigni 2023](../Benigni2023.md) [52] [Tanaka (2020)](https://doi.org/10.1063/5.0021045) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [Ge](Ge.md), [P](P.md), [Si](Si.md), [Ge-O](Ge-O.md), [C-H-O-P](C-H-O-P.md).

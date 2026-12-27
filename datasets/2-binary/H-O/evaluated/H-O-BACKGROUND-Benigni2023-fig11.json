@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2023Regular",
+  "doi": "10.1016/j.calphad.2023.102627",
+  "sha256": "3ec42082310372d76159744a4b686d2719c33747c6d5d8bc222f6e656914d8a7",
+  "components": [
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_H": [
+      0.6666666666666666
+    ],
+    "X_O": [
+      0.3333333333333333
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "BACKGROUND",
+  "values": [
+    [
+      [
+        75.25
+      ],
+      [
+        0.0003
+      ],
+      [
+        8e-05
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "Author p. 25 (PDF 26), fig11",
+    "axis": [
+      "Cp J/(mol H2O K)",
+      "volumetric alpha /K",
+      "kappa /MPa"
+    ],
+    "note": "Figs 11a\u2013c pp.25\u201326; assumed constant, T placeholder; nominal atmosphere."
+  }
+}

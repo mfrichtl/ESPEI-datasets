@@ -10,3 +10,6 @@
 
 - [x] [Burton et al. (1995)](../Burton1995.md) Fig. 6, Ge — disabled fusion comparison; see [Fe](Fe.md) for class trends.
 - [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Ge solid enthalpy datum and fusion compilation; Fig. 6 is secondary.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [51] [Wilding (2006)](https://doi.org/10.1039/b517775h) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [P](P.md), [Si](Si.md), [Ge-O](Ge-O.md), [O-Si](O-Si.md), [C-H-O-P](C-H-O-P.md).
+- [ ] [Benigni 2023](../Benigni2023.md) [52] [Tanaka (2020)](https://doi.org/10.1063/5.0021045) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [P](P.md), [Si](Si.md), [Ge-O](Ge-O.md), [O-Si](O-Si.md), [C-H-O-P](C-H-O-P.md).

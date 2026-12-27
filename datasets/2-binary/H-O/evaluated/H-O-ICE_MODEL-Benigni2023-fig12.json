@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2023Regular",
+  "doi": "10.1016/j.calphad.2023.102627",
+  "sha256": "3ec42082310372d76159744a4b686d2719c33747c6d5d8bc222f6e656914d8a7",
+  "components": [
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      135,
+      135,
+      135,
+      135
+    ],
+    "P": 101325,
+    "X_H": [
+      0.6666666666666666
+    ],
+    "X_O": [
+      0.3333333333333333
+    ]
+  },
+  "phases": [
+    "AMORPHOUS"
+  ],
+  "output": "ICE_MODEL",
+  "values": [
+    [
+      [
+        1.09
+      ],
+      [
+        8e-05
+      ],
+      [
+        0.32
+      ],
+      [
+        0.05
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "Author p. 27 (PDF 28), fig12",
+    "axis": [
+      "V0 cm3/g",
+      "kappa /MPa",
+      "compression GPa",
+      "decompression GPa"
+    ],
+    "note": "Eq.95 and Figs 12\u201313 [90], 135 \u00b15 K. Approximate atmospheric volume, assumed kappa reused from Fig.11, approximate jumps; nominal P for V0."
+  }
+}

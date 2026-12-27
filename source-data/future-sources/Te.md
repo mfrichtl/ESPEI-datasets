@@ -14,3 +14,9 @@
 
 - [x] [Burton et al. (1995)](../Burton1995.md) Fig. 6, Te — disabled fusion comparison; see [Fe](Fe.md) for class trends.
 - [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Te solid enthalpy datum and fusion compilation; Fig. 6 is secondary.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [56] [Rapoport (1967)](https://doi.org/10.1063/1.1841150) — Model comparison: verify pressure units, structural assignment and Hall/conductivity calibration before using Table 2. See [Cs](Cs.md).
+- [ ] [Benigni 2023](../Benigni2023.md) [57] [Rapoport (1968)](https://doi.org/10.1063/1.1668858) — Model comparison: verify pressure units, structural assignment and Hall/conductivity calibration before using Table 2. See [Cs](Cs.md).
+- [ ] [Benigni 2023](../Benigni2023.md) [78] S.M. Stishov, N.A. Tikhomirova, Phase diagram of tellurium, Sov. J. Exp. Theor. Phys. Lett. 22 (1966) 429–430. — Primary phase boundaries: separate low-pressure melting from higher-pressure liquid transitions; check Fig. 10 coverage.
+- [ ] [Benigni 2023](../Benigni2023.md) [80] [Brazhkin (1992)](https://doi.org/10.1088/0953-8984/4/6/006) — Primary phase boundaries: separate low-pressure melting from higher-pressure liquid transitions; check Fig. 10 coverage.
+- [ ] [Benigni 2023](../Benigni2023.md) [79] [Klement (1966)](https://doi.org/10.1016/0022-3697(66)90178-8) — Primary melting and freezing: verify branches, calibration and Fig. 10 replot. See [Se](Se.md).

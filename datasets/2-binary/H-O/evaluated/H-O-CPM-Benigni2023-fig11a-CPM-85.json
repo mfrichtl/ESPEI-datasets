@@ -1,0 +1,75 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2023Regular",
+  "doi": "10.1016/j.calphad.2023.102627",
+  "sha256": "3ec42082310372d76159744a4b686d2719c33747c6d5d8bc222f6e656914d8a7",
+  "components": [
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      290.17892644,
+      296.14314115,
+      303.77733598
+    ],
+    "P": 101325,
+    "X_H": [
+      0.6666666666666666
+    ],
+    "X_O": [
+      0.3333333333333333
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "CPM",
+  "values": [
+    [
+      [
+        75.2556818182
+      ],
+      [
+        75.2556818182
+      ],
+      [
+        75.2556818182
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "Author p. 25 (PDF 26), fig11a-CPM-85",
+    "axis": [
+      290.17892644,
+      296.14314115,
+      303.77733598
+    ],
+    "note": "Replotted selections [85], J/(mol H2O K). See Benigni2023.md. Nominal atmospheric P; T from axis.",
+    "pixels": [
+      [
+        720,
+        1094
+      ],
+      [
+        745,
+        1094
+      ],
+      [
+        777,
+        1094
+      ]
+    ],
+    "calibration": [
+      342,
+      1131,
+      845,
+      779,
+      200,
+      70,
+      320,
+      120
+    ],
+    "axis_unit": "K"
+  }
+}

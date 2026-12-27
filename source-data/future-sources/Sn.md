@@ -51,3 +51,5 @@
 - [ ] [Becker](../Becker2014.md) ref. 12 (J. H. Perepezko and J. S. Paik, J. Non-Cryst. Solids 61, 125 (1984).) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [Bi](Bi.md), [In](In.md).
 
 - [ ] [Benigni](../Benigni2021.md) [A.V. Khvan [29]](https://doi.org/10.1016/j.calphad.2019.02.003) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.
+
+- [ ] [Benigni 2023](../Benigni2023.md) [17] [Deffrennes (2022)](https://doi.org/10.1016/j.jallcom.2022.165675) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable.
