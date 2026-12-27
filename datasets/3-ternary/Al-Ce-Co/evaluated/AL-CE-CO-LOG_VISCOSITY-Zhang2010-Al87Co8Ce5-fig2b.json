@@ -1,0 +1,171 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CE",
+    "CO"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.87
+    ],
+    "X_CE": [
+      0.05
+    ],
+    "X_CO": [
+      0.08
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOG_VISCOSITY",
+  "values": [
+    [
+      [
+        -2.635838
+      ],
+      [
+        -2.635838
+      ],
+      [
+        -2.601156
+      ],
+      [
+        -2.601156
+      ],
+      [
+        -2.566474
+      ],
+      [
+        -2.566474
+      ],
+      [
+        -2.566474
+      ],
+      [
+        8.809249
+      ],
+      [
+        9.017341
+      ],
+      [
+        9.225434
+      ],
+      [
+        9.398844
+      ],
+      [
+        9.641618
+      ],
+      [
+        9.884393
+      ]
+    ]
+  ],
+  "source": {
+    "material": "Al87Co8Ce5",
+    "locator": "014508-3 (PDF 4), fig2b",
+    "axis": [
+      0.3878694,
+      0.3990669,
+      0.4102644,
+      0.4233281,
+      0.4382582,
+      0.4550544,
+      0.4718507,
+      0.9160187,
+      0.9244168,
+      0.9300156,
+      0.9356143,
+      0.9421462,
+      0.9486781
+    ],
+    "note": "Selected marker clusters: first 7 oscillating-vessel high-T, then DSC-derived near Tg. Overlaps omitted; samples of bands, not raw replicates. Same evidence as viscosity fits.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies.",
+    "pixels": [
+      [
+        176,
+        924
+      ],
+      [
+        188,
+        924
+      ],
+      [
+        200,
+        923
+      ],
+      [
+        214,
+        923
+      ],
+      [
+        230,
+        922
+      ],
+      [
+        248,
+        922
+      ],
+      [
+        266,
+        922
+      ],
+      [
+        742,
+        594
+      ],
+      [
+        751,
+        588
+      ],
+      [
+        757,
+        582
+      ],
+      [
+        763,
+        577
+      ],
+      [
+        770,
+        570
+      ],
+      [
+        777,
+        563
+      ]
+    ],
+    "calibration": [
+      189,
+      832,
+      848,
+      502,
+      0.4,
+      1,
+      0,
+      12
+    ],
+    "units": "Tg/T vs log10 eta (Pa s)"
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

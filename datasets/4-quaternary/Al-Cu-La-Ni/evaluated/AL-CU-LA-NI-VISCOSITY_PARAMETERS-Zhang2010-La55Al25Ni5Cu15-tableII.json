@@ -1,0 +1,70 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CU",
+    "LA",
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.25
+    ],
+    "X_CU": [
+      0.15
+    ],
+    "X_LA": [
+      0.55
+    ],
+    "X_NI": [
+      0.05
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VISCOSITY_PARAMETERS",
+  "values": [
+    [
+      [
+        -3.11
+      ],
+      [
+        1806.0
+      ],
+      [
+        10829.0
+      ],
+      [
+        0.00054
+      ],
+      [
+        600.0
+      ]
+    ]
+  ],
+  "source": {
+    "material": "La55Al25Ni5Cu15",
+    "locator": "014508-5 (PDF 6), tableII",
+    "axis": [
+      "log10 eta_inf (Pa s)",
+      "W1 K^-1",
+      "C1 K",
+      "W2 K^-1",
+      "C2 K"
+    ],
+    "note": "Row 9. Eq. 7 joint regression on same evidence as Table I. Units inferred dimensionally.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies."
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

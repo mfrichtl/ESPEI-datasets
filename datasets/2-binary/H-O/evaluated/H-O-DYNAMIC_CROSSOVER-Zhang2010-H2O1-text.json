@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_H": [
+      0.6666666666666666
+    ],
+    "X_O": [
+      0.3333333333333333
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DYNAMIC_CROSSOVER",
+  "values": [
+    [
+      [
+        225
+      ],
+      [
+        230
+      ]
+    ]
+  ],
+  "source": {
+    "material": "H2O1",
+    "locator": "014508-1 (PDF 2), text",
+    "axis": [
+      "lower K",
+      "upper K"
+    ],
+    "note": "Introductory water alpha relaxation comparison; literature range, protocol unresolved.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies."
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

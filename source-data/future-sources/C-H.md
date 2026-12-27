@@ -5,3 +5,5 @@
 
 - [ ] [Garden & Guillou](../Garden2021.md) [17] [Simha (1969)](https://doi.org/10.1021/ma60010a005) — Model comparison: check lattice-hole basis and pressure coupling; recover o-terphenyl protocols from [19] for Figs. 5 and 7. See [Fe](Fe.md).
 - [ ] [Garden & Guillou](../Garden2021.md) [19] [Garden (2012)](https://doi.org/10.1063/1.4733333) — Model comparison: check lattice-hole basis and pressure coupling; recover o-terphenyl protocols from [19] for Figs. 5 and 7. See [Fe](Fe.md).
+
+- [ ] [Zhang et al. (2010)](../Zhang2010.md) figures — trace o-terphenyl fit and scaling temperature; disabled graphical comparisons only. See [Fe method review](Fe.md).

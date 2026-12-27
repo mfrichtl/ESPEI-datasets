@@ -1,0 +1,140 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CE"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.45
+    ],
+    "X_CE": [
+      0.55
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOG_RELAXATION_TIME",
+  "values": [
+    [
+      [
+        -0.039735
+      ],
+      [
+        0.145695
+      ],
+      [
+        0.331126
+      ],
+      [
+        0.516556
+      ],
+      [
+        0.701987
+      ],
+      [
+        0.887417
+      ],
+      [
+        1.072848
+      ],
+      [
+        1.245033
+      ],
+      [
+        1.390728
+      ],
+      [
+        1.523179
+      ]
+    ]
+  ],
+  "source": {
+    "material": "Ce55Al45",
+    "locator": "014508-3 (PDF 4), fig2inset",
+    "axis": [
+      0.9620465,
+      0.9659535,
+      0.9700465,
+      0.9739535,
+      0.9782326,
+      0.9826977,
+      0.9873488,
+      0.991814,
+      0.996093,
+      1.0
+    ],
+    "note": "Heating; Maxwell tau=eta/Ginf, dependent, modulus not given.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies.",
+    "pixels": [
+      [
+        387,
+        790
+      ],
+      [
+        408,
+        776
+      ],
+      [
+        430,
+        762
+      ],
+      [
+        451,
+        748
+      ],
+      [
+        474,
+        734
+      ],
+      [
+        498,
+        720
+      ],
+      [
+        523,
+        706
+      ],
+      [
+        547,
+        693
+      ],
+      [
+        570,
+        682
+      ],
+      [
+        591,
+        672
+      ]
+    ],
+    "calibration": [
+      376,
+      591,
+      787,
+      636,
+      0.96,
+      1,
+      0,
+      2
+    ],
+    "units": "Tg/T vs log10 tau (s)"
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

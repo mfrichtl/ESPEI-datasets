@@ -1,0 +1,131 @@
+{
+  "disabled": true,
+  "components": [
+    "O",
+    "SI"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_O": [
+      0.6666666666666666
+    ],
+    "X_SI": [
+      0.3333333333333333
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOG_VISCOSITY",
+  "values": [
+    [
+      [
+        2.212291
+      ],
+      [
+        2.98324
+      ],
+      [
+        3.888268
+      ],
+      [
+        4.826816
+      ],
+      [
+        5.865922
+      ],
+      [
+        6.871508
+      ],
+      [
+        7.944134
+      ],
+      [
+        9.117318
+      ],
+      [
+        10.424581
+      ]
+    ]
+  ],
+  "source": {
+    "material": "Si1O2",
+    "locator": "014508-2 (PDF 3), fig1",
+    "axis": [
+      0.4857143,
+      0.5316327,
+      0.5826531,
+      0.6336735,
+      0.6897959,
+      0.7438776,
+      0.7989796,
+      0.8581633,
+      0.922449
+    ],
+    "note": "Silica Eq. 2 comparison line, no raw points.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies.",
+    "pixels": [
+      [
+        325,
+        307
+      ],
+      [
+        370,
+        284
+      ],
+      [
+        420,
+        257
+      ],
+      [
+        470,
+        229
+      ],
+      [
+        525,
+        198
+      ],
+      [
+        578,
+        168
+      ],
+      [
+        632,
+        136
+      ],
+      [
+        690,
+        101
+      ],
+      [
+        753,
+        62
+      ]
+    ],
+    "calibration": [
+      143,
+      829,
+      373,
+      15,
+      0.3,
+      1,
+      0,
+      12
+    ],
+    "units": "Tg/T vs log10 eta (Pa s)"
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

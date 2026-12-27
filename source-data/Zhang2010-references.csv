@@ -1,0 +1,43 @@
+reference,first_author,year,venue,volume,start,publisher_DOI,key_or_status
+1,Angell,2002,"Chem. Rev. (Washington, D.C.)",102,2627,10.1021/cr000689q,lead
+2,Martinez,2001,Nature (London),410,663,10.1038/35070517,lead
+3,Angell,1995,Science,267,1924,10.1126/science.267.5206.1924,Benigni2021Ref43
+4,Angell,2008,J. Non-Cryst. Solids,354,4703,10.1016/j.jnoncrysol.2008.05.054,Zhang2010Ref4
+5,Mauro,2009,Proc. Natl. Acad. Sci. U.S.A.,106,19780,10.1073/pnas.0911705106,Zhang2010Ref5
+6,Lu,2003,J. Appl. Phys.,93,286,10.1063/1.1528297,Zhang2010Ref6
+7,Moynihan,1995,Rev. Mineral.,32,1,,lead
+8a,Yue,2004,J. Chem. Phys.,120,8053,10.1063/1.1689951,Zhang2010Ref8a
+8b,Yue,2004,J. Chem. Phys.,121,11508,10.1063/1.1814972,lead
+9,Ito,1999,Nature (London),398,492,10.1038/19042,Angell2000Ref19b
+10,Angell,1993,J. Phys. Chem.,97,6339,10.1021/j100126a005,Zhang2010Ref10
+11,Jagla,1999,J. Phys.: Condens. Matter,11,10251,10.1088/0953-8984/11/50/317,Zhang2010Ref11
+12,Tanaka,2003,J. Phys.: Condens. Matter,15,L703,10.1088/0953-8984/15/45/L03,Zhang2010Ref12
+13,Liu,2005,Phys. Rev. Lett.,95,117802,10.1103/PhysRevLett.95.117802,Zhang2010Ref13
+14,Hedström,2007,Eur. Phys. J. Spec. Top.,141,53,10.1140/epjst/e2007-00016-0,Zhang2010Ref14
+15,Barrat,1997,Mol. Simul.,20,17,10.1080/08927029708024165,lead
+16,Saika-Voivod,2001,Nature (London),412,514,10.1038/35087524,lead
+17,Hemmati,2001,J. Chem. Phys.,115,6663,10.1063/1.1396679,Zhang2010Ref17
+18,vanBeest,1990,Phys. Rev. Lett.,64,1955,10.1103/PhysRevLett.64.1955,lead
+19,Saika-Voivod,2004,Phys. Rev. E,69,041503,10.1103/PhysRevE.69.041503,lead
+20,Way,2007,Acta Mater.,55,2977,10.1016/j.actamat.2006.12.032,lead
+21,Hu,2006,J. Phys. Chem. B,110,21950,10.1021/jp063628q,lead
+22,Yue,2009,J. Non-Cryst. Solids,355,737,10.1016/j.jnoncrysol.2009.01.032,lead
+23,Mauro,2009,Phys. Rev. B,80,094204,10.1103/PhysRevB.80.094204,lead
+24,Meng,2007,J. Alloys Compd.,431,191,10.1016/j.jallcom.2006.05.092,lead
+25,Roscoe,1958,Proc. Phys. Soc. London,72,576,10.1088/0370-1328/72/4/312,lead
+26,Guo,2008,"Sci. China, Ser. G",51,387,10.1007/s11433-008-0044-3,lead
+27,Guo,2008,Shandong University thesis,,,,lead
+28,Bian,2005,Phys. Lett. A,335,61,10.1016/j.physleta.2004.12.018,Zhang2010Ref28
+29,Komatsu,1995,J. Non-Cryst. Solids,185,199,10.1016/0022-3093(95)00237-5,lead
+30,Adam,1965,J. Chem. Phys.,43,139,10.1063/1.1696442,Benigni2021Ref81
+31,Gupta,2009,J. Chem. Phys.,130,094503,10.1063/1.3077168,lead
+32,Mauro,2009,J. Chem. Phys.,130,234503,10.1063/1.3152432,lead
+33,Greaves,2003,Nature Mater.,2,622,10.1038/nmat963,Zhang2010Ref33
+34,Mauro,2008,Phys. Rev. E,78,021502,10.1103/PhysRevE.78.021502,Zhang2010Ref34
+35,Sheng,2007,Nature Mater.,6,192,10.1038/nmat1839,lead
+36,Mishima,1985,Nature (London),314,76,10.1038/314076a0,Mishima1985Glass15
+37,McMillan,2004,J. Mater. Chem.,14,1506,10.1039/b401308p,lead
+38,Greaves,2008,Science,322,566,10.1126/science.1160766,lead
+39,Sen,2006,Phys. Rev. Lett.,97,025504,10.1103/PhysRevLett.97.025504,lead
+40,Greer,2009,Mater. Today,12,14,10.1016/S1369-7021(09)70037-9,lead
+41,Sheng,2006,Nature (London),439,419,10.1038/nature04421,Zhang2010Ref41

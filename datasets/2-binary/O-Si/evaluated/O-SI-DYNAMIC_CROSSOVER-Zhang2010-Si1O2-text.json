@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "components": [
+    "O",
+    "SI"
+  ],
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": 101325,
+    "X_O": [
+      0.6666666666666666
+    ],
+    "X_SI": [
+      0.3333333333333333
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "DYNAMIC_CROSSOVER",
+  "values": [
+    [
+      [
+        3300
+      ]
+    ]
+  ],
+  "source": {
+    "material": "Si1O2",
+    "locator": "014508-2 (PDF 3), text",
+    "axis": [
+      "approximate K"
+    ],
+    "note": "Introductory silica crossover above roughly this temperature [18]; check attribution.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies."
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

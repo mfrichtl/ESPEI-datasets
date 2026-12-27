@@ -1,0 +1,121 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CO",
+    "GD",
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.25
+    ],
+    "X_CO": [
+      0.1
+    ],
+    "X_GD": [
+      0.55
+    ],
+    "X_NI": [
+      0.1
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOG_VISCOSITY",
+  "values": [
+    [
+      [
+        -2.413408
+      ],
+      [
+        -2.413408
+      ],
+      [
+        -2.379888
+      ],
+      [
+        -2.379888
+      ],
+      [
+        -2.346369
+      ],
+      [
+        10.256983
+      ],
+      [
+        10.793296
+      ]
+    ]
+  ],
+  "source": {
+    "material": "Gd55Al25Ni10Co10",
+    "locator": "014508-2 (PDF 3), fig1",
+    "axis": [
+      0.4795918,
+      0.4908163,
+      0.5040816,
+      0.5173469,
+      0.5306122,
+      0.9479592,
+      0.9663265
+    ],
+    "note": "Selected marker clusters: first 5 oscillating-vessel high-T, then DSC-derived near Tg. Overlaps omitted; samples of bands, not raw replicates. Same evidence as viscosity fits.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies.",
+    "pixels": [
+      [
+        319,
+        445
+      ],
+      [
+        330,
+        445
+      ],
+      [
+        343,
+        444
+      ],
+      [
+        356,
+        444
+      ],
+      [
+        369,
+        443
+      ],
+      [
+        778,
+        67
+      ],
+      [
+        796,
+        51
+      ]
+    ],
+    "calibration": [
+      143,
+      829,
+      373,
+      15,
+      0.3,
+      1,
+      0,
+      12
+    ],
+    "units": "Tg/T vs log10 eta (Pa s)"
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

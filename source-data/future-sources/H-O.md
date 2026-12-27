@@ -34,3 +34,11 @@
 - [ ] [Angell–Moynihan](../Angell2000.md) [54] [F. Sciortino, U. Essman, H.E. Stanley, M. Hemmati, J. Shao, G.H. Wolf, and C.A. Angell](https://doi.org/10.1103/PhysRevE.52.6484) — Water comparison: separate ST2 simulation, hysteresis, entropy and tunneling; check Benigni Table 2 overlap.
 - [ ] [Angell–Moynihan](../Angell2000.md) [63] [R.J. Speedy, P.G. Denedetti, R.S. Smith, C. Huang, and B. D. Kay](https://doi.org/10.1063/1.471869) — Water comparison: separate ST2 simulation, hysteresis, entropy and tunneling; check Benigni Table 2 overlap.
 - [ ] [Angell–Moynihan](../Angell2000.md) [66] [N.I. Agladze and A.J. Sievers](https://doi.org/10.1103/PhysRevLett.80.4209) — Water comparison: separate ST2 simulation, hysteresis, entropy and tunneling; check Benigni Table 2 overlap.
+
+- [ ] [Zhang](../Zhang2010.md) [9] [Ito (1999)](https://doi.org/10.1038/19042) — Comparison guide: separate bulk, confined and pressure-transformed water; verify 225–230 K range and Fig. 1 parents.
+- [ ] [Zhang](../Zhang2010.md) [10] [Angell (1993)](https://doi.org/10.1021/j100126a005) — Comparison guide: separate bulk, confined and pressure-transformed water; verify 225–230 K range and Fig. 1 parents.
+- [ ] [Zhang](../Zhang2010.md) [11] [Jagla (1999)](https://doi.org/10.1088/0953-8984/11/50/317) — Comparison guide: separate bulk, confined and pressure-transformed water; verify 225–230 K range and Fig. 1 parents.
+- [ ] [Zhang](../Zhang2010.md) [12] [Tanaka (2003)](https://doi.org/10.1088/0953-8984/15/45/L03) — Comparison guide: separate bulk, confined and pressure-transformed water; verify 225–230 K range and Fig. 1 parents.
+- [ ] [Zhang](../Zhang2010.md) [13] [Liu (2005)](https://doi.org/10.1103/PhysRevLett.95.117802) — Comparison guide: separate bulk, confined and pressure-transformed water; verify 225–230 K range and Fig. 1 parents.
+- [ ] [Zhang](../Zhang2010.md) [14] [Hedström (2007)](https://doi.org/10.1140/epjst/e2007-00016-0) — Comparison guide: separate bulk, confined and pressure-transformed water; verify 225–230 K range and Fig. 1 parents.
+- [ ] [Zhang et al. (2010)](../Zhang2010.md) figures — resolve square markers and viscosity parents; disabled graphical comparisons only. See [Fe method review](Fe.md).

@@ -1,0 +1,153 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "LA",
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.25
+    ],
+    "X_LA": [
+      0.55
+    ],
+    "X_NI": [
+      0.2
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOG_VISCOSITY",
+  "values": [
+    [
+      [
+        -2.878613
+      ],
+      [
+        -2.878613
+      ],
+      [
+        -2.878613
+      ],
+      [
+        -2.843931
+      ],
+      [
+        -2.843931
+      ],
+      [
+        -2.843931
+      ],
+      [
+        8.774566
+      ],
+      [
+        9.32948
+      ],
+      [
+        9.988439
+      ],
+      [
+        10.786127
+      ],
+      [
+        11.549133
+      ]
+    ]
+  ],
+  "source": {
+    "material": "La55Al25Ni20",
+    "locator": "014508-3 (PDF 4), fig4a",
+    "axis": [
+      0.4580357,
+      0.4678571,
+      0.4776786,
+      0.4857143,
+      0.4946429,
+      0.5044643,
+      0.9098214,
+      0.9276786,
+      0.9482143,
+      0.9705357,
+      0.9901786
+    ],
+    "note": "Selected marker clusters: first 6 oscillating-vessel high-T, then DSC-derived near Tg. Overlaps omitted; samples of bands, not raw replicates. Same evidence as viscosity fits.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies.",
+    "pixels": [
+      [
+        223,
+        440
+      ],
+      [
+        234,
+        440
+      ],
+      [
+        245,
+        440
+      ],
+      [
+        254,
+        439
+      ],
+      [
+        264,
+        439
+      ],
+      [
+        275,
+        439
+      ],
+      [
+        729,
+        104
+      ],
+      [
+        749,
+        88
+      ],
+      [
+        772,
+        69
+      ],
+      [
+        797,
+        46
+      ],
+      [
+        819,
+        24
+      ]
+    ],
+    "calibration": [
+      158,
+      830,
+      357,
+      11,
+      0.4,
+      1,
+      0,
+      12
+    ],
+    "units": "Tg/T vs log10 eta (Pa s)"
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

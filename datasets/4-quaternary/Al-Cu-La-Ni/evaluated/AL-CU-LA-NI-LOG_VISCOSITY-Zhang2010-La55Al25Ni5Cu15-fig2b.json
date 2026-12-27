@@ -1,0 +1,130 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CU",
+    "LA",
+    "NI"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.25
+    ],
+    "X_CU": [
+      0.15
+    ],
+    "X_LA": [
+      0.55
+    ],
+    "X_NI": [
+      0.05
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "LOG_VISCOSITY",
+  "values": [
+    [
+      [
+        -3.190751
+      ],
+      [
+        -3.190751
+      ],
+      [
+        -3.190751
+      ],
+      [
+        -3.156069
+      ],
+      [
+        -3.156069
+      ],
+      [
+        -3.121387
+      ],
+      [
+        -3.121387
+      ],
+      [
+        8.601156
+      ]
+    ]
+  ],
+  "source": {
+    "material": "La55Al25Ni5Cu15",
+    "locator": "014508-3 (PDF 4), fig2b",
+    "axis": [
+      0.4457232,
+      0.4559876,
+      0.4662519,
+      0.4774495,
+      0.488647,
+      0.5007776,
+      0.5147745,
+      0.903888
+    ],
+    "note": "Selected marker clusters: first 7 oscillating-vessel high-T, then DSC-derived near Tg. Overlaps omitted; samples of bands, not raw replicates. Same evidence as viscosity fits.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies.",
+    "pixels": [
+      [
+        238,
+        940
+      ],
+      [
+        249,
+        940
+      ],
+      [
+        260,
+        940
+      ],
+      [
+        272,
+        939
+      ],
+      [
+        284,
+        939
+      ],
+      [
+        297,
+        938
+      ],
+      [
+        312,
+        938
+      ],
+      [
+        729,
+        600
+      ]
+    ],
+    "calibration": [
+      189,
+      832,
+      848,
+      502,
+      0.4,
+      1,
+      0,
+      12
+    ],
+    "units": "Tg/T vs log10 eta (Pa s)"
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

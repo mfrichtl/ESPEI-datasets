@@ -19,3 +19,9 @@
 - [ ] [Angell–Moynihan](../Angell2000.md) [36] [A. Wischnewski, U. Buchenau, A.J. Dianoux, W.A. Kamitakahara, and J.L. Zarestky](https://doi.org/10.1103/PhysRevB.57.2663) — Primary scattering: verify temperature dependence and boson peak assignment.
 
 - [ ] [Garden & Guillou (2021)](../Garden2021.md), Table 2 — trace literature parents for silica; no row citations, molar bases and rate conventions require verification.
+
+- [ ] [Zhang](../Zhang2010.md) [15] [Barrat (1997)](https://doi.org/10.1080/08927029708024165) — Simulation leads: check silica model, Cv peak and origin of 3300 K estimate; [18] is a potential paper.
+- [ ] [Zhang](../Zhang2010.md) [16] [Saika-Voivod (2001)](https://doi.org/10.1038/35087524) — Simulation leads: check silica model, Cv peak and origin of 3300 K estimate; [18] is a potential paper.
+- [ ] [Zhang](../Zhang2010.md) [18] [vanBeest (1990)](https://doi.org/10.1103/PhysRevLett.64.1955) — Simulation leads: check silica model, Cv peak and origin of 3300 K estimate; [18] is a potential paper.
+- [ ] [Zhang](../Zhang2010.md) [19] [Saika-Voivod (2004)](https://doi.org/10.1103/PhysRevE.69.041503) — Simulation leads: check silica model, Cv peak and origin of 3300 K estimate; [18] is a potential paper.
+- [ ] [Zhang et al. (2010)](../Zhang2010.md) figures — identify fit inputs and scaling temperature; disabled graphical comparisons only. See [Fe method review](Fe.md).

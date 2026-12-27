@@ -1,0 +1,70 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "CO",
+    "NI",
+    "SM"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_AL": [
+      0.25
+    ],
+    "X_CO": [
+      0.1
+    ],
+    "X_NI": [
+      0.1
+    ],
+    "X_SM": [
+      0.55
+    ]
+  },
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VISCOSITY_PARAMETERS",
+  "values": [
+    [
+      [
+        -2.33
+      ],
+      [
+        551.0
+      ],
+      [
+        130.0
+      ],
+      [
+        37.0
+      ],
+      [
+        3.5
+      ]
+    ]
+  ],
+  "source": {
+    "material": "Sm55Al25Co10Ni10",
+    "locator": "014508-2 (PDF 3), tableI",
+    "axis": [
+      "log10 eta_inf (Pa s)",
+      "Tg K",
+      "m prime",
+      "m",
+      "f"
+    ],
+    "note": "Row 4. Separate MYEGA regressions; high-T fit includes imposed log10 eta=12 at Tg. Ratio as printed.",
+    "conditions": "Nominal atomic fractions from formula. T=0 and P=101325 are placeholders; use source axis. See Zhang2010.md for methods and dependencies."
+  },
+  "bibtex": "Zhang2010Fragile",
+  "doi": "10.1063/1.3457670",
+  "sha256": "ed0b942daa386f23c1184d4a5cc81f138b46ab582f2b9f1cae0d2b3f9c32ecb2"
+}

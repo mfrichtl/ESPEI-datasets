@@ -925,7 +925,7 @@
 - [x] [Garden & Guillou (2021)](../Garden2021.md) — state-enthalpy derivative and entropy balance checked against Benigni; disabled [PVAc](C-H-O.md) and [o-terphenyl](C-H.md) comparisons.
 
 - [x] [Angell & Moynihan (2000)](../Angell2000.md) — Benigni [37]; cooperative model checked, secondary spectra disabled. See [Ni–Zr](Ni-Zr.md).
-- [ ] [Benigni 2023](../Benigni2023.md) [55] [Zhang (2010)](https://doi.org/10.1063/1.3457670) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
+- [x] [Benigni 2023](../Benigni2023.md) [55] [Zhang (2010)](../Zhang2010.md) — disabled alloy viscosity comparisons; crossover in measurement gap, no Fe Cp anchor.
 - [ ] [Benigni 2023](../Benigni2023.md) [69] [Moynihan (2000)](https://doi.org/10.1016/S0022-3093(00)00198-8) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
 - [ ] [Benigni 2023](../Benigni2023.md) [71] [Matyushov (2007)](https://doi.org/10.1063/1.2538712) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
 - [ ] [Benigni 2023](../Benigni2023.md) [72] [Klein (2016)](https://doi.org/10.1016/j.jnoncrysol.2016.06.006) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
@@ -962,3 +962,24 @@
 - [ ] [Garden & Guillou](../Garden2021.md) [19] [Garden (2012)](https://doi.org/10.1063/1.4733333) — Model comparison: check lattice-hole basis and pressure coupling; recover o-terphenyl protocols from [19] for Figs. 5 and 7. See [C-H](C-H.md).
 - [ ] [Garden & Guillou](../Garden2021.md) [25] [Swallen (2007)](https://doi.org/10.1126/science.1135795) — Preparation comparison: distinguish deposited and melt-quenched glasses and limiting fictive temperature from kinetic onset.
 - [ ] [Garden & Guillou](../Garden2021.md) [26] [Rodríguez-Tinoco (2016)](https://doi.org/10.1038/srep34296) — Preparation comparison: distinguish deposited and melt-quenched glasses and limiting fictive temperature from kinetic onset.
+
+- [ ] [Zhang](../Zhang2010.md) [1] [Angell (2002)](https://doi.org/10.1021/cr000689q) — Method comparison: check fragility, constraints and entropy linkage; distinguish equilibrium transport from structural evolution.
+- [ ] [Zhang](../Zhang2010.md) [2] [Martinez (2001)](https://doi.org/10.1038/35070517) — Method comparison: check fragility, constraints and entropy linkage; distinguish equilibrium transport from structural evolution.
+- [ ] [Zhang](../Zhang2010.md) [3] [Angell (1995)](https://doi.org/10.1126/science.267.5206.1924) — Method comparison: check fragility, constraints and entropy linkage; distinguish equilibrium transport from structural evolution.
+- [ ] [Zhang](../Zhang2010.md) [4] [Angell (2008)](https://doi.org/10.1016/j.jnoncrysol.2008.05.054) — Method comparison: check fragility, constraints and entropy linkage; distinguish equilibrium transport from structural evolution.
+- [ ] [Zhang](../Zhang2010.md) [5] [Mauro (2009)](https://doi.org/10.1073/pnas.0911705106) — Method comparison: check fragility, constraints and entropy linkage; distinguish equilibrium transport from structural evolution.
+- [ ] [Zhang](../Zhang2010.md) [31] [Gupta (2009)](https://doi.org/10.1063/1.3077168) — Method comparison: check fragility, constraints and entropy linkage; distinguish equilibrium transport from structural evolution.
+- [ ] [Zhang](../Zhang2010.md) [32] [Mauro (2009)](https://doi.org/10.1063/1.3152432) — Method comparison: check fragility, constraints and entropy linkage; distinguish equilibrium transport from structural evolution.
+- [ ] [Zhang](../Zhang2010.md) [34] [Mauro (2008)](https://doi.org/10.1103/PhysRevE.78.021502) — Method comparison: check fragility, constraints and entropy linkage; distinguish equilibrium transport from structural evolution.
+- [ ] [Zhang](../Zhang2010.md) [7] Moynihan (1995), Rev. Mineral. 32 1 — Method guide: trace DSC rate conversion, viscosity protocol or cross-method bias before interpreting fitted slopes.
+- [ ] [Zhang](../Zhang2010.md) [8a] [Yue (2004)](https://doi.org/10.1063/1.1689951) — Method guide: trace DSC rate conversion, viscosity protocol or cross-method bias before interpreting fitted slopes.
+- [ ] [Zhang](../Zhang2010.md) [8b] [Yue (2004)](https://doi.org/10.1063/1.1814972) — Method guide: trace DSC rate conversion, viscosity protocol or cross-method bias before interpreting fitted slopes.
+- [ ] [Zhang](../Zhang2010.md) [22] [Yue (2009)](https://doi.org/10.1016/j.jnoncrysol.2009.01.032) — Method guide: trace DSC rate conversion, viscosity protocol or cross-method bias before interpreting fitted slopes.
+- [ ] [Zhang](../Zhang2010.md) [23] [Mauro (2009)](https://doi.org/10.1103/PhysRevB.80.094204) — Method guide: trace DSC rate conversion, viscosity protocol or cross-method bias before interpreting fitted slopes.
+- [ ] [Zhang](../Zhang2010.md) [25] [Roscoe (1958)](https://doi.org/10.1088/0370-1328/72/4/312) — Method guide: trace DSC rate conversion, viscosity protocol or cross-method bias before interpreting fitted slopes.
+- [ ] [Zhang](../Zhang2010.md) [29] [Komatsu (1995)](https://doi.org/10.1016/0022-3093(95)00237-5) — Method guide: trace DSC rate conversion, viscosity protocol or cross-method bias before interpreting fitted slopes.
+- [ ] [Zhang](../Zhang2010.md) [40] [Greer (2009)](https://doi.org/10.1016/S1369-7021(09)70037-9) — Structural guide: check evidence for packing and entropy versus inferred kinetic channels.
+- [ ] [Zhang](../Zhang2010.md) [41] [Sheng (2006)](https://doi.org/10.1038/nature04421) — Structural guide: check evidence for packing and entropy versus inferred kinetic channels.
+- [ ] [Zhang](../Zhang2010.md) [20] [Way (2007)](https://doi.org/10.1016/j.actamat.2006.12.032) — Primary lead for the Zr-based comparison; verify viscosity ranges and order interpretation, no Fe transfer. See [Be-Cu-Ni-Ti-Zr](Be-Cu-Ni-Ti-Zr.md).
+- [ ] [Zhang](../Zhang2010.md) [33] [Greaves (2003)](https://doi.org/10.1038/nmat963) — Method comparison: identify material and pressure/temperature protocol before using polyamorphism analogy.
+- [ ] [Zhang](../Zhang2010.md) [39] [Sen (2006)](https://doi.org/10.1103/PhysRevLett.97.025504) — Method comparison: identify material and pressure/temperature protocol before using polyamorphism analogy.
