@@ -1,0 +1,144 @@
+{
+  "disabled": true,
+  "bibtex": "Gupta1992GlassFe",
+  "doi": "10.1139/p92-100",
+  "sha256": "b351de5c6d8c5b04b7dbf5fe482a881a189b8b226c86be2084f45866550a68ba",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PHONON_DISPERSION",
+  "values": [
+    [
+      [
+        1.813187
+      ],
+      [
+        3.379121
+      ],
+      [
+        4.483516
+      ],
+      [
+        4.945055
+      ],
+      [
+        5.142857
+      ],
+      [
+        5.043956
+      ],
+      [
+        4.21978
+      ],
+      [
+        3.379121
+      ],
+      [
+        3.296703
+      ],
+      [
+        3.725275
+      ],
+      [
+        3.725275
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 629 (PDF 3), fig2-MD-L-upper",
+    "state": "Amorphous Fe; LIQUID archival convention only. No reported state T or P; 0 K and 101325 Pa placeholders.",
+    "axis": [
+      0.166667,
+      0.353333,
+      0.473333,
+      0.646667,
+      0.873333,
+      1.02,
+      1.18,
+      1.293333,
+      1.4,
+      1.64,
+      1.76
+    ],
+    "units": "bohr^-1; printed omega ordinate (10^-2) at. of time; scale unresolved",
+    "note": "Yamamoto [22] vertical strokes, tentative branch grouping. Graphical endpoints only; no error interpretation.",
+    "audit": "source-data/Gupta1992-Fe.md",
+    "raw": "source-data/Gupta1992-Fe.csv",
+    "pixels": [
+      [
+        415,
+        395
+      ],
+      [
+        443,
+        300
+      ],
+      [
+        461,
+        233
+      ],
+      [
+        487,
+        205
+      ],
+      [
+        521,
+        193
+      ],
+      [
+        543,
+        199
+      ],
+      [
+        567,
+        249
+      ],
+      [
+        584,
+        300
+      ],
+      [
+        600,
+        305
+      ],
+      [
+        636,
+        279
+      ],
+      [
+        654,
+        279
+      ]
+    ],
+    "calibration": [
+      390,
+      930,
+      3.6,
+      505,
+      141,
+      6
+    ]
+  }
+}

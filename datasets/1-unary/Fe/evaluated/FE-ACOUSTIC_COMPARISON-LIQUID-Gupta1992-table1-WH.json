@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "bibtex": "Gupta1992GlassFe",
+  "doi": "10.1139/p92-100",
+  "sha256": "b351de5c6d8c5b04b7dbf5fe482a881a189b8b226c86be2084f45866550a68ba",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "ACOUSTIC_COMPARISON",
+  "values": [
+    [
+      [
+        420800
+      ],
+      [
+        179000
+      ],
+      [
+        939700000000.0
+      ],
+      [
+        254.97
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 630 (PDF 4), table1-WH",
+    "state": "Amorphous Fe; LIQUID archival convention only. No reported state T or P; 0 K and 101325 Pa placeholders.",
+    "axis": [
+      "vL cm/s",
+      "vT cm/s",
+      "BT dyne/cm2",
+      "Debye K"
+    ],
+    "units": "as labeled",
+    "note": "Wills\u2013Harrison [9], Eq. 2.10. Calculated dispersion slopes or quoted estimates; modulus and Debye temperature attributed to Eqs. 5.1\u20132 by Gupta et al. See consistency audit.",
+    "audit": "source-data/Gupta1992-Fe.md",
+    "raw": "source-data/Gupta1992-Fe.csv"
+  }
+}

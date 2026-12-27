@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "bibtex": "Gupta1992GlassFe",
+  "doi": "10.1139/p92-100",
+  "sha256": "b351de5c6d8c5b04b7dbf5fe482a881a189b8b226c86be2084f45866550a68ba",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PHONON_DISPERSION",
+  "values": [
+    [
+      [
+        1.401099
+      ],
+      [
+        2.126374
+      ],
+      [
+        2.587912
+      ],
+      [
+        2.917582
+      ],
+      [
+        3.098901
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 629 (PDF 3), fig2-MD-T-lower",
+    "state": "Amorphous Fe; LIQUID archival convention only. No reported state T or P; 0 K and 101325 Pa placeholders.",
+    "axis": [
+      0.353333,
+      0.473333,
+      0.646667,
+      0.826667,
+      0.933333
+    ],
+    "units": "bohr^-1; printed omega ordinate (10^-2) at. of time; scale unresolved",
+    "note": "Yamamoto [22] vertical strokes, tentative branch grouping. Graphical endpoints only; no error interpretation.",
+    "audit": "source-data/Gupta1992-Fe.md",
+    "raw": "source-data/Gupta1992-Fe.csv",
+    "pixels": [
+      [
+        443,
+        420
+      ],
+      [
+        461,
+        376
+      ],
+      [
+        487,
+        348
+      ],
+      [
+        514,
+        328
+      ],
+      [
+        530,
+        317
+      ]
+    ],
+    "calibration": [
+      390,
+      930,
+      3.6,
+      505,
+      141,
+      6
+    ]
+  }
+}

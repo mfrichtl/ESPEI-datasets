@@ -465,3 +465,4 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Al-O-Y](Al-O-Y.md)
 - [Al-Co-Gd](Al-Co-Gd.md)
 - [Al-Co-Gd-Ni](Al-Co-Gd-Ni.md)
+- [Ca-Mg](Ca-Mg.md)
