@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "bibtex": "Yamamoto1979GlassFe",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1833
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "NUMBER_DENSITY",
+  "values": [
+    [
+      [
+        0.756
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/0375-9601(79)90321-9",
+    "snapshot_sha256": "2b342fa1ed60820c987a3fcc4e4882304b1bb7ced3cfd497240f13a3b9b1a70b",
+    "locator": "p. 42 (PDF 2), text-conflict",
+    "state": "Liquid prose citing [11], inconsistent with Table 1, Fig. 2 and p. 43. Do not use.",
+    "temperature_K": 1833,
+    "pressure_Pa": null,
+    "indexing": "T=0 where unreported and P=101325 placeholders; LIQUID also indexes frozen and relaxed structures. No assigned isobar.",
+    "axis_values": [
+      "printed prose"
+    ],
+    "units": "atoms/angstrom^3",
+    "audit": "source-data/Yamamoto1979-quench-Fe.md",
+    "raw": "source-data/Yamamoto1979-quench-Fe.csv"
+  }
+}

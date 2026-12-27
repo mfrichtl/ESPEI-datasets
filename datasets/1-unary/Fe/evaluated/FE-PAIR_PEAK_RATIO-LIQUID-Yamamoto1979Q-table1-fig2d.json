@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "bibtex": "Yamamoto1979GlassFe",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PAIR_PEAK_RATIO",
+  "values": [
+    [
+      [
+        1.65
+      ],
+      [
+        1.9
+      ],
+      [
+        2.49
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/0375-9601(79)90321-9",
+    "snapshot_sha256": "2b342fa1ed60820c987a3fcc4e4882304b1bb7ced3cfd497240f13a3b9b1a70b",
+    "locator": "p. 42 (PDF 2), table1-fig2d",
+    "state": "Calculated amorphous Fe, first start only, imposed 0.0848 atoms/angstrom^3.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 where unreported and P=101325 placeholders; LIQUID also indexes frozen and relaxed structures. No assigned isobar.",
+    "axis_values": [
+      "r2a/r1",
+      "r2b/r1",
+      "r3/r1"
+    ],
+    "units": "dimensionless",
+    "audit": "source-data/Yamamoto1979-quench-Fe.md",
+    "raw": "source-data/Yamamoto1979-quench-Fe.csv"
+  }
+}

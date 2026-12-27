@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "bibtex": "Yamamoto1979GlassFe",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PAIR_DISTRIBUTION",
+  "values": [
+    [
+      [
+        2.496
+      ],
+      [
+        2.56
+      ],
+      [
+        2.48
+      ],
+      [
+        0.704
+      ],
+      [
+        0.656
+      ],
+      [
+        0.672
+      ],
+      [
+        0.944
+      ],
+      [
+        0.912
+      ],
+      [
+        0.896
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/0375-9601(79)90321-9",
+    "snapshot_sha256": "2b342fa1ed60820c987a3fcc4e4882304b1bb7ced3cfd497240f13a3b9b1a70b",
+    "locator": "p. 41 (PDF 1), fig1-WasedaTamaki",
+    "state": "Dashed [12] comparison; sparse separated segments only. No independent measurement or assigned temperature.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 where unreported and P=101325 placeholders; LIQUID also indexes frozen and relaxed structures. No assigned isobar.",
+    "axis_values": [
+      2.462348,
+      2.557973,
+      2.653598,
+      3.251255,
+      3.466412,
+      3.681568,
+      5.402821,
+      5.689696,
+      5.904853
+    ],
+    "units": "dimensionless; radius in angstrom",
+    "audit": "source-data/Yamamoto1979-quench-Fe.md",
+    "raw": "source-data/Yamamoto1979-quench-Fe.csv",
+    "pixels": [
+      [
+        864,
+        1153
+      ],
+      [
+        868,
+        1149
+      ],
+      [
+        872,
+        1154
+      ],
+      [
+        897,
+        1265
+      ],
+      [
+        906,
+        1268
+      ],
+      [
+        915,
+        1267
+      ],
+      [
+        987,
+        1250
+      ],
+      [
+        999,
+        1252
+      ],
+      [
+        1008,
+        1253
+      ]
+    ],
+    "calibration": [
+      761,
+      41.83,
+      1309,
+      62.5
+    ]
+  }
+}
