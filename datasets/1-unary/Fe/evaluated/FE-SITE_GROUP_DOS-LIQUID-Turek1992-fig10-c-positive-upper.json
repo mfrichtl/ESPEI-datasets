@@ -1,0 +1,100 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "SITE_GROUP_DOS",
+  "values": [
+    [
+      [
+        0.877049
+      ],
+      [
+        0.729508
+      ],
+      [
+        0.827869
+      ],
+      [
+        1.02459
+      ],
+      [
+        0.57377
+      ],
+      [
+        0.303279
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 253 (PDF 7), fig10-c-positive-upper",
+    "state": "Dotted negative or dashed positive sites as labelled. Lower reflected. Group normalization unresolved.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      -2.983051,
+      -2.169492,
+      -1.491525,
+      -0.677966,
+      0.067797,
+      0.610169
+    ],
+    "units": "E-EF (eV); plotted states/eV/atom per spin",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      1073,
+      14.75,
+      539,
+      122
+    ],
+    "pixels": [
+      [
+        1029,
+        432
+      ],
+      [
+        1041,
+        450
+      ],
+      [
+        1051,
+        438
+      ],
+      [
+        1063,
+        414
+      ],
+      [
+        1074,
+        469
+      ],
+      [
+        1082,
+        502
+      ]
+    ],
+    "density_g_cm3": 7.92
+  }
+}

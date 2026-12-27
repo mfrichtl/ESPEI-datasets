@@ -239,3 +239,5 @@
 - [ ] [Becker](../Becker2014.md) [ref. 94](https://doi.org/10.1016/0022-3093(93)90200-H) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni.
 - [ ] [Becker](../Becker2014.md) [ref. 95](https://doi.org/10.1016/0022-3093(93)90205-C) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni.
 - [ ] [Becker](../Becker2014.md) [ref. 96](https://doi.org/10.1016/0921-5093(95)09764-3) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni.
+
+- [ ] [Jarlborg & Peter (1984)](https://doi.org/10.1016/0304-8853(84)90293-2) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [34]. Check crystalline magnetic calculations and Curie scales; HCP Co moment quoted on p. 250. See [Fe](Fe.md), [Co](Co.md).

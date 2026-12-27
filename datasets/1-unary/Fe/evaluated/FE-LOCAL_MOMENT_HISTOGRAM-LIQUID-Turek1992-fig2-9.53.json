@@ -1,0 +1,127 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_MOMENT_HISTOGRAM",
+  "values": [
+    [
+      [
+        3.0
+      ],
+      [
+        11.0
+      ],
+      [
+        27.0
+      ],
+      [
+        43.0
+      ],
+      [
+        35.0
+      ],
+      [
+        11.0
+      ],
+      [
+        35.0
+      ],
+      [
+        3.0
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 249 (PDF 3), fig2-9.53",
+    "state": "Left edge and plateau level, last edge closes trace. Approximate scan. Not counts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      -1.246612,
+      -1.00271,
+      -0.731707,
+      -0.243902,
+      0.0,
+      0.514905,
+      1.00271,
+      1.246612,
+      1.734417
+    ],
+    "units": "muB; arbitrary height in pixels",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      951,
+      36.9,
+      260,
+      1
+    ],
+    "pixels": [
+      [
+        905,
+        257
+      ],
+      [
+        914,
+        249
+      ],
+      [
+        924,
+        233
+      ],
+      [
+        942,
+        217
+      ],
+      [
+        951,
+        225
+      ],
+      [
+        970,
+        249
+      ],
+      [
+        988,
+        225
+      ],
+      [
+        997,
+        257
+      ],
+      [
+        1015,
+        260
+      ]
+    ],
+    "density_g_cm3": 9.53
+  }
+}

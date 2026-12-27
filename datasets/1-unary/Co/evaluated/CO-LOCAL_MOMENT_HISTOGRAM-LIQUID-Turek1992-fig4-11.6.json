@@ -1,0 +1,127 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_MOMENT_HISTOGRAM",
+  "values": [
+    [
+      [
+        4.0
+      ],
+      [
+        12.0
+      ],
+      [
+        23.0
+      ],
+      [
+        51.0
+      ],
+      [
+        43.0
+      ],
+      [
+        20.0
+      ],
+      [
+        4.0
+      ],
+      [
+        2.0
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 250 (PDF 4), fig4-11.6",
+    "state": "Left edge and plateau level, last edge closes trace. Approximate scan. Not counts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      0.691943,
+      0.796209,
+      0.900474,
+      0.995261,
+      1.099526,
+      1.194313,
+      1.298578,
+      1.402844,
+      1.49763
+    ],
+    "units": "muB; arbitrary height in pixels",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      290,
+      105.5,
+      1322,
+      1
+    ],
+    "pixels": [
+      [
+        363,
+        1318
+      ],
+      [
+        374,
+        1310
+      ],
+      [
+        385,
+        1299
+      ],
+      [
+        395,
+        1271
+      ],
+      [
+        406,
+        1279
+      ],
+      [
+        416,
+        1302
+      ],
+      [
+        427,
+        1318
+      ],
+      [
+        438,
+        1320
+      ],
+      [
+        448,
+        1322
+      ]
+    ],
+    "density_g_cm3": 11.6
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "BAND_CENTER",
+  "values": [
+    [
+      [
+        0.0168
+      ],
+      [
+        0.0008
+      ],
+      [
+        -0.0096
+      ],
+      [
+        -0.0176
+      ],
+      [
+        -0.0256
+      ],
+      [
+        -0.0536
+      ],
+      [
+        -0.0576
+      ],
+      [
+        -0.0824
+      ],
+      [
+        -0.0808
+      ],
+      [
+        -0.1056
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 255 (PDF 9), fig12-c-circle",
+    "state": "LMTO 3d potential parameter, selected symbols. No site matching or absolute energy reference inferred.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      -1.797468,
+      -1.594937,
+      -1.21519,
+      -0.746835,
+      -0.531646,
+      -0.189873,
+      0.278481,
+      0.746835,
+      1.177215,
+      1.873418
+    ],
+    "units": "muB; Ry",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      409,
+      79,
+      928,
+      1250
+    ],
+    "pixels": [
+      [
+        267,
+        907
+      ],
+      [
+        283,
+        927
+      ],
+      [
+        313,
+        940
+      ],
+      [
+        350,
+        950
+      ],
+      [
+        367,
+        960
+      ],
+      [
+        394,
+        995
+      ],
+      [
+        431,
+        1000
+      ],
+      [
+        468,
+        1031
+      ],
+      [
+        502,
+        1029
+      ],
+      [
+        557,
+        1060
+      ]
+    ],
+    "density_g_cm3": 8.95
+  }
+}

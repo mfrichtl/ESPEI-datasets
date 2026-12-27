@@ -1,0 +1,109 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "BAND_CENTER",
+  "values": [
+    [
+      [
+        -0.214205
+      ],
+      [
+        -0.199549
+      ],
+      [
+        -0.179256
+      ],
+      [
+        -0.080045
+      ],
+      [
+        -0.057497
+      ],
+      [
+        -0.045096
+      ],
+      [
+        -0.016911
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 255 (PDF 9), fig12-b-cross",
+    "state": "LMTO 3d potential parameter, selected symbols. No site matching or absolute energy reference inferred.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      -2.338983,
+      -2.067797,
+      -1.745763,
+      1.101695,
+      1.457627,
+      1.983051,
+      2.576271
+    ],
+    "units": "muB; Ry",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      405,
+      59,
+      538,
+      887
+    ],
+    "pixels": [
+      [
+        267,
+        728
+      ],
+      [
+        283,
+        715
+      ],
+      [
+        302,
+        697
+      ],
+      [
+        470,
+        609
+      ],
+      [
+        491,
+        589
+      ],
+      [
+        522,
+        578
+      ],
+      [
+        557,
+        553
+      ]
+    ],
+    "density_g_cm3": 7.92
+  }
+}

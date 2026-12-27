@@ -1,0 +1,117 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "MAGNETIC_MOMENT",
+  "values": [
+    [
+      [
+        2.56917
+      ],
+      [
+        2.01581
+      ],
+      [
+        1.317523
+      ],
+      [
+        0.777339
+      ],
+      [
+        0.382082
+      ],
+      [
+        0.131752
+      ],
+      [
+        0.013175
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 249 (PDF 3), fig3-LSDA",
+    "state": "Signed mean, dots; order follows Fig. 2.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      13.203883,
+      12.524272,
+      11.786408,
+      11.106796,
+      10.427184,
+      9.728155,
+      9.165049
+    ],
+    "units": "angstrom^3/atom; muB/atom",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      392.0,
+      51.5,
+      1383,
+      75.9
+    ],
+    "pixels": [
+      [
+        1072,
+        1188
+      ],
+      [
+        1037,
+        1230
+      ],
+      [
+        999,
+        1283
+      ],
+      [
+        964,
+        1324
+      ],
+      [
+        929,
+        1354
+      ],
+      [
+        893,
+        1373
+      ],
+      [
+        864,
+        1382
+      ]
+    ],
+    "density_g_cm3": [
+      7.04,
+      7.46,
+      7.92,
+      8.41,
+      8.95,
+      9.53,
+      10.2
+    ]
+  }
+}

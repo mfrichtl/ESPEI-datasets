@@ -6,3 +6,5 @@
 
 - [ ] [BT Jonker (1986)](https://doi.org/10.1103/PhysRevLett.57.142) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [45]. Photoemission of epitaxial Fe, check thickness and pages.
 - [ ] [C Li (1990)](https://doi.org/10.1103/PhysRevB.42.5433) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [46]. Calculated monolayer anisotropy, check substrate dependence. See [Au-Fe](Au-Fe.md), [Fe-Pd](Fe-Pd.md).
+
+- [ ] [Himpsel (1991)](https://doi.org/10.1103/PhysRevLett.67.2363) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [3]. Check film exchange splitting and substrates; p. 255 comparison is not a bulk glass measurement. See [Fe](Fe.md), [Cu-Fe](Cu-Fe.md).

@@ -1,0 +1,127 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_MOMENT_HISTOGRAM",
+  "values": [
+    [
+      [
+        8.0
+      ],
+      [
+        10.0
+      ],
+      [
+        39.0
+      ],
+      [
+        52.0
+      ],
+      [
+        24.0
+      ],
+      [
+        21.0
+      ],
+      [
+        8.0
+      ],
+      [
+        5.0
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 250 (PDF 4), fig4-12.2",
+    "state": "Left edge and plateau level, last edge closes trace. Approximate scan. Not counts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      0.066351,
+      0.170616,
+      0.274882,
+      0.369668,
+      0.473934,
+      0.578199,
+      0.672986,
+      0.777251,
+      0.872038
+    ],
+    "units": "muB; arbitrary height in pixels",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      290,
+      105.5,
+      1266,
+      1
+    ],
+    "pixels": [
+      [
+        297,
+        1258
+      ],
+      [
+        308,
+        1256
+      ],
+      [
+        319,
+        1227
+      ],
+      [
+        329,
+        1214
+      ],
+      [
+        340,
+        1242
+      ],
+      [
+        351,
+        1245
+      ],
+      [
+        361,
+        1258
+      ],
+      [
+        372,
+        1261
+      ],
+      [
+        382,
+        1266
+      ]
+    ],
+    "density_g_cm3": 12.2
+  }
+}

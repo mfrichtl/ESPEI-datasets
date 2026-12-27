@@ -47,3 +47,7 @@
 - [ ] Knappwost & Bockstiegel, Z. Elektrochem. 42, 700–709; conflicting year/volume, inspect γ precipitate susceptibility — [Kohlhaas (1965)](../Kohlhaas1965.md) [28].
 - [ ] [Abrahams et al. (1962)](https://doi.org/10.1103/PhysRev.127.2052); primary neutron γ precipitates, verify size and 8 K assignment — [Kohlhaas (1965)](../Kohlhaas1965.md) [32]. See [Fe](Fe.md).
 - [ ] Gonser et al., J. Appl. Phys. 34 (1963), 2373–2378; verify Mössbauer fields, precipitate anneals and steel °C vs K — [Kohlhaas (1965)](../Kohlhaas1965.md) [34]. See [Cr-Fe-Ni](Cr-Fe-Ni.md), [Fe](Fe.md).
+
+- [ ] [Himpsel (1991)](https://doi.org/10.1103/PhysRevLett.67.2363) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [3]. Check film exchange splitting and substrates; p. 255 comparison is not a bulk glass measurement. See [Fe](Fe.md), [Ag-Fe](Ag-Fe.md).
+
+- [ ] [Liu et al. (1988)](https://doi.org/10.1103/PhysRevLett.60.2422) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [4]. Check magnetic anisotropy in ultrathin Fe on Cu; printed Lin.

@@ -1,0 +1,163 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "SPIN_DOS",
+  "values": [
+    [
+      [
+        0.155738
+      ],
+      [
+        0.237705
+      ],
+      [
+        0.745902
+      ],
+      [
+        0.95082
+      ],
+      [
+        0.901639
+      ],
+      [
+        0.819672
+      ],
+      [
+        1.016393
+      ],
+      [
+        1.155738
+      ],
+      [
+        0.754098
+      ],
+      [
+        0.680328
+      ],
+      [
+        0.327869
+      ],
+      [
+        0.237705
+      ],
+      [
+        0.122951
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 253 (PDF 7), fig10-c-upper",
+    "state": "Solid curve by panel side. Lower reflected to positive DOS. Selected features, not integration mesh.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      -5.966102,
+      -5.288136,
+      -4.20339,
+      -3.118644,
+      -2.169492,
+      -1.898305,
+      -1.220339,
+      -0.677966,
+      0.0,
+      0.474576,
+      1.152542,
+      1.966102,
+      3.457627
+    ],
+    "units": "E-EF (eV); states/eV/atom in one spin channel",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      1073,
+      14.75,
+      539,
+      122
+    ],
+    "pixels": [
+      [
+        985,
+        520
+      ],
+      [
+        995,
+        510
+      ],
+      [
+        1011,
+        448
+      ],
+      [
+        1027,
+        423
+      ],
+      [
+        1041,
+        429
+      ],
+      [
+        1045,
+        439
+      ],
+      [
+        1055,
+        415
+      ],
+      [
+        1063,
+        398
+      ],
+      [
+        1073,
+        447
+      ],
+      [
+        1080,
+        456
+      ],
+      [
+        1090,
+        499
+      ],
+      [
+        1102,
+        510
+      ],
+      [
+        1124,
+        524
+      ]
+    ],
+    "density_g_cm3": 7.92
+  }
+}

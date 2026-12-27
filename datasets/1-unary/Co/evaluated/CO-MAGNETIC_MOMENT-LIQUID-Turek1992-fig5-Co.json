@@ -1,0 +1,107 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "MAGNETIC_MOMENT",
+  "values": [
+    [
+      [
+        1.638418
+      ],
+      [
+        1.570621
+      ],
+      [
+        1.480226
+      ],
+      [
+        1.084746
+      ],
+      [
+        0.474576
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 250 (PDF 4), fig5-Co",
+    "state": "Amorphous Co, dots in Fig. 4 density order.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      11.178832,
+      10.229927,
+      9.281022,
+      8.441606,
+      8.00365,
+      7.675182
+    ],
+    "units": "angstrom^3/atom; muB/atom",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      451.40000000000003,
+      54.8,
+      1530,
+      88.5
+    ],
+    "pixels": [
+      [
+        1064,
+        1385
+      ],
+      [
+        1012,
+        1391
+      ],
+      [
+        960,
+        1399
+      ],
+      [
+        914,
+        1434
+      ],
+      [
+        890,
+        1488
+      ],
+      [
+        872,
+        1530
+      ]
+    ],
+    "density_g_cm3": [
+      8.75,
+      9.59,
+      10.5,
+      11.6,
+      12.2,
+      12.8
+    ]
+  }
+}

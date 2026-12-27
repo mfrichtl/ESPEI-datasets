@@ -1,0 +1,127 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "SPIN_DOS",
+  "values": [
+    [
+      [
+        0.132653
+      ],
+      [
+        0.173469
+      ],
+      [
+        0.479592
+      ],
+      [
+        0.959184
+      ],
+      [
+        0.795918
+      ],
+      [
+        0.887755
+      ],
+      [
+        1.438776
+      ],
+      [
+        0.346939
+      ],
+      [
+        0.142857
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 254 (PDF 8), fig11-a-lower",
+    "state": "Solid curve by panel side. Lower reflected to positive DOS. Selected features, not integration mesh.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      -7.867647,
+      -4.926471,
+      -4.117647,
+      -2.573529,
+      -0.882353,
+      -0.147059,
+      0.955882,
+      1.544118,
+      2.720588
+    ],
+    "units": "E-EF (eV); states/eV/atom in one spin channel",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      1011,
+      13.6,
+      346,
+      -98
+    ],
+    "pixels": [
+      [
+        904,
+        359
+      ],
+      [
+        944,
+        363
+      ],
+      [
+        955,
+        393
+      ],
+      [
+        976,
+        440
+      ],
+      [
+        999,
+        424
+      ],
+      [
+        1009,
+        433
+      ],
+      [
+        1024,
+        487
+      ],
+      [
+        1032,
+        380
+      ],
+      [
+        1048,
+        360
+      ]
+    ],
+    "density_g_cm3": 8.75
+  }
+}

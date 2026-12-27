@@ -1,0 +1,100 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_MOMENT_HISTOGRAM",
+  "values": [
+    [
+      [
+        3.0
+      ],
+      [
+        51.0
+      ],
+      [
+        46.0
+      ],
+      [
+        16.0
+      ],
+      [
+        6.0
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 250 (PDF 4), fig4-8.75",
+    "state": "Left edge and plateau level, last edge closes trace. Approximate scan. Not counts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      1.516588,
+      1.554502,
+      1.649289,
+      1.706161,
+      1.753555,
+      1.810427
+    ],
+    "units": "muB; arbitrary height in pixels",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      290,
+      105.5,
+      1492,
+      1
+    ],
+    "pixels": [
+      [
+        450,
+        1489
+      ],
+      [
+        454,
+        1441
+      ],
+      [
+        464,
+        1446
+      ],
+      [
+        470,
+        1476
+      ],
+      [
+        475,
+        1486
+      ],
+      [
+        481,
+        1492
+      ]
+    ],
+    "density_g_cm3": 8.75
+  }
+}

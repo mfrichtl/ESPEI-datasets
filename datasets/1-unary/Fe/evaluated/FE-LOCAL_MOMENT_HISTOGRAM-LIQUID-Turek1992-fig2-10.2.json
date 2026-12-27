@@ -1,0 +1,181 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_MOMENT_HISTOGRAM",
+  "values": [
+    [
+      [
+        2.0
+      ],
+      [
+        0.0
+      ],
+      [
+        2.0
+      ],
+      [
+        0.0
+      ],
+      [
+        8.0
+      ],
+      [
+        13.0
+      ],
+      [
+        44.0
+      ],
+      [
+        21.0
+      ],
+      [
+        0.0
+      ],
+      [
+        2.0
+      ],
+      [
+        0.0
+      ],
+      [
+        2.0
+      ],
+      [
+        0.0
+      ],
+      [
+        2.0
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 249 (PDF 3), fig2-10.2",
+    "state": "Left edge and plateau level, last edge closes trace. Approximate scan. Not counts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      -0.704607,
+      -0.596206,
+      -0.514905,
+      -0.406504,
+      -0.298103,
+      -0.216802,
+      -0.108401,
+      0.081301,
+      0.189702,
+      0.298103,
+      0.406504,
+      0.514905,
+      0.813008,
+      1.111111,
+      1.219512
+    ],
+    "units": "muB; arbitrary height in pixels",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      951,
+      36.9,
+      211,
+      1
+    ],
+    "pixels": [
+      [
+        925,
+        209
+      ],
+      [
+        929,
+        211
+      ],
+      [
+        932,
+        209
+      ],
+      [
+        936,
+        211
+      ],
+      [
+        940,
+        203
+      ],
+      [
+        943,
+        198
+      ],
+      [
+        947,
+        167
+      ],
+      [
+        954,
+        190
+      ],
+      [
+        958,
+        211
+      ],
+      [
+        962,
+        209
+      ],
+      [
+        966,
+        211
+      ],
+      [
+        970,
+        209
+      ],
+      [
+        981,
+        211
+      ],
+      [
+        992,
+        209
+      ],
+      [
+        996,
+        211
+      ]
+    ],
+    "density_g_cm3": 10.2
+  }
+}

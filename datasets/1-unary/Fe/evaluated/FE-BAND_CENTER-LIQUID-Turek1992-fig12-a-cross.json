@@ -1,0 +1,127 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "BAND_CENTER",
+  "values": [
+    [
+      [
+        -0.074118
+      ],
+      [
+        -0.074118
+      ],
+      [
+        -0.072941
+      ],
+      [
+        -0.067059
+      ],
+      [
+        -0.069412
+      ],
+      [
+        -0.068235
+      ],
+      [
+        -0.067059
+      ],
+      [
+        -0.068235
+      ],
+      [
+        -0.069412
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 255 (PDF 9), fig12-a-cross",
+    "state": "LMTO 3d potential parameter, selected symbols. No site matching or absolute energy reference inferred.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      2.026667,
+      2.117333,
+      2.189333,
+      2.28,
+      2.36,
+      2.426667,
+      2.504,
+      2.682667,
+      2.802667
+    ],
+    "units": "muB; Ry",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      -496,
+      375,
+      154,
+      850
+    ],
+    "pixels": [
+      [
+        264,
+        217
+      ],
+      [
+        298,
+        217
+      ],
+      [
+        325,
+        216
+      ],
+      [
+        359,
+        211
+      ],
+      [
+        389,
+        213
+      ],
+      [
+        414,
+        212
+      ],
+      [
+        443,
+        211
+      ],
+      [
+        510,
+        212
+      ],
+      [
+        555,
+        213
+      ]
+    ],
+    "density_g_cm3": 7.04
+  }
+}

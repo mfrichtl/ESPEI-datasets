@@ -1,0 +1,68 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "MAGNETIC_REGIMES",
+  "values": [
+    [
+      [
+        2.3
+      ],
+      [
+        7.5
+      ],
+      [
+        8.4
+      ],
+      [
+        9.5
+      ],
+      [
+        30
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 250 (PDF 4), sectionIV",
+    "state": "Approximate narrative, dependent on Figs. 2\u20136. Sputter density attribution not verified.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      "expanded mean approximately",
+      "sputter density comparison approximately",
+      "low moments appear near",
+      "near cancellation around",
+      "negative nearest neighbors near"
+    ],
+    "units": [
+      "muB",
+      "g/cm3",
+      "g/cm3",
+      "g/cm3",
+      "percent negative moments"
+    ],
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv"
+  }
+}

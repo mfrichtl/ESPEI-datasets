@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "MAGNETIC_REGIMES",
+  "values": [
+    [
+      [
+        2
+      ],
+      [
+        0.5
+      ],
+      [
+        9
+      ],
+      [
+        0.6
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 250 (PDF 4), sectionIV-KK",
+    "state": "Krauss and Krey [22], approximate secondary summary.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      "low-density center",
+      "low-density SD",
+      "upper density",
+      "upper-density center"
+    ],
+    "units": [
+      "muB",
+      "muB",
+      "g/cm3",
+      "muB"
+    ],
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "MAGNETIC_MOMENT",
+  "values": [
+    [
+      [
+        0.131752
+      ],
+      [
+        0.434783
+      ],
+      [
+        0.843215
+      ],
+      [
+        1.014493
+      ],
+      [
+        1.212121
+      ],
+      [
+        1.462451
+      ],
+      [
+        1.699605
+      ],
+      [
+        1.923584
+      ],
+      [
+        2.094862
+      ],
+      [
+        2.252964
+      ],
+      [
+        2.371542
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 249 (PDF 3), fig3-fccAF",
+    "state": "Moruzzi et al. [10] calculated comparison. AF ordinate is sublattice magnitude, not net.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      10.31068,
+      10.407767,
+      10.679612,
+      10.970874,
+      11.281553,
+      11.68932,
+      12.097087,
+      12.504854,
+      12.932039,
+      13.378641,
+      13.864078
+    ],
+    "units": "angstrom^3/atom; muB/atom",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      392.0,
+      51.5,
+      1383,
+      75.9
+    ],
+    "pixels": [
+      [
+        923,
+        1373
+      ],
+      [
+        928,
+        1350
+      ],
+      [
+        942,
+        1319
+      ],
+      [
+        957,
+        1306
+      ],
+      [
+        973,
+        1291
+      ],
+      [
+        994,
+        1272
+      ],
+      [
+        1015,
+        1254
+      ],
+      [
+        1036,
+        1237
+      ],
+      [
+        1058,
+        1224
+      ],
+      [
+        1081,
+        1212
+      ],
+      [
+        1106,
+        1203
+      ]
+    ]
+  }
+}

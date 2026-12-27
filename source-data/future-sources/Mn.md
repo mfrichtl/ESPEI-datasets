@@ -33,3 +33,5 @@
 - [ ] [Craievich (1994)](https://doi.org/10.1103/PhysRevLett.72.3076) — [Chang et al. (1995)](../Chang1995.md) [1], check Bain calculations, magnetic order and fixed volumes before comparison.
 
 - [ ] [Benigni](../Benigni2021.md) [S. Bigdeli [26]](https://doi.org/10.1002/pssb.201552203) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.
+
+- [ ] [Moruzzi et al. (1989)](https://doi.org/10.1103/PhysRevB.39.6957) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [10]. Check calculated FCC branch volumes, spin states and energy crossings; dependent Fe comparison in Fig. 3. See [Fe](Fe.md).

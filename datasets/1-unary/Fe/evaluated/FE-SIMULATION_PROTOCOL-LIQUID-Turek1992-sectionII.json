@@ -1,0 +1,74 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "SIMULATION_PROTOCOL",
+  "values": [
+    [
+      [
+        1000000000000000.0
+      ],
+      [
+        50
+      ],
+      [
+        4
+      ],
+      [
+        1000000000000.0
+      ],
+      [
+        1458
+      ],
+      [
+        64
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 248 (PDF 2), sectionII",
+    "state": "Fe preparation, separate MD runs; comparison rate gives distorted crystal. Not electronic temperatures.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      "approximate initial rate",
+      "first endpoint",
+      "slow finish",
+      "comparison rate",
+      "large model",
+      "electronic cell"
+    ],
+    "units": [
+      "K/s",
+      "K",
+      "K",
+      "K/s",
+      "atoms",
+      "atoms"
+    ],
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv"
+  }
+}

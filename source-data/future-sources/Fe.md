@@ -697,7 +697,7 @@
 - [ ] [Matsubara (1974)](https://doi.org/10.1143/ptp.52.1124) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [14]: Distribution method for Ising mixtures, check restrictions. [Kakehashi (1990)](../Kakehashi1990-Fe.md) [28]: Theory lead: check approximations and reference conventions. [Kakehashi (1990)](../Kakehashi1990-Fe.md) [48]: Theory lead: check approximations and reference conventions.
 - [ ] [Yu (1994)](https://doi.org/10.1103/physrevb.49.352) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [15]: Finite-temperature model; verify density transition and alloy coverage. See [Fe-Zr](Fe-Zr.md).
 - [ ] [Krompiewski (1987)](https://doi.org/10.1016/0304-8853(87)90107-7) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [16]: Fe–B simulation, check whether pure Fe compression is actually covered. See [B-Fe](B-Fe.md). [Kakehashi (1990)](../Kakehashi1990-Fe.md) [9]: Fe–B calculation; verify role of disorder. See [B-Fe](B-Fe.md).
-- [ ] [Turek & Hafner (1992)](https://doi.org/10.1103/PhysRevB.46.247) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [17]: starts at 247, not printed 246. Verify density grid, moment definitions and Fig. 5 crosses.
+- [x] [Turek & Hafner (1992)](https://doi.org/10.1103/PhysRevB.46.247) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [17]: starts at 247, not printed 246. Disabled collinear moments, DOS and local environment; Fig. 5 replot compared in the [audit](../Turek1992-Fe-Co.md). See [Co](Co.md).
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [18]: Skriver, The LMTO Method (1984), method reference.
 - [ ] [Nowak (1991)](https://doi.org/10.1103/physrevb.44.3577) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [19]: Fe80B20 recursion; check local vs averaged potential. See [B-Fe](B-Fe.md).
 - [ ] [Bratkovsky (1993)](https://doi.org/10.1088/0953-8984/5/19/018) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [20]: Averaging and electronic structure in Ni–B, Fe–B and Zr–Be. See [B-Fe](B-Fe.md), [B-Ni](B-Ni.md), [Be-Zr](Be-Zr.md).
@@ -999,3 +999,27 @@
 - [ ] [Zhang](../Zhang2010.md) [20] [Way (2007)](https://doi.org/10.1016/j.actamat.2006.12.032) — Primary lead for the Zr-based comparison; verify viscosity ranges and order interpretation, no Fe transfer. See [Be-Cu-Ni-Ti-Zr](Be-Cu-Ni-Ti-Zr.md).
 - [ ] [Zhang](../Zhang2010.md) [33] [Greaves (2003)](https://doi.org/10.1038/nmat963) — Method comparison: identify material and pressure/temperature protocol before using polyamorphism analogy.
 - [ ] [Zhang](../Zhang2010.md) [39] [Sen (2006)](https://doi.org/10.1103/PhysRevLett.97.025504) — Method comparison: identify material and pressure/temperature protocol before using polyamorphism analogy.
+
+- [ ] [Mathur (1983)](https://doi.org/10.1007/BF01436287) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [20]. Check calculated spin DOS, volume and normalization.
+
+- [ ] [Krauss & Krey (1991)](https://doi.org/10.1016/0304-8853(91)90416-8) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [22]. Recover original tight-binding moment distributions and Fig. 3 crosses; check overlap with Kakehashi [34].
+
+- [ ] [Xu et al. (1991)](https://doi.org/10.1063/1.348009) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [23]. Check calculated glass moment distribution, electronic self-consistency and imposed density.
+
+- [ ] [Kakehashi (1991)](https://doi.org/10.1103/PhysRevB.43.10820) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [17]. Local-environment magnetic theory; compare the 1990 model and separate alloy extrapolations.
+
+- [ ] [Moruzzi et al. (1989)](https://doi.org/10.1103/PhysRevB.39.6957) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [10]. Check calculated FCC branch volumes, spin states and energy crossings; dependent Fe comparison in Fig. 3. See [Mn](Mn.md).
+
+- [ ] [Hausleitner et al. (1991)](https://doi.org/10.1088/0953-8984/3/11/017) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [30]. Check simulated melt diffraction, density, force model and experimental parents before comparison with quenched cells. See [Co](Co.md).
+
+- [ ] [Hausleitner & Hafner (1992), II](https://doi.org/10.1103/PhysRevB.45.128) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [25b]. Check glass force model and structural inputs against Part I and [24]; possible common structures. See [Co](Co.md).
+
+- [ ] [Jarlborg & Peter (1984)](https://doi.org/10.1016/0304-8853(84)90293-2) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [34]. Check crystalline magnetic calculations and Curie scales; HCP Co moment quoted on p. 250. See [Co](Co.md), [Ni](Ni.md).
+
+- [ ] [Himpsel (1991)](https://doi.org/10.1103/PhysRevLett.67.2363) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [3]. Check film exchange splitting and substrates; p. 255 comparison is not a bulk glass measurement. See [Ag-Fe](Ag-Fe.md), [Cu-Fe](Cu-Fe.md).
+
+- [ ] [Kübler (1981)](https://doi.org/10.1016/0375-9601(81)90311-X) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [8]. Verify calculated BCC/FCC polarizations at matched volumes and ordering.
+
+- [ ] [Wang et al. (1985)](https://doi.org/10.1103/PhysRevLett.54.1852) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [9]. Verify calculated magnetic structure energies at matched volumes and ordering.
+
+- [ ] [Kübler (1989)](https://doi.org/10.1016/0038-1098(89)90662-5) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [12]. Verify calculated HCP magnetic stability at matched volumes and ordering.

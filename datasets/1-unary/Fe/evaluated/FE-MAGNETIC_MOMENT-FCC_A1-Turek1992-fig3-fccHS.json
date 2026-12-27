@@ -1,0 +1,90 @@
+{
+  "disabled": true,
+  "bibtex": "Turek1992Lorenz17",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "MAGNETIC_MOMENT",
+  "values": [
+    [
+      [
+        2.437418
+      ],
+      [
+        2.516469
+      ],
+      [
+        2.59552
+      ],
+      [
+        2.648221
+      ],
+      [
+        2.700922
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.46.247",
+    "snapshot_sha256": "4ea02f640a45cea64b46b9c69cc90bd921ecd30bb4079f4c1bfe5ae37323cf24",
+    "locator": "p. 249 (PDF 3), fig3-fccHS",
+    "state": "Moruzzi et al. [10] calculated comparison. AF ordinate is sublattice magnitude, not net.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0, P=101325 placeholders. LIQUID includes solid glass. Static calculations or comparisons, not melt measurements.",
+    "axis_values": [
+      11.92233,
+      12.330097,
+      12.796117,
+      13.300971,
+      13.76699
+    ],
+    "units": "angstrom^3/atom; muB/atom",
+    "audit": "source-data/Turek1992-Fe-Co.md",
+    "raw": "source-data/Turek1992-Fe-Co.csv",
+    "calibration": [
+      392.0,
+      51.5,
+      1383,
+      75.9
+    ],
+    "pixels": [
+      [
+        1006,
+        1198
+      ],
+      [
+        1027,
+        1192
+      ],
+      [
+        1051,
+        1186
+      ],
+      [
+        1077,
+        1182
+      ],
+      [
+        1101,
+        1178
+      ]
+    ]
+  }
+}

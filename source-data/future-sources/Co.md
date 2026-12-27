@@ -148,3 +148,17 @@
 - [ ] [Craievich (1994)](https://doi.org/10.1103/PhysRevLett.72.3076) — [Chang et al. (1995)](../Chang1995.md) [1], check Bain calculations, magnetic order and fixed volumes before comparison.
 
 - [ ] [Benigni](../Benigni2021.md) [Z. Li [14]](https://doi.org/10.1002/pssb.201600231) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.
+
+- [x] [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) — disabled calculated glass moments, DOS and crystalline comparisons. See [Fe](Fe.md).
+
+- [ ] [Hausleitner et al. (1991)](https://doi.org/10.1088/0953-8984/3/11/017) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [30]. Check simulated melt diffraction, density, force model and experimental parents before comparison with quenched cells. See [Fe](Fe.md).
+
+- [ ] [Hausleitner & Hafner (1992), II](https://doi.org/10.1103/PhysRevB.45.128) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [25b]. Check glass force model and structural inputs against Part I and [24]; possible common structures. See [Fe](Fe.md).
+
+- [ ] [Jarlborg & Peter (1984)](https://doi.org/10.1016/0304-8853(84)90293-2) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [34]. Check crystalline magnetic calculations and Curie scales; HCP Co moment quoted on p. 250. See [Fe](Fe.md), [Ni](Ni.md).
+
+- [ ] [Blaha et al. (1988)](https://doi.org/10.1103/PhysRevB.38.9368) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [35]. Check HCP electronic structure and quoted Co moment, p. 250.
+
+- [ ] [Janak (1978)](https://doi.org/10.1016/0038-1098(78)90354-X) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [37]. Check FCC magnetic calculation behind p. 250 Co comparison.
+
+- [ ] [Prinz (1985)](https://doi.org/10.1103/PhysRevLett.54.1051) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [1]. Check epitaxial BCC Co structure and substrate constraints.
