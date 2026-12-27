@@ -12,3 +12,5 @@
 - [ ] [Angell–Moynihan](../Angell2000.md) [31] [W.A. Phillips, U. Buchenau, N. Nucker, A.-J. Dianoux, and W. Petry](https://doi.org/10.1103/PhysRevLett.63.2381) — Primary or reanalysis: distinguish vibrational, relaxational and thermal-history signals.
 - [ ] [Angell–Moynihan](../Angell2000.md) [38] [M. Goldstein](https://doi.org/10.1063/1.432063) — Primary or reanalysis: distinguish vibrational, relaxational and thermal-history signals.
 - [ ] [Angell–Moynihan](../Angell2000.md) [40] [U. Buchenau and R. Zorn](https://doi.org/10.1209/0295-5075/18/6/009) — Primary or reanalysis: distinguish vibrational, relaxational and thermal-history signals.
+
+- [ ] [Garden & Guillou (2021)](../Garden2021.md), Table 2 — trace literature parents for Se; no row citations, molar bases and rate conventions require verification.

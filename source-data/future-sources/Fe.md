@@ -922,7 +922,7 @@
 - [ ] [Benigni](../Benigni2021.md) [C.T. Moynihan [78]](https://doi.org/10.1016/0022-3093(91)90335-4) — Relaxation law comparison only for Fe; check original rate, history and time convention in Table 5. See [B-O](B-O.md).
 - [ ] [Benigni](../Benigni2021.md) [M.A. Debolt [80]](https://doi.org/10.1111/j.1151-2916.1976.tb09377.x) — Relaxation law comparison only for Fe; check original rate, history and time convention in Table 5. See [B-O](B-O.md).
 - [ ] [Benigni](../Benigni2021.md) [P.K. Gupta [106]](https://doi.org/10.1063/1.432870) — Pressure extension: verify response definitions and the single-variable test; do not transfer the oxide ratio. See [B-O](B-O.md).
-- [ ] [Garden & Guillou, Thermodynamics of Glasses](https://doi.org/10.1002/9781118801017.ch3.2) — follow-up to [Benigni](../Benigni2021.md), check Eq. 13 state-enthalpy derivative against Benigni Eqs. 24–26.
+- [x] [Garden & Guillou (2021)](../Garden2021.md) — state-enthalpy derivative and entropy balance checked against Benigni; disabled [PVAc](C-H-O.md) and [o-terphenyl](C-H.md) comparisons.
 
 - [x] [Angell & Moynihan (2000)](../Angell2000.md) — Benigni [37]; cooperative model checked, secondary spectra disabled. See [Ni–Zr](Ni-Zr.md).
 - [ ] [Benigni 2023](../Benigni2023.md) [55] [Zhang (2010)](https://doi.org/10.1063/1.3457670) — Method comparison: check cooperative excitation and fragility evidence before interpreting Fe Cp; distinguish rate effects.
@@ -947,3 +947,18 @@
 - [ ] [Angell–Moynihan](../Angell2000.md) [69] [W. Kob, F. Sciortino, and P. Tartaglia](https://doi.org/10.1209/epl/i2000-00191-8) — Simulation comparison: verify reduced units, model identity and equilibrium window; no experimental Ni₃P assignment. See [Ni-P](Ni-P.md).
 - [ ] [Angell–Moynihan](../Angell2000.md) [37] [A.V. Granato](https://doi.org/10.1016/0022-3697(94)90112-0) — Metallic-glass comparison: check defect population, alloy identity and annealing history; no pure Fe constraint. See [Ni-Zr](Ni-Zr.md).
 - [ ] [Angell–Moynihan](../Angell2000.md) [43] [J.-B. Suck](https://doi.org/10.1007/978-3-642-93419-3_24) — Metallic-glass comparison: check defect population, alloy identity and annealing history; no pure Fe constraint. See [Ni-Zr](Ni-Zr.md).
+
+- [ ] [Garden & Guillou](../Garden2021.md) [3] [Takada (2015)](https://doi.org/10.1016/j.jnoncrysol.2015.08.019) — Method comparison: check affinity, entropy exchange and irreversible contribution before assigning frozen entropy.
+- [ ] [Garden & Guillou](../Garden2021.md) [4] De Donder, T. and Van Rysselberghe, P. (1936). Thermodynamic Theory of Affinity, A Book of Principles. Stanford: Stanford University Press. — Method comparison: check affinity, entropy exchange and irreversible contribution before assigning frozen entropy.
+- [ ] [Garden & Guillou](../Garden2021.md) [14] Leuzzi, L. and Nieuwenhuizen, T. (2008). Thermodynamics of the Glassy State. New York: Taylor & Francis. — Method comparison: check affinity, entropy exchange and irreversible contribution before assigning frozen entropy.
+- [ ] [Garden & Guillou](../Garden2021.md) [20] [Bestul (1965)](https://doi.org/10.1063/1.1696735) — Method comparison: check affinity, entropy exchange and irreversible contribution before assigning frozen entropy.
+- [ ] [Garden & Guillou](../Garden2021.md) [21] [Tombari (2014)](https://doi.org/10.1063/1.4892588) — Method comparison: check affinity, entropy exchange and irreversible contribution before assigning frozen entropy.
+- [ ] [Garden & Guillou](../Garden2021.md) [8] [Garden (2012)](https://doi.org/10.1515/jnetdy-2011-0036) — Method comparison: verify fictive-temperature, pressure or relaxation conventions and rate dependence.
+- [ ] [Garden & Guillou](../Garden2021.md) [12] [Tool (1945)](https://doi.org/10.6028/jres.034.007) — Method comparison: verify fictive-temperature, pressure or relaxation conventions and rate dependence.
+- [ ] [Garden & Guillou](../Garden2021.md) [13] [Tool (1946)](https://doi.org/10.1111/j.1151-2916.1946.tb11592.x) — Method comparison: verify fictive-temperature, pressure or relaxation conventions and rate dependence.
+- [ ] [Garden & Guillou](../Garden2021.md) [22] [Moynihan (1976)](https://doi.org/10.1111/j.1749-6632.1976.tb39688.x) — Method comparison: verify fictive-temperature, pressure or relaxation conventions and rate dependence.
+- [ ] [Garden & Guillou](../Garden2021.md) [23] [Narayanaswamy (1971)](https://doi.org/10.1111/j.1151-2916.1971.tb12186.x) — Method comparison: verify fictive-temperature, pressure or relaxation conventions and rate dependence.
+- [ ] [Garden & Guillou](../Garden2021.md) [17] [Simha (1969)](https://doi.org/10.1021/ma60010a005) — Model comparison: check lattice-hole basis and pressure coupling; recover o-terphenyl protocols from [19] for Figs. 5 and 7. See [C-H](C-H.md).
+- [ ] [Garden & Guillou](../Garden2021.md) [19] [Garden (2012)](https://doi.org/10.1063/1.4733333) — Model comparison: check lattice-hole basis and pressure coupling; recover o-terphenyl protocols from [19] for Figs. 5 and 7. See [C-H](C-H.md).
+- [ ] [Garden & Guillou](../Garden2021.md) [25] [Swallen (2007)](https://doi.org/10.1126/science.1135795) — Preparation comparison: distinguish deposited and melt-quenched glasses and limiting fictive temperature from kinetic onset.
+- [ ] [Garden & Guillou](../Garden2021.md) [26] [Rodríguez-Tinoco (2016)](https://doi.org/10.1038/srep34296) — Preparation comparison: distinguish deposited and melt-quenched glasses and limiting fictive temperature from kinetic onset.

@@ -1,0 +1,58 @@
+{
+  "disabled": true,
+  "bibtex": "GardenGuillou2021",
+  "doi": "10.1002/9781118801017.ch3.2",
+  "sha256": "de6dde1801b6ee46d7a67acc9d61a3d7ab6efc380bcb105978b6eccd34b4276a",
+  "components": [
+    "SE"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_SE": [
+      1.0
+    ]
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "GLASS_COMPARISON",
+  "values": [
+    [
+      [
+        295
+      ],
+      [
+        3.6
+      ],
+      [
+        2.4
+      ],
+      [
+        207
+      ],
+      [
+        226
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 266 (PDF 6), table2",
+    "material": "Se",
+    "axis": [
+      "Tg K",
+      "residual entropy J/(K mol)",
+      "PD ratio",
+      "TK K",
+      "VFT T0 K"
+    ],
+    "note": "Literature, row sources and protocols unspecified. Molar basis as printed. ",
+    "conditions": "Nominal 1 atm placeholder, no pressure reported. T=0 placeholder for scalar inventories. X nominal atom fractions. See Garden2021.md."
+  }
+}

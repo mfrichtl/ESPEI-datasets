@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "bibtex": "GardenGuillou2021",
+  "doi": "10.1002/9781118801017.ch3.2",
+  "sha256": "de6dde1801b6ee46d7a67acc9d61a3d7ab6efc380bcb105978b6eccd34b4276a",
+  "components": [
+    "C",
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      280.162602,
+      284.065041,
+      287.96748,
+      292.03252,
+      295.934959,
+      300.0,
+      304.065041,
+      308.130081
+    ],
+    "X_C": [
+      0.3333333333333333
+    ],
+    "X_H": [
+      0.5
+    ],
+    "X_O": [
+      0.16666666666666666
+    ]
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "CONFIG_H",
+  "values": [
+    [
+      [
+        -12.18300653594771
+      ],
+      [
+        -11.50326797385621
+      ],
+      [
+        -10.82352941176471
+      ],
+      [
+        -10.1437908496732
+      ],
+      [
+        -9.4640522875817
+      ],
+      [
+        -8.7843137254902
+      ],
+      [
+        -8.10457516339869
+      ],
+      [
+        -7.42483660130719
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 265 (PDF 5), fig4-eq",
+    "material": "PVAc",
+    "axis": [
+      280.162602,
+      284.065041,
+      287.96748,
+      292.03252,
+      295.934959,
+      300.0,
+      304.065041,
+      308.130081
+    ],
+    "note": "Open circles; integrated extrapolation. Inset repeats curve.",
+    "conditions": "Nominal 1 atm placeholder, no pressure reported. T=0 placeholder for scalar inventories. X nominal atom fractions. See Garden2021.md.",
+    "unit": "J relative to 360 K",
+    "pixels": [
+      [
+        566,
+        792
+      ],
+      [
+        590,
+        779
+      ],
+      [
+        614,
+        766
+      ],
+      [
+        639,
+        753
+      ],
+      [
+        663,
+        740
+      ],
+      [
+        688,
+        727
+      ],
+      [
+        713,
+        714
+      ],
+      [
+        738,
+        701
+      ]
+    ],
+    "calibration": [
+      565,
+      559,
+      1057,
+      865,
+      280,
+      0,
+      360,
+      -16
+    ]
+  }
+}

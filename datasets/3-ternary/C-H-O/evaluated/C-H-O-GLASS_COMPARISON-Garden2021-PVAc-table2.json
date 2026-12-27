@@ -1,0 +1,61 @@
+{
+  "disabled": true,
+  "bibtex": "GardenGuillou2021",
+  "doi": "10.1002/9781118801017.ch3.2",
+  "sha256": "de6dde1801b6ee46d7a67acc9d61a3d7ab6efc380bcb105978b6eccd34b4276a",
+  "components": [
+    "C",
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_C": [
+      0.3333333333333333
+    ],
+    "X_H": [
+      0.5
+    ],
+    "X_O": [
+      0.16666666666666666
+    ]
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "GLASS_COMPARISON",
+  "values": [
+    [
+      [
+        301
+      ],
+      [
+        2.2
+      ],
+      [
+        239
+      ],
+      [
+        250
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 266 (PDF 6), table2",
+    "material": "PVAc",
+    "axis": [
+      "Tg K",
+      "PD ratio",
+      "TK K",
+      "VFT T0 K"
+    ],
+    "note": "Literature, row sources and protocols unspecified. Molar basis as printed. Residual entropy NA (no crystal).",
+    "conditions": "Nominal 1 atm placeholder, no pressure reported. T=0 placeholder for scalar inventories. X nominal atom fractions. See Garden2021.md."
+  }
+}

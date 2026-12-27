@@ -1,0 +1,51 @@
+{
+  "disabled": true,
+  "bibtex": "GardenGuillou2021",
+  "doi": "10.1002/9781118801017.ch3.2",
+  "sha256": "de6dde1801b6ee46d7a67acc9d61a3d7ab6efc380bcb105978b6eccd34b4276a",
+  "components": [
+    "C",
+    "H",
+    "O"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_C": [
+      0.3333333333333333
+    ],
+    "X_H": [
+      0.5
+    ],
+    "X_O": [
+      0.16666666666666666
+    ]
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "FICTIVE_INTERSECTION",
+  "values": [
+    [
+      [
+        309.14
+      ],
+      [
+        -7.34
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 265 (PDF 5), fig4-inset",
+    "material": "PVAc",
+    "axis": [
+      "limiting fictive T K",
+      "relative sample H J"
+    ],
+    "note": "Graphical point M, zoom x=313..523 maps 295..325 K, y=632..769 maps \u22125..\u221210 J, crop offset (500,50); local pixel (412,696).",
+    "conditions": "Nominal 1 atm placeholder, no pressure reported. T=0 placeholder for scalar inventories. X nominal atom fractions. See Garden2021.md."
+  }
+}

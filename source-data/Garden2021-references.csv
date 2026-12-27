@@ -1,0 +1,27 @@
+number,printed_locator,matched_or_candidate_DOI,key_or_status
+1,"Jones, G.O. and Simon, F.E. (1949). Qu’est-ce qu’un verre? Endeavour 8: 175–181. (in French and in German).",,lead
+2,"Nernst, W. (1969). The New Heat Theorem. New York: Dover.",,lead
+3,"Takada, A., Conradt, R., and Richet, P. (2015). J. Non Cryst. Solids 429: 33–44.",10.1016/j.jnoncrysol.2015.08.019,Garden2021Ref3
+4,"De Donder, T. and Van Rysselberghe, P. (1936). Thermodynamic Theory of Affinity, A Book of Principles. Stanford: Stanford University Press.",,lead
+5,"Wondraczek, L., Mauro, J.C., Eckert, J. et al. (2011). Towards ultrastrong glasses. Adv. Mater. 23: 4578–4586.",10.1002/adma.201102795,Garden2021Ref5
+6,"Angell, C.A. (1995). Formation of glasses from liquids and biopolymers. Science 267: 1924–1935.",10.1126/science.267.5206.1924,Benigni2021Ref43
+7,"Prigogine, I. and Defay, R. (1950). Thermodynamique Chimique, Nouvelle Rédaction. Liège: Desoer; Chemical Thermodynamics (London: Longmans, 1954).",,lead
+8,"Garden, J.-L., Guillou, H., Richard, J., and Wondraczek, L. (2012). Non-equilibrium configurational Prigogine- Defay ratio. J. Non-Equilib. Thermodyn. 37: 143–177.",10.1515/jnetdy-2011-0036,Garden2021Ref8
+9,"Davies, R.O. and Jones, G.O. (1953). Thermodynamic and kinetic properties of glasses. Adv. Phys. (Phil. Mag. Suppl.) 2: 370–410.",10.1080/00018735300101252,Davies1953Agren2
+10,"Kauzmann, W. (1948). The nature of the glassy state and the behavior of liquids at low temperature. Chem. Rev. 43: 219–256.",10.1021/cr60135a002,Kauzmann1948Agren1
+11,"Nemilov, S.V. (1995). Thermodynamic and Kinetic Aspects of the Vitreous State. Boca Raton: CRC Press.",,lead
+12,"Tool, A.Q. (1945). Relaxation of stresses in annealing glass. J. Res. Natl. Bur. Stand. 34: 199–211.",10.6028/jres.034.007,lead
+13,"Tool, A.Q. (1946). Relation between inelastic deformability and thermal expansion of glass in its annealing range. J. Am. Ceram. Soc. 29: 240–253.",10.1111/j.1151-2916.1946.tb11592.x,lead
+14,"Leuzzi, L. and Nieuwenhuizen, T. (2008). Thermodynamics of the Glassy State. New York: Taylor & Francis.",,lead
+15,"Adam, G. and Gibbs, J.H. (1965). On the temperature dependence of cooperative relaxation properties in glass- forming liquids. J. Chem. Phys. 43: 139–146.",10.1063/1.1696442,Benigni2021Ref81
+16,"Binder, K. and Kob, W. (2011). Glassy Materials and Disordered Solids. Singapore: World Scientific.",10.1142/7300,Garden2021Ref16
+17,"Simha, R. and Somcynsky, T. (1969). On the statistical thermodynamics of spherical and chain molecule fluids. Macromolecules 2: 342–350.",10.1021/ma60010a005,Garden2021Ref17
+18,"Möller, J., Gutzow, I., and Schmelzer, J.W.P. (2006). Freezing-in and production of entropy in vitrification. J. Chem. Phys. 125: 094505-1–094505-13.",10.1063/1.2346673,Benigni2021Ref76
+19,"Garden, J.-L., Guillou, H., Richard, J., and Wondraczek, L. (2012). Affinity and its derivatives in the glass transition process. J. Chem. Phys. 137: 024505-1–024505-10.",10.1063/1.4733333,Garden2021Ref19
+20,"Bestul, A.B. and Chang, S.S. (1965). Limits on calorimetric residual entropies of glasses. J. Chem. Phys. 43: 4532–4533.",10.1063/1.1696735,Garden2021Ref20
+21,"Tombari, E. and Johari, G.P. (2014). Change in entropy in thermal hysteresis of liquid-glass-liquid transition and consequences of violating the Clausius theorem. J. Chem. Phys. 141: 074502-1–074502-5.",10.1063/1.4892588,Garden2021Ref21
+22,"Moynihan, C.T., Macedo, P.B., Montrose, C.J. et al. (1976). Structural relaxation in vitreous materials. Ann. N. Y. Acad. Sci. 279: 15–35.",10.1111/j.1749-6632.1976.tb39688.x,Garden2021Ref22
+23,"Narayanaswamy, O.S. (1971). A model of structural relaxation in glass. J. Am. Ceram. Soc. 54: 491–498.",10.1111/j.1151-2916.1971.tb12186.x,lead
+24,"Cangialosi, D. (2014). Dynamics and thermodynamics of polymer glasses. J. Phys. Condens. Matter 26: 153101-1– 153101-19.",10.1088/0953-8984/26/15/153101,lead
+25,"Swallen, S.F., Kearns, K.L., Mapes, M.K. et al. (2007). Organic glasses with exceptional thermodynamic and kinetic stability. Science 315: 353–356.",10.1126/science.1135795,Garden2021Ref25
+26,"Rodríguez-Tinoco, C., González-Silveira, M., Barrio, M. et al. (2016). Ultrastable glasses portray similar behaviour to ordinary glasses at high pressure. Sci. Rep. 6: 34296–1–10.",10.1038/srep34296,lead
