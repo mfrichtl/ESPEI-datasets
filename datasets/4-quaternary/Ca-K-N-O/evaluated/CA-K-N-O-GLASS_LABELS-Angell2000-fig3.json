@@ -1,0 +1,54 @@
+{
+  "bibtex": "Becker2014Ref32",
+  "doi": "10.1007/s11663-000-0095-y",
+  "sha256": "fb67a10b5b9f865a1b87355ad2e5c56cfce1d04fd603f969e9ed71a7f4a4356a",
+  "disabled": true,
+  "components": [
+    "CA",
+    "K",
+    "N",
+    "O"
+  ],
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_CA": [
+      0.06060606060606061
+    ],
+    "X_K": [
+      0.09090909090909091
+    ],
+    "X_N": [
+      0.21212121212121213
+    ],
+    "X_O": [
+      0.6363636363636364
+    ]
+  },
+  "output": "GLASS_LABELS",
+  "values": [
+    [
+      [
+        333
+      ],
+      [
+        1.8
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 592 (PDF 6), fig3",
+    "axis": [
+      "Tg K",
+      "F per [39]"
+    ],
+    "note": "Secondary [39]. CKN 0.4Ca(NO3)2 + 0.6KNO3.",
+    "conditions": "P nominal, T=0 placeholder where unspecified. X are nominal atomic fractions."
+  }
+}

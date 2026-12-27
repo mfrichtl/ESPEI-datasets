@@ -13,3 +13,8 @@
 
 - [ ] [Benigni 2023](../Benigni2023.md) [51] [Wilding (2006)](https://doi.org/10.1039/b517775h) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [P](P.md), [Si](Si.md), [Ge-O](Ge-O.md), [O-Si](O-Si.md), [C-H-O-P](C-H-O-P.md).
 - [ ] [Benigni 2023](../Benigni2023.md) [52] [Tanaka (2020)](https://doi.org/10.1063/5.0021045) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [P](P.md), [Si](Si.md), [Ge-O](Ge-O.md), [O-Si](O-Si.md), [C-H-O-P](C-H-O-P.md).
+
+- [ ] [Angell–Moynihan](../Angell2000.md) [49] [W.D. Luedtke and U. Landman](https://doi.org/10.1103/PhysRevB.37.4656) — Model or primary comparison: verify material and whether the reported anomaly is simulated or measured. See [Si](Si.md).
+- [ ] [Angell–Moynihan](../Angell2000.md) [50] [C.A. Angell, S. Borick, and M. Grabow](https://doi.org/10.1016/S0022-3093(96)00261-X) — Model or primary comparison: verify material and whether the reported anomaly is simulated or measured. See [Si](Si.md).
+- [ ] [Angell–Moynihan](../Angell2000.md) [51] [F.H. Stillinger and T. Weber](https://doi.org/10.1103/PhysRevB.31.5262) — Model or primary comparison: verify material and whether the reported anomaly is simulated or measured. See [Si](Si.md).
+- [ ] [Angell–Moynihan](../Angell2000.md) [61] [S. Ansell, S. Krishnan, J.F. Felten, and D.L. Price](https://doi.org/10.1088/0953-8984/10/3/005) — Model or primary comparison: verify material and whether the reported anomaly is simulated or measured. See [Si](Si.md).

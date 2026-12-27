@@ -450,3 +450,8 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [S](S.md)
 - [P](P.md)
 - [C-H-O-P](C-H-O-P.md)
+- [Ni-P](Ni-P.md)
+- [Ca-K-N-O](Ca-K-N-O.md)
+- [Ge-Se](Ge-Se.md)
+- [As-Ge-Se](As-Ge-Se.md)
+- [Br-Ge-S](Br-Ge-S.md)

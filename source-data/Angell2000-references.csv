@@ -1,0 +1,81 @@
+printed,Crossref_CR,publisher_locator,candidate_DOI,key_or_status
+1,1,"C.A. Angell: J. Phys. Chem., 1971, vol. 75, pp. 3698–3705.",10.1021/j100693a010,lead
+2,2,"C.A. Angell and K.J. Rao: J. Chem. Phys., 1972, vol. 57, pp. 470–81.",10.1063/1.1677987,Benigni2021Ref7
+3,3,"T. Krausche and W. Nadler: Phys. Rev. A, 1991, vol. 44, pp. R7888-R7890; Z. Phys. B, 1992, vol. 86, pp. 433–42.",10.1103/PhysRevA.44.R7888,lead
+4,4,"J.H. Hildebrand: Proc. Nat. Acad. Sci., 1929, vol. 13, p. 267.",10.1073/pnas.13.5.267,Angell2000Ref4
+5,5,"E.A. Guggenheim: Mixtures, Oxford University Press, New York, NY, 1952.",,lead
+6a,6,"M. Blander: J. Phys. Chem., 1959, vol. 63, p. 1262.",10.1021/j150578a012,Angell2000Ref6a
+6b,7,"M. Blander: J. Chem. Phys., 1961, vol. 34, p. 432.",10.1063/1.1700968,Angell2000Ref6b
+6c,8,"A.D. Pelton and M. Blander: Metall. Trans. B, 1986, vol. 17B, pp. 805–15.",10.1007/BF02657144,lead
+7,9,"C.A. Angell, B.E. Richards, and V. Velikov: J. Phys. Condensed Matter, 1999, vol. 11, pp. 75–94.",10.1088/0953-8984/11/10A/005,lead
+8,10,"E.J. Rapoport: J. Chem. Phys., 1967, vol. 46, p. 2891; J. Chem. Phys., 1968, vol. 48, p. 1433.",10.1063/1.1841150,lead
+9a,11,"E.G. Ponyatovsky and O.I. Barkalov: Mater. Sci. Rep., 1992, vol. 8, pp. 147–91.",10.1016/0920-2307(92)90007-N,Angell2000Ref9a
+9b,12,"E.G. Ponyatovsky, V.V. Sinitsyn, and T.A. Pozdnyakova: JETP Lett., 1994, vol. 60, pp. 360–63.",,lead
+10,13,"C.T. Moynihan: Mater. Res. Soc. Symp. Proc., 1997, vol. 455, pp. 411–25.",10.1557/PROC-455-411,lead
+11,14,"A.V. Granato: Phys. Rev. Lett., 1992, vol. 68, pp. 974–77; Metall. Mater. Trans A, 1998, vol. 29A, pp. 1837–43.",10.1103/PhysRevLett.68.974,Angell2000Ref11
+12,15,"M. Goldstein: J. Chem. Phys., 1969, vol. 51, pp. 3728–39.",10.1063/1.1672587,lead
+13,16,"F.H. Stillinger and T.A. Weber: Science, 1984, vol. 225, pp. 983–89.",10.1126/science.225.4666.983,Angell2000Ref13
+14,17,"S. Sastry, P.G. Debenedetti, and F.H. Stillinger: Nature, 1998, vol. 393, pp. 554–57.",10.1038/31146,lead
+15,18,"P.H. Poole, T. Grande, C.A. Angell, and P.F. McMillan: Science, 1997, vol. 275, pp. 322–23.",10.1126/science.275.5298.322,lead
+16,19,"J.P.K. Doye, D.J. Wales, and M.A. Miller: J. Chem. Phys., 1998, vol. 109, pp. 8143–53.",10.1063/1.477477,lead
+17,20,"G. Adams and J.H. Gibbs: J. Chem. Phys., 1965, vol. 43, p. 139.",10.1063/1.1696442,Benigni2021Ref81
+18a,21,"C.M. Davis, Jr. and T.A. Litovitz: J. Chem. Phys., 1965, vol. 42, pp. 2563–76.",10.1063/1.1696333,lead
+18b,22,"P. Macedo, W. Capps, and T. A. Litovitz: J. Chem. Phys., 1966, vol. 44, p. 3357",10.1063/1.1727238,Benigni2021Ref15
+18c,23,"C.A. Angell and J. Wong: J. Chem. Phys., 1970, vol. 53, p. 2053",10.1063/1.1674287,lead
+18d,24,"J. Perez: J. Phys., 1984, vol. 46 (C10), pp. 427–35.",,lead
+19a,25,"C.A. Angell: J. Phys. Cond. Matter, 2000, vol. 12, pp. 1–13.",10.1088/0953-8984/12/29/318,Benigni2023Ref46
+19b,26,"K. Ito, C.T. Moynihan, and C.A. Angell: Nature, 1999, vol. 398, pp. 492–5.",10.1038/19042,Angell2000Ref19b
+19c,27,"C.A. Angell: J. Non-Cryst. Sol., 1991, vol. 131–133, pp. 13–31.",10.1016/0022-3093(91)90266-9,Angell2000Ref19c
+19d,28,"C.A. Angell: Science, 1995, vol. 267, pp. 1924–35.",10.1126/science.267.5206.1924,Benigni2021Ref43
+20,29,"T.A. Weber and F.H. Stillinger: Phys. Rev. B, 1985, vol. 32, pp. 5402–11.",10.1103/PhysRevB.32.5402,lead
+21,30,"W. Kob and H.C. Andersen: Phys. Rev. E., 1995, vol. 51, pp. 4626–41.",10.1103/PhysRevE.51.4626,Angell2000Ref21
+22,31,"W. Götze: in Liquids, Freezing, and the Glass Transition, J.P. Hansen and D. Levesque, eds., Les Houches, Amsterdam, 1989.",,lead
+23,32,"C.A. Angell: J. Res. NIST, 1997, vol. 102, pp. 171–85.",10.6028/jres.102.013,lead
+24a,33,"M. Dzugutov: Phys. Rev. A, 1992, vol. 46, pp. R2984-R2987.",10.1103/PhysRevA.46.R2984,lead
+24b,34,"M. Dzugutov and S.I. Simdyankin: Dept. of Numerical Analysis, Royal Institute of Technology, 1999.",,lead
+25,35,"H. Bässler: Phys Rev. Lett., 1987 vol. 58, p. 767; R. Richert. and H. Bassler: J. Phys. B Condensed Matter, 1990, vol. 2, pp. 2273–80.",10.1103/PhysRevLett.58.767,lead
+26,36,"B. Derrida: Phys. Rev. Lett., 1987, vol. 45, pp. 79–82; Phys. Rev. B, 1981, vol. 24, pp. 2613–22.",10.1103/PhysRevLett.45.79,Angell2000Ref26
+27,37,"P.H. Dederichs, C. Lehman, H.R. Schober, A. Scholtz, and R. Zeller: J. Nucl. Mater., 1978, vol. 69, pp. 176–99.",10.1016/0022-3115(78)90243-X,Angell2000Ref27
+28,38,"D.W. Davidson and R.H. Cole: J. Chem. Phys., 1952, vol. 20, pp. 1389–92.",10.1063/1.1700767,lead
+29,39,"C.A. Angell: J. Am. Ceram. Soc., 1968, vol. 51, pp. 117–24.",10.1111/j.1151-2916.1968.tb11854.x,Angell2000Ref29
+30,40,"U.E. Schnaus, C.T. Moynihan, R.W. Gammon, and P.B. Macedo: Phys. Chem. Glasses, 1970, vol. 11, pp. 213–18.",,lead
+31,41,"W.A. Phillips, U. Buchenau, N. Nucker, A.-J. Dianoux, and W. Petry: Phys. Rev. Lett., 1989, vol. 63, pp. 2381–84.",10.1103/PhysRevLett.63.2381,lead
+32,42,"M. Tatsumisago, B.L. Halfpap, J.L. Green, S.M. Lindsay, and C.A. Angell: Phys. Rev. Lett., 1990, vol. 64, pp. 1549–52.",10.1103/PhysRevLett.64.1549,lead
+33,43,"M. Kruger, M. Soltwisch, I. Petscherizin, and D. Quittman: J. Chem. Phys., 1992, vol. 96, pp. 7352–63.",10.1063/1.462438,Angell2000Ref33
+34,44,"M.F. Thorpe: J. Non-Cryst. Solids, 1983, vol. 57, p. 355; J.C. Philipps and M.F. Thorpe: Solid State Commun., 1985, vol. 53, p. 699.",10.1016/0022-3093(83)90424-6,lead
+35,45,"J.C. Philipps: J. Non-Cryst. Solids, 1983, vol. 34, p. 153.",10.1016/0022-3093(79)90033-4,lead
+36,46,"A. Wischnewski, U. Buchenau, A.J. Dianoux, W.A. Kamitakahara, and J.L. Zarestky: Phys. Rev., 1998, vol. B57, pp. 2663–66.",10.1103/PhysRevB.57.2663,Angell2000Ref36
+37,47,"A.V. Granato: J. Phys. Chem. Solids, 1994, vol. 55, pp. 931–39.",10.1016/0022-3697(94)90112-0,Angell2000Ref37
+38,48,"M. Goldstein: J. Chem. Phys., 1976, vol. 64, pp. 4767–74.",10.1063/1.432063,Angell2000Ref38
+39,49,"A.P. Sovkolov, E. Rossler, A. Kisliuk, and D. Quittman: Phys. Rev. Lett., 1993, vol. 71, pp. 2062–65.",10.1103/PhysRevLett.71.2062,Sokolov1993Dynamics
+40,50,"U. Buchenau and R. Zorn: Europhys. Lett., 1992, vol. 18, pp. 523–28.",10.1209/0295-5075/18/6/009,lead
+41,51,"F. Parak, J. Hieldemeier, and G.U. Nienhaus: Hyperfine Interactions, 1988, vol. 40, pp. 147–57.",10.1007/BF02049086,Angell2000Ref41
+42,52,N.-B. Olsen: private communication.,,lead
+43,53,"J.-B. Suck: in Dynamics of Disordered Materials, D. Richter, A.J. Dianoux, W. Petry, and J. Teixera, eds., Springer, Berlin, 1989, p. 182. A related observation is that of Sokolov that the quasi-elastic scattering of an annealed glass is less than that of a quenched glass of the same material at the same temperature.",10.1007/978-3-642-93419-3_24,Suck1989Relaxation
+44,54,"B.J. Jesson, M. Foley, and P.A. Madden: Phys. Rev. B, 1997, vol. 55, pp. 4941–46.",10.1103/PhysRevB.55.4941,lead
+45,55,"J.L. Green, K. Ito, K. Xu, and C.A. Angell: J. Phys. Chem., 1999, vol. 103, pp. 3991–3495.",10.1021/jp983927i,lead
+46,56,"C.A. Angell and K.J. Rao: J. Chem. Phys., 1972, vol. 57, pp. 470–81. footnote 47.",10.1063/1.1677987,Benigni2021Ref7
+47,57,"C.A. Angell: in Rigidity Theory and Applications, M.F. Thorpe and P.M. Duxbury, eds., Kluwer Academic/Plenum Publishers, New York, NY, 1999, pp. 297–314.",,lead
+48,58,"C.A. Angell, K. Ito, B.E. Richards, and P. Lucas: J. Thermal Analysis, 1999, vol. 57, pp. 717–36.",10.1023/A:1010109318939,Angell2000Ref48
+49,59,"W.D. Luedtke and U. Landman: Phys. Rev. B, 1988, vol. 37, pp. 4656–63; 1989, vol. 40, pp. 1164–74.",10.1103/PhysRevB.37.4656,lead
+50,60,"C.A. Angell, S. Borick, and M. Grabow: J. Non-Cryst. Solids, 1996, vols. 205–207, pp. 463–71.",10.1016/S0022-3093(96)00261-X,Angell2000Ref50
+51,61,"F.H. Stillinger and T. Weber: Phys. Rev. B, 1985, vol. 31, p. 5262.",10.1103/PhysRevB.31.5262,Angell2000Ref51
+52a,62,"S.T. Harrington, R. Zhang, P.H. Poole, F. Sciortino, and H.E. Stanley: Phys. Rev. Lett., 1997, vol. 78, pp. 2409–13.",10.1103/PhysRevLett.78.2409,lead
+52b,63,"S. Harrington, P.H. Poole, F. Sciortino, and H.E. Stanley: J. Chem. Phys., 1997, vol. 107, pp. 7443–51.",10.1063/1.474982,lead
+53,64,"P.H. Poole, F. Sciortino, U. Essmann, and H.E. Stanley: Nature, 1992, vol. 360, pp. 324–28; Phys. Rev. E, 1993, vol. 48, pp. 3799–3817; Phys. Rev. E, 1993, vol. 48, pp. 4605–10.",10.1038/360324a0,Angell2000Ref53
+54,65,"F. Sciortino, U. Essman, H.E. Stanley, M. Hemmati, J. Shao, G.H. Wolf, and C.A. Angell: Phys. Rev. E, 1995, vol. 52, p. 6484.",10.1103/PhysRevE.52.6484,Angell2000Ref54
+55,66,"O. Mishima: J. Chem. Phys., 1994, vol. 100, pp. 5910–12.",10.1063/1.467103,lead
+56,67,"C.A. Angell, R.D. Bressel, M. Hemmati, E.J. Sare, and J.C. Tucker: Phys. Chem. Chem. Phys., 2000, vol. 2, pp. 1559–66.",10.1039/b000206m,Angell2000Ref56
+57,68,"M. Hemmati, C.T. Moynihan, and C.A. Angell: Arizona State University, Dept. of Chemistry, 2000.",,lead
+58,69,"S. Sastry, P.G. Debenedetti, F. Sciortino, and H.E. Stanley: Phys. Rev. E, 1996, vol. 53, pp. 6144–54.",10.1103/PhysRevE.53.6144,lead
+59,70,"C.J. Roberts and P.G. Debenedetti: J. Chem. Phys., 1996, vol. 105, p. 658.",10.1063/1.471922,lead
+60,71,"S. Roorda, W.C. Sinke, J.M. Poate, D.L. Jacobson, B.S. Dennis, D.J. Eaglesham, F. Spaepen, and P. Fuoss: Phys. Rev. Rev. B, 1991, vol. 44, p. 3702.",10.1103/PhysRevB.44.3702,Angell2000Ref60
+61,72,"S. Ansell, S. Krishnan, J.F. Felten, and D.L. Price: J. Phys. Condensed Matter, 1998, vol. 10, pp. L73-L78.",10.1088/0953-8984/10/3/005,lead
+62,73,"C.A. Angell and S. Borick: J. Phys. Condensed Matter, 1999, vol. 11, pp. 8163–66.",10.1088/0953-8984/11/41/319,lead
+63,74,"R.J. Speedy, P.G. Denedetti, R.S. Smith, C. Huang, and B. D. Kay: J. Chem. Phys., 1996, vol. 105, p. 240.",10.1063/1.471869,Angell2000Ref63
+64,75,"C.A. Angell: in Supercooled Liquids: Advances and Novel Applications, J. Fourkas, D. Kivelson, U. Mohanty, and K. Nelson, eds., ACS Symp. Series 676, ACS, Washington, DC, 1997, pp. 14–26.",10.1021/bk-1997-0676.ch002,lead
+65,76,"X. Liu, J.B.E. White, R.O. Pohl, E. Iwanizko, K.M. Jones, A.H. Mahan, B.N. Nelson, R.S. Crandall, and S. Veprek: Phys. Rev. Lett., 1997, vol. 78, pp. 4418–22.",10.1103/PhysRevLett.78.4418,Angell2000Ref65
+66,77,"N.I. Agladze and A.J. Sievers: Phys. Rev. Lett., 1998, vol. 80, pp. 4209–12.",10.1103/PhysRevLett.80.4209,lead
+67,78,"C.A. Angell, K.L. Ngai, G.B. McKenna, P.F. McMillan, and S.W. Martin: Rev. Appl. Phys., in press, June 2000.",,lead
+68,79,"G. Parisi, Phys. Rev. Lett., 1999, vol. 82, p. 5175.",10.1103/PhysRevLett.82.5175,lead
+69,80,"W. Kob, F. Sciortino, and P. Tartaglia: Europhys. Lett., 2000, vol. 49, pp. 590–6.",10.1209/epl/i2000-00191-8,Angell2000Ref69

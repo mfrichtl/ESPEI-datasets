@@ -51,3 +51,6 @@
 - [ ] [Benigni](../Benigni2021.md) [X. Fan [56]](https://doi.org/10.1016/j.calphad.2016.11.001) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions. See [B-Ba-In-O](B-Ba-In-O.md).
 - [ ] [Benigni](../Benigni2021.md) [S.A. Utlak [57]](https://doi.org/10.1016/j.jct.2018.09.001) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions. See [Al-B-Na-O-Si](Al-B-Na-O-Si.md).
 - [ ] [Benigni](../Benigni2021.md) [K.K. Kelley [58]](https://doi.org/10.1021/ja01849a072) — Primary low-temperature Cp: check chemical identity and formula basis; B₂O₃ replotted. See [B-C](B-C.md), [C-Si](C-Si.md).
+
+- [ ] [Angell–Moynihan](../Angell2000.md) [39] [A.P. Sovkolov, E. Rossler, A. Kisliuk, and D. Quittman](https://doi.org/10.1103/PhysRevLett.71.2062) — Raman comparison: verify Fig. 3 scaling, F definition, m-TCP identity and shared traces. See [Ca-K-N-O](Ca-K-N-O.md), [C-H-O-P](C-H-O-P.md).
+- [ ] [Angell–Moynihan](../Angell2000.md) Fig. 3 follow-up [Rössler et al.](https://doi.org/10.1103/PhysRevB.49.14967) — Raman comparison: verify Fig. 3 scaling, F definition, m-TCP identity and shared traces. See [Ca-K-N-O](Ca-K-N-O.md), [C-H-O-P](C-H-O-P.md).

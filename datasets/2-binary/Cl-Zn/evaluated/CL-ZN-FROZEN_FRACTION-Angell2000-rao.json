@@ -1,0 +1,41 @@
+{
+  "bibtex": "Becker2014Ref32",
+  "doi": "10.1007/s11663-000-0095-y",
+  "sha256": "fb67a10b5b9f865a1b87355ad2e5c56cfce1d04fd603f969e9ed71a7f4a4356a",
+  "disabled": true,
+  "components": [
+    "CL",
+    "ZN"
+  ],
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": 101325,
+    "X_CL": [
+      0.6666666666666666
+    ],
+    "X_ZN": [
+      0.3333333333333333
+    ]
+  },
+  "output": "FROZEN_FRACTION",
+  "values": [
+    [
+      [
+        0.04
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 591 (PDF 5), rao",
+    "axis": [
+      "fraction at arrest"
+    ],
+    "note": "ZnCl2 model [2].",
+    "conditions": "P nominal, T=0 placeholder where unspecified. X are nominal atomic fractions."
+  }
+}

@@ -1,0 +1,845 @@
+{
+  "bibtex": "Becker2014Ref32",
+  "doi": "10.1007/s11663-000-0095-y",
+  "sha256": "fb67a10b5b9f865a1b87355ad2e5c56cfce1d04fd603f969e9ed71a7f4a4356a",
+  "disabled": true,
+  "series": [
+    {
+      "system": "m-TCP",
+      "source": {
+        "locator": "p. 592 (PDF 6), fig3",
+        "axis": [
+          "Tg K",
+          "F per [39]"
+        ],
+        "note": "Secondary [39]. Caption phosphite vs possible phosphate; composition withheld."
+      },
+      "output": "GLASS_LABELS",
+      "values": [
+        206,
+        1.45
+      ],
+      "temperature_K": null
+    },
+    {
+      "system": "m-TCP",
+      "source": {
+        "locator": "p. 592 (PDF 6), fig3-290",
+        "axis": [
+          30.1807293,
+          43.8421549,
+          67.7768032,
+          100.0,
+          147.543105,
+          217.6896784,
+          347.1686819,
+          504.3159487
+        ],
+        "note": "Secondary [39]. Caption phosphite vs possible phosphate; composition withheld. GHz, I/[\u03bd(n+1)] arbitrary units. Not absolute DOS.",
+        "pixels": [
+          [
+            473,
+            100
+          ],
+          [
+            497,
+            147
+          ],
+          [
+            525,
+            191
+          ],
+          [
+            550,
+            228
+          ],
+          [
+            575,
+            257
+          ],
+          [
+            600,
+            282
+          ],
+          [
+            630,
+            311
+          ],
+          [
+            654,
+            341
+          ]
+        ],
+        "calibration": [
+          550,
+          280,
+          698,
+          484,
+          2,
+          0,
+          3,
+          -1
+        ],
+        "scale": "log10 both"
+      },
+      "output": "RAMAN",
+      "values": [
+        7.626985859,
+        4.487048712,
+        2.730703266,
+        1.798464877,
+        1.296418136,
+        0.977678531,
+        0.704756704,
+        0.50231991
+      ],
+      "temperature_K": 290
+    },
+    {
+      "system": "m-TCP",
+      "source": {
+        "locator": "p. 592 (PDF 6), fig3-271",
+        "axis": [
+          30.1807293,
+          42.4989674,
+          62.7042962,
+          95.439846,
+          147.543105,
+          217.6896784,
+          311.3459661,
+          473.887961
+        ],
+        "note": "Secondary [39]. Caption phosphite vs possible phosphate; composition withheld. GHz, I/[\u03bd(n+1)] arbitrary units. Not absolute DOS.",
+        "pixels": [
+          [
+            473,
+            147
+          ],
+          [
+            495,
+            186
+          ],
+          [
+            520,
+            221
+          ],
+          [
+            547,
+            254
+          ],
+          [
+            575,
+            281
+          ],
+          [
+            600,
+            303
+          ],
+          [
+            623,
+            323
+          ],
+          [
+            650,
+            349
+          ]
+        ],
+        "calibration": [
+          550,
+          280,
+          698,
+          484,
+          2,
+          0,
+          3,
+          -1
+        ],
+        "scale": "log10 both"
+      },
+      "output": "RAMAN",
+      "values": [
+        4.487048712,
+        2.889244623,
+        1.946326457,
+        1.341068558,
+        0.988776279,
+        0.771356071,
+        0.615482468,
+        0.458949294
+      ],
+      "temperature_K": 271
+    },
+    {
+      "system": "m-TCP",
+      "source": {
+        "locator": "p. 592 (PDF 6), fig3-236",
+        "axis": [
+          31.1345966,
+          42.4989674,
+          62.7042962,
+          100.0,
+          159.4787058,
+          254.3345761,
+          405.6094905,
+          536.6976946
+        ],
+        "note": "Secondary [39]. Caption phosphite vs possible phosphate; composition withheld. GHz, I/[\u03bd(n+1)] arbitrary units. Not absolute DOS.",
+        "pixels": [
+          [
+            475,
+            257
+          ],
+          [
+            495,
+            278
+          ],
+          [
+            520,
+            300
+          ],
+          [
+            550,
+            322
+          ],
+          [
+            580,
+            335
+          ],
+          [
+            610,
+            346
+          ],
+          [
+            640,
+            359
+          ],
+          [
+            658,
+            374
+          ]
+        ],
+        "calibration": [
+          550,
+          280,
+          698,
+          484,
+          2,
+          0,
+          3,
+          -1
+        ],
+        "scale": "log10 both"
+      },
+      "output": "RAMAN",
+      "values": [
+        1.296418136,
+        1.022831093,
+        0.797922634,
+        0.622468884,
+        0.537516941,
+        0.474756138,
+        0.409963411,
+        0.346111226
+      ],
+      "temperature_K": 236
+    },
+    {
+      "system": "m-TCP",
+      "source": {
+        "locator": "p. 592 (PDF 6), fig3-205",
+        "axis": [
+          31.1345966,
+          39.3182876,
+          49.6530517,
+          67.7768032,
+          89.6814668,
+          126.2848787,
+          161.9792782,
+          214.3290708,
+          288.0444153,
+          375.2531308,
+          488.8652745,
+          617.3629188
+        ],
+        "note": "Secondary [39]. Caption phosphite vs possible phosphate; composition withheld. GHz, I/[\u03bd(n+1)] arbitrary units. Not absolute DOS.",
+        "pixels": [
+          [
+            475,
+            385
+          ],
+          [
+            490,
+            384
+          ],
+          [
+            505,
+            401
+          ],
+          [
+            525,
+            409
+          ],
+          [
+            543,
+            417
+          ],
+          [
+            565,
+            416
+          ],
+          [
+            581,
+            412
+          ],
+          [
+            599,
+            402
+          ],
+          [
+            618,
+            395
+          ],
+          [
+            635,
+            381
+          ],
+          [
+            652,
+            380
+          ],
+          [
+            667,
+            394
+          ]
+        ],
+        "calibration": [
+          550,
+          280,
+          698,
+          484,
+          2,
+          0,
+          3,
+          -1
+        ],
+        "scale": "log10 both"
+      },
+      "output": "RAMAN",
+      "values": [
+        0.30569907,
+        0.309169098,
+        0.255189467,
+        0.233156248,
+        0.213025392,
+        0.215443469,
+        0.22539339,
+        0.252325292,
+        0.273070327,
+        0.319817306,
+        0.323447591,
+        0.276169981
+      ],
+      "temperature_K": 205
+    },
+    {
+      "system": "mixed-LJ",
+      "source": {
+        "locator": "p. 589 (PDF 3), fig2b-circle",
+        "axis": [
+          0.06469,
+          0.1563342,
+          0.2533693,
+          0.328841,
+          0.3989218,
+          0.4528302,
+          0.5229111,
+          0.5552561,
+          0.6199461,
+          0.6738544,
+          0.7816712,
+          0.8571429,
+          0.9811321
+        ],
+        "note": "[14] reduced T vs reduced potential energy of quenched minima; cooling rate 0.00108 in plotted units. Not Ni3P measurements.",
+        "pixels": [
+          [
+            197,
+            554
+          ],
+          [
+            214,
+            554
+          ],
+          [
+            232,
+            552
+          ],
+          [
+            246,
+            548
+          ],
+          [
+            259,
+            542
+          ],
+          [
+            269,
+            536
+          ],
+          [
+            282,
+            514
+          ],
+          [
+            288,
+            509
+          ],
+          [
+            300,
+            446
+          ],
+          [
+            310,
+            420
+          ],
+          [
+            330,
+            409
+          ],
+          [
+            344,
+            410
+          ],
+          [
+            367,
+            408
+          ]
+        ],
+        "calibration": [
+          185,
+          603,
+          556,
+          433,
+          0,
+          -7,
+          2,
+          -6.9
+        ],
+        "scale": "linear"
+      },
+      "output": "INHERENT_ENERGY",
+      "values": [
+        -6.971176471,
+        -6.971176471,
+        -6.97,
+        -6.967647059,
+        -6.964117647,
+        -6.960588235,
+        -6.947647059,
+        -6.944705882,
+        -6.907647059,
+        -6.892352941,
+        -6.885882353,
+        -6.886470588,
+        -6.885294118
+      ],
+      "temperature_K": null
+    },
+    {
+      "system": "mixed-LJ",
+      "source": {
+        "locator": "p. 589 (PDF 3), fig2b-square",
+        "axis": [
+          0.0215633,
+          0.097035,
+          0.1617251,
+          0.2425876,
+          0.3234501,
+          0.3665768,
+          0.3989218,
+          0.490566,
+          0.5067385,
+          0.5768194,
+          0.6307278,
+          0.7439353,
+          1.1428571,
+          1.2345013,
+          1.3692722,
+          1.4716981,
+          1.6010782,
+          1.703504,
+          1.8598383,
+          1.9514825
+        ],
+        "note": "[14] reduced T vs reduced potential energy of quenched minima; cooling rate 0.00027 in plotted units. Not Ni3P measurements.",
+        "pixels": [
+          [
+            189,
+            590
+          ],
+          [
+            203,
+            589
+          ],
+          [
+            215,
+            589
+          ],
+          [
+            230,
+            588
+          ],
+          [
+            245,
+            590
+          ],
+          [
+            253,
+            571
+          ],
+          [
+            259,
+            550
+          ],
+          [
+            276,
+            529
+          ],
+          [
+            279,
+            486
+          ],
+          [
+            292,
+            484
+          ],
+          [
+            302,
+            483
+          ],
+          [
+            323,
+            423
+          ],
+          [
+            397,
+            390
+          ],
+          [
+            414,
+            387
+          ],
+          [
+            439,
+            387
+          ],
+          [
+            458,
+            387
+          ],
+          [
+            482,
+            381
+          ],
+          [
+            501,
+            381
+          ],
+          [
+            530,
+            380
+          ],
+          [
+            547,
+            379
+          ]
+        ],
+        "calibration": [
+          185,
+          603,
+          556,
+          433,
+          0,
+          -7,
+          2,
+          -6.9
+        ],
+        "scale": "linear"
+      },
+      "output": "INHERENT_ENERGY",
+      "values": [
+        -6.992352941,
+        -6.991764706,
+        -6.991764706,
+        -6.991176471,
+        -6.992352941,
+        -6.981176471,
+        -6.968823529,
+        -6.956470588,
+        -6.931176471,
+        -6.93,
+        -6.929411765,
+        -6.894117647,
+        -6.874705882,
+        -6.872941176,
+        -6.872941176,
+        -6.872941176,
+        -6.869411765,
+        -6.869411765,
+        -6.868823529,
+        -6.868235294
+      ],
+      "temperature_K": null
+    },
+    {
+      "system": "mixed-LJ",
+      "source": {
+        "locator": "p. 589 (PDF 3), fig2b-diamond",
+        "axis": [
+          0.0539084,
+          0.1563342,
+          0.2533693,
+          0.3396226,
+          0.458221,
+          0.5768194,
+          0.6576819,
+          0.8894879
+        ],
+        "note": "[14] reduced T vs reduced potential energy of quenched minima; cooling rate 8.33e-05 in plotted units. Not Ni3P measurements.",
+        "pixels": [
+          [
+            195,
+            612
+          ],
+          [
+            214,
+            611
+          ],
+          [
+            232,
+            611
+          ],
+          [
+            248,
+            606
+          ],
+          [
+            270,
+            589
+          ],
+          [
+            292,
+            499
+          ],
+          [
+            307,
+            454
+          ],
+          [
+            350,
+            419
+          ]
+        ],
+        "calibration": [
+          185,
+          603,
+          556,
+          433,
+          0,
+          -7,
+          2,
+          -6.9
+        ],
+        "scale": "linear"
+      },
+      "output": "INHERENT_ENERGY",
+      "values": [
+        -7.005294118,
+        -7.004705882,
+        -7.004705882,
+        -7.001764706,
+        -6.991764706,
+        -6.938823529,
+        -6.912352941,
+        -6.891764706
+      ],
+      "temperature_K": null
+    },
+    {
+      "system": "mixed-LJ",
+      "source": {
+        "locator": "p. 589 (PDF 3), fig2b-triangle",
+        "axis": [
+          0.1725067,
+          0.2210243,
+          0.2803235,
+          0.3234501,
+          0.3719677,
+          0.4420485,
+          0.458221,
+          0.5175202,
+          0.5822102,
+          0.6684636
+        ],
+        "note": "[14] reduced T vs reduced potential energy of quenched minima; cooling rate 3.33e-06 in plotted units. Not Ni3P measurements.",
+        "pixels": [
+          [
+            217,
+            662
+          ],
+          [
+            226,
+            662
+          ],
+          [
+            237,
+            658
+          ],
+          [
+            245,
+            646
+          ],
+          [
+            254,
+            612
+          ],
+          [
+            267,
+            599
+          ],
+          [
+            270,
+            560
+          ],
+          [
+            281,
+            543
+          ],
+          [
+            293,
+            499
+          ],
+          [
+            309,
+            466
+          ]
+        ],
+        "calibration": [
+          185,
+          603,
+          556,
+          433,
+          0,
+          -7,
+          2,
+          -6.9
+        ],
+        "scale": "linear"
+      },
+      "output": "INHERENT_ENERGY",
+      "values": [
+        -7.034705882,
+        -7.034705882,
+        -7.032352941,
+        -7.025294118,
+        -7.005294118,
+        -6.997647059,
+        -6.974705882,
+        -6.964705882,
+        -6.938823529,
+        -6.919411765
+      ],
+      "temperature_K": null
+    },
+    {
+      "system": "illustration",
+      "source": {
+        "locator": "p. 589 (PDF 3), fig2c",
+        "axis": [
+          "H kcal/mol bonds",
+          "S cal/(mol bonds K)",
+          "approx TK K",
+          "Tc/TK assumed for LJ",
+          "\u03bd1 cm^-1",
+          "\u03bd2 cm^-1"
+        ],
+        "note": "Figs 2b\u2013c and pp. 590\u2013591, estimated frequency replacement, not measured."
+      },
+      "output": "IDEAL",
+      "values": [
+        2,
+        5,
+        200,
+        1.6,
+        140,
+        10
+      ],
+      "temperature_K": null
+    },
+    {
+      "system": "illustration",
+      "source": {
+        "locator": "p. 594 (PDF 8), fig5",
+        "axis": [
+          "H J/mol bonds",
+          "S J/(mol bonds K)",
+          "W J/mol bonds",
+          "W J/mol bonds",
+          "W J/mol bonds",
+          "W J/mol bonds",
+          "W J/mol bonds"
+        ],
+        "note": "Rounded SI as printed. Common stationary midpoint at 400 K."
+      },
+      "output": "REGULAR",
+      "values": [
+        8400,
+        21,
+        -3000,
+        0,
+        3000,
+        6650,
+        8000
+      ],
+      "temperature_K": null
+    },
+    {
+      "system": "illustration",
+      "source": {
+        "locator": "p. 594 (PDF 8), fig5-spinodals",
+        "axis": [
+          371.1001642,
+          413.7931034
+        ],
+        "note": "W=8000 J/mol, T in K, selected spinodal dots.",
+        "pixels": [
+          [
+            522,
+            192
+          ],
+          [
+            548,
+            381
+          ]
+        ],
+        "calibration": [
+          296,
+          512,
+          905,
+          87,
+          0,
+          0,
+          1000,
+          1
+        ],
+        "scale": "linear"
+      },
+      "output": "XB",
+      "values": [
+        0.752941176,
+        0.308235294
+      ],
+      "temperature_K": null
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "bibtex": "Becker2014Ref32",
+  "doi": "10.1007/s11663-000-0095-y",
+  "sha256": "fb67a10b5b9f865a1b87355ad2e5c56cfce1d04fd603f969e9ed71a7f4a4356a",
+  "disabled": true,
+  "components": [
+    "NI",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "conditions": {
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "P": 101325,
+    "X_NI": [
+      0.26
+    ],
+    "X_ZR": [
+      0.74
+    ]
+  },
+  "output": "GLASS_LABELS",
+  "values": [
+    [
+      [
+        370
+      ],
+      [
+        30
+      ],
+      [
+        100
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 591 (PDF 5), anneal",
+    "axis": [
+      "quoted Tg K",
+      "low mode cm^-1",
+      "other mode cm^-1"
+    ],
+    "note": "[43] text, approximate losses. Check Tg units and second band against Fig. 4.",
+    "conditions": "P nominal, T=0 placeholder where unspecified. X are nominal atomic fractions."
+  }
+}

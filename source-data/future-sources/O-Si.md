@@ -15,3 +15,5 @@
 - [ ] [Benigni 2023](../Benigni2023.md) [23] [Bajenova (2020)](https://doi.org/10.1016/j.calphad.2019.101716) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable.
 - [ ] [Benigni 2023](../Benigni2023.md) [51] [Wilding (2006)](https://doi.org/10.1039/b517775h) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [Ge](Ge.md), [P](P.md), [Si](Si.md), [Ge-O](Ge-O.md), [C-H-O-P](C-H-O-P.md).
 - [ ] [Benigni 2023](../Benigni2023.md) [52] [Tanaka (2020)](https://doi.org/10.1063/5.0021045) — Review: trace proposed liquid polymorphism to primary evidence; distinguish crystallization and arrest. See [Ge](Ge.md), [P](P.md), [Si](Si.md), [Ge-O](Ge-O.md), [C-H-O-P](C-H-O-P.md).
+
+- [ ] [Angell–Moynihan](../Angell2000.md) [36] [A. Wischnewski, U. Buchenau, A.J. Dianoux, W.A. Kamitakahara, and J.L. Zarestky](https://doi.org/10.1103/PhysRevB.57.2663) — Primary scattering: verify temperature dependence and boson peak assignment.

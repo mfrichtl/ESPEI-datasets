@@ -1,0 +1,41 @@
+{
+  "bibtex": "Becker2014Ref32",
+  "doi": "10.1007/s11663-000-0095-y",
+  "sha256": "fb67a10b5b9f865a1b87355ad2e5c56cfce1d04fd603f969e9ed71a7f4a4356a",
+  "disabled": true,
+  "components": [
+    "GE",
+    "SE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "T": [
+      0
+    ],
+    "P": 101325,
+    "X_GE": [
+      0.2
+    ],
+    "X_SE": [
+      0.8
+    ]
+  },
+  "output": "MEAN_COORDINATION",
+  "values": [
+    [
+      [
+        2.4
+      ]
+    ]
+  ],
+  "source": {
+    "locator": "p. 593 (PDF 7), rigidity",
+    "axis": [
+      "bonds per atom"
+    ],
+    "note": "[32,34,35] constraint-counting threshold, not measured coordination.",
+    "conditions": "P nominal, T=0 placeholder where unspecified. X are nominal atomic fractions."
+  }
+}
