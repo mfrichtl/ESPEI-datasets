@@ -1,0 +1,99 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      646.055437,
+      738.166311,
+      912.153518,
+      1060.554371,
+      1357.356077,
+      1823.027719,
+      2273.347548,
+      2989.765458
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol at K)",
+  "values": [
+    [
+      [
+        26.598684
+      ],
+      [
+        27.848684
+      ],
+      [
+        28.490132
+      ],
+      [
+        28.391447
+      ],
+      [
+        27.815789
+      ],
+      [
+        27.059211
+      ],
+      [
+        26.648026
+      ],
+      [
+        26.302632
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 7 (PDF 7), fig5-model",
+  "comments": "Selected graphical readout: model. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      646.055437,
+      738.166311,
+      912.153518,
+      1060.554371,
+      1357.356077,
+      1823.027719,
+      2273.347548,
+      2989.765458
+    ],
+    "T_K": [
+      646.055437,
+      738.166311,
+      912.153518,
+      1060.554371,
+      1357.356077,
+      1823.027719,
+      2273.347548,
+      2989.765458
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      153,
+      375,
+      622,
+      71,
+      600,
+      24,
+      3000,
+      29
+    ]
+  }
+}

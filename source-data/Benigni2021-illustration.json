@@ -1,0 +1,12 @@
+{
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "disabled": true,
+  "source": "p. 4 (PDF 4), Fig. 1 and Eqs. 18–23; generic parameter sweep, not B2O3 or Fe",
+  "gap": "A + B T + C T ln(T/K)",
+  "T_axis_K": [0, 2000],
+  "A_J_per_mol_by_panel": {"a": 5000, "b": 20000},
+  "columns": ["B/R", "C in J/(mol K)"],
+  "styles_in_both_panels": {"solid": [0, 0], "dashed": [-1, 0], "dash_dot": [-1, -1]}
+}

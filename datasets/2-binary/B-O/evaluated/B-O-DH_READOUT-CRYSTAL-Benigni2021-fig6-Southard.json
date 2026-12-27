@@ -1,0 +1,111 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      351.578947,
+      373.684211,
+      378.947368,
+      409.473684,
+      466.315789,
+      569.473684,
+      573.684211,
+      680.0,
+      691.578947,
+      720.0
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "CRYSTAL"
+  ],
+  "output": "DH_READOUT",
+  "units": "kJ/mol at",
+  "values": [
+    [
+      [
+        0.649351
+      ],
+      [
+        0.909091
+      ],
+      [
+        0.974026
+      ],
+      [
+        1.493506
+      ],
+      [
+        2.467532
+      ],
+      [
+        4.350649
+      ],
+      [
+        4.383117
+      ],
+      [
+        6.493506
+      ],
+      [
+        6.753247
+      ],
+      [
+        7.467532
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 8 (PDF 8), fig6-Southard",
+  "comments": "Selected graphical readout: Southard. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      351.578947,
+      373.684211,
+      378.947368,
+      409.473684,
+      466.315789,
+      569.473684,
+      573.684211,
+      680.0,
+      691.578947,
+      720.0
+    ],
+    "T_K": [
+      351.578947,
+      373.684211,
+      378.947368,
+      409.473684,
+      466.315789,
+      569.473684,
+      573.684211,
+      680.0,
+      691.578947,
+      720.0
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      747,
+      379,
+      1222,
+      71,
+      300,
+      0,
+      800,
+      10
+    ]
+  }
+}

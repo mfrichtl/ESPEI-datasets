@@ -146,3 +146,5 @@
 - [ ] Kaufman & Bernstein (1970), Computer Calculation of Phase Diagrams — [Chang et al. (1995)](../Chang1995.md) [3], verify historical CALPHAD lattice stabilities.
 - [ ] [Saunders (1988)](https://doi.org/10.1016/0364-5916(88)90038-7) — [Chang et al. (1995)](../Chang1995.md) [4], verify assessed signs and reference temperatures; compare Fig. 1.
 - [ ] [Craievich (1994)](https://doi.org/10.1103/PhysRevLett.72.3076) — [Chang et al. (1995)](../Chang1995.md) [1], check Bain calculations, magnetic order and fixed volumes before comparison.
+
+- [ ] [Benigni](../Benigni2021.md) [Z. Li [14]](https://doi.org/10.1002/pssb.201600231) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.

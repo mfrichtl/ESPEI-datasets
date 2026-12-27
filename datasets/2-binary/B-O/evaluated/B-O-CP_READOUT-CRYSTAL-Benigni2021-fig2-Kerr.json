@@ -1,0 +1,111 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      25.423729,
+      47.457627,
+      79.661017,
+      111.864407,
+      128.813559,
+      155.932203,
+      177.966102,
+      200.0,
+      238.983051,
+      274.576271
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "CRYSTAL"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol at K)",
+  "values": [
+    [
+      [
+        0.09772
+      ],
+      [
+        1.074919
+      ],
+      [
+        3.029316
+      ],
+      [
+        4.690554
+      ],
+      [
+        5.667752
+      ],
+      [
+        6.742671
+      ],
+      [
+        7.81759
+      ],
+      [
+        8.794788
+      ],
+      [
+        10.065147
+      ],
+      [
+        11.335505
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 6 (PDF 6), fig2-Kerr",
+  "comments": "Selected graphical readout: Kerr. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      25.423729,
+      47.457627,
+      79.661017,
+      111.864407,
+      128.813559,
+      155.932203,
+      177.966102,
+      200.0,
+      238.983051,
+      274.576271
+    ],
+    "T_K": [
+      25.423729,
+      47.457627,
+      79.661017,
+      111.864407,
+      128.813559,
+      155.932203,
+      177.966102,
+      200.0,
+      238.983051,
+      274.576271
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      153,
+      378,
+      625,
+      71,
+      0,
+      0,
+      800,
+      30
+    ]
+  }
+}

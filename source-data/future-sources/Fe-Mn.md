@@ -33,3 +33,5 @@
 - [ ] Schumann, Wiss. Z. Univ. Rostock 12 (1963), 197–210; ε martensite review and primary leads — [Kohlhaas (1965)](../Kohlhaas1965.md) [37].
 - [ ] Kohlhaas, Weiss & Fabritius, Arch. Eisenhüttenwes. forthcoming as cited; locate austenitic magnetism follow-up, Fig. 10 reuse — [Kohlhaas (1965)](../Kohlhaas1965.md) [38]. See [C-Cr-Fe-Mn-Si](C-Cr-Fe-Mn-Si.md).
 - [ ] Shull, Theory of Alloy Phases (ASM 1956), 279–289; Fig. 11 model and neutron lineage — [Kohlhaas (1965)](../Kohlhaas1965.md) [39].
+
+- [ ] [Benigni](../Benigni2021.md) [S. Bigdeli [31]](https://doi.org/10.1016/j.calphad.2018.11.011) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.

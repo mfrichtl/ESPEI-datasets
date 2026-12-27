@@ -1,0 +1,60 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      0
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "VITRIFICATION"
+  ],
+  "output": "HVIT0",
+  "units": "kJ/mol",
+  "values": [
+    [
+      [
+        17.7
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 7 (PDF 7), table1",
+  "comments": "Linked evaluations. HF standard formation; DH and DS from 0 K; S absolute; HVIT glass minus crystal [72]; HM liquid minus crystal. Missing cells omitted.",
+  "source": {
+    "axis": [
+      "Benigni"
+    ],
+    "T_K": 0,
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "printed": [
+      "-",
+      "-",
+      "-",
+      "17.7"
+    ],
+    "columns": [
+      "JANAF [69]",
+      "CODATA [70]",
+      "Gurvich [71]",
+      "Benigni"
+    ],
+    "plus_minus": [
+      null
+    ]
+  }
+}

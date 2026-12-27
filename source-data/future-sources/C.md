@@ -55,3 +55,5 @@
 ## COST 507
 
 - [x] [Volume 2 (1998)](../COST507-1998.md), p. [373](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=389) — Archived assessed functions for comparison only. No C–Fe binary chapter.
+
+- [ ] [Benigni](../Benigni2021.md) [S. Bigdeli [28]](https://doi.org/10.1007/s11669-018-0679-3) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.

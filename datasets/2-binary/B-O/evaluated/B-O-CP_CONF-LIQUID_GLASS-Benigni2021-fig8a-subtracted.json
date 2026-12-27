@@ -1,0 +1,135 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      610.880829,
+      614.507772,
+      616.321244,
+      630.829016,
+      649.870466,
+      665.284974,
+      682.512953,
+      711.528497,
+      734.196891,
+      748.704663,
+      769.559585,
+      804.015544,
+      854.792746,
+      911.010363
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "CP_CONF",
+  "units": "J/(mol at K)",
+  "values": [
+    [
+      [
+        7.18
+      ],
+      [
+        6.76
+      ],
+      [
+        7.08
+      ],
+      [
+        6.86
+      ],
+      [
+        6.58
+      ],
+      [
+        5.9
+      ],
+      [
+        5.76
+      ],
+      [
+        5.42
+      ],
+      [
+        5.28
+      ],
+      [
+        5.02
+      ],
+      [
+        4.92
+      ],
+      [
+        4.58
+      ],
+      [
+        4.2
+      ],
+      [
+        3.82
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 10 (PDF 10), fig8a-subtracted",
+  "comments": "Selected graphical readout: subtracted. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      610.880829,
+      614.507772,
+      616.321244,
+      630.829016,
+      649.870466,
+      665.284974,
+      682.512953,
+      711.528497,
+      734.196891,
+      748.704663,
+      769.559585,
+      804.015544,
+      854.792746,
+      911.010363
+    ],
+    "T_K": [
+      610.880829,
+      614.507772,
+      616.321244,
+      630.829016,
+      649.870466,
+      665.284974,
+      682.512953,
+      711.528497,
+      734.196891,
+      748.704663,
+      769.559585,
+      804.015544,
+      854.792746,
+      911.010363
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      235,
+      321,
+      621,
+      71,
+      600,
+      3,
+      950,
+      8
+    ]
+  }
+}

@@ -9,3 +9,5 @@
 - [ ] [Ågren (1988)](../Agren1988.md) [20]: Hetherington, Jack & Kennedy, Phys. Chem. Glasses 5 (1964) 130; check primary viscosity scale and purity.
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 93Sax Saxena et al., Thermodynamic data on oxides and silicates (1993), p. 428; trace pressure extrapolation for [corundum](Al-O.md) and [tridymite](O-Si.md).
 - [ ] [Ringberg Group 2](../Ringberg1995.md) source guide/comparison — 76Ang [Angell & Sichina](https://doi.org/10.1111/j.1749-6632.1976.tb39693.x), verify silica Cp attribution and glass branch.
+
+- [ ] [Benigni](../Benigni2021.md) [J.A. Golczewski [37]](https://doi.org/10.1016/S0364-5916(98)00038-8) — Model comparison: check amorphous reference construction and excess terms. See [Al-O](Al-O.md), [Ca-O](Ca-O.md), [Mg-O](Mg-O.md), [Ca-O-Si](Ca-O-Si.md), [Ca-Mg-O-Si](Ca-Mg-O-Si.md), [Al-Ca-O-Si](Al-Ca-O-Si.md).

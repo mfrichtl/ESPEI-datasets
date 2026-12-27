@@ -904,5 +904,22 @@
 - [ ] [Becker](../Becker2014.md) [ref. 42](https://doi.org/10.1016/j.calphad.2007.12.002) — Method comparison only. Palumbo: check CALPHAD kinetic coupling and entropy conventions.
 - [ ] [Becker](../Becker2014.md) [ref. 67](https://doi.org/10.1016/0001-6160(80)90031-0) — Method comparison only. Taub and Spaepen: check relaxation and transport assumptions; verify alloy before transfer.
 - [ ] [Becker](../Becker2014.md) [ref. 62](https://doi.org/10.1361/105497100770340372) — Undercooled Fe–B: separate observations from modeled pure-Fe limits and check unary kinks. See [B-Fe](B-Fe.md).
-- [ ] [Benigni (2021)](https://doi.org/10.1016/j.calphad.2020.102238) — follow-up to [Becker](../Becker2014.md), coupled structural relaxation; check recovery and history dependence.
+- [x] [Benigni (2021)](../Benigni2021.md) — B₂O₃ kinetics checked; resolve path derivative before Fe use. See [B–O](B-O.md).
 - [ ] [Benigni (2023)](https://doi.org/10.1016/j.calphad.2023.102627) — follow-up to [Becker](../Becker2014.md), regular two-state and pressure comparison; check stability.
+
+- [ ] [Benigni](../Benigni2021.md) [R.O. Davies [2]](https://doi.org/10.1098/rspa.1953.0044) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [V. Halpern [18]](https://doi.org/10.1063/1.1370961) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [J. Bisquert [19]](https://doi.org/10.1119/1.1891173) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [J. Bisquert [20]](https://doi.org/10.1063/1.1858862) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [A. Takada [21]](https://doi.org/10.1016/j.jnoncrysol.2012.10.002) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [H. Jabraoui [22]](https://doi.org/10.1016/j.jnoncrysol.2020.119907) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [I.M. Hodge [74]](https://doi.org/10.1016/0022-3093(94)90321-2) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [J. Möller [76]](https://doi.org/10.1063/1.2346673) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [G. Adam [81]](https://doi.org/10.1063/1.1696442) — Method: verify internal-variable heat flow, entropy production or kinetic assumptions before transfer to Fe.
+- [ ] [Benigni](../Benigni2021.md) [P. Benigni [9]](https://doi.org/10.1016/j.jnoncrysol.2020.119942) — Model comparison: check excitation interpretation, entropy and low-temperature limits.
+- [ ] [Benigni](../Benigni2021.md) [K. Trachenko [35]](https://doi.org/10.1088/0034-4885/79/1/016502) — Model comparison: check excitation interpretation, entropy and low-temperature limits.
+- [ ] [Benigni](../Benigni2021.md) [H. Tanaka [41]](https://doi.org/10.1103/PhysRevE.62.6968) — Model comparison: check excitation interpretation, entropy and low-temperature limits.
+- [ ] [Benigni](../Benigni2021.md) [C.T. Moynihan [78]](https://doi.org/10.1016/0022-3093(91)90335-4) — Relaxation law comparison only for Fe; check original rate, history and time convention in Table 5. See [B-O](B-O.md).
+- [ ] [Benigni](../Benigni2021.md) [M.A. Debolt [80]](https://doi.org/10.1111/j.1151-2916.1976.tb09377.x) — Relaxation law comparison only for Fe; check original rate, history and time convention in Table 5. See [B-O](B-O.md).
+- [ ] [Benigni](../Benigni2021.md) [P.K. Gupta [106]](https://doi.org/10.1063/1.432870) — Pressure extension: verify response definitions and the single-variable test; do not transfer the oxide ratio. See [B-O](B-O.md).
+- [ ] [Garden & Guillou, Thermodynamics of Glasses](https://doi.org/10.1002/9781118801017.ch3.2) — follow-up to [Benigni](../Benigni2021.md), check Eq. 13 state-enthalpy derivative against Benigni Eqs. 24–26.

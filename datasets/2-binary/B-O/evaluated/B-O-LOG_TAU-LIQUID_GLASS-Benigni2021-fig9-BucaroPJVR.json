@@ -1,0 +1,75 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      556.0727,
+      547.16119,
+      532.64984,
+      522.8616
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "LOG_TAU",
+  "units": "log10(mean seconds)",
+  "values": [
+    [
+      [
+        2.629032
+      ],
+      [
+        3.16129
+      ],
+      [
+        3.983871
+      ],
+      [
+        4.66129
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 10 (PDF 10), fig9-BucaroPJVR",
+  "comments": "Selected graphical readout: BucaroPJVR. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      1.798326,
+      1.827615,
+      1.877406,
+      1.912552
+    ],
+    "T_K": [
+      556.0727,
+      547.16119,
+      532.64984,
+      522.8616
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      159,
+      835,
+      637,
+      525,
+      0.7,
+      -10,
+      2.1,
+      5
+    ]
+  }
+}

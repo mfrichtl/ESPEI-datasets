@@ -1,0 +1,93 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      727.93177,
+      896.801706,
+      1132.196162,
+      1388.059701,
+      1817.910448,
+      2380.810235,
+      2928.358209
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol at K)",
+  "values": [
+    [
+      [
+        26.565789
+      ],
+      [
+        26.1875
+      ],
+      [
+        25.907895
+      ],
+      [
+        25.743421
+      ],
+      [
+        25.595395
+      ],
+      [
+        25.513158
+      ],
+      [
+        25.480263
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 7 (PDF 7), fig5-CODATA-Gurvich",
+  "comments": "Selected graphical readout: CODATA-Gurvich. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      727.93177,
+      896.801706,
+      1132.196162,
+      1388.059701,
+      1817.910448,
+      2380.810235,
+      2928.358209
+    ],
+    "T_K": [
+      727.93177,
+      896.801706,
+      1132.196162,
+      1388.059701,
+      1817.910448,
+      2380.810235,
+      2928.358209
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      153,
+      375,
+      622,
+      71,
+      600,
+      24,
+      3000,
+      29
+    ]
+  }
+}

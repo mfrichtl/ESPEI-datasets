@@ -1,0 +1,130 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "CRYSTAL"
+  ],
+  "output": "EINSTEIN",
+  "units": "1 for weights, K for theta",
+  "values": [
+    [
+      [
+        0.465477187
+      ],
+      [
+        0.0177244
+      ],
+      [
+        0.00894466
+      ],
+      [
+        1661.751188
+      ],
+      [
+        54.942
+      ],
+      [
+        27.7265
+      ],
+      [
+        0.351207422
+      ],
+      [
+        0.0156721
+      ],
+      [
+        0.00790896
+      ],
+      [
+        664.053193
+      ],
+      [
+        35.3729
+      ],
+      [
+        17.851
+      ],
+      [
+        0.218574007
+      ],
+      [
+        0.0139316
+      ],
+      [
+        0.00703059
+      ],
+      [
+        226.7094497
+      ],
+      [
+        7.92836
+      ],
+      [
+        4.00106
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 8 (PDF 8), table3",
+  "comments": "Eq. 27 per mol at. Delta: reported 95% interval, s: standard deviation. Crystal 117 points; glass 108 plus 24 reused crystal points.",
+  "source": {
+    "axis": [
+      "1-alpha",
+      "1-delta_alpha",
+      "1-s_alpha",
+      "1-theta",
+      "1-delta_theta",
+      "1-s_theta",
+      "2-alpha",
+      "2-delta_alpha",
+      "2-s_alpha",
+      "2-theta",
+      "2-delta_theta",
+      "2-s_theta",
+      "3-alpha",
+      "3-delta_alpha",
+      "3-s_alpha",
+      "3-theta",
+      "3-delta_theta",
+      "3-s_theta"
+    ],
+    "T_K": null,
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only."
+  }
+}

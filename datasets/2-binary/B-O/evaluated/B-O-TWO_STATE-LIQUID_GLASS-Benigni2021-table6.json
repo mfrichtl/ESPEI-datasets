@@ -1,0 +1,60 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "TWO_STATE",
+  "units": "by column",
+  "values": [
+    [
+      [
+        15248.47522169
+      ],
+      [
+        -0.75
+      ],
+      [
+        2520
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 12 (PDF 12), table6",
+  "comments": "Selected Eq. 20 affine gap; A prime is a separate reference offset.",
+  "source": {
+    "axis": [
+      "A",
+      "B/R",
+      "A_prime"
+    ],
+    "T_K": null,
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "column_units": [
+      "J/mol at",
+      "1",
+      "J/mol at"
+    ]
+  }
+}

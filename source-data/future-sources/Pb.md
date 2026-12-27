@@ -51,3 +51,5 @@
 - [ ] [Kaplow et al. (1965)](https://doi.org/10.1103/PhysRev.138.A1336) — [Waseda](../Waseda1970-Fe.md) [24], liquid RDF and finite-range Fourier reconstruction; method used for [Fe](Fe.md). See [Hg](Hg.md).
 
 - [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
+
+- [ ] [Benigni](../Benigni2021.md) [A.V. Khvan [27]](https://doi.org/10.1016/j.calphad.2017.12.008) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.

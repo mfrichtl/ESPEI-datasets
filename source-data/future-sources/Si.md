@@ -32,3 +32,5 @@
 - [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Si solid enthalpy datum and fusion compilation; Fig. 6 is secondary.
 
 - [x] [Becker et al. (2014)](../Becker2014.md) — Table 1 fusion example, disabled comparison only.
+
+- [ ] [Benigni](../Benigni2021.md) [N. Stolen [38]](https://doi.org/10.1002/0470092688) — Model comparison: verify liquid continuation, primary inputs and overlap with earlier descriptions.

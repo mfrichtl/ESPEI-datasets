@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      578.272251,
+      557.068063,
+      531.937173,
+      497.382199,
+      403.141361
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "XI",
+  "units": "1",
+  "values": [
+    [
+      [
+        0.081215
+      ],
+      [
+        0.076356
+      ],
+      [
+        0.073441
+      ],
+      [
+        0.07247
+      ],
+      [
+        0.07247
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 14 (PDF 14), fig12a-cool",
+  "comments": "Selected graphical readout: cool. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      578.272251,
+      557.068063,
+      531.937173,
+      497.382199,
+      403.141361
+    ],
+    "T_K": [
+      578.272251,
+      557.068063,
+      531.937173,
+      497.382199,
+      403.141361
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      246,
+      317,
+      628,
+      70,
+      400,
+      0.02,
+      700,
+      0.14
+    ]
+  }
+}

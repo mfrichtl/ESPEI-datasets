@@ -1,0 +1,58 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "TWO_STATE",
+  "units": "by column",
+  "values": [
+    [
+      [
+        9919.46
+      ],
+      [
+        -10.1205
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 10 (PDF 10), fig8",
+  "comments": "Rejected Cp-only least squares, 35 points above 610 K.",
+  "source": {
+    "axis": [
+      "A",
+      "B"
+    ],
+    "T_K": null,
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "column_units": [
+      "J/mol at",
+      "J/(mol at K)"
+    ],
+    "standard_uncertainty": [
+      85.04,
+      0.36252
+    ]
+  }
+}

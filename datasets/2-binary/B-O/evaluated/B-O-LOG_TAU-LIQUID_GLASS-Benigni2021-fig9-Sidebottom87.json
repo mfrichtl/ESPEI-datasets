@@ -1,0 +1,105 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      774.21433,
+      753.70559,
+      726.44379,
+      696.79322,
+      640.57888,
+      612.97759,
+      600.05028,
+      576.73752,
+      564.3446
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "LOG_TAU",
+  "units": "log10(mean seconds)",
+  "values": [
+    [
+      [
+        -5.306452
+      ],
+      [
+        -4.967742
+      ],
+      [
+        -4.387097
+      ],
+      [
+        -3.66129
+      ],
+      [
+        -2.306452
+      ],
+      [
+        -1.33871
+      ],
+      [
+        -0.758065
+      ],
+      [
+        0.258065
+      ],
+      [
+        0.741935
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 10 (PDF 10), fig9-Sidebottom87",
+  "comments": "Selected graphical readout: Sidebottom87. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      1.291632,
+      1.326778,
+      1.376569,
+      1.435146,
+      1.561088,
+      1.631381,
+      1.666527,
+      1.733891,
+      1.771967
+    ],
+    "T_K": [
+      774.21433,
+      753.70559,
+      726.44379,
+      696.79322,
+      640.57888,
+      612.97759,
+      600.05028,
+      576.73752,
+      564.3446
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      159,
+      835,
+      637,
+      525,
+      0.7,
+      -10,
+      2.1,
+      5
+    ]
+  }
+}

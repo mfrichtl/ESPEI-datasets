@@ -1,0 +1,105 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      414.173228,
+      518.897638,
+      535.433071,
+      559.055118,
+      573.228346,
+      583.464567,
+      591.338583,
+      612.598425,
+      681.889764
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "LIQUID_GLASS"
+  ],
+  "output": "CP_CONF",
+  "units": "J/(mol at K)",
+  "values": [
+    [
+      [
+        0.060729
+      ],
+      [
+        -0.445344
+      ],
+      [
+        -0.546559
+      ],
+      [
+        1.174089
+      ],
+      [
+        5.728745
+      ],
+      [
+        16.255061
+      ],
+      [
+        7.550607
+      ],
+      [
+        6.437247
+      ],
+      [
+        6.639676
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 13 (PDF 13), fig11-cool10-AGL",
+  "comments": "Selected graphical readout: AGL. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      414.173228,
+      518.897638,
+      535.433071,
+      559.055118,
+      573.228346,
+      583.464567,
+      591.338583,
+      612.598425,
+      681.889764
+    ],
+    "T_K": [
+      414.173228,
+      518.897638,
+      535.433071,
+      559.055118,
+      573.228346,
+      583.464567,
+      591.338583,
+      612.598425,
+      681.889764
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      742,
+      318,
+      1123,
+      71,
+      400,
+      -5,
+      700,
+      20
+    ]
+  }
+}

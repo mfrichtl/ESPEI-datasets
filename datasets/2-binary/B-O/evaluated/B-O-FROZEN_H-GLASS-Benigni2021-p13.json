@@ -1,0 +1,50 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      0,
+      0
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "GLASS"
+  ],
+  "output": "FROZEN_H",
+  "units": "kJ/mol",
+  "values": [
+    [
+      [
+        5.1
+      ],
+      [
+        12.6
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 13 (PDF 13), p13",
+  "comments": "Vitrification at 0 K decomposition assuming 1 K/min cooling of [72].",
+  "source": {
+    "axis": [
+      "frozen",
+      "offset"
+    ],
+    "T_K": 0,
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only."
+  }
+}

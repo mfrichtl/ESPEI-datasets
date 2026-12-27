@@ -53,3 +53,5 @@
 - [x] [Burton et al. (1995)](../Burton1995.md) Fig. 7, Al2O3 — disabled fusion comparison; see [Fe](Fe.md) for class trends.
 - [ ] [Burton et al. (1995)](../Burton1995.md) Fig. 7, Al2O3 — trace unnamed parent of fusion and solid increment per gram-atom; check label and phase before use.
 - [ ] [Atomistic simulation studies of technologically important oxides](https://doi.org/10.1039/f29898500367) — [Burton et al. (1995)](../Burton1995.md) [89Tom], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+
+- [ ] [Benigni](../Benigni2021.md) [J.A. Golczewski [37]](https://doi.org/10.1016/S0364-5916(98)00038-8) — Model comparison: check amorphous reference construction and excess terms. See [Ca-O](Ca-O.md), [Mg-O](Mg-O.md), [O-Si](O-Si.md), [Ca-O-Si](Ca-O-Si.md), [Ca-Mg-O-Si](Ca-Mg-O-Si.md), [Al-Ca-O-Si](Al-Ca-O-Si.md).

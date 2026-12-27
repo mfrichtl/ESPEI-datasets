@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "bibtex": "Benigni2021Glass",
+  "doi": "10.1016/j.calphad.2020.102238",
+  "sha256": "8d1b2fe4a76b2fef8b222b3f9c2ecc1d93d5b56dd47b5485bfd9e135ecf15e21",
+  "components": [
+    "B",
+    "O"
+  ],
+  "conditions": {
+    "X_B": [
+      0.4
+    ],
+    "X_O": [
+      0.6
+    ],
+    "T": [
+      696.610169,
+      706.779661,
+      715.254237,
+      713.559322,
+      718.644068
+    ],
+    "P": 101325
+  },
+  "phases": [
+    "CRYSTAL"
+  ],
+  "output": "CP_READOUT",
+  "units": "J/(mol at K)",
+  "values": [
+    [
+      [
+        22.76873
+      ],
+      [
+        29.511401
+      ],
+      [
+        28.827362
+      ],
+      [
+        25.016287
+      ],
+      [
+        23.550489
+      ]
+    ]
+  ],
+  "reference": "Benigni (2021), p. 6 (PDF 6), fig2-premelt",
+  "comments": "Selected graphical readout: premelt. Secondary or calculated; see audit for method, dependencies and exclusions.",
+  "source": {
+    "axis": [
+      696.610169,
+      706.779661,
+      715.254237,
+      713.559322,
+      718.644068
+    ],
+    "T_K": [
+      696.610169,
+      706.779661,
+      715.254237,
+      713.559322,
+      718.644068
+    ],
+    "audit": "source-data/Benigni2021.md",
+    "raw": "source-data/Benigni2021.csv",
+    "basis": "B2O3: mol = formula, mol at = atoms. Nominal P placeholder. T=0 placeholder if T_K null. Archive only.",
+    "calibration": [
+      153,
+      378,
+      625,
+      71,
+      0,
+      0,
+      800,
+      30
+    ]
+  }
+}
