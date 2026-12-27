@@ -1,0 +1,117 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "ENVIRONMENT_DISTRIBUTION",
+  "values": [
+    [
+      [
+        0.031034
+      ],
+      [
+        0.093966
+      ],
+      [
+        0.125862
+      ],
+      [
+        0.109483
+      ],
+      [
+        0.125862
+      ],
+      [
+        0.031034
+      ],
+      [
+        0.036207
+      ],
+      [
+        0.016379
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8960 (PDF 3), fig3b-64",
+    "state": "Shared topology, selected step features. Solid 600, dashed 64; volume attributed to Fe.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      1.085249,
+      1.092748,
+      1.096123,
+      1.099498,
+      1.103622,
+      1.110371,
+      1.12162,
+      1.139618
+    ],
+    "units": "s; plotted P",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        483,
+        1129
+      ],
+      [
+        503,
+        1056
+      ],
+      [
+        512,
+        1019
+      ],
+      [
+        521,
+        1038
+      ],
+      [
+        532,
+        1019
+      ],
+      [
+        550,
+        1129
+      ],
+      [
+        580,
+        1123
+      ],
+      [
+        628,
+        1146
+      ]
+    ],
+    "calibration": [
+      -2411.36,
+      2667,
+      1165,
+      1160
+    ]
+  }
+}

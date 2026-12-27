@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "FILM_THICKNESS",
+  "values": [
+    [
+      [
+        100
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8959 (PDF 2), II-film",
+    "state": "Approximate thickness quoted for Fig. 1 experimental comparison.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      "23"
+    ],
+    "units": "angstrom",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv"
+  }
+}

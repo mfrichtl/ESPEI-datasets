@@ -1,0 +1,43 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE",
+    "ZR"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0
+    ],
+    "X_FE": [
+      0.3
+    ]
+  },
+  "output": "PAIR_PEAK",
+  "values": [
+    [
+      [
+        2.59
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8962 (PDF 5), IVA-0.3",
+    "state": "Secondary Fe fraction x in Fe_x Zr_(1-x), preparation unspecified.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      "Fe-Fe"
+    ],
+    "units": "angstrom",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "MAGNETIC_MOMENT",
+  "values": [
+    [
+      [
+        1.612447
+      ],
+      [
+        1.626591
+      ],
+      [
+        1.626591
+      ],
+      [
+        1.626591
+      ],
+      [
+        1.626591
+      ],
+      [
+        1.640736
+      ],
+      [
+        1.640736
+      ],
+      [
+        1.669024
+      ],
+      [
+        1.683168
+      ],
+      [
+        1.697313
+      ],
+      [
+        1.711457
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8962 (PDF 5), fig7a",
+    "state": "Collinear FCC calculated markers. Fig. 8 dependent replot; no interpolation through spin switch.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      2.529499,
+      2.548378,
+      2.557227,
+      2.562537,
+      2.567257,
+      2.576696,
+      2.586136,
+      2.605015,
+      2.624484,
+      2.643953,
+      2.663422
+    ],
+    "units": "dNN angstrom; muB",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        866,
+        292
+      ],
+      [
+        898,
+        291
+      ],
+      [
+        913,
+        291
+      ],
+      [
+        922,
+        291
+      ],
+      [
+        930,
+        291
+      ],
+      [
+        946,
+        290
+      ],
+      [
+        962,
+        290
+      ],
+      [
+        994,
+        288
+      ],
+      [
+        1027,
+        287
+      ],
+      [
+        1060,
+        286
+      ],
+      [
+        1093,
+        285
+      ]
+    ],
+    "calibration": [
+      -3421.5,
+      1695,
+      406,
+      70.7
+    ]
+  }
+}

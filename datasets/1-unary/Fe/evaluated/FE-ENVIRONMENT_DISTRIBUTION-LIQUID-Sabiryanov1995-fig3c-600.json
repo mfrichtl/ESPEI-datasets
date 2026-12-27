@@ -1,0 +1,171 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "ENVIRONMENT_DISTRIBUTION",
+  "values": [
+    [
+      [
+        0.02087
+      ],
+      [
+        0.032174
+      ],
+      [
+        0.042609
+      ],
+      [
+        0.062609
+      ],
+      [
+        0.073913
+      ],
+      [
+        0.096522
+      ],
+      [
+        0.066957
+      ],
+      [
+        0.093913
+      ],
+      [
+        0.066087
+      ],
+      [
+        0.072174
+      ],
+      [
+        0.054783
+      ],
+      [
+        0.026087
+      ],
+      [
+        0.014783
+      ],
+      [
+        0.006087
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8960 (PDF 3), fig3c-600",
+    "state": "Shared topology, selected step features. Solid 600, dashed 64; volume attributed to Fe.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.106557,
+      -0.091803,
+      -0.080328,
+      -0.060656,
+      -0.04918,
+      -0.037705,
+      -0.02459,
+      -0.013115,
+      -0.001639,
+      0.014754,
+      0.034426,
+      0.054098,
+      0.081967,
+      0.1
+    ],
+    "units": "W6; plotted P",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        351,
+        1450
+      ],
+      [
+        360,
+        1437
+      ],
+      [
+        367,
+        1425
+      ],
+      [
+        379,
+        1402
+      ],
+      [
+        386,
+        1389
+      ],
+      [
+        393,
+        1363
+      ],
+      [
+        401,
+        1397
+      ],
+      [
+        408,
+        1366
+      ],
+      [
+        415,
+        1398
+      ],
+      [
+        425,
+        1391
+      ],
+      [
+        437,
+        1411
+      ],
+      [
+        449,
+        1444
+      ],
+      [
+        466,
+        1457
+      ],
+      [
+        477,
+        1467
+      ]
+    ],
+    "calibration": [
+      416,
+      610,
+      1474,
+      1150
+    ]
+  }
+}

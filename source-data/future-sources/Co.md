@@ -111,7 +111,7 @@
 - [x] [Bellissent et al. (1995)](https://doi.org/10.1088/0031-8949/1995/t57/012) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md): disabled powder diffraction and assays; 0.065 atoms/Å³ is a normalization. See [Fe](Fe.md), [Co-Fe](Co-Fe.md).
 
 - [ ] [Liebs (1995)](https://doi.org/10.1103/physrevb.51.8664) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [8]. Primary 16-atom calculations and initialization, check repeated Fe cells. See [Fe](Fe.md), [Ni](Ni.md).
-- [ ] [Sabiryanov (1995)](https://doi.org/10.1103/physrevb.51.8958) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [18]. Primary exchange integrals at nominal 7.6 g/cm³ for Fe; check Co and density basis. See [Fe](Fe.md).
+- [x] [Sabiryanov (1995)](https://doi.org/10.1103/physrevb.51.8958) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [18]. Disabled exchange, moments, DOS and [density and mean-field audit](../Sabiryanov1995-Fe-Co.md). See [Fe](Fe.md).
 
 - [ ] [Petrillo et al. (1990)](https://doi.org/10.1016/0038-1098(90)90343-a) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [6]: check magnetic subtraction for Co and alloys against Fe–B–Si.
 - [ ] [Paalman et al. (1962)](https://doi.org/10.1063/1.1729034) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [7]: verify cylindrical absorption correction.
@@ -162,3 +162,21 @@
 - [ ] [Janak (1978)](https://doi.org/10.1016/0038-1098(78)90354-X) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [37]. Check FCC magnetic calculation behind p. 250 Co comparison.
 
 - [ ] [Prinz (1985)](https://doi.org/10.1103/PhysRevLett.54.1051) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [1]. Check epitaxial BCC Co structure and substrate constraints.
+
+- [ ] [Bose et al. (1993)](https://doi.org/10.1103/PhysRevB.48.4265) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [25]. Check liquid resistivity calculations, structural scaling and relation to solid-glass models. See [Fe](Fe.md), [Ni](Ni.md), [V](V.md), [Cr](Cr.md).
+
+- [ ] [Tanaka & Takayama (1992)](https://doi.org/10.1088/0953-8984/4/42/009) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [7]. Compare calculated amorphous electronic structure and magnetic assumptions. See [Ni](Ni.md).
+
+- [ ] [Mizutani et al. (1993)](https://doi.org/10.1103/PhysRevB.47.2678) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [1]. Check glass magnetism, electronic and transport evidence behind extrapolated Co comparison. See [B-Co](B-Co.md), [Al-B-Co](Al-B-Co.md), [B-Co-Si](B-Co-Si.md), [B-Co-V](B-Co-V.md).
+
+- [ ] [Fukamichi et al. (1987)](https://doi.org/10.1109/TMAG.1987.1065209) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [2]. Trace magnetic extrapolation and resistivity/crystallization observations. See [Co-Y](Co-Y.md).
+
+- [ ] [Waseda & Chen (1978)](https://doi.org/10.1002/pssa.2210490149) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [24]. Verify Fig. 2 structural parent and Co rescaling: title identifies boron alloys. See [B-Co](B-Co.md), [B-Fe](B-Fe.md), [B-Ni](B-Ni.md).
+
+- [ ] [Tanaka et al. (1993)](https://doi.org/10.1103/PhysRevB.47.2671) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [43]. Check calculated glass endpoint and overlap with [1]. See [B-Co](B-Co.md).
+
+- [ ] [Coey (1978)](https://doi.org/10.1063/1.324880) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [45]. Review source for Co81P19 normalized hyperfine replot in Fig. 14. See [Co-P](Co-P.md).
+
+- [ ] [Davies et al. (1975)](https://doi.org/10.1051/jphyscol:1975211) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [49]. Check film conditions and attribution of Table I 1400 K comparison.
+
+- [ ] [Liechtenstein et al. (1987)](https://doi.org/10.1016/0304-8853(87)90721-9) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [33]. Verify force theorem, pair counting and exchange-to-temperature normalization. See [Fe](Fe.md).

@@ -1,0 +1,117 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "SITE_EXCHANGE",
+  "values": [
+    [
+      [
+        0.333333
+      ],
+      [
+        0.925926
+      ],
+      [
+        0.037037
+      ],
+      [
+        -1.037037
+      ],
+      [
+        -1.888889
+      ],
+      [
+        -0.62963
+      ],
+      [
+        2.666667
+      ],
+      [
+        1.888889
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8964 (PDF 7), fig10-eg-J0",
+    "state": "FCC 2.528 angstrom, EF u=473; downward DOS scale differs. t2g solid or eg dashed as labelled. Lower DOS reflected; E as plotted.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.452026,
+      -0.400853,
+      -0.334755,
+      -0.289979,
+      -0.196162,
+      -0.147122,
+      -0.104478,
+      -0.051173
+    ],
+    "units": "E (Ry); mRy",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        301,
+        1252
+      ],
+      [
+        325,
+        1236
+      ],
+      [
+        356,
+        1260
+      ],
+      [
+        377,
+        1289
+      ],
+      [
+        421,
+        1312
+      ],
+      [
+        444,
+        1278
+      ],
+      [
+        464,
+        1189
+      ],
+      [
+        489,
+        1210
+      ]
+    ],
+    "calibration": [
+      513,
+      469,
+      1261,
+      27
+    ]
+  }
+}

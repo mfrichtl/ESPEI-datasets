@@ -1,0 +1,144 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "SITE_EXCHANGE",
+  "values": [
+    [
+      [
+        14.542723
+      ],
+      [
+        14.664789
+      ],
+      [
+        14.824413
+      ],
+      [
+        14.486385
+      ],
+      [
+        14.430047
+      ],
+      [
+        14.48169
+      ],
+      [
+        14.707042
+      ],
+      [
+        14.711737
+      ],
+      [
+        14.880751
+      ],
+      [
+        14.514554
+      ],
+      [
+        14.284507
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8963 (PDF 6), fig8b",
+    "state": "Collinear FCC calculated markers. Fig. 8 dependent replot; no interpolation through spin switch.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      1.596016,
+      1.611211,
+      1.619014,
+      1.621889,
+      1.627228,
+      1.635031,
+      1.639959,
+      1.659671,
+      1.674867,
+      1.691294,
+      1.705257
+    ],
+    "units": "muB; mRy",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        287,
+        625
+      ],
+      [
+        324,
+        599
+      ],
+      [
+        343,
+        565
+      ],
+      [
+        350,
+        637
+      ],
+      [
+        363,
+        649
+      ],
+      [
+        382,
+        638
+      ],
+      [
+        394,
+        590
+      ],
+      [
+        442,
+        589
+      ],
+      [
+        479,
+        553
+      ],
+      [
+        519,
+        631
+      ],
+      [
+        553,
+        680
+      ]
+    ],
+    "calibration": [
+      -3599.3,
+      2435,
+      3722.6,
+      213
+    ]
+  }
+}

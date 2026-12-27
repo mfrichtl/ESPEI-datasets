@@ -1,0 +1,162 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_VOLUME",
+  "values": [
+    [
+      [
+        10.6
+      ],
+      [
+        10.386667
+      ],
+      [
+        10.626667
+      ],
+      [
+        11.64
+      ],
+      [
+        10.96
+      ],
+      [
+        11.8
+      ],
+      [
+        12.613333
+      ],
+      [
+        11.973333
+      ],
+      [
+        12.133333
+      ],
+      [
+        11.986667
+      ],
+      [
+        13.293333
+      ],
+      [
+        13.733333
+      ],
+      [
+        13.48
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8966 (PDF 9), fig16a",
+    "state": "64-site isolated diamonds, not all sites. No cross-panel IDs.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      1.295376,
+      1.422543,
+      1.457225,
+      1.515029,
+      1.515029,
+      1.555491,
+      1.650867,
+      1.653757,
+      1.688439,
+      1.69711,
+      1.70578,
+      1.760694,
+      1.780925
+    ],
+    "units": "muB; angstrom^3",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        214,
+        1099
+      ],
+      [
+        258,
+        1115
+      ],
+      [
+        270,
+        1097
+      ],
+      [
+        290,
+        1021
+      ],
+      [
+        290,
+        1072
+      ],
+      [
+        304,
+        1009
+      ],
+      [
+        337,
+        948
+      ],
+      [
+        338,
+        996
+      ],
+      [
+        350,
+        984
+      ],
+      [
+        353,
+        995
+      ],
+      [
+        356,
+        897
+      ],
+      [
+        375,
+        864
+      ],
+      [
+        382,
+        883
+      ]
+    ],
+    "calibration": [
+      -234.2,
+      346,
+      1894,
+      75
+    ]
+  }
+}

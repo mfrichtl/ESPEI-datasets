@@ -1,0 +1,99 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "SITE_EXCHANGE",
+  "values": [
+    [
+      [
+        2.888889
+      ],
+      [
+        1.777778
+      ],
+      [
+        0.888889
+      ],
+      [
+        -16.666667
+      ],
+      [
+        2.888889
+      ],
+      [
+        16.666667
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8970 (PDF 13), fig23-J0",
+    "state": "Dashed, selected Co site.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.446602,
+      -0.368932,
+      -0.300971,
+      -0.228155,
+      -0.15534,
+      -0.092233
+    ],
+    "units": "E (Ry); mRy",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        375,
+        1183
+      ],
+      [
+        391,
+        1188
+      ],
+      [
+        405,
+        1192
+      ],
+      [
+        420,
+        1271
+      ],
+      [
+        435,
+        1183
+      ],
+      [
+        448,
+        1121
+      ]
+    ],
+    "calibration": [
+      467,
+      206,
+      1196,
+      4.5
+    ]
+  }
+}

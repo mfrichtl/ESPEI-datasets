@@ -241,3 +241,7 @@
 - [ ] [Becker](../Becker2014.md) [ref. 96](https://doi.org/10.1016/0921-5093(95)09764-3) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni.
 
 - [ ] [Jarlborg & Peter (1984)](https://doi.org/10.1016/0304-8853(84)90293-2) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [34]. Check crystalline magnetic calculations and Curie scales; HCP Co moment quoted on p. 250. See [Fe](Fe.md), [Co](Co.md).
+
+- [ ] [Bose et al. (1993)](https://doi.org/10.1103/PhysRevB.48.4265) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [25]. Check liquid resistivity calculations, structural scaling and relation to solid-glass models. See [Fe](Fe.md), [Co](Co.md), [V](V.md), [Cr](Cr.md).
+
+- [ ] [Tanaka & Takayama (1992)](https://doi.org/10.1088/0953-8984/4/42/009) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [7]. Compare calculated amorphous electronic structure and magnetic assumptions. See [Co](Co.md).

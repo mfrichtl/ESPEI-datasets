@@ -1,0 +1,81 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "SPIN_DOS",
+  "values": [
+    [
+      [
+        2.222222
+      ],
+      [
+        11.944444
+      ],
+      [
+        7.222222
+      ],
+      [
+        18.888889
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8971 (PDF 14), fig24a-down",
+    "state": "Large moment and J0. Local Fe, 64 sites. Lower DOS reflected; E as plotted.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.396135,
+      -0.270531,
+      -0.178744,
+      -0.057971
+    ],
+    "units": "E (Ry); states/Ry/atom/spin",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        283,
+        470
+      ],
+      [
+        309,
+        505
+      ],
+      [
+        328,
+        488
+      ],
+      [
+        353,
+        530
+      ]
+    ],
+    "calibration": [
+      365,
+      207,
+      462,
+      -3.6
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "CONTRACTED_COUNT",
+  "values": [
+    [
+      [
+        7.966887
+      ],
+      [
+        7.966887
+      ],
+      [
+        6.960265
+      ],
+      [
+        7.966887
+      ],
+      [
+        5.980132
+      ],
+      [
+        9.953642
+      ],
+      [
+        6.986755
+      ],
+      [
+        5.980132
+      ],
+      [
+        9.953642
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8966 (PDF 9), fig16d",
+    "state": "64-site isolated diamonds, not all sites. No cross-panel IDs.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      1.295376,
+      1.584393,
+      1.624855,
+      1.653757,
+      1.685549,
+      1.740462,
+      1.763584,
+      1.769364,
+      1.783815
+    ],
+    "units": "muB; within 2.75 angstrom",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        562,
+        1452
+      ],
+      [
+        662,
+        1452
+      ],
+      [
+        676,
+        1490
+      ],
+      [
+        686,
+        1452
+      ],
+      [
+        697,
+        1527
+      ],
+      [
+        716,
+        1377
+      ],
+      [
+        724,
+        1489
+      ],
+      [
+        726,
+        1527
+      ],
+      [
+        731,
+        1377
+      ]
+    ],
+    "calibration": [
+      113.80000000000001,
+      346,
+      1752.75,
+      37.75
+    ]
+  }
+}

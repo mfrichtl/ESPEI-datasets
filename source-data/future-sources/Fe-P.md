@@ -15,3 +15,5 @@
 
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [1]: Fernandez-Baca & Ching (eds.), The Magnetism of Amorphous Metals and Alloys (1994); review, trace alloy extrapolations. See [Fe](Fe.md), [Fe-Zr](Fe-Zr.md), [Fe-Y](Fe-Y.md), [B-Fe](B-Fe.md).
 - [ ] [Boudreaux (1977)](https://doi.org/10.1063/1.323301) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 4: Fe–P and Pd–Si models; verify anisotropy and density definition. See [Pd-Si](Pd-Si.md), [Fe](Fe.md).
+
+- [ ] [Fujiwara (1982)](https://doi.org/10.1088/0305-4608/12/4/009) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [38]. Check calculated glass electronic structure, density and common model lineage. See [Fe](Fe.md), [Bi-Fe](Bi-Fe.md).

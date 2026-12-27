@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "SPIN_DOS",
+  "values": [
+    [
+      [
+        2.761628
+      ],
+      [
+        7.55814
+      ],
+      [
+        4.94186
+      ],
+      [
+        10.901163
+      ],
+      [
+        17.44186
+      ],
+      [
+        4.360465
+      ],
+      [
+        5.087209
+      ],
+      [
+        25.436047
+      ],
+      [
+        12.645349
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8963 (PDF 6), fig9-up",
+    "state": "FCC 2.58 angstrom, EF u=1074. t2g solid or eg dashed as labelled. Lower DOS reflected; E as plotted.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.409382,
+      -0.36887,
+      -0.33049,
+      -0.287846,
+      -0.240938,
+      -0.204691,
+      -0.159915,
+      -0.110874,
+      -0.100213
+    ],
+    "units": "E (Ry); states/Ry/atom/spin",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        924,
+        920
+      ],
+      [
+        943,
+        887
+      ],
+      [
+        961,
+        905
+      ],
+      [
+        981,
+        864
+      ],
+      [
+        1003,
+        819
+      ],
+      [
+        1020,
+        909
+      ],
+      [
+        1041,
+        904
+      ],
+      [
+        1064,
+        764
+      ],
+      [
+        1069,
+        852
+      ]
+    ],
+    "calibration": [
+      1116,
+      469,
+      939,
+      6.88
+    ]
+  }
+}

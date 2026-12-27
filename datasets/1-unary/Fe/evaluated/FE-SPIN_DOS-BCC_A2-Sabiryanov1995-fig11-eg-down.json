@@ -1,0 +1,99 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "SPIN_DOS",
+  "values": [
+    [
+      [
+        7.263923
+      ],
+      [
+        5.326877
+      ],
+      [
+        3.874092
+      ],
+      [
+        1.452785
+      ],
+      [
+        18.401937
+      ],
+      [
+        36.077482
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8964 (PDF 7), fig11-eg-down",
+    "state": "Dashed eg, selected segments. Same cell as solid t2g; lower reflected.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.385439,
+      -0.32334,
+      -0.254818,
+      -0.203426,
+      -0.152034,
+      -0.126338
+    ],
+    "units": "E (Ry); states/Ry/atom/spin",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        920,
+        428
+      ],
+      [
+        949,
+        420
+      ],
+      [
+        981,
+        414
+      ],
+      [
+        1005,
+        404
+      ],
+      [
+        1029,
+        474
+      ],
+      [
+        1041,
+        547
+      ]
+    ],
+    "calibration": [
+      1100,
+      467,
+      398,
+      -4.13
+    ]
+  }
+}

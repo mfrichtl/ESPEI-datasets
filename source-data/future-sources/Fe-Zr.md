@@ -9,7 +9,7 @@
 - [ ] [Malozemoff (1983)](https://doi.org/10.1016/0304-8853(83)90492-4) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [6]: Fig. 12b secondary magnetization, check averaging basis and temperature. See [Fe](Fe.md).
 - [ ] [Gabay (1981)](https://doi.org/10.1103/physrevlett.47.201) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [8]: Theory of coexisting orders; check application to reentrance. [Saito et al. (1986)](../Saito1986-Fe-Zr.md) p. 919, entry 5: Theory: transverse freezing analogy, not a measured phase boundary.
 - [ ] [Ma (1991)](https://doi.org/10.1088/0953-8984/3/29/010) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [9]: Primary nonlinear response; check continuous freezing vs composition.
-- [ ] [Ryan (1991)](https://doi.org/10.1063/1.348948) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [10]: Primary transverse freezing and hyperfine distributions.
+- [ ] [Ryan (1991)](https://doi.org/10.1063/1.348948) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [10]: Primary transverse freezing and hyperfine distributions. [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [44]. Verify dependent Fig. 15 Fe90Zr10 replot when binary work resumes.
 - [ ] [Yu (1994)](https://doi.org/10.1103/physrevb.49.352) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [15]: Finite-temperature model; verify density transition and alloy coverage. See [Fe](Fe.md).
 - [ ] [Turek (1992)](https://doi.org/10.1088/0953-8984/4/35/010) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [21]: Primary Fe–Zr potentials, Fig. 12 collinear control and site populations. See [Fe](Fe.md).
 - [ ] [Krey (1990)](https://doi.org/10.1016/0304-8853(90)90088-8) — [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [26]: Krey competing magnetic states, verify initialization and energy basis. See [Fe](Fe.md).
@@ -43,3 +43,5 @@
 - [ ] [Wronski (1984)](https://doi.org/10.1016/0375-9601(84)90875-2) — [Saito et al. (1986)](../Saito1986-Fe-Zr.md) p. 919, entry 28: Hydrogen-induced magnetic changes; verify spacing argument and H content. See [Fe-H-Zr](Fe-H-Zr.md).
 - [ ] [Yamamoto (1983)](https://doi.org/10.1016/0304-8853(83)91022-3) — [Saito et al. (1986)](../Saito1986-Fe-Zr.md) p. 919, entry 29: Check hyperfine populations and overlapping data.
 - [ ] [Yamauchi (1984)](https://doi.org/10.1143/JPSJ.53.747) — [Saito et al. (1986)](../Saito1986-Fe-Zr.md) p. 919, entry 30: Check anomalous critical exponents for 8 and 10 at.% Zr.
+
+- [ ] [Heiman & Kazama (1979)](https://doi.org/10.1103/PhysRevB.19.1623) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [50]. Trace the 200 K extrapolation and alloy-specific magnetic data; not a direct pure-Fe transition. See [Fe](Fe.md), [Fe-La](Fe-La.md), [Fe-Lu](Fe-Lu.md), [Fe-Y](Fe-Y.md).

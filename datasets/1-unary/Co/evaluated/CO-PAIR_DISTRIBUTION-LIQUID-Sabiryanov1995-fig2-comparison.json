@@ -1,0 +1,180 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "PAIR_DISTRIBUTION",
+  "values": [
+    [
+      [
+        0.12
+      ],
+      [
+        1.5
+      ],
+      [
+        2.94
+      ],
+      [
+        1.7
+      ],
+      [
+        0.48
+      ],
+      [
+        0.34
+      ],
+      [
+        1.24
+      ],
+      [
+        1.1
+      ],
+      [
+        1.14
+      ],
+      [
+        0.78
+      ],
+      [
+        1.04
+      ],
+      [
+        1.12
+      ],
+      [
+        0.86
+      ],
+      [
+        1.02
+      ],
+      [
+        0.94
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8959 (PDF 2), fig2-comparison",
+    "state": "Repeated solid comparison sampled once, [23] Fe or [24] Co. Parent material unresolved for Co.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      1.982507,
+      2.332362,
+      2.44898,
+      2.71137,
+      3.090379,
+      3.381924,
+      4.198251,
+      4.548105,
+      4.897959,
+      5.451895,
+      6.355685,
+      6.676385,
+      7.463557,
+      8.45481,
+      9.6793
+    ],
+    "units": "angstrom; g(R)",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        859,
+        1312
+      ],
+      [
+        871,
+        1243
+      ],
+      [
+        875,
+        1171
+      ],
+      [
+        884,
+        1233
+      ],
+      [
+        897,
+        1294
+      ],
+      [
+        907,
+        1301
+      ],
+      [
+        935,
+        1256
+      ],
+      [
+        947,
+        1263
+      ],
+      [
+        959,
+        1261
+      ],
+      [
+        978,
+        1279
+      ],
+      [
+        1009,
+        1266
+      ],
+      [
+        1020,
+        1262
+      ],
+      [
+        1047,
+        1275
+      ],
+      [
+        1081,
+        1267
+      ],
+      [
+        1123,
+        1271
+      ]
+    ],
+    "calibration": [
+      791,
+      34.3,
+      1318,
+      50
+    ]
+  }
+}

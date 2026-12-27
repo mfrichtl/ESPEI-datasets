@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_GEOMETRY",
+  "values": [
+    [
+      [
+        2.6
+      ],
+      [
+        2.75
+      ],
+      [
+        8
+      ],
+      [
+        10
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8968 (PDF 11), IVB1-neighbors",
+    "state": "Contracted neighbors. First cutoff earlier work.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      "earlier cutoff",
+      "chosen cutoff",
+      "reversed count low",
+      "high"
+    ],
+    "units": [
+      "angstrom",
+      "angstrom",
+      "neighbors",
+      "neighbors"
+    ],
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv"
+  }
+}

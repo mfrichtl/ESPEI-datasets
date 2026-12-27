@@ -1,0 +1,135 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "CONTRACTED_COUNT",
+  "values": [
+    [
+      [
+        9.980132
+      ],
+      [
+        10.960265
+      ],
+      [
+        6.960265
+      ],
+      [
+        7.966887
+      ],
+      [
+        5.980132
+      ],
+      [
+        10.986755
+      ],
+      [
+        5.980132
+      ],
+      [
+        6.960265
+      ],
+      [
+        8.97351
+      ],
+      [
+        9.980132
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8969 (PDF 12), fig21d",
+    "state": "64-site isolated diamonds, not all sites. No cross-panel IDs.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      12.605187,
+      13.786744,
+      13.959654,
+      14.103746,
+      15.054755,
+      15.429395,
+      15.659942,
+      16.236311,
+      17.244957,
+      17.706052
+    ],
+    "units": "J0 mRy; within 2.75 angstrom",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        540,
+        726
+      ],
+      [
+        581,
+        689
+      ],
+      [
+        587,
+        840
+      ],
+      [
+        592,
+        802
+      ],
+      [
+        625,
+        877
+      ],
+      [
+        638,
+        688
+      ],
+      [
+        646,
+        877
+      ],
+      [
+        666,
+        840
+      ],
+      [
+        701,
+        764
+      ],
+      [
+        717,
+        726
+      ]
+    ],
+    "calibration": [
+      102.59999999999997,
+      34.7,
+      1102.75,
+      37.75
+    ]
+  }
+}

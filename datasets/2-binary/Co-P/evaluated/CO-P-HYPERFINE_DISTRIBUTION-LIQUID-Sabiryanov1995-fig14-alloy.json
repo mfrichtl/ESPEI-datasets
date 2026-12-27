@@ -1,0 +1,181 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO",
+    "P"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      0.81
+    ]
+  },
+  "output": "HYPERFINE_DISTRIBUTION",
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        11.0
+      ],
+      [
+        43.0
+      ],
+      [
+        97.0
+      ],
+      [
+        129.0
+      ],
+      [
+        146.0
+      ],
+      [
+        149.0
+      ],
+      [
+        146.0
+      ],
+      [
+        125.0
+      ],
+      [
+        113.0
+      ],
+      [
+        100.0
+      ],
+      [
+        69.0
+      ],
+      [
+        39.0
+      ],
+      [
+        17.0
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8965 (PDF 8), fig14-alloy",
+    "state": "Replot [45], Co81P19. No numeric ordinate.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      0.182456,
+      0.294737,
+      0.470175,
+      0.694737,
+      0.807018,
+      0.898246,
+      0.996491,
+      1.094737,
+      1.192982,
+      1.305263,
+      1.396491,
+      1.508772,
+      1.6,
+      1.698246,
+      1.852632
+    ],
+    "units": "B_hf/mean; pixel height",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        844,
+        1253
+      ],
+      [
+        860,
+        1242
+      ],
+      [
+        885,
+        1210
+      ],
+      [
+        917,
+        1156
+      ],
+      [
+        933,
+        1124
+      ],
+      [
+        946,
+        1107
+      ],
+      [
+        960,
+        1104
+      ],
+      [
+        974,
+        1107
+      ],
+      [
+        988,
+        1128
+      ],
+      [
+        1004,
+        1140
+      ],
+      [
+        1017,
+        1153
+      ],
+      [
+        1033,
+        1184
+      ],
+      [
+        1046,
+        1214
+      ],
+      [
+        1060,
+        1236
+      ],
+      [
+        1082,
+        1253
+      ]
+    ],
+    "calibration": [
+      818,
+      142.5,
+      1253,
+      1
+    ]
+  }
+}

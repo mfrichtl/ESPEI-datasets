@@ -1,0 +1,135 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "MOMENT_DISTRIBUTION",
+  "values": [
+    [
+      [
+        0.014644
+      ],
+      [
+        0.0
+      ],
+      [
+        0.014644
+      ],
+      [
+        0.077406
+      ],
+      [
+        0.154812
+      ],
+      [
+        0.171548
+      ],
+      [
+        0.311715
+      ],
+      [
+        0.094142
+      ],
+      [
+        0.062762
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8965 (PDF 8), fig14-steps",
+    "state": "64-site histogram left edges and heights; merged equal plateaus; last closes.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      1.266339,
+      1.293366,
+      1.386732,
+      1.480098,
+      1.573464,
+      1.620147,
+      1.66683,
+      1.713514,
+      1.760197,
+      1.809337
+    ],
+    "units": "muB; plotted P",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        845,
+        1481
+      ],
+      [
+        856,
+        1488
+      ],
+      [
+        894,
+        1481
+      ],
+      [
+        932,
+        1451
+      ],
+      [
+        970,
+        1414
+      ],
+      [
+        989,
+        1406
+      ],
+      [
+        1008,
+        1339
+      ],
+      [
+        1027,
+        1443
+      ],
+      [
+        1046,
+        1458
+      ],
+      [
+        1066,
+        1488
+      ]
+    ],
+    "calibration": [
+      329.6,
+      407,
+      1488,
+      478
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "SPIN_DOS",
+  "values": [
+    [
+      [
+        0.771605
+      ],
+      [
+        1.080247
+      ],
+      [
+        2.623457
+      ],
+      [
+        6.17284
+      ],
+      [
+        14.351852
+      ],
+      [
+        9.722222
+      ],
+      [
+        8.487654
+      ],
+      [
+        10.339506
+      ],
+      [
+        16.203704
+      ],
+      [
+        7.098765
+      ],
+      [
+        3.08642
+      ],
+      [
+        1.697531
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8965 (PDF 8), fig12-down",
+    "state": "600-site recursion average, EF near u=500; lower reflected.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.629412,
+      -0.535294,
+      -0.408824,
+      -0.35,
+      -0.270588,
+      -0.214706,
+      -0.164706,
+      -0.102941,
+      -0.026471,
+      0.047059,
+      0.120588,
+      0.2
+    ],
+    "units": "E (Ry); states/Ry/atom/spin",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        321,
+        582
+      ],
+      [
+        353,
+        584
+      ],
+      [
+        396,
+        594
+      ],
+      [
+        416,
+        617
+      ],
+      [
+        443,
+        670
+      ],
+      [
+        462,
+        640
+      ],
+      [
+        479,
+        632
+      ],
+      [
+        500,
+        644
+      ],
+      [
+        526,
+        682
+      ],
+      [
+        551,
+        623
+      ],
+      [
+        576,
+        597
+      ],
+      [
+        603,
+        588
+      ]
+    ],
+    "calibration": [
+      535,
+      340,
+      577,
+      -6.48
+    ]
+  }
+}

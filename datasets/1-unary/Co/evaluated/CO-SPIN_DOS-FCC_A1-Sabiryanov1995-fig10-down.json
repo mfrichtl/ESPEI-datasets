@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "SPIN_DOS",
+  "values": [
+    [
+      [
+        2.787879
+      ],
+      [
+        7.515152
+      ],
+      [
+        5.090909
+      ],
+      [
+        12.121212
+      ],
+      [
+        19.151515
+      ],
+      [
+        4.727273
+      ],
+      [
+        5.333333
+      ],
+      [
+        24.848485
+      ],
+      [
+        1.212121
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8964 (PDF 7), fig10-down",
+    "state": "FCC 2.528 angstrom, EF u=473; downward DOS scale differs. t2g solid or eg dashed as labelled. Lower DOS reflected; E as plotted.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.432836,
+      -0.383795,
+      -0.334755,
+      -0.287846,
+      -0.26226,
+      -0.223881,
+      -0.191898,
+      -0.138593,
+      -0.117271
+    ],
+    "units": "E (Ry); states/Ry/atom/spin",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        310,
+        959
+      ],
+      [
+        333,
+        998
+      ],
+      [
+        356,
+        978
+      ],
+      [
+        378,
+        1036
+      ],
+      [
+        390,
+        1094
+      ],
+      [
+        408,
+        975
+      ],
+      [
+        423,
+        980
+      ],
+      [
+        448,
+        1141
+      ],
+      [
+        458,
+        946
+      ]
+    ],
+    "calibration": [
+      513,
+      469,
+      936,
+      -8.25
+    ]
+  }
+}

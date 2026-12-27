@@ -1,0 +1,117 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "NEIGHBOR_COUNT",
+  "values": [
+    [
+      [
+        12.0
+      ],
+      [
+        13.0
+      ],
+      [
+        14.02
+      ],
+      [
+        14.02
+      ],
+      [
+        15.0
+      ],
+      [
+        13.0
+      ],
+      [
+        14.0
+      ],
+      [
+        11.98
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8970 (PDF 13), fig22c",
+    "state": "64-site isolated diamonds, not all sites. No cross-panel IDs.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      1.907514,
+      2.138728,
+      3.468208,
+      4.33526,
+      8.612717,
+      8.786127,
+      10.462428,
+      11.213873
+    ],
+    "units": "J0 mRy; first RDF minimum",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        222,
+        809
+      ],
+      [
+        226,
+        759
+      ],
+      [
+        249,
+        708
+      ],
+      [
+        264,
+        708
+      ],
+      [
+        338,
+        659
+      ],
+      [
+        341,
+        759
+      ],
+      [
+        370,
+        709
+      ],
+      [
+        383,
+        810
+      ]
+    ],
+    "calibration": [
+      189,
+      17.3,
+      1409,
+      50
+    ]
+  }
+}

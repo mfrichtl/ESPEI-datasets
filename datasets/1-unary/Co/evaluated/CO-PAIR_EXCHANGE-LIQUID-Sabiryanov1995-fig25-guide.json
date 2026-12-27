@@ -1,0 +1,135 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "CO"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_CO": [
+      1.0
+    ]
+  },
+  "output": "PAIR_EXCHANGE",
+  "values": [
+    [
+      [
+        4.91954
+      ],
+      [
+        4.045977
+      ],
+      [
+        3.241379
+      ],
+      [
+        2.367816
+      ],
+      [
+        1.632184
+      ],
+      [
+        1.218391
+      ],
+      [
+        0.643678
+      ],
+      [
+        0.298851
+      ],
+      [
+        0.137931
+      ],
+      [
+        0.045977
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8971 (PDF 14), fig25-guide",
+    "state": "Author visual guide, dependent.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      2.0,
+      2.073529,
+      2.166667,
+      2.289216,
+      2.431373,
+      2.568627,
+      2.808824,
+      3.093137,
+      3.411765,
+      3.754902
+    ],
+    "units": "angstrom; mRy",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        812,
+        1209
+      ],
+      [
+        827,
+        1247
+      ],
+      [
+        846,
+        1282
+      ],
+      [
+        871,
+        1320
+      ],
+      [
+        900,
+        1352
+      ],
+      [
+        928,
+        1370
+      ],
+      [
+        977,
+        1395
+      ],
+      [
+        1035,
+        1410
+      ],
+      [
+        1100,
+        1417
+      ],
+      [
+        1170,
+        1421
+      ]
+    ],
+    "calibration": [
+      404,
+      204,
+      1423,
+      43.5
+    ]
+  }
+}

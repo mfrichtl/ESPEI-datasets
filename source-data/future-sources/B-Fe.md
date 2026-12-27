@@ -32,3 +32,5 @@
 - [ ] [Bonding properties and vibrational entropy of transition metal MeB2(AlB2) diborides](https://doi.org/10.1016/0022-5088(91)90074-e) — [Burton et al. (1995)](../Burton1995.md) [91Fer], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
 
 - [ ] [Becker](../Becker2014.md) [ref. 62](https://doi.org/10.1361/105497100770340372) — Undercooled Fe–B: separate observations from modeled pure-Fe limits and check unary kinks. See [Fe](Fe.md).
+
+- [ ] [Waseda & Chen (1978)](https://doi.org/10.1002/pssa.2210490149) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [24]. Verify Fig. 2 structural parent and Co rescaling: title identifies boron alloys. See [Co](Co.md), [B-Co](B-Co.md), [B-Ni](B-Ni.md).

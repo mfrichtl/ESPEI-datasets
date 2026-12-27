@@ -1,0 +1,108 @@
+{
+  "disabled": true,
+  "bibtex": "Sabiryanov1995FeCo",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "SITE_EXCHANGE",
+  "values": [
+    [
+      [
+        0.222222
+      ],
+      [
+        4.444444
+      ],
+      [
+        2.666667
+      ],
+      [
+        4.666667
+      ],
+      [
+        -11.777778
+      ],
+      [
+        -3.555556
+      ],
+      [
+        10.888889
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.51.8958",
+    "snapshot_sha256": "bae834817cfb0298977cd2c54eec743b45da24f530936c0fdffa23984dd3856c",
+    "locator": "p. 8970 (PDF 13), fig23-J0",
+    "state": "Selected large J0 site, EF u=445. Local Fe, 64 sites. Lower DOS reflected; E as plotted.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "T=0 and P=101325 placeholders only; LIQUID indexes amorphous solids. No evaluation.",
+    "axis_values": [
+      -0.485437,
+      -0.398058,
+      -0.354369,
+      -0.31068,
+      -0.18932,
+      -0.135922,
+      -0.11165
+    ],
+    "units": "E (Ry); mRy",
+    "audit": "source-data/Sabiryanov1995-Fe-Co.md",
+    "raw": "source-data/Sabiryanov1995-Fe-Co.csv",
+    "pixels": [
+      [
+        367,
+        1195
+      ],
+      [
+        385,
+        1176
+      ],
+      [
+        394,
+        1184
+      ],
+      [
+        403,
+        1175
+      ],
+      [
+        428,
+        1249
+      ],
+      [
+        439,
+        1212
+      ],
+      [
+        444,
+        1147
+      ]
+    ],
+    "calibration": [
+      467,
+      206,
+      1196,
+      4.5
+    ]
+  }
+}

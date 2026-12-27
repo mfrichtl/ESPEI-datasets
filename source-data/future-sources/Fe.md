@@ -652,7 +652,7 @@
 - [ ] [Sticht (1989)](https://doi.org/10.1088/0953-8984/1/43/016) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [12]. Noncollinear method applied to Mn3Sn, not an Fe calculation. See [Mn-Sn](Mn-Sn.md).
 - [ ] [Uhl (1994)](https://doi.org/10.1103/physrevb.50.291) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [14]. Primary gamma and Fe3Pt spin fluctuations; compare FCC branches. See [Fe-Pt](Fe-Pt.md).
 - [ ] [Antropov (1995)](https://doi.org/10.1103/physrevlett.75.729) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [15]. Spin dynamics method, verify coverage of FCC ordering.
-- [ ] [Sabiryanov (1995)](https://doi.org/10.1103/physrevb.51.8958) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [18]. Primary exchange integrals at nominal 7.6 g/cm³ for Fe; check Co and density basis. See [Co](Co.md).
+- [x] [Sabiryanov (1995)](https://doi.org/10.1103/physrevb.51.8958) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [18]. Disabled exchange, moments, DOS and [density and mean-field audit](../Sabiryanov1995-Fe-Co.md). See [Co](Co.md).
 - [ ] [Danielian (1964)](https://doi.org/10.1103/physrev.133.a1344) — [Liebs & Fähnle (1996)](../Liebs1996-Fe.md) [19]. Theoretical FCC nearest-neighbor frustration; not direct Fe data.
 
 - [ ] [S. J. Takayama (1976)](https://doi.org/10.1007/BF00541088) — [Sonochemical Fe](../Sonochemical-Fe.md) G1/S5: Review of glass formation and stability; check page range.
@@ -1023,3 +1023,25 @@
 - [ ] [Wang et al. (1985)](https://doi.org/10.1103/PhysRevLett.54.1852) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [9]. Verify calculated magnetic structure energies at matched volumes and ordering.
 
 - [ ] [Kübler (1989)](https://doi.org/10.1016/0038-1098(89)90662-5) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [12]. Verify calculated HCP magnetic stability at matched volumes and ordering.
+
+- [ ] [Heiman & Kazama (1979)](https://doi.org/10.1103/PhysRevB.19.1623) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [50]. Trace the 200 K extrapolation and alloy-specific magnetic data; not a direct pure-Fe transition. See [Fe-La](Fe-La.md), [Fe-Lu](Fe-Lu.md), [Fe-Y](Fe-Y.md), [Fe-Zr](Fe-Zr.md).
+
+- [ ] Chien (1987), Magnetic Properties of Amorphous Metals, p. 104 — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [51]. Review 300 K extrapolation and parent alloys.
+
+- [ ] [Ren & Ryan (1993)](https://doi.org/10.1063/1.353677) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [3]. Check Fe91Sc9 transition and attribution of Table I zero Tc and 150 K spin freezing versus companion chapter. See [Fe-Sc](Fe-Sc.md).
+
+- [ ] Ryan (1987), Magnetic Properties of Amorphous Metals, p. 244 — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [3b]. Trace Table I extrapolations and overlap with [3].
+
+- [ ] [Bose et al. (1983)](https://doi.org/10.1088/0305-4608/13/10/018) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [21]. Check simulated Fe DOS, conductivity and reparametrized Johnson potential.
+
+- [ ] [Fujiwara & Tanabe (1979)](https://doi.org/10.1088/0305-4608/9/4/003) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [22]. Trace imposed 0.0821 atoms/Å³ and compare glass/melt electronic structure.
+
+- [ ] [Fujiwara (1982)](https://doi.org/10.1088/0305-4608/12/4/009) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [38]. Check calculated glass electronic structure, density and common model lineage. See [Fe-P](Fe-P.md), [Bi-Fe](Bi-Fe.md).
+
+- [ ] [Bose et al. (1993)](https://doi.org/10.1103/PhysRevB.48.4265) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [25]. Check liquid resistivity calculations, structural scaling and relation to solid-glass models. See [Co](Co.md), [Ni](Ni.md), [V](V.md), [Cr](Cr.md).
+
+- [ ] [Thomson et al. (1992)](https://doi.org/10.1103/PhysRevB.45.3129) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [47]. Model comparison: verify cubic frustration definition behind 32% claim.
+
+- [ ] [Liechtenstein et al. (1985)](https://doi.org/10.1016/0038-1098(85)90007-9) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [32b]. Check theoretical Fe mean-field exchange conventions against Table I.
+
+- [ ] [Liechtenstein et al. (1987)](https://doi.org/10.1016/0304-8853(87)90721-9) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [33]. Verify force theorem, pair counting and exchange-to-temperature normalization. See [Co](Co.md).
