@@ -624,7 +624,7 @@
 - [ ] [S Pan (2011)](https://doi.org/10.1103/PhysRevB.84.092201) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [9]. Model for split peaks, verify systems before transferring connectivity. See [B-Fe](B-Fe.md).
 - [ ] [JD Bernal (1964)](https://doi.org/10.1098/rspa.1964.0147) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [10]. Historical liquid packing model; distinguish from quenched glass. [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 3: Check original cavity classification and partition.
 - [ ] [CH Bennett (1972)](https://doi.org/10.1063/1.1661585) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [11]. Hard-sphere deposition model, check split second peak. [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [3]: verify k=2 equivalence.
-- [ ] [J Mo (2017)](https://doi.org/10.1016/j.jnoncrysol.2017.03.013) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [14]. MD quench, pressure and compression, recover full curves and rate dependence.
+- [x] [Mo (2017)](../Mo2017-Fe.md) — Bhadeshia [14]. Archived disabled MD profiles, topology and compression at one rate; release timing and potential variant unresolved.
 - [ ] [J Xu (2017)](https://doi.org/10.1016/j.commatsci.2016.11.025) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [20]. MD 11664-atom quench thresholds, verify mixed endpoint and latent heat.
 - [ ] [Z Jian (2001)](https://doi.org/10.1007/s11661-001-0270-z) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [21]. Nucleation criterion, verify whether Fe rates independently calculated.
 - [ ] [S Polizzi (1984)](https://doi.org/10.1016/0038-1098(84)90806-8) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [22]. Laser cooling estimate and retained crystallinity.
@@ -1045,3 +1045,19 @@
 - [ ] [Liechtenstein et al. (1985)](https://doi.org/10.1016/0038-1098(85)90007-9) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [32b]. Check theoretical Fe mean-field exchange conventions against Table I.
 
 - [ ] [Liechtenstein et al. (1987)](https://doi.org/10.1016/0304-8853(87)90721-9) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [33]. Verify force theorem, pair counting and exchange-to-temperature normalization. See [Co](Co.md).
+
+- [ ] [Donald (1978)](https://doi.org/10.1016/0022-3093(78)90058-3) — [Mo (2017)](../Mo2017-Fe.md) [2]. Guide to glass formation criteria; check applicability to elements.
+- [ ] [Schuh (2007)](https://doi.org/10.1016/j.actamat.2007.01.052) — [Mo (2017)](../Mo2017-Fe.md) [3]. Review of rate, geometry and yield definitions for comparison with Fig. 5.
+- [ ] [Lashgari (2014)](https://doi.org/10.1016/j.jnoncrysol.2014.03.010) — [Mo (2017)](../Mo2017-Fe.md) [7]. Review of composition-dependent magnetic evidence; separate alloy extrapolations.
+- [ ] [Yang (2014)](https://doi.org/10.1038/srep06233) — [Mo (2017)](../Mo2017-Fe.md) [8]. Primary alloy plasticity comparator; verify compositions before use.
+- [ ] [Egami (1984)](https://doi.org/10.1016/0022-3093(84)90210-2) — [Mo (2017)](../Mo2017-Fe.md) [10]. Model for atomic size effects; check unary limit.
+- [ ] [Cheng (2011)](https://doi.org/10.1016/j.pmatsci.2010.12.002) — [Mo (2017)](../Mo2017-Fe.md) [12]. Review of structural descriptors and property correlations.
+- [ ] [Ma (2015)](https://doi.org/10.1038/nmat4300) — [Mo (2017)](../Mo2017-Fe.md) [13]. Guide to local order and structural classification.
+- [ ] [Sheng (2006)](https://doi.org/10.1063/1.2197315) — [Mo (2017)](../Mo2017-Fe.md) [17]. Packing under load versus after release; verify alloy before comparison.
+- [ ] [Zhong (2014)](https://doi.org/10.1038/nature13617) — [Mo (2017)](../Mo2017-Fe.md) [26]. Experimental ultrafast quench guide; verify elements and specimen dimensions before extrapolating to Fe.
+- [ ] [Osetsky (1995)](https://doi.org/10.1080/01418619508239930) — [Mo (2017)](../Mo2017-Fe.md) [31]. α-Fe precipitate model; separate unary potential benchmarks. See [Cu-Fe](Cu-Fe.md), [Cu](Cu.md).
+- [ ] [Lee (2001)](https://doi.org/10.1103/physrevb.64.184102) — [Mo (2017)](../Mo2017-Fe.md) [32]. BCC MEAM comparison; check elemental coverage and transferability to melts.
+- [ ] [Mendelev (2003)](https://doi.org/10.1080/14786430310001613264) — [Mo (2017)](../Mo2017-Fe.md) [33]. Resolve EAM variant, liquid diffraction parent and fit overlap with Fig. 1a.
+- [ ] [Il'inskii (2002)](https://doi.org/10.1016/s0921-5093(01)01457-5) — [Mo (2017)](../Mo2017-Fe.md) [36]. Primary liquid diffraction; verify pure Fe endpoint, temperature and normalization of Fig. 1a. See [Al-Fe](Al-Fe.md).
+- [ ] [Han (2015)](https://doi.org/10.1002/cphc.201500699) — [Mo (2017)](../Mo2017-Fe.md) [37]. MD and first-principles cluster pathways; check BCC reference, size and energy basis.
+- [ ] [Peng (2011)](https://doi.org/10.1103/physrevlett.106.135503) — [Mo (2017)](../Mo2017-Fe.md) [38]. Model linking fivefold symmetry and deformation; verify alloy and local metric.

@@ -166,3 +166,6 @@
 - [ ] [Becker](../Becker2014.md) [ref. 8](https://doi.org/10.1016/0022-3093(94)00469-2) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.
 - [ ] [Becker](../Becker2014.md) [ref. 17](https://doi.org/10.1007/s00339-009-5183-5) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse. See [Ni](Ni.md).
 - [ ] [Becker](../Becker2014.md) [ref. 15](https://doi.org/10.1016/S0022-3093(02)01533-8) — Primary lead: verify calorimetry or undercooling, thermal history and overlap with replots; check actual phase assignments. See [Ag](Ag.md), [Au](Au.md).
+
+- [ ] [Liu (2006)](https://doi.org/10.1016/j.commatsci.2005.06.011) — [Mo (2017)](../Mo2017-Fe.md) [24]. Model for glass formation and thermal stability under pressure.
+- [ ] [Osetsky (1995)](https://doi.org/10.1080/01418619508239930) — [Mo (2017)](../Mo2017-Fe.md) [31]. α-Fe precipitate model; separate unary potential benchmarks. See [Cu-Fe](Cu-Fe.md), [Fe](Fe.md).

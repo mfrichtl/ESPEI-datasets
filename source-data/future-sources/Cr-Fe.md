@@ -13,3 +13,5 @@
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [42] — Korzhavyi (2005), private; magnetic moments unavailable.
 - [ ] [Hillert (1978)](https://doi.org/10.1016/0364-5916(78)90011-1) — [Ringberg Group 4](../deFontaine1995.md) [78Hil], check alloy extension of entropy and ordering treatment.
 - [ ] [Inden (1981)](https://doi.org/10.1016/0378-4363(81)91004-4) — [Ringberg Group 4](../deFontaine1995.md) [81Ind], check alloy extension of entropy and ordering treatment.
+
+- [ ] [Souza (2016)](https://doi.org/10.1016/j.jnoncrysol.2016.04.009) — [Mo (2017)](../Mo2017-Fe.md) [6]. Review of Fe–Cr glass corrosion; resolve extra constituents before assignment.

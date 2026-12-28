@@ -1,0 +1,91 @@
+{
+  "disabled": true,
+  "bibtex": "Mo2017Glass14",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "COORDINATION_FRACTION",
+  "values": [
+    [
+      [
+        9.507042
+      ],
+      [
+        31.690141
+      ],
+      [
+        41.285211
+      ],
+      [
+        15.492958
+      ],
+      [
+        1.760563
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.jnoncrysol.2017.03.013",
+    "snapshot_sha256": "c468edcd666eb5c4249fb5450cdcb8bf7999c08518d6783ae12426541b074c90",
+    "locator": "p. 2 (PDF 2), fig2-10GPa",
+    "state": "Calculated bar tops. Omitted coordination classes not zero.",
+    "temperature_K": 300,
+    "pressure_Pa": null,
+    "indexing": "P=101325 and T=0 where present are placeholders. Quench pressure is history, not test pressure. LIQUID includes arrested glass; REVIEW_ORDERED is unassigned crystalline.",
+    "axis_values": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "units": "CN; percent",
+    "audit": "source-data/Mo2017-Fe.md",
+    "raw": "source-data/Mo2017-Fe.csv",
+    "calibration": [
+      null,
+      null,
+      587,
+      11.36
+    ],
+    "pixels": [
+      [
+        193,
+        479
+      ],
+      [
+        346,
+        227
+      ],
+      [
+        500,
+        118
+      ],
+      [
+        654,
+        411
+      ],
+      [
+        807,
+        567
+      ]
+    ],
+    "quench_GPa": 10
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "disabled": true,
+  "bibtex": "Mo2017Glass14",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "VORONOI_FRACTION",
+  "values": [
+    [
+      [
+        0.533708
+      ],
+      [
+        5.589888
+      ],
+      [
+        5.11236
+      ],
+      [
+        11.067416
+      ],
+      [
+        11.067416
+      ],
+      [
+        12.022472
+      ],
+      [
+        6.179775
+      ],
+      [
+        5.842697
+      ],
+      [
+        4.97191
+      ],
+      [
+        3.735955
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.jnoncrysol.2017.03.013",
+    "snapshot_sha256": "c468edcd666eb5c4249fb5450cdcb8bf7999c08518d6783ae12426541b074c90",
+    "locator": "p. 2 (PDF 2), fig3-0GPa",
+    "state": "Ten selected types, not all environments or phase fractions.",
+    "temperature_K": 300,
+    "pressure_Pa": null,
+    "indexing": "P=101325 and T=0 where present are placeholders. Quench pressure is history, not test pressure. LIQUID includes arrested glass; REVIEW_ORDERED is unassigned crystalline.",
+    "axis_values": [
+      "0,6,0,8",
+      "0,3,6,5",
+      "0,4,4,6",
+      "0,2,8,4",
+      "0,3,6,4",
+      "0,1,10,2",
+      "0,1,10,3",
+      "0,0,12,0",
+      "0,1,10,4",
+      "0,0,12,2"
+    ],
+    "units": "n3,n4,n5,n6; percent",
+    "audit": "source-data/Mo2017-Fe.md",
+    "raw": "source-data/Mo2017-Fe.csv",
+    "calibration": [
+      null,
+      null,
+      611,
+      35.6
+    ],
+    "pixels": [
+      [
+        131,
+        592
+      ],
+      [
+        212,
+        412
+      ],
+      [
+        293,
+        429
+      ],
+      [
+        374,
+        217
+      ],
+      [
+        455,
+        217
+      ],
+      [
+        536,
+        183
+      ],
+      [
+        618,
+        391
+      ],
+      [
+        699,
+        403
+      ],
+      [
+        780,
+        434
+      ],
+      [
+        861,
+        478
+      ]
+    ],
+    "quench_GPa": 0
+  }
+}

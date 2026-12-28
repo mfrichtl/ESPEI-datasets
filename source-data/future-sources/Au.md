@@ -87,3 +87,6 @@
 - [ ] [Becker](../Becker2014.md) ref. 93 (T.IidaandR.I.L.Guthrie,ThePhysicalPropertiesofLiquid Metals (Clarendon, Oxford, 1993), pp. 91, 201, 213.) — Guide to Figs. 10–12: verify actual metal, units, reference and horizontal-line attribution; do not reuse Fe reductions as Ni. See [Ni](Ni.md).
 
 - [ ] [Benigni 2023](../Benigni2023.md) [6] [Khvan (2020)](https://doi.org/10.1016/j.calphad.2019.101724) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable.
+
+- [ ] [Zhang (2004)](https://doi.org/10.1016/j.physleta.2003.11.035) — [Mo (2017)](../Mo2017-Fe.md) [23]. Model for pressure-induced liquid structural change.
+- [ ] [Ercolessi (1991)](https://doi.org/10.1103/physrevlett.66.911) — [Mo (2017)](../Mo2017-Fe.md) [27]. MD size effects on melting of clusters.

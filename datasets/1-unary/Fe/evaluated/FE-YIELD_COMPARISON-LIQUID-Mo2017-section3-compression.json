@@ -1,0 +1,56 @@
+{
+  "disabled": true,
+  "bibtex": "Mo2017Glass14",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300,
+      300,
+      300
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "YIELD_COMPARISON",
+  "values": [
+    [
+      [
+        0.06
+      ],
+      [
+        0.56
+      ],
+      [
+        10
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.jnoncrysol.2017.03.013",
+    "snapshot_sha256": "c468edcd666eb5c4249fb5450cdcb8bf7999c08518d6783ae12426541b074c90",
+    "locator": "p. 3 (PDF 3), section3-compression",
+    "state": "Simulation summary, dependent on Fig. 5. Positive loss.",
+    "temperature_K": 300,
+    "pressure_Pa": null,
+    "indexing": "P=101325 and T=0 where present are placeholders. Quench pressure is history, not test pressure. LIQUID includes arrested glass; REVIEW_ORDERED is unassigned crystalline.",
+    "axis_values": [
+      "elastic strain limit",
+      "reported strength loss 0 to 20 GPa",
+      "approximate relative loss p. 1"
+    ],
+    "units": [
+      "strain",
+      "GPa",
+      "percent"
+    ],
+    "audit": "source-data/Mo2017-Fe.md",
+    "raw": "source-data/Mo2017-Fe.csv"
+  }
+}

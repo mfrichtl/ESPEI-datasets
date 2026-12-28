@@ -259,3 +259,5 @@ Recover original runs and specimen metadata before using replotted or reduced da
 - [ ] [Hallstedt et al. (2007)](../Hallstedt2007.md) [41] — Dupin & Sundman, TOFA 2004 Vienna; recover BCC neighbor constraints. See [Al-Fe-Ti](Al-Fe-Ti.md).
 
 - [ ] [Becker](../Becker2014.md) [ref. 48](https://doi.org/10.1016/S0364-5916(97)00020-5) — Pelton et al. (1997), Ringberg model guide: trace the entropy-crossing approximation and test its limits before alloy use. See [Fe](Fe.md).
+
+- [ ] [Il'inskii (2002)](https://doi.org/10.1016/s0921-5093(01)01457-5) — [Mo (2017)](../Mo2017-Fe.md) [36]. Primary liquid diffraction; verify pure Fe endpoint, temperature and normalization of Fig. 1a. See [Fe](Fe.md).

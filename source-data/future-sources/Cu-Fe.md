@@ -51,3 +51,5 @@
 - [ ] [Himpsel (1991)](https://doi.org/10.1103/PhysRevLett.67.2363) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [3]. Check film exchange splitting and substrates; p. 255 comparison is not a bulk glass measurement. See [Fe](Fe.md), [Ag-Fe](Ag-Fe.md).
 
 - [ ] [Liu et al. (1988)](https://doi.org/10.1103/PhysRevLett.60.2422) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [4]. Check magnetic anisotropy in ultrathin Fe on Cu; printed Lin.
+
+- [ ] [Osetsky (1995)](https://doi.org/10.1080/01418619508239930) — [Mo (2017)](../Mo2017-Fe.md) [31]. α-Fe precipitate model; separate unary potential benchmarks. See [Fe](Fe.md), [Cu](Cu.md).
