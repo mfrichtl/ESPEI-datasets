@@ -1,0 +1,67 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2002Han41",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PAIR_PARAMETERS",
+  "values": [
+    [
+      [
+        -0.188917
+      ],
+      [
+        1.82709
+      ],
+      [
+        1.70192
+      ],
+      [
+        2.50849
+      ],
+      [
+        -0.198294
+      ],
+      [
+        3.44
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1510067",
+    "snapshot_sha256": "0e93ec6203eedc8d4ef100110752c99ebf6076d6be085d8d727d8e66b07e1b22",
+    "locator": "p. 104 (PDF 1), eq1",
+    "state": "Pak-Doyama, shifts subtracted, A=angstrom; shared with Evteev 2004",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and absent T indexed at zero are placeholders. LIQUID indexes the full history. Ti is bath setting; static snapshots are at 0 K.",
+    "axis_values": [
+      "quartic",
+      "shift4",
+      "quadratic",
+      "shift2",
+      "constant",
+      "cutoff"
+    ],
+    "units": "eV/A^4,A,eV/A^2,A,eV,A",
+    "audit": "source-data/Evteev2002-Fe.md",
+    "raw": "source-data/Evteev2002-Fe.csv"
+  }
+}

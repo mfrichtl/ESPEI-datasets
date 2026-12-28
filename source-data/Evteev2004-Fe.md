@@ -107,8 +107,9 @@ before plots. T=0 is physical for minimized structures; absent T and
 
 [All 18 citations](Evteev2004-references.csv) checked against p. 529 and
 Crossref metadata. [1–5] structural guides; [6] journal abbreviation
-conflicts with Yamamoto; [7] explicitly conceptual precursor, trajectory
-reuse unresolved; [8] density source; [9–13] potential applications,
+conflicts with Yamamoto; [7] [earlier heating study](Evteev2002-Fe.md)
+shares the model but starts from a different preparation; [8] density source;
+[9–13] potential applications,
 including Fe–B/C/P [13] (Levtchenko spelling in metadata). [14] Verlet
 algorithm, [15] diffusion review (Russian edition), [16] transition analogy,
 [17–18] possible shared crystallization evidence. Blank keys are unresolved

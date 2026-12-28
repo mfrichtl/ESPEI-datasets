@@ -1,0 +1,163 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2002Han41",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "CLUSTER_CUTOFF",
+  "values": [
+    [
+      [
+        363.6363636
+      ],
+      [
+        363.6363636
+      ],
+      [
+        393.9393939
+      ],
+      [
+        787.8787879
+      ],
+      [
+        1606.0606061
+      ],
+      [
+        2727.2727273
+      ],
+      [
+        3242.4242424
+      ],
+      [
+        3848.4848485
+      ],
+      [
+        4212.1212121
+      ],
+      [
+        4424.2424242
+      ],
+      [
+        4575.7575758
+      ],
+      [
+        4636.3636364
+      ],
+      [
+        4636.3636364
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1510067",
+    "snapshot_sha256": "0e93ec6203eedc8d4ef100110752c99ebf6076d6be085d8d727d8e66b07e1b22",
+    "locator": "p. 105 (PDF 2), fig2b-1",
+    "state": "Largest component vs maximum separation; selected distinct segments",
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and absent T indexed at zero are placeholders. LIQUID indexes the full history. Ti is bath setting; static snapshots are at 0 K.",
+    "axis_values": [
+      5.2682,
+      5.61303,
+      5.74713,
+      5.8046,
+      5.86207,
+      5.90038,
+      5.99617,
+      6.11111,
+      6.24521,
+      6.37931,
+      6.76245,
+      7.24138,
+      8.19923
+    ],
+    "units": "angstrom; centers",
+    "audit": "source-data/Evteev2002-Fe.md",
+    "raw": "source-data/Evteev2002-Fe.csv",
+    "calibration": [
+      622,
+      52.2,
+      642,
+      0.033
+    ],
+    "pixels": [
+      [
+        897,
+        630
+      ],
+      [
+        915,
+        630
+      ],
+      [
+        922,
+        629
+      ],
+      [
+        925,
+        616
+      ],
+      [
+        928,
+        589
+      ],
+      [
+        930,
+        552
+      ],
+      [
+        935,
+        535
+      ],
+      [
+        941,
+        515
+      ],
+      [
+        948,
+        503
+      ],
+      [
+        955,
+        496
+      ],
+      [
+        975,
+        491
+      ],
+      [
+        1000,
+        489
+      ],
+      [
+        1050,
+        489
+      ]
+    ],
+    "bath_K": 0
+  }
+}

@@ -95,7 +95,7 @@
 - [ ] [Young & Alder 1971](https://doi.org/10.1103/PhysRevA.3.364) — Beutl [16], van der Waals critical comparison; check [14] symbol swap.
 - [ ] Kopp, Zh. Fiz. Khim. 41, 1474 (1967) — Beutl [17], verify critical temperature estimate and inputs.
 - [ ] Hultgren et al. 1973, Selected Values of the Thermodynamic Properties of the Elements, Fe commentary — [plateau audit](../Savvatimskiy2018-Fe.md); verify selection behind legacy JSON and possible JANAF overlap.
-- [ ] Vertman & Samarin, Properties of Iron Melts (1969) — Savvatimskiy [1], trace stationary measurements to 2250 K.
+- [ ] Vertman & Samarin, Properties of Iron Melts (1969) — Savvatimskiy [1], trace stationary measurements to 2250 K. [Evteev (2002)](../Evteev2002-Fe.md) [5]: trace 7030 kg/m³ liquid input at 1823 K and check parent overlap.
 - [ ] Wilson, Structure of Liquid Metals and Alloys (1972 Russian edition) — Savvatimskiy [2], trace quoted value against [1965 review](https://doi.org/10.1179/095066065790138401).
 - [ ] Regel & Glazov, Physical Properties of Electron Melts (1980) — Savvatimskiy [3], check shared [2] sources.
 - [ ] Latyev et al., Radiating Properties of Solid Materials (1974) — Savvatimskiy [6], solid Fe emissivity reference, not measured liquid emissivity.
@@ -1088,8 +1088,9 @@
 - [ ] [Russo (2012)](https://doi.org/10.1038/srep00505) — [Han (2015)](../Han2015-Fe.md) [21]. Model precursor ordering versus density in supercooled liquids.
 - [ ] [Kawasaki (2010)](https://doi.org/10.1073/pnas.1001040107) — [Han (2015)](../Han2015-Fe.md) [23]. Model of nucleus formation; check order metric and interaction potential.
 - [ ] [Gebremichael (2004)](https://doi.org/10.1080/08927020410001659376) — [Han (2015)](../Han2015-Fe.md) [28]. Model for transient clusters; check mobility and lifetime definitions.
-- [ ] [Evteev (2002)](https://doi.org/10.1134/1.1510067) — [Han (2015)](../Han2015-Fe.md) [41]. Pure-metal vitrification model; verify Fe potential, density and overlap with [42], which cites it as [7].
-- [x] [Evteev (2004)](../Evteev2004-Fe.md) — [Han (2015)](../Han2015-Fe.md) [42]. Disabled fixed-volume Fe quench, static energies and connectivity. Overlap with [41] open.
+- [x] [Evteev (2002)](../Evteev2002-Fe.md) — [Han (2015)](../Han2015-Fe.md) [41]. Disabled instantaneous quench and isochoric heating; shared potential with [42], different starting state.
+- [x] [Evteev (2004)](../Evteev2004-Fe.md) — [Han (2015)](../Han2015-Fe.md) [42]. Disabled fixed-volume Fe cooling, static energies and connectivity. Not the reverse leg of [41].
+- [ ] [Finney (1979)](https://doi.org/10.1016/0021-9991(79)90146-3) — [Evteev (2002)](../Evteev2002-Fe.md) [9]. Voronoi construction guide; check handling of small faces before comparing Fe motif counts.
 - [ ] [Bengtzelius (1984)](https://doi.org/10.1088/0022-3719/17/33/005) — [Han (2015)](../Han2015-Fe.md) [44]. Mode coupling theory; distinguish cage crossover and laboratory arrest.
 - [ ] [Leutheusser (1984)](https://doi.org/10.1103/PhysRevA.29.2765) — [Han (2015)](../Han2015-Fe.md) [45]. Liquid-glass dynamical model, not an Fe rate calibration.
 - [ ] [Hirotsu (2004)](https://doi.org/10.1016/j.intermet.2004.04.002) — [Han (2015)](../Han2015-Fe.md) [46]. Microscopy guide for distorted BCC identification; check alloy attribution.
