@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "NETWORK_SIZE",
+  "values": [
+    [
+      [
+        7559
+      ],
+      [
+        2.99
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 527 (PDF 6), largest",
+    "state": "Final largest cluster, continues p.528",
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      "centers",
+      "fractal dimension"
+    ],
+    "units": "count; dimensionless",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "bath_K": 0
+  }
+}

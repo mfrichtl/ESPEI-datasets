@@ -1,0 +1,91 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "CLUSTER_CUTOFF",
+  "values": [
+    [
+      [
+        3763.4408602
+      ],
+      [
+        4301.0752688
+      ],
+      [
+        4516.1290323
+      ],
+      [
+        4551.9713262
+      ],
+      [
+        4587.8136201
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 526 (PDF 5), fig4b-2",
+    "state": "Selected separable parts, increasing maximum center separation",
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      6.126437,
+      6.356322,
+      6.701149,
+      7.0,
+      7.965517
+    ],
+    "units": "angstrom; centers",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "calibration": [
+      493.5,
+      43.5,
+      591,
+      0.0279
+    ],
+    "pixels": [
+      [
+        760,
+        486
+      ],
+      [
+        770,
+        471
+      ],
+      [
+        785,
+        465
+      ],
+      [
+        798,
+        464
+      ],
+      [
+        840,
+        463
+      ]
+    ],
+    "bath_K": 1500
+  }
+}

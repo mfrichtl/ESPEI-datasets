@@ -1,0 +1,171 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "POTENTIAL_SLOPE",
+  "values": [
+    [
+      [
+        1.5128205
+      ],
+      [
+        1.5811966
+      ],
+      [
+        1.7264957
+      ],
+      [
+        1.8376068
+      ],
+      [
+        2.1025641
+      ],
+      [
+        2.3418803
+      ],
+      [
+        2.5042735
+      ],
+      [
+        2.6837607
+      ],
+      [
+        2.8803419
+      ],
+      [
+        2.8290598
+      ],
+      [
+        2.9230769
+      ],
+      [
+        2.8547009
+      ],
+      [
+        2.6239316
+      ],
+      [
+        2.5470085
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 524 (PDF 3), fig1a-slope",
+    "state": "Printed fixed-volume T derivative plotted against bath. Dependent; selected scatter.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.0,
+      303.030303,
+      606.060606,
+      767.676768,
+      888.888889,
+      989.89899,
+      1070.707071,
+      1161.616162,
+      1313.131313,
+      1494.949495,
+      1727.272727,
+      1929.292929,
+      2080.808081,
+      2232.323232
+    ],
+    "units": "Ti K; kB per atom",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "calibration": [
+      257,
+      0.099,
+      641,
+      117
+    ],
+    "pixels": [
+      [
+        257,
+        464
+      ],
+      [
+        287,
+        456
+      ],
+      [
+        317,
+        439
+      ],
+      [
+        333,
+        426
+      ],
+      [
+        345,
+        395
+      ],
+      [
+        355,
+        367
+      ],
+      [
+        363,
+        348
+      ],
+      [
+        372,
+        327
+      ],
+      [
+        387,
+        304
+      ],
+      [
+        405,
+        310
+      ],
+      [
+        428,
+        299
+      ],
+      [
+        448,
+        307
+      ],
+      [
+        463,
+        334
+      ],
+      [
+        478,
+        343
+      ]
+    ]
+  }
+}

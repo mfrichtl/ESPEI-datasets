@@ -1,0 +1,144 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "POTENTIAL",
+  "values": [
+    [
+      [
+        -1.4232804
+      ],
+      [
+        -1.3888889
+      ],
+      [
+        -1.3518519
+      ],
+      [
+        -1.3068783
+      ],
+      [
+        -1.2671958
+      ],
+      [
+        -1.2407407
+      ],
+      [
+        -1.2010582
+      ],
+      [
+        -1.1640212
+      ],
+      [
+        -1.0925926
+      ],
+      [
+        -1.021164
+      ],
+      [
+        -0.9814815
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 524 (PDF 3), fig1a",
+    "state": "Dynamic average, actual T unreported",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0,
+      300,
+      600,
+      900,
+      1080,
+      1180,
+      1360,
+      1500,
+      1800,
+      2100,
+      2300
+    ],
+    "units": "Ti K; eV/atom",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "calibration": [
+      257,
+      0.099,
+      -262,
+      378
+    ],
+    "pixels": [
+      [
+        257,
+        276
+      ],
+      [
+        287,
+        263
+      ],
+      [
+        316,
+        249
+      ],
+      [
+        346,
+        232
+      ],
+      [
+        363,
+        217
+      ],
+      [
+        373,
+        207
+      ],
+      [
+        391,
+        192
+      ],
+      [
+        405,
+        178
+      ],
+      [
+        435,
+        151
+      ],
+      [
+        464,
+        124
+      ],
+      [
+        484,
+        109
+      ]
+    ]
+  }
+}

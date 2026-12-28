@@ -1,0 +1,171 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "ICOSAHEDRAL_PERCENT",
+  "values": [
+    [
+      [
+        8.0155039
+      ],
+      [
+        7.9844961
+      ],
+      [
+        7.9379845
+      ],
+      [
+        7.7364341
+      ],
+      [
+        7.3023256
+      ],
+      [
+        6.7131783
+      ],
+      [
+        6.3255814
+      ],
+      [
+        5.9069767
+      ],
+      [
+        5.4418605
+      ],
+      [
+        4.9147287
+      ],
+      [
+        4.5891473
+      ],
+      [
+        4.3255814
+      ],
+      [
+        4.2170543
+      ],
+      [
+        4.2945736
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 526 (PDF 5), fig3-centers",
+    "state": "Static snapshots; selected markers, prose preferred at endpoints",
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.0,
+      294.736842,
+      596.491228,
+      736.842105,
+      863.157895,
+      975.438596,
+      1073.684211,
+      1171.929825,
+      1242.105263,
+      1361.403509,
+      1508.77193,
+      1656.140351,
+      1838.596491,
+      2014.035088
+    ],
+    "units": "Ti K; % atoms",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "calibration": [
+      133,
+      0.1425,
+      627.0,
+      64.5
+    ],
+    "pixels": [
+      [
+        133,
+        110
+      ],
+      [
+        175,
+        112
+      ],
+      [
+        218,
+        115
+      ],
+      [
+        238,
+        128
+      ],
+      [
+        256,
+        156
+      ],
+      [
+        272,
+        194
+      ],
+      [
+        286,
+        219
+      ],
+      [
+        300,
+        246
+      ],
+      [
+        310,
+        276
+      ],
+      [
+        327,
+        310
+      ],
+      [
+        348,
+        331
+      ],
+      [
+        369,
+        348
+      ],
+      [
+        395,
+        355
+      ],
+      [
+        420,
+        350
+      ]
+    ]
+  }
+}

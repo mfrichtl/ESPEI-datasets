@@ -1,0 +1,144 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PV_PRODUCT",
+  "values": [
+    [
+      [
+        0.2015306
+      ],
+      [
+        0.2372449
+      ],
+      [
+        0.2806122
+      ],
+      [
+        0.3290816
+      ],
+      [
+        0.3596939
+      ],
+      [
+        0.380102
+      ],
+      [
+        0.4183673
+      ],
+      [
+        0.4464286
+      ],
+      [
+        0.5127551
+      ],
+      [
+        0.5790816
+      ],
+      [
+        0.625
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 524 (PDF 3), fig1b",
+    "state": "Dynamic average, actual T unreported",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0,
+      300,
+      600,
+      900,
+      1080,
+      1180,
+      1360,
+      1500,
+      1800,
+      2100,
+      2300
+    ],
+    "units": "Ti K; eV/atom",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "calibration": [
+      549,
+      0.099,
+      352,
+      392
+    ],
+    "pixels": [
+      [
+        549,
+        273
+      ],
+      [
+        579,
+        259
+      ],
+      [
+        609,
+        242
+      ],
+      [
+        638,
+        223
+      ],
+      [
+        656,
+        211
+      ],
+      [
+        666,
+        203
+      ],
+      [
+        684,
+        188
+      ],
+      [
+        698,
+        177
+      ],
+      [
+        728,
+        151
+      ],
+      [
+        757,
+        125
+      ],
+      [
+        777,
+        107
+      ]
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PAIR_PARAMETERS",
+  "values": [
+    [
+      [
+        -0.188917
+      ],
+      [
+        1.82709
+      ],
+      [
+        1.70192
+      ],
+      [
+        2.50849
+      ],
+      [
+        -0.198294
+      ],
+      [
+        3.44
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 522 (PDF 1), eq1",
+    "state": "Pak-Doyama; shifts subtracted, A=angstrom",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      "quartic",
+      "shift4",
+      "quadratic",
+      "shift2",
+      "constant",
+      "cutoff"
+    ],
+    "units": "eV/A^4,A,eV/A^2,A,eV,A",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv"
+  }
+}

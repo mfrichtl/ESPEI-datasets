@@ -719,7 +719,7 @@
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [38]: Beer & Pettifor, Electronic Structure of Complex Systems (1984), terminator.
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [39]: Zweck & Hoffmann, Rapidly Quenched Metals V (1985) p. 509, verify HREM interpretation.
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [42]: Suzuki, Oikawa, Wu, Kamiyama & Kai, JIMIS-5, Trans. JIM Suppl. 29 (1988) 143; verify film density, 1.8 μB definition and measurement temperature.
-- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [1]: Ziman, Models of Disorder (1979), disorder review.
+- [ ] [Kakehashi (1990)](../Kakehashi1990-Fe.md) [1]: Ziman, Models of Disorder (1979), disorder review. Also [Evteev](../Evteev2004-Fe.md) [2] Voronoi methods.
 - [ ] [Roth (1974)](https://doi.org/10.1103/physrevb.9.2476) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [2]: Theory lead: check approximations and reference conventions.
 - [ ] [Asano (1980)](https://doi.org/10.1088/0305-4608/10/1/016) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [3]: Theory lead: check approximations and reference conventions.
 - [ ] [Heine (1980)](https://doi.org/10.1016/s0081-1947(08)60503-2) — [Kakehashi (1990)](../Kakehashi1990-Fe.md) [4]: Recursion review, check DOS conventions.
@@ -790,7 +790,7 @@
 - [ ] [Kotzé (1971)](https://doi.org/10.1080/14786437108217401) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 21: Metallic melt correlation functions and dislocation model.
 - [ ] [Kristensen (1976)](https://doi.org/10.1016/0022-3093(76)90023-5) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 22: Lennard-Jones quench comparator.
 - [ ] [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 23: Ninomiya, The Structure of Non-Crystalline Materials (1977), p. 45; locate separate 1978 citation.
-- [ ] [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 24: Pak & Doyama, J. Fac. Engng. Univ. Tokyo B30 (1969) 111. Verify alpha-Fe potential, cutoff and volume calibration. [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [9]: shared potential with 1979. [Yamamoto et al. (1980)](../Yamamoto1980-Fe.md) [8]: verify Eq. 1 coefficients and cutoff.
+- [ ] [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 24: Pak & Doyama, J. Fac. Engng. Univ. Tokyo B30 (1969) 111. Verify alpha-Fe potential, cutoff and volume calibration. [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [9]: shared potential with 1979. [Yamamoto et al. (1980)](../Yamamoto1980-Fe.md) [8]: verify Eq. 1 coefficients and cutoff. Also [Evteev](../Evteev2004-Fe.md) [6] gives Sci. instead of Engng.; resolve constant.
 - [ ] [Polk (1972)](https://doi.org/10.1016/0001-6160(72)90003-X) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 25: Check ideal cavity argument for glass formation.
 - [ ] [Rahman (1976)](https://doi.org/10.1063/1.432380) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 26: Lennard-Jones phonons and quench method, not Fe frequencies. [Yamamoto et al. (1980)](../Yamamoto1980-Fe.md) [2]: model vibrations, check spectral conventions.
 - [ ] [Sadoc (1973)](https://doi.org/10.1016/0022-3093(73)90054-9) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 27: Verify Table 1 hard-sphere reference and species basis. [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [4]: compare starting packings.
@@ -811,7 +811,7 @@
 - [ ] [Boudreaux & Gregor (1977), III](https://doi.org/10.1063/1.323580) — [periodic quench](../Yamamoto1979-quench-Fe.md) [5]. Model comparison: verify relaxed [Pd–Si](Pd-Si.md) preparation before comparing packing; distinct from p. 152.
 - [x] [Gupta (1992)](../Gupta1992-Fe.md) — [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) phonon search: disabled potentials and acoustic calculations; Table 1 inconsistencies and shared inputs documented.
 - [ ] [Gupta](../Gupta1992-Fe.md) [22b] J. Phys. F **10**, 1389 (1980) — verify citation, authors, MD dispersion strokes, acoustic slopes and 351 K recursion attribution against [22a](../Yamamoto1980-Fe.md).
-- [ ] [Yamamoto et al. (1978)](https://doi.org/10.1002/pssa.2210450136) — [Gupta](../Gupta1992-Fe.md) [22] follow-up: verify free-boundary model potential and packing dependence against earlier Yamamoto assemblies.
+- [ ] [Yamamoto et al. (1978)](https://doi.org/10.1002/pssa.2210450136) — [Gupta](../Gupta1992-Fe.md) [22] follow-up: verify free-boundary model potential and packing dependence against earlier Yamamoto assemblies. Also [Evteev](../Evteev2004-Fe.md) [9] potential comparison.
 - [ ] [Local icosahedral order and thermodynamics of simulated amorphous Fe](https://www.sciencedirect.com/science/article/pii/S0921452608005073) — [Gupta](../Gupta1992-Fe.md) [22] follow-up: check simulated energetics and overlap with quench models.
 - [ ] [Gupta](../Gupta1992-Fe.md) [23] [Bhatia & Singh (1985)](https://doi.org/10.1103/PhysRevB.31.4751) — model: verify Table 1 speed provenance, density, frequency units and Fig. 2.
 - [ ] [Gupta](../Gupta1992-Fe.md) [20] Hausleitner & Hafner, JPCM 1, 5243 (1989) — model: check Fig. 1 pair well, density and potential convention.
@@ -1088,8 +1088,8 @@
 - [ ] [Russo (2012)](https://doi.org/10.1038/srep00505) — [Han (2015)](../Han2015-Fe.md) [21]. Model precursor ordering versus density in supercooled liquids.
 - [ ] [Kawasaki (2010)](https://doi.org/10.1073/pnas.1001040107) — [Han (2015)](../Han2015-Fe.md) [23]. Model of nucleus formation; check order metric and interaction potential.
 - [ ] [Gebremichael (2004)](https://doi.org/10.1080/08927020410001659376) — [Han (2015)](../Han2015-Fe.md) [28]. Model for transient clusters; check mobility and lifetime definitions.
-- [ ] [Evteev (2002)](https://doi.org/10.1134/1.1510067) — [Han (2015)](../Han2015-Fe.md) [41]. Pure-metal vitrification model; verify Fe potential, density and overlap with [42].
-- [ ] [Evteev (2004)](https://doi.org/10.1134/1.1809680) — [Han (2015)](../Han2015-Fe.md) [42]. Pure Fe vitrification mechanisms; recover cooling protocol and volume, compare with [41].
+- [ ] [Evteev (2002)](https://doi.org/10.1134/1.1510067) — [Han (2015)](../Han2015-Fe.md) [41]. Pure-metal vitrification model; verify Fe potential, density and overlap with [42], which cites it as [7].
+- [x] [Evteev (2004)](../Evteev2004-Fe.md) — [Han (2015)](../Han2015-Fe.md) [42]. Disabled fixed-volume Fe quench, static energies and connectivity. Overlap with [41] open.
 - [ ] [Bengtzelius (1984)](https://doi.org/10.1088/0022-3719/17/33/005) — [Han (2015)](../Han2015-Fe.md) [44]. Mode coupling theory; distinguish cage crossover and laboratory arrest.
 - [ ] [Leutheusser (1984)](https://doi.org/10.1103/PhysRevA.29.2765) — [Han (2015)](../Han2015-Fe.md) [45]. Liquid-glass dynamical model, not an Fe rate calibration.
 - [ ] [Hirotsu (2004)](https://doi.org/10.1016/j.intermet.2004.04.002) — [Han (2015)](../Han2015-Fe.md) [46]. Microscopy guide for distorted BCC identification; check alloy attribution.
@@ -1101,3 +1101,19 @@
 - [ ] Mysen & Richet (2005), Silicate Glasses and Melts — [Han (2015)](../Han2015-Fe.md) [40]. Check volume intersection methodology before transfer to Fe.
 - [ ] CRC Handbook of Chemistry and Physics (1996) — [Han (2015)](../Han2015-Fe.md) [43]. Trace 7.874 g/cm³ BCC reference and temperature; edition unclear.
 - [ ] Hirano in MOPAC Manual, 7th ed. (1993) — [Han (2015)](../Han2015-Fe.md) [57]. Check Hessian thermochemistry and cluster molar convention.
+
+### [Evteev (2004)](../Evteev2004-Fe.md) — fixed-volume vitrification
+
+- [ ] [1] Skryshevskii (1980), Structural Analysis of Liquids and Amorphous Solids: diffraction guide.
+- [ ] [3] Zallen (1983), The Physics of Amorphous Solids: connectivity guide; check edition.
+- [ ] [4] Polukhin & Vatolin (1985), Modeling of Amorphous Metals: potential guide.
+- [ ] [5] Likhachev & Shudegov (1999), Organization Principles of Amorphous Structures: topology guide.
+- [ ] [8] Smithells Metals Reference Book, 5th ed. (cited 1976): trace alpha density and assumed correction.
+- [ ] [10] Belashchenko (1985), Fiz. Met. Metalloved. 60, 1076: Fe structural model comparison.
+- [ ] [11] Evteev & Kosilov (1998), Rasplavy 1, 55: check liquid model overlap.
+- [ ] [12] Evteev & Kosilov (2001), Rasplavy 4, 82: identify metalloid systems and potential reuse.
+- [ ] [15] [Belashchenko (1999)](https://doi.org/10.3367/UFNr.0169.199904a.0361): simulation review of displacement mechanisms.
+- [ ] [17] Evteev et al. (2000), JETP Lett. 71, 201: recover crystallizing quench and check overlap with [18].
+- [ ] [18] Evteev et al. (2001), Phys. Solid State 43, 2284: check 6.6e11 K/s, cell and energy reference against [17].
+
+- [ ] [Evteev et al. (2003)](https://doi.org/10.1016/S1359-6454(03)00076-4) — [Evteev 2004](../Evteev2004-Fe.md) [13]. Fe83M17 glass relaxation model: check potential reuse and metalloid effects. See [B-Fe](B-Fe.md), [C-Fe](C-Fe.md), [Fe-P](Fe-P.md).

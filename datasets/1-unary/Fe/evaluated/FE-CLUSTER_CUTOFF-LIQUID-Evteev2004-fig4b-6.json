@@ -1,0 +1,136 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "CLUSTER_CUTOFF",
+  "values": [
+    [
+      [
+        860.2150538
+      ],
+      [
+        1648.7455197
+      ],
+      [
+        3154.1218638
+      ],
+      [
+        4874.5519713
+      ],
+      [
+        6630.8243728
+      ],
+      [
+        7383.5125448
+      ],
+      [
+        7526.8817204
+      ],
+      [
+        7562.7240143
+      ],
+      [
+        7885.3046595
+      ],
+      [
+        7992.8315412
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 526 (PDF 5), fig4b-6",
+    "state": "Selected separable parts, increasing maximum center separation",
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      4.37931,
+      4.586207,
+      4.632184,
+      4.793103,
+      4.885057,
+      5.091954,
+      5.321839,
+      5.666667,
+      5.965517,
+      6.816092
+    ],
+    "units": "angstrom; centers",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "calibration": [
+      493.5,
+      43.5,
+      591,
+      0.0279
+    ],
+    "pixels": [
+      [
+        684,
+        567
+      ],
+      [
+        693,
+        545
+      ],
+      [
+        695,
+        503
+      ],
+      [
+        702,
+        455
+      ],
+      [
+        706,
+        406
+      ],
+      [
+        715,
+        385
+      ],
+      [
+        725,
+        381
+      ],
+      [
+        740,
+        380
+      ],
+      [
+        753,
+        371
+      ],
+      [
+        790,
+        368
+      ]
+    ],
+    "bath_K": 0
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PV_SLOPE",
+  "values": [
+    [
+      [
+        -0.0347222
+      ],
+      [
+        0.0208333
+      ],
+      [
+        0.1458333
+      ],
+      [
+        -0.0625
+      ],
+      [
+        0.3194444
+      ],
+      [
+        0.4027778
+      ],
+      [
+        0.7083333
+      ],
+      [
+        0.6388889
+      ],
+      [
+        0.9652778
+      ],
+      [
+        0.5347222
+      ],
+      [
+        0.5555556
+      ],
+      [
+        0.125
+      ],
+      [
+        0.1875
+      ],
+      [
+        -0.125
+      ],
+      [
+        0.5138889
+      ],
+      [
+        -0.25
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 524 (PDF 3), fig1d-slope",
+    "state": "Printed fixed-volume T derivative plotted against bath. Dependent; selected scatter.",
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.0,
+      303.030303,
+      464.646465,
+      606.060606,
+      757.575758,
+      909.090909,
+      1090.909091,
+      1181.818182,
+      1292.929293,
+      1414.141414,
+      1595.959596,
+      1727.272727,
+      1898.989899,
+      2040.40404,
+      2202.020202,
+      2262.626263
+    ],
+    "units": "Ti K; kB per atom",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "calibration": [
+      549,
+      0.099,
+      837,
+      144
+    ],
+    "pixels": [
+      [
+        549,
+        842
+      ],
+      [
+        579,
+        834
+      ],
+      [
+        595,
+        816
+      ],
+      [
+        609,
+        846
+      ],
+      [
+        624,
+        791
+      ],
+      [
+        639,
+        779
+      ],
+      [
+        657,
+        735
+      ],
+      [
+        666,
+        745
+      ],
+      [
+        677,
+        698
+      ],
+      [
+        689,
+        760
+      ],
+      [
+        707,
+        757
+      ],
+      [
+        720,
+        819
+      ],
+      [
+        737,
+        810
+      ],
+      [
+        751,
+        855
+      ],
+      [
+        767,
+        763
+      ],
+      [
+        773,
+        873
+      ]
+    ]
+  }
+}

@@ -34,3 +34,5 @@
 - [ ] [Becker](../Becker2014.md) [ref. 62](https://doi.org/10.1361/105497100770340372) — Undercooled Fe–B: separate observations from modeled pure-Fe limits and check unary kinks. See [Fe](Fe.md).
 
 - [ ] [Waseda & Chen (1978)](https://doi.org/10.1002/pssa.2210490149) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [24]. Verify Fig. 2 structural parent and Co rescaling: title identifies boron alloys. See [Co](Co.md), [B-Co](B-Co.md), [B-Ni](B-Ni.md).
+
+- [ ] [Evteev et al. (2003)](https://doi.org/10.1016/S1359-6454(03)00076-4) — [Evteev 2004](../Evteev2004-Fe.md) [13]. Fe83M17 glass relaxation model: check potential reuse and metalloid effects. See [Fe](Fe.md), [C-Fe](C-Fe.md), [Fe-P](Fe-P.md).

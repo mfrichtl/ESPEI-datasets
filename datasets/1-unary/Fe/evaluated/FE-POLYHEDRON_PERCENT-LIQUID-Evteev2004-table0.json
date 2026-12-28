@@ -1,0 +1,198 @@
+{
+  "disabled": true,
+  "bibtex": "Evteev2004Han42",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "POLYHEDRON_PERCENT",
+  "values": [
+    [
+      [
+        8.033
+      ],
+      [
+        0.0
+      ],
+      [
+        4.933
+      ],
+      [
+        2.589
+      ],
+      [
+        0.0
+      ],
+      [
+        13.183
+      ],
+      [
+        7.105
+      ],
+      [
+        4.82
+      ],
+      [
+        1.961
+      ],
+      [
+        1.62
+      ],
+      [
+        10.981
+      ],
+      [
+        4.432
+      ],
+      [
+        0.391
+      ],
+      [
+        9.215
+      ],
+      [
+        4.284
+      ],
+      [
+        2.076
+      ],
+      [
+        0.131
+      ],
+      [
+        0.548
+      ],
+      [
+        3.068
+      ],
+      [
+        0.796
+      ],
+      [
+        0.003
+      ],
+      [
+        0.259
+      ],
+      [
+        0.0
+      ],
+      [
+        0.088
+      ],
+      [
+        0.0
+      ],
+      [
+        0.0
+      ],
+      [
+        0.252
+      ],
+      [
+        0.0
+      ],
+      [
+        10.519
+      ],
+      [
+        24.825
+      ],
+      [
+        30.623
+      ],
+      [
+        14.801
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1134/1.1809680",
+    "snapshot_sha256": "7ca26f09920b82f327b0c78eb3da0f4ee488643d99999fd9384132e4de900c1e",
+    "locator": "p. 525 (PDF 4), table0",
+    "state": "Statically relaxed; final four rows printed totals. Two single zeros shared.",
+    "temperature_K": 0,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested endpoints. Axis Ti = bath setting, not instantaneous T. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      "0-0-12-0",
+      "0-0-12-1",
+      "0-0-12-2",
+      "0-0-12-3",
+      "0-1-10-1",
+      "0-1-10-2",
+      "0-1-10-3",
+      "0-1-10-4",
+      "0-2-8-2",
+      "0-2-8-3",
+      "0-2-8-4",
+      "0-2-8-5",
+      "0-3-6-3",
+      "0-3-6-4",
+      "0-3-6-5",
+      "0-3-6-6",
+      "0-4-4-4",
+      "0-4-4-5",
+      "0-4-4-6",
+      "0-4-4-7",
+      "0-5-2-5",
+      "0-5-2-6",
+      "0-5-2-7",
+      "0-5-2-8",
+      "0-6-0-6",
+      "0-6-0-7",
+      "0-6-0-8",
+      "0-6-0-9",
+      "total12",
+      "total13",
+      "total14",
+      "total15"
+    ],
+    "units": "% atoms",
+    "audit": "source-data/Evteev2004-Fe.md",
+    "raw": "source-data/Evteev2004-Fe.csv",
+    "bath_K": 0
+  }
+}

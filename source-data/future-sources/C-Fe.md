@@ -499,3 +499,5 @@ for the independent FCC assessment.
 - [ ] [Cohesive properties and vibrational entropy of 3d transition-metal compounds: MX (NaCl) compounds ( X =C, N, O, S), complex carbides, and nitrides](https://doi.org/10.1103/physrevb.40.10582) — [Burton et al. (1995)](../Burton1995.md) [89FerB], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
 - [ ] [Cohesive properties and vibrational entropy of 3d-transition metal carbides](https://doi.org/10.1016/0022-3697(92)90019-a) — [Burton et al. (1995)](../Burton1995.md) [92Fer], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
 - [ ] [Transition metal carbides with NaCl structure](https://doi.org/10.1179/mst.1994.10.9.788) — [Burton et al. (1995)](../Burton1995.md) [94Cot], model/source guide; verify scope and shared inputs. See [Fe](Fe.md).
+
+- [ ] [Evteev et al. (2003)](https://doi.org/10.1016/S1359-6454(03)00076-4) — [Evteev 2004](../Evteev2004-Fe.md) [13]. Fe83M17 glass relaxation model: check potential reuse and metalloid effects. See [Fe](Fe.md), [B-Fe](B-Fe.md), [Fe-P](Fe-P.md).

@@ -17,3 +17,5 @@
 - [ ] [Boudreaux (1977)](https://doi.org/10.1063/1.323301) — [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 4: Fe–P and Pd–Si models; verify anisotropy and density definition. See [Pd-Si](Pd-Si.md), [Fe](Fe.md).
 
 - [ ] [Fujiwara (1982)](https://doi.org/10.1088/0305-4608/12/4/009) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [38]. Check calculated glass electronic structure, density and common model lineage. See [Fe](Fe.md), [Bi-Fe](Bi-Fe.md).
+
+- [ ] [Evteev et al. (2003)](https://doi.org/10.1016/S1359-6454(03)00076-4) — [Evteev 2004](../Evteev2004-Fe.md) [13]. Fe83M17 glass relaxation model: check potential reuse and metalloid effects. See [Fe](Fe.md), [B-Fe](B-Fe.md), [C-Fe](C-Fe.md).
