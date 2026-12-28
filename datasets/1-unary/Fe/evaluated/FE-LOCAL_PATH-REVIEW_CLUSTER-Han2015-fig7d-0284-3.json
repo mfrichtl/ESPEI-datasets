@@ -1,0 +1,144 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_PATH",
+  "values": [
+    [
+      [
+        0.0540426
+      ],
+      [
+        0.0487234
+      ],
+      [
+        0.0440426
+      ],
+      [
+        0.0389362
+      ],
+      [
+        0.0346809
+      ],
+      [
+        0.0295745
+      ],
+      [
+        0.0229787
+      ],
+      [
+        0.0148936
+      ],
+      [
+        0.0070213
+      ],
+      [
+        0.0014894
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3924 (PDF 9), fig7d-0284-3",
+    "state": "Selected visible NEB markers; panel-relative zero. Final 0446 (a,c) or 0608 (b,d). Variant suffix only if printed; legends obscure parts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.0,
+      0.094987,
+      0.189974,
+      0.287599,
+      0.390501,
+      0.490765,
+      0.596306,
+      0.699208,
+      0.799472,
+      0.899736,
+      0.997361
+    ],
+    "units": "normalized step; eV/atom",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      729,
+      379,
+      820,
+      4700
+    ],
+    "pixels": [
+      [
+        729,
+        566
+      ],
+      [
+        765,
+        591
+      ],
+      [
+        801,
+        613
+      ],
+      [
+        838,
+        637
+      ],
+      [
+        877,
+        657
+      ],
+      [
+        915,
+        681
+      ],
+      [
+        955,
+        712
+      ],
+      [
+        994,
+        750
+      ],
+      [
+        1032,
+        787
+      ],
+      [
+        1070,
+        813
+      ],
+      [
+        1107,
+        820
+      ]
+    ]
+  }
+}

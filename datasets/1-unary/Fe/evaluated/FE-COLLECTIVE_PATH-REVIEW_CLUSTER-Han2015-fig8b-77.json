@@ -1,0 +1,109 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "COLLECTIVE_PATH",
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        2.3399015
+      ],
+      [
+        9.729064
+      ],
+      [
+        10.3448276
+      ],
+      [
+        10.4679803
+      ],
+      [
+        6.0344828
+      ],
+      [
+        -7.8817734
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3925 (PDF 10), fig8b-77",
+    "state": "Selected visible markers; unoptimized MD endpoints, relative to supercooled start. Shared origin.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.002786,
+      0.167131,
+      0.381616,
+      0.417827,
+      0.442897,
+      0.615599,
+      0.997214
+    ],
+    "units": "normalized step; eV total",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      174,
+      359,
+      654,
+      8.12
+    ],
+    "pixels": [
+      [
+        175,
+        654
+      ],
+      [
+        234,
+        635
+      ],
+      [
+        311,
+        575
+      ],
+      [
+        324,
+        570
+      ],
+      [
+        333,
+        569
+      ],
+      [
+        395,
+        605
+      ],
+      [
+        532,
+        718
+      ]
+    ],
+    "atoms": 77
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      985,
+      989,
+      992,
+      996,
+      999,
+      1003
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "NUCLEATION_ENERGY",
+  "values": [
+    [
+      [
+        -3.9407583
+      ],
+      [
+        -3.936019
+      ],
+      [
+        -3.9369668
+      ],
+      [
+        -3.9454976
+      ],
+      [
+        -3.9407583
+      ],
+      [
+        -3.936019
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3925 (PDF 10), fig8a-0284",
+    "state": "Local energy during nucleus growth; central vs average basis not restated. Fig. 4 temperatures.",
+    "temperature_K": [
+      985,
+      989,
+      992,
+      996,
+      999,
+      1003
+    ],
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      985.002786,
+      989.013928,
+      992.022284,
+      996.033426,
+      999.041783,
+      1002.997214
+    ],
+    "units": "K; eV/atom",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      -17488.8,
+      17.95,
+      -3818.5,
+      1055
+    ],
+    "pixels": [
+      [
+        192,
+        339
+      ],
+      [
+        264,
+        334
+      ],
+      [
+        318,
+        335
+      ],
+      [
+        390,
+        344
+      ],
+      [
+        444,
+        339
+      ],
+      [
+        515,
+        334
+      ]
+    ]
+  }
+}

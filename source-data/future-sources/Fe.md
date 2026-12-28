@@ -1059,7 +1059,7 @@
 - [ ] [Lee (2001)](https://doi.org/10.1103/physrevb.64.184102) — [Mo (2017)](../Mo2017-Fe.md) [32]. BCC MEAM comparison; check elemental coverage and transferability to melts.
 - [ ] [Mendelev (2003)](https://doi.org/10.1080/14786430310001613264) — [Mo (2017)](../Mo2017-Fe.md) [33]. Resolve EAM variant, liquid diffraction parent and fit overlap with Fig. 1a.
 - [ ] [Il'inskii (2002)](https://doi.org/10.1016/s0921-5093(01)01457-5) — [Mo (2017)](../Mo2017-Fe.md) [36]. Primary liquid diffraction; verify pure Fe endpoint, temperature and normalization of Fig. 1a. See [Al-Fe](Al-Fe.md).
-- [ ] [Han (2015)](https://doi.org/10.1002/cphc.201500699) — [Mo (2017)](../Mo2017-Fe.md) [37]. MD and first-principles cluster pathways; check BCC reference, size and energy basis.
+- [x] [Han (2015)](../Han2015-Fe.md) — Mo [37]. Disabled quench volumes, displacement, topology, finite cluster DFT and pathways. Potential variant and Gibbs molar basis unresolved.
 - [ ] [Peng (2011)](https://doi.org/10.1103/physrevlett.106.135503) — [Mo (2017)](../Mo2017-Fe.md) [38]. Model linking fivefold symmetry and deformation; verify alloy and local metric.
 
 - [ ] [Gibson (2009)](https://doi.org/10.1126/science.1182817) — [Xu (2017)](../Xu2017-Fe.md) [1]. Guide to crystallization precursors; check materials behind commentary.
@@ -1078,3 +1078,26 @@
 - [ ] [Guthrie (1994)](https://doi.org/10.1016/0921-5093(94)90515-0) — [Xu (2017)](../Xu2017-Fe.md) [27]. Liquid-metal compilation; trace volumetric fusion heat and density basis.
 - [ ] [Chang (2001)](https://doi.org/10.1016/s0017-9310(00)00193-9) — [Xu (2017)](../Xu2017-Fe.md) [28]. Droplet heat-transfer model; trace interfacial energy and material attribution.
 - [ ] Liu et al., Acta Metall. Sin. 46 (2010) 172 — [Xu (2017)](../Xu2017-Fe.md) [14]. Verify FS γ→δ and melting calculations and temperature scale; primary citation unresolved.
+
+- [ ] [Baus (1987)](https://doi.org/10.1007/BF01009537) — [Han (2015)](../Han2015-Fe.md) [4]. Theory review for freezing criteria.
+- [ ] [Oxtoby (1998)](https://doi.org/10.1021/ar9702278) — [Han (2015)](../Han2015-Fe.md) [5]. Nucleation review; compare first-event and growth criteria.
+- [ ] [Frank (1952)](https://doi.org/10.1098/rspa.1952.0194) — [Han (2015)](../Han2015-Fe.md) [8]. Geometric frustration model; check cluster versus bulk stability.
+- [ ] [Doye (2003)](https://doi.org/10.1063/1.1534831) — [Han (2015)](../Han2015-Fe.md) [12]. Model glass clusters; compare size and shape dependence.
+- [ ] [Mossa (2003)](https://doi.org/10.1063/1.1604380) — [Han (2015)](../Han2015-Fe.md) [13]. Guide to locally preferred structures in simple liquids.
+- [ ] [Hirata (2013)](https://doi.org/10.1126/science.1232450) — [Han (2015)](../Han2015-Fe.md) [18]. Experimental local diffraction guide; resolve glass compositions before comparison.
+- [ ] [Russo (2012)](https://doi.org/10.1038/srep00505) — [Han (2015)](../Han2015-Fe.md) [21]. Model precursor ordering versus density in supercooled liquids.
+- [ ] [Kawasaki (2010)](https://doi.org/10.1073/pnas.1001040107) — [Han (2015)](../Han2015-Fe.md) [23]. Model of nucleus formation; check order metric and interaction potential.
+- [ ] [Gebremichael (2004)](https://doi.org/10.1080/08927020410001659376) — [Han (2015)](../Han2015-Fe.md) [28]. Model for transient clusters; check mobility and lifetime definitions.
+- [ ] [Evteev (2002)](https://doi.org/10.1134/1.1510067) — [Han (2015)](../Han2015-Fe.md) [41]. Pure-metal vitrification model; verify Fe potential, density and overlap with [42].
+- [ ] [Evteev (2004)](https://doi.org/10.1134/1.1809680) — [Han (2015)](../Han2015-Fe.md) [42]. Pure Fe vitrification mechanisms; recover cooling protocol and volume, compare with [41].
+- [ ] [Bengtzelius (1984)](https://doi.org/10.1088/0022-3719/17/33/005) — [Han (2015)](../Han2015-Fe.md) [44]. Mode coupling theory; distinguish cage crossover and laboratory arrest.
+- [ ] [Leutheusser (1984)](https://doi.org/10.1103/PhysRevA.29.2765) — [Han (2015)](../Han2015-Fe.md) [45]. Liquid-glass dynamical model, not an Fe rate calibration.
+- [ ] [Hirotsu (2004)](https://doi.org/10.1016/j.intermet.2004.04.002) — [Han (2015)](../Han2015-Fe.md) [46]. Microscopy guide for distorted BCC identification; check alloy attribution.
+- [ ] [Andriotis (1998)](https://doi.org/10.1103/PhysRevB.57.10069) — [Han (2015)](../Han2015-Fe.md) [47]. Tight-binding Fe13 geometry and magnetic moment; verify spin and zero of energy.
+- [ ] [Kelton (2003)](https://doi.org/10.1016/S0022-3093(02)02004-5) — [Han (2015)](../Han2015-Fe.md) [48]. Nanocrystal formation guide; check barrier normalization and materials.
+- [ ] [Alexander (1978)](https://doi.org/10.1103/PhysRevLett.41.702) — [Han (2015)](../Han2015-Fe.md) [49]. Landau theory of BCC selection; distinguish theory from experimental evidence.
+- [ ] [Finney (1970)](https://doi.org/10.1098/rspa.1970.0190) — [Han (2015)](../Han2015-Fe.md) [56]. Geometric packing control for Voronoi classification, companion to [55].
+- [ ] Kelton, Int. J. Microgravity Sci. Appl. 30 (2013) 11–18 — [Han (2015)](../Han2015-Fe.md) [3]. Nucleation guide; resolve original citation.
+- [ ] Mysen & Richet (2005), Silicate Glasses and Melts — [Han (2015)](../Han2015-Fe.md) [40]. Check volume intersection methodology before transfer to Fe.
+- [ ] CRC Handbook of Chemistry and Physics (1996) — [Han (2015)](../Han2015-Fe.md) [43]. Trace 7.874 g/cm³ BCC reference and temperature; edition unclear.
+- [ ] Hirano in MOPAC Manual, 7th ed. (1993) — [Han (2015)](../Han2015-Fe.md) [57]. Check Hessian thermochemistry and cluster molar convention.

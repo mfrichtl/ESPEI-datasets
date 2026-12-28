@@ -26,3 +26,5 @@
 
 - [x] [Burton et al. (1995)](../Burton1995.md) Fig. 6, Ir — disabled fusion comparison; see [Fe](Fe.md) for class trends.
 - [ ] Kazragis et al., Russ. J. Phys. Chem. 50 (1976) 1414 — [Burton et al. (1995)](../Burton1995.md) [76Kaz], verify Ir solid enthalpy datum and fusion compilation; Fig. 6 is secondary.
+
+- [ ] [Uzun (2011)](https://doi.org/10.1002/cctc.201000271) — [Han (2015)](../Han2015-Fe.md) [35]. Guide to supported Ir4 and Ir6 clusters; distinguish support effects.

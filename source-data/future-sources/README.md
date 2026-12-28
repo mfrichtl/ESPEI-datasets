@@ -21,6 +21,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Ag–Al–C–Fe–Si](Ag-Al-C-Fe-Si.md)
 - [Ag–Al–Fe](Ag-Al-Fe.md)
 - [Ag–Al–Pb](Ag-Al-Pb.md)
+- [Ag–Au](Ag-Au.md)
 - [Ag–Fe](Ag-Fe.md)
 - [Ag–Pb](Ag-Pb.md)
 - [Ag–Si](Ag-Si.md)

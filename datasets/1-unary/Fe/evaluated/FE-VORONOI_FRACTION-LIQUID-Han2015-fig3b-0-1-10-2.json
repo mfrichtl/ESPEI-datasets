@@ -1,0 +1,167 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      900.23753,
+      1000.0,
+      1099.76247,
+      1199.524941,
+      1299.287411,
+      1399.049881,
+      1498.812352,
+      1598.574822,
+      1698.337292,
+      1798.099762,
+      1897.862233,
+      1997.624703
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "VORONOI_FRACTION",
+  "values": [
+    [
+      [
+        0.0024096
+      ],
+      [
+        0.1405622
+      ],
+      [
+        0.1277108
+      ],
+      [
+        0.124498
+      ],
+      [
+        0.1156627
+      ],
+      [
+        0.1116466
+      ],
+      [
+        0.0963855
+      ],
+      [
+        0.0835341
+      ],
+      [
+        0.0746988
+      ],
+      [
+        0.0698795
+      ],
+      [
+        0.0618474
+      ],
+      [
+        0.0538153
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3919 (PDF 4), fig3b-0-1-10-2",
+    "state": "Selected visible markers, approximate in overlap. Four single digits or hyphenated fields n3,n4,n5,n6; high = upper segment of broken axis. Panel d is unstable by CN.",
+    "temperature_K": [
+      900.23753,
+      1000.0,
+      1099.76247,
+      1199.524941,
+      1299.287411,
+      1399.049881,
+      1498.812352,
+      1598.574822,
+      1698.337292,
+      1798.099762,
+      1897.862233,
+      1997.624703
+    ],
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      900.23753,
+      1000.0,
+      1099.76247,
+      1199.524941,
+      1299.287411,
+      1399.049881,
+      1498.812352,
+      1598.574822,
+      1698.337292,
+      1798.099762,
+      1897.862233,
+      1997.624703
+    ],
+    "units": "K; fraction",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      670.5,
+      0.2105,
+      1142,
+      1245
+    ],
+    "pixels": [
+      [
+        860,
+        1139
+      ],
+      [
+        881,
+        967
+      ],
+      [
+        902,
+        983
+      ],
+      [
+        923,
+        987
+      ],
+      [
+        944,
+        998
+      ],
+      [
+        965,
+        1003
+      ],
+      [
+        986,
+        1022
+      ],
+      [
+        1007,
+        1038
+      ],
+      [
+        1028,
+        1049
+      ],
+      [
+        1049,
+        1055
+      ],
+      [
+        1070,
+        1065
+      ],
+      [
+        1091,
+        1075
+      ]
+    ],
+    "rate_K_s": 3670000000000.0
+  }
+}

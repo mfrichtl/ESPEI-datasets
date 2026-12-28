@@ -1,0 +1,121 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "AG"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_AG": [
+      1.0
+    ]
+  },
+  "output": "CLUSTER_STABILITY",
+  "values": [
+    [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3925 (PDF 10), fig9",
+    "state": "DFT crystal clusters, common methods; categorical, not bulk stability.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      "FCC12",
+      "FCC13",
+      "FCC14",
+      "BCC12",
+      "BCC13",
+      "BCC14",
+      "HCP12",
+      "HCP13",
+      "HCP14"
+    ],
+    "units": "1 red stable or metastable; 0 blue unstable",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "row_group": "FCC",
+    "pixels": [
+      [
+        208,
+        1541
+      ],
+      [
+        255,
+        1541
+      ],
+      [
+        302,
+        1541
+      ],
+      [
+        348,
+        1541
+      ],
+      [
+        395,
+        1541
+      ],
+      [
+        442,
+        1541
+      ],
+      [
+        489,
+        1541
+      ],
+      [
+        536,
+        1541
+      ],
+      [
+        582,
+        1541
+      ]
+    ]
+  }
+}

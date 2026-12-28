@@ -1,0 +1,83 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "CLUSTER_DFT",
+  "values": [
+    [
+      [
+        2.319
+      ],
+      [
+        2.637
+      ],
+      [
+        2.539
+      ],
+      [
+        2.561
+      ],
+      [
+        2.544
+      ],
+      [
+        -3.981
+      ],
+      [
+        2.871
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3921 (PDF 6), table1-0-0-12-2",
+    "state": "Finite optimized cluster; energy zero not specified. PW91 spin unrestricted.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      "min",
+      "max",
+      "outside",
+      "inside",
+      "average",
+      "binding",
+      "mean moment"
+    ],
+    "units": [
+      "angstrom",
+      "angstrom",
+      "angstrom",
+      "angstrom",
+      "angstrom",
+      "eV/atom",
+      "muB/atom"
+    ],
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "index": "0,0,12,2",
+    "symmetry": "D6d",
+    "CN": 14
+  }
+}

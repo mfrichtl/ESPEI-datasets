@@ -1,0 +1,136 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "COLLECTIVE_PATH",
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        2.7093596
+      ],
+      [
+        9.9753695
+      ],
+      [
+        14.1625616
+      ],
+      [
+        14.7783251
+      ],
+      [
+        14.7783251
+      ],
+      [
+        13.1773399
+      ],
+      [
+        1.8472906
+      ],
+      [
+        -0.862069
+      ],
+      [
+        -8.8669951
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3925 (PDF 10), fig8b-109",
+    "state": "Selected visible markers; unoptimized MD endpoints, relative to supercooled start. Shared origin.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.002786,
+      0.178273,
+      0.29805,
+      0.381616,
+      0.437326,
+      0.45961,
+      0.523677,
+      0.766017,
+      0.824513,
+      0.997214
+    ],
+    "units": "normalized step; eV total",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      174,
+      359,
+      654,
+      8.12
+    ],
+    "pixels": [
+      [
+        175,
+        654
+      ],
+      [
+        238,
+        632
+      ],
+      [
+        281,
+        573
+      ],
+      [
+        311,
+        539
+      ],
+      [
+        331,
+        534
+      ],
+      [
+        339,
+        534
+      ],
+      [
+        362,
+        547
+      ],
+      [
+        449,
+        639
+      ],
+      [
+        470,
+        661
+      ],
+      [
+        532,
+        726
+      ]
+    ],
+    "atoms": 109
+  }
+}

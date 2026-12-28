@@ -51,3 +51,5 @@
 - [ ] R. E. Watson (unpublished) — [Chang et al. (1995)](../Chang1995.md) [5], unpublished structural calculations; seek published counterpart.
 
 - [ ] [Benigni 2023](../Benigni2023.md) [14] [Alvares (2020)](https://doi.org/10.1016/j.calphad.2019.101692) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable. See [B-Fe-Nb](B-Fe-Nb.md).
+
+- [ ] [Debela (2014)](https://doi.org/10.1088/0953-8984/26/5/055004) — [Han (2015)](../Han2015-Fe.md) [26]. Ab initio liquid Nb solidification.

@@ -1,0 +1,87 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      978.970976,
+      979.155673,
+      979.340369,
+      979.525066
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "VORONOI_FRACTION",
+  "values": [
+    [
+      [
+        0.5066667
+      ],
+      [
+        0.46
+      ],
+      [
+        0.42
+      ],
+      [
+        0.3933333
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3919 (PDF 4), fig3c-0608-high",
+    "state": "Selected visible markers, approximate in overlap. Four single digits or hyphenated fields n3,n4,n5,n6; high = upper segment of broken axis. Panel d is unstable by CN.",
+    "temperature_K": [
+      978.970976,
+      979.155673,
+      979.340369,
+      979.525066
+    ],
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      978.970976,
+      979.155673,
+      979.340369,
+      979.525066
+    ],
+    "units": "K; fraction",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      -36909.0,
+      37.9,
+      1282,
+      150
+    ],
+    "pixels": [
+      [
+        194,
+        1206
+      ],
+      [
+        201,
+        1213
+      ],
+      [
+        208,
+        1219
+      ],
+      [
+        215,
+        1223
+      ]
+    ],
+    "rate_K_s": 3670000000000.0
+  }
+}

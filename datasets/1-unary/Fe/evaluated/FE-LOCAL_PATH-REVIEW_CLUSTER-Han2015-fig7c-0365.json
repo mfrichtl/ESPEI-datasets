@@ -1,0 +1,135 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_PATH",
+  "values": [
+    [
+      [
+        0.0009926
+      ],
+      [
+        0.017866
+      ],
+      [
+        0.051861
+      ],
+      [
+        0.0620347
+      ],
+      [
+        0.0635236
+      ],
+      [
+        0.064268
+      ],
+      [
+        0.064268
+      ],
+      [
+        0.0610422
+      ],
+      [
+        0.026799
+      ],
+      [
+        0.0009926
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3924 (PDF 9), fig7c-0365",
+    "state": "Selected visible NEB markers; panel-relative zero. Final 0446 (a,c) or 0608 (b,d). Variant suffix only if printed; legends obscure parts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.0,
+      0.16095,
+      0.364116,
+      0.461741,
+      0.496042,
+      0.514512,
+      0.532982,
+      0.617414,
+      0.831135,
+      0.997361
+    ],
+    "units": "normalized step; eV/atom",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      272,
+      379,
+      821,
+      4030
+    ],
+    "pixels": [
+      [
+        272,
+        817
+      ],
+      [
+        333,
+        749
+      ],
+      [
+        410,
+        612
+      ],
+      [
+        447,
+        571
+      ],
+      [
+        460,
+        565
+      ],
+      [
+        467,
+        562
+      ],
+      [
+        474,
+        562
+      ],
+      [
+        506,
+        575
+      ],
+      [
+        587,
+        713
+      ],
+      [
+        650,
+        817
+      ]
+    ]
+  }
+}

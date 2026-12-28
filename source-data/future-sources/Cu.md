@@ -172,3 +172,5 @@
 
 - [ ] [Ganesh (2006)](https://doi.org/10.1103/physrevb.74.134205) — [Xu (2017)](../Xu2017-Fe.md) [11]. Calculated icosahedral order in undercooled Cu, not the later Fe work.
 - [ ] [Mendelev (2008)](https://doi.org/10.1080/14786430802206482) — [Xu (2017)](../Xu2017-Fe.md) [16]. Al and Cu potential benchmark; resolve why cited for Fe and identify actual Fe EAM. See [Al](Al.md), [Fe](Fe.md).
+
+- [ ] [Reinhard (1997)](https://doi.org/10.1103/PhysRevLett.79.1459) — [Han (2015)](../Han2015-Fe.md) [31]. Primary unsupported Cu cluster crossover to FCC.

@@ -1,0 +1,157 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "CENTRAL_ENERGY",
+  "values": [
+    [
+      [
+        -4.0752525
+      ],
+      [
+        -4.0358586
+      ],
+      [
+        -4.0186869
+      ],
+      [
+        -4.0085859
+      ],
+      [
+        -3.9934343
+      ],
+      [
+        -3.9590909
+      ],
+      [
+        -3.8752525
+      ],
+      [
+        -3.9227273
+      ],
+      [
+        -3.8419192
+      ],
+      [
+        -3.8257576
+      ],
+      [
+        -3.8207071
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3921 (PDF 6), fig5-lower",
+    "state": "300 K MD vs finite DFT cluster. Approximate bar caps, meaning unspecified; same points as centers.",
+    "temperature_K": 300,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      -3.980769,
+      -3.923077,
+      -3.916209,
+      -3.90522,
+      -3.903846,
+      -3.883929,
+      -3.874313,
+      -3.850962,
+      -3.761676,
+      -3.745192,
+      -3.733516
+    ],
+    "units": "eV/atom DFT average; eV/atom MD central",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      6586,
+      1456,
+      -2589.4999999999995,
+      990
+    ],
+    "pixels": [
+      [
+        790,
+        1445
+      ],
+      [
+        874,
+        1406
+      ],
+      [
+        884,
+        1389
+      ],
+      [
+        900,
+        1379
+      ],
+      [
+        902,
+        1364
+      ],
+      [
+        931,
+        1330
+      ],
+      [
+        945,
+        1247
+      ],
+      [
+        979,
+        1294
+      ],
+      [
+        1109,
+        1214
+      ],
+      [
+        1133,
+        1198
+      ],
+      [
+        1150,
+        1193
+      ]
+    ],
+    "indices": [
+      "0,0,12,2",
+      "0,1,10,3",
+      "0,2,8,4",
+      "0,6,0,8",
+      "0,4,4,6",
+      "0,1,10,2",
+      "0,0,12,0",
+      "0,3,6,4",
+      "0,2,8,2",
+      "0,3,6,3",
+      "0,4,4,4"
+    ]
+  }
+}

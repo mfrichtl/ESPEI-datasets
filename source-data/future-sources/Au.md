@@ -90,3 +90,6 @@
 
 - [ ] [Zhang (2004)](https://doi.org/10.1016/j.physleta.2003.11.035) — [Mo (2017)](../Mo2017-Fe.md) [23]. Model for pressure-induced liquid structural change.
 - [ ] [Ercolessi (1991)](https://doi.org/10.1103/physrevlett.66.911) — [Mo (2017)](../Mo2017-Fe.md) [27]. MD size effects on melting of clusters.
+
+- [ ] [Cleveland (1997)](https://doi.org/10.1103/PhysRevLett.79.1873) — [Han (2015)](../Han2015-Fe.md) [30]. Gold nanocrystal morphology and size effects.
+- [ ] [Koga (1998)](https://doi.org/10.1103/PhysRevB.57.4053) — [Han (2015)](../Han2015-Fe.md) [32]. Primary small-cluster diffraction and microscopy.

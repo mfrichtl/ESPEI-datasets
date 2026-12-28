@@ -1,0 +1,195 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "BROKEN_BONDS",
+  "values": [
+    [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3921 (PDF 6), table1-transitions",
+    "state": "Four single digits are n3,n4,n5,n6; suffix denotes configuration. A=4646 to 5555, B=4656 to 5565, R=5555 to 4646.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      "0363-3 to 0282",
+      "0444-2 to 0282",
+      "0364-2 to 0,1,10,2",
+      "0364-3 to 0,1,10,2",
+      "0364-4 to 0,1,10,2",
+      "0445-1 to 0,1,10,2",
+      "0445-2 to 0,1,10,2",
+      "0445-3 to 0,1,10,2",
+      "0445-4 to 0,1,10,2",
+      "0526-1 to 0,1,10,2",
+      "0526-2 to 0,1,10,2",
+      "0283-1 to 0,1,10,2",
+      "0283-2 to 0,1,10,2",
+      "0365-1 to 0,1,10,3",
+      "0365-2 to 0,0,12,2",
+      "0365-3 to 0,1,10,3",
+      "0284-2 to 0446",
+      "0284-3 to 0,0,12,2",
+      "0446-2 to 0,0,12,2"
+    ],
+    "units": "bonds",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "CN": [
+      12,
+      12,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+    ],
+    "mechanisms": [
+      "B",
+      "A",
+      "A",
+      "A",
+      "A",
+      "AB",
+      "BA",
+      "BA",
+      "BA",
+      "AA",
+      "AA",
+      "B",
+      "B",
+      "BB",
+      "AA",
+      "A",
+      "R",
+      "A",
+      "BB"
+    ],
+    "symmetries": [
+      "C1",
+      "C2",
+      "C1",
+      "C1",
+      "C1",
+      "C1",
+      "C1",
+      "Cs",
+      "C2",
+      "C2v",
+      "C2",
+      "C2v",
+      "Cs",
+      "C1",
+      "C2v",
+      "C1",
+      "D2h",
+      "C2",
+      "Cs"
+    ]
+  }
+}

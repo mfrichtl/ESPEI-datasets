@@ -1,0 +1,162 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_PATH",
+  "values": [
+    [
+      [
+        0.0248936
+      ],
+      [
+        0.0276596
+      ],
+      [
+        0.033617
+      ],
+      [
+        0.0404255
+      ],
+      [
+        0.047234
+      ],
+      [
+        0.0517021
+      ],
+      [
+        0.052766
+      ],
+      [
+        0.0519149
+      ],
+      [
+        0.0504255
+      ],
+      [
+        0.0491489
+      ],
+      [
+        0.0482979
+      ],
+      [
+        0.0485106
+      ],
+      [
+        0.0510638
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3924 (PDF 9), fig7b-0284",
+    "state": "Selected visible NEB markers; panel-relative zero. Final 0446 (a,c) or 0608 (b,d). Variant suffix only if printed; legends obscure parts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.0,
+      0.100529,
+      0.198413,
+      0.296296,
+      0.391534,
+      0.484127,
+      0.579365,
+      0.648148,
+      0.71164,
+      0.783069,
+      0.854497,
+      0.925926,
+      1.0
+    ],
+    "units": "normalized step; eV/atom",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      728,
+      378,
+      461,
+      4700
+    ],
+    "pixels": [
+      [
+        728,
+        344
+      ],
+      [
+        766,
+        331
+      ],
+      [
+        803,
+        303
+      ],
+      [
+        840,
+        271
+      ],
+      [
+        876,
+        239
+      ],
+      [
+        911,
+        218
+      ],
+      [
+        947,
+        213
+      ],
+      [
+        973,
+        217
+      ],
+      [
+        997,
+        224
+      ],
+      [
+        1024,
+        230
+      ],
+      [
+        1051,
+        234
+      ],
+      [
+        1078,
+        233
+      ],
+      [
+        1106,
+        221
+      ]
+    ]
+  }
+}

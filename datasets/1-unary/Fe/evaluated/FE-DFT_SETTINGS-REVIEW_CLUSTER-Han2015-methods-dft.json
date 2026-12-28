@@ -1,0 +1,62 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "DFT_SETTINGS",
+  "values": [
+    [
+      [
+        1e-05
+      ],
+      [
+        27.21
+      ],
+      [
+        0.002
+      ],
+      [
+        0.005
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3926 (PDF 11), methods-dft",
+    "state": "DMol3 spin unrestricted PW91 DNP DSPP without symmetry constraints; multiplicity wording unresolved.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      "SCF",
+      "Ha",
+      "max force",
+      "max displacement"
+    ],
+    "units": [
+      "Ha",
+      "eV",
+      "Ha/angstrom",
+      "angstrom"
+    ],
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv"
+  }
+}

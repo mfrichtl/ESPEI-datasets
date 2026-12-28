@@ -1,0 +1,107 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1099.76247,
+      1299.287411,
+      1498.812352,
+      1698.337292,
+      1897.862233,
+      1997.624703
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "VORONOI_FRACTION",
+  "values": [
+    [
+      [
+        0.0056225
+      ],
+      [
+        0.0072289
+      ],
+      [
+        0.0136546
+      ],
+      [
+        0.0200803
+      ],
+      [
+        0.0425703
+      ],
+      [
+        0.048996
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3919 (PDF 4), fig3b-0362",
+    "state": "Selected visible markers, approximate in overlap. Four single digits or hyphenated fields n3,n4,n5,n6; high = upper segment of broken axis. Panel d is unstable by CN.",
+    "temperature_K": [
+      1099.76247,
+      1299.287411,
+      1498.812352,
+      1698.337292,
+      1897.862233,
+      1997.624703
+    ],
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      1099.76247,
+      1299.287411,
+      1498.812352,
+      1698.337292,
+      1897.862233,
+      1997.624703
+    ],
+    "units": "K; fraction",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      670.5,
+      0.2105,
+      1142,
+      1245
+    ],
+    "pixels": [
+      [
+        902,
+        1135
+      ],
+      [
+        944,
+        1133
+      ],
+      [
+        986,
+        1125
+      ],
+      [
+        1028,
+        1117
+      ],
+      [
+        1070,
+        1089
+      ],
+      [
+        1091,
+        1081
+      ]
+    ],
+    "rate_K_s": 3670000000000.0
+  }
+}

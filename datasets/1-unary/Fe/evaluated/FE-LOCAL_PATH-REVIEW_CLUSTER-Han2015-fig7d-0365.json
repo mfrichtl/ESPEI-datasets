@@ -1,0 +1,99 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "REVIEW_CLUSTER"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "LOCAL_PATH",
+  "values": [
+    [
+      [
+        0.0008511
+      ],
+      [
+        0.0125532
+      ],
+      [
+        0.0376596
+      ],
+      [
+        0.0423404
+      ],
+      [
+        0.0144681
+      ],
+      [
+        0.0
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3924 (PDF 9), fig7d-0365",
+    "state": "Selected visible NEB markers; panel-relative zero. Final 0446 (a,c) or 0608 (b,d). Variant suffix only if printed; legends obscure parts.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      0.0,
+      0.168865,
+      0.369393,
+      0.60686,
+      0.82058,
+      0.997361
+    ],
+    "units": "normalized step; eV/atom",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      729,
+      379,
+      820,
+      4700
+    ],
+    "pixels": [
+      [
+        729,
+        816
+      ],
+      [
+        793,
+        761
+      ],
+      [
+        869,
+        643
+      ],
+      [
+        959,
+        621
+      ],
+      [
+        1040,
+        752
+      ],
+      [
+        1107,
+        820
+      ]
+    ]
+  }
+}

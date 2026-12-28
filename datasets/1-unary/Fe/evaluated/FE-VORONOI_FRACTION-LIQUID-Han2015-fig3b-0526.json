@@ -1,0 +1,137 @@
+{
+  "disabled": true,
+  "bibtex": "Han2015Mo37",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      301.662708,
+      401.425178,
+      501.187648,
+      600.950119,
+      700.712589,
+      800.475059,
+      900.23753,
+      1000.0,
+      1199.524941
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "VORONOI_FRACTION",
+  "values": [
+    [
+      [
+        0.0136546
+      ],
+      [
+        0.0200803
+      ],
+      [
+        0.0208835
+      ],
+      [
+        0.0192771
+      ],
+      [
+        0.026506
+      ],
+      [
+        0.0385542
+      ],
+      [
+        0.0481928
+      ],
+      [
+        0.0088353
+      ],
+      [
+        0.0032129
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1002/cphc.201500699",
+    "snapshot_sha256": "ca0c979d32a6f58516e3bf89400684e9993d77230e580d75c2f0b355eb97e80d",
+    "locator": "p. 3919 (PDF 4), fig3b-0526",
+    "state": "Selected visible markers, approximate in overlap. Four single digits or hyphenated fields n3,n4,n5,n6; high = upper segment of broken axis. Panel d is unstable by CN.",
+    "temperature_K": [
+      301.662708,
+      401.425178,
+      501.187648,
+      600.950119,
+      700.712589,
+      800.475059,
+      900.23753,
+      1000.0,
+      1199.524941
+    ],
+    "pressure_Pa": null,
+    "indexing": "101325 Pa and missing T indexed at 0 are placeholders. LIQUID indexes cooling histories including arrested and crystalline endpoints. REVIEW_CLUSTER denotes finite clusters only.",
+    "axis_values": [
+      301.662708,
+      401.425178,
+      501.187648,
+      600.950119,
+      700.712589,
+      800.475059,
+      900.23753,
+      1000.0,
+      1199.524941
+    ],
+    "units": "K; fraction",
+    "audit": "source-data/Han2015-Fe.md",
+    "raw": "source-data/Han2015-Fe.csv",
+    "calibration": [
+      670.5,
+      0.2105,
+      1142,
+      1245
+    ],
+    "pixels": [
+      [
+        734,
+        1125
+      ],
+      [
+        755,
+        1117
+      ],
+      [
+        776,
+        1116
+      ],
+      [
+        797,
+        1118
+      ],
+      [
+        818,
+        1109
+      ],
+      [
+        839,
+        1094
+      ],
+      [
+        860,
+        1082
+      ],
+      [
+        881,
+        1131
+      ],
+      [
+        923,
+        1138
+      ]
+    ],
+    "rate_K_s": 3670000000000.0
+  }
+}
