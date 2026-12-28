@@ -1,0 +1,126 @@
+{
+  "disabled": true,
+  "bibtex": "Inui2009Xu10",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 10000000,
+    "T": [
+      1843,
+      1843,
+      1843,
+      1843,
+      1843,
+      1843,
+      1843,
+      1843,
+      1843
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "COORDINATION_FRACTION",
+  "values": [
+    [
+      [
+        0.00346751
+      ],
+      [
+        0.01830465
+      ],
+      [
+        0.08060179
+      ],
+      [
+        0.21260284
+      ],
+      [
+        0.32434141
+      ],
+      [
+        0.25463749
+      ],
+      [
+        0.09246679
+      ],
+      [
+        0.01188859
+      ],
+      [
+        0.00049536
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.80.180201",
+    "snapshot_sha256": "03a57b08028fd9fdecbd6c0b2c68480cf5ede6d42d0a76d85afd23b78f0ac59e",
+    "locator": "180201-3 (PDF 3), fig3a-rmc",
+    "state": "Bar left edge and top; 3 angstrom cutoff. MC last bar at graphical baseline.",
+    "temperature_K": 1843,
+    "pressure_Pa": 10000000,
+    "indexing": "10 MPa approximate parent experiment, not imposed simulation pressure. Missing P indexed at 101325 Pa, missing T at 0 K; placeholders only.",
+    "axis_values": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "units": "neighbors; fraction",
+    "audit": "source-data/Inui2009-Fe-Cu.md",
+    "raw": "source-data/Inui2009-Fe-Cu.csv",
+    "coordinates": [
+      [
+        125.84375,
+        683.730469
+      ],
+      [
+        139.355469,
+        686.1875
+      ],
+      [
+        152.945312,
+        696.503906
+      ],
+      [
+        166.453125,
+        718.363281
+      ],
+      [
+        179.964844,
+        736.867188
+      ],
+      [
+        193.554688,
+        725.324219
+      ],
+      [
+        207.066406,
+        698.46875
+      ],
+      [
+        220.574219,
+        685.125
+      ],
+      [
+        234.164062,
+        683.238281
+      ]
+    ],
+    "calibration": [
+      44.63374999999999,
+      13.535,
+      683.15625,
+      165.6
+    ]
+  }
+}

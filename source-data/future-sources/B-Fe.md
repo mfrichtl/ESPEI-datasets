@@ -36,3 +36,5 @@
 - [ ] [Waseda & Chen (1978)](https://doi.org/10.1002/pssa.2210490149) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [24]. Verify Fig. 2 structural parent and Co rescaling: title identifies boron alloys. See [Co](Co.md), [B-Co](B-Co.md), [B-Ni](B-Ni.md).
 
 - [ ] [Evteev et al. (2003)](https://doi.org/10.1016/S1359-6454(03)00076-4) — [Evteev 2004](../Evteev2004-Fe.md) [13]. Fe83M17 glass relaxation model: check potential reuse and metalloid effects. See [Fe](Fe.md), [C-Fe](C-Fe.md), [Fe-P](Fe-P.md).
+
+- [ ] [Ganesh (2008)](https://doi.org/10.1103/PhysRevB.77.014205) — [Inui (2009)](../Inui2009-Fe-Cu.md) [9]. Liquid and supercooled structural simulations; separate Fe from B and Zr effects. Check Fe 1800 K S(Q) and 1900 K W6 replots, magnetic states and bin alignment. See [Fe](Fe.md), [B-Fe-Zr](B-Fe-Zr.md).

@@ -245,3 +245,5 @@
 - [ ] [Bose et al. (1993)](https://doi.org/10.1103/PhysRevB.48.4265) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [25]. Check liquid resistivity calculations, structural scaling and relation to solid-glass models. See [Fe](Fe.md), [Co](Co.md), [V](V.md), [Cr](Cr.md).
 
 - [ ] [Tanaka & Takayama (1992)](https://doi.org/10.1088/0953-8984/4/42/009) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [7]. Compare calculated amorphous electronic structure and magnetic assumptions. See [Co](Co.md).
+
+- [ ] [Cazzato (2008)](https://doi.org/10.1063/1.2925256) — [Inui (2009)](../Inui2009-Fe-Cu.md) [16]. Primary liquid Ni inelastic scattering; check acoustic dispersion and cell corrections.

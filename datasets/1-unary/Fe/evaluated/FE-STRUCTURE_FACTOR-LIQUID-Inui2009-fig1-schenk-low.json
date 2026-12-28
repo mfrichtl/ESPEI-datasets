@@ -1,0 +1,73 @@
+{
+  "disabled": true,
+  "bibtex": "Inui2009Xu10",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1830,
+      1830,
+      1830
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "STRUCTURE_FACTOR",
+  "values": [
+    [
+      [
+        0.02241344
+      ],
+      [
+        0.05597166
+      ],
+      [
+        0.12023994
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.80.180201",
+    "snapshot_sha256": "03a57b08028fd9fdecbd6c0b2c68480cf5ede6d42d0a76d85afd23b78f0ac59e",
+    "locator": "180201-2 (PDF 2), fig1-schenk-low",
+    "state": "schenk; Q<=2 region, present X-ray extrapolated",
+    "temperature_K": 1830,
+    "pressure_Pa": null,
+    "indexing": "10 MPa approximate parent experiment, not imposed simulation pressure. Missing P indexed at 101325 Pa, missing T at 0 K; placeholders only.",
+    "axis_values": [
+      1.3707537,
+      1.6137522,
+      1.8530668
+    ],
+    "units": "1/angstrom; dimensionless",
+    "audit": "source-data/Inui2009-Fe-Cu.md",
+    "raw": "source-data/Inui2009-Fe-Cu.csv",
+    "coordinates": [
+      [
+        127.546875,
+        637.558594
+      ],
+      [
+        130.76757800000001,
+        638.617188
+      ],
+      [
+        133.93945300000001,
+        640.644531
+      ]
+    ],
+    "calibration": [
+      109.378906,
+      13.254,
+      636.851562,
+      31.545
+    ],
+    "parent_reference": 4
+  }
+}

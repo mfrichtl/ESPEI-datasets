@@ -174,3 +174,9 @@
 - [ ] [Mendelev (2008)](https://doi.org/10.1080/14786430802206482) — [Xu (2017)](../Xu2017-Fe.md) [16]. Al and Cu potential benchmark; resolve why cited for Fe and identify actual Fe EAM. See [Al](Al.md), [Fe](Fe.md).
 
 - [ ] [Reinhard (1997)](https://doi.org/10.1103/PhysRevLett.79.1459) — [Han (2015)](../Han2015-Fe.md) [31]. Primary unsupported Cu cluster crossover to FCC.
+
+- [ ] [Di Cicco (2003)](https://doi.org/10.1103/PhysRevLett.91.135505) — [Inui (2009)](../Inui2009-Fe-Cu.md) [20]. Primary liquid and undercooled Cu scattering and absorption; verify temperature, W6 frequency normalization, 10% tail and Fig. 4 replot.
+
+- [ ] [Waseda (1973)](https://doi.org/10.1002/pssb.2220570135) — [Inui (2009)](../Inui2009-Fe-Cu.md) [26]. Liquid metal potential comparisons; check covered metals and overlap with Waseda structure factors. See [Fe](Fe.md).
+- [x] [Inui (2009)](../Inui2009-Fe-Cu.md) — disabled Fig. 4 Cu replot and cited fraction [20]; own Cu comparison to Waseda [10] qualitative only. See [Fe](Fe.md).
+- [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Inui (2009)](../Inui2009-Fe-Cu.md) [10]. Trace liquid Cu diffraction reference used for the geometry comparison with [Fe](Fe.md).

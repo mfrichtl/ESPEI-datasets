@@ -24,7 +24,7 @@
 - [x] [Jeon et al. (2016)](../Jeon2016.md) — ESL, enabled unary volumes only; ratios, dependent Cp/emissivity, expansion, kinetic transitions and comparisons disabled. See [C–Fe](C-Fe.md), [C–Fe–Mn](C-Fe-Mn.md).
 - [x] [Lee, Jeon & Kang (2013)](../Lee2013-Fe.md) — Jeon [17], disabled ESL arrests, radiative ratios, cooling, averaged density and nucleation estimates. Need cycle IDs and original density points before pooling.
 - [ ] [Wilthan et al. (2004)](https://doi.org/10.1007/s10765-004-5756-7) — Lee [32], primary DSC/pulse H and resistivity; verify the 42.8 liquid Cp and shared pulse runs. Also [Ni](Ni.md), [Pt](Pt.md).
-- [ ] [Schenk et al. (2002)](https://doi.org/10.1103/PhysRevLett.89.075507) — Lee [43], primary scattering; check Fe temperatures and dependence of local order on structural analysis.
+- [ ] [Schenk et al. (2002)](https://doi.org/10.1103/PhysRevLett.89.075507) — Lee [43], primary scattering; check Fe temperatures and dependence of local order on structural analysis. Also [Inui](../Inui2009-Fe-Cu.md) [4] 1830 K neutron replot.
 - [ ] [Lee et al. (2011)](https://doi.org/10.1007/s11663-011-9490-9) — Lee [38], verify pure Fe sessile drop endpoint vs [Fe–Mn](Fe-Mn.md) extrapolation.
 - [ ] [Turnbull (1950)](https://doi.org/10.1063/1.1699435) — Lee [1], trace original undercooling and fusion inputs to interfacial estimates.
 - [ ] [Sun et al. (2004)](https://doi.org/10.1103/PhysRevB.69.174103) — Lee [8], MD, verify 0.221 orientation averaging and BCC vs FCC.
@@ -685,7 +685,7 @@
 - [ ] Luborsky, Amorphous Metallic Alloys (1983) — [Sonochemical Fe](../Sonochemical-Fe.md) S24: verify edition and metalloid limits; Crossref links a chapter rather than the whole book.
 
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [8]: verify multiple scattering correction for the powder cells.
-- [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md). Verify Xu [9] 1981 p. 292 edition and Fe data.
+- [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md). Verify Xu [9] 1981 p. 292 edition and Fe data. Also [Inui](../Inui2009-Fe-Cu.md) [10] 1833 K Fe diffraction and derived potentials; compare [Cu](Cu.md).
 - [ ] International Tables for X-ray Crystallography III (cited 1974) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [10]: verify edition and Fe(III)–O bond statistics.
 
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [1]: Fernandez-Baca & Ching (eds.), The Magnetism of Amorphous Metals and Alloys (1994); review, trace alloy extrapolations. See [Fe-Zr](Fe-Zr.md), [Fe-Y](Fe-Y.md), [B-Fe](B-Fe.md), [Fe-P](Fe-P.md).
@@ -1010,7 +1010,7 @@
 
 - [ ] [Moruzzi et al. (1989)](https://doi.org/10.1103/PhysRevB.39.6957) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [10]. Check calculated FCC branch volumes, spin states and energy crossings; dependent Fe comparison in Fig. 3. See [Mn](Mn.md).
 
-- [ ] [Hausleitner et al. (1991)](https://doi.org/10.1088/0953-8984/3/11/017) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [30]. Check simulated melt diffraction, density, force model and experimental parents before comparison with quenched cells. See [Co](Co.md).
+- [ ] [Hausleitner et al. (1991)](https://doi.org/10.1088/0953-8984/3/11/017) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [30]. Check simulated melt diffraction, density, force model and experimental parents before comparison with quenched cells. See [Co](Co.md). Also [Inui](../Inui2009-Fe-Cu.md) [27] Fig. 5 potential, verify state.
 
 - [ ] [Hausleitner & Hafner (1992), II](https://doi.org/10.1103/PhysRevB.45.128) — [Turek & Hafner (1992)](../Turek1992-Fe-Co.md) [25b]. Check glass force model and structural inputs against Part I and [24]; possible common structures. See [Co](Co.md).
 
@@ -1066,7 +1066,7 @@
 - [ ] [Bernal (1959)](https://doi.org/10.1038/183141a0) — [Xu (2017)](../Xu2017-Fe.md) [2]. Geometric model of liquids; compare packing descriptors.
 - [ ] [Shibuta (2011)](https://doi.org/10.1016/j.cplett.2010.12.020) — [Xu (2017)](../Xu2017-Fe.md) [4]. Nanoparticle cooling simulations; resolve size and elements before bulk comparison.
 - [ ] [Shibuta (2015)](https://doi.org/10.1038/srep13534) — [Xu (2017)](../Xu2017-Fe.md) [5]. Million-atom Fe MD; compare first-event scatter and cell sizes.
-- [ ] [Inui (2009)](https://doi.org/10.1103/PhysRevB.80.180201) — [Xu (2017)](../Xu2017-Fe.md) [10]. Primary liquid Fe X-ray and Monte Carlo analysis; check potential inversion, temperature and normalization.
+- [x] [Inui (2009)](../Inui2009-Fe-Cu.md) — [Xu (2017)](../Xu2017-Fe.md) [10]. Disabled 1843 K X-ray and linked reconstructions; Fig. 4 bin placement and absolute density unresolved. See [Cu](Cu.md).
 - [ ] [Cheng (2007)](https://doi.org/10.3866/pku.whxb20070531) — [Xu (2017)](../Xu2017-Fe.md) [13]. Long-range FS α/γ RDF simulation; check transition and potential against [14].
 - [ ] [Shibuta (2016)](https://doi.org/10.1016/j.actamat.2015.12.033) — [Xu (2017)](../Xu2017-Fe.md) [15]. Large-cell nucleation rate and first-event timing; compare [5].
 - [ ] [Mendelev (2008)](https://doi.org/10.1080/14786430802206482) — [Xu (2017)](../Xu2017-Fe.md) [16]. Al and Cu potential benchmark; resolve why cited for Fe and identify actual Fe EAM. See [Al](Al.md), [Cu](Cu.md).
@@ -1118,3 +1118,27 @@
 - [ ] [18] Evteev et al. (2001), Phys. Solid State 43, 2284: check 6.6e11 K/s, cell and energy reference against [17].
 
 - [ ] [Evteev et al. (2003)](https://doi.org/10.1016/S1359-6454(03)00076-4) — [Evteev 2004](../Evteev2004-Fe.md) [13]. Fe83M17 glass relaxation model: check potential reuse and metalloid effects. See [B-Fe](B-Fe.md), [C-Fe](C-Fe.md), [Fe-P](Fe-P.md).
+
+- [ ] [Alfè (2000)](https://doi.org/10.1103/PhysRevB.61.132) — [Inui (2009)](../Inui2009-Fe-Cu.md) [7]. High-pressure liquid Fe first-principles dynamics; check EOS, spin and pressure domain.
+
+- [ ] [Ganesh (2008)](https://doi.org/10.1103/PhysRevB.77.014205) — [Inui (2009)](../Inui2009-Fe-Cu.md) [9]. Liquid and supercooled structural simulations; separate Fe from B and Zr effects. Check Fe 1800 K S(Q) and 1900 K W6 replots, magnetic states and bin alignment. See [B-Fe](B-Fe.md), [B-Fe-Zr](B-Fe-Zr.md).
+
+- [ ] [McGreevy (1988)](https://doi.org/10.1080/08927028808080958) — [Inui (2009)](../Inui2009-Fe-Cu.md) [12]. Reverse Monte Carlo method; identify constraints on higher-order correlations from pair data.
+
+- [ ] [Reatto (1986)](https://doi.org/10.1103/PhysRevA.33.3451) — [Inui (2009)](../Inui2009-Fe-Cu.md) [13]. Inverse pair potential method; check convergence and uniqueness at fixed density.
+
+- [ ] [Tamura (1999)](https://doi.org/10.1063/1.1149556) — [Inui (2009)](../Inui2009-Fe-Cu.md) [15]. High-temperature X-ray cell method; compare sapphire background corrections.
+
+- [ ] [Hosokawa (2008)](https://doi.org/10.1103/PhysRevB.77.174203) — [Inui (2009)](../Inui2009-Fe-Cu.md) [17]. Primary liquid Fe inelastic X-ray scattering; check slow viscoelastic decay, damping, sound and structural interpretation.
+
+- [ ] [Steinhardt et al. (1983)](https://doi.org/10.1103/PhysRevB.28.784) — [Inui (2009)](../Inui2009-Fe-Cu.md) [18]. Bond-orientational order method; verify normalization and local averaging before comparing Fe distributions.
+
+- [ ] [Kimmel (2006)](https://doi.org/10.1016/j.physb.2006.02.026) — [Inui (2009)](../Inui2009-Fe-Cu.md) [21]. Liquid 3d metal simulation comparison; identify systems and verify Waseda parent, temperature and Fig. 5 inversion.
+
+- [ ] [Rosenfeld (1979)](https://doi.org/10.1103/PhysRevA.20.1208) — [Inui (2009)](../Inui2009-Fe-Cu.md) [24]. Bridge function theory; verify modified hypernetted-chain approximation.
+
+- [ ] [Arai (1988)](https://doi.org/10.1016/0022-3093(88)90239-6) — [Inui (2009)](../Inui2009-Fe-Cu.md) [25]. Liquid Fe low-angle inversion; check Waseda parent and normalization.
+
+- [ ] [Waseda (1973)](https://doi.org/10.1002/pssb.2220570135) — [Inui (2009)](../Inui2009-Fe-Cu.md) [26]. Liquid metal potential comparisons; check covered metals and overlap with Waseda structure factors. See [Cu](Cu.md).
+
+- [ ] [Wette (2009)](https://doi.org/10.1103/PhysRevE.79.010501) — [Inui (2009)](../Inui2009-Fe-Cu.md) [29]. Colloid model comparison for repulsive vs attractive origin of order, not Fe data.

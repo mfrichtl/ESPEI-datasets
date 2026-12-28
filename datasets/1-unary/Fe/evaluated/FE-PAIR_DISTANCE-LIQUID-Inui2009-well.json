@@ -1,0 +1,42 @@
+{
+  "disabled": true,
+  "bibtex": "Inui2009Xu10",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 10000000,
+    "T": [
+      1843
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "PAIR_DISTANCE",
+  "values": [
+    [
+      [
+        2.7
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1103/PhysRevB.80.180201",
+    "snapshot_sha256": "03a57b08028fd9fdecbd6c0b2c68480cf5ede6d42d0a76d85afd23b78f0ac59e",
+    "locator": "180201-3 (PDF 3), well",
+    "state": "Effective pair potential from same S(Q), not first peak in g(r)",
+    "temperature_K": 1843,
+    "pressure_Pa": 10000000,
+    "indexing": "10 MPa approximate parent experiment, not imposed simulation pressure. Missing P indexed at 101325 Pa, missing T at 0 K; placeholders only.",
+    "axis_values": [
+      "minimum"
+    ],
+    "units": "angstrom",
+    "audit": "source-data/Inui2009-Fe-Cu.md",
+    "raw": "source-data/Inui2009-Fe-Cu.csv"
+  }
+}

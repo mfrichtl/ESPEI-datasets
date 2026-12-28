@@ -21,3 +21,11 @@
 - [ ] Waseda, Int. Conf. of Liquid Metals, Bristol (1976) — [Tsu (1985)](../Tsu1985.md) [20], identify packing data for Hg behind the model comparison; title and pages missing.
 
 - [ ] [Kaplow et al. (1965)](https://doi.org/10.1103/PhysRev.138.A1336) — [Waseda](../Waseda1970-Fe.md) [24], liquid RDF and finite-range Fourier reconstruction; method used for [Fe](Fe.md). See [Pb](Pb.md).
+
+- [ ] [Inui (2003)](https://doi.org/10.1103/PhysRevB.68.094108) — [Inui (2009)](../Inui2009-Fe-Cu.md) [11]. Expanded mercury diffraction; check first-peak correction and collimation.
+
+- [ ] [Tamura (2001)](https://doi.org/10.1088/0953-8984/13/20/202) — [Inui (2009)](../Inui2009-Fe-Cu.md) [14]. Supercritical fluids review; pressure-cell guide and mercury comparisons.
+
+- [ ] [Munejiri (1998)](https://doi.org/10.1088/0953-8984/10/23/005) — [Inui (2009)](../Inui2009-Fe-Cu.md) [22]. Expanded mercury sound simulations; check density and potential inversion.
+
+- [ ] [Inui (2007)](https://doi.org/10.1103/PhysRevLett.98.185504) — [Inui (2009)](../Inui2009-Fe-Cu.md) [23]. Expanded mercury structural fluctuations; verify inversion and overlap with [11].
