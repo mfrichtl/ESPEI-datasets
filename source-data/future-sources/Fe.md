@@ -625,8 +625,8 @@
 - [ ] [JD Bernal (1964)](https://doi.org/10.1098/rspa.1964.0147) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [10]. Historical liquid packing model; distinguish from quenched glass. [Yamamoto & Doyama (1979)](../Yamamoto1979-Fe.md) p. 627, entry 3: Check original cavity classification and partition.
 - [ ] [CH Bennett (1972)](https://doi.org/10.1063/1.1661585) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [11]. Hard-sphere deposition model, check split second peak. [Yamamoto et al. (1978)](../Yamamoto1978-Fe.md) [3]: verify k=2 equivalence.
 - [x] [Mo (2017)](../Mo2017-Fe.md) — Bhadeshia [14]. Archived disabled MD profiles, topology and compression at one rate; release timing and potential variant unresolved.
-- [ ] [J Xu (2017)](https://doi.org/10.1016/j.commatsci.2016.11.025) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [20]. MD 11664-atom quench thresholds, verify mixed endpoint and latent heat.
-- [ ] [Z Jian (2001)](https://doi.org/10.1007/s11661-001-0270-z) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [21]. Nucleation criterion, verify whether Fe rates independently calculated.
+- [x] [Xu (2017)](../Xu2017-Fe.md) — Bhadeshia [20]. Disabled cooling energies, cluster counts and CNT; Fe potential unresolved.
+- [ ] [Z Jian (2001)](https://doi.org/10.1007/s11661-001-0270-z) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [21]. Nucleation criterion, verify whether Fe rates independently calculated. Trace Xu [24] volume and CNT endpoint approximation.
 - [ ] [S Polizzi (1984)](https://doi.org/10.1016/0038-1098(84)90806-8) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [22]. Laser cooling estimate and retained crystallinity.
 - [ ] [S Raeburn (1978)](https://doi.org/10.1088/0305-4608/8/9/014) — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [28]. Primary 4.2 K film transport and moments, separate thickness and purity.
 - [ ] Coey JM (2010) Magnetism and magnetic materials: Cambridge. Cambridge University Press, UK — [Bhadeshia (2024)](../Bhadeshia2024-Fe.md) [29]. Magnetism reference for asperomagnetism, not an Fe observation.
@@ -685,7 +685,7 @@
 - [ ] Luborsky, Amorphous Metallic Alloys (1983) — [Sonochemical Fe](../Sonochemical-Fe.md) S24: verify edition and metalloid limits; Crossref links a chapter rather than the whole book.
 
 - [ ] [Blech & Averbach (1965)](https://doi.org/10.1103/PhysRev.137.A1113) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [8]: verify multiple scattering correction for the powder cells.
-- [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md).
+- [ ] Waseda (1980), The Structure of Non-Crystalline Materials — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [4,13]: trace Appendix 9.7 liquid partials, temperatures and compositions. See [Co–Fe](Co-Fe.md), [Fe](Fe.md), [Co](Co.md). Verify Xu [9] 1981 p. 292 edition and Fe data.
 - [ ] International Tables for X-ray Crystallography III (cited 1974) — [Bellissent (1995)](../Bellissent1995-Co-Fe.md) [10]: verify edition and Fe(III)–O bond statistics.
 
 - [ ] [Lorenz & Hafner (1995)](../Lorenz1995-Fe-Zr.md) [1]: Fernandez-Baca & Ching (eds.), The Magnetism of Amorphous Metals and Alloys (1994); review, trace alloy extrapolations. See [Fe-Zr](Fe-Zr.md), [Fe-Y](Fe-Y.md), [B-Fe](B-Fe.md), [Fe-P](Fe-P.md).
@@ -1054,10 +1054,27 @@
 - [ ] [Cheng (2011)](https://doi.org/10.1016/j.pmatsci.2010.12.002) — [Mo (2017)](../Mo2017-Fe.md) [12]. Review of structural descriptors and property correlations.
 - [ ] [Ma (2015)](https://doi.org/10.1038/nmat4300) — [Mo (2017)](../Mo2017-Fe.md) [13]. Guide to local order and structural classification.
 - [ ] [Sheng (2006)](https://doi.org/10.1063/1.2197315) — [Mo (2017)](../Mo2017-Fe.md) [17]. Packing under load versus after release; verify alloy before comparison.
-- [ ] [Zhong (2014)](https://doi.org/10.1038/nature13617) — [Mo (2017)](../Mo2017-Fe.md) [26]. Experimental ultrafast quench guide; verify elements and specimen dimensions before extrapolating to Fe.
+- [ ] [Zhong (2014)](https://doi.org/10.1038/nature13617) — [Mo (2017)](../Mo2017-Fe.md) [26]. Experimental ultrafast quench guide; verify elements and specimen dimensions before extrapolating to Fe. Xu [29] cites Ta and V; see [Ta](Ta.md) and [V](V.md).
 - [ ] [Osetsky (1995)](https://doi.org/10.1080/01418619508239930) — [Mo (2017)](../Mo2017-Fe.md) [31]. α-Fe precipitate model; separate unary potential benchmarks. See [Cu-Fe](Cu-Fe.md), [Cu](Cu.md).
 - [ ] [Lee (2001)](https://doi.org/10.1103/physrevb.64.184102) — [Mo (2017)](../Mo2017-Fe.md) [32]. BCC MEAM comparison; check elemental coverage and transferability to melts.
 - [ ] [Mendelev (2003)](https://doi.org/10.1080/14786430310001613264) — [Mo (2017)](../Mo2017-Fe.md) [33]. Resolve EAM variant, liquid diffraction parent and fit overlap with Fig. 1a.
 - [ ] [Il'inskii (2002)](https://doi.org/10.1016/s0921-5093(01)01457-5) — [Mo (2017)](../Mo2017-Fe.md) [36]. Primary liquid diffraction; verify pure Fe endpoint, temperature and normalization of Fig. 1a. See [Al-Fe](Al-Fe.md).
 - [ ] [Han (2015)](https://doi.org/10.1002/cphc.201500699) — [Mo (2017)](../Mo2017-Fe.md) [37]. MD and first-principles cluster pathways; check BCC reference, size and energy basis.
 - [ ] [Peng (2011)](https://doi.org/10.1103/physrevlett.106.135503) — [Mo (2017)](../Mo2017-Fe.md) [38]. Model linking fivefold symmetry and deformation; verify alloy and local metric.
+
+- [ ] [Gibson (2009)](https://doi.org/10.1126/science.1182817) — [Xu (2017)](../Xu2017-Fe.md) [1]. Guide to crystallization precursors; check materials behind commentary.
+- [ ] [Bernal (1959)](https://doi.org/10.1038/183141a0) — [Xu (2017)](../Xu2017-Fe.md) [2]. Geometric model of liquids; compare packing descriptors.
+- [ ] [Shibuta (2011)](https://doi.org/10.1016/j.cplett.2010.12.020) — [Xu (2017)](../Xu2017-Fe.md) [4]. Nanoparticle cooling simulations; resolve size and elements before bulk comparison.
+- [ ] [Shibuta (2015)](https://doi.org/10.1038/srep13534) — [Xu (2017)](../Xu2017-Fe.md) [5]. Million-atom Fe MD; compare first-event scatter and cell sizes.
+- [ ] [Inui (2009)](https://doi.org/10.1103/PhysRevB.80.180201) — [Xu (2017)](../Xu2017-Fe.md) [10]. Primary liquid Fe X-ray and Monte Carlo analysis; check potential inversion, temperature and normalization.
+- [ ] [Cheng (2007)](https://doi.org/10.3866/pku.whxb20070531) — [Xu (2017)](../Xu2017-Fe.md) [13]. Long-range FS α/γ RDF simulation; check transition and potential against [14].
+- [ ] [Shibuta (2016)](https://doi.org/10.1016/j.actamat.2015.12.033) — [Xu (2017)](../Xu2017-Fe.md) [15]. Large-cell nucleation rate and first-event timing; compare [5].
+- [ ] [Mendelev (2008)](https://doi.org/10.1080/14786430802206482) — [Xu (2017)](../Xu2017-Fe.md) [16]. Al and Cu potential benchmark; resolve why cited for Fe and identify actual Fe EAM. See [Al](Al.md), [Cu](Cu.md).
+- [ ] [Honeycutt & Andersen (1987)](https://doi.org/10.1021/j100303a014) — [Xu (2017)](../Xu2017-Fe.md) [18]. Method for bond indices; verify original neighbor convention before interpreting Xu.
+- [ ] [Tian (2011)](https://doi.org/10.1209/0295-5075/96/36001) — [Xu (2017)](../Xu2017-Fe.md) [19]. Structural classification method; check whether atom assignments overlap.
+- [ ] [Tian (2014)](https://doi.org/10.1103/physreve.89.032202) — [Xu (2017)](../Xu2017-Fe.md) [20]. Sphere packing control for cluster assignments.
+- [ ] [Wei (2016)](https://doi.org/10.1016/j.commatsci.2016.06.030) — [Xu (2017)](../Xu2017-Fe.md) [21]. Cluster-index versus Voronoi model; check BCC coordination definition.
+- [ ] [Brandes & Brook (1992)](https://doi.org/10.1016/C2009-0-25363-3) — [Xu (2017)](../Xu2017-Fe.md) [26]. 1992 handbook: locate melting and 41.4 kJ/mol activation inputs, verify physical process.
+- [ ] [Guthrie (1994)](https://doi.org/10.1016/0921-5093(94)90515-0) — [Xu (2017)](../Xu2017-Fe.md) [27]. Liquid-metal compilation; trace volumetric fusion heat and density basis.
+- [ ] [Chang (2001)](https://doi.org/10.1016/s0017-9310(00)00193-9) — [Xu (2017)](../Xu2017-Fe.md) [28]. Droplet heat-transfer model; trace interfacial energy and material attribution.
+- [ ] Liu et al., Acta Metall. Sin. 46 (2010) 172 — [Xu (2017)](../Xu2017-Fe.md) [14]. Verify FS γ→δ and melting calculations and temperature scale; primary citation unresolved.

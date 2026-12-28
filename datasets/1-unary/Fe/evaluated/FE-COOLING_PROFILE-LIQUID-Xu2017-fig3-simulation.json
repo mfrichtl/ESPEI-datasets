@@ -1,0 +1,96 @@
+{
+  "disabled": true,
+  "bibtex": "Xu2017Glass20",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1127.931725,
+      1013.007863,
+      921.110657,
+      881.025806,
+      1056.072182
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "COOLING_PROFILE",
+  "values": [
+    [
+      [
+        10.000134
+      ],
+      [
+        11.499797
+      ],
+      [
+        11.946821
+      ],
+      [
+        11.970857
+      ],
+      [
+        10.500165
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.commatsci.2016.11.025",
+    "snapshot_sha256": "7611109802ce4f3d1f26ae672fa819d36c32876081d3a1cadd6dab3017fa5f97",
+    "locator": "p. 100 (PDF 3), fig3-simulation",
+    "state": "Simulation stars; center estimated from tip.",
+    "temperature_K": [
+      1127.931725,
+      1013.007863,
+      921.110657,
+      881.025806,
+      1056.072182
+    ],
+    "pressure_Pa": null,
+    "indexing": "P=101325 and T=0 where present are placeholders. LIQUID indexes quench histories including mixed and frozen endpoints; no equilibrium assignment.",
+    "axis_values": [
+      1127.931725,
+      1013.007863,
+      921.110657,
+      881.025806,
+      1056.072182
+    ],
+    "units": "onset K; log10(rate in K/s)",
+    "audit": "source-data/Xu2017-Fe.md",
+    "raw": "source-data/Xu2017-Fe.csv",
+    "svg_points": [
+      [
+        196.539063,
+        144.351563
+      ],
+      [
+        149.378907,
+        117.054687
+      ],
+      [
+        111.667969,
+        108.917969
+      ],
+      [
+        95.21875,
+        108.480469
+      ],
+      [
+        167.050781,
+        135.25
+      ]
+    ],
+    "calibration": [
+      -266.319,
+      0.41036,
+      326.374,
+      18.202
+    ]
+  }
+}

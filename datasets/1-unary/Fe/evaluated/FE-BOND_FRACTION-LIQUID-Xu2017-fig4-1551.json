@@ -1,0 +1,153 @@
+{
+  "disabled": true,
+  "bibtex": "Xu2017Glass20",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "BOND_FRACTION",
+  "values": [
+    [
+      [
+        0.002355
+      ],
+      [
+        0.000591
+      ],
+      [
+        0.001763
+      ],
+      [
+        0.002355
+      ],
+      [
+        0.002355
+      ],
+      [
+        0.343727
+      ],
+      [
+        0.59667
+      ],
+      [
+        0.600222
+      ],
+      [
+        0.612603
+      ],
+      [
+        0.609064
+      ],
+      [
+        0.585474
+      ],
+      [
+        0.57133
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.commatsci.2016.11.025",
+    "snapshot_sha256": "7611109802ce4f3d1f26ae672fa819d36c32876081d3a1cadd6dab3017fa5f97",
+    "locator": "p. 100 (PDF 3), fig4-1551",
+    "state": "Marker centers. Axis labeled percent but tick values are fractions. Overlap and near-zero graphical noise retained; not atom counts.",
+    "temperature_K": 50,
+    "pressure_Pa": null,
+    "indexing": "P=101325 and T=0 where present are placeholders. LIQUID indexes quench histories including mixed and frozen endpoints; no equilibrium assignment.",
+    "axis_values": [
+      10.000069,
+      10.500292,
+      11.000515,
+      11.500803,
+      11.96884,
+      12.001026,
+      12.150205,
+      12.299384,
+      12.799608,
+      13.999109,
+      14.999492,
+      16.000002
+    ],
+    "units": "log10(rate in K/s); plotted ordinate 0\u20131",
+    "audit": "source-data/Xu2017-Fe.md",
+    "raw": "source-data/Xu2017-Fe.csv",
+    "svg_points": [
+      [
+        77.912109,
+        693.472656
+      ],
+      [
+        93.210936,
+        693.740234
+      ],
+      [
+        108.509765,
+        693.5625
+      ],
+      [
+        123.810547,
+        693.472656
+      ],
+      [
+        138.124999,
+        693.472656
+      ],
+      [
+        139.109374,
+        641.666016
+      ],
+      [
+        143.671874,
+        603.279297
+      ],
+      [
+        148.234374,
+        602.740234
+      ],
+      [
+        163.533202,
+        600.861328
+      ],
+      [
+        200.21875,
+        601.398438
+      ],
+      [
+        230.814453,
+        604.978516
+      ],
+      [
+        261.414062,
+        607.125
+      ]
+    ],
+    "calibration": [
+      -227.92999999999998,
+      30.584,
+      693.83,
+      151.76
+    ]
+  }
+}

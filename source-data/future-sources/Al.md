@@ -341,3 +341,8 @@ determinations remain priorities.
 - [ ] [Becker](../Becker2014.md) [ref. 9](https://doi.org/10.1088/0965-0393/18/7/074001) — Simulation comparison: check potential or electronic treatment, state and composition; trace overlap with Becker before reuse.
 
 - [ ] [Benigni 2023](../Benigni2023.md) [4] [Dinsdale (2020)](https://doi.org/10.1016/j.calphad.2019.101723) — Assessment comparison: verify original gap, thermal reference and composition dependence; check Table 1 overlap where applicable. See [Zn](Zn.md), [Al-Zn](Al-Zn.md).
+
+- [ ] [Hou (2016)](https://doi.org/10.1039/c6cp02172g) — [Xu (2017)](../Xu2017-Fe.md) [6]. Liquid Al MD cooling-rate dependence.
+- [ ] [Hou (2015)](https://doi.org/10.1016/j.commatsci.2014.12.037) — [Xu (2017)](../Xu2017-Fe.md) [7]. MD twinned grains; check trajectory overlap with [6].
+- [ ] [Mendelev (2008)](https://doi.org/10.1080/14786430802206482) — [Xu (2017)](../Xu2017-Fe.md) [16]. Al and Cu potential benchmark; resolve why cited for Fe and identify actual Fe EAM. See [Cu](Cu.md), [Fe](Fe.md).
+- [ ] [Dong (2003)](https://doi.org/10.1088/0953-8984/15/6/301) — [Xu (2017)](../Xu2017-Fe.md) [22]. Liquid Al rapid-cooling cluster simulations.

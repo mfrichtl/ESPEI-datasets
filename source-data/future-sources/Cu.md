@@ -169,3 +169,6 @@
 
 - [ ] [Liu (2006)](https://doi.org/10.1016/j.commatsci.2005.06.011) — [Mo (2017)](../Mo2017-Fe.md) [24]. Model for glass formation and thermal stability under pressure.
 - [ ] [Osetsky (1995)](https://doi.org/10.1080/01418619508239930) — [Mo (2017)](../Mo2017-Fe.md) [31]. α-Fe precipitate model; separate unary potential benchmarks. See [Cu-Fe](Cu-Fe.md), [Fe](Fe.md).
+
+- [ ] [Ganesh (2006)](https://doi.org/10.1103/physrevb.74.134205) — [Xu (2017)](../Xu2017-Fe.md) [11]. Calculated icosahedral order in undercooled Cu, not the later Fe work.
+- [ ] [Mendelev (2008)](https://doi.org/10.1080/14786430802206482) — [Xu (2017)](../Xu2017-Fe.md) [16]. Al and Cu potential benchmark; resolve why cited for Fe and identify actual Fe EAM. See [Al](Al.md), [Fe](Fe.md).

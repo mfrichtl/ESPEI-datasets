@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "bibtex": "Xu2017Glass20",
+  "components": [
+    "V"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_V": [
+      1.0
+    ]
+  },
+  "output": "QUENCH_RATE_RANGE",
+  "values": [
+    [
+      [
+        13
+      ],
+      [
+        14
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.commatsci.2016.11.025",
+    "snapshot_sha256": "7611109802ce4f3d1f26ae672fa819d36c32876081d3a1cadd6dab3017fa5f97",
+    "locator": "p. 102 (PDF 5), section4-Zhong-V",
+    "state": "Shared method range quoted for Zhong [29] Ta and V vitrification; not separate element-specific critical rates or Fe data.",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P=101325 and T=0 where present are placeholders. LIQUID indexes quench histories including mixed and frozen endpoints; no equilibrium assignment.",
+    "axis_values": [
+      "lower",
+      "upper"
+    ],
+    "units": "log10(rate in K/s)",
+    "audit": "source-data/Xu2017-Fe.md",
+    "raw": "source-data/Xu2017-Fe.csv",
+    "parent": "Zhong2014Mo26"
+  }
+}

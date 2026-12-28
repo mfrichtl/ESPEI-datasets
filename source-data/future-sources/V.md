@@ -62,3 +62,5 @@
 - [ ] [Craievich (1994)](https://doi.org/10.1103/PhysRevLett.72.3076) — [Chang et al. (1995)](../Chang1995.md) [1], check Bain calculations, magnetic order and fixed volumes before comparison.
 
 - [ ] [Bose et al. (1993)](https://doi.org/10.1103/PhysRevB.48.4265) — [Sabiryanov et al. (1995)](../Sabiryanov1995-Fe-Co.md) [25]. Check liquid resistivity calculations, structural scaling and relation to solid-glass models. See [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md), [Cr](Cr.md).
+
+- [ ] [Zhong (2014)](https://doi.org/10.1038/nature13617) — [Xu (2017)](../Xu2017-Fe.md) [29]. Primary ultrafast quench; separate elements, rates, dimensions and structure from shared Xu range. See [Ta](Ta.md).

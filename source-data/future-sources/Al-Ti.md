@@ -11,3 +11,5 @@
 ## COST 507
 
 - [ ] [Volume 2 (1998)](../COST507-1998.md), p. [89](https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=105) — Check printed models, references and inherited terms before comparison; no independent observations implied.
+
+- [ ] [Li (2016)](https://doi.org/10.1039/C6RA08810D) — [Xu (2017)](../Xu2017-Fe.md) [8]. MD rapid cooling and competing γ/α₂ products; recover full curves and composition.

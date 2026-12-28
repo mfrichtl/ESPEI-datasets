@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "bibtex": "Xu2017Glass20",
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      0,
+      0
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "output": "NUCLEATION_PREFACTOR",
+  "values": [
+    [
+      [
+        41
+      ],
+      [
+        1
+      ]
+    ]
+  ],
+  "source": {
+    "doi": "10.1016/j.commatsci.2016.11.025",
+    "snapshot_sha256": "7611109802ce4f3d1f26ae672fa819d36c32876081d3a1cadd6dab3017fa5f97",
+    "locator": "p. 101 (PDF 4), section4",
+    "state": "Homogeneous CNT assumption [25].",
+    "temperature_K": null,
+    "pressure_Pa": null,
+    "indexing": "P=101325 and T=0 where present are placeholders. LIQUID indexes quench histories including mixed and frozen endpoints; no equilibrium assignment.",
+    "axis_values": [
+      "central",
+      "plus/minus decades"
+    ],
+    "units": "log10(A in m^-3 s^-1)",
+    "audit": "source-data/Xu2017-Fe.md",
+    "raw": "source-data/Xu2017-Fe.csv"
+  }
+}
