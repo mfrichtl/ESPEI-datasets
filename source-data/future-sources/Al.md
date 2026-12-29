@@ -1,5 +1,7 @@
 # Al — source checklist
 
+- [ ] [Bourassa (1968)](https://doi.org/10.1103/PhysRev.165.853) — Getting [1], verify pressure dependence of resistance and thermopower, shared [Au](Au.md) experiment.
+
 - [x] [Sundman & Aldinger (1995)](../SundmanAldinger1995.md) — hypothetical spinel occupancy and unary dependencies only; no numerical data. Follow remaining reports via [Fe](Fe.md).
 
 - [x] [Mihalkovič & Widom (2012)](../MihalkovicWidom2012-Al-Fe.md) — Table I, held cF4 DFT reference zeros; no independent Al measurement.

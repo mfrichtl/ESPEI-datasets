@@ -1,0 +1,119 @@
+{
+  "disabled": true,
+  "components": [
+    "NI",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CURIE_SHIFT",
+  "units": "K",
+  "conditions": {
+    "P": [
+      2325000000.0,
+      2939000000.0,
+      3421000000.0,
+      3661999999.9999995,
+      3990999999.9999995,
+      4583000000.0,
+      5504000000.0
+    ],
+    "T": [
+      293.15
+    ]
+  },
+  "reference": "Leger1972",
+  "bibtex": "Leger1972",
+  "source": {
+    "doi": "10.1103/PhysRevB.6.4250",
+    "locator": "Fig. 5 p. 4255 (PDF 6)",
+    "audit": "source-data/Leger1972.md",
+    "reason": "Unsupported magnetic or instrument observable; held for comparison only. T=293.15 where present is an archive index, not a measured condition.",
+    "pixels": [
+      [
+        289,
+        1449
+      ],
+      [
+        317,
+        1432
+      ],
+      [
+        339,
+        1408
+      ],
+      [
+        350,
+        1404
+      ],
+      [
+        365,
+        1391
+      ],
+      [
+        392,
+        1371
+      ],
+      [
+        434,
+        1348
+      ]
+    ],
+    "dependency": "Uncorrected, graphical subset behind Table I."
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "NI"
+        ],
+        [
+          "VA"
+        ]
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        8.75
+      ]
+    ],
+    [
+      [
+        10.64
+      ]
+    ],
+    [
+      [
+        13.3
+      ]
+    ],
+    [
+      [
+        13.74
+      ]
+    ],
+    [
+      [
+        15.18
+      ]
+    ],
+    [
+      [
+        17.4
+      ]
+    ],
+    [
+      [
+        19.94
+      ]
+    ]
+  ]
+}

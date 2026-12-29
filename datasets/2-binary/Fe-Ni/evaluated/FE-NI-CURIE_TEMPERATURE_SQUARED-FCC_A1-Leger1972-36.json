@@ -1,0 +1,138 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CURIE_TEMPERATURE_SQUARED",
+  "units": "1e4 K^2",
+  "conditions": {
+    "P": [
+      1961000000.0,
+      2107000000.0,
+      2694000000.0,
+      3042000000.0,
+      3628000000.0,
+      3940000000.0,
+      4251000000.0,
+      4636000000.0,
+      5021000000.0,
+      5387000000.0
+    ],
+    "T": [
+      293.15
+    ],
+    "X_NI": [
+      0.3486198301809656
+    ]
+  },
+  "reference": "Leger1972",
+  "bibtex": "Leger1972",
+  "source": {
+    "doi": "10.1103/PhysRevB.6.4250",
+    "locator": "Fig. 11 p. 4259 (PDF 10)",
+    "audit": "source-data/Leger1972.md",
+    "reason": "Unsupported magnetic or instrument observable; held for comparison only. T=293.15 where present is an archive index, not a measured condition.",
+    "pixels": [
+      [
+        838,
+        1286
+      ],
+      [
+        846,
+        1289
+      ],
+      [
+        878,
+        1309
+      ],
+      [
+        897,
+        1320
+      ],
+      [
+        929,
+        1342
+      ],
+      [
+        946,
+        1354
+      ],
+      [
+        963,
+        1363
+      ],
+      [
+        984,
+        1377
+      ],
+      [
+        1005,
+        1390
+      ],
+      [
+        1025,
+        1400
+      ]
+    ],
+    "Ni_wt_pct": 36,
+    "dependency": "Replot of pressure series; correction status not explicit. Do not combine with initial slope.",
+    "extrapolated_P0_kbar": 72,
+    "theoretical_P0_kbar": 71
+  },
+  "values": [
+    [
+      [
+        17.6
+      ]
+    ],
+    [
+      [
+        17.32
+      ]
+    ],
+    [
+      [
+        15.45
+      ]
+    ],
+    [
+      [
+        14.42
+      ]
+    ],
+    [
+      [
+        12.36
+      ]
+    ],
+    [
+      [
+        11.24
+      ]
+    ],
+    [
+      [
+        10.39
+      ]
+    ],
+    [
+      [
+        9.08
+      ]
+    ],
+    [
+      [
+        7.87
+      ]
+    ],
+    [
+      [
+        6.93
+      ]
+    ]
+  ]
+}

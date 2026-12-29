@@ -1,0 +1,52 @@
+{
+  "disabled": true,
+  "components": [
+    "NI",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CURIE_PRESSURE_SLOPE",
+  "units": "K/kbar",
+  "conditions": {
+    "P": 8000000000.0,
+    "T": [
+      293.15
+    ]
+  },
+  "reference": "Leger1972",
+  "bibtex": "Leger1972",
+  "source": {
+    "doi": "10.1103/PhysRevB.6.4250",
+    "locator": "Tables I\u2013II, pp. 4256\u201357 (PDF 7\u20138), pure metal rows",
+    "audit": "source-data/Leger1972.md",
+    "reason": "Unsupported magnetic or instrument observable; held for comparison only. T=293.15 where present is an archive index, not a measured condition.",
+    "reported_plus_minus": 0.02,
+    "thermocouple": "uncorrected"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "NI"
+        ],
+        [
+          "VA"
+        ]
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        0.17
+      ]
+    ]
+  ]
+}

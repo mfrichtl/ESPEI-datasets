@@ -1,5 +1,7 @@
 # Pt — source checklist
 
+- [ ] [Bundy (1961)](https://doi.org/10.1063/1.1736029) — Getting [6], check single-wire pressure response vs [Pt–Rh](Pt-Rh.md).
+
 - [ ] [Kirby (1991)](https://doi.org/10.1007/BF00534223) — [Kozlovskii ref. 17](../Kozlovskii2019.md), platinum expansion reference. Check temperature scale and primary vs evaluated strain before using calibration data.
 
 - [ ] [Fukuyama et al. (2007)](https://doi.org/10.1088/0957-0233/18/7/036) — [Sugie](../Sugie2010-Fe.md) [2], separate solid Pt sphere observations from calibration properties.

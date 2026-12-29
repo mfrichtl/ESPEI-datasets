@@ -1,0 +1,86 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CURIE_TEMPERATURE_SQUARED",
+  "units": "1e4 K^2",
+  "conditions": {
+    "P": [
+      1154000000.0,
+      2565000000.0,
+      3847999999.9999995,
+      4911000000.0,
+      5259000000.0
+    ],
+    "T": [
+      293.15
+    ],
+    "X_NI": [
+      0.28965809849706636
+    ]
+  },
+  "reference": "Leger1972",
+  "bibtex": "Leger1972",
+  "source": {
+    "doi": "10.1103/PhysRevB.6.4250",
+    "locator": "Fig. 11 p. 4259 (PDF 10)",
+    "audit": "source-data/Leger1972.md",
+    "reason": "Unsupported magnetic or instrument observable; held for comparison only. T=293.15 where present is an archive index, not a measured condition.",
+    "pixels": [
+      [
+        794,
+        1377
+      ],
+      [
+        871,
+        1412
+      ],
+      [
+        941,
+        1438
+      ],
+      [
+        999,
+        1455
+      ],
+      [
+        1018,
+        1458
+      ]
+    ],
+    "Ni_wt_pct": 30,
+    "dependency": "Replot of pressure series; correction status not explicit. Do not combine with initial slope."
+  },
+  "values": [
+    [
+      [
+        9.08
+      ]
+    ],
+    [
+      [
+        5.81
+      ]
+    ],
+    [
+      [
+        3.37
+      ]
+    ],
+    [
+      [
+        1.78
+      ]
+    ],
+    [
+      [
+        1.5
+      ]
+    ]
+  ]
+}

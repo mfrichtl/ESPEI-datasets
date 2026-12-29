@@ -97,7 +97,10 @@
 - [ ] [Tucker et al. (2010)](https://doi.org/10.1016/j.jnucmat.2010.08.003) — Li [39], primary DFT FCC Ni vacancy comparator. Separate the unary reference from [Fe–Ni](Fe-Ni.md) and [Cr–Ni](Cr-Ni.md) transport.
 - [ ] [Nazarov–Hickel–Neugebauer (2012)](https://doi.org/10.1103/PhysRevB.85.144118) — Li [103], theoretical vacancy formation comparison. Check the exchange–correlation and surface-energy assumptions behind the Ni reference.
 - [ ] Bandyopadhyay–Gupta (1977), *Cryogenics* **17**, 345 — Li [95], secondary Ni lattice-parameter comparator. Trace 3.52 Å to the primary temperature and specimen.
-- [ ] [Leger–Loriers-Susse–Vodar (1972)](https://doi.org/10.1103/PhysRevB.6.4250) — Li [38], primary Ni Curie-point comparison. Separate 627 K and pressure dependence from the [BCC Fe](Fe.md#thermal-vacancies) series.
+- [x] [Leger (1972)](../Leger1972.md) — Li [38], held 627 K, slopes and Fig. 5 readings; separate [Fe](Fe.md#thermal-vacancies).
+- [ ] [Patrick (1954)](https://doi.org/10.1103/PhysRev.93.384) — Leger [4], check low-pressure calibration with [Fe](Fe.md) and [Co](Co.md).
+- [ ] [Okamoto (1967)](https://doi.org/10.1143/JPSJ.22.337) — Leger [6]; resolve [Cu–Ni](Cu-Ni.md) endpoint and pressure scale.
+- [ ] [Hodges (1966)](https://doi.org/10.1103/PhysRev.152.505) — Leger [24], electronic inputs to [Cu–Ni](Cu-Ni.md) model, not new Curie data.
 - [x] [Jackman–Schulte–Campbell (1978)](../Jackman1978-low-temperature-positron.md) — 15 Ni temperature points and 14 readable 103 K monitor pairs archived disabled. Window bounds and specimen overlap with the high-temperature Ag/Ni paper are unresolved.
 - [ ] Gray (ed., 1972), *American Institute of Physics Handbook*, 3rd ed. — [Jackman Fig. 3](../Jackman1978-low-temperature-positron.md#baseline-and-limits-of-transfer), secondary expansion source; identify the Ni primary measurements behind the 293 K normalization. Also Lu atmospheric ref. [11], Fig. 17: Source guide: check the tabulation, underlying sources, expansion basis and reference length.
 - [x] [Stott–West (1978)](../Stott1978-positron-temperature.md#implications-for-iron) — free-positron expansion and vibration model audited. It does not calculate Ni or predict its detector-specific \(S\) baseline.

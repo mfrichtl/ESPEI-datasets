@@ -1,0 +1,63 @@
+{
+  "disabled": true,
+  "components": [
+    "CO",
+    "NI"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "CURIE_TEMPERATURE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      293.15
+    ],
+    "X_NI": [
+      0.30085691228098815,
+      0.45100931454971244,
+      0.6009781309319749,
+      0.7507636979177579,
+      0.930264961660404
+    ]
+  },
+  "reference": "Leger1972",
+  "bibtex": "Leger1972",
+  "source": {
+    "doi": "10.1103/PhysRevB.6.4250",
+    "locator": "Table II p. 4257 (PDF 8), Co\u2013Ni in printed order",
+    "audit": "source-data/Leger1972.md",
+    "reason": "Unsupported magnetic or instrument observable; held for comparison only. T=293.15 where present is an archive index, not a measured condition.",
+    "Ni_wt_pct": [
+      30,
+      45,
+      60,
+      75,
+      93
+    ],
+    "atomic_masses": [
+      58.933194,
+      58.6934
+    ],
+    "thermocouple": "uncorrected initial slope at each listed Curie point",
+    "Tc_K": [
+      1219,
+      1125,
+      1022,
+      903,
+      723
+    ]
+  },
+  "values": [
+    [
+      [
+        1219,
+        1125,
+        1022,
+        903,
+        723
+      ]
+    ]
+  ]
+}

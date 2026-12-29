@@ -1,0 +1,64 @@
+{
+  "disabled": true,
+  "components": [
+    "PT",
+    "RH"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "THERMOCOUPLE_CORRECTION_A1",
+  "units": "uV/(K kbar)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      293.15
+    ],
+    "X_RH": [
+      0.17399053422783753
+    ]
+  },
+  "reference": "Getting1970",
+  "bibtex": "Getting1970",
+  "source": {
+    "doi": "10.1063/1.1658495",
+    "locator": "Table II p. 4561 (PDF 11), correction column; uncertainty p. 4560",
+    "audit": "source-data/Leger1972.md",
+    "reason": "Unsupported magnetic or instrument observable; held for comparison only. T=293.15 where present is an archive index, not a measured condition.",
+    "scope": "Pt vs Pt-10%Rh. Nominal 10 wt% convention (mass basis assumed); FCC indexes alloy wire only. P nominal index.",
+    "sensor": "Pt\u2013Pt10Rh",
+    "coefficients": [
+      0.010853,
+      -3.6139e-05,
+      -6.0326e-06,
+      -1.2425e-08,
+      1.0359e-08,
+      1.2864e-09
+    ],
+    "terms": [
+      "tP",
+      "tP^2",
+      "t^2P",
+      "tP^3",
+      "t^2P^2",
+      "t^3P"
+    ],
+    "basis": "uV; t = temperature in degC minus 20; P in kbar; subtract seal from junction and add to indicated emf.",
+    "fit_sd_uV": 1.7,
+    "uncertainty_fraction_and_uV": [
+      0.1,
+      10
+    ],
+    "experimental_max_kbar_degC": [
+      35,
+      1000
+    ]
+  },
+  "values": [
+    [
+      [
+        0.010853
+      ]
+    ]
+  ]
+}

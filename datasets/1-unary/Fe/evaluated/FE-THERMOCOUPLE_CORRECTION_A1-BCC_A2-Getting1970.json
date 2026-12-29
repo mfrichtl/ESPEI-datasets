@@ -1,0 +1,79 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "THERMOCOUPLE_CORRECTION_A1",
+  "units": "uV/(K kbar)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      293.15
+    ]
+  },
+  "reference": "Getting1970",
+  "bibtex": "Getting1970",
+  "source": {
+    "doi": "10.1063/1.1658495",
+    "locator": "Table II p. 4561 (PDF 11), correction column; uncertainty p. 4560",
+    "audit": "source-data/Leger1972.md",
+    "reason": "Unsupported magnetic or instrument observable; held for comparison only. T=293.15 where present is an archive index, not a measured condition.",
+    "scope": "Apparatus coefficients only. P nominal index. Phase labels intended Fe application, not wire composition.",
+    "sensor": "Chromel\u2013Alumel",
+    "coefficients": [
+      0.023824,
+      -0.00057939,
+      -2.6052e-05,
+      2.1401e-06,
+      5.3471e-07,
+      -1.4527e-08
+    ],
+    "terms": [
+      "tP",
+      "tP^2",
+      "t^2P",
+      "tP^3",
+      "t^2P^2",
+      "t^3P"
+    ],
+    "basis": "uV; t = temperature in degC minus 20; P in kbar; subtract seal from junction and add to indicated emf.",
+    "fit_sd_uV": 6.9,
+    "uncertainty_fraction_and_uV": [
+      0.2,
+      20
+    ],
+    "experimental_max_kbar_degC": [
+      35,
+      1000
+    ],
+    "seebeck_uV_K": 41
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "FE"
+        ],
+        [
+          "VA"
+        ]
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        0.023824
+      ]
+    ]
+  ]
+}

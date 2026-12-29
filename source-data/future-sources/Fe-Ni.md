@@ -1,5 +1,8 @@
 # Fe–Ni — source checklist
 
+- [x] [Leger (1972)](../Leger1972.md) — held Table II and Fig. 11; Figs. 6–7 are summaries, no individual run labels.
+- [ ] Weiss (1963), Proc. Phys. Soc. 82, 281 — Leger [30], check two-level γ-Fe assumptions and subtraction against alloy measurements.
+
 - [ ] [Watanabe, Adachi & Fukuyama (2016)](https://doi.org/10.1007/s10853-015-9644-2) — [Abdullaev ref. 10](../Abdullaev2020.md), liquid densities and correlations. Verify endpoints, 99.5% Fe assignment and levitation corrections.
 
 - [ ] [Seyhan & Egry (1999)](https://doi.org/10.1023/A:1022638400507) — [Wille](../Wille2002-Fe.md) [2], verify binary compositions vs separate oxygen tests on [Fe](Fe.md) and [Ni](Ni.md).

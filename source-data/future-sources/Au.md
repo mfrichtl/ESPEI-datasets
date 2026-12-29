@@ -1,5 +1,7 @@
 # Au — source checklist
 
+- [ ] [Bourassa (1968)](https://doi.org/10.1103/PhysRev.165.853) — Getting [1], verify resistance and thermopower, shared [Al](Al.md) pressure scale.
+
 - [ ] 1994 microgravity oscillating drops — [Assael](../Assael2006.md), p. 294. Identify primary Au experiment and turbulence bias before using apparent viscosity.
 
 - [ ] [Kaschnitz et al. 1993](https://doi.org/10.1007/BF00507812) — [Beutl](../Beutl1994-Fe.md) [9], primary liquid Au pulse data; check common camera and pyrometry.

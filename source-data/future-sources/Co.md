@@ -1,5 +1,8 @@
 # Co — source checklist
 
+- [x] [Leger (1972)](../Leger1972.md) — held FCC high-temperature Curie point and slopes, Table I.
+- [ ] [Patrick (1954)](https://doi.org/10.1103/PhysRev.93.384) — Leger [4], check precision and pressure coverage alongside [Ni](Ni.md).
+
 - [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 4 and shared solid/liquid Table 2 estimates.
 
 - [ ] [Kaschnitz et al. (1997)](https://doi.org/10.1068/htec57) — [Wille](../Wille2002-Fe.md) [15], melting radiance; check pulse calibration vs [Fe](Fe.md).
