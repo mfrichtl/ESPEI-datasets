@@ -1,0 +1,68 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "ALPHA_VOLUMETRIC",
+  "units": "1/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1811.0,
+      1900.0,
+      2000.0,
+      2090.0
+    ]
+  },
+  "values": [
+    [
+      [
+        8.66e-05
+      ],
+      [
+        8.73e-05
+      ],
+      [
+        8.8e-05
+      ],
+      [
+        8.87e-05
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Table 3 melt",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Smoothed values; same-ingot [19] and room anchor for alpha, Eq. 4 for other phases. Not additional observations.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 5,
+    "pdf_page": 6,
+    "locator": "Table 3",
+    "source_branch": "melt",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "1/K",
+    "relative_error_percent": [
+      2.5,
+      2.5,
+      2.5,
+      2.5
+    ],
+    "transcription": "source-data/Abdullaev2020-table3.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  }
+}

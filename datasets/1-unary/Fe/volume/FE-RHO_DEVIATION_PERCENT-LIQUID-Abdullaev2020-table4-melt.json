@@ -1,0 +1,191 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "RHO_DEVIATION_PERCENT",
+  "units": "%",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0,
+      1811.0
+    ]
+  },
+  "values": [
+    [
+      [
+        -0.43
+      ],
+      [
+        0.06
+      ],
+      [
+        -0.38
+      ],
+      [
+        -0.36
+      ],
+      [
+        -0.45
+      ],
+      [
+        -0.75
+      ],
+      [
+        -0.38
+      ],
+      [
+        -0.12
+      ],
+      [
+        -0.08
+      ],
+      [
+        -1.1
+      ],
+      [
+        0.16
+      ],
+      [
+        -1.25
+      ],
+      [
+        -0.61
+      ],
+      [
+        -0.74
+      ],
+      [
+        -0.25
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Table 4 melt",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Secondary deviations from Eq. 4 at melting, not original measurements. Some source ranges exclude melting.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 5,
+    "pdf_page": 6,
+    "locator": "Table 4",
+    "source_branch": "melt",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "%",
+    "references": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "methods": [
+      "MBP",
+      "MBP",
+      "EML",
+      "P",
+      "R",
+      "A",
+      "EML",
+      "SD",
+      "GM",
+      "EML",
+      "GM",
+      "GM",
+      "A",
+      "GM",
+      "GM"
+    ],
+    "Tmin_K": [
+      1849.0,
+      1810.0,
+      1766.0,
+      1817.0,
+      1809.0,
+      1800.0,
+      1753.0,
+      1811.0,
+      1543.0,
+      1558.0,
+      1812.0,
+      1809.0,
+      1773.0,
+      1830.0,
+      1810.0
+    ],
+    "Tmax_K": [
+      2000.0,
+      1895.0,
+      1855.0,
+      1878.0,
+      2480.0,
+      2500.0,
+      1937.0,
+      2123.0,
+      2050.0,
+      1808.0,
+      1993.0,
+      1953.0,
+      1973.0,
+      2306.0,
+      1923.0
+    ],
+    "purity_wt_percent": [
+      99.95,
+      99.98,
+      null,
+      99.99,
+      null,
+      99.9,
+      99.5,
+      99.98,
+      99.99,
+      null,
+      99.98,
+      99.98,
+      99.96,
+      99.95,
+      null
+    ],
+    "transcription": "source-data/Abdullaev2020-table4.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  }
+}

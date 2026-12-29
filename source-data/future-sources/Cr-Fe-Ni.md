@@ -1,5 +1,7 @@
 # Cr–Fe–Ni — source checklist
 
+- [ ] [Kobatake & Brillo (2013)](https://doi.org/10.1007/s10853-013-7487-2) — [Abdullaev ref. 13](../Abdullaev2020.md), liquid density and viscosity. Verify pure Fe provenance and undercooling; cited range ends below 1811 K.
+
 - [ ] [Fukuyama et al. (2009)](https://doi.org/10.2355/isijinternational.49.1436) — [Sugie](../Sugie2010-Fe.md) [7], verify actual stainless composition, modulation measurements and comparison standards before mapping.
 
 - [ ] [Jeon–Sansoucie–Matson (2019)](https://doi.org/10.1016/j.jct.2019.06.001) — [Kawamoto et al.](../Kawamoto2024-levitation-fusion.md) [32], primary hypercooling, fusion and liquid Cp lead. Verify alloy compositions, relative temperature calibration, separate thermal traces, and whether the method paper includes unary controls.

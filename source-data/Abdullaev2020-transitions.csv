@@ -1,0 +1,4 @@
+low,high,T_K,density_drop_pct,error_pct_points,beta_low_1e5,error_low_1e5,beta_high_1e5,error_high_1e5
+alpha,gamma,1181.4,-1.39,0.20,,,6.77,0.34
+gamma,delta,1668.3,0.40,0.15,7.01,0.35,6.80,1.12
+delta,melt,1811.0,3.39,0.12,6.87,1.13,8.66,0.22

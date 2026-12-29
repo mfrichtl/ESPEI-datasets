@@ -1,0 +1,86 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "DENSITY",
+  "units": "kg/m^3",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1181.4,
+      1200.0,
+      1300.0,
+      1400.0,
+      1500.0,
+      1600.0,
+      1668.3
+    ]
+  },
+  "values": [
+    [
+      [
+        7669.0
+      ],
+      [
+        7660.0
+      ],
+      [
+        7608.0
+      ],
+      [
+        7556.0
+      ],
+      [
+        7504.0
+      ],
+      [
+        7452.0
+      ],
+      [
+        7416.0
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Table 3 gamma",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Smoothed values; same-ingot [19] and room anchor for alpha, Eq. 4 for other phases. Not additional observations.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 4,
+    "pdf_page": 5,
+    "locator": "Table 3",
+    "source_branch": "gamma",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "kg/m^3",
+    "relative_error_percent": [
+      0.21,
+      0.22,
+      0.25,
+      0.29,
+      0.33,
+      0.36,
+      0.39
+    ],
+    "transcription": "source-data/Abdullaev2020-table3.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

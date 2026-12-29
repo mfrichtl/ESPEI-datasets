@@ -1,5 +1,7 @@
 # Cu — source checklist
 
+- [ ] [Nasch & Steinemann (1995)](https://doi.org/10.1080/00319109508030263) — [Abdullaev ref. 15](../Abdullaev2020.md), primary molten Cu gamma density and expansion. Verify calibration vs Yavoyskiy and [Co–Cu–Fe](Co-Cu-Fe.md) endpoints.
+
 - [ ] Yavoyskiy et al., *Russ. Metall.* No. 4, 44–47 (1974) — [Drotning p. 3, ref. 5](../Drotning1979.md), possible primary gamma densities to 1900 K. Verify Cu vs [Fe](Fe.md) temperatures, phase and density anchor.
 
 - [ ] [Cho et al. (2014)](https://doi.org/10.1039/C4CE00798K) — [Jeon](../Jeon2016.md) [16], primary ESL density; verify Cu melt branch and imaging calibration, also [Ag](Ag.md).

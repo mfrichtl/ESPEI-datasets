@@ -1,5 +1,7 @@
 # Ni — source checklist
 
+- [ ] [Abdullaev et al. (2015)](https://doi.org/10.1007/s10765-015-1839-x) — [Fe study ref. 22](../Abdullaev2020.md), primary Ni density and expansion 150–2030 K. Recover gamma calibration and compare to [Nasch & Steinemann](https://doi.org/10.1080/00319109508030263) [15] after checking anchors.
+
 - [x] [Sundman & Aldinger (1995)](../SundmanAldinger1995.md) — metastable BCC Ni example only; no numerical data. Follow remaining reports via [Fe](Fe.md).
 
 - [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 4 continuous across melting; no inferred Curie moment.

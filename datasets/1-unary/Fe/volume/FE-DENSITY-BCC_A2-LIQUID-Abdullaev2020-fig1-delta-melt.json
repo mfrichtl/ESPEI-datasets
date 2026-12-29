@@ -1,0 +1,99 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "BCC_A2",
+    "LIQUID"
+  ],
+  "output": "DENSITY",
+  "units": "kg/m^3",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1787,
+      1790,
+      1803,
+      1805,
+      1807,
+      1807,
+      1809,
+      1809,
+      1810,
+      1810,
+      1810,
+      1811,
+      1811,
+      1813,
+      1816
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7075
+      ],
+      [
+        7061
+      ],
+      [
+        7091
+      ],
+      [
+        7054
+      ],
+      [
+        7080
+      ],
+      [
+        7297
+      ],
+      [
+        7180
+      ],
+      [
+        7281
+      ],
+      [
+        7206
+      ],
+      [
+        7233
+      ],
+      [
+        7259
+      ],
+      [
+        7112
+      ],
+      [
+        7193
+      ],
+      [
+        7157
+      ],
+      [
+        7128
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Fig. 1 delta-melt",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Unresolved transition region or branch. Phase pair marks context, not equilibrium or identified fractions.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 3,
+    "pdf_page": 4,
+    "locator": "Fig. 1",
+    "source_branch": "delta-melt",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "kg/m^3",
+    "transcription": "source-data/Abdullaev2020-fig1.csv"
+  }
+}

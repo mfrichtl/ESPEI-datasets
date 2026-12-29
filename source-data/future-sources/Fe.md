@@ -160,7 +160,7 @@
 - [ ] [Kaschnitz et al. (1997)](https://doi.org/10.1068/htec57) — Wille [15], pulse melting radiance vs wavelength, also [Co](Co.md).
 - [ ] Kirshenbaum & Cahill, Trans. ASM 56 (1963), 281 — Wille [25], verify bibliographic mismatch and reuse of 1962 density data.
 - [ ] [Cummings & Blackburn (1991)](https://doi.org/10.1017/S0022112091001817) — Wille [27], theory; check applicability of magnetic splitting correction to gas jets.
-- [ ] Nasch & Steinemann (1995), Phys. Chem. Liq. 29, 43 — Assael Table 2 excluded attenuation series; check coefficient and [Al](Al.md).
+- [ ] [Nasch & Steinemann (1995)](https://doi.org/10.1080/00319109508030263), Phys. Chem. Liq. 29, 43 — Assael Table 2 excluded attenuation series; check coefficient, [Abdullaev Table 4](../Abdullaev2020.md) year mismatch and [Al](Al.md).
 - [ ] Adachi et al. (1971), ICSTIS 11, 395 — Assael Tables 2/5, check sinker, surface tension and duplicate citation.
 - [ ] [Watanabe (1971)](https://doi.org/10.2320/matertrans1960.12.17) — Assael Table 2 secondary bubble-pressure series; check scatter, Saitō [9] overlap and [Co–Fe](Co-Fe.md) viscosity.
 - [ ] Sato (2002), 16th European Conf. Thermophys. Prop. — Assael Table 5 Fe viscosity; resolve 2003 figure attribution and measured density.
@@ -434,7 +434,11 @@
 ## Liquid density
 
 - [ ] V. I. Yavoyskiy et al., *Russ. Metall.* No. 4, 44–47 (1974) — [Drotning p. 3, ref. 5](../Drotning1979.md), possible primary Fe and [Cu](Cu.md) gamma densities to 1900 K. Verify phase ranges, absolute vs relative calibration and original tables. The 1979 report has no Fe data; Drotning 1981 remains missing.
-- [ ] [Abdullaev et al. (2020)](https://doi.org/10.1088/1742-6596/1675/1/012087) — separate new gamma measurements from combined solid/liquid density and expansion curves; check transition volumes and Table 4 [17] against Drotning 1981.
+- [x] [Abdullaev et al. (2020)](../Abdullaev2020.md) — room and single-branch Fig. 1 VM enabled. Transition regions, density jumps, VTEC, smoothed and comparative results archived disabled. Seek original cycle points; Table 4 [9] disagrees with Kirshenbaum's printed slope.
+- [ ] [Kozlovskii & Stankus (2019)](https://doi.org/10.1088/1742-6596/1382/1/012181) — [19], same-ingot α dilatometry 130–1180 K. Recover primary strain, Curie region and low-T calibration; verify extension to 1181.4 K. Do not pool with reconstructed Table 3.
+- [ ] [BeO expansion](Be-O.md) [23] — verify cell correction, especially 1823–2090 K. Check Stankus & Khairulin (1992), High Temp. 30, 386 and [Ni method](Ni.md) [22] for uncertainty correlations. Trace Stankus (1991) preprint 247–91 fusion review to primaries.
+- [ ] [Table 4](../Abdullaev2020.md) [6,10,13]: verify pure liquid endpoints in [Co–Cu–Fe](Co-Cu-Fe.md), [Fe–Ni](Fe-Ni.md), [Cr–Fe–Ni](Cr-Fe-Ni.md). Check undercooling, slope extrapolation and overlap with Assael. [24] [Fe–Si](Fe-Si.md): verify pure lattice reference.
+- [ ] Popel, Shergin & Tsarevskii (1969), Russ. J. Phys. Chem. 43, 1325 and Karmalin et al. (1972), Indust. Lab. 39, 739 — [Table 4](../Abdullaev2020.md) [11,18], recover sessile drop and gamma densities; verify years and calibration. Check Yavoyskii [14] range 1812–1993 K against Drotning's 1900 K summary.
 
 - [ ] [Ogino–Nishiwaki–Hosotani (1984), pure Fe](https://doi.org/10.2320/jinstmet1952.48.10_996) — [Fe–C paper](../Ogino1984-liquid-density.md) [1]. Primary manometer and separate dilatometry measurements. The Fe–C Table 2 Eq. (2) reprint is archived disabled; recover the primary run markers, gas assignments and dilatometric reference separately.
 - [ ] Olsson (1981), *Scand. J. Metall.* **10**, 263–271 — Ogino [4] and Lacaze [7], potential primary bubble-pressure Fe controls. Recover the original Fe run conditions and check reuse for [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes), [Fe–Si](Fe-Si.md) and [Fe–Mo](Fe-Mo.md).

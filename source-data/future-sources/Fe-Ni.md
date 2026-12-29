@@ -1,5 +1,7 @@
 # Fe–Ni — source checklist
 
+- [ ] [Watanabe, Adachi & Fukuyama (2016)](https://doi.org/10.1007/s10853-015-9644-2) — [Abdullaev ref. 10](../Abdullaev2020.md), liquid densities and correlations. Verify endpoints, 99.5% Fe assignment and levitation corrections.
+
 - [ ] [Seyhan & Egry (1999)](https://doi.org/10.1023/A:1022638400507) — [Wille](../Wille2002-Fe.md) [2], verify binary compositions vs separate oxygen tests on [Fe](Fe.md) and [Ni](Ni.md).
 - [ ] [Lee et al. (1993)](https://doi.org/10.1002/srin.199301007) — Wille [5], primary oscillating-drop series; identify unary reuse.
 

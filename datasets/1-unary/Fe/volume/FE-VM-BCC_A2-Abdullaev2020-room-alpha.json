@@ -1,0 +1,59 @@
+{
+  "disabled": false,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "units": "m^3/mol Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      293.15
+    ]
+  },
+  "values": [
+    [
+      [
+        7.094401463470407e-06
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Section 3, first paragraph alpha",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Archimedean, deaerated distilled water, same ingot as gamma and [19]. One shared calibration group; use only in explicit unary volume workflow.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 2,
+    "pdf_page": 3,
+    "locator": "Section 3, first paragraph",
+    "source_branch": "alpha",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "m^3/mol Fe",
+    "density_kg_m3": [
+      7871.7
+    ],
+    "conversion": "0.055845 kg/mol Fe divided by density in kg/m^3",
+    "error_kg_m3": [
+      3.9
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

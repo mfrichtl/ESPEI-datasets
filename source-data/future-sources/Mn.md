@@ -1,5 +1,7 @@
 # Mn — source checklist
 
+- [ ] [Nasch & Steinemann (1995)](https://doi.org/10.1080/00319109508030263) — [Abdullaev ref. 15](../Abdullaev2020.md), primary molten Mn density and expansion. Verify attenuation calibration, volatility and temperature range.
+
 - [x] [Saitō et al. (1969)](../Saito1969.md) — Fig. 3 liquid Mn levitation VM enabled; separate nitrogen evaporation tests archived.
 - [ ] Honig, RCA Rev., June 1957, 198 — Saitō Table 7 [26], verify Mn pressures vs Table 5 and [Fe](Fe.md).
 

@@ -1,5 +1,7 @@
 # Sn — source checklist
 
+- [ ] [Nasch & Steinemann (1995)](https://doi.org/10.1080/00319109508030263) — [Abdullaev ref. 15](../Abdullaev2020.md), primary molten Sn density and expansion. Check common anchors before comparing Drotning.
+
 - [x] [Urbain & Übelacker (1967)](../Urbain1967.md) — disabled comparisons: Fig. 9 branches and electronic comparison.
 
 - [x] [Awbery–Griffiths (1925/1926)](../AwberyGriffiths-drop-calorimetry.md) — four white-Sn and four liquid drops relative to white Sn at 18 °C, including the 148 °C repeat. Derived fusion and interval means disabled. See [Al](Al.md) for companion metals.

@@ -1,0 +1,47 @@
+{
+  "disabled": true,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "FCC_A1",
+    "BCC_A2"
+  ],
+  "output": "DENSITY",
+  "units": "kg/m^3",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1666,
+      1675
+    ],
+    "X_FE": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        7385
+      ],
+      [
+        7426
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Fig. 1 gamma-delta",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Unresolved transition region or branch. Phase pair marks context, not equilibrium or identified fractions.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 3,
+    "pdf_page": 4,
+    "locator": "Fig. 1",
+    "source_branch": "gamma-delta",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "kg/m^3",
+    "transcription": "source-data/Abdullaev2020-fig1.csv"
+  }
+}

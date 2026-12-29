@@ -1,0 +1,102 @@
+{
+  "disabled": false,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "VM",
+  "units": "m^3/mol Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1017,
+      1034,
+      1053,
+      1068,
+      1087,
+      1104,
+      1121,
+      1136,
+      1153,
+      1171
+    ]
+  },
+  "values": [
+    [
+      [
+        7.3066858563391336e-06
+      ],
+      [
+        7.318175861617088e-06
+      ],
+      [
+        7.316258351893095e-06
+      ],
+      [
+        7.3306642163297454e-06
+      ],
+      [
+        7.325855962219598e-06
+      ],
+      [
+        7.3441609679116255e-06
+      ],
+      [
+        7.356738242655776e-06
+      ],
+      [
+        7.3548004741209005e-06
+      ],
+      [
+        7.367414248021108e-06
+      ],
+      [
+        7.3751980982567355e-06
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Fig. 1 alpha",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Digitized gamma density, relative to calibrated anchors. Heating/cooling unresolved; see audit for overprinting. One shared calibration group; use only in explicit unary volume workflow.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 3,
+    "pdf_page": 4,
+    "locator": "Fig. 1",
+    "source_branch": "alpha",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "m^3/mol Fe",
+    "density_kg_m3": [
+      7643,
+      7631,
+      7633,
+      7618,
+      7623,
+      7604,
+      7591,
+      7593,
+      7580,
+      7572
+    ],
+    "conversion": "0.055845 kg/mol Fe divided by density in kg/m^3",
+    "transcription": "source-data/Abdullaev2020-fig1.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 # Fe–Si — source checklist
 
+- [ ] [Polcarová et al. (1988)](https://doi.org/10.1002/pssa.2211060103) — [Abdullaev ref. 24](../Abdullaev2020.md), single-crystal lattice parameters. Verify Si assays and whether room-temperature pure Fe is measured or extrapolated.
+
 - [ ] Königer & Nagel, Giesserei 13, 57 (1961) as printed — [Saitō](../Saito1969.md) [3], resolve citation and buoyancy data.
 - [ ] Dzhemilev et al., Fiz. Metal. Metalloved. 18, 83 (1964) — Saitō [13], sessile drops; check [Fe–Mn](Fe-Mn.md).
 - [ ] [Benedicks et al. (1930)](https://doi.org/10.1002/srin.193001110) — Saitō [15], manometer; check [Fe](Fe.md) endpoints.

@@ -1,0 +1,54 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "DENSITY_MODEL_INTERCEPT",
+  "units": "kg/m^3",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1181.4
+    ]
+  },
+  "values": [
+    [
+      [
+        7669.3
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Table 2 gamma",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Dependent Eq. 4 fit: rho=A-B*(T-T0); value=A, T indexes T0.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 4,
+    "pdf_page": 5,
+    "locator": "Table 2",
+    "source_branch": "gamma",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "kg/m^3",
+    "B_kg_m3_K": 0.5195,
+    "transcription": "source-data/Abdullaev2020-table2.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  }
+}

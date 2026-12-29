@@ -1,0 +1,174 @@
+{
+  "disabled": false,
+  "components": [
+    "FE"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "VM",
+  "units": "m^3/mol Fe",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1819,
+      1833,
+      1839,
+      1853,
+      1857,
+      1870,
+      1876,
+      1887,
+      1895,
+      1906,
+      1906,
+      1923,
+      1934,
+      1945,
+      1960,
+      1981,
+      1989,
+      2000,
+      2009,
+      2019,
+      2027,
+      2030,
+      2059,
+      2075,
+      2079
+    ]
+  },
+  "values": [
+    [
+      [
+        7.911177220569485e-06
+      ],
+      [
+        7.928023850085179e-06
+      ],
+      [
+        7.933655348771132e-06
+      ],
+      [
+        7.939294853568381e-06
+      ],
+      [
+        7.950597949886105e-06
+      ],
+      [
+        7.946072851451337e-06
+      ],
+      [
+        7.9607982893799e-06
+      ],
+      [
+        7.961933276304534e-06
+      ],
+      [
+        7.973300970873786e-06
+      ],
+      [
+        7.991556954779622e-06
+      ],
+      [
+        7.972162740899357e-06
+      ],
+      [
+        7.994989262705799e-06
+      ],
+      [
+        7.994989262705799e-06
+      ],
+      [
+        8.00759965586464e-06
+      ],
+      [
+        8.022554230713978e-06
+      ],
+      [
+        8.029475197699497e-06
+      ],
+      [
+        8.043353017427625e-06
+      ],
+      [
+        8.036408116275723e-06
+      ],
+      [
+        8.052631578947368e-06
+      ],
+      [
+        8.052631578947368e-06
+      ],
+      [
+        8.067754984108638e-06
+      ],
+      [
+        8.045670652643712e-06
+      ],
+      [
+        8.089960886571055e-06
+      ],
+      [
+        8.10522496371553e-06
+      ],
+      [
+        8.117005813953487e-06
+      ]
+    ]
+  ],
+  "reference": "Abdullaev, Khairulin and Stankus (2020), Fig. 1 melt",
+  "bibtex": "Abdullaev2020Fe",
+  "comments": "Digitized gamma density, relative to calibrated anchors. Heating/cooling unresolved; see audit for overprinting. One shared calibration group; use only in explicit unary volume workflow.",
+  "source": {
+    "doi": "10.1088/1742-6596/1675/1/012087",
+    "pdf_sha256": "4eda04e6ca2c731e693c8c213d901356d08c89492b3afd4309ef6e92dd7c2676",
+    "audit": "source-data/Abdullaev2020.md",
+    "page": 3,
+    "pdf_page": 4,
+    "locator": "Fig. 1",
+    "source_branch": "melt",
+    "pressure": "101325 Pa nominal indexing only; pure Ar in gamma experiments, pressure unspecified.",
+    "units": "m^3/mol Fe",
+    "density_kg_m3": [
+      7059,
+      7044,
+      7039,
+      7034,
+      7024,
+      7028,
+      7015,
+      7014,
+      7004,
+      6988,
+      7005,
+      6985,
+      6985,
+      6974,
+      6961,
+      6955,
+      6943,
+      6949,
+      6935,
+      6935,
+      6922,
+      6941,
+      6903,
+      6890,
+      6880
+    ],
+    "conversion": "0.055845 kg/mol Fe divided by density in kg/m^3",
+    "transcription": "source-data/Abdullaev2020-fig1.csv"
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "FE"
+      ]
+    ]
+  }
+}
