@@ -1,0 +1,199 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "LATTICE_PARAMETER",
+  "units": "angstrom",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      925.15,
+      932.75,
+      949.85,
+      961.25,
+      977.75,
+      990.95,
+      1008.05,
+      1020.75,
+      1024.55,
+      1038.45,
+      1047.35,
+      1066.35,
+      1075.85,
+      1083.45,
+      1095.45,
+      1104.25,
+      1115.65,
+      1131.55
+    ]
+  },
+  "values": [
+    [
+      [
+        2.89267
+      ],
+      [
+        2.89299
+      ],
+      [
+        2.89369
+      ],
+      [
+        2.89436
+      ],
+      [
+        2.89528
+      ],
+      [
+        2.89598
+      ],
+      [
+        2.89668
+      ],
+      [
+        2.89735
+      ],
+      [
+        2.89745
+      ],
+      [
+        2.89786
+      ],
+      [
+        2.89786
+      ],
+      [
+        2.8984
+      ],
+      [
+        2.89878
+      ],
+      [
+        2.89939
+      ],
+      [
+        2.89977
+      ],
+      [
+        2.90018
+      ],
+      [
+        2.90079
+      ],
+      [
+        2.90155
+      ]
+    ]
+  ],
+  "reference": "Ridley and Stuart (1968), p. 1293 (PDF 4), Fig. 2",
+  "bibtex": "RidleyStuart1968",
+  "source": {
+    "doi": "10.1088/0022-3727/1/10/308",
+    "pdf_sha256": "80796aa6078b68108537939bfd2f41c27796fab3e49fd921379c54cb6df3fe7e",
+    "audit": "source-data/Ridley1968.md",
+    "locator": "p. 1293 (PDF 4), Fig. 2",
+    "kind": "XRD, conventional cubic edge",
+    "pressure": "Nominal indexing only. Evacuated quartz, pressure not reported.",
+    "grade": "Johnson-Matthey (three specimens, individual IDs unresolved)",
+    "reproducibility_A": 0.0002,
+    "control_K": 2,
+    "pixels": [
+      [
+        430,
+        995
+      ],
+      [
+        442,
+        985
+      ],
+      [
+        469,
+        963
+      ],
+      [
+        487,
+        942
+      ],
+      [
+        513,
+        913
+      ],
+      [
+        534,
+        891
+      ],
+      [
+        561,
+        869
+      ],
+      [
+        581,
+        848
+      ],
+      [
+        587,
+        845
+      ],
+      [
+        609,
+        832
+      ],
+      [
+        623,
+        832
+      ],
+      [
+        653,
+        815
+      ],
+      [
+        668,
+        803
+      ],
+      [
+        680,
+        784
+      ],
+      [
+        699,
+        772
+      ],
+      [
+        713,
+        759
+      ],
+      [
+        731,
+        740
+      ],
+      [
+        756,
+        716
+      ]
+    ],
+    "marker": "dot"
+  },
+  "comments": "No direct lattice-spacing or magnetostriction likelihood. Derived curves and extrapolations share inputs; comparison only.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "FE"
+        ],
+        [
+          "VA"
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "SPONTANEOUS_VOLUME",
+  "units": "fraction",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      293.15
+    ]
+  },
+  "values": [
+    [
+      [
+        0.006
+      ]
+    ]
+  ],
+  "reference": "Ridley and Stuart (1968), p. 1294 (PDF 5), section 3",
+  "bibtex": "RidleyStuart1968",
+  "source": {
+    "doi": "10.1088/0022-3727/1/10/308",
+    "pdf_sha256": "80796aa6078b68108537939bfd2f41c27796fab3e49fd921379c54cb6df3fe7e",
+    "audit": "source-data/Ridley1968.md",
+    "locator": "p. 1294 (PDF 5), section 3",
+    "kind": "Weiss field ~1e7 Oe times field slope",
+    "pressure": "Nominal indexing only. Evacuated quartz, pressure not reported.",
+    "temperature_role": "Index of room field input only, not measured state",
+    "Kornetzki1934_high_field_slope_per_Oe": 6e-10
+  },
+  "comments": "No direct lattice-spacing or magnetostriction likelihood. Derived curves and extrapolations share inputs; comparison only.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "FE"
+        ],
+        [
+          "VA"
+        ]
+      ]
+    ]
+  }
+}
