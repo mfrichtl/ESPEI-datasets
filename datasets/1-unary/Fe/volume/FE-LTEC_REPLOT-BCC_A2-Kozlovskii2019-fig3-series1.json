@@ -1,0 +1,69 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "LTEC_REPLOT",
+  "units": "10^-6/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      100,
+      148,
+      199,
+      249,
+      300
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        4.58
+      ],
+      [
+        8.18
+      ],
+      [
+        10.4
+      ],
+      [
+        11.32
+      ],
+      [
+        11.7
+      ]
+    ]
+  ],
+  "reference": "Kozlovskii and Stankus (2019), Fig. 3 series1",
+  "bibtex": "Kozlovskii2019Fe",
+  "comments": "As plotted as Fe; attribution, normalization and phase unverified. BCC_A2 only indexes comparison; some points exceed alpha stability. Never use as primary Fe data.",
+  "source": {
+    "doi": "10.1088/1742-6596/1382/1/012181",
+    "pdf_sha256": "ae27faf44032d17ac7fad0391fbe76f1afbbb9bcff643e0949f7fa5149087fbd",
+    "page": 4,
+    "pdf_page": 5,
+    "locator": "Fig. 3 series1",
+    "audit": "source-data/Kozlovskii2019.md",
+    "pressure": "P nominal only. He for present dilatometry, no pressure given. Replot conditions unverified.",
+    "units": "10^-6/K",
+    "printed_reference": 6,
+    "transcription": "source-data/Kozlovskii2019-fig3.csv"
+  }
+}

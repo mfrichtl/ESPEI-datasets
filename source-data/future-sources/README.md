@@ -278,6 +278,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Cu–Y](Cu-Y.md)
 - [Cu–Zn](Cu-Zn.md)
 - [Cu–Zr](Cu-Zr.md)
+- [Dy (unary dysprosium)](Dy.md)
 - [Dy–Fe](Dy-Fe.md)
 - [Eu–S–Sr](Eu-S-Sr.md)
 - [F (unary fluorine)](F.md)

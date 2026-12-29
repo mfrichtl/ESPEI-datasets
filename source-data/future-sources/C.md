@@ -1,5 +1,7 @@
 # C — source checklist
 
+- [ ] [Akoshima et al. (2013)](https://doi.org/10.1007/s10765-012-1209-x) — [Kozlovskii ref. 2](../Kozlovskii2019.md), laser-flash diffusivity intercomparison. Check isotropic graphite grade, porosity and shared calibrations.
+
 - [ ] [Savvatimskii & Onufriev](https://doi.org/10.1134/S1063778816140131) — [Fe](Fe.md) Savvatimskiy [10], liquid carbon method and pressure; check 2015 Russian edition.
 - [ ] [Onufriev 2018](https://doi.org/10.3103/S1062873818040147) — [Fe](Fe.md) Savvatimskiy [11], pulse pyrometry; check shared [10] traces.
 

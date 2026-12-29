@@ -1,0 +1,5 @@
+side,abs_tau_condition,A_printed,exponent
+below,<0.00025,3.13,0.70
+below,>0.00025,10.36,1.58
+above,<0.001,8.33,1.21
+above,>0.001,0.78,0.19

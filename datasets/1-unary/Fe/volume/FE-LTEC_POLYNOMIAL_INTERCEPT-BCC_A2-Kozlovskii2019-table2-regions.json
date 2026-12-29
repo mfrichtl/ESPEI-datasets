@@ -1,0 +1,173 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "LTEC_POLYNOMIAL_INTERCEPT",
+  "units": "10^-6/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      130.0,
+      286.0,
+      580.0,
+      776.0,
+      1004.0,
+      1042.44,
+      1042.7,
+      1043.36,
+      1052.0
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        -11.8803
+      ],
+      [
+        6.5156
+      ],
+      [
+        10.5544
+      ],
+      [
+        89.046
+      ],
+      [
+        4.43
+      ],
+      [
+        4.43
+      ],
+      [
+        4.43
+      ],
+      [
+        4.43
+      ],
+      [
+        -24.3263
+      ]
+    ]
+  ],
+  "reference": "Kozlovskii and Stankus (2019), Table 2 regions",
+  "bibtex": "Kozlovskii2019Fe",
+  "comments": "Dependent fits. T indexes lower boundary, value is c0. Sum c_i*T^i plus amplitude*abs(T/1042.7-1)^exponent if present. Table 2 Kelvin convention; inconsistent with Table 3.",
+  "source": {
+    "doi": "10.1088/1742-6596/1382/1/012181",
+    "pdf_sha256": "ae27faf44032d17ac7fad0391fbe76f1afbbb9bcff643e0949f7fa5149087fbd",
+    "page": 4,
+    "pdf_page": 5,
+    "locator": "Table 2 regions",
+    "audit": "source-data/Kozlovskii2019.md",
+    "pressure": "P nominal only. He for present dilatometry, no pressure given. Replot conditions unverified.",
+    "units": "10^-6/K",
+    "high_K": [
+      286.0,
+      580.0,
+      776.0,
+      1004.0,
+      1042.44,
+      1042.7,
+      1043.36,
+      1052.0,
+      1180.0
+    ],
+    "coefficients_ascending_K": [
+      [
+        -11.8803,
+        0.231631,
+        -0.00082149,
+        1.0436e-06
+      ],
+      [
+        6.5156,
+        0.020604,
+        -1.007e-05,
+        0.0
+      ],
+      [
+        10.5544,
+        0.007801,
+        0.0,
+        0.0
+      ],
+      [
+        89.046,
+        -0.29067,
+        0.0003827,
+        -1.655e-07
+      ],
+      [
+        4.43,
+        0.00867853,
+        0.0,
+        0.0
+      ],
+      [
+        4.43,
+        0.00867853,
+        0.0,
+        0.0
+      ],
+      [
+        4.43,
+        0.00867853,
+        0.0,
+        0.0
+      ],
+      [
+        4.43,
+        0.00867853,
+        0.0,
+        0.0
+      ],
+      [
+        -24.3263,
+        0.062408,
+        -2.4184e-05,
+        0.0
+      ]
+    ],
+    "amplitude": [
+      null,
+      null,
+      null,
+      null,
+      22.874,
+      31571.181,
+      4146.418,
+      2.181,
+      null
+    ],
+    "exponent": [
+      null,
+      null,
+      null,
+      null,
+      0.7,
+      1.58,
+      1.21,
+      0.19,
+      null
+    ],
+    "transcription": "source-data/Kozlovskii2019-table2.csv"
+  }
+}

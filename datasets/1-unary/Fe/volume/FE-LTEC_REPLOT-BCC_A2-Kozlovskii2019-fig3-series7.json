@@ -1,0 +1,125 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "LTEC_REPLOT",
+  "units": "10^-6/K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      201,
+      291,
+      375,
+      424,
+      473,
+      521,
+      578,
+      629,
+      674,
+      726,
+      771,
+      801,
+      824,
+      875,
+      926,
+      976,
+      1006,
+      1028,
+      1070
+    ]
+  },
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        "FE",
+        "VA"
+      ]
+    ]
+  },
+  "values": [
+    [
+      [
+        10.23
+      ],
+      [
+        11.72
+      ],
+      [
+        12.58
+      ],
+      [
+        13.19
+      ],
+      [
+        13.96
+      ],
+      [
+        14.4
+      ],
+      [
+        14.88
+      ],
+      [
+        15.47
+      ],
+      [
+        16.07
+      ],
+      [
+        16.62
+      ],
+      [
+        16.99
+      ],
+      [
+        16.79
+      ],
+      [
+        16.37
+      ],
+      [
+        16.51
+      ],
+      [
+        16.4
+      ],
+      [
+        16.16
+      ],
+      [
+        14.97
+      ],
+      [
+        12.49
+      ],
+      [
+        12.49
+      ]
+    ]
+  ],
+  "reference": "Kozlovskii and Stankus (2019), Fig. 3 series7",
+  "bibtex": "Kozlovskii2019Fe",
+  "comments": "As plotted as Fe; attribution, normalization and phase unverified. BCC_A2 only indexes comparison; some points exceed alpha stability. Never use as primary Fe data.",
+  "source": {
+    "doi": "10.1088/1742-6596/1382/1/012181",
+    "pdf_sha256": "ae27faf44032d17ac7fad0391fbe76f1afbbb9bcff643e0949f7fa5149087fbd",
+    "page": 4,
+    "pdf_page": 5,
+    "locator": "Fig. 3 series7",
+    "audit": "source-data/Kozlovskii2019.md",
+    "pressure": "P nominal only. He for present dilatometry, no pressure given. Replot conditions unverified.",
+    "units": "10^-6/K",
+    "printed_reference": 12,
+    "transcription": "source-data/Kozlovskii2019-fig3.csv"
+  }
+}

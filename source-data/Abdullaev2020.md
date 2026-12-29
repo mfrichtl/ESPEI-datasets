@@ -17,7 +17,9 @@ Heating and cooling cycled; cycle identities, counts and covariance absent.
 
 * **Absolute scale:** 7871.7 ± 3.9 kg/m³ at 293.15 K by Archimedes in
   deaerated distilled water on a defect-free piece cut after gamma work.
-  Same ingot as [19] dilatometry (130–1180 K). That expansion and the room
+  Reported same ingot as [19] dilatometry (130–1180 K); see the
+  [purity and preparation discrepancy](Kozlovskii2019.md) and numerical
+  reconstruction. That expansion and the room
   density give the α reference 7564.2 ± 5.3 kg/m³ at 1181.4 K, just outside
   [19]'s stated range. The α curve down to 130 K is a reconstruction.
 * **Relative response:** with D = ln(J₀/J), Eq. 1 uses ρ = ρα(D/Dα)³ᐟ²

@@ -1,5 +1,7 @@
 # Pt — source checklist
 
+- [ ] [Kirby (1991)](https://doi.org/10.1007/BF00534223) — [Kozlovskii ref. 17](../Kozlovskii2019.md), platinum expansion reference. Check temperature scale and primary vs evaluated strain before using calibration data.
+
 - [ ] [Fukuyama et al. (2007)](https://doi.org/10.1088/0957-0233/18/7/036) — [Sugie](../Sugie2010-Fe.md) [2], separate solid Pt sphere observations from calibration properties.
 
 - [ ] [Wilthan et al. (2004)](https://doi.org/10.1007/s10765-004-5756-7) — [Lee](../Lee2013-Fe.md) [32], primary Pt DSC and pulse enthalpy/resistivity; verify calibration vs [Fe](Fe.md), [Ni](Ni.md).

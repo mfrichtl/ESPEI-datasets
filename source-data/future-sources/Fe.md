@@ -435,7 +435,7 @@
 
 - [ ] V. I. Yavoyskiy et al., *Russ. Metall.* No. 4, 44–47 (1974) — [Drotning p. 3, ref. 5](../Drotning1979.md), possible primary Fe and [Cu](Cu.md) gamma densities to 1900 K. Verify phase ranges, absolute vs relative calibration and original tables. The 1979 report has no Fe data; Drotning 1981 remains missing.
 - [x] [Abdullaev et al. (2020)](../Abdullaev2020.md) — room and single-branch Fig. 1 VM enabled. Transition regions, density jumps, VTEC, smoothed and comparative results archived disabled. Seek original cycle points; Table 4 [9] disagrees with Kirshenbaum's printed slope.
-- [ ] [Kozlovskii & Stankus (2019)](https://doi.org/10.1088/1742-6596/1382/1/012181) — [19], same-ingot α dilatometry 130–1180 K. Recover primary strain, Curie region and low-T calibration; verify extension to 1181.4 K. Do not pool with reconstructed Table 3.
+- [x] [Kozlovskii & Stankus (2019)](../Kozlovskii2019.md) — Abdullaev [19], α dilatometry 130–1180 K. Disabled trace, reductions and comparisons. Linked density anchor reproduced; see [open questions](#kozlovskii-2019).
 - [ ] [BeO expansion](Be-O.md) [23] — verify cell correction, especially 1823–2090 K. Check Stankus & Khairulin (1992), High Temp. 30, 386 and [Ni method](Ni.md) [22] for uncertainty correlations. Trace Stankus (1991) preprint 247–91 fusion review to primaries.
 - [ ] [Table 4](../Abdullaev2020.md) [6,10,13]: verify pure liquid endpoints in [Co–Cu–Fe](Co-Cu-Fe.md), [Fe–Ni](Fe-Ni.md), [Cr–Fe–Ni](Cr-Fe-Ni.md). Check undercooling, slope extrapolation and overlap with Assael. [24] [Fe–Si](Fe-Si.md): verify pure lattice reference.
 - [ ] Popel, Shergin & Tsarevskii (1969), Russ. J. Phys. Chem. 43, 1325 and Karmalin et al. (1972), Indust. Lab. 39, 739 — [Table 4](../Abdullaev2020.md) [11,18], recover sessile drop and gamma densities; verify years and calibration. Check Yavoyskii [14] range 1812–1993 K against Drotning's 1900 K summary.
@@ -466,6 +466,15 @@
 - [ ] [Steinberg (1974)](https://doi.org/10.1007/BF02646618) — Jimbo–Cramb [32], evaluated liquid-density slope used in their Fe–C correlation. Trace the 8.8 × 10⁻⁴ g/cm³/K pure-Fe average to its primary inputs.
 - [ ] [Crawley (1974)](https://doi.org/10.1179/imtlr.1974.19.1.32) — Jimbo–Cramb [33], density review; separate source measurements from evaluated slopes.
 - [ ] Iida–Guthrie (1988), *The Physical Properties of Liquid Metals*, Clarendon Press, p. 64 — Jimbo–Cramb [34], secondary liquid-density guide; verify edition and source provenance.
+
+## Kozlovskii 2019
+
+- [ ] [Author data](../Kozlovskii2019.md): seek cycle-resolved elongations, calibration and unrounded scaling fits. Resolve Tables 1–3 near Tc and specimen assay/preparation vs Abdullaev before independent scoring.
+- [ ] Fig. 3 [6,7]: Carr (1963), Iowa State PhD thesis and Laquer (1952), AECD-3076 p. 58 — verify low-T Fe identity and length references, especially below 130 K.
+- [ ] Fig. 3 [8–12]: obtain corrected bibliography for high-T Fe comparisons. [8,9] point to [lead](Pb.md); [Andres 1961](https://doi.org/10.1016/0011-2275%2861%2990029-7) is low-temperature work; [12] resolves to rare earths. Check Honda & Okubo, Tohoku 13, 101 (1924) for primary Curie-region Fe data.
+- [ ] Fig. 3 [13,14]: trace TPRC 12 and Novikova (1974, Moscow) to underlying Fe experiments; verify 100–700 K range and shared evaluations before using either.
+- [ ] [Akoshima et al.](https://doi.org/10.1007/s10765-012-1209-x) [2]: recover Fe laser-flash diffusivity and separate [graphite](C.md) calibrations; check density and Cp inputs.
+- [ ] [Saxena 1994](https://doi.org/10.1126/science.264.5157.405), [Saxena 2000](https://doi.org/10.2138/am-2000-2-316) and [Nguyen 2004](https://doi.org/10.1038/nature02248) [3–5]: verify high-pressure phase assignments, static vs shock melting and shared reductions before EOS comparison.
 
 ## Lu–Selleby–Sundman volume and pressure sources
 
