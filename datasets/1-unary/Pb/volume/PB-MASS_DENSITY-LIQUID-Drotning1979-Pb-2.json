@@ -1,0 +1,79 @@
+{
+  "disabled": true,
+  "components": [
+    "PB"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "units": "g/cm^3",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      622,
+      648,
+      747,
+      778,
+      864,
+      968,
+      1069,
+      1167,
+      1272,
+      1346
+    ],
+    "X_PB": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        10.624
+      ],
+      [
+        10.584
+      ],
+      [
+        10.462
+      ],
+      [
+        10.421
+      ],
+      [
+        10.32
+      ],
+      [
+        10.196
+      ],
+      [
+        10.067
+      ],
+      [
+        9.949
+      ],
+      [
+        9.833
+      ],
+      [
+        9.737
+      ]
+    ]
+  ],
+  "reference": "Drotning (1979), SAND-79-0074, Fig. 5, Pb-2",
+  "bibtex": "Drotning1979Sandia",
+  "comments": "Comparison only: unsupported mass density. Method 3 depends on Crawley [14]; no independent absolute calibration. Merged Pb symbol has unresolved run and multiplicity.",
+  "source": {
+    "doi": "10.2172/6007362",
+    "pdf_sha256": "87467ef59c4c007b1b08c2051148f5bd68f8e1c4aca75593d42b5d19d32a310b",
+    "page": 35,
+    "pdf_page": 37,
+    "locator": "Fig. 5",
+    "series": "Pb-2",
+    "audit": "source-data/Drotning1979.md",
+    "transcription": "source-data/Drotning1979-markers.csv",
+    "pressure": "Nominal indexing P only; no row pressure assignment.",
+    "basis": "Digitized gamma attenuation density; 99.999% metal, graphite, vacuum or Ar 4 psig.",
+    "anchor": "Crawley1974LiquidDensity"
+  }
+}

@@ -1,5 +1,7 @@
 # Cs — source checklist
 
+- [ ] Basin & Solov'ev, Zhur. Priklad. Mekh. Tekhn. Fiziki 6, 83–87 (1967) — [Drotning ref. 4](../Drotning1979.md), possible primary liquid gamma densities. Verify Cs range and calibration separately from Ga/Pb; check alkali coverage and reuse in [1–2].
+
 - [x] [Kraftmakher (1998)](../Kraftmakher1998-vacancies.md#table-13-calorimetric-vacancy-model) — calorimetric vacancy model archived disabled.
 - [ ] Martin (1965), *Lattice Dynamics*, Pergamon, pp. 255–260 — Kraftmakher [164], primary adiabatic calorimetry and reduction behind Tables 4 and 13. Recover the Cs series and distinguish it from the [Rb](Rb.md) and [K](K.md) measurements.
 

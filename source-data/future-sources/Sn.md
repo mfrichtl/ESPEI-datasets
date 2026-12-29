@@ -7,7 +7,9 @@
 - [ ] Rudberg (*Pogg. Ann.* **19**, 133, 1830), Person (*Ann. Chim. Phys.* (3) **24**, 136 and 274, 1848 / *Pogg. Ann.* **76**, 432, 1849), Spring (*Bull. Bruxelles* **11**, 400, 1886), Mazzotto (*Atti Torino* **17**, 111, 1882), and Robertson (*Proc. Chem. Soc.* **18**, 131, 1903) — Awbery–Griffiths [1–3, 7, 10], pp. 379–380 and 396. Trace pure Sn measurements and separate alloy extrapolations and Roos calibration inputs.
 - [ ] Guinchant (*C. R.* **145**, 320, 1907), Glaser (*Metallurgie* **1**, 103 and 121, 1904), [Roos (1916)](https://doi.org/10.1002/zaac.19160940120), and [Wüst–Meuthen–Durrer (1918), no. 204](https://doi.org/10.1007/978-3-642-91075-3) / no. 241 (1922) — Awbery–Griffiths [9, 12–14], p. 396. Verify the electrical calorimetry and distinguish the other quoted Sn fusion values by method and lineage.
 
-- [ ] [Drotning (1979)](https://www.osti.gov/biblio/5186228) and [SAND-79-0074](https://doi.org/10.2172/6007362) — [Leitner ref. 28](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary molten Sn gamma attenuation. Compare journal/report overlap and separate the [Al](Al.md#volume-sources-cited-by-leitner) and [Pb](Pb.md) specimens.
+- [x] [SAND-79-0074](../Drotning1979.md) — disabled Fig. 4 liquid densities and Table IV fits; shared Crawley calibration.
+- [ ] [Drotning (1979)](https://www.osti.gov/biblio/5186228) — Leitner [28], verify journal/report duplication.
+- [ ] [Table IV](../Drotning1979.md) — check curvature against primary [Döge](Pb-Sn.md), Thresh, Crawley & White (Trans. Met. Soc. AIME 242, 819, 1968), [Berthou & Tougas](Sn-Tl.md) and Desré & Lucas (1977 thermal expansion symposium, forthcoming per [17]). Verify Crawley [14] reuse of [15].
 
 - [ ] Goodman (1957), *C. R. Acad. Sci.* **244**, 2899–2902 — [Bigdeli ref. 15](../Bigdeli2019-fcc-aluminum.md#evidence-and-citation-crosswalk), primary sub-kelvin superconducting calorimetry. Verify temperature/field and normal-state subtraction for Sn, separately from [Al](Al.md) and [V](V.md).
 

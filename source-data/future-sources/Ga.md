@@ -1,5 +1,7 @@
 # Ga — source checklist
 
+- [ ] Basin & Solov'ev, Zhur. Priklad. Mekh. Tekhn. Fiziki 6, 83–87 (1967) — [Drotning ref. 4](../Drotning1979.md), possible primary liquid gamma densities. Verify Ga range and calibration separately from Cs/Pb.
+
 ## Liquid ultrasound and compressibility
 
 - [x] [Tsu (1985)](../Tsu1985.md) Table 3 — disabled liquid Ga melting compressibility comparison, no numeric temperature.

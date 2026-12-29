@@ -12,7 +12,9 @@
 - [ ] [Meads–Forsythe–Giauque (1941)](https://doi.org/10.1021/ja01852a028) — [Giauque–Meads ref. 5](../GiauqueMeads1941-low-temperature-calorimetry.md#citation-and-overlap-audit). Recover primary 15–300 K Pb calorimetry separately from integrated functions and the [Ag](Ag.md) experiment.
 - [ ] Keesom–Kamerlingh Onnes, Leiden Communication [No. 143 (1914)](https://doi.org/10.1080/00033790701780303) — Giauque–Meads [14]. Primary 14–80 K Pb \(C_p\); recover the original thermometry, endpoints and specimen separately from [Cu](Cu.md). The linked history identifies the proceedings reprint.
 
-- [ ] [Drotning (1979)](https://www.osti.gov/biblio/5186228) and [SAND-79-0074](https://doi.org/10.2172/6007362) — [Leitner ref. 28](../Leitner2017-liquid-aluminum.md#citation-and-overlap-audit), primary molten Pb gamma attenuation. Compare journal/report overlap and separate the [Al](Al.md#volume-sources-cited-by-leitner) and [Sn](Sn.md) specimens.
+- [x] [SAND-79-0074](../Drotning1979.md) — disabled Fig. 5 runs and Table V reductions; near-melting overlap unresolved.
+- [ ] [Drotning (1979)](https://www.osti.gov/biblio/5186228) — Leitner [28], verify journal/report duplication.
+- [ ] [Table V](../Drotning1979.md) — recover primary [Döge](Pb-Sn.md), Basin & Solov'ev (1967, no. 6, 83–87), Thresh et al. (1968, AIME 242, 819; Crawley anchor), [Schwaneke & Falke](https://doi.org/10.1021/je60054a016) (also surface tension) and [Kirshenbaum et al.](https://doi.org/10.1016/0022-1902%2861%2980226-1) densities. Check method offsets and calibration.
 
 - [x] [Pochapsky (1953)](../Pochapsky1953-aluminum-lead.md) — Fig. 1 supplies 22 enabled FCC \(C_p\) markers from two Pb wires. Table II's smoothed thermal and normalized resistance data and Holborn quotes are archived disabled. The 325 °C row has resistance data only; see [Al](Al.md) for the separate wire.
 - [ ] [Pochapsky (1954)](https://doi.org/10.1063/1.1771030) — [Pochapsky ref. 4](../Pochapsky1953-aluminum-lead.md#citations-and-follow-up), apparatus paper. Recover the Pt calibration and verify overlap with the Pb and [Al](Al.md) wire runs.

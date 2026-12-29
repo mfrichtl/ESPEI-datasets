@@ -1,5 +1,7 @@
 # Cu — source checklist
 
+- [ ] Yavoyskiy et al., *Russ. Metall.* No. 4, 44–47 (1974) — [Drotning p. 3, ref. 5](../Drotning1979.md), possible primary gamma densities to 1900 K. Verify Cu vs [Fe](Fe.md) temperatures, phase and density anchor.
+
 - [ ] [Cho et al. (2014)](https://doi.org/10.1039/C4CE00798K) — [Jeon](../Jeon2016.md) [16], primary ESL density; verify Cu melt branch and imaging calibration, also [Ag](Ag.md).
 
 - [ ] Drotning, *High Temp. High Press.* **13**, 441–458 (1981) — [Anderson](../Anderson1994-Fe.md) p. 4283, primary liquid expansion; unavailable, also [Fe](Fe.md), [Co](Co.md), [Ni](Ni.md).

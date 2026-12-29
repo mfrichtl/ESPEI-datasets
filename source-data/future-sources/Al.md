@@ -113,7 +113,9 @@ determinations remain priorities.
 - [ ] Arsent’ev & Polyakova (1977a) — Assael Table 4 primary viscosity; distinguish 1977b and 1978.
 - [ ] Pakiewicz (1970) — Assael Table 4 primary viscosity; recover calibration and gas.
 - [ ] Rothwell (1961–62) — Assael Table 4 primary viscosity; check oxidation and scale.
-- [ ] [Drotning (1979), *High Temp. Sci.* **11**, 265–276](https://www.osti.gov/biblio/5186228) and [SAND-79-0074](https://doi.org/10.2172/6007362) — Leitner [28], primary molten Al thermal expansion via gamma attenuation. Recover the original Al values and compare journal/report overlap; the report also describes a separate solid Al run and molten [Pb](Pb.md)/[Sn](Sn.md).
+- [x] [SAND-79-0074](../Drotning1979.md) — disabled Figs. 6–7 liquid densities and solid strain, Table VI comparisons. Liquid depends on Crawley [14].
+- [ ] [Drotning (1979), *High Temp. Sci.* **11**, 265–276](https://www.osti.gov/biblio/5186228) — Leitner [28], compare journal/report overlap and recover exact near-melting calibration.
+- [ ] [Drotning Table VI](../Drotning1979.md) — verify Coy & Mateer [20] year (table 1964, bibliography 1965, Trans. ASM 58, 99; compare Assael lead), Naidich & Yeremenko [21] 11(6), 62 (1961), Gebhardt et al. [22] below and Gol’tsova [23] via Lucas (1970). Recover primary density slopes and identify Crawley dependencies.
 - [ ] [Gathers (1983)](https://doi.org/10.1007/BF00502353) — Leitner [29], primary isobaric expansion at 0.3 GPa. Trace raw and corrected enthalpy, specific volume and resistivity; do not treat the two Leitner replots as independent or merge with atmospheric calorimetry. See [Cu](Cu.md) for the separate experiments.
 - [ ] Mills (2002), *Recommended Values for Selected Commercial Alloys*, pp. 19–25; Touloukian (1966), *Recommended Values for Eight Alloys, Major Constituents and Their Oxides*, pp. 434–435; *Smithells Metals Reference Book*, 7th ed. (1992), pp. 14/7–14/10 — Leitner [25–27], evaluated comparison values. Trace the Al density and thermal-property primary sources before comparing with newly digitized observations.
 

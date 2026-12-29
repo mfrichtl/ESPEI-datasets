@@ -433,6 +433,9 @@
 
 ## Liquid density
 
+- [ ] V. I. Yavoyskiy et al., *Russ. Metall.* No. 4, 44–47 (1974) — [Drotning p. 3, ref. 5](../Drotning1979.md), possible primary Fe and [Cu](Cu.md) gamma densities to 1900 K. Verify phase ranges, absolute vs relative calibration and original tables. The 1979 report has no Fe data; Drotning 1981 remains missing.
+- [ ] [Abdullaev et al. (2020)](https://doi.org/10.1088/1742-6596/1675/1/012087) — separate new gamma measurements from combined solid/liquid density and expansion curves; check transition volumes and Table 4 [17] against Drotning 1981.
+
 - [ ] [Ogino–Nishiwaki–Hosotani (1984), pure Fe](https://doi.org/10.2320/jinstmet1952.48.10_996) — [Fe–C paper](../Ogino1984-liquid-density.md) [1]. Primary manometer and separate dilatometry measurements. The Fe–C Table 2 Eq. (2) reprint is archived disabled; recover the primary run markers, gas assignments and dilatometric reference separately.
 - [ ] Olsson (1981), *Scand. J. Metall.* **10**, 263–271 — Ogino [4] and Lacaze [7], potential primary bubble-pressure Fe controls. Recover the original Fe run conditions and check reuse for [Fe–C](C-Fe.md#carbide-and-fe-c-solution-volumes), [Fe–Si](Fe-Si.md) and [Fe–Mo](Fe-Mo.md).
 - [ ] Lucas (1964), *Mém. Sci. Rev. Métall.* **61**, 97–116 — Ogino [5], pure-Fe comparator behind Figs. 2–3 and 8. Locate the reference series in the primary paper and establish any overlap with Lucas (1960) and the [alloy branches](C-Fe.md#carbide-and-fe-c-solution-volumes).

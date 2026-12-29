@@ -1,0 +1,119 @@
+{
+  "disabled": true,
+  "components": [
+    "SN"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY",
+  "units": "g/cm^3",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      512,
+      527,
+      582,
+      612,
+      657,
+      721,
+      799,
+      890,
+      933,
+      969,
+      1031,
+      1081,
+      1155,
+      1190,
+      1232,
+      1239,
+      1262,
+      1316,
+      1343,
+      1347
+    ],
+    "X_SN": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        6.971
+      ],
+      [
+        6.958
+      ],
+      [
+        6.911
+      ],
+      [
+        6.892
+      ],
+      [
+        6.859
+      ],
+      [
+        6.814
+      ],
+      [
+        6.757
+      ],
+      [
+        6.697
+      ],
+      [
+        6.665
+      ],
+      [
+        6.656
+      ],
+      [
+        6.611
+      ],
+      [
+        6.57
+      ],
+      [
+        6.549
+      ],
+      [
+        6.514
+      ],
+      [
+        6.499
+      ],
+      [
+        6.457
+      ],
+      [
+        6.485
+      ],
+      [
+        6.446
+      ],
+      [
+        6.42
+      ],
+      [
+        6.442
+      ]
+    ]
+  ],
+  "reference": "Drotning (1979), SAND-79-0074, Fig. 4, Sn",
+  "bibtex": "Drotning1979Sandia",
+  "comments": "Comparison only: unsupported mass density. Method 3 depends on Crawley [14]; no independent absolute calibration. Merged Pb symbol has unresolved run and multiplicity.",
+  "source": {
+    "doi": "10.2172/6007362",
+    "pdf_sha256": "87467ef59c4c007b1b08c2051148f5bd68f8e1c4aca75593d42b5d19d32a310b",
+    "page": 32,
+    "pdf_page": 34,
+    "locator": "Fig. 4",
+    "series": "Sn",
+    "audit": "source-data/Drotning1979.md",
+    "transcription": "source-data/Drotning1979-markers.csv",
+    "pressure": "Nominal indexing P only; no row pressure assignment.",
+    "basis": "Digitized gamma attenuation density; 99.999% metal, graphite, vacuum or Ar 4 psig.",
+    "anchor": "Crawley1974LiquidDensity"
+  }
+}

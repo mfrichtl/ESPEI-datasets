@@ -1,0 +1,48 @@
+{
+  "disabled": true,
+  "components": [
+    "PB"
+  ],
+  "phases": [
+    "LIQUID"
+  ],
+  "output": "MASS_DENSITY_POLYNOMIAL",
+  "units": "g/cm^3",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      601.0
+    ],
+    "X_PB": [
+      1.0
+    ]
+  },
+  "values": [
+    [
+      [
+        10.644
+      ]
+    ]
+  ],
+  "reference": "Drotning (1979), SAND-79-0074, Table V, table-V-3",
+  "bibtex": "Drotning1979Sandia",
+  "comments": "Dependent Eq. 25 fit or secondary comparison, not a measured point. T indexes polynomial origin; value is coefficient a. See source for b and c.",
+  "source": {
+    "doi": "10.2172/6007362",
+    "pdf_sha256": "87467ef59c4c007b1b08c2051148f5bd68f8e1c4aca75593d42b5d19d32a310b",
+    "page": 37,
+    "pdf_page": 39,
+    "locator": "Table V",
+    "series": "table-V-3",
+    "audit": "source-data/Drotning1979.md",
+    "transcription": "source-data/Drotning1979-fits.csv",
+    "pressure": "Nominal indexing P only; no row pressure assignment.",
+    "equation": "rho = a + b*(T-Tm) + c*(T-Tm)^2",
+    "Tm_K": 601.0,
+    "Tmax_K": 1273,
+    "b_g_cm3_K": -0.001182,
+    "c_g_cm3_K2": 0.0,
+    "attribution": "3",
+    "method": "gamma"
+  }
+}

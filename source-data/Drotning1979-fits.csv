@@ -1,0 +1,18 @@
+table,row,element,ref,method,Tm_K,max_K,a,b_e4,c_e7
+IV,1,Sn,15,pycnometric,505,800,6.974,-7.125,0
+IV,2,Sn,16,Archimedean,505,1100,6.980,-5.5,0
+IV,3,Sn,3,gamma,505,1473,6.991,-6.57,0
+IV,4,Sn,this work,gamma,505,1340,6.962,-6.50,0
+IV,5,Sn,17,Archimedean,505,1373,6.982,-7.559,1.035
+IV,6,Sn,this work,gamma,505,1340,6.973,-7.69,1.47
+V,1,Pb,15,pycnometric,601,800,10.66,-12.22,0
+V,2,Pb,18,maximum bubble pressure,601,820,10.57,-14,0
+V,3,Pb,3,gamma,601,1273,10.644,-11.82,0
+V,4,Pb,19,Archimedean,601,1970,10.678,-13.17,0
+V,5,Pb,4,gamma,601,1400,10.674,-12.81,0
+V,6,Pb,this work,gamma,601,1340,10.642,-12.17,0
+VI,1,Al,20,maximum bubble pressure,933.5,1180,2.390,-3.954,0
+VI,2,Al,21,pycnometric,933.5,1200,2.39,-2.41,0
+VI,3,Al,22,Archimedean,933.5,1170,2.368,-2.60,0
+VI,4,Al,23,volumetric,933.5,1770,2.369,-3.11,0
+VI,5,Al,this work,gamma,933.5,1340,2.388,-2.92,0

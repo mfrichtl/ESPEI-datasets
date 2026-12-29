@@ -1,0 +1,82 @@
+{
+  "disabled": true,
+  "components": [
+    "AL",
+    "VA"
+  ],
+  "phases": [
+    "FCC_A1"
+  ],
+  "output": "LINEAR_STRAIN",
+  "units": "1",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      293,
+      428,
+      529,
+      562,
+      625,
+      709,
+      908,
+      912
+    ]
+  },
+  "values": [
+    [
+      [
+        0.0
+      ],
+      [
+        0.00358
+      ],
+      [
+        0.00602
+      ],
+      [
+        0.00646
+      ],
+      [
+        0.00865
+      ],
+      [
+        0.0103
+      ],
+      [
+        0.0176
+      ],
+      [
+        0.01826
+      ]
+    ]
+  ],
+  "reference": "Drotning (1979), SAND-79-0074, Fig. 7, Al-solid",
+  "bibtex": "Drotning1979Sandia",
+  "comments": "Unsupported relative length. Two 99.999% Al geometries pooled by source; 293 K zero is definition only.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      1
+    ],
+    "sublattice_configurations": [
+      [
+        "AL",
+        "VA"
+      ]
+    ]
+  },
+  "source": {
+    "doi": "10.2172/6007362",
+    "pdf_sha256": "87467ef59c4c007b1b08c2051148f5bd68f8e1c4aca75593d42b5d19d32a310b",
+    "page": 40,
+    "pdf_page": 42,
+    "locator": "Fig. 7",
+    "series": "Al-solid",
+    "audit": "source-data/Drotning1979.md",
+    "transcription": "source-data/Drotning1979-markers.csv",
+    "pressure": "Nominal indexing P only; no row pressure assignment.",
+    "reference_temperature_K": 293,
+    "basis": "Digitized percent length change divided by 100."
+  }
+}
