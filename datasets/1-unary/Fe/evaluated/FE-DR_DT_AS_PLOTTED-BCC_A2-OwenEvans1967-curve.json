@@ -1,0 +1,139 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "DR_DT_AS_PLOTTED",
+  "units": "microohm cm^-1 degK^-1 (printed)",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      205.2,
+      373.1,
+      559.7,
+      746.3,
+      850.7,
+      910.4,
+      947.8,
+      996.3,
+      1029.9,
+      1070.9,
+      1104.5
+    ]
+  },
+  "values": [
+    [
+      [
+        0.044
+      ],
+      [
+        0.069
+      ],
+      [
+        0.099
+      ],
+      [
+        0.128
+      ],
+      [
+        0.152
+      ],
+      [
+        0.176
+      ],
+      [
+        0.201
+      ],
+      [
+        0.243
+      ],
+      [
+        0.278
+      ],
+      [
+        0.191
+      ],
+      [
+        0.101
+      ]
+    ]
+  ],
+  "reference": "Owen and Evans (1967), p. 613 (PDF 4), Fig. 3",
+  "bibtex": "OwenEvans1967",
+  "source": {
+    "doi": "10.1088/0508-3443/18/5/309",
+    "pdf_sha256": "487c86c0a4e45046684c895bfb04c1140cdf45681da882eef26ebaa313ca9420",
+    "audit": "source-data/Owen1967.md",
+    "locator": "p. 613 (PDF 4), Fig. 3",
+    "kind": "Unattributed comparison curve, sampled BCC range only; resistance vs resistivity basis unresolved",
+    "pressure": "101325 Pa nominal index only, no pressure reported; XRD in vacuum.",
+    "pixels": [
+      [
+        205,
+        466
+      ],
+      [
+        250,
+        431
+      ],
+      [
+        300,
+        388
+      ],
+      [
+        350,
+        348
+      ],
+      [
+        378,
+        313
+      ],
+      [
+        394,
+        280
+      ],
+      [
+        404,
+        244
+      ],
+      [
+        417,
+        185
+      ],
+      [
+        426,
+        136
+      ],
+      [
+        437,
+        259
+      ],
+      [
+        446,
+        385
+      ]
+    ]
+  },
+  "comments": "Held: no direct likelihood for this observable. Temperature inferred from lattice expansion for hot XRD. Shared reductions are not independent.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "FE"
+        ],
+        [
+          "VA"
+        ]
+      ]
+    ]
+  }
+}

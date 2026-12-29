@@ -1,5 +1,7 @@
 # Pd — source checklist
 
+- [ ] [Owen–Evans (1967)](https://doi.org/10.1088/0508-3443/18/5/308) — [Fe paper §3](../Owen1967.md), check pure Pd XRD baseline versus [hydrogen loading](H-Pd.md).
+
 - [ ] [Adcock (1937), author reply](../Adcock1937-delta-ferrite.md#what-the-later-calibration-does-and-does-not-establish) — Pd melt/freeze calibration for Fe–C. The adopted 1555 ± 2 °C is a historical standard, and Adcock prints no Pd arrest EMFs or independent Pd temperatures.
 - [ ] Fairchild–Hoover–Peters (1929), *J. Res. NBS* **2**, p. 931, RP65 — Adcock reply n. 2, primary historical fixed-point and thermocouple precision lead. Verify the quoted reproducibility and distinguish it from Adcock's own absolute calibration.
 

@@ -1,0 +1,60 @@
+{
+  "disabled": true,
+  "components": [
+    "FE",
+    "VA"
+  ],
+  "phases": [
+    "BCC_A2"
+  ],
+  "output": "THETA_DEBYE",
+  "units": "K",
+  "conditions": {
+    "P": 101325,
+    "T": [
+      293,
+      50
+    ]
+  },
+  "values": [
+    [
+      [
+        418
+      ],
+      [
+        424
+      ]
+    ]
+  ],
+  "reference": "Owen and Evans (1967), p. 612 (PDF 3), section 3",
+  "bibtex": "OwenEvans1967",
+  "source": {
+    "doi": "10.1088/0508-3443/18/5/309",
+    "pdf_sha256": "487c86c0a4e45046684c895bfb04c1140cdf45681da882eef26ebaa313ca9420",
+    "audit": "source-data/Owen1967.md",
+    "locator": "p. 612 (PDF 3), section 3",
+    "kind": "Author conversion and low-temperature extrapolation, not calorimetry",
+    "pressure": "101325 Pa nominal index only, no pressure reported; XRD in vacuum.",
+    "assumed_poisson_ratio": 0.28,
+    "theta_M_over_theta_D": 1.026,
+    "theta_M_293_K": 430
+  },
+  "comments": "Held: no direct likelihood for this observable. Temperature inferred from lattice expansion for hot XRD. Shared reductions are not independent.",
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      3
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "FE"
+        ],
+        [
+          "VA"
+        ]
+      ]
+    ]
+  }
+}

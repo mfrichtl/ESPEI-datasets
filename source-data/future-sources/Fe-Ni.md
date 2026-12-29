@@ -1,5 +1,7 @@
 # Fe–Ni — source checklist
 
+- [ ] [Owen–Yates (1937)](https://doi.org/10.1088/0959-5309/49/3/312) — [Owen §2](../Owen1967.md), primary Fe-rich expansion; separate [Fe](Fe.md) thermometry and alloy compositions.
+
 - [x] [Leger (1972)](../Leger1972.md) — held Table II and Fig. 11; Figs. 6–7 are summaries, no individual run labels.
 - [ ] Weiss (1963), Proc. Phys. Soc. 82, 281 — Leger [30], check two-level γ-Fe assumptions and subtraction against alloy measurements.
 

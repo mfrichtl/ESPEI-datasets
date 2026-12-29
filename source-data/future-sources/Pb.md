@@ -1,5 +1,7 @@
 # Pb — source checklist
 
+- [ ] [Mothersole–Owen (1965)](https://doi.org/10.1088/0508-3443/16/8/309) — [Owen §2](../Owen1967.md), verify primary Pb XRD temperatures and shared [Ag](Ag.md)/[Al](Al.md) corrections.
+
 - [ ] [Hidnert & Sweeney (1932)](https://doi.org/10.6028/jres.009.050) and [White (1962)](https://doi.org/10.1080/14786436208211861) — Pb expansion, including normal vs superconducting states in White. Verify primary data; [Kozlovskii Fig. 3](../Kozlovskii2019.md) [8,9] Fe assignments are suspect.
 
 - [ ] Krysko (1962), Trans. Metall. Soc. AIME 224, 819 — [O–Pb](O-Pb.md) article fragment following Kirshenbaum; recover [3] for original Pb viscosity and [4] for Hofmann densities before using the reprints.

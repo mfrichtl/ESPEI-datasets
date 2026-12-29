@@ -1,5 +1,7 @@
 # Ag — source checklist
 
+- [ ] [Mothersole–Owen (1965)](https://doi.org/10.1088/0508-3443/16/8/309) — [Owen §2](../Owen1967.md), verify primary Ag XRD temperatures and shared [Al](Al.md)/[Pb](Pb.md) corrections.
+
 - [ ] [Cho et al. (2014)](https://doi.org/10.1039/C4CE00798K) — [Jeon](../Jeon2016.md) [16], primary ESL density; verify Ag melt branch and imaging calibration, also [Cu](Cu.md).
 
 - [ ] Leksina–Novikova (1963), *Sov. Phys. Solid State* **5**, 798–801 — [Kroeger–Swenson [10]](../KroegerSwenson1977-expansion.md#citation-and-overlap-audit), primary pushrod expansion. Recover Ag conditions separately from [Cu](Cu.md) and [Au](Au.md).

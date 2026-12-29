@@ -493,7 +493,7 @@
 - [ ] Krishnan–Srinivasan–Devanarayanan (1979), *Thermal Expansion of Crystals* — [Wood §3.1](../Wood2004-cementite-volume.md#citation-and-overlap-audit) cites the α-Fe expansion at 600 K alongside Basinski et al. Trace the primary data and volume/linear expansion convention before using the quoted value.
 - [ ] M.P. Arbuzov, I.A. Zelenko, Phys. Metals. Metallogr. 18 (1964) 149. — Lu atmospheric [76], Fig. 10–11. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] F. Richter, U. Lotter, Phys. Status Solidi 34 (1969) K149. — Lu atmospheric [77], Fig. 10–11. Potential primary evidence; check specimen, units and overlap before use.
-- [ ] E.A. Owen, E.L. Yates, Proc. Phys. Soc. (London) 49 (1937) 307. — Lu atmospheric [110], Fig. 10–11. Potential primary evidence; check specimen, units and overlap before use.
+- [ ] [Owen–Yates (1937)](https://doi.org/10.1088/0959-5309/49/3/312) — Lu atmospheric [110], Fig. 10–11 and [Owen §2](../Owen1967.md). Verify primary Fe expansion, kx scale and [Fe–Ni](Fe-Ni.md) endpoint before reusing as thermometry.
 - [ ] F.W. Batchelder, R.F. Raeuchle, Acta Cryst. 7 (1954) 464. — Lu atmospheric [111], Fig. 10–11. Potential primary evidence; check specimen, units and overlap before use.
 - [ ] [Goldschmidt, *Advances in X-Ray Analysis* **5**, 191–212](https://doi.org/10.1154/S0376030800001555) — Lu atmospheric [113], Figs. 10–11, Ridley–Stuart [4] and [Onink](../Onink1993-lattice-volume.md#citation-leads) [2]. Verify primary Fe points and units against the replots; resolve 1962 imprint versus 1961 meeting metadata and Onink Fig. 7's “1972” label.
 - [ ] [Gorton–Bitsianes–Joseph (1965), *Trans. Metall. Soc. AIME* **233**, 1519–1525](https://onetunnel.org/documents/institute-of-metals-division-thermal-expansion-coefficients-for-iron-and-its-oxides-from-x-ray-diffraction-measurements-at-elevated-temperatures) — Lu atmospheric [114] and [Onink](../Onink1993-lattice-volume.md#citation-leads) [4]. Recover primary Fe XRD and high-temperature and near-Curie coverage; separate the [Fe oxides](Fe-O.md).
@@ -501,7 +501,13 @@
 - [ ] E.J. Fasiska, L. Zwell, Trans. Met. Soc. AIME 239 (1967) 924. — Lu atmospheric [115], Fig. 10–11. Potential primary evidence; check specimen, units and overlap before use.
 - [x] [Ridley–Stuart (1968)](../Ridley1968.md) — Lu atmospheric [116] and Leger [21]. Held XRD and dependent curves; no resolved minimum depth or independent pressure slope. Check Basinski's disputed 787 °C triangle against the original.
 - [ ] Esser, Eilender & Bungardt (1938), Arch. Eisenhüttenw. 12, 157–161 — Ridley §1, check primary Fe scale offset and Curie flank versus [Ni](Ni.md).
-- [ ] [Owen–Evans (1967)](https://doi.org/10.1088/0508-3443/18/5/309) — Ridley p. 1294, verify primary 527 °C vibration change before assigning magnetic origin.
+- [x] [Owen–Evans (1967)](../Owen1967.md) — Ridley p. 1294, held diffraction and paired A/B reductions; no independent Cp scale or assigned thermal histories.
+- [ ] [Owen–Evans companion (1967)](https://doi.org/10.1088/0508-3443/18/5/308) — Owen §3, check ordinate definition and corrections in [Pd](Pd.md) before interpreting Fe intensity.
+- [ ] [Owen–Williams (1947)](https://doi.org/10.1098/rspa.1947.0022) — Owen §2, apparatus and intensity normalization; verify applicability to compacted filings.
+- [ ] [Mothersole–Owen (1965)](https://doi.org/10.1088/0508-3443/16/8/309) — Owen §§1–2, check oxidation controls against [Ag](Ag.md), [Al](Al.md) and [Pb](Pb.md).
+- [ ] [Zener–Bilinsky (1936)](https://doi.org/10.1103/PhysRev.50.101) — Owen §3, verify theoretical ratio and rounding for Poisson ratio 0.28.
+- [ ] James (1948), Optical Principles of the Diffraction of X-rays, p. 237 — Owen §5, verify displacement expansion and low-T validity.
+- [ ] Mott–Jones (1936), Theory of the Properties of Metals and Alloys, p. 14 — Owen §3, trace 420 K estimate to primary calorimetry.
 - [ ] [Lapp (1936)](https://doi.org/10.1051/anphys/193611060826) — Ridley p. 1294, check Cp tail and magnetic subtraction against Potter.
 - [ ] [Kornetzki (1934)](https://doi.org/10.1007/BF01333325) — Ridley p. 1294, verify high-field slope units and demagnetizing correction.
 - [ ] [Lee (1955)](https://doi.org/10.1088/0034-4885/18/1/305) — Ridley p. 1294, review assumptions of spontaneous magnetostriction conversion; shared field input.

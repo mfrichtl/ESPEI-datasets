@@ -1,5 +1,7 @@
 # Al — source checklist
 
+- [ ] [Mothersole–Owen (1965)](https://doi.org/10.1088/0508-3443/16/8/309) — [Owen §2](../Owen1967.md), verify primary Al XRD temperatures and shared [Ag](Ag.md)/[Pb](Pb.md) corrections.
+
 - [ ] [Bourassa (1968)](https://doi.org/10.1103/PhysRev.165.853) — Getting [1], verify pressure dependence of resistance and thermopower, shared [Au](Au.md) experiment.
 
 - [x] [Sundman & Aldinger (1995)](../SundmanAldinger1995.md) — hypothetical spinel occupancy and unary dependencies only; no numerical data. Follow remaining reports via [Fe](Fe.md).

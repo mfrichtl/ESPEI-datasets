@@ -334,6 +334,7 @@ Check the [COST 507 system index](../COST507-1998.md) for chapter and appendix c
 - [Gd](Gd.md)
 - [Ge (unary germanium)](Ge.md)
 - [H–O](H-O.md)
+- [H–Pd](H-Pd.md)
 - [Hf (unary hafnium)](Hf.md)
 - [Hf–Ti](Hf-Ti.md)
 - [Hf–Zr](Hf-Zr.md)
